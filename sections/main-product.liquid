@@ -96,6 +96,27 @@
                 >
                   {{- block.settings.text -}}
                 </p>
+              {%- when 'divider' -%}
+                <div class="product__divider"></div>
+              {%- when 'stock' -%}
+                <div class="product__stock">
+                  {% if product.available %}
+                    <div class="in_stock">
+                      {% comment %} <span class="svg-wrapper">
+                        {{- 'icon-inventory-status.svg' | inline_asset_content -}}
+                      </span> {% endcomment %}
+                      {{- 'products.product.inventory_in_stock' | t -}}
+                    </div>
+                  {% elsif product.selected_or_first_available_variant.inventory_policy == 'continue' -%}
+                    <div class="in_stock">
+                      {{- 'products.product.inventory_out_of_stock_continue_selling' | t -}}
+                    </div>
+                  {%- else -%}
+                    <div style="color: rgb(200, 200, 200)">
+                      {{- 'products.product.inventory_out_of_stock' | t -}}
+                    </div>
+                  {%- endif -%}
+                </div>
               {%- when 'title' -%}
                 <div class="product__title" {{ block.shopify_attributes }}>
                   <h1>{{ product.title | escape }}</h1>
@@ -110,7 +131,8 @@
                   {%- render 'price',
                     product: product,
                     use_variant: true,
-                    show_badges: true,
+                    show_badges: false,
+                    show_saving: true,
                     price_class: 'price--large'
                   -%}
                 </div>
@@ -766,6 +788,15 @@
       ]
     },
     {
+      "type": "divider",
+      "name": "Divider"
+    },
+    {
+      "type": "stock",
+      "name": "Stock",
+      "limit": 1
+    },
+    {
       "type": "title",
       "name": "t:sections.main-product.blocks.title.name",
       "limit": 1
@@ -911,6 +942,25 @@
           "default": true,
           "label": "t:sections.main-product.blocks.buy_buttons.settings.show_gift_card_recipient.label",
           "info": "t:sections.main-product.blocks.buy_buttons.settings.show_gift_card_recipient.info"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_quantity",
+          "default": false,
+          "label": "Show quantity"
+        },
+        {
+          "type": "text",
+          "id": "quantity_options",
+          "label": "Quantity options",
+          "default": "1,2,4,6,9",
+          "info": "Separate with commas, ex: 1,2,3,4,5"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_wishlist",
+          "default": false,
+          "label": "Show wishlist"
         }
       ]
     },

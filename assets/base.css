@@ -8,6 +8,43 @@
   --focused-base-box-shadow: 0 0 0 0.3rem rgb(var(--color-background)), 0 0 0.5rem 0.4rem rgba(var(--color-foreground), 0.3);
 }
 
+product-collect{
+  display: inline-block;
+  font-size: 0px;
+  cursor: pointer;
+
+  svg{
+    width: 2rem;
+    height: 2rem;
+    fill: currentColor;
+  }
+}
+
+.layout-product{
+  background: linear-gradient( 180deg, rgba(243,243,243,0) 0%, #F3F3F3 6%, #F3F3F3 85%, #FFFFFF 100%);
+}
+.layout-product product-info{
+  background: none;
+}
+
+.skeleton-image:empty{
+  display: block;
+}
+
+.skeleton-image{
+  position: relative;
+  padding-top: var(--ratio);
+}
+
+.skeleton-image img{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .product-card-wrapper .card,
 .contains-card--product {
   --border-radius: var(--product-card-corner-radius);

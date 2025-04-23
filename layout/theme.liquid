@@ -100,6 +100,8 @@
       }
 
       :root {
+        --main-color: {{ settings.main_color }};
+        --main-color-rgb: {{ settings.main_color.red }},{{ settings.main_color.green }},{{ settings.main_color.blue }};
         --font-body-family: {{ settings.type_body_font.family }}, {{ settings.type_body_font.fallback_families }};
         --font-body-style: {{ settings.type_body_font.style }};
         --font-body-weight: {{ settings.type_body_font.weight }};
@@ -309,7 +311,7 @@
 
     {% sections 'header-group' %}
 
-    <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+    <main id="MainContent" class="content-for-layout focus-none layout-{{ template.name }}" role="main" tabindex="-1">
       {{ content_for_layout }}
     </main>
 
