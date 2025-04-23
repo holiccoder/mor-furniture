@@ -104,6 +104,13 @@
         </div>
       </div>
     </div>
+    {%- assign tips_block = section.blocks | where: 'type', 'tips' | first -%}
+    {% if tips_block %}
+      <p class="image-width-text-tips">
+        {{ "icon-warning.svg" | inline_asset_content }}
+        <span>{{ tips_block.settings.content }}</span>
+      </p>
+    {% endif %}
   </div>
 </div>
 
@@ -438,6 +445,18 @@
           ],
           "default": "body",
           "label": "t:sections.image-with-text.blocks.text.settings.text_style.label"
+        }
+      ]
+    },
+    {
+      "type": "tips",
+      "name": "Tips",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "content",
+          "label": "Content"
         }
       ]
     },

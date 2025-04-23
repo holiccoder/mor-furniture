@@ -217,7 +217,8 @@ function onKeyUpEscape(event) {
 class QuantityInput extends HTMLElement {
   constructor() {
     super();
-    this.input = this.querySelector('input');
+    this.input = this.querySelector('input') || this.querySelector('select');
+    if(!this.input) return;
     this.changeEvent = new Event('change', { bubbles: true });
     this.input.addEventListener('change', this.onInputChange.bind(this));
     this.querySelectorAll('button').forEach((button) =>
@@ -1330,3 +1331,25 @@ class CartPerformance {
     );
   }
 }
+
+
+customElements.define("card-action", class extends HTMLElement {
+  constructor(){
+    super();
+  }
+
+  connectedCallback(){
+    this.handle = this.querySelector("[data-toggle]");
+    if(!this.handle) return;
+
+    this.style.setProperty("--max-height", this.querySelector("[data-inner]").clientHeight + "px");
+
+    this.handle.addEventListener("click", () => {
+      if(this.hasAttribute("open")){
+        this.removeAttribute("open");
+      }else{
+        this.setAttribute("open", "");
+      }
+    });
+  }
+});

@@ -18,15 +18,29 @@
     assign swatch_value = 'url(' | append: image_url | append: ')'
     assign swatch_focal_point = swatch.image.presentation.focal_point
   elsif swatch.color
-    assign swatch_value = 'rgb(' | append: swatch.color.rgb | append: ')'
+    if swatch.color.rgb
+      assign swatch_value = 'rgb(' | append: swatch.color.rgb | append: ')'
+    else
+      assign swatch_value = swatch.color
+    endif
   endif
 -%}
-
-<span
-  {% if swatch_value %}
-    class="swatch{% if shape == 'square' %} swatch--square{% endif %}"
-    style="--swatch--background: {{ swatch_value }};{% if swatch_focal_point %} --swatch-focal-point: {{ swatch_focal_point }};{% endif %}"
-  {% else %}
-    class="swatch swatch--unavailable{% if shape == 'square' %} swatch--square{% endif %}"
-  {% endif %}
-></span>
+{% if swatch.image and custom %}
+  <div class="swatch{% if shape == 'square' %} swatch--square{% endif %} swatch-item">
+    <div class="swatch-option-image">
+      <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: swatch.image.value.aspect_ratio }}%;">
+        <img src="{{ swatch.image | image_url: width: 120 }}" alt="" width="120" height="{{ 120 | divided_by: swatch.image.value.aspect_ratio }}">
+      </div>
+    </div>
+    <div class="swatch-option-name">{{ swatch.label }}</div>
+  </div>
+{% else %}
+  <span
+    {% if swatch_value %}
+      class="swatch{% if shape == 'square' %} swatch--square{% endif %}"
+      style="--swatch--background: {{ swatch_value }};{% if swatch_focal_point %} --swatch-focal-point: {{ swatch_focal_point }};{% endif %}"
+    {% else %}
+      class="swatch swatch--unavailable{% if shape == 'square' %} swatch--square{% endif %}"
+    {% endif %}
+  ></span>
+{% endif %}

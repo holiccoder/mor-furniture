@@ -1,0 +1,221 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "stock_9ztBEf": {
+          "type": "stock",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "divider_3dwRRg": {
+          "type": "divider",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true,
+            "show_quantity": true,
+            "quantity_options": "1,2,4,6,9",
+            "show_wishlist": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "service_cjcQEn": {
+          "type": "service",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/delivery_2x_ab49ecb7-bbef-4c6f-a335-db7802ba921e.png",
+            "title": "White Glove Delivery",
+            "button_label": "Learn More",
+            "button_link": "",
+            "image_2": "shopify:\/\/shop_images\/2x.png",
+            "title_2": "White Glove Delivery",
+            "button_label_2": "Learn More",
+            "button_link_2": "",
+            "image_3": "shopify:\/\/shop_images\/2x_1c39cea3-71ab-404e-8615-7d068379f7e8.png",
+            "title_3": "Product Questions?",
+            "button_label_3": "Learn More",
+            "button_link_3": ""
+          }
+        }
+      },
+      "block_order": [
+        "stock_9ztBEf",
+        "title",
+        "price",
+        "divider_3dwRRg",
+        "variant_picker",
+        "buy_buttons",
+        "description",
+        "service_cjcQEn"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "hide",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "product_subnavigation_qRxL8z": {
+      "type": "product-subnavigation",
+      "blocks": {
+        "tab_EtwdV6": {
+          "type": "tab",
+          "settings": {
+            "name": "Description",
+            "target_id": ""
+          }
+        },
+        "tab_qytYJ4": {
+          "type": "tab",
+          "settings": {
+            "name": "Additional Info",
+            "target_id": ""
+          }
+        },
+        "tab_9RFUN7": {
+          "type": "tab",
+          "settings": {
+            "name": "Question & Answers",
+            "target_id": "1"
+          }
+        },
+        "tab_QbfGXx": {
+          "type": "tab",
+          "settings": {
+            "name": "See in Store",
+            "target_id": ""
+          }
+        }
+      },
+      "block_order": [
+        "tab_EtwdV6",
+        "tab_qytYJ4",
+        "tab_9RFUN7",
+        "tab_QbfGXx"
+      ],
+      "settings": {
+        "header": ""
+      }
+    },
+    "image_with_text_3EVc7W": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_pCUrhd": {
+          "type": "text",
+          "settings": {
+            "text": "<h4>SKU #: BERMUDA65<br\/><\/h4><p>This Bermuda Sofa Chaise, Right Facing - Custom Order sofa is a fresh take on elegant style. The clean lines and modern appeal look great in modern, contemporary homes. If you’re tired of looking at a worn-out, dated sofa, this comfy sofa will update your living room. Best of all, it’s very comfortable for kids, pets and guests.<\/p><p> <\/p><p>Pattern placement may vary.<\/p><h4>Product Details: <\/h4><ul><li>Elegant, modern design is very attractive<\/li><li>Right facing sofa for your den or living room<\/li><li>Durable, long-lasting sofa is great for busy families and pets<br\/><\/li><\/ul>",
+            "text_style": "body"
+          }
+        },
+        "tips_CQCCYc": {
+          "type": "tips",
+          "settings": {
+            "content": "The furniture you have designed is being manufactured specifically for your home. Please be confident in your decision prior to making your purchase."
+          }
+        }
+      },
+      "block_order": [
+        "text_pCUrhd",
+        "tips_CQCCYc"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Picture1_2x_44952355-15f4-41b4-9987-a885fe7a82e8.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_easy_qmNYmL": {
+      "type": "image-banner-easy",
+      "blocks": {
+        "heading_QFFDaL": {
+          "type": "heading",
+          "settings": {
+            "heading": "Your Style, Your Sofa",
+            "heading_size": "h1"
+          }
+        },
+        "text_wchjfm": {
+          "type": "text",
+          "settings": {
+            "text": "Design your perfect sofa with customizable fabrics, colors, and cores for a look and comfort.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QFFDaL",
+        "text_wchjfm"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/234740216_laurentia_champagne_table_lamp-styled_2x_97b6cf9c-5c68-4efd-b536-9cd5ccfb9edf.png",
+        "full_width": false,
+        "desktop_content_position": "bottom-right",
+        "color_scheme": "scheme-3"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "product_subnavigation_qRxL8z",
+    "image_with_text_3EVc7W",
+    "image_banner_easy_qmNYmL"
+  ]
+}

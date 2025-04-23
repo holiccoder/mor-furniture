@@ -27,10 +27,34 @@
           endif
         endif
       -%}
+
+      {% if option.name == "Accent Color" %}
+        {% assign picker_type = 'swatch' %}
+      {% endif %}
+      
+      {% if option.name == "Preference" %}
+        {% assign picker_type = 'custom_swatch' %}
+      {% endif %}
+
       {%- if picker_type == 'swatch' -%}
         <fieldset class="js product-form__input product-form__input--swatch">
           <legend class="form__label">
-            {{ option.name }}:
+            Choose Your {{ option.name }}:
+            <span data-selected-value>
+              {{- option.selected_value -}}
+            </span>
+          </legend>
+          {% render 'product-variant-options',
+            product: product,
+            option: option,
+            block: block,
+            picker_type: picker_type
+          %}
+        </fieldset>
+      {%- elsif picker_type == 'custom_swatch' -%}
+        <fieldset class="js product-form__input product-form__input--swatch swatch__image">
+          <legend class="form__label">
+            Choose Your {{ option.name }}:
             <span data-selected-value>
               {{- option.selected_value -}}
             </span>
@@ -44,7 +68,7 @@
         </fieldset>
       {%- elsif picker_type == 'button' -%}
         <fieldset class="js product-form__input product-form__input--pill">
-          <legend class="form__label">{{ option.name }}</legend>
+          <legend class="form__label">Choose Your {{ option.name }}</legend>
           {% render 'product-variant-options',
             product: product,
             option: option,
@@ -55,7 +79,7 @@
       {%- else -%}
         <div class="product-form__input product-form__input--dropdown">
           <label class="form__label" for="Option-{{ section.id }}-{{ forloop.index0 }}">
-            {{ option.name }}
+            Choose Your {{ option.name }}
           </label>
           <div class="select">
             {%- if picker_type == 'swatch_dropdown' -%}

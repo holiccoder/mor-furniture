@@ -64,15 +64,21 @@ variant-selects {
   border-radius: var(--variant-pills-radius);
   color: rgb(var(--color-foreground));
   display: inline-block;
-  margin: 0.7rem 0.5rem 0.2rem 0;
-  padding: 1rem 2rem;
-  font-size: 1.4rem;
+  margin: 1.6rem 0.5rem 0 0;
+  padding: 0.9rem 2rem 1rem;
+  font-size: 1.5rem;
   letter-spacing: 0.1rem;
   line-height: 1;
+  min-width: 18rem;
   text-align: center;
-  transition: border var(--duration-short) ease;
   cursor: pointer;
   position: relative;
+  transition: border var(--duration-short) ease;
+}
+/* 选择第2第6第10个元素 */
+
+.product-form__input--pill input[type='radio']:nth-child(4n + 2) + label{
+  margin-right: 3.4rem;
 }
 
 .product-form__input--pill input[type='radio'] + label:before {
@@ -136,6 +142,8 @@ variant-selects {
 .product-form__input--swatch {
   display: flex;
   flex-wrap: wrap;
+  max-width: 46rem;
+  width: calc(100% + 14px);
 }
 
 .product-form__input--swatch .swatch-input__input + .swatch-input__label {
@@ -144,9 +152,37 @@ variant-selects {
   margin: 0.7rem 1.2rem 0.2rem 0;
 }
 
+.product-form__input--swatch.swatch__image .swatch-input__input + .swatch-input__label {
+  --swatch-input--size: 8rem;
+  margin-right: 1.5rem;
+}
+
 @media screen and (min-width: 750px) {
   .product-form__input--swatch .swatch-input__input + .swatch-input__label {
-    --swatch-input--size: 2.8rem;
+    --swatch-input--size: 8rem;
+  }
+  .product-form__input--swatch.swatch__image .swatch-input__input + .swatch-input__label {
+    --swatch-input--size: 18rem;
+    margin-right: 3rem;
   }
 }
 /* End custom styles for Swatch display type */
+
+.swatch__image .swatch{
+  display: inline-flex;
+  row-gap: 2rem;
+  padding: 2rem 3rem 0;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.swatch-option-image{
+  width: 100%;
+}
+
+.swatch-option-name{
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1;
+}

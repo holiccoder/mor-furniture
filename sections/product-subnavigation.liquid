@@ -1,0 +1,129 @@
+<sub-navigation class="product-subnavigation">
+  <div class="page-width">
+    <div class="subnavigation-container">
+      <div class="section-header">
+        <h2>{{ section.settings.header }}</h2>
+      </div>
+      <div class="subnavigation-tabs">
+        {% for block in section.blocks %}
+          <div class="subnavigation-tab{% if forloop.first %} active{% endif %}" {% if block.settings.target_id != blank %}data-target="#{{ block.settings.target_id }}"{% endif %}>
+            <span>{{ block.settings.name }}</span>
+            {{ "icon-arrow-down.svg" | inline_asset_content }}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</sub-navigation>
+
+{%- javascript -%}
+  customElements.define("sub-navigation", class extends HTMLElement {
+    constructor(){
+      super();
+
+      this.tabs = this.querySelectorAll(".subnavigation-tab");
+      if(!this.tabs?.length) return;
+      this.tabs.forEach(tab => {
+        if(tab.dataset.target){
+          try{
+            tab.target = document.querySelector(`${tab.dataset.target}`) || null;
+          }catch(e){
+            // console.error(e);
+          }
+        }
+
+        tab.addEventListener("click", (event) => {
+          this.tabs.forEach(item => item.classList.remove("active"));
+          tab.classList.add("active");
+
+          if(tab.target){
+            this.scrollToTarget(tab.target);
+          }
+        });
+      });
+    }
+
+    scrollToTarget(target){
+      const targetTop = target.getBoundingClientRect().top;
+      const scrollTop = window.scrollY;
+      const targetOffset = targetTop + scrollTop - 60;
+      window.scrollTo({ top: targetOffset, behavior: 'smooth' });
+    }
+  });
+{%- endjavascript -%}
+
+{% stylesheet 'scss' %}
+  .product-subnavigation{
+    .subnavigation-container{
+      border-bottom: 1px solid #707070;
+    }
+    .subnavigation-tabs{
+      display: flex;
+    }
+
+    .subnavigation-tab{
+      display: flex;
+      flex: 1;
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 14px 0 14px 8rem;
+      justify-content: space-around;
+
+      &.active{
+        color: #fff;
+        background: #2B2B2B;
+        border: 1px solid #707070;
+
+        svg{
+          display: block;
+        }
+      }
+
+      svg{
+        display: none;
+        width: 1em;
+        height: 1em;
+        font-size: 1.8rem;
+      }
+
+      path{
+        fill: currentColor;
+      }
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "Product Subnavigation",
+    "class": "section",
+    "settings": [
+      {
+        "type": "textarea",
+        "id": "header",
+        "label": "Header"
+      }
+    ],
+    "blocks": [
+      {
+        "name": "Tab",
+        "type": "tab",
+        "settings": [
+           {
+             "type": "textarea",
+             "id": "name",
+             "label": "Tab name"
+           },
+           {
+             "type": "text",
+             "id": "target_id",
+             "label": "Target section id"
+           }
+        ]
+      }
+    ],
+    "presets": [{ "name": "Product Subnavigation" }]
+  }
+{% endschema %}

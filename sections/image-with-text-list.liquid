@@ -1,0 +1,144 @@
+
+{%- liquid
+  assign full_width = '50vw'
+  assign widths = '375, 420, 640, 750, 1100, 1500, 1780, 2000, 3000, 3840'
+
+  assign fetch_priority = 'auto'
+  if section.index == 1
+    assign fetch_priority = 'high'
+  endif
+-%}
+
+<div class="image-with-text-list">
+  <div class="page-width">
+    <div class="section-header">
+      <h2>{{ section.settings.header }}</h2>
+    </div>
+    <div class="container">
+      <div class="wrapper{% if section.settings.image_on_right %} image_on_right{% endif %}">
+        {%- for block in section.blocks -%}
+          <div class="item">
+            <div class="item-image">
+              <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                {%- assign image_height = 810 | divided_by: block.settings.image.aspect_ratio -%}
+                {{
+                  block.settings.image
+                  | image_url: width: 810
+                  | image_tag:
+                    width: block.settings.image.width,
+                    height: image_height,
+                    sizes: full_width,
+                    widths: widths,
+                    fetchpriority: fetch_priority
+                }}
+                {% comment %} <img src="{{ block.settings.image | image_url: width: 810 }}" alt="" width="810" height="{{ image_height }}"> {% endcomment %}
+              </div>
+            </div>
+            <div class="item-content">
+              <h3>{{ block.settings.title }}</h3>
+              <div class="description">
+                {{ block.settings.description }}
+              </div>
+            </div>
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% stylesheet 'scss' %}
+  .image-with-text-list{
+    .item{
+      display: flex;
+
+      & > div{
+        width: 50%;
+      }
+    }
+    .item-content{
+      display: flex;
+      padding: 3rem 11rem;
+      align-items: flex-start;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .item:nth-child(odd){
+      flex-direction: row-reverse;
+      
+      .item-content{
+        text-align: right;
+        align-items: flex-end;
+      }
+    }
+
+    .image_on_right {
+      .item:nth-child(odd){
+        flex-direction: row;
+
+        .item-content{
+          text-align: left;
+          align-items: flex-start;
+        }
+      }
+      .item:nth-child(even){
+        flex-direction: row-reverse;
+
+        .item-content{
+          text-align: right;
+          align-items: flex-end;
+        }
+      }
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "Image with text list",
+    "class": "section",
+    "settings": [
+      {
+        "type": "textarea",
+        "id": "header",
+        "label": "Header",
+        "default": "Dive into the Features"
+      },
+      {
+        "type": "checkbox",
+        "id": "image_on_right",
+        "label": "Image on right",
+        "default": true
+      }
+    ],
+    "blocks": [
+      {
+        "name": "Block",
+        "type": "block",
+        "settings": [
+           {
+             "type": "image_picker",
+             "id": "image",
+             "label": "Image"
+           },
+           {
+             "type": "textarea",
+             "id": "title",
+             "label": "Title",
+             "default": "Vintage Design"
+           },
+           {
+             "type": "richtext",
+             "id": "description",
+             "label": "Description"
+           }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Image with text list"
+      }
+    ]
+  }
+{% endschema %}

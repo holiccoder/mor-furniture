@@ -1,0 +1,40 @@
+
+<div class="product__service">
+  <div class="product__service-wrapper">
+    <div class="product__service-list">
+      <div class="product__service-item">
+        {% if block.settings.image != blank %}
+          <div class="product__service-image">
+            <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+              <img src="{{ block.settings.image | image_url: width: 120 }}" alt="" width="120" height="{{ 120 | divided_by: block.settings.image.aspect_ratio }}">
+            </div>
+          </div>
+        {% endif %}
+        <h3>{{ block.settings.title }}</h3>
+        <a href="{{ block.settings.button_link }}">{{ block.settings.button_label }}</a>
+      </div>
+      <div class="product__service-item">
+        {% if block.settings.image_2 != blank %}
+          <div class="product__service-image">
+            <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image_2.aspect_ratio }}%;">
+              <img src="{{ block.settings.image_2 | image_url: width: 120 }}" alt="" width="120" height="{{ 120 | divided_by: block.settings.image_2.aspect_ratio }}">
+            </div>
+          </div>
+        {% endif %}
+        <h3>{{ block.settings.title_2 }}</h3>
+        <a href="{{ block.settings.button_link_2 }}">{{ block.settings.button_label_2 }}</a>
+      </div>
+      <div class="product__service-item">
+        {% if block.settings.image_3 != blank %}
+          <div class="product__service-image">
+            <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image_3.aspect_ratio }}%;">
+              <img src="{{ block.settings.image_3 | image_url: width: 120 }}" alt="" width="120" height="{{ 120 | divided_by: block.settings.image_3.aspect_ratio }}">
+            </div>
+          </div>
+        {% endif %}
+        <h3>{{ block.settings.title_3 }}</h3>
+        <a href="{{ block.settings.button_link_3 }}">{{ block.settings.button_label_3 }}</a>
+      </div>
+    </div>
+  </div>
+</div>
