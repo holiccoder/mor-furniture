@@ -1,0 +1,102 @@
+<div class="widget-more-product">
+  <div class="page-width">
+    <div class="section-header">
+      <h2>{{ section.settings.header }}</h2>
+    </div>
+    {%- assign collection = product.collections.first -%}
+    {%- if collection != blank and collection.products.size > 0 -%}
+      <div class="container">
+        <common-swiper class="swiper-father">
+          <script type="application/json" data-swiper-config>
+            {
+              "slidesPerView": 1,
+              "spaceBetween": 10,
+              "ResizeObserverSize": true,
+              "breakpoints": {
+                "768": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 24
+                }
+              },
+              "navigation": {
+                "nextEl": ".swiper-button-next",
+                "prevEl": ".swiper-button-prev"
+              }
+            }
+          </script>
+          <div class="swiper">
+            <div class="swiper-wrapper">
+              {%- assign limit = section.settings.limit | default: 6 -%}
+              {% for block in collection.products limit: limit %}
+                <div class="swiper-slide">
+                  <div class="item">
+                    <div class="item-image">
+                      <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.featured_image.aspect_ratio }}%;">
+                        <img src="{{ block.featured_image | image_url: width: 360 }}" alt="{{ block.featured_image.alt }}" width="360" height="{{ 360 | divided_by: block.featured_image.aspect_ratio }}" />
+                      </div>
+                    </div>
+                    <a class="item-link link-color" href="{{ block.url }}">{{ block.title }}</a>
+                  </div>
+                </div>
+              {% endfor %}
+            </div>
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </common-swiper>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% stylesheet 'scss' %}
+  .widget-more-product{
+    common-swiper{
+      padding: 0 5.6rem;
+    }
+    .swiper-button-prev{
+      left: 0px;
+    }
+    .swiper-button-next{
+      right: 0px;
+    }
+    .item{
+      text-align: center;
+    }
+    .item-link{
+      font-size: 20px;
+      line-height: 1;
+      margin: 2rem 0 0;
+      text-underline-offset: 4px;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "More product",
+    "class": "section",
+    "settings": [
+      {
+        "type": "text",
+        "id": "header",
+        "label": "Header",
+        "default": "More in This Collection"
+      },
+      {
+        "type": "range",
+        "id": "limit",
+        "min": 4,
+        "max": 20,
+        "step": 1,
+        "label": "Limit",
+        "default": 6
+      }
+    ],
+    "presets": [
+      {
+        "name": "More product"
+      }
+    ]
+  }
+{% endschema %}

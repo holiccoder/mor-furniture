@@ -34,6 +34,7 @@ product-collect{
 .skeleton-image{
   position: relative;
   padding-top: var(--ratio);
+  font-size: 0px;
 }
 
 .skeleton-image img{
@@ -3643,5 +3644,30 @@ details-disclosure > details {
   .section-header h2 {
     font-size: 30px;
     margin: 1.5rem 0 2rem;
+  }
+}
+.link-color{
+  color: rgb(var(--color-foreground));
+}
+.swiper-father{
+  position: relative;
+}
+common-swiper{
+  display: block;
+
+  .swiper-button-prev,
+  .swiper-button-next{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    --swiper-navigation-color: #fff;
+    width: var(--swiper-navigation-size);
+    --swiper-navigation-size: 3.6rem;
+    border-radius: 50%;
+    background-color: #707070;
+
+    &::after{
+      font-size: 1.4rem;
+    }
   }
 }

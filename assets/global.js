@@ -1353,3 +1353,85 @@ customElements.define("card-action", class extends HTMLElement {
     });
   }
 });
+
+
+/* 
+  Demo:
+  <common-swiper>
+    <script type="application/json" data-swiper-config>
+      {
+        "slidesPerView": 1.4,
+        "spaceBetween": 16,
+        "ResizeObserverSize": true,
+        "breakpoints": {
+          "768": {
+            "slidesPerView": 2.4,
+            "spaceBetween": 20
+          }
+        }
+      }
+    </script>
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"></div>
+        <div class="swiper-slide"></div>
+      </div>
+    </div>
+  </common-swiper> 
+*/
+customElements.define('common-swiper', class CommonSwiper extends HTMLElement {
+  // 函数返回避免数据共享
+  static config = () => ({
+    slidesPerView: 1,
+    spaceBetween: 10,
+    breakpoints: {
+      768: {
+        spaceBetween: 24
+      },
+      1240: {
+        spaceBetween: 32
+      }
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev"
+    }
+  });
+
+  constructor() {
+    super();
+  }
+  connectedCallback() {
+    this.container = this.querySelector('.swiper');
+    if(!this.container) return;
+    if(!this.querySelectorAll(".swiper-slide")?.length) return;
+    this.initSwiper();
+  }
+  initSwiper() {
+    this.config = this.getConfig();
+    this.swiper = new Swiper(this.container, this.config);
+  }
+
+  getConfig(){
+    let config = JSON.parse(this.querySelector('script[data-swiper-config]')?.textContent || null) || null;
+    config = config || CommonSwiper.config();
+    if(config.navigation) {
+      // 判断config.navigation.nextEl是dom对象还是字符串
+      if(typeof config.navigation.nextEl === "string") {
+        config.navigation.nextEl = this.querySelector(config.navigation.nextEl);
+      }
+      if(typeof config.navigation.prevEl === "string") {
+        config.navigation.prevEl = this.querySelector(config.navigation.prevEl);
+      }
+    }
+    if(this.querySelector(".swiper-pagination")){
+      config.pagination = {
+        el: this.querySelector(".swiper-pagination"),
+        clickable: true
+      };
+    }else{
+      delete config.pagination;
+    }
+    return config;
+  }
+});

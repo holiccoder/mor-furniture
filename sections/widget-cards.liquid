@@ -1,0 +1,68 @@
+<div class="widget-cards">
+  <div class="page-width">
+    <div class="section-header">
+      <h2>{{ section.settings.header }}</h2>
+    </div>
+    <div class="container">
+      {% for block in section.blocks %}
+        <div class="card">
+          <div class="card-image">
+            <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+              <img src="{{ block.settings.image | image_url: width: 484 }}" alt="{{ block.settings.image.alt }}" width="484" height="{{ 484 | divided_by: block.settings.image.aspect_ratio }}" />
+            </div>
+          </div>
+          <h3>{{ block.settings.title }}</h3>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Cards",
+    "class": "section",
+    "settings": [
+      {
+        "type": "textarea",
+        "id": "header",
+        "label": "Header",
+        "default": "More collection cards",
+      }
+    ],
+    "blocks": [
+      {
+        "name": "Card",
+        "type": "card",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "textarea",
+            "id": "title",
+            "label": "Title",
+            "default": "collection name"
+          },
+          {
+            "type": "url",
+            "id": "link",
+            "label": "Link"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Cards",
+        "blocks": [
+          { "type": "card" },
+          { "type": "card" },
+          { "type": "card" }
+        ]
+      }
+    ]
+  }
+{% endschema %}

@@ -1,0 +1,124 @@
+{%- liquid
+  assign full_width = '100vw'
+  assign widths = '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840'
+
+  assign fetch_priority = 'auto'
+  if section.index == 1
+    assign fetch_priority = 'high'
+  endif
+-%}
+
+<div class="widget-credit">
+  <div class="credit-image">
+    <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: section.settings.image.aspect_ratio }}%;">
+      {%- liquid
+        assign image_height = section.settings.image.width | divided_by: section.settings.image.aspect_ratio
+
+        assign sizes = full_width
+      -%}
+      {%- if section.settings.image != blank -%}
+        {{
+          section.settings.image
+          | image_url: width: 3840
+          | image_tag:
+            width: section.settings.image.width,
+            height: image_height,
+            sizes: sizes,
+            widths: widths,
+            fetchpriority: fetch_priority
+        }}
+      {%- endif -%}
+    </div>
+  </div>
+  <div class="credit-container page-width">
+    <div class="credit-wrapper color-{{ section.settings.color_scheme }}">
+      <div class="credit-content">
+        <h2 class="title">{{ section.settings.title }}</h2>
+        <div class="description">{{ section.settings.description }}</div>
+      </div>
+      <a href="{{ section.settings.button_link }}" class="button button--primary">{{ section.settings.button_label }}</a>
+    </div>
+  </div>
+</div>
+
+{% stylesheet 'scss' %}
+  .widget-credit{
+    position: relative;
+
+    .credit-container{
+      position: absolute;
+      z-index: 2;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      transform: translate(-50%, -50%);
+    }
+
+    .credit-wrapper{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 5rem 0;
+      background: none;
+    }
+
+    .title{
+      font-weight: 400;
+      font-size: 50px;
+      line-height: 1;
+      margin: 0;
+      font-family: Bebas Neue, Bebas Neue;
+    }
+    .description{
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 1;
+      margin: 8px 0 0;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "Credit",
+    "class": "section",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "image",
+        "label": "Image"
+      },
+      {
+        "type": "textarea",
+        "id": "title",
+        "label": "Title"
+      },
+      {
+        "type": "textarea",
+        "id": "description",
+        "label": "Description"
+      },
+      {
+        "type": "text",
+        "id": "button_label",
+        "label": "Button label"
+      },
+      {
+        "type": "url",
+        "id": "button_link",
+        "label": "Button link"
+      },
+      {
+        "type": "color_scheme",
+        "id": "color_scheme",
+        "label": "t:sections.all.colors.label",
+        "default": "scheme-3"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Credit"
+      }
+    ]
+  }
+{% endschema %}
