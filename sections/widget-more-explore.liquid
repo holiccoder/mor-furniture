@@ -1,0 +1,127 @@
+<div class="widget-explore">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+    <div class="explore-container">
+      <div class="explore-wrapper">
+        {% for block in section.blocks %}
+          <div class="explore-item">
+            <div class="explore-inner">
+              <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                <img src="{{ block.settings.image | image_url: width: 748 }}" alt="{{ block.settings.title }}" width="374" height="{{ 374 | divided_by: block.settings.image.aspect_ratio }}">
+              </div>
+              <a href="{{ block.settings.url }}" class="title full-link">{{ block.settings.title }}</a>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+{% stylesheet 'scss' %}
+  .widget-explore {
+    h2{
+      letter-spacing: -3px;
+      font-family: Bebas Neue, sans-serif;
+    }
+
+    .explore-wrapper{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4rem 0;
+      justify-content: space-between;
+      margin: 0 -2rem;
+    }
+
+    .explore-item{
+      position: relative;
+      padding: 0 2rem;
+      flex: 1 1 25%;
+    }
+
+    .title{
+      display: inline-block;
+      font-size: 2rem;
+      margin: 1.4rem 0 0;
+      line-height: 1;
+      padding-bottom: 5px;
+      text-decoration: none;
+      color: var(--color-foreground-hex);
+      border-bottom: 1px solid var(--color-foreground-hex);
+
+      &:hover{
+        color: var(--main-color);
+        border-bottom-color: var(--main-color);
+      }
+    }
+  }
+
+  @media screen and (max-width: 1280px) {
+    .widget-explore {
+      .explore-item{
+        flex: 1 1 33.333%;
+      }
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .widget-explore {
+      .explore-wrapper{
+        margin: 0 -8px;
+        gap: 8px 0;
+      }
+      .explore-item{
+        flex: 1 1 50%;
+        padding: 0 8px;
+      }
+    }
+  }
+
+  @media screen and (min-width: 768px) {
+    .widget-explore {
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "More Explore",
+    "class": "section",
+    "settings": [
+      { 
+        "type": "text", 
+        "id": "heading", 
+        "label": "Heading",
+        "default": "MORE EXPLORE BY CATEGORY"
+      }
+    ],
+    "blocks": [
+      { 
+        "type": "item", 
+        "name": "Item",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "textarea",
+            "id": "title",
+            "label": "Title",
+            "default": "Living Room"
+          },
+          {
+            "type": "url",
+            "id": "url",
+            "label": "URL"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      { "name": "More Explore" }
+    ]
+  }
+{% endschema %}

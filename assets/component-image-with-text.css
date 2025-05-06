@@ -27,7 +27,27 @@
   }
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (max-width: 768px) {
+  .image-width-text-tips{
+    display: flex;
+    gap: 6px;
+    font-size: 13px;
+    margin: 0;
+    text-align: left;
+    padding: 0 2.5rem;
+
+    svg{
+      width: 1.4rem;
+      height: 1.4rem;
+    }
+
+    span{
+      flex: 1;
+    }
+  }
+}
+
+@media screen and (min-width: 768px) {
   .image-with-text__grid--reverse {
     flex-direction: row-reverse;
   }
@@ -50,7 +70,7 @@
   height: 43.5rem;
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .image-with-text__media--small {
     height: 31.4rem;
   }
@@ -79,7 +99,7 @@
   height: 20rem;
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .image-with-text__media--placeholder.image-with-text__media--adapt {
     height: 30rem;
   }
@@ -176,6 +196,11 @@
   .image-with-text.collapse-borders:not(.image-with-text--overlap) .image-with-text__content {
     border-top: 0;
   }
+
+  .image-with-text__content {
+    padding: 3rem 2.5rem;
+    line-height: 1.5;
+  }
 }
 
 .image-with-text__content--mobile-right > * {
@@ -193,7 +218,7 @@
   margin: -3rem auto 0;
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .image-with-text__grid--reverse .image-with-text__content {
     margin-left: auto;
   }
@@ -258,6 +283,7 @@
   }
 
   .image-with-text__media-item--small,
+  .image-with-text__media-item--small-medium,
   .image-with-text__media-item--large + .image-with-text__text-item {
     flex-grow: 0;
   }
@@ -353,6 +379,12 @@
 
 @media screen and (min-width: 990px) {
   .image-with-text__content {
+    padding: 4rem 3rem 5rem;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .image-with-text__content {
     padding: 6rem 7rem 7rem;
   }
 }
@@ -400,7 +432,7 @@
   }
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .collapse-padding
     .image-with-text__grid:not(.image-with-text__grid--reverse)
     .image-with-text__content:not(.image-with-text__content--desktop-center) {
@@ -431,8 +463,21 @@
   row-gap: var(--grid-mobile-vertical-spacing);
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .multirow__inner {
     row-gap: var(--grid-desktop-vertical-spacing);
+  }
+}
+
+
+@media screen and (min-width: 990px) {
+  .image-with-text__text-item .h1{
+    font-size: 28px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .image-with-text__text-item .h1{
+    font-size: calc(var(--font-heading-scale) * 4rem);
   }
 }

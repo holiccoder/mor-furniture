@@ -95,10 +95,22 @@
       text-align: right; 
     }
   }
-  @media screen and (min-width: 750px) {
+  @media screen and (min-width: 768px) {
     .widget-image-banner {
       .banner__content{
         display: flex;
+      }
+      .banner__box {
+        padding: 4rem 8rem;
+        max-width: 45rem;
+  
+        .h1{
+          font-size: 3.5rem;
+        }
+  
+        .banner__text{
+          font-size: 1.5rem;
+        }
       }
       .banner__content.banner__content--top-left {
         align-items: flex-start;
@@ -143,6 +155,33 @@
       .banner__content.banner__content--bottom-right {
         align-items: flex-end;
         justify-content: flex-end;
+      }
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .widget-image-banner {
+      .banner__content{
+        position: static;
+        width: initial;
+        height: initial;
+      }
+      .banner__box {
+        padding: 2rem 0rem;
+        max-width: 45rem;
+        text-align: left;
+  
+        .h1{
+          color: #2b2b2b;
+          font-size: 2.4rem;
+          font-weight: bold;
+          margin: 0;
+        }
+  
+        .banner__text{
+          color: #2b2b2b;
+          font-size: 1.5rem;
+          margin: 1.5rem 0 0;
+        }
       }
     }
   }

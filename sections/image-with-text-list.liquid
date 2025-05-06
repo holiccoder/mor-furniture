@@ -11,39 +11,73 @@
 
 <div class="image-with-text-list">
   <div class="page-width">
-    <div class="section-header">
+    <div class="section-heading">
       <h2>{{ section.settings.header }}</h2>
     </div>
-    <div class="container">
-      <div class="wrapper{% if section.settings.image_on_left %} image_on_left{% endif %}">
-        {%- for block in section.blocks -%}
-          <div class="item">
-            <div class="item-image">
-              <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
-                {%- assign image_height = 810 | divided_by: block.settings.image.aspect_ratio -%}
-                {{
-                  block.settings.image
-                  | image_url: width: 810
-                  | image_tag:
-                    width: block.settings.image.width,
-                    height: image_height,
-                    sizes: full_width,
-                    widths: widths,
-                    fetchpriority: fetch_priority
-                }}
-                {% comment %} <img src="{{ block.settings.image | image_url: width: 810 }}" alt="" width="810" height="{{ image_height }}"> {% endcomment %}
+    <common-swiper class="swiper-father" only-mobile>
+      <script type="application/json" data-swiper-config>
+        {
+          "slidesPerView": 1,
+          "spaceBetween": 20,
+          "pagination": {
+            "el": ".swiper-pagination",
+            "clickable": true
+          }
+        }
+      </script>
+      <div class="container swiper">
+        <div class="swiper-wrapper wrapper{% if section.settings.image_on_left %} image_on_left{% endif %}">
+          {%- for block in section.blocks -%}
+            <div class="item swiper-slide">
+              <div class="item-image">
+                {% if block.settings.image != blank %}
+                  <div class="skeleton-image{% if block.settings.image_mobile!= blank %} small:hide{% endif %}" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                    {%- assign image_height = 810 | divided_by: block.settings.image.aspect_ratio -%}
+                    {{
+                      block.settings.image
+                      | image_url: width: 810
+                      | image_tag:
+                        width: block.settings.image.width,
+                        height: image_height,
+                        sizes: full_width,
+                        widths: widths,
+                        fetchpriority: fetch_priority
+                    }}
+                    {% comment %} <img src="{{ block.settings.image | image_url: width: 810 }}" alt="" width="810" height="{{ image_height }}"> {% endcomment %}
+                  </div>
+
+                  {% if block.settings.image_mobile!= blank %}
+                    <div class="skeleton-image medium:hide" style="--ratio: {{ 100 | divided_by: block.settings.image_mobile.aspect_ratio }}%;">
+                      {%- assign image_height = 750 | divided_by: block.settings.image_mobile.aspect_ratio -%}
+                      {{
+                        block.settings.image_mobile
+                        | image_url: width: 750
+                        | image_tag:
+                          width: block.settings.image_mobile.width,
+                          height: image_height,
+                          sizes: full_width,
+                          widths: widths,
+                          fetchpriority: fetch_priority
+                      }}
+                    </div>
+                  {% endif %}
+
+                {% endif %}
+              </div>
+              <div class="item-content">
+                <div class="item-inner">
+                  <h3>{{ block.settings.title }}</h3>
+                  <div class="description">
+                    {{ block.settings.description }}
+                  </div>
+                </div>
               </div>
             </div>
-            <div class="item-content">
-              <h3>{{ block.settings.title }}</h3>
-              <div class="description">
-                {{ block.settings.description }}
-              </div>
-            </div>
-          </div>
-        {%- endfor -%}
+          {%- endfor -%}
+        </div>
+        <div class="swiper-pagination"></div>
       </div>
-    </div>
+    </common-swiper>
   </div>
 </div>
 
@@ -56,12 +90,15 @@
         width: 50%;
       }
     }
+
     .item-content{
       display: flex;
-      padding: 3rem 11rem;
       align-items: flex-start;
       flex-direction: column;
       justify-content: center;
+    }
+    .item-inner{
+      padding: 3rem 11rem;
     }
     .item:nth-child(odd){
       flex-direction: row-reverse;
@@ -88,6 +125,65 @@
           text-align: right;
           align-items: flex-end;
         }
+      }
+    }
+  }
+
+  @media screen and (min-width: 768px){
+    .image-with-text-list{
+      .wrapper{
+        flex-direction: column;
+      }
+    }
+  }
+
+  @media screen and (max-width: 1080px){
+    .image-with-text-list{
+      .item-inner{
+        padding: 2.5rem 3.5rem;
+      }
+    }
+  }
+
+  @media screen and (max-width: 768px){
+    .image-with-text-list{
+      .item{
+        flex-direction: column !important;
+
+        & > div{
+          width: 100%;
+        }
+      }
+      .item-content{
+        align-items: flex-start !important;
+        text-align: center !important;
+
+        h3{
+          margin: 0px;
+        }
+      }
+
+      .swiper{
+        padding-bottom: 2rem;
+      }
+
+      .item-inner{
+        padding: 2rem 1.5rem;
+      }
+
+      .description{
+        line-height: 1.5;
+      }
+
+      .swiper-pagination-bullet{
+        width: 2.4rem;
+        height: 1rem;
+        border-radius: 0.5rem;
+        margin: 0 1.8rem;
+      }
+
+      .swiper-pagination-bullet-active{
+        background: #2B2B2B;
       }
     }
   }
@@ -120,6 +216,11 @@
              "type": "image_picker",
              "id": "image",
              "label": "Image"
+           },
+           {
+             "type": "image_picker",
+             "id": "image_mobile",
+             "label": "Mobile image"
            },
            {
              "type": "textarea",

@@ -40,6 +40,23 @@
           "type": "description",
           "settings": {}
         },
+        "guarantee_QHgd6w": {
+          "type": "guarantee",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/delivery_2x_ab49ecb7-bbef-4c6f-a335-db7802ba921e.png",
+            "title": "Easy To Shop",
+            "description": "Available Online & In-store",
+            "image_2": "shopify:\/\/shop_images\/2x_1c39cea3-71ab-404e-8615-7d068379f7e8.png",
+            "title_2": "Community-Focused",
+            "description_2": "Empowering Community",
+            "image_3": "shopify:\/\/shop_images\/2x.png",
+            "title_3": "Delivery Guarantee",
+            "description_3": "Packages Delivered Safely",
+            "image_4": "shopify:\/\/shop_images\/10_1_2x_de28311f-9113-4b8e-9a9c-f7dfb6d47670.png",
+            "title_4": "Secure Checkout",
+            "description_4": "Secure Payment and Privacy"
+          }
+        },
         "service_cjcQEn": {
           "type": "service",
           "settings": {
@@ -66,6 +83,7 @@
         "variant_picker",
         "buy_buttons",
         "description",
+        "guarantee_QHgd6w",
         "service_cjcQEn"
       ],
       "settings": {
@@ -73,7 +91,7 @@
         "color_scheme": "scheme-1",
         "media_size": "large",
         "constrain_to_viewport": true,
-        "media_fit": "contain",
+        "media_fit": "cover",
         "gallery_layout": "thumbnail_slider",
         "mobile_thumbnails": "hide",
         "media_position": "left",
@@ -82,24 +100,6 @@
         "enable_video_looping": false,
         "padding_top": 36,
         "padding_bottom": 12
-      }
-    },
-    "related-products": {
-      "type": "related-products",
-      "settings": {
-        "heading": "You may also like",
-        "heading_size": "h2",
-        "products_to_show": 4,
-        "columns_desktop": 4,
-        "columns_mobile": "2",
-        "color_scheme": "scheme-1",
-        "image_ratio": "square",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "padding_top": 36,
-        "padding_bottom": 28
       }
     },
     "product_subnavigation_qRxL8z": {
@@ -141,7 +141,7 @@
         "tab_QbfGXx"
       ],
       "settings": {
-        "header": ""
+        "header": "Product Dimensions"
       }
     },
     "image_with_text_3EVc7W": {
@@ -168,7 +168,7 @@
       "settings": {
         "image": "shopify:\/\/shop_images\/Picture1_2x_44952355-15f4-41b4-9987-a885fe7a82e8.png",
         "height": "adapt",
-        "desktop_image_width": "medium",
+        "desktop_image_width": "small-medium",
         "layout": "text_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
@@ -178,7 +178,10 @@
         "section_color_scheme": "",
         "color_scheme": "",
         "padding_top": 36,
-        "padding_bottom": 36
+        "padding_bottom": 36,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0,
+        "inline_padding_m": true
       }
     },
     "image_banner_easy_qmNYmL": {
@@ -207,15 +210,198 @@
         "image": "shopify:\/\/shop_images\/234740216_laurentia_champagne_table_lamp-styled_2x_97b6cf9c-5c68-4efd-b536-9cd5ccfb9edf.png",
         "full_width": false,
         "desktop_content_position": "bottom-right",
+        "desktop_content_alignment": "right",
         "color_scheme": "scheme-3"
+      }
+    },
+    "image_with_text_list_9wnfq4": {
+      "type": "image-with-text-list",
+      "blocks": {
+        "block_iyhk7C": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Indoor_Gardening_with_Eucalyptus_Plants_Unique_Tips_for_Thriving_Greens_2x_f5ce436a-ff75-491e-b0f9-c297c986ef3f.png",
+            "image_mobile": "shopify:\/\/shop_images\/Indoor_Gardening_with_Eucalyptus_Plants_Unique_Tips_for_Thriving_Greens_2x_8c6d7a2a-a704-468b-97af-11384c48548f.png",
+            "title": "Vintage Design",
+            "description": "<p>Inspired by the charming ports of Vike Bay, this sofa bed symbolizes a cozy home haven. Its vintage style adds a unique touch to your living space.<\/p>"
+          }
+        },
+        "block_kNDyeC": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/148713419_navi_queen_sleeper_in_smoke-styled_2x_ad3d863b-2d19-4776-abba-34bbdbb63702.png",
+            "title": "Vintage Design",
+            "description": "<p>Made from 56% recycled polyester and 44% polyester, GRS certified, ensuring you make an environmentally friendly choice without sacrificing quality.<\/p>"
+          }
+        },
+        "block_j4VD66": {
+          "type": "block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/M51TU755HW55T_2x_31bd01a8-645c-433a-aa12-40c4e1a95fc9.png",
+            "title": "Vintage Design",
+            "description": "<p>The combination of high-density memory foam and doll cotton enhances comfort and provides better support for both sitting and reclining.<br\/><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "block_iyhk7C",
+        "block_kNDyeC",
+        "block_j4VD66"
+      ],
+      "settings": {
+        "header": "Dive into the Features",
+        "image_on_left": false
+      }
+    },
+    "widget_credit_PzgRCt": {
+      "type": "widget-credit",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/kaysha-aTn1wwElmE0-unsplash_2x_ef2dfb6e-017e-473f-874f-ebc67dc0b9be.png",
+        "image_mobile": "shopify:\/\/shop_images\/kaysha-aTn1wwElmE0-unsplash_2x_e3fd3f6a-65e3-47f4-b658-7219f5487c24.png",
+        "title": "Mor Credit",
+        "description": "Great furniture at the best prices, combined with special financing, is just around the corner!",
+        "button_label": "APPLY NOW",
+        "button_link": "shopify:\/\/collections",
+        "color_scheme": ""
+      }
+    },
+    "widget_product_more_RaMBQz": {
+      "type": "widget-product-more",
+      "settings": {
+        "header": "More in This Collection",
+        "limit": 6
+      }
+    },
+    "widget_cards_CY3gNp": {
+      "type": "widget-cards",
+      "blocks": {
+        "card_9iGkRA": {
+          "type": "card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/451545197_505217988618229_2564267096209359392_n_2x_2822a171-e41f-47a7-b59f-2352ebabdcae.png",
+            "title": "Photo by @thewallcasdc",
+            "link": ""
+          }
+        },
+        "card_6rVLmB": {
+          "type": "card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/453061455_404820202053863_6072242019271671217_n_2x_75e1fe4b-afe2-4ed6-9ed7-9a3d5df1600b.png",
+            "title": "Photo by @thewallcasdc",
+            "link": ""
+          }
+        },
+        "card_fHYzYb": {
+          "type": "card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/454847697_1510749592876894_3524762423033332717_n_2x_de6992cf-8a9c-4200-b354-62ac96cd7a81.png",
+            "title": "Photo by @thewallcasdc",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "card_9iGkRA",
+        "card_6rVLmB",
+        "card_fHYzYb"
+      ],
+      "name": "Cards",
+      "settings": {
+        "header": "More collection cards",
+        "description": "",
+        "button_label": "Get Insprised",
+        "button_link": ""
+      }
+    },
+    "widget_recommended_product_fBGaJL": {
+      "type": "widget-recommended-product",
+      "blocks": {
+        "item_CCkkK7": {
+          "type": "item",
+          "settings": {
+            "product": "brazil-sofa",
+            "image": "shopify:\/\/shop_images\/Baronvale_Table_Lamp_in_Black_2x_e5fd09aa-515c-4eb1-9ba0-0324a1df26dd.png",
+            "badge_text": "Customized",
+            "title": "Stone Coffee Table"
+          }
+        },
+        "item_knU4Cy": {
+          "type": "item",
+          "settings": {
+            "product": "cordoba-sofa",
+            "image": "shopify:\/\/shop_images\/Baronvale_Table_Lamp_in_Black_2x_1.png",
+            "badge_text": "NEW",
+            "title": "Oxford Coffee Table"
+          }
+        },
+        "item_Hbn7GY": {
+          "type": "item",
+          "settings": {
+            "product": "dennon-sofa",
+            "image": "shopify:\/\/shop_images\/Baronvale_Table_Lamp_in_Black_2x_2.png",
+            "badge_text": "Best Seller",
+            "title": "Ladstow Table Lamp"
+          }
+        },
+        "item_gLaeiF": {
+          "type": "item",
+          "settings": {
+            "product": "mia-reclining-sofa",
+            "image": "shopify:\/\/shop_images\/Baronvale_Table_Lamp_in_Black_2x_3.png",
+            "badge_text": "30% Off",
+            "title": "Baronvale Table Lamp"
+          }
+        },
+        "item_na7GRh": {
+          "type": "item",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen",
+            "image": "shopify:\/\/shop_images\/Baronvale_Table_Lamp_in_Black_2x_2.png",
+            "badge_text": "111",
+            "title": "Barole Rale Kamp"
+          }
+        }
+      },
+      "block_order": [
+        "item_CCkkK7",
+        "item_knU4Cy",
+        "item_Hbn7GY",
+        "item_gLaeiF",
+        "item_na7GRh"
+      ],
+      "name": "Recommendation products",
+      "settings": {
+        "heading": "You May Also Like",
+        "button_text": "View All",
+        "button_url": ""
+      }
+    },
+    "17454985965351eeca": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_PHJLre": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_PHJLre"
+      ],
+      "settings": {
+        "include_margins": true
       }
     }
   },
   "order": [
     "main",
-    "related-products",
     "product_subnavigation_qRxL8z",
     "image_with_text_3EVc7W",
-    "image_banner_easy_qmNYmL"
+    "image_banner_easy_qmNYmL",
+    "image_with_text_list_9wnfq4",
+    "widget_credit_PzgRCt",
+    "widget_product_more_RaMBQz",
+    "widget_cards_CY3gNp",
+    "widget_recommended_product_fBGaJL",
+    "17454985965351eeca"
   ]
 }

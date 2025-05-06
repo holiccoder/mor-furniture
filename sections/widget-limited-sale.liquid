@@ -1,0 +1,164 @@
+<div class="widget-limited">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+  </div>
+  <div class="page-width limited-container">
+    <common-swiper class="limited-wrapper">
+      <script type="application/json" data-swiper-config>
+        {
+          "slidesPerView": 1.6,
+          "spaceBetween": 12,
+          "ResizeObserverSize": true,
+          "breakpoints": {
+            "768": {
+              "slidesPerView": 4,
+              "spaceBetween": 14
+            },
+            "1440": {
+              "slidesPerView": 7,
+              "spaceBetween": 16
+            }
+          }
+        }
+      </script>
+      <div class="swiper">
+        <div class="swiper-wrapper limited-list">
+          {% for block in section.blocks %}
+            <div class="swiper-slide limited-item-{{ block.type }}">
+              <div class="limited-item">
+                <a href="{{ block.settings.url }}">
+                  <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                    <img src="{{ block.settings.image | image_url: width: 428 }}" alt="{{ block.settings.title }}" width="214" height="{{ 214 | divided_by: block.settings.image.aspect_ratio }}">
+                  </div>
+                  {%- if block.type == "item" -%}
+                    <h3>{{ block.settings.title }}</h3>
+                  {%- endif -%}
+                </a>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </common-swiper>
+  </div>
+</div>
+
+{% stylesheet 'scss' %}
+  .widget-limited {
+    h2{
+      letter-spacing: -3px;
+      font-family: Bebas Neue, sans-serif;
+    }
+    .limited-container{
+      background: #2b2b2b;
+      padding-top: 4.2rem;
+      padding-bottom: 4.2rem;
+    }
+
+    .limited-item{
+      text-align: center;
+    }
+
+    a{
+      display: block;
+      text-underline-offset: 0.5rem;
+
+      &:hover{
+        h3, &{
+          color: var(--main-color); 
+        }
+      }
+    }
+
+    h3{
+      font-size: 15px;
+      margin: 1.4rem 0 0;
+      padding: 0 0 1.4rem;
+    }
+
+    .limited-item{
+      background: #fff;
+    }
+  }
+
+  @media screen and (min-width: 1440px) {
+    .widget-limited {
+
+      .limited-item-header{
+        padding: 2rem;
+        order: 2;
+        
+        .limited-item{
+          background: none;
+          padding: 0 2rem;
+        }
+      }
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "limited time sales",
+    "class": "section",
+    "settings": [
+      { 
+        "type": "text", 
+        "id": "heading", 
+        "label": "Heading",
+        "default": "limited time sales"
+      },
+      {
+        "type": "color_scheme",
+        "id": "color_scheme",
+        "label": "Color Schema",
+        "default": "scheme-1"
+      }
+    ],
+    "blocks": [
+      { 
+        "type": "header", 
+        "name": "Header",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "url",
+            "id": "url",
+            "label": "URL"
+          }
+        ]
+      },
+      { 
+        "type": "item", 
+        "name": "Item",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "textarea",
+            "id": "title",
+            "label": "Title",
+            "default": "Living Room"
+          },
+          {
+            "type": "url",
+            "id": "url",
+            "label": "URL"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      { "name": "Limited time sales" }
+    ]
+  }
+{% endschema %}

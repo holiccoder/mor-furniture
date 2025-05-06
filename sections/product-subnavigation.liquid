@@ -1,7 +1,7 @@
 <sub-navigation class="product-subnavigation">
   <div class="page-width">
     <div class="subnavigation-container">
-      <div class="section-header">
+      <div class="section-heading">
         <h2>{{ section.settings.header }}</h2>
       </div>
       <div class="subnavigation-tabs">
@@ -93,6 +93,39 @@
       }
     }
   }
+
+  
+  @media screen and (max-width: 1280px) {
+    .product-subnavigation{
+      .subnavigation-tab{
+        padding: 14px 0 14px 5rem;
+        font-size: 16px;
+      }
+    }
+  }
+  
+  @media screen and (max-width: 1024px) {
+   .product-subnavigation{
+     .subnavigation-tab{
+        padding: 14px 0 14px 3rem;
+        font-size: 14px;
+      }
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .product-subnavigation{
+      .subnavigation-tab{
+        padding: 8px 0;
+        font-size: 9px;
+        white-space: nowrap;
+
+        svg{
+          display: none !important;
+        }
+      }
+    }
+  }
 {% endstylesheet %}
 
 {% schema %}
@@ -103,7 +136,8 @@
       {
         "type": "textarea",
         "id": "header",
-        "label": "Header"
+        "label": "Header",
+        "default": "Product Dimensions"
       }
     ],
     "blocks": [

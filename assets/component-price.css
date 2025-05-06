@@ -40,6 +40,7 @@
 
 }
 
+
 .price-item--last{
   color: var(--main-color);
 }
@@ -48,7 +49,7 @@
   margin: 0;
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .price {
     margin-bottom: 0;
   }
@@ -60,7 +61,7 @@
   letter-spacing: 0.13rem;
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .price--large {
     font-size: 1.8rem;
   }
@@ -143,4 +144,33 @@
     font-size: 15px;
     line-height: 1;
   }
+}
+
+
+@media screen and (max-width: 768px) {
+  
+  .price--large{
+    .price-item--regular{
+      font-size: 12px;
+    }
+
+    .price-item--last{
+      font-size: 18px;
+    }
+  }
+
+  .price-saving{
+    gap: 0.8rem;
+    padding: 6px 1.6rem 6px 1.2rem;
+
+    .svg-wrapper {
+      width: 1.6rem;
+      height: 1.6rem;
+    }
+
+    .price-saving-info{
+      font-size: 10px;
+    }
+  }
+
 }

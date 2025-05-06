@@ -1400,8 +1400,11 @@ customElements.define('common-swiper', class CommonSwiper extends HTMLElement {
 
   constructor() {
     super();
+
+    this.only_mobile = this.hasAttribute("only-mobile");
   }
   connectedCallback() {
+    if(this.only_mobile && window.innerWidth > 768) return;
     this.container = this.querySelector('.swiper');
     if(!this.container) return;
     if(!this.querySelectorAll(".swiper-slide")?.length) return;
@@ -1422,6 +1425,12 @@ customElements.define('common-swiper', class CommonSwiper extends HTMLElement {
       }
       if(typeof config.navigation.prevEl === "string") {
         config.navigation.prevEl = this.querySelector(config.navigation.prevEl);
+      }
+    }
+    if(config.scrollbar) {
+      // 判断config.pagination.el是dom对象还是字符串
+      if(typeof config.scrollbar.el === "string") {
+        config.scrollbar.el = this.querySelector(config.scrollbar.el);
       }
     }
     if(this.querySelector(".swiper-pagination")){

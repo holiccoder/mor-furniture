@@ -1,0 +1,59 @@
+
+<div class="product__guarantee">
+  <div class="product__guarantee-wrapper">
+    <div class="product__guarantee-list">
+      <div class="product__guarantee-item">
+        {% if block.settings.image != blank %}
+          <div class="product__guarantee-image">
+            <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+              <img src="{{ block.settings.image | image_url: width: 50 }}" alt="" width="50" height="{{ 50 | divided_by: block.settings.image.aspect_ratio }}">
+            </div>
+          </div>
+        {% endif %}
+        <div class="product__guarantee-content">
+          <h3>{{ block.settings.title }}</h3>
+          <p class="description">{{ block.settings.description }}</p>
+        </div>
+      </div>
+      <div class="product__guarantee-item">
+        {% if block.settings.image_2 != blank %}
+          <div class="product__guarantee-image">
+            <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image_2.aspect_ratio }}%;">
+              <img src="{{ block.settings.image_2 | image_url: width: 50 }}" alt="" width="50" height="{{ 50 | divided_by: block.settings.image_2.aspect_ratio }}">
+            </div>
+          </div>
+        {% endif %}
+        <div class="product__guarantee-content">
+          <h3>{{ block.settings.title_2 }}</h3>
+          <p class="description">{{ block.settings.description }}</p>
+        </div>
+      </div>
+      <div class="product__guarantee-item">
+        {% if block.settings.image_3 != blank %}
+          <div class="product__guarantee-image">
+            <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image_3.aspect_ratio }}%;">
+              <img src="{{ block.settings.image_3 | image_url: width: 50 }}" alt="" width="50" height="{{ 50 | divided_by: block.settings.image_3.aspect_ratio }}">
+            </div>
+          </div>
+        {% endif %}
+        <div class="product__guarantee-content">
+          <h3>{{ block.settings.title_3 }}</h3>
+          <p class="description">{{ block.settings.description }}</p>
+        </div>
+      </div>
+      <div class="product__guarantee-item">
+        {% if block.settings.image_4 != blank %}
+          <div class="product__guarantee-image">
+            <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image_4.aspect_ratio }}%;">
+              <img src="{{ block.settings.image_4 | image_url: width: 50 }}" alt="" width="50" height="{{ 50 | divided_by: block.settings.image_4.aspect_ratio }}">
+            </div>
+          </div>
+        {% endif %}
+        <div class="product__guarantee-content">
+          <h3>{{ block.settings.title_4 }}</h3>
+          <p class="description">{{ block.settings.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

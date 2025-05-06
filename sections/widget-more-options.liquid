@@ -1,0 +1,152 @@
+<div class="widget-options">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+  </div>
+  <div class="page-width options-container">
+    <common-swiper class="options-wrapper swiper-father">
+      <script type="application/json" data-swiper-config>
+        {
+          "slidesPerView": 1.6,
+          "spaceBetween": 12,
+          "ResizeObserverSize": true,
+          "breakpoints": {
+            "768": {
+              "slidesPerView": 3,
+              "spaceBetween": 16
+            },
+            "990": {
+              "slidesPerView": 4,
+              "spaceBetween": 22
+            },
+            "1440": {
+              "slidesPerView": 5,
+              "spaceBetween": 28
+            }
+          }
+        }
+      </script>
+      <div class="swiper">
+        <div class="swiper-wrapper options-list">
+          {% for block in section.blocks %}
+            <div class="swiper-slide options-item-{{ block.type }}">
+              <div class="options-item">
+                <a href="{{ block.settings.url }}" class="text-{{ section.settings.alignment }}">
+                  <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                    <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
+                  </div>
+                  <h3>{{ block.settings.title }}</h3>
+                </a>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="swiper-pagination medium:hide"></div>
+    </common-swiper>
+  </div>
+</div>
+
+{% stylesheet 'scss' %}
+  .widget-options {
+    h2{
+      letter-spacing: -3px;
+      font-family: Bebas Neue, sans-serif;
+    }
+
+    a{
+      display: block;
+      text-underline-offset: 0.5rem;
+
+      &:hover{
+        h3, &{
+          color: var(--main-color); 
+        }
+      }
+    }
+
+    h3{
+      font-size: 20px;
+      margin: 1.2rem 0 0;
+    }
+
+    .swiper-pagination{
+      bottom: -8;
+    }
+
+    .swiper-pagination-bullet{
+      width: 14px;
+      height: 6px; 
+      margin: 0 6px;
+      background: #FFFFFF;
+      border-radius: 3px;
+      border: 1px solid #707070;
+    }
+
+    .swiper-pagination-bullet-active{
+      background: var(--color-foreground-hex);
+    } 
+  }
+
+  @media screen and (max-width: 768px){
+    .widget-options{
+      .swiper-father{
+        padding-bottom: 3rem;
+      }
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "More Options",
+    "class": "section",
+    "settings": [
+      { 
+        "type": "text", 
+        "id": "heading", 
+        "label": "Heading",
+        "default": "MORE OPTIONS BY STYLE"
+      },
+      {
+        "type": "select", 
+        "id": "alignment",
+        "label": "Alignment",
+        "options": [
+          { "value": "left", "label": "Left" },
+          { "value": "center", "label": "Center" },
+          { "value": "right", "label": "Right" }
+        ],
+        "default": "center",
+      }
+    ],
+    "blocks": [
+      { 
+        "type": "item", 
+        "name": "Item",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "textarea",
+            "id": "title",
+            "label": "Title",
+            "default": "Living Room"
+          },
+          {
+            "type": "url",
+            "id": "url",
+            "label": "URL"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      { "name": "More Options" }
+    ]
+  }
+{% endschema %}

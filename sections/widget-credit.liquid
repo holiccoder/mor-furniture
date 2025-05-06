@@ -10,25 +10,44 @@
 
 <div class="widget-credit">
   <div class="credit-image">
-    <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: section.settings.image.aspect_ratio }}%;">
-      {%- liquid
-        assign image_height = section.settings.image.width | divided_by: section.settings.image.aspect_ratio
-
-        assign sizes = full_width
-      -%}
-      {%- if section.settings.image != blank -%}
-        {{
-          section.settings.image
-          | image_url: width: 3840
-          | image_tag:
-            width: section.settings.image.width,
-            height: image_height,
-            sizes: sizes,
-            widths: widths,
-            fetchpriority: fetch_priority
-        }}
-      {%- endif -%}
-    </div>
+    {% if section.settings.image != blank %}
+      <div class="skeleton-image{% if section.settings.image_mobile!= blank %} small:hide{% endif %}" style="--ratio: {{ 100 | divided_by: section.settings.image.aspect_ratio }}%;">
+        {%- liquid
+          assign image_height = section.settings.image.width | divided_by: section.settings.image.aspect_ratio
+        
+          assign sizes = full_width
+        -%}
+        {%- if section.settings.image != blank -%}
+          {{
+            section.settings.image
+            | image_url: width: 3840
+            | image_tag:
+              width: section.settings.image.width,
+              height: image_height,
+              sizes: sizes,
+              widths: widths,
+              fetchpriority: fetch_priority
+          }}
+        {%- endif -%}
+      </div>
+    
+      {% if section.settings.image_mobile!= blank %}
+        <div class="skeleton-image medium:hide" style="--ratio: {{ 100 | divided_by: section.settings.image_mobile.aspect_ratio }}%;">
+          {%- assign image_height = 750 | divided_by: section.settings.image_mobile.aspect_ratio -%}
+          {{
+            section.settings.image_mobile
+            | image_url: width: 750
+            | image_tag:
+              width: section.settings.image_mobile.width,
+              height: image_height,
+              sizes: full_width,
+              widths: widths,
+              fetchpriority: fetch_priority
+          }}
+        </div>
+      {% endif %}
+      
+    {% endif %}
   </div>
   <div class="credit-container page-width">
     <div class="credit-wrapper color-{{ section.settings.color_scheme }}">
@@ -62,18 +81,56 @@
       background: none;
     }
 
+    .credit-content{
+      flex: 1;
+    }
+
     .title{
       font-weight: 400;
       font-size: 50px;
       line-height: 1;
       margin: 0;
-      font-family: Bebas Neue, Bebas Neue;
+      font-family: Bebas Neue, sans-serif;
     }
     .description{
       font-weight: 400;
       font-size: 20px;
       line-height: 1;
       margin: 8px 0 0;
+    }
+  }
+
+  @media screen and (max-width: 768px){
+    .widget-credit{
+      .credit-container{
+      }
+
+      .credit-wrapper{
+        position: relative;
+        padding: 2.5rem 0;
+      }
+
+      .title{
+        font-size: 2.6rem;
+      }
+
+      .description{
+        font-size: 1.2rem;
+        margin: 2rem 0 0;
+      }
+
+      .button{
+        position: absolute;
+        z-index: 2;
+        top: 2.5rem;
+        right: 0;
+        padding: 4px 0.5rem 3px;
+        min-width: 11rem;
+        min-height: 3.6rem;
+        font-size: 1.3rem;
+        white-space: nowrap;
+        font-weight: bold;
+      }
     }
   }
 {% endstylesheet %}
@@ -87,6 +144,11 @@
         "type": "image_picker",
         "id": "image",
         "label": "Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "image_mobile",
+        "label": "Mobile image"
       },
       {
         "type": "textarea",
