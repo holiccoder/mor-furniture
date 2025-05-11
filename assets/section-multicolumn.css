@@ -16,7 +16,7 @@
   }
 }
 
-@media screen and (min-width: 750px) and (max-width: 989px) {
+@media screen and (min-width: 768px) and (max-width: 989px) {
   .multicolumn__title {
     padding-left: 5rem;
     padding-right: 5rem;
@@ -48,7 +48,7 @@
   margin-top: 1.5rem;
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .multicolumn .button {
     margin-top: 4rem;
   }
@@ -79,7 +79,19 @@
 }
 
 .multicolumn-list h3 {
+  font-size: calc(var(--font-heading-scale) * 2rem);
   line-height: calc(1 + 0.5 / max(1, var(--font-heading-scale)));
+}
+
+@media screen and (min-width: 989px) and (max-width: 1320px)  {
+  .multicolumn-list.grid--4-col-desktop .grid__item {
+    width: calc(33.33% - var(--grid-desktop-horizontal-spacing) * 3 / 4);
+    max-width: calc(33.33% - var(--grid-desktop-horizontal-spacing) * 3 / 4);
+  }
+}
+
+.multicolumn-list .rte {
+  font-size: 1.2rem;
 }
 
 .multicolumn-list h3,
@@ -95,6 +107,11 @@
 
 .multicolumn-card__info > :nth-child(2) {
   margin-top: 1rem;
+}
+
+.multicolumn-card-spacing{
+  width: var(--image-width, auto);
+  margin: 0 auto !important;
 }
 
 .multicolumn-list__item.center .media--adapt,
@@ -119,14 +136,14 @@
   }
 }
 
-@media screen and (min-width: 750px) and (max-width: 989px) {
+@media screen and (min-width: 768px) and (max-width: 989px) {
   .multicolumn-list:not(.slider) {
     padding-left: 5rem;
     padding-right: 5rem;
   }
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .multicolumn-list.slider {
     padding: 0;
   }
@@ -187,7 +204,7 @@
   }
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .background-none .multicolumn-card__image-wrapper {
     margin-left: 1.5rem;
     margin-right: 1.5rem;
@@ -212,13 +229,19 @@
 }
 
 .multicolumn.background-none .multicolumn-card {
+  display: flex;
+  height: 100%;
   border-radius: 0;
+  flex-direction: column;
+  justify-content: flex-end;
 }
 
 .multicolumn-card__info .link {
-  text-decoration: none;
   font-size: inherit;
   margin-top: 1.5rem;
+  color: var(--main-color);
+  text-decoration: underline;
+  text-underline-offset: 0.6rem;
 }
 
 .multicolumn-card__info .icon-wrap {

@@ -3,7 +3,7 @@
   padding-left: calc(4rem / var(--font-body-scale));
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .newsletter__wrapper {
     padding-right: 9rem;
     padding-left: 9rem;
@@ -13,6 +13,14 @@
 .newsletter__wrapper > * {
   margin-top: 0;
   margin-bottom: 0;
+}
+
+.newsletter__wrapper .h1{
+  font-size: 3rem;
+}
+
+.newsletter__wrapper .rte {
+  font-size: 2rem;
 }
 
 .newsletter__wrapper > * + * {
@@ -30,7 +38,7 @@
 }
 
 .newsletter__wrapper .newsletter-form__field-wrapper {
-  max-width: 36rem;
+  max-width: 73rem;
 }
 
 .newsletter-form__field-wrapper .newsletter-form__message {
@@ -42,7 +50,7 @@
   width: fit-content;
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .newsletter__button {
     flex-shrink: 0;
     margin: 0 0 0 1rem;

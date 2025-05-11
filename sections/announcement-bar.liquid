@@ -31,7 +31,9 @@
         role="region"
         aria-label="{{ 'sections.header.announcement' | t }}"
         {{ section.blocks.first.shopify_attributes }}
+        style="flex-wrap: nowrap;"
       >
+        <countdown-timer data-end="2025/05/08 20:00:00"></countdown-timer>
         {%- if section.blocks.first.settings.text != blank -%}
           {%- if section.blocks.first.settings.link != blank -%}
             <a
@@ -41,9 +43,6 @@
           {%- endif -%}
           <p class="announcement-bar__message h5">
             <span>{{ section.blocks.first.settings.text | escape }}</span>
-            {%- if section.blocks.first.settings.link != blank -%}
-              {{- 'icon-arrow.svg' | inline_asset_content -}}
-            {%- endif -%}
           </p>
           {%- if section.blocks.first.settings.link != blank -%}
             </a>
@@ -159,6 +158,9 @@
         </localization-form>
       {%- endif -%}
     </div>
+    {%- if section.settings.show_guide -%}
+      {%- render 'guide-icons', section: section -%}
+    {%- endif -%}
   </div>
 </div>
 
@@ -227,6 +229,12 @@
       "default": false,
       "label": "t:sections.announcement-bar.settings.enable_language_selector.label",
       "info": "t:sections.announcement-bar.settings.enable_language_selector.info"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_guide",
+      "default": false,
+      "label": "Show guide"
     }
   ],
   "blocks": [

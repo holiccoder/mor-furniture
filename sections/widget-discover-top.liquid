@@ -1,0 +1,151 @@
+<div class="widget-discover">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+  </div>
+  <div class="page-width discover-container">
+    <common-swiper class="discover-wrapper swiper-father">
+      <script type="application/json" data-swiper-config>
+        {
+          "slidesPerView": 1.6,
+          "spaceBetween": 12,
+          "ResizeObserverSize": true,
+          "breakpoints": {
+            "768": {
+              "slidesPerView": 3,
+              "spaceBetween": 16
+            },
+            "990": {
+              "slidesPerView": 4,
+              "spaceBetween": 22
+            },
+            "1440": {
+              "slidesPerView": 6,
+              "spaceBetween": 28
+            }
+          }
+        }
+      </script>
+      <div class="swiper">
+        <div class="swiper-wrapper discover-list">
+          {% for block in section.blocks %}
+            <div class="swiper-slide discover-item-{{ block.type }}">
+              <div class="discover-item">
+                <a href="{{ block.settings.url }}" class="text-{{ section.settings.alignment }}">
+                  <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                    <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
+                  </div>
+                  {% if block.settings.brand %}
+                  <div class="discover-footer">
+                    <div class="discover-brand" style="--brand-width: {{ block.settings.brand.width }}px;">
+                      <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.brand.aspect_ratio }}%;">
+                        <img src="{{ block.settings.brand | image_url }}" alt="{{ block.settings.brand.alt }}" width="{{ block.settings.brand.width }}" height="{{ block.settings.brand.height }}">
+                      </div>
+                    </div>
+                  </div>
+                  {% endif %}
+                </a>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="swiper-pagination medium:hide"></div>
+    </common-swiper>
+  </div>
+</div>
+
+{% stylesheet 'scss' %}
+  .widget-discover {
+
+    a{
+      display: block;
+      text-underline-offset: 0.5rem;
+
+      &:hover{
+        h3, &{
+          color: var(--main-color); 
+        }
+      }
+    }
+
+    .discover-footer{
+      display: flex;
+      height: 7.2rem;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .discover-brand{
+      width: var(--brand-width, 96px);
+    }
+
+    .swiper-pagination{
+      bottom: -8;
+    }
+
+    .swiper-pagination-bullet{
+      width: 14px;
+      height: 6px; 
+      margin: 0 6px;
+      background: #FFFFFF;
+      border-radius: 3px;
+      border: 1px solid #707070;
+    }
+
+    .swiper-pagination-bullet-active{
+      background: var(--color-foreground-hex);
+    } 
+  }
+
+  @media screen and (max-width: 768px){
+    .widget-discover{
+      .swiper-father{
+        padding-bottom: 3rem;
+      }
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "Discover Top",
+    "class": "section",
+    "settings": [
+      { 
+        "type": "text", 
+        "id": "heading", 
+        "label": "Heading",
+        "default": "DISCOVER TOP MATTRESS BRANDS"
+      },
+      {
+        "type": "select", 
+        "id": "alignment",
+        "label": "Alignment",
+        "options": [
+          { "value": "left", "label": "Left" },
+          { "value": "center", "label": "Center" },
+          { "value": "right", "label": "Right" }
+        ],
+        "default": "center",
+      }
+    ],
+    "blocks": [
+      { 
+        "type": "item", 
+        "name": "Item",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      { "name": "Discover Top" }
+    ]
+  }
+{% endschema %}

@@ -1400,8 +1400,11 @@ customElements.define('common-swiper', class CommonSwiper extends HTMLElement {
 
   constructor() {
     super();
+
+    this.only_mobile = this.hasAttribute("only-mobile");
   }
   connectedCallback() {
+    if(this.only_mobile && window.innerWidth > 768) return;
     this.container = this.querySelector('.swiper');
     if(!this.container) return;
     if(!this.querySelectorAll(".swiper-slide")?.length) return;
@@ -1424,6 +1427,12 @@ customElements.define('common-swiper', class CommonSwiper extends HTMLElement {
         config.navigation.prevEl = this.querySelector(config.navigation.prevEl);
       }
     }
+    if(config.scrollbar) {
+      // 判断config.pagination.el是dom对象还是字符串
+      if(typeof config.scrollbar.el === "string") {
+        config.scrollbar.el = this.querySelector(config.scrollbar.el);
+      }
+    }
     if(this.querySelector(".swiper-pagination")){
       config.pagination = {
         el: this.querySelector(".swiper-pagination"),
@@ -1433,5 +1442,377 @@ customElements.define('common-swiper', class CommonSwiper extends HTMLElement {
       delete config.pagination;
     }
     return config;
+  }
+});
+
+customElements.define("countdown-timer", class extends HTMLElement {
+  constructor() {
+    super();
+    this.start = new Date(this.dataset.start).getTime();
+    this.end = new Date(this.dataset.end).getTime();
+
+    this.controller = { 
+      days: {
+        number: 0,
+        cards: []
+      }, 
+      hours: {
+        number: 0,
+        cards: []
+      }, 
+      minutes: {
+        number: 0,
+        cards: []
+      }, 
+      seconds: {
+        number: 0,
+        cards: []
+      } 
+    };
+
+    if (this.dataset.start && this.start > Date.now()) {
+      this.style.display = 'none';
+      // 设置一个定时器在开始时间到达时显示
+      setTimeout(() => {
+        this.style.display = '';
+        this.init();
+      }, this.start - Date.now());
+      return;
+    }
+
+    this.init();
+  }
+
+  init(){
+    // 初始化HTML结构
+    this.innerHTML = `
+      <div class="countdown-wrapper">
+        <div class="countdown-item">
+          <div class="flip-deck" data-unit="days">
+            <div class="flip-card">
+              <div class="card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+            <div class="flip-card">
+              <div class="card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+          </div>
+          <span class="label">Days</span>
+        </div>
+        <div class="countdown-item">
+          <div class="flip-deck" data-unit="hours">
+            <div class="flip-card">
+              <div class="card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+            <div class="flip-card">
+              <div class="card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+          </div>
+          <span class="label">Hours</span>
+        </div>
+        <div class="countdown-item">
+          <div class="flip-deck" data-unit="minutes">
+            <div class="flip-card">
+              <div class="card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+            <div class="flip-card">
+              <div class="card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+          </div>
+          <span class="label">Mins</span>
+        </div>
+        <div class="countdown-item">
+          <div class="flip-deck" data-unit="seconds">
+            <div class="flip-card">
+              <div class="card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+            <div class="flip-card">
+              <div class="card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+          </div>
+          <span class="label">Secs</span>
+        </div>
+      </div>
+    `;
+
+    this.flipDeck = {
+      days: this.querySelector('[data-unit="days"]'),
+      hours: this.querySelector('[data-unit="hours"]'),
+      minutes: this.querySelector('[data-unit="minutes"]'),
+      seconds: this.querySelector('[data-unit="seconds"]')
+    };
+  }
+
+  connectedCallback() {
+    // 添加样式
+    if(!document.querySelector('#countdown-styles')) {
+      const style = document.createElement('style');
+      style.id = 'countdown-styles';
+      style.textContent = `
+        .countdown-wrapper {
+          display: flex;
+          gap: 10px;
+          justify-content: center;
+        }
+        .countdown-item {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 5px;
+        }
+        .flip-deck {
+          display: flex;
+          gap: 1px;
+        }
+        .flip-card {
+          --card-width: 16px;
+          --card-height: 22px;
+          width: var(--card-width);
+          height: var(--card-height); 
+          box-sizing: border-box;
+          text-align: center;
+          font-size: 16px;
+          font-weight: bold;
+          line-height: var(--card-height);
+        }
+        .card-wrapper{
+          position: relative;
+          height: calc(var(--card-height) / 2); 
+        }
+        .top{
+          position: relative;
+        }
+        .bottom{
+          line-height: 0;
+        }
+        .block{
+          width: 100%;
+          height: 100%;
+          background-color: black;
+          overflow: hidden;
+          border-radius: 3px 3px 0 0;
+        }
+        .block:last-child{
+          border-radius: 0 0 3px 3px;
+        }
+        .card-box{
+          position: absolute;
+          top: 0;
+          width: 100%;
+          height: 100%;
+          transform-style: preserve-3d;
+          transform-origin: bottom; 
+          transition: all 0.5s;
+        }
+        .card-box:hover{
+          transform: perspective(var(--card-height)) rotateX(-180deg);
+        }
+        .card-block{
+          position: absolute;
+          width: 100%;
+          height: 100%;
+          backface-visibility:hidden;
+          overflow: hidden;
+        }
+        .front {
+          border-radius: 3px 3px 0 0;
+          background-color: #000;
+        }
+        .back {
+          border-radius: 0 0 3px 3px;
+          background-color: #000;
+          transform: rotateX(0deg) rotateY(-180deg) scale(-1);
+          line-height: 0px;
+        }
+        .label {
+          font-size: 14px;
+          color: #666;
+          display: none;
+        }
+      `;
+
+      document.head.appendChild(style);
+    }
+
+    this.updateTimer(true);
+    this.timer = setInterval(() => this.updateTimer(), 10);
+    // requestAnimationFrame(this.updateTimer.bind(this));
+  }
+
+  disconnectedCallback() {
+    clearInterval(this.timer);
+  }
+
+  updateTimer(init = false) {
+    const now = Date.now();
+    const timeLeft = Math.max(0, this.end - now);
+
+    if(timeLeft === 0) {
+      clearInterval(this.timer);
+      this.dispatchEvent(new CustomEvent('countdown-end'));
+      this.hide();
+      return;
+    }
+
+    const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+
+    if(init){
+      this.initDateDom(days, hours, minutes, seconds);
+      return
+    }
+
+    this.updateFlipCard('days', days);
+    this.updateFlipCard('hours', hours);
+    this.updateFlipCard('minutes', minutes);
+    this.updateFlipCard('seconds', seconds);
+  }
+
+  hide(){
+    this.style.display = 'none';
+  }
+
+  initDateDom(days, hours, minutes, seconds){
+    const arr = ["days", "hours", "minutes", "seconds"];
+    this.controller.days.number = String(days).padStart(2, '0').split("");
+    this.controller.hours.number = String(hours).padStart(2, '0').split("");
+    this.controller.minutes.number = String(minutes).padStart(2, '0').split("");
+    this.controller.seconds.number = String(seconds).padStart(2, '0').split("");
+    arr.forEach((key, index) => {
+      const current = String(arguments[index]).padStart(2, '0');
+      const next = arguments[index] - 1 < 0 ? this.getNextNumber(key) : String(arguments[index] + 1).padStart(2, '0');
+      this.flipDeck[key].innerHTML = `
+        <div class="flip-card">
+          <div class="card-wrapper">
+            <div class="top block">${next.charAt(0)}</div>
+            <div class="card-box">
+              <div class="card-block front">${current.charAt(0)}</div>
+              <div class="card-block back">${next.charAt(0)}</div>
+            </div>
+            <div class="bottom block">${current.charAt(0)}</div>
+          </div>
+        </div>
+        <div class="flip-card">
+          <div class="card-wrapper">
+            <div class="top block">${next.charAt(1)}</div>
+            <div class="card-box">
+              <div class="card-block front">${current.charAt(1)}</div>
+              <div class="card-block back">${next.charAt(1)}</div>
+            </div>
+            <div class="bottom block">${current.charAt(1)}</div>
+          </div>
+        </div>
+      `;
+      this.flipDeck[key].querySelectorAll(".flip-card").forEach((card, index) => {
+        this.controller[key].cards[index] = {
+          box: card.querySelector(".card-box"),
+          top: card.querySelector(".top"),
+          back: card.querySelector(".back"),
+          front: card.querySelector(".front"),
+          bottom: card.querySelector(".bottom")
+        }
+      });
+    });
+  }
+
+  getNextNumber(unit){
+    switch(unit){
+      case "days":
+        return "364";
+      case "hours":
+        return "23";
+      case "minutes":
+        return "59";
+      case "seconds":
+        return "59";
+    }
+  }
+
+  updateFlipCard(unit, value) {
+    const cell = this.controller[unit];
+    const oldValue = JSON.parse(JSON.stringify(cell.number));
+    const newValue = String(value).padStart(2, '0').split("");
+
+    for(let i = 0; i < newValue.length; i++) {
+      if(oldValue[i] !== newValue[i]) {
+        this.controller[unit].number[i] = newValue[i];
+        this.renderCard(cell.cards[i], newValue[i], oldValue[i]);
+      } 
+    }
+  }
+
+  renderCard(card, newValue, oldValue){
+    const { box, top, back, bottom, front } = card;
+  
+    // 更新静态数字
+    front.textContent = oldValue;
+    bottom.textContent = oldValue;
+    box.style.transition = "transform 0s";
+    box.style.transform = "none";
+
+    let timer = setTimeout(()=>{
+      box.style.transition= "transform 0.9s";
+      back.textContent = newValue;
+      top.textContent = newValue;
+      box.style.transform = "perspective(var(--card-height)) rotateX(-180deg)";
+      clearTimeout(timer);
+    },100);
   }
 });

@@ -32,6 +32,7 @@ variant-selects {
   position: absolute;
   height: 1px;
   width: 1px;
+  display: none;
 }
 
 .product-form__input input[type='radio']:not(.disabled):not(.visually-disabled) + label > .label-unavailable {
@@ -147,23 +148,29 @@ variant-selects {
 }
 
 .product-form__input--swatch .swatch-input__input + .swatch-input__label {
-  --swatch-input--size: 3.6rem;
+  --swatch-input--size: 5.4rem;
 
   margin: 0.7rem 1.2rem 0.2rem 0;
 }
 
 .product-form__input--swatch.swatch__image .swatch-input__input + .swatch-input__label {
-  --swatch-input--size: 8rem;
-  margin-right: 1.5rem;
+  --swatch-input--size: 12rem;
+  margin-right: 3.6rem;
 }
 
-@media screen and (min-width: 750px) {
+@media screen and (min-width: 768px) {
   .product-form__input--swatch .swatch-input__input + .swatch-input__label {
     --swatch-input--size: 8rem;
   }
   .product-form__input--swatch.swatch__image .swatch-input__input + .swatch-input__label {
-    --swatch-input--size: 18rem;
+    --swatch-input--size: 8vw;
     margin-right: 3rem;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .product-form__input--swatch.swatch__image .swatch-input__input + .swatch-input__label {
+    --swatch-input--size: 10vw;
   }
 }
 /* End custom styles for Swatch display type */
@@ -185,4 +192,23 @@ variant-selects {
   font-weight: 500;
   font-size: 15px;
   line-height: 1;
+}
+
+@media screen and (max-width: 768px) {
+  .product-form__input--pill input[type='radio'] + label{
+    min-width: 15rem;
+    margin: 1.6rem 0 0;
+    padding: .9rem 1rem 1rem;
+    min-width: calc(50% - 1.1rem);
+  }
+  .product-form__input--pill input[type='radio']:nth-child(4n + 2) + label{
+    margin-right: 0;
+  }
+  .product-form__input--pill input[type='radio']:nth-child(4n + 4) + label{
+    float: right;
+  }
+  .swatch__image .swatch {
+    row-gap: 1.2rem;
+    padding: 0rem 1.2rem 0;
+  }
 }

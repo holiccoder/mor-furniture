@@ -1,0 +1,238 @@
+<div class="widget-shop-best">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.heading }}</h2>
+      <a href="{{ section.settings.button_url }}" class="view-all">{{ section.settings.button_label }}</a>
+    </div>
+    <div class="shop_best-container">
+      <common-swiper class="shop-best-wrapper swiper-father">
+        <script type="application/json" data-swiper-config>
+          {
+            "slidesPerView": 1.6,
+            "spaceBetween": 20,
+            "ResizeObserverSize": true,
+            "breakpoints": {
+              "768": {
+                "slidesPerView": 3,
+                "spaceBetween": 18
+              },
+              "1080": {
+                "slidesPerView": 4,
+                "spaceBetween": 22
+              },
+              "1440": {
+                "slidesPerView": 6,
+                "spaceBetween": 26
+              }
+            },
+            "navigation": {
+              "nextEl": ".swiper-button-next",
+              "prevEl": ".swiper-button-prev"
+            },
+            "scrollbar": {
+              "el": ".swiper-scrollbar"
+            }
+          }
+        </script>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            {% for block in section.blocks %}
+              <div class="swiper-slide">
+                <div class="shop_best-product">
+                  <div>
+                    {% assign card_product = block.settings.product %}
+                    {% assign image = block.settings.image | default: card_product.featured_image %}
+                    <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
+                      <img src="{{ image | image_url: width: 460 }}" alt="{{ block.settings.title | default: card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
+                    </div>
+                    <h3 class="ellipsis2">{{ block.settings.title | default: card_product.title }}</h3>
+                    <div class="shop_best-product_footer">
+                      <div class="">
+                        <div class="shop_best-product_price">{{ card_product.price | money }}</div>
+                        <a class="shop_best-product_button" href="{{ card_product.url }}">Shop Now</a>
+                      </div>
+                      <div class="shop_best-product_star">
+                        <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
+                          {{ card_product.metafields.judgeme.badge }}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+        <div class="swiper-button-prev small:hide"></div>
+        <div class="swiper-button-next small:hide"></div>
+        <div class="swiper-scrollbar medium:hide"></div>
+      </common-swiper>
+    </div>
+  </div>
+</div>
+
+{% stylesheet 'scss' %}
+  .widget-shop-best {
+
+    .section-heading{
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+
+    .view-all{
+      font-size: 15px;
+      line-height: 1;
+      color: var(--color-foreground-hex);
+      text-decoration: none;
+      border-bottom: 1px solid #2B2B2B;
+
+      &:hover{
+        color: var(--main-color);
+        border-bottom-color: var(--main-color);
+      }
+    }
+
+    .swiper-father{
+      padding: 0 5.5rem; 
+    }
+
+    .swiper{
+    }
+
+    .swiper-button-next{
+      right: 0px;
+    }
+
+    .swiper-button-prev{
+      left: 0px;
+    }
+
+    .swiper-scrollbar{
+      bottom: -20px;
+      height: 7px;
+      background: #FFFFFF;
+      border-radius: 4px 4px 4px 4px;
+      border: 1px solid #707070;
+    }
+
+    .swiper-scrollbar-drag:empty{
+      background-color: var(--color-foreground-hex);
+    }
+
+    h3{
+      font-size: 12px;
+      font-weight: 500;
+      margin: 2.6rem 0 0;
+      height: 32px;
+    }
+
+    .shop_best-product_footer{
+      display: flex;
+      gap: 1rem;
+      margin: 2rem 0 0;
+      padding-right: 1.4rem;
+      justify-content: space-between;
+    }
+
+    .shop_best-product_price{
+      font-size: 20px;
+      color: var(--main-color);
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .shop_best-product_button{
+      display: block;
+      font-size: 12px;
+      padding: 2px 10px;
+      margin-top: 6px;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 2px 2px 2px 2px;
+      color: var(--color-background-hex);
+      background-color: var(--color-foreground-hex);
+    }
+
+    .jdgm-prev-badge{
+      text-align: right;
+    }
+
+    .shop_best-product_star{
+      font-size: 14px; 
+    }
+
+    .jdgm-prev-badge__stars{
+      display: block;
+    }
+
+    .jdgm-star{
+      padding-right: 2px !important;
+    }
+    
+  }
+
+  @media screen and (max-width: 768px) {
+    .widget-shop-best {
+      .swiper-father{
+        padding: 0;
+      }
+      .shop_best-container{
+        padding: 0 0 3rem;
+      }
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "Shop the Best",
+    "class": "section",
+    "settings": [
+      { 
+        "type": "text", 
+        "id": "heading", 
+        "label": "Heading" 
+      },
+      {
+        "type": "text",
+        "id": "button_label",
+        "label": "Button Label",
+        "default": "View All"
+      },
+      {
+        "type": "url",
+        "id": "button_url",
+        "label": "Button URL"
+      }
+    ],
+    "blocks": [
+      { 
+        "type": "product", 
+        "name": "Product",
+        "settings": [
+          {
+            "type": "product",
+            "id": "product",
+            "label": "Product"
+          },
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Title",
+            "info": "optional"
+          },
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image",
+            "info": "optional"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      { "name": "Shop the Best" }
+    ]
+  }
+{% endschema %}

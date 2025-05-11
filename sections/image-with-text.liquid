@@ -1,15 +1,54 @@
 {{ 'component-image-with-text.css' | asset_url | stylesheet_tag }}
 
 {%- style -%}
-  .section-{{ section.id }}-padding {
-    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
-    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  #shopify-section-{{ section.id }},
+  #shopify-section-{{ section.id }} h4{
+    font-size: 14px;
+    line-height: 1.5;
   }
 
-  @media screen and (min-width: 750px) {
+  #shopify-section-{{ section.id }} h4{
+    margin: 10px 0;
+    line-height: 1;
+  }
+
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top_m }}px;
+    padding-bottom: {{ section.settings.padding_bottom_m }}px;
+  }
+
+  {% if section.settings.custom_width %}
+    #shopify-section-{{ section.id }} .page-width{
+      max-width: {{ section.settings.page_width }}px;
+    }
+  {% endif %}
+
+  @media screen and (min-width: 768px) {
     .section-{{ section.id }}-padding {
       padding-top: {{ section.settings.padding_top }}px;
       padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  @media screen and (min-width: 990px) {
+    #shopify-section-{{ section.id }},
+    #shopify-section-{{ section.id }} h4{
+      font-size: 18px;
+    }
+  
+    #shopify-section-{{ section.id }} h4{
+      margin: 12px 0;
+    }
+  }
+  
+  @media screen and (min-width: 1440px) {
+    #shopify-section-{{ section.id }},
+    #shopify-section-{{ section.id }} h4{
+      font-size: 25px;
+    }
+
+    #shopify-section-{{ section.id }} h4{
+      margin: 15px 0;
     }
   }
 {%- endstyle -%}
@@ -25,9 +64,9 @@
 -%}
 
 <div class="section-{{ section.id }}-padding gradient color-{{ section.settings.section_color_scheme }}">
-  <div class="page-width">
+  <div class="page-width{% if section.settings.inline_padding_m %} sm:px-0{% endif %}{% if section.settings.inline_padding %} px-0 max-full{% endif %}">
     <div class="image-with-text image-with-text--{{ section.settings.content_layout }} isolate{% if settings.text_boxes_border_thickness > 0 and settings.text_boxes_border_opacity > 0 and settings.media_border_thickness > 0 and settings.media_border_opacity > 0 %} collapse-borders{% endif %}{% unless section.settings.color_scheme == section.settings.section_color_scheme and settings.media_border_thickness > 0 and settings.text_boxes_shadow_opacity == 0 and settings.text_boxes_border_thickness == 0 or settings.text_boxes_border_opacity == 0 %} collapse-corners{% endunless %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
-      <div class="image-with-text__grid grid grid--gapless grid--1-col grid--{% if section.settings.desktop_image_width == 'medium' %}2-col-tablet{% else %}3-col-tablet{% endif %}{% if section.settings.layout == 'text_first' %} image-with-text__grid--reverse{% endif %}">
+      <div class="image-with-text__grid items-{{ section.settings.desktop_image_position }} grid grid--gapless grid--1-col grid--{% if section.settings.desktop_image_width == 'medium' %}2-col-tablet{% elsif section.settings.desktop_image_width == 'small-medium' %}md-col-tablet{% else %}3-col-tablet{% endif %}{% if section.settings.layout == 'text_first' %} image-with-text__grid--reverse{% endif %}">
         <div class="image-with-text__media-item image-with-text__media-item--{{ section.settings.desktop_image_width }} image-with-text__media-item--{{ section.settings.desktop_content_position }} grid__item">
           <div
             class="image-with-text__media image-with-text__media--{{ section.settings.height }} global-media-settings{% unless remove_color_classes %} gradient color-{{ section.settings.color_scheme }}{% else %} background-transparent{% endunless %}{% if section.settings.image != blank %} media{% else %} image-with-text__media--placeholder placeholder{% endif %}{% if section.settings.image_behavior != 'none' %} animate--{{ section.settings.image_behavior }}{% endif %}"
@@ -40,13 +79,13 @@
                 {%- assign widths = '198, 432, 642, 900, 1284, 1800' -%}
                 {%- capture sizes -%}
               (min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | divided_by: 1.6667 }}px,
-              (min-width: 750px) calc((100vw - 130px) / 1.667), calc((100vw - 50px) / 1.667)
+              (min-width: 768px) calc((100vw - 130px) / 1.667), calc((100vw - 50px) / 1.667)
             {%- endcapture -%}
               {%- else -%}
                 {%- assign widths = '165, 360, 535, 750, 1070, 1500' -%}
                 {%- capture sizes -%}
               (min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | divided_by: 2 }}px,
-              (min-width: 750px) calc((100vw - 130px) / 2), calc((100vw - 50px) / 2)
+              (min-width: 768px) calc((100vw - 130px) / 2), calc((100vw - 50px) / 2)
             {%- endcapture -%}
               {%- endif -%}
               {{
@@ -160,6 +199,10 @@
           "label": "t:sections.image-with-text.settings.desktop_image_width.options__1.label"
         },
         {
+          "value": "small-medium",
+          "label": "40% Width"
+        },
+        {
           "value": "medium",
           "label": "t:sections.image-with-text.settings.desktop_image_width.options__2.label"
         },
@@ -246,6 +289,46 @@
       ],
       "default": "top",
       "label": "t:sections.image-with-text.settings.desktop_content_position.label"
+    },     
+    {
+      "type": "select",
+      "id": "desktop_image_position",
+      "options": [
+        {
+          "value": "stretch",
+          "label": "Stretch"
+        },
+        {
+          "value": "top",
+          "label": "t:sections.image-with-text.settings.desktop_content_position.options__1.label"
+        },
+        {
+          "value": "middle",
+          "label": "t:sections.image-with-text.settings.desktop_content_position.options__2.label"
+        },
+        {
+          "value": "bottom",
+          "label": "t:sections.image-with-text.settings.desktop_content_position.options__3.label"
+        }
+      ],
+      "default": "stretch",
+      "label": "Image position"
+    },
+    {
+      "type": "checkbox",
+      "id": "custom_width",
+      "label": "Custom width",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "page_width",
+      "min": 1200,
+      "max": 1920,
+      "step": 20,
+      "default": 1440,
+      "unit": "px",
+      "label": "t:settings_schema.layout.settings.page_width.label"
     },
     {
       "type": "select",
@@ -326,6 +409,38 @@
       "unit": "px",
       "label": "t:sections.all.padding.padding_bottom",
       "default": 36
+    },
+    {
+      "type": "checkbox",
+      "id": "inline_padding",
+      "label": "Inline no padding",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "padding_top_m",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Mobile top",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_m",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Mobile bottom",
+      "default": 20
+    },
+    {
+      "type": "checkbox",
+      "id": "inline_padding_m",
+      "label": "Mobile inline no padding",
+      "default": false
     }
   ],
   "blocks": [

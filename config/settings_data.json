@@ -1,6 +1,7 @@
 {
   "current": {
-    "logo_width": 90,
+    "logo": "shopify:\/\/shop_images\/1746588902543.jpg",
+    "logo_width": 170,
     "type_header_font": "avenir_next_n7",
     "heading_scale": 100,
     "type_body_font": "avenir_next_n4",
@@ -93,19 +94,19 @@
     "drawer_shadow_vertical_offset": 4,
     "drawer_shadow_blur": 5,
     "badge_position": "bottom left",
-    "badge_corner_radius": 40,
-    "sale_badge_color_scheme": "scheme-4",
+    "badge_corner_radius": 0,
+    "sale_badge_color_scheme": "scheme-ca1c904f-2414-4401-91fa-21a2be215738",
     "sold_out_badge_color_scheme": "scheme-3",
     "brand_headline": "",
     "brand_description": "<p><\/p>",
     "brand_image_width": 100,
-    "social_facebook_link": "",
-    "social_instagram_link": "",
+    "social_facebook_link": "1",
+    "social_instagram_link": "5",
     "social_youtube_link": "",
-    "social_tiktok_link": "",
-    "social_twitter_link": "",
-    "social_snapchat_link": "",
-    "social_pinterest_link": "",
+    "social_tiktok_link": "3",
+    "social_twitter_link": "2",
+    "social_snapchat_link": "4",
+    "social_pinterest_link": "6",
     "social_tumblr_link": "",
     "social_vimeo_link": "",
     "predictive_search_enabled": true,
@@ -132,6 +133,13 @@
       }
     },
     "content_for_index": [],
+    "blocks": {
+      "14060646107696862457": {
+        "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/judgeme_core\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "disabled": false,
+        "settings": {}
+      }
+    },
     "color_schemes": {
       "scheme-1": {
         "settings": {
@@ -146,7 +154,7 @@
       },
       "scheme-2": {
         "settings": {
-          "background": "#f3f3f3",
+          "background": "#f8f8f8",
           "background_gradient": "",
           "text": "#121212",
           "button": "#121212",
@@ -160,21 +168,21 @@
           "background": "#242833",
           "background_gradient": "",
           "text": "#ffffff",
-          "button": "#ffffff",
-          "button_label": "#000000",
-          "secondary_button_label": "#ffffff",
-          "shadow": "#121212"
+          "button": "#0086b2",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#0086b2",
+          "shadow": "#0086b2"
         }
       },
       "scheme-4": {
         "settings": {
-          "background": "#121212",
+          "background": "#2b2b2b",
           "background_gradient": "",
           "text": "#ffffff",
           "button": "#ffffff",
-          "button_label": "#121212",
-          "secondary_button_label": "#ffffff",
-          "shadow": "#121212"
+          "button_label": "#2b2b2b",
+          "secondary_button_label": "#2b2b2b",
+          "shadow": "#2b2b2b"
         }
       },
       "scheme-5": {
@@ -186,6 +194,17 @@
           "button_label": "#334fb4",
           "secondary_button_label": "#ffffff",
           "shadow": "#121212"
+        }
+      },
+      "scheme-ca1c904f-2414-4401-91fa-21a2be215738": {
+        "settings": {
+          "background": "#ff7f00",
+          "background_gradient": "",
+          "text": "#ffffff",
+          "button": "#ff7f00",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#ff7f00",
+          "shadow": "#ff7f00"
         }
       }
     }

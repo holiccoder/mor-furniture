@@ -1,21 +1,494 @@
 {
   "sections": {
-    "image_banner": {
-      "type": "image-banner",
+    "widget_banner_cYwmnf": {
+      "type": "widget-banner",
       "blocks": {
-        "heading": {
-          "type": "heading",
+        "item_DgCL7U": {
+          "type": "item",
           "settings": {
-            "heading": "Browse our latest products",
-            "heading_size": "h0"
+            "image": "shopify:\/\/shop_images\/1.png",
+            "title": "Easy To Shop",
+            "description": "Available Online & In-store"
           }
         },
-        "button": {
+        "item_zVhCTe": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/1.png",
+            "title": "Community-Focused",
+            "description": "Empowering Community"
+          }
+        },
+        "item_iw6zLF": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/1.png",
+            "title": "Delivery Guarantee",
+            "description": "Packages Delivered Safely"
+          }
+        },
+        "item_BFCwTB": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/1.png",
+            "title": "Secure Checkout",
+            "description": "Secure Payment and Privacy"
+          }
+        }
+      },
+      "block_order": [
+        "item_DgCL7U",
+        "item_zVhCTe",
+        "item_iw6zLF",
+        "item_BFCwTB"
+      ],
+      "name": "New Banner",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Decorilla_online_interior_design_services_2x_152b9fd9-cc9f-41af-befe-882b4dfcd9ca.png",
+        "image_mobile": "shopify:\/\/shop_images\/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
+        "title": "Our bestselling\nsofa for a reason"
+      }
+    },
+    "widget_limited_sale_mGt7j4": {
+      "type": "widget-limited-sale",
+      "blocks": {
+        "header_UYRYD6": {
+          "type": "header",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/459496611_1439058470104593_837259238970582767_n_2x_d62f0436-8488-48f8-80a3-501e9fdea035.png",
+            "url": ""
+          }
+        },
+        "item_Nb7fbV": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/20241218163319_2x_082492f7-6eab-44cf-9374-e0c809c8e3f9.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen"
+          }
+        },
+        "item_GaJKUw": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/M4QNBDGXM8A42_2x_ebe26d79-320e-4d56-9b64-c6df96fa7765.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen"
+          }
+        },
+        "item_QQpbfX": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/20241218164517_2x_403633a8-2b82-49a6-bba8-abc9cae7ae76.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen"
+          }
+        },
+        "item_q6BHWQ": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Hooker_Furniture_Curata_Rectangle_Dining_Table_w2-20in_leaves_2x_e6d81335-6b1d-479a-bb9a-4db2f5aa68ce.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen"
+          }
+        },
+        "item_QDGGBK": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/M4QPMEKCEEUW5_2x_07c360e3-7859-4a03-aadd-384a1a24d4db.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen"
+          }
+        },
+        "item_itPg9m": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/M4QNB7HJ8H85A_2x_3cb0f4d1-2db3-466e-b21c-7792767e5d24.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen"
+          }
+        }
+      },
+      "block_order": [
+        "header_UYRYD6",
+        "item_Nb7fbV",
+        "item_GaJKUw",
+        "item_QQpbfX",
+        "item_q6BHWQ",
+        "item_QDGGBK",
+        "item_itPg9m"
+      ],
+      "name": "Limited time sales",
+      "settings": {
+        "heading": "LIMITED TIME SALES",
+        "color_scheme": ""
+      }
+    },
+    "widget_shop_best_w3KDym": {
+      "type": "widget-shop-best",
+      "blocks": {
+        "product_cXrbF9": {
+          "type": "product",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "title": "Bloom Reversible Sofa Chaise in Gray",
+            "image": "shopify:\/\/shop_images\/1_2x_09b540d5-7a7f-408b-8301-264f6bc28e60.png"
+          }
+        },
+        "product_KQYxni": {
+          "type": "product",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "title": "Cora Recliners in Midnight, Set of 2",
+            "image": "shopify:\/\/shop_images\/3_2x_4bdaf460-fa41-4461-a8d4-26518c11ccb8.png"
+          }
+        },
+        "product_HCFaKk": {
+          "type": "product",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "title": "Stelsie Dresser in Dark Charcoal",
+            "image": "shopify:\/\/shop_images\/4_2x_1.png"
+          }
+        },
+        "product_6cmAap": {
+          "type": "product",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "title": "Gia Round Counter Height DiningTable & 4 Stools in Gray",
+            "image": "shopify:\/\/shop_images\/5_2x_5d6e71b6-6a68-4df6-9e13-3d7352ccf4a3.png"
+          }
+        },
+        "product_hJdXWx": {
+          "type": "product",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "title": "Naialyn Nightstand in Gray",
+            "image": "shopify:\/\/shop_images\/6_2x_acde3b94-152b-4ca0-8a79-b664cfbafc53.png"
+          }
+        },
+        "product_FKK4Wr": {
+          "type": "product",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "title": "Mlily 12 Inch Matrix Dream Mattress, Queen",
+            "image": "shopify:\/\/shop_images\/20241218142322_2x_662f71aa-c2e4-4968-94ee-051570795762.png"
+          }
+        },
+        "product_xYnBKj": {
+          "type": "product",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "title": "Mlily 12 Inch Matrix Dream Mattress, Queen",
+            "image": "shopify:\/\/shop_images\/20241218142322_2x_662f71aa-c2e4-4968-94ee-051570795762.png"
+          }
+        }
+      },
+      "block_order": [
+        "product_cXrbF9",
+        "product_KQYxni",
+        "product_HCFaKk",
+        "product_6cmAap",
+        "product_hJdXWx",
+        "product_FKK4Wr",
+        "product_xYnBKj"
+      ],
+      "name": "Shop the Best",
+      "settings": {
+        "heading": "SHOP THE BEST",
+        "button_label": "View All",
+        "button_url": ""
+      }
+    },
+    "widget_arrivals_zKXiGb": {
+      "type": "widget-arrivals",
+      "blocks": {
+        "product_grid_TrBeNa": {
+          "type": "product_grid",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/24_2x_a41a4e05-20f6-465b-b780-027a15458ed0.png",
+            "title": "Sofas Starting at $399",
+            "description": "Freshen Up Your Living Room With Our Stand-out Sofas.",
+            "button_link": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen",
+            "button_text": "Shop Now"
+          }
+        },
+        "product_grid_TWPAwP": {
+          "type": "product_grid",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/5_2x_1.png",
+            "title": "Bedrooms Starting at $299",
+            "description": "Our Latest Trends In Stylish Bedrooms.",
+            "button_link": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "button_text": "Shop Now"
+          }
+        },
+        "product_grid_PwjThG": {
+          "type": "product_grid",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/5_2x_1.png",
+            "title": "Bedrooms Starting at $299",
+            "description": "Our Latest Trends In Stylish Bedrooms.",
+            "button_link": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "button_text": "Shop Now"
+          }
+        }
+      },
+      "block_order": [
+        "product_grid_TrBeNa",
+        "product_grid_TWPAwP",
+        "product_grid_PwjThG"
+      ],
+      "name": "New Arrivals",
+      "settings": {
+        "heading": "NEW ARRIVALS",
+        "button_label": "View All",
+        "button_url": ""
+      }
+    },
+    "widget_credit_wix33V": {
+      "type": "widget-credit",
+      "name": "Credit",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/kaysha-aTn1wwElmE0-unsplash_2x_ef2dfb6e-017e-473f-874f-ebc67dc0b9be.png",
+        "image_mobile": "shopify:\/\/shop_images\/kaysha-aTn1wwElmE0-unsplash_2x_e3fd3f6a-65e3-47f4-b658-7219f5487c24.png",
+        "title": "MOR CREDIT",
+        "description": "Great furniture at the best prices, combined with special financing, is just around the corner!",
+        "button_label": "APPLY NOW",
+        "button_link": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen",
+        "color_scheme": ""
+      }
+    },
+    "widget_more_explore_LMP7qJ": {
+      "type": "widget-more-explore",
+      "blocks": {
+        "item_qGne7M": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Lexington_Strand_Poster_Bed_-_Size_King_2x_538ad9d2-92fa-4155-aa57-9d61eeffb053.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_NDUUw3": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Lexington_Strand_Poster_Bed_-_Size_King_2x_1.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_3zgC8R": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/4_2x_bac3e071-643e-4eea-a9bf-5e2bf28f9b0c.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_R4MgGn": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Lexington_Strand_Poster_Bed_-_Size_King_2x_2.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_X9jLnh": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/20241218170122_2x_e67d1237-af06-482c-8b10-98b97230c521.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_VH8Nae": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Lexington_Strand_Poster_Bed_-_Size_King_2x_3.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_6yjQUt": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Traditional_Kids_Bedroom_with_Emily_Bed_2x_2229e79c-e447-4c8f-878d-bc7062243108.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_zNMwBH": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/460593347_2768401533321846_8953669900092811751_n_2x_0fea5995-2e24-4b45-904a-d727802020f0.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        }
+      },
+      "block_order": [
+        "item_qGne7M",
+        "item_NDUUw3",
+        "item_3zgC8R",
+        "item_R4MgGn",
+        "item_X9jLnh",
+        "item_VH8Nae",
+        "item_6yjQUt",
+        "item_zNMwBH"
+      ],
+      "name": "More Explore",
+      "settings": {
+        "heading": "MORE EXPLORE BY CATEGORY"
+      }
+    },
+    "widget_speak_d3NCaR": {
+      "type": "widget-speak",
+      "name": "Speak With",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/42_2x_9e1065bc-e9de-4dab-b599-e5d93a961c4b.png",
+        "image_mobile": "shopify:\/\/shop_images\/100_2x_d78fdc75-10f9-4bfa-a0dc-52dfabd18ef3.png",
+        "title": "Speak With a Design Consultant",
+        "description": "Get personalized advice to bring your vision to life.",
+        "button_label": "Live Chat",
+        "button_link": "",
+        "color_scheme": ""
+      }
+    },
+    "image_with_text_F3iCNL": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_R4apQU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Custom OrderFurniture",
+            "heading_size": "h1"
+          }
+        },
+        "text_r7KqwK": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Select your frame, fabric, seat configurations, and layouts to create pieces that perfectly fit your home and style.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "button_fpcyrF": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_R4apQU",
+        "text_r7KqwK",
+        "button_fpcyrF"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/18_2x_de79af5b-7406-40eb-8e4e-87b1b6d8dc41.png",
+        "height": "adapt",
+        "desktop_image_width": "large",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": true,
+        "page_width": 1840,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "center",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "widget_more_options_Uww98C": {
+      "type": "widget-more-options",
+      "blocks": {
+        "item_RbxTb6": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/6_2x_1.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_ME4GMz": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/3_2x_1.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_k8fKxm": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/1_2x_1.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_hKbzXp": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/6_2x_2.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_VyQY7H": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/37_2x_96c00d38-8ea3-46b7-92b3-ba3b6b049d21.png",
+            "title": "Living Room",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        }
+      },
+      "block_order": [
+        "item_RbxTb6",
+        "item_ME4GMz",
+        "item_k8fKxm",
+        "item_hKbzXp",
+        "item_VyQY7H"
+      ],
+      "name": "More Options",
+      "settings": {
+        "heading": "MORE OPTIONS BY STYLE",
+        "alignment": "left"
+      }
+    },
+    "image_banner_CxHXe8": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_6wrCbt": {
+          "type": "heading",
+          "settings": {
+            "heading": "Guest Designer Series",
+            "heading_size": "h1"
+          }
+        },
+        "text_jFeiWK": {
+          "type": "text",
+          "settings": {
+            "text": "Discover the latest trends and styles from our local design partners.",
+            "text_style": "body"
+          }
+        },
+        "buttons_EnzFMX": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Shop all",
-            "button_link_1": "shopify:\/\/collections\/all",
-            "button_style_secondary_1": true,
+            "button_label_1": "READ THE BLOG",
+            "button_link_1": "shopify:\/\/pages\/store-locator",
+            "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
             "button_style_secondary_2": false
@@ -23,53 +496,434 @@
         }
       },
       "block_order": [
-        "heading",
-        "button"
+        "heading_6wrCbt",
+        "text_jFeiWK",
+        "buttons_EnzFMX"
       ],
+      "name": "t:sections.image-banner.presets.name",
       "settings": {
-        "image_overlay_opacity": 40,
-        "image_height": "large",
-        "desktop_content_position": "bottom-center",
-        "show_text_box": false,
+        "image": "shopify:\/\/shop_images\/20241218141700_2x_abcbc8d8-29a6-48db-b46b-71aa52784bf8.png",
+        "image_mobile": "shopify:\/\/shop_images\/20241218141700_2x_dd5ced61-97f3-4c45-8fdb-c69a39b7748c.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
         "image_behavior": "none",
+        "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
-        "color_scheme": "scheme-3",
+        "show_text_box": true,
+        "background_opacity": 0.5,
+        "color_scheme": "",
+        "stack_images_on_mobile": true,
         "mobile_content_alignment": "center",
-        "stack_images_on_mobile": false,
-        "show_text_below": false
+        "show_text_below": true,
+        "mobile_container": true
       }
     },
-    "featured_collection": {
-      "type": "featured-collection",
+    "widget_multicolumn_8MxtgN": {
+      "type": "widget-multicolumn",
+      "blocks": {
+        "column_6Jihej": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Grocery_shop_collection._Vector_set_of_line_thin_online_shopping_E-commerce_icons_with_payment_mobile_shop_wallet_sale_gift_box_and_tags_symbols._Icon_7a42111e-09b9-4c0d-ae4b-d70f7b1136f2.png",
+            "title": "MOR CREDIT",
+            "text": "<p>Get a decision in seconds with no impact to your credit score.<br\/><\/p>",
+            "link_label": "APPLY NOW",
+            "link": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "column_XxPHpB": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/9_110x_1a2d0dd9-0fb8-41f2-aa8f-936b8b8f210e.png",
+            "title": "PRICE GUARANTEE",
+            "text": "<p>Get a 30-Day Price Guarantee & our<br\/>Double the Difference Guarantee<br\/><\/p>",
+            "link_label": "LEARN MORE",
+            "link": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen"
+          }
+        },
+        "column_P8LQKX": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Mor-Safeguard-logo.png",
+            "title": "FURNITURE PROTECTION",
+            "text": "<p>Life happens. Protect your investment<br\/>with SafeGuard<br\/><\/p>",
+            "link_label": "SEE WHAT'S COVERED",
+            "link": "shopify:\/\/pages\/store-locator"
+          }
+        },
+        "column_QM3AdM": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/customer_service_icon_5b56e9c3-aebb-404b-896d-7e67950dc87f.png",
+            "title": "CUSTOMER SERVICE",
+            "text": "<p>In-house design professionals turn your<br\/>house into your dream home<\/p>",
+            "link_label": "CONTACT US",
+            "link": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen"
+          }
+        }
+      },
+      "block_order": [
+        "column_6Jihej",
+        "column_XxPHpB",
+        "column_P8LQKX",
+        "column_QM3AdM"
+      ],
+      "name": "Icon multicolumn",
       "settings": {
-        "title": "Featured products",
-        "heading_size": "h2",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "collection": "all",
-        "products_to_show": 8,
-        "columns_desktop": 4,
-        "color_scheme": "scheme-1",
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
         "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "padding_top": 44,
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
         "padding_bottom": 36
+      }
+    },
+    "widget_discover_top_7iJxp4": {
+      "type": "widget-discover-top",
+      "blocks": {
+        "item_ykB8qg": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/13_2x_24e27965-0a37-4242-8773-c1e5888e6ed1.png"
+          }
+        },
+        "item_74dGpV": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/14_2x_cfc7ad94-0bc6-4df7-88d7-71bcc90a5562.png"
+          }
+        },
+        "item_3P7pwE": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/15_2x_40369428-7e83-45b9-b41e-9f2fc3ff473a.png"
+          }
+        },
+        "item_rWbUQF": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/16_2x_8e85e06c-0beb-44d3-9535-9ede0d655259.png"
+          }
+        },
+        "item_Ldkffw": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/17_2x_8049cbad-d7c6-4b7d-b862-d2c7747712b5.png"
+          }
+        },
+        "item_YmimxU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/18_2x_9ffa05e2-286f-4b08-a4ab-410ad776cd6f.png"
+          }
+        }
+      },
+      "block_order": [
+        "item_ykB8qg",
+        "item_74dGpV",
+        "item_3P7pwE",
+        "item_rWbUQF",
+        "item_Ldkffw",
+        "item_YmimxU"
+      ],
+      "name": "Discover Top",
+      "settings": {
+        "heading": "DISCOVER TOP MATTRESS BRANDS",
+        "alignment": "center"
+      }
+    },
+    "widget_why_love_cgxjQM": {
+      "type": "widget-why-love",
+      "blocks": {
+        "item_YTmQAU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/M4QL1QWJ4GVV2_2x_260a748a-072a-4040-814d-2b5539e2e9fe.png",
+            "title": "\"A rug that's as gorgeous as it is practical.\"",
+            "button_label": "SHOP THE MELROSE",
+            "button_url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_TWEENM": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Lexington_Atwood_Chair_2x_dcc2fdee-def2-42f5-804b-b2a018120b81.png",
+            "title": "\"A rug that's as gorgeous as it is practical.\"",
+            "button_label": "SHOP THE MELROSE",
+            "button_url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_AGGrCX": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/West_Coast_Home_Furniture_Stores_Mor_Furniture_for_Less_2x_b2809d46-8c30-44d1-903e-8ddcc7598bb0.png",
+            "title": "\"A rug that's as gorgeous as it is practical.\"",
+            "button_label": "SHOP THE MELROSE",
+            "button_url": "shopify:\/\/products\/brazil-sofa"
+          }
+        },
+        "item_MzfU6h": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/West_Coast_Home_Furniture_Stores_Mor_Furniture_for_Less_2x_b2809d46-8c30-44d1-903e-8ddcc7598bb0.png",
+            "title": "\"A rug that's as gorgeous as it is practical.\"",
+            "button_label": "SHOP THE MELROSE",
+            "button_url": "shopify:\/\/products\/brazil-sofa"
+          }
+        }
+      },
+      "block_order": [
+        "item_YTmQAU",
+        "item_TWEENM",
+        "item_AGGrCX",
+        "item_MzfU6h"
+      ],
+      "name": "Why Love Us",
+      "settings": {
+        "heading": "Why Love Us",
+        "description": "Read our five-star reviews and see why customers love us!",
+        "button_label": "Shop Now",
+        "button_url": "shopify:\/\/pages\/find-store",
+        "alignment": "center"
+      }
+    },
+    "widget_cards_k8PUcH": {
+      "type": "widget-cards",
+      "blocks": {
+        "card_TExC3L": {
+          "type": "card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/451545197_505217988618229_2564267096209359392_n_2x_2822a171-e41f-47a7-b59f-2352ebabdcae.png",
+            "title": "Photo by @thewallcasdc",
+            "link": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "card_L4kkEx": {
+          "type": "card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/453061455_404820202053863_6072242019271671217_n_2x_75e1fe4b-afe2-4ed6-9ed7-9a3d5df1600b.png",
+            "title": "Photo by @thewallcasdc",
+            "link": "shopify:\/\/products\/mia-reclining-sofa"
+          }
+        },
+        "card_hNmRVz": {
+          "type": "card",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/454847697_1510749592876894_3524762423033332717_n_2x_de6992cf-8a9c-4200-b354-62ac96cd7a81.png",
+            "title": "Photo by @thewallcasdc",
+            "link": "shopify:\/\/pages\/find-store"
+          }
+        }
+      },
+      "block_order": [
+        "card_TExC3L",
+        "card_L4kkEx",
+        "card_hNmRVz"
+      ],
+      "name": "Cards",
+      "settings": {
+        "header": "More collection cards",
+        "description": "<p>Share Your Photos, Get Inspired <a href=\"\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy\" title=\"Bellamy Sleigh Bed in Light Gray, Queen (Copy)\">#MorFurniture<\/a><\/p>",
+        "button_label": "Get Insprised",
+        "button_link": ""
+      }
+    },
+    "image_with_text_HadY3A": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_BPVb6r": {
+          "type": "heading",
+          "settings": {
+            "heading": "Give Mor",
+            "heading_size": "h1"
+          }
+        },
+        "text_wrLLef": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Mor Gives Back to the Community. Giving the opportunity to rise in our local communities through better sleep and comfort for all.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "button_bchgkC": {
+          "type": "button",
+          "settings": {
+            "button_label": "Learn More",
+            "button_link": "shopify:\/\/collections",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_BPVb6r",
+        "text_wrLLef",
+        "button_bchgkC"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/20241218174510_2x_c38924cf-833f-4a76-b5d8-0a83b7d230a6.png",
+        "height": "adapt",
+        "desktop_image_width": "large",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": true,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0,
+        "inline_padding_m": true
+      }
+    },
+    "widget_content_N8zNCV": {
+      "type": "widget-content",
+      "blocks": {
+        "content_GznB4T": {
+          "type": "content",
+          "settings": {
+            "title": "Get Mor from Your Home Furniture Store",
+            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.<\/p>"
+          }
+        },
+        "content_8nprHr": {
+          "type": "content",
+          "settings": {
+            "title": "Mor Home Furniture Store",
+            "body": "<p>When on the hunt for new home furniture, Mor Furniture for Less is the place to shop. Here at Mor Furniture for Less, we bring a sense of family to everything we do. We know what families want most out of a home furniture store: reliability, convenience, and most importantly, affordability.<br\/><br\/>However, you also want home furniture that is stylish and built to last. You need pieces that will stand up to the wear and tear of frequent use, the many holiday gatherings and get-togethers, family movie nights, slumber parties, and more. You need pieces that match your decor and complement the theme of your living space without feeling stuffy. That's precisely what Mor Furniture for Less provides.<\/p>"
+          }
+        },
+        "content_MNFQbK": {
+          "type": "content",
+          "settings": {
+            "title": "Why Shop Mor Home Furniture Store",
+            "body": "<p>We find that many casual shoppers become Mor Furniture for Less customers for life after purchasing home furniture from our friendly design associates. That's because here at Mor, we present several undeniable offers. Not only do we offer traditional price matching to ensure that if the sum of your total purchase is offered for less during the 30 days after receiving your merchandise, we will issue you an in-store credit for the difference, but we also feature a Double-the-Difference Guarantee. This guarantee states that should you find an identical piece of home furniture at a local competitor for less within 30 days after receiving your merchandise, we will give you back the difference as a store credit times two. Not many furniture stores can say that.<\/p>"
+          }
+        },
+        "content_W4jfdP": {
+          "type": "content",
+          "settings": {
+            "title": "Mor Furniture Store: Warranties & Protection Plans",
+            "body": "<p>Mor Furniture Store: Warranties & Protection Plans<\/p>"
+          }
+        },
+        "content_eWN69m": {
+          "type": "content",
+          "settings": {
+            "title": "Flexible Financing On Your West Coast Furniture",
+            "body": "<p>If you're looking into furniture leasing, be sure to check out our flexible financing options for those who qualify. Shop Mor Furniture for Less today, either in-person at one of our beautiful showrooms, outlets, or clearance centers, or browse products online from anywhere. Let's transform your house into a home.<\/p>"
+          }
+        },
+        "content_ypDwgb": {
+          "type": "content",
+          "settings": {
+            "title": "Mor Furniture for Less Delivery & Pickup",
+            "body": "<p>We offer three easy ways to get your furniture:<\/p><ul><li>In-store pickup<\/li><li>Doorstep delivery<\/li><li>White-glove delivery<\/li><\/ul><p>When you select our white-glove option, you can schedule delivery for a day you'll be home and let us take care of all the work. We'll remove old mattresses for free, haul away packaging, and arrange your new furniture just as you wish. You can also request doorstep delivery, and our drivers will bring your purchase to your home for you to set up at whatever time works best for you.<\/p>"
+          }
+        },
+        "content_ykzAxU": {
+          "type": "content",
+          "settings": {
+            "title": "Find a \"Mor Furniture Store Near Me\"",
+            "body": "<p>With nearly 40 locations throughout seven states, it's easy to find West Coast furniture at Mor Furniture for Less using our convenient store locator. Shop warehouses and showrooms in the following states:<\/p><ul><li>California<\/li><li>Washington<\/li><li>Oregon<\/li><li>Idaho<\/li><li>Arizona<\/li><li>Nevada<\/li><li>New Mexico<\/li><\/ul><p>You can also browse our online furniture store and order items for delivery to our covered regions. Pick from the same convenient options, including doorstep or white-glove delivery, to get your new furniture in the way that works for you.<\/p>"
+          }
+        },
+        "content_z9wzEz": {
+          "type": "content",
+          "settings": {
+            "title": "Washington",
+            "body": "<p>Mor Furniture for Less is proud to offer rock-bottom prices year-round with our double-the-difference guarantee*. However, that doesn't stop us from regularly running show-stopping doorbuster deals! Find special discounts on holiday weekends, seasonal steals and deals, and a large selection of furniture on sale every day of the week. Beautifying your home shouldn't break the bank; we're here to help you make it happen–without the hassle!<\/p>"
+          }
+        },
+        "content_Xw9Trq": {
+          "type": "content",
+          "settings": {
+            "title": "Shop Mor Furniture for Less Today",
+            "body": "<p>Shop Mor Furniture for Less today and see why customers are raving about their experience at our furniture stores! Our Google reviews speak for themselves. People say the Mor staff is \"amazing,\" \"kind,\" and \"welcoming.\" We're known for providing a great variety of items in all shapes, sizes, colors, and styles. Here, you'll find durable, elegant, fashionable furniture for every space.<br\/><br\/>From the largest homes to the smallest apartments, we have the items you need to complete the look you're going for. With complete furniture sets and the perfect finishing touches, there's nothing we don't have. Shop our line of accessories, including bedding and decorative accents, and make any place feel just like home.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_GznB4T",
+        "content_8nprHr",
+        "content_MNFQbK",
+        "content_W4jfdP",
+        "content_eWN69m",
+        "content_ypDwgb",
+        "content_ykzAxU",
+        "content_z9wzEz",
+        "content_Xw9Trq"
+      ],
+      "name": "Content",
+      "settings": {}
+    },
+    "newsletter_xQJdqf": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_Knj693": {
+          "type": "heading",
+          "settings": {
+            "heading": "SAVE $20",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_bp9hD9": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Subscribe to our newsletter and get $20 off your first purchase<\/p>"
+          }
+        },
+        "email_form_feM4TB": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_Knj693",
+        "paragraph_bp9hD9",
+        "email_form_feM4TB"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 72,
+        "padding_bottom": 68
       }
     }
   },
   "order": [
-    "image_banner",
-    "featured_collection"
+    "widget_banner_cYwmnf",
+    "widget_limited_sale_mGt7j4",
+    "widget_shop_best_w3KDym",
+    "widget_arrivals_zKXiGb",
+    "widget_credit_wix33V",
+    "widget_more_explore_LMP7qJ",
+    "widget_speak_d3NCaR",
+    "image_with_text_F3iCNL",
+    "widget_more_options_Uww98C",
+    "image_banner_CxHXe8",
+    "widget_multicolumn_8MxtgN",
+    "widget_discover_top_7iJxp4",
+    "widget_why_love_cgxjQM",
+    "widget_cards_k8PUcH",
+    "image_with_text_HadY3A",
+    "widget_content_N8zNCV",
+    "newsletter_xQJdqf"
   ]
 }
