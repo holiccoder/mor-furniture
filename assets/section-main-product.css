@@ -1633,6 +1633,58 @@ a.product__text {
     }
   }
 }
+@media screen and (min-width: 768px) and (max-width: 900px) {
+  
+  .product__action{
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 1rem;
+
+    .quantity{
+      width: 60%;
+      margin-right: 0;
+    }
+
+    .button{
+      min-width: 50%;
+    }
+
+    .product__wishlist{
+      margin-left: 0;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  
+  .product__action{
+
+    .quantity{
+      margin-right: 1rem;
+      width: calc(5rem / var(--font-body-scale) + var(--inputs-border-width) * 2);
+      min-height: calc((var(--inputs-border-width) * 2) + 3.4rem);
+    }
+
+    .quantity-label{
+      font-size: 12px;
+    }
+
+    .button {
+      flex: 1;
+      min-height: calc(3.4rem + var(--buttons-border-width) * 2);
+    }
+
+    .product__wishlist{
+      width: 3.6rem;
+      height: 3.6rem;
+      margin-left: 1rem;
+    }
+
+    .product-form__submit{
+      margin-bottom: 0;
+    }
+  }
+}
 
 .product__service{
   .product__service-wrapper{

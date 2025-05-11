@@ -29,7 +29,7 @@
         {%- endif -%}
       {% endfor %}
       <div class="container">
-        <common-swiper class="swiper-father">
+        <common-swiper class="swiper-father{% if index < 5 %} no-padding{% endif %}">
           <script type="application/json" data-swiper-config>
             {
               "slidesPerView": 1.6,
@@ -55,8 +55,10 @@
             <div class="swiper-wrapper">{{ slides }}</div>
             <div class="swiper-pagination medium:hide"></div>
           </div>
-          <div class="swiper-button-prev"></div>
-          <div class="swiper-button-next"></div>
+          {%- if index > 4 -%}
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          {%- endif -%}
         </common-swiper>
       </div>
     {%- endif -%}
