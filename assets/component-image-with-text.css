@@ -51,6 +51,19 @@
   .image-with-text__grid--reverse {
     flex-direction: row-reverse;
   }
+
+  .image-with-text .items-stretch{
+    align-items: stretch;
+  }
+  .image-with-text .items-top{
+    align-items: flex-start;
+  }
+  .image-with-text .items-middle{
+    align-items: center;
+  }
+  .image-with-text .items-bottom{
+    align-items: flex-end;
+  }
 }
 
 .image-with-text__media {

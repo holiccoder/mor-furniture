@@ -394,6 +394,9 @@
         "image_behavior": "none",
         "content_layout": "no-overlap",
         "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": true,
+        "page_width": 1840,
         "desktop_content_alignment": "left",
         "mobile_content_alignment": "center",
         "section_color_scheme": "",
@@ -772,7 +775,10 @@
         "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
-        "desktop_content_position": "top",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
         "desktop_content_alignment": "left",
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
@@ -866,32 +872,38 @@
       "name": "Content",
       "settings": {}
     },
-    "featured_collection": {
-      "type": "featured-collection",
+    "newsletter_xQJdqf": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_Knj693": {
+          "type": "heading",
+          "settings": {
+            "heading": "SAVE $20",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_bp9hD9": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Subscribe to our newsletter and get $20 off your first purchase<\/p>"
+          }
+        },
+        "email_form_feM4TB": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_Knj693",
+        "paragraph_bp9hD9",
+        "email_form_feM4TB"
+      ],
+      "name": "t:sections.newsletter.presets.name",
       "settings": {
-        "collection": "all",
-        "products_to_show": 8,
-        "title": "Featured products",
-        "heading_size": "h2",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "columns_desktop": 4,
-        "enable_desktop_slider": false,
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "color_scheme": "scheme-1",
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 44,
-        "padding_bottom": 36
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 72,
+        "padding_bottom": 68
       }
     }
   },
@@ -912,6 +924,6 @@
     "widget_cards_k8PUcH",
     "image_with_text_HadY3A",
     "widget_content_N8zNCV",
-    "featured_collection"
+    "newsletter_xQJdqf"
   ]
 }

@@ -31,7 +31,11 @@
         role="region"
         aria-label="{{ 'sections.header.announcement' | t }}"
         {{ section.blocks.first.shopify_attributes }}
+        style="flex-wrap: nowrap;"
       >
+        {% if section.settings.show_countdown %}
+        <countdown-timer data-end="{{ section.settings.end_time }}"></countdown-timer>
+        {% endif %}
         {%- if section.blocks.first.settings.text != blank -%}
           {%- if section.blocks.first.settings.link != blank -%}
             <a
@@ -41,9 +45,6 @@
           {%- endif -%}
           <p class="announcement-bar__message h5">
             <span>{{ section.blocks.first.settings.text | escape }}</span>
-            {%- if section.blocks.first.settings.link != blank -%}
-              {{- 'icon-arrow.svg' | inline_asset_content -}}
-            {%- endif -%}
           </p>
           {%- if section.blocks.first.settings.link != blank -%}
             </a>
@@ -159,6 +160,9 @@
         </localization-form>
       {%- endif -%}
     </div>
+    {%- if section.settings.show_guide -%}
+      {%- render 'guide-icons', section: section -%}
+    {%- endif -%}
   </div>
 </div>
 
@@ -227,6 +231,24 @@
       "default": false,
       "label": "t:sections.announcement-bar.settings.enable_language_selector.label",
       "info": "t:sections.announcement-bar.settings.enable_language_selector.info"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_guide",
+      "default": false,
+      "label": "Show guide"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_countdown",
+      "default": false,
+      "label": "Show countdown"
+    },
+    {
+      "type": "text",
+      "id": "end_time",
+      "label": "End time",
+      "info": "ex: 2018/08/08 08:00:00"
     }
   ],
   "blocks": [

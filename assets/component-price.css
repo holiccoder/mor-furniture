@@ -125,6 +125,7 @@
   gap: 1.2rem;
   align-items: center;
   border-radius: 4rem;
+  margin-bottom: 0.8rem;
   justify-content: center;
   padding: 8px 3rem 8px 2rem;
   background-color: rgb(var(--color-foreground));
@@ -161,6 +162,7 @@
 
   .price-saving{
     gap: 0.8rem;
+    margin-bottom: 0;
     padding: 6px 1.6rem 6px 1.2rem;
 
     .svg-wrapper {

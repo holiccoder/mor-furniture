@@ -9,6 +9,7 @@ class PredictiveSearch extends SearchForm {
     this.searchTerm = '';
 
     this.setupEventListeners();
+    setTimeout(() => { this.predictiveSearchResults.classList.remove("hidden") });
   }
 
   setupEventListeners() {

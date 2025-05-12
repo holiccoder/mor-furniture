@@ -216,14 +216,14 @@ product-info {
 }
 
 .shopify-payment-button__button {
-  font-size: 1.5rem;
+  font-size: 1.8rem;
   letter-spacing: 0.1rem;
 }
 
 /* Product info */
 
 .product__info-container > * + * {
-  margin: 1.5rem 0;
+  margin: 1.8rem 0;
 }
 
 .product__info-container iframe {
@@ -286,7 +286,8 @@ a.product__text {
 }
 
 .product .price__container {
-  margin-bottom: 0.5rem;
+  margin-bottom: 1.8rem;
+  line-height: 1;
 }
 
 .product .price dl {
@@ -312,7 +313,7 @@ a.product__text {
   }
 
   .product__info-container .price--on-sale .price-item--regular {
-    font-size: 1.6rem;
+    font-size: 1.5rem;
   }
 
   .product__info-container > *:first-child {
@@ -1576,6 +1577,60 @@ a.product__text {
 
   .product-form__submit{
     margin-bottom: 0;
+    --buttons-radius: 2px;
+    --buttons-radius-outset: 2px;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 900px) {
+  
+  .product__action{
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 1rem;
+
+    .quantity{
+      width: 60%;
+      margin-right: 0;
+    }
+
+    .button{
+      min-width: 50%;
+    }
+
+    .product__wishlist{
+      margin-left: 0;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  
+  .product__action{
+
+    .quantity{
+      margin-right: 1rem;
+      width: calc(5rem / var(--font-body-scale) + var(--inputs-border-width) * 2);
+      min-height: calc((var(--inputs-border-width) * 2) + 3.4rem);
+    }
+
+    .quantity-label{
+      font-size: 12px;
+    }
+
+    .button {
+      flex: 1;
+      min-height: calc(3.4rem + var(--buttons-border-width) * 2);
+    }
+
+    .product__wishlist{
+      width: 3.6rem;
+      height: 3.6rem;
+      margin-left: 1rem;
+    }
+
+    .product-form__submit{
+      margin-bottom: 0;
+    }
   }
 }
 @media screen and (min-width: 768px) and (max-width: 900px) {
@@ -1770,6 +1825,17 @@ a.product__text {
     max-height: 18rem;
     overflow: hidden;
     transition: all .3s;
+    font-size: 2rem;
+    line-height: 2.8rem;
+
+    a{
+      color: var(--main-color);
+    }
+
+    div:empty{
+      display: block;
+      min-height: 2.8rem;
+    }
   }
 
   .description-footer{

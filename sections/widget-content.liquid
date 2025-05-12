@@ -18,6 +18,10 @@
 {% stylesheet 'scss' %}
   .widget-content {
 
+    .content-wrapper{
+      padding: 0 7rem;
+    }
+
     h2{
       font-size: 30px;
       line-height: 1.3;
@@ -27,6 +31,23 @@
     .content-body {
       font-size: 20px;
       line-height: 1.3;
+    }
+  }
+
+  @media screen and (max-width: 768px){
+    .widget-content {
+
+      .content-wrapper{
+        padding: 0;
+      }
+  
+      h2{
+        font-size: 15px;
+      }
+  
+      .content-body {
+        font-size: 12px;
+      }
     }
   }
 {% endstylesheet %}

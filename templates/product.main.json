@@ -59,6 +59,7 @@
         },
         "service_cjcQEn": {
           "type": "service",
+          "disabled": true,
           "settings": {
             "image": "shopify:\/\/shop_images\/delivery_2x_ab49ecb7-bbef-4c6f-a335-db7802ba921e.png",
             "title": "White Glove Delivery",
@@ -172,13 +173,15 @@
         "layout": "text_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
-        "desktop_content_position": "top",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "middle",
         "desktop_content_alignment": "left",
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
         "padding_top": 36,
         "padding_bottom": 36,
+        "inline_padding": false,
         "padding_top_m": 0,
         "padding_bottom_m": 0,
         "inline_padding_m": true

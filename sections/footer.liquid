@@ -88,15 +88,33 @@
                     </div>
                   {%- when 'link_list' -%}
                     {%- if block.settings.menu != blank -%}
-                      <ul class="footer-block__details-content list-unstyled">
+                      <ul class="footer-block__details-menu footer-block__details-content list-unstyled">
                         {%- for link in block.settings.menu.links -%}
                           <li>
-                            <a
-                              href="{{ link.url }}"
-                              class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}"
-                            >
-                              {{ link.title | escape }}
-                            </a>
+                            <div class="footer-block__menu-header">
+                              <a
+                                href="{{ link.url }}"
+                                class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}"
+                              >
+                                {{ link.title | escape }}
+                              </a>
+                            </div>
+                            {%- if link.links != blank -%}
+                              <div class="footer-block__details-submenu">
+                                <ul class="footer-block__details-submenu-list list-unstyled">
+                                  {%- for link in link.links -%}
+                                    <li>
+                                      <a
+                                        href="{{ link.url }}"
+                                        class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}"
+                                      >
+                                        {{ link.title | escape }}
+                                      </a>
+                                    </li>
+                                  {%- endfor -%}
+                                </ul>
+                              </div>
+                            {%- endif -%}
                           </li>
                         {%- endfor -%}
                       </ul>
@@ -128,6 +146,23 @@
                       {%- if settings.brand_description != blank -%}
                         <div class="rte">{{ settings.brand_description }}</div>
                       {%- endif -%}
+                      {%- if block.settings.show_social and has_social_icons -%}
+                        {%- render 'social-icons', class: 'footer__list-social' -%}
+                      {%- endif -%}
+                    </div>
+                  {%- when 'contact' -%}
+                    <div class="footer-block__contact-info">
+                      <h2>Contact Us</h2>
+                      <div class="footer-block__contact-content">
+                        <div class="contact-item">
+                          <span class="svg-wrapper">{{ 'icon-phone.svg' | inline_asset_content }}</span>
+                          <a href="tel: block.settings.phone">{{ block.settings.phone_text | replace: "[phone]", block.settings.phone }}</a>
+                        </div>
+                        <div class="contact-item">
+                          <span class="svg-wrapper">{{ 'icon-location.svg' | inline_asset_content }}</span>
+                          <div>{{ block.settings.store }}</div>
+                        </div>
+                      </div>
                       {%- if block.settings.show_social and has_social_icons -%}
                         {%- render 'social-icons', class: 'footer__list-social' -%}
                       {%- endif -%}
@@ -302,15 +337,13 @@
         <small class="copyright__content"
           >&copy; {{ 'now' | date: '%Y' }}, {{ shop.name | link_to: routes.root_url -}}
         </small>
-        <small class="copyright__content">{{ powered_by_link }}</small>
+        {% comment %} <small class="copyright__content">{{ powered_by_link }}</small> {% endcomment %}
         {%- if section.settings.show_policy -%}
           <ul class="policies list-unstyled">
             {%- for policy in shop.policies -%}
               {%- if policy != blank -%}
                 <li>
-                  <small class="copyright__content"
-                    ><a href="{{ policy.url }}">{{ policy.title | escape }}</a></small
-                  >
+                  <small class="copyright__content"><a href="{{ policy.url }}">{{ policy.title | escape }}</a></small>
                 </li>
               {%- endif -%}
             {%- endfor -%}
@@ -360,6 +393,37 @@
           "default": true,
           "label": "t:sections.footer.blocks.brand_information.settings.show_social.label",
           "info": "t:sections.footer.blocks.brand_information.settings.show_social.info"
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "name": "Contact Us",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_social",
+          "default": true,
+          "label": "t:sections.footer.blocks.brand_information.settings.show_social.label",
+          "info": "t:sections.footer.blocks.brand_information.settings.show_social.info"
+        },
+        {
+          "type": "textarea",
+          "id": "phone_text",
+          "label": "Phone text",
+          "default": "Call or text us at [phone]"
+        },
+        {
+          "type": "text",
+          "id": "phone",
+          "label": "Phone",
+          "default": "866-466-7435"
+        },
+        {
+          "type": "textarea",
+          "id": "store",
+          "label": "Store text",
+          "default": "Find a Store"
         }
       ]
     },
