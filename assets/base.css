@@ -13,6 +13,16 @@
   src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/BebasNeue-1.otf?v=1746503222);
 }
 
+@font-face {
+  font-family: Avenir Next LT Pro Demi;
+  src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/AvenirNextLTPro-Demi.otf?v=1747656759);
+}
+
+@font-face {
+  font-family: Avenir Next LT Pro Regular;
+  src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Avenir_Next_LT_Pro_Regular.otf?v=1747656759);
+}
+
 product-collect{
   display: inline-block;
   font-size: 0px;
