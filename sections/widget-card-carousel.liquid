@@ -1,8 +1,5 @@
 <div class="widget-card-carousel">
   <div class="page-width">
-    <div class="section-heading">
-      <h2>{{ section.settings.heading }}</h2>
-    </div>
     <div class="carousel-container">
       <common-swiper class="shop-best-wrapper swiper-father">
         <script type="application/json" data-swiper-config>
@@ -24,11 +21,22 @@
                 "spaceBetween": 16
               }
             },
+            "navigation": {
+              "nextEl": ".swiper-button-next",
+              "prevEl": ".swiper-button-prev"
+            },
             "scrollbar": {
               "el": ".swiper-scrollbar"
             }
           }
         </script>
+        <div class="section-heading">
+          <h2>{{ section.settings.heading }}</h2>
+          <div class="swiper-button">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        </div>
         <div class="swiper">
           <div class="swiper-wrapper">
             {% for block in section.blocks %}
@@ -65,6 +73,37 @@
 {% stylesheet 'scss' %}
   .widget-card-carousel {
 
+    .section-heading{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .swiper-button{
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+    }
+
+    .swiper-button-prev, .swiper-button-next{
+      position: static;
+      width: 42px;
+      height: 42px;
+      margin: 0;
+      border-radius: 0px;
+      background: none;
+      color: #707070;
+
+      &:hover{
+        color: #fff;
+        background: #707070;
+      }
+
+      &::after{
+        font-size: 20px;
+      }
+    }
+
     .swiper-scrollbar{
       position: static;
       width: 100%;
@@ -95,6 +134,38 @@
       }
       .carousel-container{
         padding: 0 0 3rem;
+      }
+      .section-heading{
+        gap: 1.6rem;
+      }
+      .swiper-button{
+        gap: 1rem;
+      }
+      .swiper-button-prev, .swiper-button-next{
+        width: 32px;
+        height: 32px;
+
+        &::after{
+          font-size: 16px; 
+        }
+      }
+      .swiper-slide{
+        padding-bottom: 4px;
+        padding-left: 4px;
+      }
+      .carousel-inner{
+        background: #FFFFFF;
+        overflow: hidden;
+        text-align: center;
+        border-radius: 4px;
+        box-shadow: 0px 2px 2px 1px rgba(0,0,0,0.16);
+      }
+
+      h3{
+        font-size: 14px;
+        margin: 0px;
+        line-height: 1;
+        padding: 1.2rem 0;
       }
     }
   }

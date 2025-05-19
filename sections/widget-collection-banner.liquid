@@ -44,7 +44,7 @@
           </div>
         {%- endif -%}
       {%- endif -%}
-      <div class="banner-content {{ section.settings.content_position }}" style="--title-font-size: {{ section.settings.title_font_size }}px;">
+      <div class="banner-content {{ section.settings.content_position }}" style="--title-font-size: {{ section.settings.title_font_size }}px;--text-color: {{ section.settings.text_color }}">
         <div class="page-width">
           <div class="banner-title text-center{% if section.settings.show_title_wrapper %} title-wrapper{% endif %}">
             <h2 class="h1">{{ section.settings.title | default: collection.title }}</h2>
@@ -92,23 +92,22 @@
 
     h2{
       font-size: var(--title-font-size, 40px);
-      color: #FFFFFC;
+      color: var(--text-color, #FFFFFC);
       line-height: calc(var(--title-font-size, 40px) * 1.4);
       margin: 0;
       display: inline-block;
     }
 
     .title-wrapper h2{
-      padding: 8px 3.6rem;
+      padding: 11px 3.6rem;
       background-color: #fff;
       border-radius: 100px;
-      color: var(--color-foreground-hex);
     }
 
     .banner-description{
       font-weight: 500;
       font-size: 25px;
-      color: #FFFFFC;
+      color: var(--text-color, #FFFFFC);
       line-height: 35px;
       margin: 8px 0 0;
     }
@@ -183,6 +182,12 @@
           { "value": "middle", "label": "Middle" },
           { "value": "bottom", "label": "Bottom" }
         ]
+      },
+      {
+        "type": "color",
+        "id": "text_color", 
+        "label": "Text color",
+        "default": "#FFFFFC"
       },
       {
         "type": "checkbox",

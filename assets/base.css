@@ -157,8 +157,8 @@ body:has(.section-header .drawer-menu) .announcement-bar-section .page-width {
 }
 
 .utility-bar__grid.page-width {
-  padding-left: 3rem;
-  padding-right: 3rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
 }
 
 @media screen and (min-width: 768px) {
@@ -2160,6 +2160,12 @@ input[type='checkbox'] {
   line-height: calc(1 + 0.1 / var(--font-body-scale));
 }
 
+@media screen and (max-width: 768px) {
+  .cart-count-bubble{
+    top: 0.4rem;
+  }
+}
+
 /* utility-bar */
 .utility-bar {
   height: 100%;
@@ -2317,10 +2323,17 @@ input[type='checkbox'] {
 
 .announcement-bar__message {
   text-align: center;
-  padding: 1rem 0;
+  padding: 0.7rem 0;
   margin: 0;
+  font-size: 1.1rem;
   letter-spacing: 0.1rem;
   min-height: 3.8rem;
+}
+
+@media screen and (min-width: 768px)  {
+  .announcement-bar__message {
+    font-size: 2rem;
+  }
 }
 
 .announcement-bar-slider--fade-in-next .announcement-bar__message,
@@ -2521,7 +2534,7 @@ input[type='checkbox'] {
 
 .header__heading-link {
   display: inline-block;
-  padding: 0.75rem;
+  padding: 0 0.75rem;
   text-decoration: none;
   word-break: break-word;
 }
@@ -2548,7 +2561,7 @@ input[type='checkbox'] {
 
 @media screen and (max-width: 768px) {
   .header__heading-logo-wrapper{
-    width: 10.6rem;
+    width: 8.6rem;
   }
 }
 
@@ -2640,8 +2653,15 @@ a.header__icon{
 }
 
 .header__icon .svg-wrapper {
-  width: 3rem;
-  height: 3rem;
+  width: 2.4rem;
+  height: 2.4rem;
+}
+
+@media screen and (min-width: 768px)  {
+  .header__icon .svg-wrapper {
+    width: 3rem;
+    height: 3rem;
+  }
 }
 
 .header__icon::after {
@@ -2654,10 +2674,17 @@ a.header__icon{
 }
 
 .header__icon .icon {
-  height: 3rem;
-  width: 3rem;
+  height: 2.4rem;
+  width: 2.4rem;
   fill: rgb(var(--color-foreground));
   vertical-align: middle;
+}
+
+@media screen and (min-width: 768px)  {
+  .header__icon .icon {
+    height: 3rem;
+    width: 3rem;
+  }
 }
 
 .header__icon,
@@ -2666,10 +2693,15 @@ a.header__icon{
   width: 4.4rem;
   padding: 0;
 }
+@media screen and (max-width: 768px)  {
+  .header__icon,
+  .header__icon--cart .icon {
+    width: 3.4rem;
+  }
+}
 
 .header__icon--cart {
   position: relative;
-  margin-right: -1.2rem;
 }
 
 .header__icon--menu[aria-expanded='true']::before {
@@ -3837,4 +3869,13 @@ common-swiper{
     width: 2.8rem;
     height: 2.8rem;
   }
+}
+
+
+.wishlist-badge{
+  position: absolute;
+  z-index: 1;
+  top: 1.6rem;
+  right: 2rem;
+  font-size: 0px;
 }

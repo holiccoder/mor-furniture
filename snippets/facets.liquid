@@ -48,11 +48,11 @@
               class="facets__wrapper"
             {% endif %}
           >
-            {%- if filter_type == 'horizontal' and results.filters != empty -%}
+            {% comment %} {%- if filter_type == 'horizontal' and results.filters != empty -%}
               <h2 class="facets__heading caption-large text-body" id="verticalTitle" tabindex="-1">
                 {{ 'products.facets.filter_by_label' | t }}
               </h2>
-            {%- endif -%}
+            {%- endif -%} {% endcomment %}
             {% comment %} Pills are right below the title for filter type vertical {% endcomment %}
             {%- if filter_type == 'vertical' -%}
               <div class="active-facets active-facets-desktop">
@@ -132,6 +132,9 @@
                     {% if filter_type == 'vertical' and forloop.index == 1 %}
                       open
                     {% endif %}
+                    {% if filter.label == "Availability" %}
+                      hidden1 open data-availability="true"
+                    {% endif %}
                   >
                     <summary
                       class="facets__summary caption-large focus-offset"
@@ -151,7 +154,7 @@
                             {{ 'products.facets.filter_and_operator_subtitle' | t }}
                           </span>
                         {%- endif -%}
-                        {{- 'icon-caret.svg' | inline_asset_content -}}
+                        {{- 'icon-plus.svg' | inline_asset_content -}}
                       </div>
                     </summary>
                     <div
@@ -231,7 +234,8 @@
                                       product_form_id: 'FacetFiltersForm',
                                       swatch: value.swatch,
                                       checked: value.active,
-                                      disabled: is_disabled
+                                      disabled: is_disabled,
+                                      show_checkbox: true
                                     %}
                                   </div>
 
@@ -307,7 +311,7 @@
                     <summary class="facets__summary caption-large focus-offset">
                       <div>
                         <span>{{ filter.label | escape }}</span>
-                        {{- 'icon-caret.svg' | inline_asset_content -}}
+                        {{- 'icon-plus.svg' | inline_asset_content -}}
                       </div>
                     </summary>
                     <div
@@ -411,7 +415,7 @@
                     {%- endfor -%}
                   </select>
                   <span class="svg-wrapper">
-                    {{- 'icon-caret.svg' | inline_asset_content -}}
+                    {{- 'icon-plus.svg' | inline_asset_content -}}
                   </span>
                 </div>
               </div>
@@ -447,7 +451,7 @@
       <summary class="mobile-facets__open-wrapper focus-offset">
         <span class="mobile-facets__open{% if filter_type == 'drawer' and enable_filtering == false %} medium-hide large-up-hide{% endif %}">
           <span class="svg-wrapper">
-            {{- 'icon-filter.svg' | inline_asset_content -}}
+            {{- 'icon-new-filter.svg' | inline_asset_content -}}
           </span>
           <span class="mobile-facets__open-label button-label medium-hide large-up-hide">
             {%- if enable_filtering and enable_sorting -%}
@@ -744,7 +748,7 @@
                           {%- endfor -%}
                         </select>
                         <span class="svg-wrapper">
-                          {{- 'icon-caret.svg' | inline_asset_content -}}
+                          {{- 'icon-plus.svg' | inline_asset_content -}}
                         </span>
                       </div>
                     </div>
@@ -851,7 +855,7 @@
                 {%- endfor -%}
               </select>
               <span class="svg-wrapper">
-                {{- 'icon-caret.svg' | inline_asset_content -}}
+                {{- 'icon-plus.svg' | inline_asset_content -}}
               </span>
             </div>
           </div>

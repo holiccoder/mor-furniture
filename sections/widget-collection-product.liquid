@@ -7,8 +7,8 @@
       {% endif %}
     </div>
     {% if section.settings.collection != blank and section.settings.collection.products.size > 0 %}
-    <div class="shop_best-container">
-      <common-swiper class="shop-best-wrapper swiper-father">
+    <div>
+      <common-swiper class="swiper-father">
         <script type="application/json" data-swiper-config>
           {
             "slidesPerView": {{ section.settings.mobile_slides }},
