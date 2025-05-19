@@ -24,7 +24,9 @@
         "show_social": false,
         "enable_country_selector": false,
         "enable_language_selector": false,
-        "show_guide": true
+        "show_guide": true,
+        "show_countdown": true,
+        "end_time": " 2025\/08\/08 08:00:00"
       }
     },
     "header": {
@@ -35,7 +37,8 @@
           "settings": {
             "menu_name": "Living Room",
             "image": "shopify:\/\/shop_images\/8.png",
-            "title": "Hawk Accent Chair Starting At $150"
+            "title": "Hawk Accent Chair Starting At $150",
+            "link": ""
           }
         },
         "menu_image_ayDCRm": {
@@ -43,7 +46,8 @@
           "settings": {
             "menu_name": "Living Room",
             "image": "shopify:\/\/shop_images\/8.png",
-            "title": "Hawk Accent Chair Starting At $150"
+            "title": "Hawk Accent Chair Starting At $150",
+            "link": ""
           }
         },
         "menu_image_tk9bHV": {
@@ -51,7 +55,8 @@
           "settings": {
             "menu_name": "Living Room",
             "image": "shopify:\/\/shop_images\/8.png",
-            "title": "Hawk Accent Chair Starting At $150"
+            "title": "Hawk Accent Chair Starting At $150",
+            "link": ""
           }
         }
       },

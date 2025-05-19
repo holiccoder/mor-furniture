@@ -19,6 +19,7 @@
         "title_font_size": 40,
         "description": "Step into your living room, where comfort meets style",
         "content_position": "bottom",
+        "text_color": "#fffffc",
         "show_title_wrapper": false
       }
     },
@@ -211,6 +212,7 @@
         "title_font_size": 35,
         "description": "Discover the latest trends and styles from our local design",
         "content_position": "top",
+        "text_color": "#2b2b2b",
         "show_title_wrapper": true
       }
     },

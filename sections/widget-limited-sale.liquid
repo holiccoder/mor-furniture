@@ -28,14 +28,15 @@
           {% for block in section.blocks %}
             <div class="swiper-slide limited-item-{{ block.type }}">
               <div class="limited-item">
-                <a href="{{ block.settings.url }}">
-                  <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
-                    <img src="{{ block.settings.image | image_url: width: 428 }}" alt="{{ block.settings.title }}" width="214" height="{{ 214 | divided_by: block.settings.image.aspect_ratio }}">
-                  </div>
-                  {%- if block.type == "item" -%}
-                    <h3>{{ block.settings.title }}</h3>
-                  {%- endif -%}
-                </a>
+                {% if block.settings.url != blank %}
+                <a href="{{ block.settings.url }}" class="full-link"></a>
+                {% endif %}
+                <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                  <img src="{{ block.settings.image | image_url: width: 428 }}" alt="{{ block.settings.title }}" width="214" height="{{ 214 | divided_by: block.settings.image.aspect_ratio }}">
+                </div>
+                {%- if block.type == "item" -%}
+                  <h3>{{ block.settings.title }}</h3>
+                {%- endif -%}
               </div>
             </div>
           {% endfor %}
@@ -54,16 +55,12 @@
     }
 
     .limited-item{
+      background: #fff;
       text-align: center;
-    }
-
-    a{
-      display: block;
-      text-underline-offset: 0.5rem;
 
       &:hover{
-        h3, &{
-          color: var(--main-color); 
+        h3{
+          color: var(--main-color);
         }
       }
     }
@@ -72,10 +69,9 @@
       font-size: 15px;
       margin: 1.4rem 0 0;
       padding: 0 0 1.4rem;
-    }
-
-    .limited-item{
-      background: #fff;
+      text-decoration: underline;
+      text-underline-offset: 0.6rem;
+      text-decoration-color: currentColor;
     }
   }
 
