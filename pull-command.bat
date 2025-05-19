@@ -1,1 +1,0 @@
-theme get --password=shptka_268e116b3a0913e590b5a3beefabbbee --store=mor-furniture.myshopify.com --themeid=144291594430
