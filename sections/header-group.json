@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "name": "t:sections.header.name",
   "type": "header",
@@ -24,7 +33,9 @@
         "show_social": false,
         "enable_country_selector": false,
         "enable_language_selector": false,
-        "show_guide": true
+        "show_guide": true,
+        "show_countdown": true,
+        "end_time": " 2025\/08\/08 08:00:00"
       }
     },
     "header": {
@@ -36,6 +47,7 @@
             "menu_name": "Living Room",
             "image": "shopify:\/\/shop_images\/8.png",
             "title": "Hawk Accent Chair Starting At $150",
+            "link": ""
           }
         },
         "menu_image_ayDCRm": {
@@ -44,6 +56,7 @@
             "menu_name": "Living Room",
             "image": "shopify:\/\/shop_images\/8.png",
             "title": "Hawk Accent Chair Starting At $150",
+            "link": ""
           }
         },
         "menu_image_tk9bHV": {
@@ -52,6 +65,7 @@
             "menu_name": "Living Room",
             "image": "shopify:\/\/shop_images\/8.png",
             "title": "Hawk Accent Chair Starting At $150",
+            "link": ""
           }
         }
       },

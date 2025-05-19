@@ -1,3 +1,50 @@
+class FacetFilterAvailability extends HTMLElement {
+  constructor() {
+    super();
+    
+    this.availabilityFilter = document.querySelector('facet-filters-form details[data-availability="true"]');
+    if(!this.availabilityFilter) return;
+
+    this.items = this.querySelectorAll('.filter__availability-item');
+    this.items.forEach((item) => {
+      item.addEventListener('click', this.onClick.bind(this));
+    });
+  }
+
+  onClick(event){
+    if(event.currentTarget.classList.contains('active')) return;
+    this.items.forEach((item) => {
+      item.classList.remove('active');
+    });
+    event.currentTarget.classList.add('active');
+
+    const setCheckboxes = (condition) => {
+      this.availabilityFilter.querySelectorAll('input[type="checkbox"]').forEach((checkbox) => {
+        checkbox.checked = condition(checkbox);
+      });
+    };
+
+    const coor = event.currentTarget.dataset.coor;
+    switch (coor) {
+      case "all":
+        setCheckboxes(() => false);
+        break;
+      case "in-stock":
+        setCheckboxes((checkbox) => checkbox.value === "1");
+        break;
+      case "out-of-stock":
+        setCheckboxes((checkbox) => checkbox.value === "0");
+        break;
+    }
+
+    // 模拟触发facet-filters-form表单的input事件
+    const inputEvent = new Event('input', { bubbles: true });
+    document.querySelector("facet-filters-form form").dispatchEvent(inputEvent);
+  }
+}
+
+customElements.define('facet-filter-availability', FacetFilterAvailability);
+
 class FacetFiltersForm extends HTMLElement {
   constructor() {
     super();

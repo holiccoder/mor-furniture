@@ -1,0 +1,120 @@
+<div class="widget-breadcrumbs" style="--margin-inline: {{ section.settings.margin_inline }}px;--background-color: {{ section.settings.background_color }};">
+  <div class="page-width">
+    {% unless template.name == 'index' or template.name == 'cart' %}
+      <nav class="breadcrumbs" role="navigation" aria-label="breadcrumbs">
+        <a href="{{ routes.root_url }}" title="Home">Home</a>
+    
+        {% if template.name == 'product' %}
+    
+          {% if collection %}
+            <span class="breadcrumb__divider" aria-hidden="true">></span>
+            {% capture url %}{{ routes.collections_url }}/{{ collection.handle }}{% endcapture %}
+            {{ collection.title | link_to: url }}
+          {% endif %}
+    
+          <span class="breadcrumb__divider" aria-hidden="true">></span>
+          <span>{{ product.title }}</span>
+
+          {% if product.tags.first != null %}
+            <span>/ {{ product.tags.first }}</span>
+          {% endif %}
+    
+        {% elsif template.name == 'collection' and collection.handle %}
+          <span class="breadcrumb__divider" aria-hidden="true">></span>
+          {% capture url %}{{ routes.collections_url }}/{{ collection.handle }}{% endcapture %}
+          {{ collection.title | link_to: url }}
+    
+        {% elsif template.name == 'blog' %}
+    
+          <span class="breadcrumb__divider" aria-hidden="true">></span>
+          {{ blog.title | link_to: blog.url }}
+    
+        {% elsif template.name == 'article' %}
+    
+          <span class="breadcrumb__divider" aria-hidden="true">></span>
+          {{ blog.title | link_to: blog.url }}
+    
+        {% elsif template.name == 'page' %}
+    
+          <span class="breadcrumb__divider" aria-hidden="true">></span>
+          <span>{{ page.title }}</span>
+    
+        {% elsif template.name == 'search' %}
+    
+          <span class="breadcrumb__divider" aria-hidden="true">></span>
+          <span>Search</span>
+    
+        {% else %}
+    
+          <span class="breadcrumb__divider" aria-hidden="true">></span>
+          <span>{{ section.settings.text }}</span>
+    
+        {% endif %}
+      </nav>
+    {% endunless %}
+  </div>
+</div>
+
+{% stylesheet 'scss' %}
+  .widget-breadcrumbs {
+    background-color: var(--background-color);
+
+    .breadcrumbs{
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 12px 0;
+
+      a, span{
+        font-size: 20px;
+        color: #333333;
+        font-weight: 400;
+        line-height: 1;
+        text-decoration: none;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .widget-breadcrumbs {
+      .page-width{
+        margin-inline: 0;
+      }
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "Breadcrumbs",
+    "class": "breadcrumbs",
+    "settings": [
+      {
+        "type": "text",
+        "id": "text",
+        "label": "Text",
+        "default": "Breadcrumbs"
+      },
+      {
+        "type": "color",
+        "id": "background_color",
+        "label": "Background color",
+        "default": "#f5f5f5"
+      },
+      {
+        "type": "range",
+        "id": "margin_inline",
+        "label": "Margin inline",
+        "default": 70,
+        "min": 0,
+        "max": 400,
+        "step": 10
+      }
+    ],
+    "presets": [
+      {
+        "name": "Breadcrumbs"
+      }
+    ]
+  }
+{% endschema %}

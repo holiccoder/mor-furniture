@@ -33,7 +33,9 @@
         {{ section.blocks.first.shopify_attributes }}
         style="flex-wrap: nowrap;"
       >
-        <countdown-timer data-end="2025/05/08 20:00:00"></countdown-timer>
+        {% if section.settings.show_countdown %}
+        <countdown-timer data-end="{{ section.settings.end_time }}"></countdown-timer>
+        {% endif %}
         {%- if section.blocks.first.settings.text != blank -%}
           {%- if section.blocks.first.settings.link != blank -%}
             <a
@@ -41,7 +43,7 @@
               class="announcement-bar__link link link--text focus-inset animate-arrow"
             >
           {%- endif -%}
-          <p class="announcement-bar__message h5">
+          <p class="announcement-bar__message">
             <span>{{ section.blocks.first.settings.text | escape }}</span>
           </p>
           {%- if section.blocks.first.settings.link != blank -%}
@@ -235,6 +237,18 @@
       "id": "show_guide",
       "default": false,
       "label": "Show guide"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_countdown",
+      "default": false,
+      "label": "Show countdown"
+    },
+    {
+      "type": "text",
+      "id": "end_time",
+      "label": "End time",
+      "info": "ex: 2018/08/08 08:00:00"
     }
   ],
   "blocks": [

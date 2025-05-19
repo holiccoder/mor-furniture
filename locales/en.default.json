@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "general": {
     "password_page": {
@@ -188,8 +197,8 @@
       "clear": "Clear",
       "clear_all": "Remove all",
       "from": "From",
-      "filter_and_sort": "Filter and sort",
-      "filter_by_label": "Filter:",
+      "filter_and_sort": "Filter",
+      "filter_by_label": "Hlide Filter",
       "filter_button": "Filter",
       "filters_selected": {
         "one": "{{ count }} selected",
@@ -204,8 +213,8 @@
         "other": "{{ product_count }} of {{ count }} products"
       },
       "product_count_simple": {
-        "one": "{{ count }} product",
-        "other": "{{ count }} products"
+        "one": "{{ count }} item",
+        "other": "{{ count }} items"
       },
       "reset": "Reset",
       "sort_button": "Sort",

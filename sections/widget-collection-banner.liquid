@@ -1,0 +1,203 @@
+
+{%- liquid
+  assign fetch_priority = 'auto'
+  if section.index == 1
+    assign fetch_priority = 'high'
+  endif
+-%}
+
+<div class="widget-collection-banner">
+  <div class="banner-wrapper">
+    <div class="banner-media{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+      {%- if section.settings.image != blank -%}
+        <div class="skeleton-image{% if section.settings.image_mobile != blank %} small:hide{% endif %}" style="--ratio: {{ 100 | divided_by: section.settings.image.aspect_ratio }}%;">
+          {%- liquid
+            assign image_height = section.settings.image.width | divided_by: section.settings.image.aspect_ratio
+          -%}
+          {{
+            section.settings.image
+            | image_url: width: 3840
+            | image_tag:
+              width: section.settings.image.width,
+              height: image_height,
+              sizes: '100vw',
+              widths: '750, 1100, 1500, 1780, 2000, 3000, 3840',
+              fetchpriority: fetch_priority
+          }}
+        </div>
+
+        {%- if section.settings.image_mobile != blank -%}
+          <div class="skeleton-image medium:hide" style="--ratio: {{ 100 | divided_by: section.settings.image_mobile.aspect_ratio }}%;">
+            {%- liquid
+              assign image_height = section.settings.image_mobile.width | divided_by: section.settings.image_mobile.aspect_ratio
+            -%}
+            {{
+              section.settings.image_mobile
+              | image_url: width: 750
+              | image_tag:
+                width: section.settings.image_mobile.width,
+                height: image_height,
+                sizes: '100vw',
+                widths: '375, 420, 550, 640, 750',
+                fetchpriority: fetch_priority
+            }}
+          </div>
+        {%- endif -%}
+      {%- endif -%}
+      <div class="banner-content {{ section.settings.content_position }}" style="--title-font-size: {{ section.settings.title_font_size }}px;--text-color: {{ section.settings.text_color }}">
+        <div class="page-width">
+          <div class="banner-title text-center{% if section.settings.show_title_wrapper %} title-wrapper{% endif %}">
+            <h2 class="h1">{{ section.settings.title | default: collection.title }}</h2>
+          </div>
+          <div class="banner-description">{{ section.settings.description }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% stylesheet 'scss' %}
+  .widget-collection-banner {
+    .banner-wrapper{
+      position: relative;
+    }
+
+    .banner-media{
+      position: relative;
+    }
+
+    .banner-content{
+      position: absolute;
+      z-index: 1;
+      left: 0;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      &.top{
+        top: 22%;
+      }
+
+      &.middle{
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      &.bottom{
+        bottom: 28%; 
+      }
+    }
+
+    h2{
+      font-size: var(--title-font-size, 40px);
+      color: var(--text-color, #FFFFFC);
+      line-height: calc(var(--title-font-size, 40px) * 1.4);
+      margin: 0;
+      display: inline-block;
+    }
+
+    .title-wrapper h2{
+      padding: 11px 3.6rem;
+      background-color: #fff;
+      border-radius: 100px;
+    }
+
+    .banner-description{
+      font-weight: 500;
+      font-size: 25px;
+      color: var(--text-color, #FFFFFC);
+      line-height: 35px;
+      margin: 8px 0 0;
+    }
+  }
+
+  @media screen and (max-width: 1440px) {
+    .widget-collection-banner {
+      h2{
+        font-size: calc(var(--title-font-size, 40px) * 0.75);
+        line-height: calc(var(--title-font-size, 40px) * 0.75 * 1.4);
+      }
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .widget-collection-banner{
+      h2{
+        font-size: calc(var(--title-font-size, 40px) * 0.5);
+        line-height: 28px;
+      }
+
+      .banner-description{
+        font-size: 13px;
+        line-height: 18px;
+      }
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "Collection Banner",
+    "class": "section",
+    "settings": [
+      { 
+        "type": "image_picker", 
+        "id": "image", 
+        "label": "Image" 
+      },
+      { 
+        "type": "image_picker", 
+        "id": "image_mobile", 
+        "label": "Mobile image" 
+      },
+      { 
+        "type": "textarea", 
+        "id": "title", 
+        "label": "Title" 
+      },
+      {
+        "type": "range",
+        "id": "title_font_size",
+        "label": "Title font size",
+        "default": 40,
+        "min": 20,
+        "max": 80,
+        "step": 1,
+        "unit": "px"
+      },
+      { 
+        "type": "textarea", 
+        "id": "description", 
+        "label": "Description" 
+      },
+      {
+        "type": "select",
+        "id": "content_position",
+        "label": "Content position",
+        "default": "middle",
+        "options": [
+          { "value": "top", "label": "Top" },
+          { "value": "middle", "label": "Middle" },
+          { "value": "bottom", "label": "Bottom" }
+        ]
+      },
+      {
+        "type": "color",
+        "id": "text_color", 
+        "label": "Text color",
+        "default": "#FFFFFC"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_title_wrapper", 
+        "label": "Title wrapper",
+        "default": false
+      }
+    ],
+    "presets": [
+      { "name": "Collection Banner" }
+    ]
+  }
+{% endschema %}
