@@ -32,12 +32,15 @@
           {% for block in section.blocks %}
             <div class="swiper-slide options-item-{{ block.type }}">
               <div class="options-item">
-                <a href="{{ block.settings.url }}" class="text-{{ section.settings.alignment }}">
+                <div class="text-{{ section.settings.alignment }}">
+                  {% if block.settings.url != blank %}
+                  <a href="{{ block.settings.url }}" class="full-link"></a>
+                  {% endif %}
                   <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
                     <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
                   </div>
                   <h3>{{ block.settings.title }}</h3>
-                </a>
+                </div>
               </div>
             </div>
           {% endfor %}
@@ -50,24 +53,23 @@
 
 {% stylesheet 'scss' %}
   .widget-options {
-    h2{
-      font-size: 60px;
+    .section-heading{
+      h2{
+        font-size: 60px;
+        font-family: Bebas Neue, sans-serif;
+      }
     }
 
-    a{
-      display: block;
-      text-underline-offset: 0.5rem;
-
-      &:hover{
-        h3, &{
-          color: var(--main-color); 
-        }
-      }
+    .options-item:hover h3{
+      color: var(--main-color); 
     }
 
     h3{
       font-size: 20px;
       margin: 1.2rem 0 0;
+      display: inline-block;
+      padding-bottom: 2px;
+      border-bottom: 1px solid currentColor;
     }
 
     .swiper-pagination{

@@ -10,6 +10,13 @@
   text-align: var(--text-alignment);
 }
 
+@media screen and (max-width: 768px)  {
+  .card {
+    text-decoration: none;
+    text-align: left;
+  }
+}
+
 .card:not(.ratio) {
   display: flex;
   flex-direction: column;
@@ -91,6 +98,11 @@
 
 .card-information {
   text-align: var(--text-alignment);
+}
+@media screen and (max-width: 768px) {
+  .card-information {
+    text-align: left;
+  }
 }
 
 .card__media,
@@ -266,7 +278,7 @@
 @media screen and (min-width: 768px) {
   .card__information {
     padding-bottom: 1.7rem;
-    padding-top: 1.7rem;
+    padding-top: 0rem;
   }
 }
 
@@ -305,6 +317,21 @@
   margin-bottom: 0;
 }
 
+.card__heading.h5{
+  font-size: 1.5rem;
+  font-weight: normal;
+}
+
+.card-information .price{
+  font-size: 1.5rem;
+}
+
+@media screen and (max-width: 768px)  {
+  .card-information .price{
+    color: #0086B2;
+  }
+}
+
 .card__heading:last-child {
   margin-bottom: 0;
 }
@@ -331,6 +358,14 @@
   .card--horizontal .price__container .price-item,
   .card--horizontal__quick-add {
     font-size: calc(var(--font-heading-scale) * 1.3rem);
+  }
+
+  .card__heading.h5{
+    font-size: 2rem;
+  }
+
+  .card-information .price{
+    font-size: 2rem;
   }
 }
 

@@ -1,0 +1,356 @@
+{
+  "sections": {
+    "widget_breadcrumb_nkMQT9": {
+      "type": "widget-breadcrumb",
+      "name": "Breadcrumbs",
+      "settings": {
+        "text": "Breadcrumbs",
+        "background_color": "#ffffff",
+        "margin_inline": 0
+      }
+    },
+    "image_banner_w66Xty": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Picture4_2x_dcb1539d-e8e2-4495-b983-aba6894f2e55.png",
+        "image_mobile": "shopify:\/\/shop_images\/Picture4_2x_1.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "widget_more_links_rj69gj": {
+      "type": "widget-more-links",
+      "blocks": {
+        "item_GfxtEQ": {
+          "type": "item",
+          "settings": {
+            "text": "Beds",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_zaWAaW": {
+          "type": "item",
+          "settings": {
+            "text": "Sofas",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_XfRnag": {
+          "type": "item",
+          "settings": {
+            "text": "Mattress",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_8qXNK6": {
+          "type": "item",
+          "settings": {
+            "text": "Chairs",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_TkRbQx": {
+          "type": "item",
+          "settings": {
+            "text": "Tables",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_fMpiY6": {
+          "type": "item",
+          "settings": {
+            "text": "Dressers",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_iTBBnU": {
+          "type": "item",
+          "settings": {
+            "text": "Nightstands",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_YpA6RD": {
+          "type": "item",
+          "settings": {
+            "text": "Pillows",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_aD3a7g": {
+          "type": "item",
+          "settings": {
+            "text": "Desk",
+            "url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        }
+      },
+      "block_order": [
+        "item_GfxtEQ",
+        "item_zaWAaW",
+        "item_XfRnag",
+        "item_8qXNK6",
+        "item_TkRbQx",
+        "item_fMpiY6",
+        "item_iTBBnU",
+        "item_YpA6RD",
+        "item_aD3a7g"
+      ],
+      "name": "More Links",
+      "settings": {
+        "heading": "More Furniture Links",
+        "button_text": "View More Furniture",
+        "button_url": "shopify:\/\/products\/bellamy-sleigh-bed-in-light-gray-queen-copy"
+      }
+    },
+    "widget_collection_product_n7eV8L": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "Recommended For You",
+        "collection": "sofa",
+        "button_label": "Shop All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 24,
+        "medium_slides": 3.2,
+        "medium_slide_gap": 20,
+        "notebook_slides": 2.6,
+        "notebook_slide_gap": 16,
+        "tablet_slides": 2.1,
+        "tablet_slide_gap": 14,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 10
+      }
+    },
+    "widget_recommended_product_fBGaJL": {
+      "type": "widget-recommended-product",
+      "blocks": {
+        "item_CCkkK7": {
+          "type": "item",
+          "settings": {
+            "product": "brazil-sofa",
+            "image": "shopify:\/\/shop_images\/Baronvale_Table_Lamp_in_Black_2x_e5fd09aa-515c-4eb1-9ba0-0324a1df26dd.png",
+            "badge_text": "Customized",
+            "title": "Stone Coffee Table"
+          }
+        },
+        "item_knU4Cy": {
+          "type": "item",
+          "settings": {
+            "product": "cordoba-sofa",
+            "image": "shopify:\/\/shop_images\/Baronvale_Table_Lamp_in_Black_2x_1.png",
+            "badge_text": "NEW",
+            "title": "Oxford Coffee Table"
+          }
+        },
+        "item_Hbn7GY": {
+          "type": "item",
+          "settings": {
+            "product": "dennon-sofa",
+            "image": "shopify:\/\/shop_images\/Baronvale_Table_Lamp_in_Black_2x_2.png",
+            "badge_text": "Best Seller",
+            "title": "Ladstow Table Lamp"
+          }
+        },
+        "item_gLaeiF": {
+          "type": "item",
+          "settings": {
+            "product": "mia-reclining-sofa",
+            "image": "shopify:\/\/shop_images\/Baronvale_Table_Lamp_in_Black_2x_3.png",
+            "badge_text": "30% Off",
+            "title": "Baronvale Table Lamp"
+          }
+        },
+        "item_na7GRh": {
+          "type": "item",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen",
+            "image": "shopify:\/\/shop_images\/Baronvale_Table_Lamp_in_Black_2x_2.png",
+            "badge_text": "111",
+            "title": "Barole Rale Kamp"
+          }
+        }
+      },
+      "block_order": [
+        "item_CCkkK7",
+        "item_knU4Cy",
+        "item_Hbn7GY",
+        "item_gLaeiF",
+        "item_na7GRh"
+      ],
+      "name": "Recommendation products",
+      "settings": {
+        "heading": "You May Also Like",
+        "button_text": "View All",
+        "button_url": ""
+      }
+    },
+    "widget_content_N8zNCV": {
+      "type": "widget-content",
+      "blocks": {
+        "content_GznB4T": {
+          "type": "content",
+          "settings": {
+            "title": "Get Mor from Your Home Furniture Store",
+            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.<\/p>"
+          }
+        },
+        "content_8nprHr": {
+          "type": "content",
+          "settings": {
+            "title": "Mor Home Furniture Store",
+            "body": "<p>When on the hunt for new home furniture, Mor Furniture for Less is the place to shop. Here at Mor Furniture for Less, we bring a sense of family to everything we do. We know what families want most out of a home furniture store: reliability, convenience, and most importantly, affordability.<br\/><br\/>However, you also want home furniture that is stylish and built to last. You need pieces that will stand up to the wear and tear of frequent use, the many holiday gatherings and get-togethers, family movie nights, slumber parties, and more. You need pieces that match your decor and complement the theme of your living space without feeling stuffy. That's precisely what Mor Furniture for Less provides.<\/p>"
+          }
+        },
+        "content_MNFQbK": {
+          "type": "content",
+          "settings": {
+            "title": "Why Shop Mor Home Furniture Store",
+            "body": "<p>We find that many casual shoppers become Mor Furniture for Less customers for life after purchasing home furniture from our friendly design associates. That's because here at Mor, we present several undeniable offers. Not only do we offer traditional price matching to ensure that if the sum of your total purchase is offered for less during the 30 days after receiving your merchandise, we will issue you an in-store credit for the difference, but we also feature a Double-the-Difference Guarantee. This guarantee states that should you find an identical piece of home furniture at a local competitor for less within 30 days after receiving your merchandise, we will give you back the difference as a store credit times two. Not many furniture stores can say that.<\/p>"
+          }
+        },
+        "content_W4jfdP": {
+          "type": "content",
+          "settings": {
+            "title": "Mor Furniture Store: Warranties & Protection Plans",
+            "body": "<p>Mor Furniture Store: Warranties & Protection Plans<\/p>"
+          }
+        },
+        "content_eWN69m": {
+          "type": "content",
+          "settings": {
+            "title": "Flexible Financing On Your West Coast Furniture",
+            "body": "<p>If you're looking into furniture leasing, be sure to check out our flexible financing options for those who qualify. Shop Mor Furniture for Less today, either in-person at one of our beautiful showrooms, outlets, or clearance centers, or browse products online from anywhere. Let's transform your house into a home.<\/p>"
+          }
+        },
+        "content_ypDwgb": {
+          "type": "content",
+          "settings": {
+            "title": "Mor Furniture for Less Delivery & Pickup",
+            "body": "<p>We offer three easy ways to get your furniture:<\/p><ul><li>In-store pickup<\/li><li>Doorstep delivery<\/li><li>White-glove delivery<\/li><\/ul><p>When you select our white-glove option, you can schedule delivery for a day you'll be home and let us take care of all the work. We'll remove old mattresses for free, haul away packaging, and arrange your new furniture just as you wish. You can also request doorstep delivery, and our drivers will bring your purchase to your home for you to set up at whatever time works best for you.<\/p>"
+          }
+        },
+        "content_ykzAxU": {
+          "type": "content",
+          "settings": {
+            "title": "Find a \"Mor Furniture Store Near Me\"",
+            "body": "<p>With nearly 40 locations throughout seven states, it's easy to find West Coast furniture at Mor Furniture for Less using our convenient store locator. Shop warehouses and showrooms in the following states:<\/p><ul><li>California<\/li><li>Washington<\/li><li>Oregon<\/li><li>Idaho<\/li><li>Arizona<\/li><li>Nevada<\/li><li>New Mexico<\/li><\/ul><p>You can also browse our online furniture store and order items for delivery to our covered regions. Pick from the same convenient options, including doorstep or white-glove delivery, to get your new furniture in the way that works for you.<\/p>"
+          }
+        },
+        "content_z9wzEz": {
+          "type": "content",
+          "settings": {
+            "title": "Washington",
+            "body": "<p>Mor Furniture for Less is proud to offer rock-bottom prices year-round with our double-the-difference guarantee*. However, that doesn't stop us from regularly running show-stopping doorbuster deals! Find special discounts on holiday weekends, seasonal steals and deals, and a large selection of furniture on sale every day of the week. Beautifying your home shouldn't break the bank; we're here to help you make it happen–without the hassle!<\/p>"
+          }
+        },
+        "content_Xw9Trq": {
+          "type": "content",
+          "settings": {
+            "title": "Shop Mor Furniture for Less Today",
+            "body": "<p>Shop Mor Furniture for Less today and see why customers are raving about their experience at our furniture stores! Our Google reviews speak for themselves. People say the Mor staff is \"amazing,\" \"kind,\" and \"welcoming.\" We're known for providing a great variety of items in all shapes, sizes, colors, and styles. Here, you'll find durable, elegant, fashionable furniture for every space.<br\/><br\/>From the largest homes to the smallest apartments, we have the items you need to complete the look you're going for. With complete furniture sets and the perfect finishing touches, there's nothing we don't have. Shop our line of accessories, including bedding and decorative accents, and make any place feel just like home.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_GznB4T",
+        "content_8nprHr",
+        "content_MNFQbK",
+        "content_W4jfdP",
+        "content_eWN69m",
+        "content_ypDwgb",
+        "content_ykzAxU",
+        "content_z9wzEz",
+        "content_Xw9Trq"
+      ],
+      "name": "Content",
+      "settings": {}
+    },
+    "newsletter_kmjmYY": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_tdEqxe": {
+          "type": "heading",
+          "settings": {
+            "heading": "Subscribe to our emails",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_9PnDYQ": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers.<\/p>"
+          }
+        },
+        "email_form_rXhGQ7": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_tdEqxe",
+        "paragraph_9PnDYQ",
+        "email_form_rXhGQ7"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "widget_breadcrumb_nkMQT9",
+    "image_banner_w66Xty",
+    "banner",
+    "product-grid",
+    "widget_more_links_rj69gj",
+    "widget_collection_product_n7eV8L",
+    "widget_recommended_product_fBGaJL",
+    "widget_content_N8zNCV",
+    "newsletter_kmjmYY"
+  ]
+}

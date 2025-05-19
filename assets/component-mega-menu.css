@@ -93,8 +93,13 @@
 }
 
 .list-menu__item{
+  color: #707070;
   font-size: 2rem;
   line-height: 2.8rem;
+}
+
+.header__inline-menu .list-menu__item{
+  color: #707070;
 }
 
 .mega-menu__wrapper{

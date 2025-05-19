@@ -1448,6 +1448,8 @@ customElements.define('common-swiper', class CommonSwiper extends HTMLElement {
 customElements.define("countdown-timer", class extends HTMLElement {
   constructor() {
     super();
+
+    this.attachShadow({ mode: "open" });
     this.start = new Date(this.dataset.start).getTime();
     this.end = new Date(this.dataset.end).getTime();
 
@@ -1485,125 +1487,8 @@ customElements.define("countdown-timer", class extends HTMLElement {
 
   init(){
     // 初始化HTML结构
-    this.innerHTML = `
-      <div class="countdown-wrapper">
-        <div class="countdown-item">
-          <div class="flip-deck" data-unit="days">
-            <div class="flip-card">
-              <div class="card-wrapper">
-                <div class="top block">0</div>
-                <div class="card-box">
-                  <div class="card-block front">0</div>
-                  <div class="card-block back">0</div>
-                </div>
-                <div class="bottom block">0</div>
-              </div>
-            </div>
-            <div class="flip-card">
-              <div class="card-wrapper">
-                <div class="top block">0</div>
-                <div class="card-box">
-                  <div class="card-block front">0</div>
-                  <div class="card-block back">0</div>
-                </div>
-                <div class="bottom block">0</div>
-              </div>
-            </div>
-          </div>
-          <span class="label">Days</span>
-        </div>
-        <div class="countdown-item">
-          <div class="flip-deck" data-unit="hours">
-            <div class="flip-card">
-              <div class="card-wrapper">
-                <div class="top block">0</div>
-                <div class="card-box">
-                  <div class="card-block front">0</div>
-                  <div class="card-block back">0</div>
-                </div>
-                <div class="bottom block">0</div>
-              </div>
-            </div>
-            <div class="flip-card">
-              <div class="card-wrapper">
-                <div class="top block">0</div>
-                <div class="card-box">
-                  <div class="card-block front">0</div>
-                  <div class="card-block back">0</div>
-                </div>
-                <div class="bottom block">0</div>
-              </div>
-            </div>
-          </div>
-          <span class="label">Hours</span>
-        </div>
-        <div class="countdown-item">
-          <div class="flip-deck" data-unit="minutes">
-            <div class="flip-card">
-              <div class="card-wrapper">
-                <div class="top block">0</div>
-                <div class="card-box">
-                  <div class="card-block front">0</div>
-                  <div class="card-block back">0</div>
-                </div>
-                <div class="bottom block">0</div>
-              </div>
-            </div>
-            <div class="flip-card">
-              <div class="card-wrapper">
-                <div class="top block">0</div>
-                <div class="card-box">
-                  <div class="card-block front">0</div>
-                  <div class="card-block back">0</div>
-                </div>
-                <div class="bottom block">0</div>
-              </div>
-            </div>
-          </div>
-          <span class="label">Mins</span>
-        </div>
-        <div class="countdown-item">
-          <div class="flip-deck" data-unit="seconds">
-            <div class="flip-card">
-              <div class="card-wrapper">
-                <div class="top block">0</div>
-                <div class="card-box">
-                  <div class="card-block front">0</div>
-                  <div class="card-block back">0</div>
-                </div>
-                <div class="bottom block">0</div>
-              </div>
-            </div>
-            <div class="flip-card">
-              <div class="card-wrapper">
-                <div class="top block">0</div>
-                <div class="card-box">
-                  <div class="card-block front">0</div>
-                  <div class="card-block back">0</div>
-                </div>
-                <div class="bottom block">0</div>
-              </div>
-            </div>
-          </div>
-          <span class="label">Secs</span>
-        </div>
-      </div>
-    `;
-
-    this.flipDeck = {
-      days: this.querySelector('[data-unit="days"]'),
-      hours: this.querySelector('[data-unit="hours"]'),
-      minutes: this.querySelector('[data-unit="minutes"]'),
-      seconds: this.querySelector('[data-unit="seconds"]')
-    };
-  }
-
-  connectedCallback() {
-    // 添加样式
-    if(!document.querySelector('#countdown-styles')) {
-      const style = document.createElement('style');
-      style.id = 'countdown-styles';
-      style.textContent = `
+    this.shadowRoot.innerHTML = `
+      <style>
         .countdown-wrapper {
           display: flex;
           gap: 10px;
@@ -1630,7 +1515,7 @@ customElements.define("countdown-timer", class extends HTMLElement {
           font-weight: bold;
           line-height: var(--card-height);
         }
-        .card-wrapper{
+        .flip-card-wrapper{
           position: relative;
           height: calc(var(--card-height) / 2); 
         }
@@ -1684,11 +1569,132 @@ customElements.define("countdown-timer", class extends HTMLElement {
           color: #666;
           display: none;
         }
-      `;
+        @media screen and (max-width: 768px) {
+          .countdown-wrapper {
+            gap: 5px;
+          }
+          .flip-card {
+            --card-width: 13px;
+            font-size: 12px;
+          }
+          .countdown-item:last-child {
+            display: none;
+          }
+        }
+      </style>
+      <div class="countdown-wrapper">
+        <div class="countdown-item">
+          <div class="flip-deck" data-unit="days">
+            <div class="flip-card">
+              <div class="flip-card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+            <div class="flip-card">
+              <div class="flip-card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+          </div>
+          <span class="label">Days</span>
+        </div>
+        <div class="countdown-item">
+          <div class="flip-deck" data-unit="hours">
+            <div class="flip-card">
+              <div class="flip-card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+            <div class="flip-card">
+              <div class="flip-card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+          </div>
+          <span class="label">Hours</span>
+        </div>
+        <div class="countdown-item">
+          <div class="flip-deck" data-unit="minutes">
+            <div class="flip-card">
+              <div class="flip-card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+            <div class="flip-card">
+              <div class="flip-card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+          </div>
+          <span class="label">Mins</span>
+        </div>
+        <div class="countdown-item">
+          <div class="flip-deck" data-unit="seconds">
+            <div class="flip-card">
+              <div class="flip-card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+            <div class="flip-card">
+              <div class="flip-card-wrapper">
+                <div class="top block">0</div>
+                <div class="card-box">
+                  <div class="card-block front">0</div>
+                  <div class="card-block back">0</div>
+                </div>
+                <div class="bottom block">0</div>
+              </div>
+            </div>
+          </div>
+          <span class="label">Secs</span>
+        </div>
+      </div>
+    `;
 
-      document.head.appendChild(style);
-    }
+    this.flipDeck = {
+      days: this.shadowRoot.querySelector('[data-unit="days"]'),
+      hours: this.shadowRoot.querySelector('[data-unit="hours"]'),
+      minutes: this.shadowRoot.querySelector('[data-unit="minutes"]'),
+      seconds: this.shadowRoot.querySelector('[data-unit="seconds"]')
+    };
+  }
 
+  connectedCallback() {
     this.updateTimer(true);
     this.timer = setInterval(() => this.updateTimer(), 10);
     // requestAnimationFrame(this.updateTimer.bind(this));
@@ -1740,7 +1746,7 @@ customElements.define("countdown-timer", class extends HTMLElement {
       const next = arguments[index] - 1 < 0 ? this.getNextNumber(key) : String(arguments[index] + 1).padStart(2, '0');
       this.flipDeck[key].innerHTML = `
         <div class="flip-card">
-          <div class="card-wrapper">
+          <div class="flip-card-wrapper">
             <div class="top block">${next.charAt(0)}</div>
             <div class="card-box">
               <div class="card-block front">${current.charAt(0)}</div>
@@ -1750,7 +1756,7 @@ customElements.define("countdown-timer", class extends HTMLElement {
           </div>
         </div>
         <div class="flip-card">
-          <div class="card-wrapper">
+          <div class="flip-card-wrapper">
             <div class="top block">${next.charAt(1)}</div>
             <div class="card-box">
               <div class="card-block front">${current.charAt(1)}</div>
