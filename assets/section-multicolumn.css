@@ -83,6 +83,24 @@
   line-height: calc(1 + 0.5 / max(1, var(--font-heading-scale)));
 }
 
+@media screen and (max-width: 1440px)  {
+  .multicolumn-list h3{
+    font-size: calc(var(--font-heading-scale) * 1.6rem);
+  }
+  .multicolumn-card__info .link{
+    font-size: 1.4rem;
+  }
+}
+
+@media screen and (max-width: 1080px)  {
+  .multicolumn-list h3{
+    font-size: calc(var(--font-heading-scale) * 1.4rem);
+  }
+  .multicolumn-card__info .link{
+    font-size: 1.2rem;
+  }
+}
+
 .multicolumn-list .rte {
   font-size: 1.2rem;
 }
@@ -160,6 +178,10 @@
   padding: 2.5rem;
 }
 
+.multicolumn-card__image-wrapper{
+  min-height: 8rem;
+}
+
 .background-none .multicolumn-card__info {
   padding-top: 0;
   padding-left: 0;
@@ -226,7 +248,7 @@
   height: 100%;
   border-radius: 0;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: flex-start;
 }
 
 .multicolumn-card__info .link {

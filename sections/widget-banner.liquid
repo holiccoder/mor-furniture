@@ -53,25 +53,39 @@
       </div>
     </div>
     <div class="banner-items">
-      <div class="banner-items-wrapper">
-        <div class="banner-item-list">
-          {% for block in section.blocks %}
-            <div class="banner-item">
-              {% if block.settings.image != blank %}
-                <div class="banner-item-image">
-                  <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
-                    <img src="{{ block.settings.image | image_url: width: 54 }}" alt="" width="54" height="{{ 54 | divided_by: block.settings.image.aspect_ratio }}">
+      <common-swiper class="shop-best-wrapper swiper-father" only-mobile>
+        <script type="application/json" data-swiper-config>
+          {
+            "slidesPerView": 1.5,
+            "spaceBetween": 0,
+            "ResizeObserverSize": true,
+            "loop": true,
+            "autoplay": {
+              "delay": 3000,
+              "disableOnInteraction": false
+            }
+          }
+        </script>
+        <div class="banner-items-wrapper swiper">
+          <div class="banner-item-list swiper-wrapper">
+            {% for block in section.blocks %}
+              <div class="banner-item swiper-slide">
+                {% if block.settings.image != blank %}
+                  <div class="banner-item-image">
+                    <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                      <img src="{{ block.settings.image | image_url: width: 54 }}" alt="" width="54" height="{{ 54 | divided_by: block.settings.image.aspect_ratio }}">
+                    </div>
                   </div>
+                {% endif %}
+                <div class="banner-item-content">
+                  <h3>{{ block.settings.title }}</h3>
+                  <p class="description">{{ block.settings.description }}</p>
                 </div>
-              {% endif %}
-              <div class="banner-item-content">
-                <h3>{{ block.settings.title }}</h3>
-                <p class="description">{{ block.settings.description }}</p>
               </div>
-            </div>
-          {% endfor %}
+            {% endfor %}
+          </div>
         </div>
-      </div>
+      </common-swiper>
     </div>
   </div>
 </div>
@@ -106,15 +120,9 @@
         padding: 2rem 0;
       }
     
-      .banner-item-list{
-        display: flex;
-        justify-content: space-between;
-      }
-    
       .banner-item{
         display: flex;
         gap: 2rem;
-        flex: 1 1 25%;
         align-items: center;
         justify-content: center;
       
@@ -137,6 +145,17 @@
     
       .banner-item-image{
         width: 5.4rem;
+      }
+    }
+  }
+  @media screen and (min-width: 768px) {
+   .widget-banner{
+      .banner-item-list{
+        display: flex;
+        justify-content: space-between;
+      }
+      .banner-item{
+        flex: 1 1 25%;
       }
     }
   }
