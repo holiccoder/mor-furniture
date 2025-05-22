@@ -1,0 +1,87 @@
+<div class="widget-header-collection medium:hide ">
+  <common-swiper only-mobile>
+    <script type="application/json" data-swiper-config>
+      {
+        "slidesPerView": "auto",
+        "spaceBetween": 10,
+        "ResizeObserverSize": true,
+        "loop": true,
+        "autoplay": {
+          "delay": 3000,
+          "disableOnInteraction": false
+        }
+      }
+    </script>
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        {% for block in section.blocks %}
+          <div class="swiper-slide">
+            <div class="collection__item">
+              <a href="{{ block.collection.url }}">{{ block.settings.collection_name | default: block.settings.collection.title }}</a>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </common-swiper>
+</div>
+
+{% stylesheet 'scss' %}
+  .widget-header-collection{
+    margin: 1rem 0;
+
+    .swiper-slide{
+      width: auto;
+    }
+
+    .collection__item{
+      background: #F8F8F8;
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 24px;
+      padding: .6rem 1.2rem;
+      display: block;
+      text-align: center;
+      min-width: 7.8rem;
+      border-radius: 2px 2px 2px 2px;
+
+      a{
+        color: #2B2B2B;
+        text-decoration: none;
+      }
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "Header Collection",
+    "settings": [
+    
+    ],
+    "blocks": [
+      {
+        "name": "Collection",
+        "type": "collection",
+        "settings": [
+           {
+             "type": "collection",
+             "id": "collection",
+             "label": "Collection",
+           },
+           {
+             "type": "text",
+             "id": "collection_name",
+             "label": "Collection Name",
+             "info": "optional"
+           }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Header Collection"
+      }
+    ]
+  }
+{% endschema %}

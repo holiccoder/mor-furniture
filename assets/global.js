@@ -1822,3 +1822,23 @@ customElements.define("countdown-timer", class extends HTMLElement {
     },100);
   }
 });
+
+customElements.define("footer-menu", class extends HTMLElement {
+  constructor() {
+    super();
+  }
+
+  connectedCallback() {
+    const menuHeaders = this.querySelectorAll(".footer-block__menu-header");
+    menuHeaders.forEach((item) => {
+      item.addEventListener("click", (e) => {
+        e.preventDefault();
+        if(e.target.hasAttribute("open")){
+          e.target.removeAttribute("open");
+        }else{
+          e.target.setAttribute("open", "");
+        }
+      });
+    });
+  }
+});

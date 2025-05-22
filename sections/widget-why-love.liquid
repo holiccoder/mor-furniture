@@ -1,57 +1,63 @@
 <div class="widget-love">
   <div class="page-width">
-    <div class="love-wrapper">
-      <div class="love-main">
-        <div>
-          <h2>{{ section.settings.heading }}</h2>
-          <div class="description">{{ section.settings.description }}</div>
+    <common-swiper class="swiper-father">
+      <div class="love-wrapper">
+        <div class="love-main">
+          <div>
+            <h2>{{ section.settings.heading }}</h2>
+            <div class="description">{{ section.settings.description }}</div>
+          </div>
+          <a href="{{ section.settings.button_url }}" class="button button--primary">{{ section.settings.button_label }}</a>
+          <div class="swiper-button small:hide">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
         </div>
-        <a href="{{ section.settings.button_url }}" class="button button--primary">{{ section.settings.button_label }}</a>
-        <div class="swiper-button small:hide">
-          <div class="swiper-button-prev"></div>
-          <div class="swiper-button-next"></div>
-        </div>
-      </div>
-      <common-swiper class="swiper-father">
-        <script type="application/json" data-swiper-config>
-          {
-            "slidesPerView": 1.2,
-            "spaceBetween": 10,
-            "ResizeObserverSize": true,
-            "breakpoints": {
-              "768": {
-                "slidesPerView": 2,
-                "spaceBetween": 16
+        <div class="swiper-area">
+          <script type="application/json" data-swiper-config>
+            {
+              "slidesPerView": 1.2,
+              "spaceBetween": 10,
+              "ResizeObserverSize": true,
+              "breakpoints": {
+                "768": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 16
+                },
+                "1080": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 22
+                }
               },
-              "1080": {
-                "slidesPerView": 3,
-                "spaceBetween": 22
+              "navigation": {
+                "nextEl": ".swiper-button-next",
+                "prevEl": ".swiper-button-prev"
               }
             }
-          }
-        </script>
-        <div class="swiper">
-          <div class="swiper-wrapper love-list text-{{ section.settings.alignment }}">
-            {% for block in section.blocks %}
-              <div class="swiper-slide love-item-{{ block.type }}">
-                <div class="love-item">
-                  <div class="text-{{ section.settings.alignment }}">
-                    <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
-                      <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
-                    </div>
-                    <div class="love-footer">
-                      <h3>{{ block.settings.title }}</h3>
-                      <a class="full-link" href="{{ block.settings.button_url }}">{{ block.settings.button_label }}</a>
+          </script>
+          <div class="swiper">
+            <div class="swiper-wrapper love-list text-{{ section.settings.alignment }}">
+              {% for block in section.blocks %}
+                <div class="swiper-slide love-item-{{ block.type }}">
+                  <div class="love-item">
+                    <div class="text-{{ section.settings.alignment }}">
+                      <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                        <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
+                      </div>
+                      <div class="love-footer">
+                        <h3>{{ block.settings.title }}</h3>
+                        <a class="full-link" href="{{ block.settings.button_url }}">{{ block.settings.button_label }}</a>
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
-            {% endfor %}
+              {% endfor %}
+            </div>
           </div>
+          <div class="swiper-pagination medium:hide"></div>
         </div>
-        <div class="swiper-pagination medium:hide"></div>
-      </common-swiper>
-    </div>
+      </div>
+    </common-swiper>
   </div>
 </div>
 
@@ -100,11 +106,12 @@
       width: 3.6rem;
       height: 3.6rem;
       margin: 0;
+      color: #707070;
       transform: none;
-      background: #707070;
+      background:rgba(112, 112, 112, 0.2);
     }
 
-    .swiper-father{
+    .swiper-area{
       width: calc(100% - 495px);
     }
 
@@ -155,7 +162,7 @@
       .love-main{
         width: 400px;
       }
-      .swiper-father{
+      .swiper-area{
         width: calc(100% - 400px);
       }
     }
@@ -179,7 +186,7 @@
       .swiper-button{
         margin-top: 4rem; 
       }
-      .swiper-father{
+      .swiper-area{
         width: calc(100% - 350px);
       }
     }
@@ -203,7 +210,7 @@
       .swiper-button{
         margin-top: 3rem; 
       }
-      .swiper-father{
+      .swiper-area{
         width: calc(100% - 320px);
       }
     }
@@ -213,7 +220,7 @@
     .widget-love{
       padding: 3rem 0 4rem;
 
-      .swiper-father{
+      .swiper-area{
         padding-bottom: 3rem;
       }
       .love-wrapper{
@@ -225,7 +232,7 @@
         text-align: center;
         align-items: center;
       }
-      .swiper-father {
+      .swiper-area {
         width: 100%;
         margin-top: 4rem;
       }
