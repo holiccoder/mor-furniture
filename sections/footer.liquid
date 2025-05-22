@@ -67,8 +67,8 @@
             {% endif %}
           >
             {%- for block in section.blocks -%}
-              <div
-                class="footer-block grid__item{% if block.type == 'link_list' %} footer-block--menu{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+              <footer-menu
+                class="footer-block grid__item{% if block.type == 'link_list' %} footer-block--menu{% endif %}{% if block.type == 'contact' %} footer-block--contact{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
                 {{ block.shopify_attributes }}
                 {% if settings.animations_reveal_on_scroll %}
                   data-cascade
@@ -92,12 +92,10 @@
                         {%- for link in block.settings.menu.links -%}
                           <li>
                             <div class="footer-block__menu-header">
-                              <a
-                                href="{{ link.url }}"
-                                class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}"
-                              >
+                              <a href="{{ link.url }}" class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}">
                                 {{ link.title | escape }}
                               </a>
+                              <span class="svg-icon medium:hide">{{- "icon-plus.svg" | inline_asset_content -}}</span>
                             </div>
                             {%- if link.links != blank -%}
                               <div class="footer-block__details-submenu">
@@ -106,7 +104,7 @@
                                     <li>
                                       <a
                                         href="{{ link.url }}"
-                                        class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}"
+                                        class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}{% if link.title == "New" %} main-color{% endif %}"
                                       >
                                         {{ link.title | escape }}
                                       </a>
@@ -189,7 +187,7 @@
                       {%- endif -%}
                     </div>
                 {%- endcase -%}
-              </div>
+              </footer-menu>
             {%- endfor -%}
           </div>
         {%- endif -%}

@@ -2,7 +2,7 @@
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
-      <a href="{{ section.settings.button_link }}" class="view-all">{{ section.settings.button_text }}</a>
+      <a href="{{ section.settings.button_link }}" class="view-all">{{ section.settings.button_label }}</a>
     </div>
     <div class="arrivals-container">
       <common-swiper class="swiper-father">
@@ -24,6 +24,14 @@
                 "slidesPerView": 2,
                 "spaceBetween": 20
               }
+            },
+            "pagination": {
+              "el": ".swiper-pagination",
+              "clickable": true
+            },
+            "navigation": {
+              "nextEl": ".swiper-button-next",
+              "prevEl": ".swiper-button-prev"
             }
           }
         </script>
@@ -50,6 +58,8 @@
               </div>
             {% endfor %}
           </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
         </div>
         <div class="swiper-pagination medium:hide"></div>
       </common-swiper>
@@ -90,6 +100,7 @@
       left: 0;
       width: 100%;
       height: 100%;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 50%);
     }
 
     .arrivals-inner{
@@ -107,13 +118,15 @@
       font-size: 20px;
       color: #FFFFFF;
       line-height: 1.3;
+      min-height: 52px;
     }
 
     .arrivals-button{
       display: inline-block;
       font-size: 16px;
-      padding: 6px 22px;
+      padding: 6px 24px;
       margin-top: 18px;
+      line-height: 1;
       text-align: center;
       text-decoration: none;
       border-radius: 2px 2px 2px 2px;
@@ -175,6 +188,7 @@
       .description{
         font-size: 12px;
         margin-top: 10px;
+        min-height: initial;
         color: var(--color-foreground-hex);
       }
 
