@@ -1,5 +1,62 @@
 {
   "sections": {
+    "widget_header_collection_yh7jkE": {
+      "type": "widget-header-collection",
+      "blocks": {
+        "collection_NFXUJq": {
+          "type": "collection",
+          "settings": {
+            "collection": "frontpage",
+            "collection_name": "New !"
+          }
+        },
+        "collection_xJJKkQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "sofa",
+            "collection_name": "Living Room"
+          }
+        },
+        "collection_bnQHAN": {
+          "type": "collection",
+          "settings": {
+            "collection": "tables",
+            "collection_name": "Bedroom"
+          }
+        },
+        "collection_KQEVMQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "test-collection",
+            "collection_name": "Dining Room"
+          }
+        },
+        "collection_qjNimm": {
+          "type": "collection",
+          "settings": {
+            "collection": "tables",
+            "collection_name": "Mattress"
+          }
+        },
+        "collection_h973NY": {
+          "type": "collection",
+          "settings": {
+            "collection": "tables",
+            "collection_name": "Chairs"
+          }
+        }
+      },
+      "block_order": [
+        "collection_NFXUJq",
+        "collection_xJJKkQ",
+        "collection_bnQHAN",
+        "collection_KQEVMQ",
+        "collection_qjNimm",
+        "collection_h973NY"
+      ],
+      "name": "Header Collection",
+      "settings": {}
+    },
     "widget_banner_cYwmnf": {
       "type": "widget-banner",
       "blocks": {
@@ -360,7 +417,7 @@
         "heading_R4apQU": {
           "type": "heading",
           "settings": {
-            "heading": "Custom OrderFurniture",
+            "heading": "Custom Order Furniture",
             "heading_size": "h1"
           }
         },
@@ -586,6 +643,58 @@
         "padding_bottom": 36
       }
     },
+    "image_banner_gr6KN7": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_yyFthr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Guest Designer Series",
+            "heading_size": "h1"
+          }
+        },
+        "text_LErUJy": {
+          "type": "text",
+          "settings": {
+            "text": "Discover the latest trends and styles from our local design partners.",
+            "text_style": "body"
+          }
+        },
+        "buttons_76TG6B": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "READ THE BLOG",
+            "button_link_1": "shopify:\/\/pages\/store-locator",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_yyFthr",
+        "text_LErUJy",
+        "buttons_76TG6B"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/20241218173747_2x_73a9c80e-4534-47e7-9a3c-17c4e6f6be5e.png",
+        "image_mobile": "shopify:\/\/shop_images\/20241218141700_2x_dd5ced61-97f3-4c45-8fdb-c69a39b7748c.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 0.5,
+        "color_scheme": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
     "widget_discover_top_7iJxp4": {
       "type": "widget-discover-top",
       "blocks": {
@@ -780,7 +889,7 @@
         "custom_width": false,
         "page_width": 1440,
         "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
+        "mobile_content_alignment": "center",
         "section_color_scheme": "",
         "color_scheme": "scheme-2",
         "padding_top": 0,
@@ -908,6 +1017,7 @@
     }
   },
   "order": [
+    "widget_header_collection_yh7jkE",
     "widget_banner_cYwmnf",
     "widget_limited_sale_mGt7j4",
     "widget_shop_best_w3KDym",
@@ -919,6 +1029,7 @@
     "widget_more_options_Uww98C",
     "image_banner_CxHXe8",
     "widget_multicolumn_8MxtgN",
+    "image_banner_gr6KN7",
     "widget_discover_top_7iJxp4",
     "widget_why_love_cgxjQM",
     "widget_cards_k8PUcH",

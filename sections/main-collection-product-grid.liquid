@@ -43,9 +43,9 @@
       <facet-filters-form class="facets facets-vertical-sort page-width small-hide">
         {%- if section.settings.filter_type == 'vertical' -%}
           <div class="filter-header">
-            <h2 class="facets__heading caption-large text-body" id="verticalTitle" tabindex="-1">
+            <h2 class="facets__heading caption-large text-body" id="verticalTitle" tabindex="-1" visible>
               {{ "icon-new-filter" | inline_asset_content }}
-              <span>{{ 'products.facets.filter_by_label' | t }}</span>
+              <span data-hide="{{ 'products.facets.filter_by_label' | t }}" data-show="{{ 'products.facets.filter_by_label_show' | t }}"></span>
             </h2>
             <facet-filter-availability class="filter__availability">
               <div class="filter__availability-item active" data-coor="all">View All</div>
@@ -77,9 +77,9 @@
 
           <div class="facet-filters sorting caption">
             <div class="facet-filters__field">
-              <h2 class="facet-filters__label caption-large text-body">
+              {% comment %} <h2 class="facet-filters__label caption-large text-body">
                 <label for="SortBy">{{ 'products.facets.sort_by_label' | t }}</label>
-              </h2>
+              </h2> {% endcomment %}
               <div class="select">
                 {%- assign sort_by = collection.sort_by | default: collection.default_sort_by -%}
                 <select
@@ -113,6 +113,7 @@
       {{ 'component-facets.css' | asset_url | stylesheet_tag }}
       <script src="{{ 'facets.js' | asset_url }}" defer="defer"></script>
       {%- if section.settings.enable_filtering or section.settings.enable_sorting -%}
+        <div class="filter-aside">
         <aside
           aria-labelledby="verticalTitle"
           class="facets-wrapper{% unless section.settings.enable_filtering %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
@@ -127,6 +128,7 @@
             paginate: paginate
           %}
         </aside>
+        </div>
       {%- endif -%}
 
       <div
@@ -151,7 +153,7 @@
             </div>
           </div>
         {%- else -%}
-          <div
+          <product-list
             class="collection{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
           >
             <div class="loading-overlay gradient"></div>
@@ -195,9 +197,12 @@
             </ul>
 
             {%- if paginate.pages > 1 -%}
-              {% render 'pagination', paginate: paginate, anchor: '' %}
+              {% comment %} {% render 'pagination', paginate: paginate, anchor: '' %} {% endcomment %}
+              <div class="product-list-footer">
+                <div class="load-more button button--primary" section-id="{{ section.id }}" per-page="{{ section.settings.products_per_page }}">View More</div>
+              </div>
             {%- endif -%}
-          </div>
+          </product-list>
         {%- endif -%}
       </div>
     </div>

@@ -1842,3 +1842,45 @@ customElements.define("footer-menu", class extends HTMLElement {
     });
   }
 });
+
+customElements.define("product-list", class extends HTMLElement {
+  constructor() {
+    super();
+
+    this.loadButon = this.querySelector(".load-more");
+    if(!this.loadButon) return;
+    this.section_id = this.loadButon.getAttribute("section-id");
+    this.per_page = this.loadButon.getAttribute("per-page") || 8;
+    this.container = this.querySelector("#product-grid");
+
+    const { url, page } = this.getFetchConfig();
+    this.url = url;
+    this.page = page;
+    this.url.searchParams.set("section_id", this.section_id);
+
+    this.loadButon.addEventListener("click", this.loadMore.bind(this));
+  } 
+
+  getFetchConfig(){
+    const url = new URL(location.href);
+    const page = url.searchParams.get("page") || 1;
+    return { url, page };
+  }
+
+  loadMore(){
+    if(this.loadButon.classList.contains("loading") && this.loadButon.hasAttribute("disabled")) return;
+    this.loadButon.classList.add("loading");
+    this.url.searchParams.set("page", ++this.page);
+    fetch(this.url.href).then((response) => response.text()).then((responseText) => {
+      const html = new DOMParser().parseFromString(responseText, 'text/html');
+      const products = html.querySelectorAll('#product-grid li');
+      if(products.length < this.per_page){
+        this.loadButon.setAttribute("disabled", "");
+        this.loadButon.classList.add("hidden");
+      }
+      this.container.append(...Array.from(products));
+    }).finally(()=>{
+      this.loadButon.classList.remove("loading");
+    });
+  }
+})

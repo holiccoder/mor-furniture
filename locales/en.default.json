@@ -190,6 +190,7 @@
       "from": "From",
       "filter_and_sort": "Filter",
       "filter_by_label": "Hlide Filter",
+      "filter_by_label_show": "Show Filter",
       "filter_button": "Filter",
       "filters_selected": {
         "one": "{{ count }} selected",
