@@ -280,6 +280,9 @@
                             </li>
                           {%- endfor -%}
                         </ul>
+                        {%- if sorted_values.size > 5 -%}
+                          <div class="filter-size-control"></div>
+                        {%- endif -%}
                       </fieldset>
                       {%- if filter.values.size > show_more_number and filter_type == 'vertical' -%}
                         <show-more-button>
