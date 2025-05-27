@@ -3884,7 +3884,7 @@ details-disclosure > details {
   margin: 3rem 0 4rem;
 }
 .section-heading h2 {
-  font-size: 50px;
+  font-size: 5rem;
   line-height: 1;
   margin: 0;
   font-weight: normal;
@@ -3919,7 +3919,7 @@ common-swiper {
     justify-content: center;
     --swiper-navigation-color: #fff;
     width: var(--swiper-navigation-size);
-    --swiper-navigation-size: 3.4rem;
+    --swiper-navigation-size: 2.8rem;
     border-radius: 50%;
     background-color: #707070;
 
