@@ -12,8 +12,11 @@
   transition-duration: var(--duration-short);
   transition-timing-function: ease;
   forced-color-adjust: none;
+  border-radius: 50%;
 }
-
+.swatch-input__input + .swatch-input__label > span {
+  border-radius: 50%;
+}
 .swatch-input__input + .swatch-input__label.swatch-input__label--square {
   --swatch-input--border-radius: 0.2rem;
 }
