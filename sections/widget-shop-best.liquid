@@ -71,124 +71,104 @@
   </div>
 </div>
 
-{% stylesheet 'scss' %}
-  .widget-shop-best {
-    .page-width {
+<style>
+  .widget-shop-best .page-width {
+    padding: 0;
+  }
+  .widget-shop-best .section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-top: 7.1rem;
+  }
+  .widget-shop-best .view-all {
+    font-size: 1.5rem;
+    line-height: 1;
+    color: var(--color-foreground-hex);
+    text-decoration: none;
+    border-bottom: 1px solid #2B2B2B;
+  }
+  .widget-shop-best .view-all:hover {
+    color: var(--main-color);
+    border-bottom-color: var(--main-color);
+  }
+  .widget-shop-best .swiper-father {
+    padding: 0 5.5rem;
+  }
+  .widget-shop-best .swiper {
+  }
+  .widget-shop-best .swiper-button-next {
+    right: 0px;
+  }
+  .widget-shop-best .swiper-button-prev {
+    left: 0px;
+  }
+  .widget-shop-best .swiper-scrollbar {
+    bottom: -20px;
+    height: 7px;
+    background: #FFFFFF;
+    border-radius: 4px 4px 4px 4px;
+    border: 1px solid #707070;
+  }
+  .widget-shop-best .swiper-scrollbar-drag:empty {
+    background-color: var(--color-foreground-hex);
+  }
+  .widget-shop-best h3 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 2.6rem 0 0;
+    height: 4rem;
+    color: #2B2B2B;
+    font-family: 'Avenir Next LT Pro', sans-serif;
+  }
+  .widget-shop-best .shop_best-product_footer {
+    display: flex;
+    gap: 1rem;
+    margin: 2rem 0 0;
+    padding-right: 1.4rem;
+    justify-content: space-between;
+  }
+  .widget-shop-best .shop_best-product_price {
+    font-size: 1.8rem;
+    color: var(--main-color);
+    font-weight: 500;
+    line-height: 1;
+    font-family: Montserrat, Montserrat, sans-serif;
+  }
+  .widget-shop-best .shop_best-product_button {
+    display: inline-block;
+    font-size: max(.9rem, 10px);
+    padding: 0.3rem 1.1rem;
+    line-height: 1;
+    margin-top: 0.6rem;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 2px 2px 2px 2px;
+    color: var(--color-background-hex);
+    background-color: var(--color-foreground-hex);
+  }
+  .widget-shop-best .jdgm-prev-badge {
+    text-align: right;
+  }
+  .widget-shop-best .shop_best-product_star {
+    font-size: 1.2rem;
+  }
+  .widget-shop-best .jdgm-prev-badge__stars {
+    display: block;
+  }
+  .widget-shop-best .jdgm-star {
+    padding-right: 2px !important;
+  }
+  
+  @media screen and (max-width: 768px) {
+    .widget-shop-best .swiper-father {
       padding: 0;
     }
-    .section-heading{
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      margin-top: 7.1rem;
-    }
-
-    .view-all{
-      font-size: 1.5rem;
-      line-height: 1;
-      color: var(--color-foreground-hex);
-      text-decoration: none;
-      border-bottom: 1px solid #2B2B2B;
-
-      &:hover{
-        color: var(--main-color);
-        border-bottom-color: var(--main-color);
-      }
-    }
-
-    .swiper-father{
-      padding: 0 5.5rem; 
-    }
-
-    .swiper{
-    }
-
-    .swiper-button-next{
-      right: 0px;
-    }
-
-    .swiper-button-prev{
-      left: 0px;
-    }
-
-    .swiper-scrollbar{
-      bottom: -20px;
-      height: 7px;
-      background: #FFFFFF;
-      border-radius: 4px 4px 4px 4px;
-      border: 1px solid #707070;
-    }
-
-    .swiper-scrollbar-drag:empty{
-      background-color: var(--color-foreground-hex);
-    }
-
-    h3{
-      font-size: 1.2rem;
-      font-weight: 500;
-      margin: 2.6rem 0 0;
-      height: 3.2rem;
-    }
-
-    .shop_best-product_footer{
-      display: flex;
-      gap: 1rem;
-      margin: 2rem 0 0;
-      padding-right: 1.4rem;
-      justify-content: space-between;
-    }
-
-    .shop_best-product_price{
-      font-size: 1.8rem;
-      color: var(--main-color);
-      font-weight: 500;
-      line-height: 1;
-      font-family: Montserrat, Montserrat, sans-serif;
-    }
-
-    .shop_best-product_button{
-      display: inline-block;
-      font-size: 0.9rem;
-      padding: 0.3rem 1.1rem;
-      line-height: 1;
-      margin-top: 0.6rem;
-      text-align: center;
-      text-decoration: none;
-      border-radius: 2px 2px 2px 2px;
-      color: var(--color-background-hex);
-      background-color: var(--color-foreground-hex);
-    }
-
-    .jdgm-prev-badge{
-      text-align: right;
-    }
-
-    .shop_best-product_star{
-      font-size: 1.2rem; 
-    }
-
-    .jdgm-prev-badge__stars{
-      display: block;
-    }
-
-    .jdgm-star{
-      padding-right: 2px !important;
-    }
-    
-  }
-
-  @media screen and (max-width: 768px) {
-    .widget-shop-best {
-      .swiper-father{
-        padding: 0;
-      }
-      .shop_best-container{
-        padding: 0 0 3rem;
-      }
+    .widget-shop-best .shop_best-container {
+      padding: 0 0 3rem;
     }
   }
-{% endstylesheet %}
-
+</style>
 {% schema %}
   {
     "name": "Shop the Best",
