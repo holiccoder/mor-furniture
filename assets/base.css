@@ -20,8 +20,16 @@
 }
 
 @font-face {
-  font-family: Avenir Next LT Pro Regular;
+  font-family: Avenir Next LT Pro;
   src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Avenir_Next_LT_Pro_Regular.otf?v=1747656759);
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: Avenir Next LT Pro;
+  src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/AvenirNextLTPro-Medium_f2293b1c-b674-4ec6-997b-4bbddec75f52.otf?v=1749002766);
+  font-weight: 500;
+  font-style: normal;
 }
 product-list,
 footer-menu {
