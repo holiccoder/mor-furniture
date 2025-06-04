@@ -10,7 +10,10 @@
   padding-bottom: 5rem;
   display: block;
 }
-
+.footer-block .footer-block__details-content .footer-block__menu-header .list-menu__item--link {
+  color: #fff;
+  font-family: var(--font-heading-family);
+}
 @media screen and (max-width: 768px) {
   .footer .grid {
     display: block;
@@ -650,7 +653,9 @@
       line-height: 2.1rem;
       text-decoration: none;
     }
-
+    >div {
+      font-size: 1.5rem;
+    }
     & + .contact-item{
       margin-top: 2.4rem;
     }
