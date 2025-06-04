@@ -1,7 +1,7 @@
 <div class="widget-breadcrumbs" style="--margin-inline: {{ section.settings.margin_inline }}px;--background-color: {{ section.settings.background_color }};">
   <div class="page-width">
     {% unless template.name == 'index' or template.name == 'cart' %}
-      <nav class="breadcrumbs" role="navigation" aria-label="breadcrumbs">
+      <nav class="breadcrumbs title-case" role="navigation" aria-label="breadcrumbs">
         <a href="{{ routes.root_url }}" title="Home">Home</a>
     
         {% if template.name == 'product' %}
@@ -9,7 +9,7 @@
           {% if collection %}
             <span class="breadcrumb__divider" aria-hidden="true">></span>
             {% capture url %}{{ routes.collections_url }}/{{ collection.handle }}{% endcapture %}
-            {{ collection.title | link_to: url }}
+            {{ collection.title | capitalize | link_to: url }}
           {% endif %}
     
           <span class="breadcrumb__divider" aria-hidden="true">></span>
@@ -22,7 +22,7 @@
         {% elsif template.name == 'collection' and collection.handle %}
           <span class="breadcrumb__divider" aria-hidden="true">></span>
           {% capture url %}{{ routes.collections_url }}/{{ collection.handle }}{% endcapture %}
-          {{ collection.title | link_to: url }}
+          {{ collection.title | capitalize | link_to: url }}
     
         {% elsif template.name == 'blog' %}
     
