@@ -229,11 +229,11 @@ body:has(.section-header .drawer-menu) .announcement-bar-section .page-width {
   }
 }
 
-@media screen and (min-width: 768px) and (max-width: 1900px) {
+/* @media screen and (min-width: 768px) and (max-width: 1900px) {
   .page-width {
     padding: 0 7.5%;
   }
-}
+} */
 
 @media screen and (min-width: 990px) {
   .header:not(.drawer-menu).page-width {
