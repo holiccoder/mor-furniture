@@ -411,8 +411,8 @@
       "type": "widget-speak",
       "name": "Speak With",
       "settings": {
-        "image": "shopify://shop_images/42_2x_9e1065bc-e9de-4dab-b599-e5d93a961c4b.png",
-        "image_mobile": "shopify://shop_images/100_2x_d78fdc75-10f9-4bfa-a0dc-52dfabd18ef3.png",
+        "image": "shopify://shop_images/WechatIMG290.jpg",
+        "image_mobile": "shopify://shop_images/WechatIMG290.jpg",
         "title": "Speak With a Design Consultant",
         "description": "Get personalized advice to bring your vision to life.",
         "button_label": "Live Chat",
