@@ -552,7 +552,7 @@
         "buttons_EnzFMX": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "READ THE BLOG",
+            "button_label_1": "Read The Blog",
             "button_link_1": "shopify://pages/store-locator",
             "button_style_secondary_1": false,
             "button_label_2": "",
@@ -673,7 +673,7 @@
           "type": "buttons",
           "settings": {
             "button_label_1": "READ THE BLOG",
-            "button_link_1": "shopify:\/\/pages\/store-locator",
+            "button_link_1": "shopify://pages/store-locator",
             "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
@@ -688,8 +688,8 @@
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
-        "image": "shopify:\/\/shop_images\/20241218173747_2x_73a9c80e-4534-47e7-9a3c-17c4e6f6be5e.png",
-        "image_mobile": "shopify:\/\/shop_images\/20241218141700_2x_dd5ced61-97f3-4c45-8fdb-c69a39b7748c.png",
+        "image": "shopify://shop_images/20241218173747_2x_73a9c80e-4534-47e7-9a3c-17c4e6f6be5e.png",
+        "image_mobile": "shopify://shop_images/20241218141700_2x_dd5ced61-97f3-4c45-8fdb-c69a39b7748c.png",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
