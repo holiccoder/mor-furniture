@@ -39,7 +39,7 @@
                   <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
                     <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
                   </div>
-                  <h3>{{ block.settings.title }}</h3>
+                  <div class="item-title">{{ block.settings.title }}</div>
                 </div>
               </div>
             </div>
@@ -59,12 +59,13 @@
       }
     }
 
-    .options-item:hover h3{
+    .options-item:hover .item-title{
       color: var(--main-color); 
     }
 
-    h3{
-      font-size: 20px;
+    .item-title {
+      font-size: 2rem;
+      font-weight: 500;
       margin: 1.2rem 0 0;
       display: inline-block;
       padding-bottom: 2px;
