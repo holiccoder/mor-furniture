@@ -13,6 +13,15 @@
       padding-bottom: {{ section.settings.padding_bottom }}px;
     }
   }
+
+
+  {% if section.settings.is_fix_height %}
+  .section-{{ section.id }}-padding .multicolumn-list__item.center .media--adapt,
+  .section-{{ section.id }}-padding .multicolumn-list__item .media--adapt .multicolumn-card__image {
+    width: auto;
+    height: {{ section.settings.image_height }}px;
+  }
+  {% endif %}
 {%- endstyle -%}
 
 {%- liquid
@@ -258,6 +267,19 @@
       ],
       "default": "full",
       "label": "t:sections.multicolumn.settings.image_width.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "is_fix_height",
+      "label": "Fix height",
+      "default": false,
+    },
+    {
+      "type": "number",
+      "id": "image_height",
+      "default": 77,
+      "label": "Fixed image height (px)",
+      "info": "Only works when 'Fix height' is enabled.",
     },
     {
       "type": "select",
