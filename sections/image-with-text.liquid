@@ -3,8 +3,7 @@
 {%- style -%}
   #shopify-section-{{ section.id }},
   #shopify-section-{{ section.id }} h4{
-    font-size: 14px;
-    line-height: 1.5;
+    font-size: 16px;
   }
 
   #shopify-section-{{ section.id }} h4{
@@ -44,7 +43,7 @@
   @media screen and (min-width: 1440px) {
     #shopify-section-{{ section.id }},
     #shopify-section-{{ section.id }} h4{
-      font-size: 25px;
+      font-size: 20px;
     }
 
     #shopify-section-{{ section.id }} h4{
@@ -107,7 +106,7 @@
               {% case block.type %}
                 {%- when 'heading' -%}
                   <h2
-                    class="image-with-text__heading inline-richtext {{ block.settings.heading_size }}"
+                    class="image-with-text__heading inline-richtext"
                     {{ block.shopify_attributes }}
                   >
                     {{ block.settings.heading }}
