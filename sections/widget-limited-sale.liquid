@@ -11,6 +11,9 @@
           "slidesPerView": 1.6,
           "spaceBetween": 12,
           "ResizeObserverSize": true,
+          "scrollbar": {
+            "el": ".swiper-scrollbar"
+          },
           "breakpoints": {
             "768": {
               "slidesPerView": 4,
@@ -42,6 +45,8 @@
           {% endfor %}
         </div>
       </div>
+
+      <div class="swiper-scrollbar"></div>
     </common-swiper>
   </div>
 </div>
@@ -59,6 +64,18 @@
     .limited-container{
       background: #2b2b2b;
       padding: 4.4rem 5.8rem;
+    }
+    .limited-wrapper {
+      position: relative;
+    }
+    .swiper-scrollbar.swiper-scrollbar-horizontal {
+      top: unset;
+      bottom: -18px;
+      width: 100%;
+      left: 0;
+      overflow: hidden;
+      background: #ccc;
+      height: 3px;
     }
 
     .limited-item{
