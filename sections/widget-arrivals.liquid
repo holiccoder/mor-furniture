@@ -64,8 +64,8 @@
           <div class="swiper-button-prev"></div>
           <div class="swiper-button-next"></div>
         </div>
-        <div class="swiper-pagination medium:hide"></div>
-        <div class="swiper-scrollbar small:hide"></div>
+        {% comment %} <div class="swiper-pagination medium:hide"></div> {% endcomment %}
+        <div class="swiper-scrollbar"></div>
       </common-swiper>
     </div>
   </div>
@@ -160,10 +160,6 @@
     .widget-arrivals {
       .arrivals-inner{
         padding: 2rem 2.5rem; 
-      }
-
-      .swiper-father{
-        padding: 0 0 2rem;
       }
 
       .arrivals-content{
