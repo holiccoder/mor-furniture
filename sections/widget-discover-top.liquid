@@ -11,6 +11,9 @@
           "slidesPerView": 1.6,
           "spaceBetween": 12,
           "ResizeObserverSize": true,
+          "scrollbar": {
+            "el": ".swiper-scrollbar"
+          },
           "breakpoints": {
             "768": {
               "slidesPerView": 3,
@@ -51,7 +54,8 @@
           {% endfor %}
         </div>
       </div>
-      <div class="swiper-pagination medium:hide"></div>
+      {% comment %} <div class="swiper-pagination medium:hide"></div> {% endcomment %}
+      <div class="swiper-scrollbar"></div>
     </common-swiper>
   </div>
 </div>
@@ -97,14 +101,6 @@
     .swiper-pagination-bullet-active{
       background: var(--color-foreground-hex);
     } 
-  }
-
-  @media screen and (max-width: 768px){
-    .widget-discover{
-      .swiper-father{
-        padding-bottom: 3rem;
-      }
-    }
   }
 {% endstylesheet %}
 
