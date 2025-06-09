@@ -1,10 +1,10 @@
-<div class="widget-limited">
-  <div class="page-width">
+<div class="widget-limited page-width">
+  <div>
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
     </div>
   </div>
-  <div class="page-width limited-container">
+  <div class="limited-container">
     <common-swiper class="limited-wrapper">
       <script type="application/json" data-swiper-config>
         {
@@ -52,13 +52,14 @@
 </div>
 
 {% stylesheet 'scss' %}
-  .widget-limited {
-    .page-width {
-      max-width: 90.2%;
-      padding: 0;
+  @media screen and (min-width: 768px) {
+    .widget-limited .limited-container {
+      margin: 0 -4.4rem;
     }
+  }
+  .widget-limited {
+    
     .section-heading {
-      padding-left: 5.8rem;
       margin: 7.7rem 0 1rem 0;
     }
     .limited-container{
