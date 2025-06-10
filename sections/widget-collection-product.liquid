@@ -58,7 +58,7 @@
                     <img src="{{ image | image_url: width: 460 }}" alt="{{ image.alt | default: card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
                   </div>
                   <div class="item__product-content">
-                    <h3 class="ellipsis2">{{ card_product.title }}</h3>
+                    <div class="ellipsis2 item-title">{{ card_product.title }}</div>
                     <div class="item__product-price">{{ card_product.price | money }}</div>
                   </div>
                 </div>
@@ -137,11 +137,12 @@
       background-color: var(--color-foreground-hex);
     }
 
-    h3{
-      font-size: 20px;
+    .item-title{
+      font-size: 18px;
       font-weight: normal;
       line-height: 28px;
       margin: 0;
+      font-weight: 500;
     }
 
     .item__product-content{
@@ -150,9 +151,9 @@
     }
 
     .item__product-price{
-      font-size: 20px;
+      font-size: 18px;
       line-height: 28px;
-      font-family: var(--font-heading-family);
+      font-weight: 500;
     }
   }
 
