@@ -332,7 +332,6 @@
 
 .card__heading.h5 {
   font-size: 1.5rem;
-  font-weight: normal;
 }
 
 .card-information .price {
@@ -374,11 +373,11 @@
   }
 
   .card__heading.h5 {
-    font-size: 2rem;
+    font-size: 16px;
   }
 
   .card-information .price {
-    font-size: 2rem;
+    font-size: 16px;
   }
 }
 
@@ -483,7 +482,6 @@
 }
 .card--standard > .card__content .card__information h3{ 
   font-family: var(--font-body-family);
-  font-weight: 400;
 }
 .card--card.card--media .card__inner .card__information,
 .card--card.card--text .card__inner,
