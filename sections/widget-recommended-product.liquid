@@ -14,7 +14,7 @@
             <div class="swiper-slide">
               <div class="item">
                 <div class="sale-badge badge color-{{ settings.sale_badge_color_scheme }}">{{ block.settings.badge_text }}</div>
-                <div class="wishlist-badge">{% render "wishlist-button" %}</div>
+                <div class="wishlist-badge">{% render "wishlist-button", id: card_product.id %}</div>
                 {%- assign image = card_product.featured_image -%}
                 {%- if block.settings.image != blank -%}
                   {%- assign image = block.settings.image -%}

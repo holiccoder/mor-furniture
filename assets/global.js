@@ -1883,4 +1883,49 @@ customElements.define("product-list", class extends HTMLElement {
       this.loadButon.classList.remove("loading");
     });
   }
-})
+});
+
+customElements.define("product-collect", class ProductCollect extends HTMLElement {
+  static key = "__product_collect__";
+
+  constructor() {
+    super();
+    this.productId = this.getAttribute("product-id");
+    if(!this.productId) return;
+    this.collectList = JSON.parse(localStorage.getItem(ProductCollect.key) || "[]");
+    this.collect = this.collectList.includes(this.productId);
+    if(this.collect){
+      this.setAttribute("collect", "");
+    } else {
+      this.removeAttribute("collect"); 
+    }
+
+
+    this.addEventListener("click", this.toggleCollect.bind(this));
+  }
+
+  toggleCollect(){
+    if(this.collect){
+      this.removeCollect();
+    }else{
+      this.addCollect();
+    }
+  }
+
+  addCollect(){
+    this.collect = true;
+    this.setAttribute("collect", "");
+    if(this.collectList.includes(this.productId)) return;
+    this.collectList = JSON.parse(localStorage.getItem(ProductCollect.key) || "[]");
+    this.collectList.push(this.productId);
+    localStorage.setItem(ProductCollect.key, JSON.stringify(this.collectList));
+  }
+
+  removeCollect(){
+    this.collect = false;
+    this.removeAttribute("collect");
+    this.collectList = JSON.parse(localStorage.getItem(ProductCollect.key) || "[]");
+    this.collectList = this.collectList.filter((item) => item !== this.productId);
+    localStorage.setItem(productCollect.key, JSON.stringify(this.collectList));
+  }
+});

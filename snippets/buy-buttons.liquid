@@ -135,7 +135,7 @@
             </button>
             {%- if block.settings.show_wishlist -%}
               <div class="product__wishlist">
-                {%- render 'wishlist-button', product: product -%}
+                {%- render 'wishlist-button', id: product.id -%}
               </div>
             {%- endif -%}
           </div>
