@@ -16,22 +16,14 @@
 
 <style>
   .widget-more-links .links-item{
-    font-size: 16px;
-    line-height: 1.5;
-    padding: 9px 10px;
-    --item-count: 6;
-    width: calc((100% - 18px * (var(--item-count) - 1)) / var(--item-count));
+    font-size: 14px;
+    line-height: 1;
+    padding: 8px 16px 6px;
   }
   @media (max-width: 990px) {
     .widget-more-links .links-item{
-      --item-count: 4;
-      font-size: 14px;
-      padding: 7px 8px;
-    }
-  }
-  @media (max-width: 500px) {
-    .widget-more-links .links-item{
-      --item-count: 3;
+      font-size: 12px;
+      padding: 7px 8px 6px;
     }
   }
 </style>
@@ -43,7 +35,7 @@
     .links-wrapper{
       display: flex;
       flex-wrap: wrap;
-      gap: 18px;
+      gap: 1rem;
     }
     .links-item{
       
@@ -61,7 +53,7 @@
 
     .links-total{
       display: inline-block;
-      font-size: 16px;
+      font-size: 14px;
       line-height: 28px;
       margin-top: 3rem;
       text-decoration: underline;
