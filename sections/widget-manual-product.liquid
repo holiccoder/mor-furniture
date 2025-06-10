@@ -59,7 +59,7 @@
                     <img src="{{ image | image_url: width: 460 }}" alt="{{ block.settings.title | default: card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
                   </div>
                   <div class="item__product-content">
-                    <h3 class="ellipsis2">{{ block.settings.title | default: card_product.title }}</h3>
+                    <div class="ellipsis2 item-title">{{ block.settings.title | default: card_product.title }}</div>
                     <div class="item__product-price">{{ card_product.price | money }}</div>
                   </div>
                 </div>
