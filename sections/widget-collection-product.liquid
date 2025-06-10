@@ -47,7 +47,7 @@
               <div class="swiper-slide">
                 <div class="item__product">
                   <a href="{{ card_product.url }}" class="full-link"></a>
-                  <div class="wishlist-badge">{% render "wishlist-button" %}</div>
+                  <div class="wishlist-badge">{% render "wishlist-button", id: card_product.id %}</div>
                   <div class="card__badge">
                     {% for badge in card_product.metafields.custom.badges.value %}
                       <div class="badge color-{{ settings.sale_badge_color_scheme }}">{{ badge }}</div>

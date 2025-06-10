@@ -46,16 +46,30 @@ product-collect {
   }
 
   svg {
-    width: 2rem;
-    height: 2rem;
+    width: 20px;
+    height: 20px;
     fill: currentColor;
+  }
+
+  span:nth-child(2) {
+    display: none;
+  }
+
+  &[collect] {
+    span:nth-child(1) {
+      display: none;
+    }
+
+    span:nth-child(2) {
+      display: block;
+    }
   }
 }
 
 @media screen and (max-width: 1440px) {
   product-collect svg {
-    width: 1.6rem;
-    height: 1.6rem;
+    width: 16px;
+    height: 16px;
   }
 }
 

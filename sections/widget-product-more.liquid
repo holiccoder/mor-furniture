@@ -14,7 +14,7 @@
           {% capture html %}  
             <div class="swiper-slide">
               <div class="item">
-                <div class="wishlist-badge">{% render "wishlist-button" %}</div>
+                <div class="wishlist-badge">{% render "wishlist-button", id: block.id %}</div>
                 <div class="item-image">
                   <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.featured_image.aspect_ratio }}%;">
                     <img src="{{ block.featured_image | image_url: width: 360 }}" alt="{{ block.featured_image.alt }}" width="360" height="{{ 360 | divided_by: block.featured_image.aspect_ratio }}" />

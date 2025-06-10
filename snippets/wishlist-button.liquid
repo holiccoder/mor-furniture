@@ -1,3 +1,4 @@
-<product-collect class="wishlist-wrapper">
-  {{ 'icon-wishlist.svg' | inline_asset_content }}
+<product-collect class="wishlist-wrapper" product-id="{{ id }}">
+  <span>{{ 'icon-wishlist.svg' | inline_asset_content }}</span>
+  <span>{{ 'icon-wishlist-active.svg' | inline_asset_content }}</span>
 </product-collect>
