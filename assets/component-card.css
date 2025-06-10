@@ -101,7 +101,7 @@
 
 .card-information {
   text-align: var(--text-alignment);
-  font-family: var(--font-heading-family);
+  /* font-family: var(--font-heading-family); */
 }
 @media screen and (max-width: 768px) {
   .card-information {
@@ -481,7 +481,10 @@
   padding-left: 0;
   padding-right: 0;
 }
-
+.card--standard > .card__content .card__information h3{ 
+  font-family: var(--font-body-family);
+  font-weight: 400;
+}
 .card--card.card--media .card__inner .card__information,
 .card--card.card--text .card__inner,
 .card--card.card--media > .card__content .card__badge {
