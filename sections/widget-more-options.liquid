@@ -1,4 +1,4 @@
-<div class="widget-options">
+<div class="widget-options {{ section.id }}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
@@ -60,7 +60,10 @@
     .widget-options .section-heading h2{
       font-family: Bebas Neue, sans-serif;
     }
-    {% endif %}
+  {% endif %}
+  .widget-options .section-heading h2 {
+    font-size: {{ section.settings.heading_size }}px;
+  }
 </style>
 {% stylesheet 'scss' %}
   .widget-options {
@@ -107,6 +110,16 @@
         "id": "heading", 
         "label": "Heading",
         "default": "MORE OPTIONS BY STYLE"
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
       },
       {
         "type": "select", 
