@@ -186,6 +186,7 @@
       "name": "Limited time sales",
       "settings": {
         "heading": "LIMITED TIME SALES",
+        "heading_size": 50,
         "color_scheme": ""
       }
     },
@@ -261,6 +262,7 @@
       "name": "Shop the Best",
       "settings": {
         "heading": "SHOP THE BEST",
+        "heading_size": 50,
         "button_label": "View All",
         "button_url": ""
       }
@@ -307,6 +309,7 @@
       "name": "New Arrivals",
       "settings": {
         "heading": "NEW ARRIVALS",
+        "heading_size": 50,
         "button_label": "View All",
         "button_url": "shopify://collections/all"
       }
@@ -404,7 +407,8 @@
       ],
       "name": "More Explore",
       "settings": {
-        "heading": "MORE EXPLORE BY CATEGORY"
+        "heading": "MORE EXPLORE BY CATEGORY",
+        "heading_size": 50
       }
     },
     "widget_speak_d3NCaR": {
@@ -529,6 +533,7 @@
       "name": "More Options",
       "settings": {
         "heading": "MORE OPTIONS BY STYLE",
+        "heading_size": 50,
         "alignment": "left"
       }
     },
@@ -757,6 +762,7 @@
       "name": "Discover Top",
       "settings": {
         "heading": "DISCOVER TOP MATTRESS BRANDS",
+        "heading_size": 50,
         "alignment": "center"
       }
     },
@@ -851,6 +857,7 @@
       "name": "Cards",
       "settings": {
         "header": "More collection cards",
+        "heading_size": 50,
         "description": "<p>Share Your Photos, Get Inspired <a href=\"/products/bellamy-sleigh-bed-in-light-gray-queen-copy\" title=\"Bellamy Sleigh Bed in Light Gray, Queen (Copy)\">#MorFurniture</a></p>",
         "button_label": "Get Insprised",
         "button_link": ""
