@@ -47,7 +47,7 @@
               <div class="swiper-slide">
                 <div class="item__product">
                   <a href="{{ card_product.url }}" class="full-link"></a>
-                  <div class="wishlist-badge">{% render "wishlist-button" %}</div>
+                  <div class="wishlist-badge">{% render "wishlist-button", id: card_product.id %}</div>
                   <div class="card__badge">
                     {% for badge in card_product.metafields.custom.badges.value %}
                       <div class="badge color-{{ settings.sale_badge_color_scheme }}">{{ badge }}</div>
@@ -58,7 +58,7 @@
                     <img src="{{ image | image_url: width: 460 }}" alt="{{ image.alt | default: card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
                   </div>
                   <div class="item__product-content">
-                    <h3 class="ellipsis2">{{ card_product.title }}</h3>
+                    <div class="ellipsis2 item-title">{{ card_product.title }}</div>
                     <div class="item__product-price">{{ card_product.price | money }}</div>
                   </div>
                 </div>
@@ -68,7 +68,7 @@
         </div>
         <div class="swiper-button-prev small:hide"></div>
         <div class="swiper-button-next small:hide"></div>
-        <div class="swiper-scrollbar medium:hide"></div>
+        <div class="swiper-scrollbar"></div>
       </common-swiper>
     </div>
     {% endif %}
@@ -97,7 +97,7 @@
     }
 
     .view-all{
-      font-size: 20px;
+      font-size: 16px;
       line-height: 1;
       color: var(--color-foreground-hex);
       text-decoration: none;
@@ -112,10 +112,6 @@
     .swiper-father{
       padding: 0 5.5rem; 
     }
-
-    .swiper{
-    }
-
     .swiper-button-next{
       right: 0px;
     }
@@ -127,9 +123,6 @@
     .swiper-scrollbar{
       position: static;
       height: 8px;
-      background: #FFFFFF;
-      border-radius: 4px 4px 4px 4px;
-      border: 1px solid #707070;
       margin: 2rem 0 0;
     }
 
@@ -137,11 +130,11 @@
       background-color: var(--color-foreground-hex);
     }
 
-    h3{
-      font-size: 20px;
-      font-weight: normal;
+    .item-title{
+      font-size: 16px;
       line-height: 28px;
       margin: 0;
+      font-weight: 500;
     }
 
     .item__product-content{
@@ -150,9 +143,9 @@
     }
 
     .item__product-price{
-      font-size: 20px;
+      font-size: 16px;
       line-height: 28px;
-      font-family: var(--font-heading-family);
+      font-weight: 500;
     }
   }
 

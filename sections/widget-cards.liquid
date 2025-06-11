@@ -1,4 +1,4 @@
-<div class="widget-cards">
+<div class="widget-cards {{ section.id }}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.header }}</h2>
@@ -46,7 +46,7 @@
                       {{ 'detailed-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
                     {%- endif -%}
                   </div>
-                  <h3>{{ block.settings.title }}</h3>
+                  <div class="item-title">{{ block.settings.title }}</div>
                 </div>
               </div>
             {% endfor %}
@@ -59,6 +59,12 @@
     </div>
   </div>
 </div>
+
+<style>
+  .widget-cards.{{ section.id }} .section-heading h2 {
+    font-size: {{ section.settings.heading_size }}px;
+  }
+</style>
 
 {% stylesheet 'scss' %}
   .widget-cards{
@@ -73,7 +79,7 @@
 
     .card{
 
-      h3{
+      .item-title {
         font-weight: 400;
         font-size: 12px;
         margin: 8px 0 0;
@@ -123,6 +129,16 @@
         "id": "header",
         "label": "Header",
         "default": "More collection cards",
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
       },
       {
         "type": "richtext",

@@ -45,8 +45,8 @@
                         <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
                       </div>
                       <div class="love-footer">
-                        <h3>{{ block.settings.title }}</h3>
-                        <a class="full-link" href="{{ block.settings.button_url }}">{{ block.settings.button_label }}</a>
+                        <div class="item-title">{{ block.settings.title }}</div>
+                        <a class="full-link h3" href="{{ block.settings.button_url }}">{{ block.settings.button_label }}</a>
                       </div>
                     </div>
                   </div>
@@ -115,10 +115,7 @@
       width: calc(100% - 495px);
     }
 
-    .love-item{
-    }
-
-    h3{
+    .item-title{
       font-size: 12px;
     }
 

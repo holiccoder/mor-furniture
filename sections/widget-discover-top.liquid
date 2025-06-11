@@ -1,4 +1,4 @@
-<div class="widget-discover">
+<div class="widget-discover {{ section.id }}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
@@ -11,6 +11,9 @@
           "slidesPerView": 1.6,
           "spaceBetween": 12,
           "ResizeObserverSize": true,
+          "scrollbar": {
+            "el": ".swiper-scrollbar"
+          },
           "breakpoints": {
             "768": {
               "slidesPerView": 3,
@@ -51,11 +54,17 @@
           {% endfor %}
         </div>
       </div>
-      <div class="swiper-pagination medium:hide"></div>
+      {% comment %} <div class="swiper-pagination medium:hide"></div> {% endcomment %}
+      <div class="swiper-scrollbar"></div>
     </common-swiper>
   </div>
 </div>
 
+<style>
+  .widget-discover.{{ section.id }} .section-heading h2 {
+    font-size: {{ section.settings.heading_size }}px;
+  }
+</style>
 {% stylesheet 'scss' %}
   .widget-discover {
 
@@ -98,14 +107,6 @@
       background: var(--color-foreground-hex);
     } 
   }
-
-  @media screen and (max-width: 768px){
-    .widget-discover{
-      .swiper-father{
-        padding-bottom: 3rem;
-      }
-    }
-  }
 {% endstylesheet %}
 
 {% schema %}
@@ -118,6 +119,16 @@
         "id": "heading", 
         "label": "Heading",
         "default": "DISCOVER TOP MATTRESS BRANDS"
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
       },
       {
         "type": "select", 

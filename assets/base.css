@@ -46,16 +46,30 @@ product-collect {
   }
 
   svg {
-    width: 2rem;
-    height: 2rem;
+    width: 20px;
+    height: 20px;
     fill: currentColor;
+  }
+
+  span:nth-child(2) {
+    display: none;
+  }
+
+  &[collect] {
+    span:nth-child(1) {
+      display: none;
+    }
+
+    span:nth-child(2) {
+      display: block;
+    }
   }
 }
 
 @media screen and (max-width: 1440px) {
   product-collect svg {
-    width: 1.6rem;
-    height: 1.6rem;
+    width: 16px;
+    height: 16px;
   }
 }
 
@@ -207,7 +221,7 @@ body:has(.section-header .drawer-menu) .announcement-bar-section .page-width {
 
 @media screen and (min-width: 768px) {
   .page-width {
-    padding: 0 5rem;
+    padding: 0 10rem;
   }
 
   .header.page-width,
@@ -229,11 +243,11 @@ body:has(.section-header .drawer-menu) .announcement-bar-section .page-width {
   }
 }
 
-@media screen and (min-width: 768px) and (max-width: 1900px) {
+/* @media screen and (min-width: 768px) and (max-width: 1900px) {
   .page-width {
     padding: 0 7.5%;
   }
-}
+} */
 
 @media screen and (min-width: 990px) {
   .header:not(.drawer-menu).page-width {
@@ -2475,7 +2489,7 @@ input[type="checkbox"] {
 
 /* section-header */
 .section-header.shopify-section-group-header-group {
-  z-index: 3;
+  z-index: 999;
 }
 
 .shopify-section-header-sticky {
@@ -3892,7 +3906,7 @@ details-disclosure > details {
   margin: 3rem 0 4rem;
 }
 .section-heading h2 {
-  font-size: 5rem;
+  font-size: 30px;
   line-height: 1;
   margin: 0;
   font-weight: normal;
@@ -3907,7 +3921,7 @@ details-disclosure > details {
     margin: 1.5rem 0 2rem;
   }
   .section-heading h2 {
-    font-size: 20px;
+    font-size: 26px !important;
     letter-spacing: 0px;
   }
 }
@@ -4059,4 +4073,15 @@ common-swiper {
 
 .title-case {
   text-transform: capitalize;
+}
+
+.swiper-horizontal>.swiper-scrollbar, 
+.swiper-scrollbar.swiper-scrollbar-horizontal {
+  width: 100%;
+  left: 0;
+  bottom: -20px;
+  height: 3px;
+}
+.swiper-scrollbar-drag {
+  background-color: #3c3c3c;
 }

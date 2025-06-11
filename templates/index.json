@@ -186,6 +186,7 @@
       "name": "Limited time sales",
       "settings": {
         "heading": "LIMITED TIME SALES",
+        "heading_size": 50,
         "color_scheme": ""
       }
     },
@@ -261,6 +262,7 @@
       "name": "Shop the Best",
       "settings": {
         "heading": "SHOP THE BEST",
+        "heading_size": 50,
         "button_label": "View All",
         "button_url": ""
       }
@@ -307,6 +309,7 @@
       "name": "New Arrivals",
       "settings": {
         "heading": "NEW ARRIVALS",
+        "heading_size": 50,
         "button_label": "View All",
         "button_url": "shopify://collections/all"
       }
@@ -404,15 +407,16 @@
       ],
       "name": "More Explore",
       "settings": {
-        "heading": "MORE EXPLORE BY CATEGORY"
+        "heading": "MORE EXPLORE BY CATEGORY",
+        "heading_size": 50
       }
     },
     "widget_speak_d3NCaR": {
       "type": "widget-speak",
       "name": "Speak With",
       "settings": {
-        "image": "shopify://shop_images/42_2x_9e1065bc-e9de-4dab-b599-e5d93a961c4b.png",
-        "image_mobile": "shopify://shop_images/100_2x_d78fdc75-10f9-4bfa-a0dc-52dfabd18ef3.png",
+        "image": "shopify://shop_images/WechatIMG290.jpg",
+        "image_mobile": "shopify://shop_images/WechatIMG290.jpg",
         "title": "Speak With a Design Consultant",
         "description": "Get personalized advice to bring your vision to life.",
         "button_label": "Live Chat",
@@ -529,6 +533,7 @@
       "name": "More Options",
       "settings": {
         "heading": "MORE OPTIONS BY STYLE",
+        "heading_size": 50,
         "alignment": "left"
       }
     },
@@ -552,7 +557,7 @@
         "buttons_EnzFMX": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "READ THE BLOG",
+            "button_label_1": "Read The Blog",
             "button_link_1": "shopify://pages/store-locator",
             "button_style_secondary_1": false,
             "button_label_2": "",
@@ -592,7 +597,7 @@
           "settings": {
             "image": "shopify://shop_images/Grocery_shop_collection._Vector_set_of_line_thin_online_shopping_E-commerce_icons_with_payment_mobile_shop_wallet_sale_gift_box_and_tags_symbols._Icon_7a42111e-09b9-4c0d-ae4b-d70f7b1136f2.png",
             "title": "MOR CREDIT",
-            "text": "<p>Get a decision in seconds with no impact to your credit score.<br/></p>",
+            "text": "<p>Get a decision in seconds with no impact </p><p>to your credit score.<br/></p>",
             "link_label": "APPLY NOW",
             "link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
@@ -639,6 +644,8 @@
         "title": "",
         "heading_size": "h1",
         "image_width": "full",
+        "is_fix_height": true,
+        "image_height": 77,
         "image_ratio": "adapt",
         "button_label": "",
         "button_link": "",
@@ -672,8 +679,8 @@
         "buttons_76TG6B": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "READ THE BLOG",
-            "button_link_1": "shopify:\/\/pages\/store-locator",
+            "button_label_1": "Read The Blog",
+            "button_link_1": "shopify://pages/store-locator",
             "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
@@ -688,8 +695,8 @@
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
-        "image": "shopify:\/\/shop_images\/20241218173747_2x_73a9c80e-4534-47e7-9a3c-17c4e6f6be5e.png",
-        "image_mobile": "shopify:\/\/shop_images\/20241218141700_2x_dd5ced61-97f3-4c45-8fdb-c69a39b7748c.png",
+        "image": "shopify://shop_images/20241218173747_2x_73a9c80e-4534-47e7-9a3c-17c4e6f6be5e.png",
+        "image_mobile": "shopify://shop_images/20241218141700_2x_dd5ced61-97f3-4c45-8fdb-c69a39b7748c.png",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -755,6 +762,7 @@
       "name": "Discover Top",
       "settings": {
         "heading": "DISCOVER TOP MATTRESS BRANDS",
+        "heading_size": 50,
         "alignment": "center"
       }
     },
@@ -849,6 +857,7 @@
       "name": "Cards",
       "settings": {
         "header": "More collection cards",
+        "heading_size": 50,
         "description": "<p>Share Your Photos, Get Inspired <a href=\"/products/bellamy-sleigh-bed-in-light-gray-queen-copy\" title=\"Bellamy Sleigh Bed in Light Gray, Queen (Copy)\">#MorFurniture</a></p>",
         "button_label": "Get Insprised",
         "button_link": ""

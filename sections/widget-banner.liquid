@@ -78,7 +78,7 @@
                   </div>
                 {% endif %}
                 <div class="banner-item-content">
-                  <h3>{{ block.settings.title }}</h3>
+                  <div class="item-title">{{ block.settings.title }}</div>
                   <p class="description">{{ block.settings.description }}</p>
                 </div>
               </div>
@@ -117,7 +117,7 @@
       background: #2B2B2B;
 
       .banner-items-wrapper{
-        padding: 2rem 0;
+        padding: 1.3rem 0;
       }
     
       .banner-item{
@@ -126,9 +126,9 @@
         align-items: center;
         justify-content: center;
       
-        h3{
+        .item-title{
           font-weight: 500;
-          font-size: 15px;
+          font-size: 13px;
           color: #FCF8F8;
           line-height: 1;
           margin: 0;
@@ -136,7 +136,7 @@
       
         .description{
           font-weight: 500;
-          font-size: 15px;
+          font-size: 13px;
           color: #FCF8F8;
           line-height: 1;
           margin: 8px 0 0;
@@ -157,6 +157,10 @@
       .banner-item-list{
         display: flex;
         justify-content: space-between;
+        max-width: var(--page-width);
+        margin: 0 auto;
+        padding: 0 5rem;
+        box-sizing: border-box;
       }
       .banner-item{
         flex: 1 1 25%;
@@ -164,7 +168,7 @@
     }
   }
 
-  @media screen and (max-width: 1000px) and (min-width: 768px) {
+  @media screen and (max-width: 1150px) and (min-width: 768px) {
     .widget-banner {
       .banner-items{
         .banner-item-list{
@@ -196,7 +200,7 @@
             border-left: 1px solid #fff;
           }
         
-          h3{
+          .item-title{
             font-size: 10px;
           }
         

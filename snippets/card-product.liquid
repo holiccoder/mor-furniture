@@ -53,6 +53,7 @@
       "
       style="--ratio-percent: {{ 1 | divided_by: ratio | times: 100 }}%;"
     >
+      <div class="wishlist-badge">{% render "wishlist-button", id: card_product.id %}</div>
       <div
         class="card__inner {% if settings.card_style == 'standard' %}color-{{ settings.card_color_scheme }} gradient{% endif %}{% if card_product.featured_media or settings.card_style == 'standard' %} ratio{% endif %}"
         style="--ratio-percent: {{ 1 | divided_by: ratio | times: 100 }}%;"
@@ -124,7 +125,6 @@
               </a>
             </h3>
           </div>
-          <div class="wishlist-badge">{% render "wishlist-button" %}</div>
           <div class="{{ settings.badge_position }}">
             {% for badge in card_product.metafields.custom.badges.value %}
               <div class="card__badge">

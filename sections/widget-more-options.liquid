@@ -1,4 +1,4 @@
-<div class="widget-options">
+<div class="widget-options {{ section.id }}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
@@ -11,6 +11,9 @@
           "slidesPerView": 1.6,
           "spaceBetween": 12,
           "ResizeObserverSize": true,
+          "scrollbar": {
+            "el": ".swiper-scrollbar"
+          },
           "breakpoints": {
             "768": {
               "slidesPerView": 3,
@@ -39,32 +42,39 @@
                   <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
                     <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
                   </div>
-                  <h3>{{ block.settings.title }}</h3>
+                  <div class="item-title">{{ block.settings.title }}</div>
                 </div>
               </div>
             </div>
           {% endfor %}
         </div>
       </div>
-      <div class="swiper-pagination medium:hide"></div>
+      {% comment %} <div class="swiper-pagination medium:hide"></div> {% endcomment %}
+      <div class="swiper-scrollbar"></div>
     </common-swiper>
   </div>
 </div>
 
+<style>
+  {% if page.template_suffix == 'home' %}
+    .widget-options .section-heading h2{
+      font-family: Bebas Neue, sans-serif;
+    }
+  {% endif %}
+  .widget-options .section-heading h2 {
+    font-size: {{ section.settings.heading_size }}px;
+  }
+</style>
 {% stylesheet 'scss' %}
   .widget-options {
-    .section-heading{
-      h2{
-        font-family: Bebas Neue, sans-serif;
-      }
-    }
 
-    .options-item:hover h3{
+    .options-item:hover .item-title{
       color: var(--main-color); 
     }
 
-    h3{
-      font-size: 20px;
+    .item-title {
+      font-size: 15px;
+      font-weight: 500;
       margin: 1.2rem 0 0;
       display: inline-block;
       padding-bottom: 2px;
@@ -72,7 +82,7 @@
     }
 
     .swiper-pagination{
-      bottom: -8;
+      bottom: -8px;
     }
 
     .swiper-pagination-bullet{
@@ -88,14 +98,6 @@
       background: var(--color-foreground-hex);
     } 
   }
-
-  @media screen and (max-width: 768px){
-    .widget-options{
-      .swiper-father{
-        padding-bottom: 3rem;
-      }
-    }
-  }
 {% endstylesheet %}
 
 {% schema %}
@@ -108,6 +110,16 @@
         "id": "heading", 
         "label": "Heading",
         "default": "MORE OPTIONS BY STYLE"
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
       },
       {
         "type": "select", 

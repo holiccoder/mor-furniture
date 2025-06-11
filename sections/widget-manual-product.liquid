@@ -48,7 +48,7 @@
                 {% assign card_product = block.settings.product %}
                 <div class="item__product">
                   <a href="{{ card_product.url }}" class="full-link"></a>
-                  <div class="wishlist-badge">{% render "wishlist-button" %}</div>
+                  <div class="wishlist-badge">{% render "wishlist-button", id: card_product.id %}</div>
                   <div class="card__badge">
                     {% for badge in block.settings.product.metafields.custom.badges.value %}
                       <div class="badge color-{{ settings.sale_badge_color_scheme }}">{{ badge }}</div>
@@ -59,7 +59,7 @@
                     <img src="{{ image | image_url: width: 460 }}" alt="{{ block.settings.title | default: card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
                   </div>
                   <div class="item__product-content">
-                    <h3 class="ellipsis2">{{ block.settings.title | default: card_product.title }}</h3>
+                    <div class="ellipsis2 item-title">{{ block.settings.title | default: card_product.title }}</div>
                     <div class="item__product-price">{{ card_product.price | money }}</div>
                   </div>
                 </div>

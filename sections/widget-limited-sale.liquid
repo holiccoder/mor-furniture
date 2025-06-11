@@ -1,16 +1,19 @@
-<div class="widget-limited">
-  <div class="page-width">
+<div class="widget-limited page-width {{ section.id }}">
+  <div>
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
     </div>
   </div>
-  <div class="page-width limited-container">
+  <div class="limited-container">
     <common-swiper class="limited-wrapper">
       <script type="application/json" data-swiper-config>
         {
           "slidesPerView": 1.6,
           "spaceBetween": 12,
           "ResizeObserverSize": true,
+          "scrollbar": {
+            "el": ".swiper-scrollbar"
+          },
           "breakpoints": {
             "768": {
               "slidesPerView": 4,
@@ -35,30 +38,57 @@
                   <img src="{{ block.settings.image | image_url: width: 428 }}" alt="{{ block.settings.title }}" width="214" height="{{ 214 | divided_by: block.settings.image.aspect_ratio }}">
                 </div>
                 {%- if block.type == "item" -%}
-                  <h3>{{ block.settings.title }}</h3>
+                  <div class="item-title">{{ block.settings.title }}</div>
                 {%- endif -%}
               </div>
             </div>
           {% endfor %}
         </div>
       </div>
+
+      <div class="swiper-scrollbar"></div>
     </common-swiper>
   </div>
 </div>
 
+<style>
+.widget-limited.{{ section.id }} {
+  --heading-size: {{ section.settings.heading_size }}px;
+}
+
+.widget-limited .section-heading h2 {
+  font-size: var(--heading-size);
+}
+</style>
+
 {% stylesheet 'scss' %}
-  .widget-limited {
-    .page-width {
-      max-width: 90.2%;
-      padding: 0;
+  @media screen and (min-width: 768px) {
+    .widget-limited .limited-container {
+      margin: 0 -4.4rem;
     }
+  }
+  .widget-limited {
     .section-heading {
-      padding-left: 5.8rem;
       margin: 7.7rem 0 1rem 0;
     }
     .limited-container{
       background: #2b2b2b;
-      padding: 4.4rem 5.8rem;
+      padding: 4.4rem;
+    }
+    .limited-wrapper {
+      position: relative;
+    }
+    .swiper-scrollbar-drag {
+      background: #ccc;
+    }
+    .swiper-scrollbar.swiper-scrollbar-horizontal {
+      top: unset;
+      bottom: -18px;
+      width: 100%;
+      left: 0;
+      overflow: hidden;
+      background: rgb(102, 102, 102);
+      height: 3px;
     }
 
     .limited-item{
@@ -66,7 +96,7 @@
       text-align: center;
 
       &:hover{
-        h3{
+        .item-title{
           color: var(--main-color);
         }
       }
@@ -76,8 +106,9 @@
       width: 18.3rem;
       height: 16.8rem;
     }
-    h3{
-      font-size: 15px;
+    .item-title{
+      font-size: 13px;
+      font-weight: 500;
       margin: 1.3rem 0 0;
       padding: 0 0 1.3rem;
       text-decoration: underline;
@@ -111,6 +142,16 @@
         "id": "heading", 
         "label": "Heading",
         "default": "limited time sales"
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
       },
       {
         "type": "color_scheme",

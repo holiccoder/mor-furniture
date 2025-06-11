@@ -58,7 +58,7 @@
                   {% else %}
                     <div class="skeleton-image" style="--ratio: 50%;"></div>
                   {% endif %}
-                  <h3 class="title">{{ block.settings.title }}</h3>
+                  <div class="item-title">{{ block.settings.title }}</div>
                 </div>
               </div>
             {% endfor %}
@@ -108,23 +108,20 @@
       position: static;
       width: 100%;
       height: 12px;
-      background: #FFFFFF;
       border-radius: 8px;
-      margin-top: 3.6rem;
-      border: 1px solid #DCDCDC;
+      margin-top: 20px;
     }
 
     .swiper-scrollbar-drag:empty{
       background-color: var(--color-foreground-hex);
     }
 
-    h3{
-      font-size: 20px;
+    .item-title{
+      font-size: 18px;
       margin: 8px 0 0;
       line-height: 28px;
-      font-weight: normal;
+      font-weight: 500;
     }
-    
   }
 
   @media screen and (max-width: 768px) {
@@ -161,7 +158,7 @@
         box-shadow: 0px 2px 2px 1px rgba(0,0,0,0.16);
       }
 
-      h3{
+      .item-title{
         font-size: 14px;
         margin: 0px;
         line-height: 1;

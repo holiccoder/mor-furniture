@@ -1,4 +1,4 @@
-<div class="widget-explore">
+<div class="widget-explore {{ section.id }}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
@@ -19,6 +19,12 @@
     </div>
   </div>
 </div>
+
+<style>
+  .widget-explore.{{section.id}} .section-heading h2 {
+    font-size: {{ section.settings.heading_size }}px;
+  }
+</style>
 {% stylesheet 'scss' %}
   .widget-explore {
 
@@ -38,7 +44,8 @@
 
     .title{
       display: inline-block;
-      font-size: 2rem;
+      font-size: 15px;
+      font-weight: 500;
       margin: 1.4rem 0 0;
       line-height: 1;
       padding-bottom: 5px;
@@ -95,6 +102,16 @@
         "id": "heading", 
         "label": "Heading",
         "default": "MORE EXPLORE BY CATEGORY"
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
       }
     ],
     "blocks": [
