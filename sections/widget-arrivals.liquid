@@ -1,4 +1,4 @@
-<div class="widget-arrivals">
+<div class="widget-arrivals {{ section.id }}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
@@ -70,6 +70,12 @@
     </div>
   </div>
 </div>
+
+<style>
+.widget-arrivals.{{ section.id }} .section-heading h2 {
+  font-size: {{ section.settings.heading_size | default: 30 }}px;
+}
+</style>
 
 {% stylesheet 'scss' %}
   .widget-arrivals {
@@ -221,6 +227,16 @@
         "type": "text", 
         "id": "heading", 
         "label": "Heading" 
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
       },
       {
         "type": "text",
