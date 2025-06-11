@@ -1,4 +1,4 @@
-<div class="widget-discover">
+<div class="widget-discover {{ section.id }}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
@@ -60,6 +60,11 @@
   </div>
 </div>
 
+<style>
+  .widget-discover.{{ section.id }} .section-heading h2 {
+    font-size: {{ section.settings.heading_size }}px;
+  }
+</style>
 {% stylesheet 'scss' %}
   .widget-discover {
 
@@ -114,6 +119,16 @@
         "id": "heading", 
         "label": "Heading",
         "default": "DISCOVER TOP MATTRESS BRANDS"
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
       },
       {
         "type": "select", 
