@@ -201,6 +201,8 @@
   transition: all 0.3s ease;
   overflow: hidden;
   max-width: 286px;
+  position: sticky;
+  top: 36px;
 }
 
 .facets__reset {
@@ -1221,6 +1223,7 @@ input.mobile-facets__checkbox {
 @media screen and (min-width: 768px) {
   .facets-vertical {
     display: flex;
+    align-items: flex-start;
   }
 
   .facets-wrap-vertical {
