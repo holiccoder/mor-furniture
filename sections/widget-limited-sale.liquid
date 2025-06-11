@@ -1,4 +1,4 @@
-<div class="widget-limited page-width">
+<div class="widget-limited page-width {{ section.id }}">
   <div>
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
@@ -51,6 +51,16 @@
   </div>
 </div>
 
+<style>
+.widget-limited.{{ section.id }} {
+  --heading-size: {{ section.settings.heading_size }}px;
+}
+
+.widget-limited .section-heading h2 {
+  font-size: var(--heading-size);
+}
+</style>
+
 {% stylesheet 'scss' %}
   @media screen and (min-width: 768px) {
     .widget-limited .limited-container {
@@ -58,7 +68,6 @@
     }
   }
   .widget-limited {
-    
     .section-heading {
       margin: 7.7rem 0 1rem 0;
     }
@@ -133,6 +142,16 @@
         "id": "heading", 
         "label": "Heading",
         "default": "limited time sales"
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
       },
       {
         "type": "color_scheme",
