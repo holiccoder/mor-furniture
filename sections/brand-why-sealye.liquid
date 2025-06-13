@@ -27,8 +27,13 @@
 
 <div class="why-sealye-section  {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   {% if section.settings.background_image != blank %}
-    <div class="why-sealye-bg">
+    <div class="why-sealye-bg {% if section.settings.background_mobile_image != blank %} small:hide{% endif %}">
       {{ section.settings.background_image | image_url: width: 2000 | image_tag: loading: 'lazy', sizes: '100vw', widths: '750, 1200, 1600, 2000' }}
+    </div>
+  {% endif %}
+  {% if section.settings.background_mobile_image != blank %}
+    <div class="why-sealye-bg medium:hide">
+      {{ section.settings.background_mobile_image | image_url: width: 750 | image_tag: loading: 'lazy', sizes: '100vw', widths: '750, 1200, 1600, 1920' }}
     </div>
   {% endif %}
 </div> 
@@ -40,6 +45,11 @@
       "type": "image_picker",
       "id": "background_image",
       "label": "Background Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_mobile_image",
+      "label": "Background Mobile Image"
     }
   ],
   "presets": [

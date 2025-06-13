@@ -106,6 +106,7 @@
     display: flex;
     gap: 1.7rem;
     min-width: 14.4rem;
+    align-items: flex-start;
   }
 
   .brand-banner__icon {
@@ -176,9 +177,11 @@
   }
   @media screen and (max-width: 990px) {
     .brand-banner__items {
-      padding: 0 10%;
+      padding: 3rem 10%;
+      display: grid;
+      grid-template-columns: repeat(2, auto);
+      gap: 3rem;
     }
-
   }
 
   @media screen and (max-width: 768px) {
@@ -186,7 +189,6 @@
       padding: 3%;
       gap: 2rem;
     }
-
   }
 </style>
 
