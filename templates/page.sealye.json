@@ -19,6 +19,19 @@
     },
     "brand_page_banner_94iRHK": {
       "type": "brand-page-banner",
+      "blocks": {
+        "banner_item_7qNgjF": {
+          "type": "banner_item",
+          "settings": {
+            "item_icon": "shopify://shop_images/banner-item-icon1.png",
+            "title": "90-Night Trial",
+            "item_subtitle": "<p>Our risk-free<br/>promise</p>"
+          }
+        }
+      },
+      "block_order": [
+        "banner_item_7qNgjF"
+      ],
       "name": "Brand Page Banner",
       "settings": {
         "banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_152b9fd9-cc9f-41af-befe-882b4dfcd9ca.png",
