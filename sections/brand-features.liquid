@@ -1,4 +1,5 @@
 <style>
+  
 .brand-features {
   padding: 6rem 0;
 }
@@ -88,7 +89,7 @@
 <div class="brand-features {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   <div class="brand-features__container">
     <div class="brand-features__header">
-      <h2 class="brand-features__heading fs-40">{{ section.settings.heading }}</h2>
+      <h2 class="brand-features__heading fs-40 uppercase">{{ section.settings.heading }}</h2>
       <div class="brand-features__description fs-20">{{ section.settings.description }}</div>
     </div>
 
@@ -111,7 +112,7 @@
             {%- endif -%}
             <div class="feature-card__content">
               {%- if block.settings.title != blank -%}
-                <h3 class="feature-card__title fs-30">{{ block.settings.title }}</h3>
+                <h3 class="feature-card__title fs-30 uppercase">{{ block.settings.title }}</h3>
               {%- endif -%}
 
               {%- if block.settings.description != blank -%}
