@@ -156,12 +156,69 @@
         "voted_heading": "Featuring our latest cool",
         "voted_subtext": "Featuring our latest cool"
       }
+    },
+    "brand_image_with_text_WAXBwe": {
+      "type": "brand_image-with-text",
+      "blocks": {
+        "heading_bLJgMe": {
+          "type": "heading",
+          "settings": {
+            "heading": "RESERVE",
+            "heading_size": "h1"
+          }
+        },
+        "text_MqggkJ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_TFzgCT": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_bLJgMe",
+        "text_MqggkJ",
+        "button_TFzgCT"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#1D4F91",
+        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
     }
   },
   "order": [
     "main",
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
-    "brand_voted_product_XtFnwT"
+    "brand_voted_product_XtFnwT",
+    "brand_image_with_text_WAXBwe"
   ]
 }
