@@ -27,10 +27,37 @@
             "title": "90-Night Trial",
             "item_subtitle": "<p>Our risk-free<br/>promise</p>"
           }
+        },
+        "banner_item_PbjMyA": {
+          "type": "banner_item",
+          "settings": {
+            "item_icon": "shopify://shop_images/banner-item-icon2.png",
+            "title": "Free Delivery",
+            "item_subtitle": "<p>Relax with our free<br/>in-home setup</p>"
+          }
+        },
+        "banner_item_FA4MhK": {
+          "type": "banner_item",
+          "settings": {
+            "item_icon": "shopify://shop_images/banner-item-icon3.png",
+            "title": "10-Year Warranty",
+            "item_subtitle": "<p>Sleep worry-free for<br/>a full decade</p>"
+          }
+        },
+        "banner_item_HWQWn7": {
+          "type": "banner_item",
+          "settings": {
+            "item_icon": "shopify://shop_images/banner-item-icon4.png",
+            "title": "America's #1 Mattress Brand*",
+            "item_subtitle": "<p>Quality you can trust</p>"
+          }
         }
       },
       "block_order": [
-        "banner_item_7qNgjF"
+        "banner_item_7qNgjF",
+        "banner_item_PbjMyA",
+        "banner_item_FA4MhK",
+        "banner_item_HWQWn7"
       ],
       "name": "Brand Page Banner",
       "settings": {
