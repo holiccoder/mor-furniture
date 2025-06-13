@@ -63,7 +63,6 @@
         "collection_qjNimm",
         "collection_h973NY"
       ],
-      "name": "Header Collection",
       "settings": {}
     },
     "widget_banner_cYwmnf": {
@@ -108,7 +107,6 @@
         "item_iw6zLF",
         "item_BFCwTB"
       ],
-      "name": "New Banner",
       "settings": {
         "image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_152b9fd9-cc9f-41af-befe-882b4dfcd9ca.png",
         "image_mobile": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
@@ -183,10 +181,9 @@
         "item_QDGGBK",
         "item_itPg9m"
       ],
-      "name": "Limited time sales",
       "settings": {
         "heading": "LIMITED TIME SALES",
-        "heading_size": 50,
+        "heading_size": 45,
         "color_scheme": ""
       }
     },
@@ -259,10 +256,9 @@
         "product_FKK4Wr",
         "product_xYnBKj"
       ],
-      "name": "Shop the Best",
       "settings": {
         "heading": "SHOP THE BEST",
-        "heading_size": 50,
+        "heading_size": 45,
         "button_label": "View All",
         "button_url": ""
       }
@@ -306,17 +302,15 @@
         "product_grid_TWPAwP",
         "product_grid_PwjThG"
       ],
-      "name": "New Arrivals",
       "settings": {
         "heading": "NEW ARRIVALS",
-        "heading_size": 50,
+        "heading_size": 45,
         "button_label": "View All",
         "button_url": "shopify://collections/all"
       }
     },
     "widget_credit_wix33V": {
       "type": "widget-credit",
-      "name": "Credit",
       "settings": {
         "image": "shopify://shop_images/kaysha-aTn1wwElmE0-unsplash_2x_ef2dfb6e-017e-473f-874f-ebc67dc0b9be.png",
         "image_mobile": "shopify://shop_images/kaysha-aTn1wwElmE0-unsplash_2x_e3fd3f6a-65e3-47f4-b658-7219f5487c24.png",
@@ -405,15 +399,13 @@
         "item_6yjQUt",
         "item_zNMwBH"
       ],
-      "name": "More Explore",
       "settings": {
         "heading": "MORE EXPLORE BY CATEGORY",
-        "heading_size": 50
+        "heading_size": 45
       }
     },
     "widget_speak_d3NCaR": {
       "type": "widget-speak",
-      "name": "Speak With",
       "settings": {
         "image": "shopify://shop_images/WechatIMG290.jpg",
         "image_mobile": "shopify://shop_images/WechatIMG290.jpg",
@@ -455,7 +447,6 @@
         "text_r7KqwK",
         "button_fpcyrF"
       ],
-      "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "image": "shopify://shop_images/18_2x_de79af5b-7406-40eb-8e4e-87b1b6d8dc41.png",
         "height": "adapt",
@@ -530,10 +521,9 @@
         "item_hKbzXp",
         "item_VyQY7H"
       ],
-      "name": "More Options",
       "settings": {
         "heading": "MORE OPTIONS BY STYLE",
-        "heading_size": 50,
+        "heading_size": 45,
         "alignment": "left"
       }
     },
@@ -571,7 +561,6 @@
         "text_jFeiWK",
         "buttons_EnzFMX"
       ],
-      "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/20241218141700_2x_abcbc8d8-29a6-48db-b46b-71aa52784bf8.png",
         "image_mobile": "shopify://shop_images/20241218141700_2x_dd5ced61-97f3-4c45-8fdb-c69a39b7748c.png",
@@ -639,7 +628,6 @@
         "column_P8LQKX",
         "column_QM3AdM"
       ],
-      "name": "Icon multicolumn",
       "settings": {
         "title": "",
         "heading_size": "h1",
@@ -693,7 +681,6 @@
         "text_LErUJy",
         "buttons_76TG6B"
       ],
-      "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/20241218173747_2x_73a9c80e-4534-47e7-9a3c-17c4e6f6be5e.png",
         "image_mobile": "shopify://shop_images/20241218141700_2x_dd5ced61-97f3-4c45-8fdb-c69a39b7748c.png",
@@ -759,10 +746,9 @@
         "item_Ldkffw",
         "item_YmimxU"
       ],
-      "name": "Discover Top",
       "settings": {
         "heading": "DISCOVER TOP MATTRESS BRANDS",
-        "heading_size": 50,
+        "heading_size": 45,
         "alignment": "center"
       }
     },
@@ -812,7 +798,6 @@
         "item_AGGrCX",
         "item_MzfU6h"
       ],
-      "name": "Why Love Us",
       "settings": {
         "heading": "Why Love Us",
         "description": "Read our five-star reviews and see why customers love us!",
@@ -854,10 +839,9 @@
         "card_L4kkEx",
         "card_hNmRVz"
       ],
-      "name": "Cards",
       "settings": {
         "header": "More collection cards",
-        "heading_size": 50,
+        "heading_size": 45,
         "description": "<p>Share Your Photos, Get Inspired <a href=\"/products/bellamy-sleigh-bed-in-light-gray-queen-copy\" title=\"Bellamy Sleigh Bed in Light Gray, Queen (Copy)\">#MorFurniture</a></p>",
         "button_label": "Get Insprised",
         "button_link": ""
@@ -894,7 +878,6 @@
         "text_wrLLef",
         "button_bchgkC"
       ],
-      "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "image": "shopify://shop_images/20241218174510_2x_c38924cf-833f-4a76-b5d8-0a83b7d230a6.png",
         "height": "adapt",
@@ -996,7 +979,6 @@
         "content_z9wzEz",
         "content_Xw9Trq"
       ],
-      "name": "Content",
       "settings": {}
     },
     "newsletter_xQJdqf": {
@@ -1025,7 +1007,6 @@
         "paragraph_bp9hD9",
         "email_form_feM4TB"
       ],
-      "name": "t:sections.newsletter.presets.name",
       "settings": {
         "color_scheme": "scheme-2",
         "full_width": true,
