@@ -423,6 +423,7 @@
       "settings": {
         "theme_color": "#1d4f91",
         "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "cover_image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
         "description": "",
         "height": "adapt",
         "desktop_image_width": "medium",
