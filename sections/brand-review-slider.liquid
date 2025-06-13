@@ -21,7 +21,6 @@
   display: flex;
   gap: 2.3rem;
   justify-content: center;
-  max-width: 1600px;
   margin: 0 auto;
 }
 .review-slider-card {
@@ -74,7 +73,7 @@
     <div class="review-slider-subheading fs-20">{{ section.settings.subheading }}</div>
     <div class="review-slider-heading fs-40">{{ section.settings.heading }}</div>
   </div>
-  <div class="review-slider-grid page-width">
+  <div class="review-slider-grid brand-page-width">
     {% for block in section.blocks %}
       <div class="review-slider-card">
         <div class="review-slider-stars">

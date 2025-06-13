@@ -1,12 +1,9 @@
-
-
 <style>
-  
 .why-sealye-section {
   position: relative;
   color: #fff;
   text-align: center;
-  padding-bottom: 24%;
+  padding: 5.5rem 0 6.5rem 0;
   overflow: hidden;
 }
 .why-sealye-bg {
@@ -23,6 +20,68 @@
   object-position: center;
   display: block;
 }
+.why-sealye-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+.why-sealye-title {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  font-family: var(--font-heading-family);
+}
+.why-sealye-subtitle {
+  margin-bottom: 2.5rem;
+}
+.why-sealye-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.why-sealye-col {
+  flex: 1 1 0;
+  padding: 0 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.why-sealye-divider {
+  display: inline-block !important;
+  width: 1px;
+  background: white;
+  margin: 0 0.5rem;
+  min-height: 220px;
+  align-self: stretch;
+}
+.why-sealye-col-title {
+  font-weight: bold;
+  margin-bottom: 0.7rem;
+  font-family: var(--font-heading-family);
+}
+.why-sealye-col-subtitle {
+  font-weight: 500;
+  margin-bottom: 1.1rem;
+  font-family: 'Avenir Next LT Pro Medium';
+}
+.why-sealye-col-desc {
+  line-height: 1.7;
+  font-family: var(--font-body-family);
+}
+@media (max-width: 900px) {
+  .why-sealye-columns {
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+  .why-sealye-divider {
+    display: none;
+  }
+  .why-sealye-col {
+    padding: 0 0.5rem 2.5rem 0.5rem;
+  }
+}
 </style>
 
 <div class="why-sealye-section  {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
@@ -36,7 +95,24 @@
       {{ section.settings.background_mobile_image | image_url: width: 750 | image_tag: loading: 'lazy', sizes: '100vw', widths: '750, 1200, 1600, 1920' }}
     </div>
   {% endif %}
-</div> 
+  <div class="why-sealye-content">
+    <div class="why-sealye-title fs-40">{{ section.settings.heading }}</div>
+    <div class="why-sealye-subtitle fs-26">{{ section.settings.subheading }}</div>
+    <div class="why-sealye-columns">
+      {% for block in section.blocks %}
+        <div class="why-sealye-col">
+          <div class="why-sealye-col-title fs-55">{{ block.settings.title }}</div>
+          <div class="why-sealye-col-subtitle fs-14">{{ block.settings.subtitle }}</div>
+          <div class="why-sealye-col-desc fs-12">{{ block.settings.desc }}</div>
+        </div>
+        {% unless forloop.last %}
+          <div class="why-sealye-divider"></div>
+        {% endunless %}
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
 {% schema %}
 {
   "name": "Why Sealy",
@@ -50,12 +126,56 @@
       "type": "image_picker",
       "id": "background_mobile_image",
       "label": "Background Mobile Image"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Main Heading",
+      "default": "Why Sealye?"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Inspired by Science. Trusted by Millions."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "column",
+      "name": "Column",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Support"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Subtitle",
+          "default": "Perfect Sleep.Life Balance"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Description",
+          "default": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
+        }
+      ]
     }
   ],
   "presets": [
     {
       "name": "Why Sealy",
-      "category": "Brand"
+      "category": "Brand",
+      "blocks": [
+        { "type": "column" },
+        { "type": "column" },
+        { "type": "column" }
+      ]
     }
   ]
 }

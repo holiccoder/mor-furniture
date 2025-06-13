@@ -4101,11 +4101,15 @@ common-swiper {
 }
 
 .brand-page-width {
-  max-width: 91%;
+  max-width: 1760px;
   margin: 0 auto;
+  width: 91%;
 }
 
 /* 定义font-size */
+.fs-55 {
+  font-size: 55px;
+}
 .fs-50 {
   font-size: 50px;
 }
@@ -4146,6 +4150,9 @@ common-swiper {
 
 
 @media screen and (min-width: 1440px) and (max-width: 1799px) {
+  .fs-55 {
+    font-size: 41px;
+  }
   .fs-50 {
     font-size: 38px;
   }
@@ -4178,6 +4185,9 @@ common-swiper {
   }
 }
 @media screen and (max-width: 1439px) {
+  .fs-55 {
+    font-size: 31px;
+  }
   .fs-50 {
     font-size: 28px;
   }
