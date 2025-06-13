@@ -26,11 +26,23 @@
   font-style: normal;
 }
 @font-face {
-  font-family: Avenir Next LT Pro;
-  src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/AvenirNextLTPro-Medium_f2293b1c-b674-4ec6-997b-4bbddec75f52.otf?v=1749002766);
+  font-family: Avenir Next LT Pro Medium;
+  src: url(AvenirNextLTPro-Medium.otf) format('opentype');
   font-weight: 500;
   font-style: normal;
 }
+@font-face {
+  font-family: Avenir Next LT Pro It;
+  src: url(AvenirNextLTPro-It.otf) format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+/* @font-face {
+  font-family: Avenir Next LT Pro It;
+  src: url(AvenirNextLTPro-It.otf) format('opentype');
+  font-weight: 500;
+  font-style: normal;
+} */
 product-list,
 footer-menu {
   display: block;
@@ -4071,10 +4083,12 @@ common-swiper {
   animation: spin 1s linear infinite;
 }
 
-.title-case {
+.capitalize {
   text-transform: capitalize;
 }
-
+.uppercase {
+  text-transform: uppercase;
+}
 .swiper-horizontal>.swiper-scrollbar, 
 .swiper-scrollbar.swiper-scrollbar-horizontal {
   width: 100%;
@@ -4084,4 +4098,82 @@ common-swiper {
 }
 .swiper-scrollbar-drag {
   background-color: #3c3c3c;
+}
+
+.brand-page-width {
+  max-width: 91%;
+  margin: 0 auto;
+}
+
+/* 定义font-size */
+.fs-50 {
+  font-size: 50px;
+}
+.fs-45 {
+  font-size: 45px;
+}
+.fs-40 {
+  font-size: 40px;
+}
+.fs-36 {
+  font-size: 36px;
+}
+.fs-30 {
+  font-size: 30px;
+}
+.fs-26 {
+  font-size: 26px;
+}
+.fs-24 {
+  font-size: 24px;
+}
+.fs-20 {
+  font-size: 20px;
+}
+.fs-18 {
+  font-size: 18px;
+}
+.fs-16 {
+  font-size: 16px;
+}
+.fs-14 {
+  font-size: 14px;
+}
+.fs-12 {
+  font-size: 12px;
+}
+
+
+
+@media screen and (min-width: 1440px) and (max-width: 1799px) {
+  .fs-50 {
+    font-size: 38px;
+  }
+  .fs-45 {
+    font-size: 34px;
+  }
+  .fs-40 {
+    font-size: 30px;
+  }
+  .fs-36 {
+    font-size: 27px;
+  }
+  .fs-30 {
+    font-size: 24px;
+  }
+  .fs-26 {
+    font-size: 20px;
+  }
+  .fs-24 {
+    font-size: 18px;
+  }
+  .fs-20 {
+    font-size: 15px;
+  }
+  .fs-16 {
+    font-size: 12px;
+  }
+  .fs-14 {
+    font-size: 12px;
+  }
 }
