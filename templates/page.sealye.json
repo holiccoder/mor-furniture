@@ -65,10 +65,51 @@
         "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
         "banner_item-background": ""
       }
+    },
+    "brand_features_YtbpzR": {
+      "type": "brand-features",
+      "blocks": {
+        "feature_yH7ixD": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
+            "title": "COMFORT YOU CAN COUNT ON",
+            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+          }
+        },
+        "feature_GdbPMg": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/M4S94V4RV2XNM_2x_74b74b13-042c-485f-afa8-be64ffc556c7.png",
+            "title": "COMFORT YOU CAN COUNT ON",
+            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+          }
+        },
+        "feature_H8H4KE": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/234740216_laurentia_champagne_table_lamp-styled_2x_61a71554-cd04-4998-87d4-32c28b1d2d7f.png",
+            "title": "COMFORT YOU CAN COUNT ON",
+            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "feature_yH7ixD",
+        "feature_GdbPMg",
+        "feature_H8H4KE"
+      ],
+      "name": "Brand Features",
+      "settings": {
+        "heading": "Engineered for Excellence, Designed for Dreams",
+        "description": "<p>Rest & Renew brings next-level sleep innovation to your bedroom. Crafted with advanced materialslike graphene-infused cooling fabrics, pressure-relieving copper gel foams, and precision-engineeredzoned support, our mattresses are built to optimize your rest.</p>",
+        "text_color": "#1A1B18"
+      }
     }
   },
   "order": [
     "main",
-    "brand_page_banner_94iRHK"
+    "brand_page_banner_94iRHK",
+    "brand_features_YtbpzR"
   ]
 }
