@@ -1,0 +1,128 @@
+{% style %}
+  .voted-product__products {
+    display: grid;;
+    grid-template-columns: repeat(3, 20%);
+    justify-content: center;
+    position: relative;
+    top: -6.8rem;
+    gap: 3.7rem;
+  }
+  .voted-product__products .product_image img{
+    width: 100%;
+    height: auto;
+  }
+  .voted-product__products .voted-product__product-title {
+    color: var(--text-color);
+    font-family: 'Avenir Next LT Pro Medium';
+    line-height: 1;
+    margin-bottom: 2.3rem;
+  }
+  .voted-product__products .voted-product__product-name {
+    font-family: var(--font-heading-family);
+    line-height: 1;
+    margin-bottom: 1.3rem;
+   }
+  .voted-product__products .jdgm-preview-badge .jdgm-star {
+    color: black;
+  }
+  .voted-product__products .jdgm-widget .jdgm-preview-badge {
+    font-family: 'Avenir Next LT Pro Medium';
+  }
+  .voted-product__products .jdgm-preview-badge .jdgm-prev-badge__text {
+    margin-left: 0.8rem;
+  }
+  .voted-product__products .shop_best-product_star {
+    height: 1.4rem;
+  }
+  .voted-product__product-description {
+    margin-top: 5.4rem;
+    margin-bottom: 2.6rem;
+  }
+  .voted-product__product-price {
+    margin-bottom: 3.3rem;
+  }
+  .voted-product__product-price p {
+    font-family: var(--font-heading-family)
+  }
+  .voted-product__products .shop_best-product_button {
+    display: inline-block;
+    padding: 1.6rem 3.5rem;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 2px;
+    color: white;
+    background-color: #1E4F92;
+    line-height: 1;
+  }
+  .voted-product__product {
+    min-width: 50%;
+  }
+  @media screen and (min-width: 600px) and (max-width: 768px) {
+    .voted-product__header{
+      height: 20rem;
+    }
+    .voted-product__products {
+      grid-template-columns: repeat(3, 28%);
+      gap: 2rem;
+      top: -30px;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .voted-product__product {
+      max-width: 70%;
+      margin: 0 auto;
+    }
+    .voted-product__products .voted-product__product-title {
+      margin-bottom: 1.5rem;
+    }
+    .voted-product__product-price {
+      margin-bottom: 2.4rem;
+    }
+  }
+  @media screen and (max-width: 599px) {
+    .voted-product__products {
+      grid-template-columns: repeat(1, auto);
+      gap: 5rem;
+    }
+    
+  }
+{% endstyle %}
+<div class="voted-product__products">
+  {% for product in products %}
+    {% assign card = product.settings %}
+    {% assign card_product = card.product %}
+    <div class="voted-product__product">
+      <div class="voted-product__product-image">
+        {% if card.image != blank %}
+          <div class="product_image" style="--ratio: {{ 1 | divided_by: card.image.aspect_ratio | times: 100 }}%;">
+            {{
+              card.image
+              | image_url: width: 800
+              | image_tag:
+                loading: 'lazy',
+                class: 'product-image__img',
+                sizes: '(min-width: 990px) 33vw, (min-width: 750px) 50vw, 100vw',
+                widths: '275, 550, 750, 800'
+            }}
+          </div>
+        {% endif %}
+      </div>
+      
+      <div class="voted-product__product-content">
+        <p class="voted-product__product-title fs-16" style="--text-color: {{ card.subtext_color }};">{{ card.label_text }}</p>
+        <p class="voted-product__product-name fs-20">{{ card.product_title }}</p>
+        <div class="shop_best-product_star fs-14">
+          <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
+            {{ card_product.metafields.judgeme.badge }}
+          </div>
+        </div>
+        <div class="voted-product__product-description fs-16">{{ card.product_description }}</div>
+        <div class="voted-product__product-price capitalize fs-14">
+          Queens starting at
+          <p class="fs-20">{{ card_product.price | money }}</p>
+        </div>
+        <a class="shop_best-product_button fs-20" href="{{ card_product.url }}">Shop Now</a>
+      </div>
+    </div>
+  {% endfor %}
+</div>

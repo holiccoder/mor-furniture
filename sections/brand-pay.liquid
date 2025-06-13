@@ -1,0 +1,78 @@
+{% style %}
+  .brand-pay {
+    margin: 4.5rem 0;
+  }
+  .brand-pay .brand-pay__wrapper{
+    position: relative;
+    padding-top: var(--ratio);
+  }
+{% endstyle %}
+<div class="brand-pay {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+
+  {% if section.settings.image != blank %}
+    {%- liquid
+      assign image_height = section.settings.image.width | divided_by: section.settings.image.aspect_ratio
+    -%}
+    <div class="brand-pay__wrapper {% if section.settings.mobile_image != blank %} small:hide{% endif %}" style="--ratio: {{ 100 | divided_by: section.settings.image.aspect_ratio }}%;">
+      <a href="{{ section.settings.url }}">
+        {{
+          section.settings.image
+          | image_url: width: 3840
+          | image_tag:
+            loading: 'lazy',
+            class: 'brand-banner__image',
+            sizes: '100vw',
+            widths: '375, 550, 750, 1100, 1500, 1920, 3840',
+            height: image_height
+        }}  
+      </a>
+    </div>
+  {% endif %}
+  {% if section.settings.mobile_image != blank %}
+    {%- liquid
+      assign image_height = section.settings.mobile_image.width | divided_by: section.settings.mobile_image.aspect_ratio
+    -%}
+    <div class="brand-pay__wrapper medium:hide" style="--ratio: {{ 100 | divided_by: section.settings.mobile_image.aspect_ratio }}%;">
+      <a href="{{ section.settings.url }}" class="medium:hide">
+        {{
+          section.settings.mobile_image
+          | image_url: width: 750
+          | image_tag:
+            loading: 'lazy',
+            class: 'brand-banner__image',
+            sizes: '100vw',
+            widths: '375, 550, 750',
+            height: image_height
+        }}  
+      </a>
+    </div>
+  {% endif %}
+</div>
+{% schema %}
+{
+  "name": "Payment Method",
+  "settings": [
+    {
+      "type": "text",
+      "id": "url",
+      "label": "Url"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "Mobile Image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Payment Method",
+      "category": "Brand"
+    }
+  ]
+}
+{% endschema %}

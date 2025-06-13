@@ -1,0 +1,187 @@
+<style>
+.brand-product-with-button-section {
+  padding: 9.8rem 0 7.5rem 0;
+}
+.brand-product-with-button__header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+.brand-product-with-button__heading {
+  margin-bottom: 0.7rem;
+}
+.brand-product-with-button__subheading {
+  margin: 0 auto;
+  max-width: 88rem;
+}
+.brand-product-with-button__grid {
+  display: flex;
+  gap: 3.2rem;
+  justify-content: center;
+  margin: 0 auto;
+}
+.brand-product-card {
+  background: #F9F9FA;
+  border-radius: 0.5rem;
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+.brand-product-card__image-wrapper {
+  width: 100%;
+  margin: 0 auto 1.5rem auto;
+  aspect-ratio: 54%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.brand-product-card__image {
+  max-width: 100%;
+  max-height: 220px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+.brand-product-card__title {
+  font-family: var(--font-heading-family);
+  margin-bottom: 1rem;
+  text-align: left;
+  width: 100%;
+  color: var(--theme-color);
+}
+.brand-product-card__desc {
+  color: #222;
+  margin-bottom: 2rem;
+  text-align: left;
+  width: 100%;
+}
+.brand-product-card__button {
+  margin-top: auto;
+  display: inline-block;
+  border: 2px solid var(--theme-color);
+  color: var(--theme-color);
+  font-family: var(--font-heading-family);
+  border-radius: 0.8rem;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  width: 25.6rem;
+  height: 5.5rem;
+  line-height: 5.5rem;
+  text-align: center;
+}
+.brand-product-card__button:hover {
+  background: var(--theme-color);
+  color: #fff;
+}
+.brand-product-card__cotnent {
+  padding: 4.6rem 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+@media (max-width: 990px) {
+  .brand-product-with-button__grid {
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+  .brand-product-card {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}
+</style>
+
+<div class="brand-product-with-button-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="--theme-color: {{ section.settings.theme_color }};">
+  <div class="brand-product-with-button__header">
+    <div class="brand-product-with-button__heading fs-40">{{ section.settings.heading }}</div>
+    <div class="brand-product-with-button__subheading fs-20">{{ section.settings.subheading }}</div>
+  </div>
+  <div class="brand-product-with-button__grid page-width">
+    {% for block in section.blocks %}
+      <div class="brand-product-card">
+        {% if block.settings.image != blank %}
+          <div class="brand-product-card__image-wrapper">
+            {{ block.settings.image | image_url: width: 600 | image_tag: loading: 'lazy', class: 'brand-product-card__image', sizes: '(min-width: 990px) 33vw, 100vw', widths: '300, 420, 600, 900' }}
+          </div>
+        {% endif %}
+        <div class="brand-product-card__cotnent">
+          <div class="brand-product-card__title fs-36">{{ block.settings.title }}</div>
+          <div class="brand-product-card__desc fs-16">{{ block.settings.desc }}</div>
+          {% if block.settings.button_text != blank %}
+            <a href="{{ block.settings.product.url }}" class="brand-product-card__button uppercase">{{ block.settings.button_text }}</a>
+          {% endif %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Brand Product With Button",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Main Heading",
+      "default": "Customize your sleep"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Enhance your indulgent Stearns & Foster mattress with a base best crafted to fit the way you want to sleep."
+    },
+    {
+      "type": "color",
+      "id": "theme_color",
+      "label": "Theme Color"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "product_card",
+      "name": "Product Card",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Product Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "ERGO PROSMART\" BASE"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Description",
+          "default": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep."
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text",
+          "default": "SHOP NOW"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Brand Product With Button",
+      "category": "Brand",
+      "blocks": [
+        { "type": "product_card" },
+        { "type": "product_card" },
+        { "type": "product_card" }
+      ]
+    }
+  ]
+}
+{% endschema %}

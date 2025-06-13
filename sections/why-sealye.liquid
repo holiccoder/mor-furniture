@@ -1,0 +1,51 @@
+
+
+<style>
+.why-sealye-section {
+  position: relative;
+  color: #fff;
+  text-align: center;
+  padding-bottom: 24%;
+  overflow: hidden;
+}
+.why-sealye-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+}
+.why-sealye-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+</style>
+
+<div class="why-sealye-section  {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  {% if section.settings.background_image != blank %}
+    <div class="why-sealye-bg">
+      {{ section.settings.background_image | image_url: width: 2000 | image_tag: loading: 'lazy', sizes: '100vw', widths: '750, 1200, 1600, 2000' }}
+    </div>
+  {% endif %}
+</div> 
+{% schema %}
+{
+  "name": "Why Sealy",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background Image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Why Sealy",
+      "category": "Brand"
+    }
+  ]
+}
+{% endschema %}

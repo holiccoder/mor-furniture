@@ -1,7 +1,7 @@
 <div class="widget-breadcrumbs" style="--margin-inline: {{ section.settings.margin_inline }}px;--background-color: {{ section.settings.background_color }};">
   <div class="page-width">
     {% unless template.name == 'index' or template.name == 'cart' %}
-      <nav class="breadcrumbs title-case" role="navigation" aria-label="breadcrumbs">
+      <nav class="breadcrumbs capitalize" role="navigation" aria-label="breadcrumbs">
         <a href="{{ routes.root_url }}" title="Home">Home</a>
     
         {% if template.name == 'product' %}

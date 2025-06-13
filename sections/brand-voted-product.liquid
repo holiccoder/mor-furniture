@@ -1,0 +1,188 @@
+{%- style -%}
+  .voted-product {
+    padding: 3.1rem 0;
+    text-align: center;
+  }
+  .voted-product p {
+    margin: 0;
+  }
+  .voted-product__badge {
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    position: relative;
+    background-color: #B3D4FD;
+    padding-top: 6.5rem;
+    padding-bottom: 1.4rem;
+  }
+
+  .voted-product__icon {
+    width: 11rem;
+    height: 11rem;
+    position: absolute;
+    top: -5.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .voted-product__icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .voted-product__content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .voted-product-banner__heading {
+    margin: 0;
+    font-family: 'Avenir Next LT Pro Medium';
+    line-height: 2.4rem;
+  }
+
+  .voted-product-banner__subtext {
+    margin: 0;
+    font-family: 'Avenir Next LT Pro Medium';
+    line-height: 2.4rem;
+  }
+  .voted-product__heading {
+    font-family: var(--font-heading-family);
+    line-height: 1;
+    margin-top: 1.4rem !important;
+  }
+  .voted-product__header {
+    height: 28rem;
+    padding-top: 5.6rem;
+    background-color: #1E4F91;
+    color: white;
+  }
+
+  @media screen and (max-width: 749px) {
+    .voted-product__badge {
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+  }
+{%- endstyle -%}
+
+<div class="voted-product {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  <div class="voted-product__badge">
+    {% if section.settings.voted_banner_icon != blank %}
+      <div class="voted-product__icon">
+        {{ section.settings.voted_banner_icon | image_url: width: 100 | image_tag:
+          loading: 'lazy',
+          width: 100,
+          height: 100
+        }}
+      </div>
+    {% endif %}
+    <div class="voted-product__content">
+      {% if section.settings.voted_banner_heading != blank %}
+        <p class="voted-product-banner__heading fs-24">{{ section.settings.voted_banner_heading }}</p>
+      {% endif %}
+      {% if section.settings.voted_banner_subtext != blank %}
+        <p class="voted-product-banner__subtext fs-24">{{ section.settings.voted_banner_subtext }}</p>
+      {% endif %}
+    </div>
+  </div>
+  <div class="voted-product__container">
+    <div class="voted-product__header">
+      {% if section.settings.voted_subtext != blank %}
+        <p class="voted-product__subtext fs-16">{{ section.settings.voted_subtext }}</p>
+      {% endif %}
+      {% if section.settings.voted_heading != blank %}
+        <p class="voted-product__heading fs-40">{{ section.settings.voted_heading }}</p>
+      {% endif %}
+    </div>
+    {% render 'voted-product-card', products: section.blocks %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Voted Product",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "voted_banner_icon",
+      "label": "Trust Badge Icon"
+    },
+    {
+      "type": "text",
+      "id": "voted_banner_heading",
+      "label": "Voted Banner Heading",
+      "default": "Voted #1 Most Trusted Mattress Brand in America"
+    },
+    {
+      "type": "text",
+      "id": "voted_banner_subtext",
+      "label": "Voted Banner Sub Text",
+      "default": "2024 BrandSpark® American Trust Study"
+    },
+    {
+      "type": "text",
+      "id": "voted_heading",
+      "label": "Voted Heading",
+      "default": "Featuring our latest cool"
+    },
+    {
+      "type": "text",
+      "id": "voted_subtext",
+      "label": "Voted Subtext",
+      "default": "Featuring our latest cool"
+    }
+  ],
+  "blocks": [
+    { 
+      "type": "product", 
+      "name": "Product",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "color",
+          "id": "subtext_color",
+          "label": "Subtext Color"
+        },
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "text",
+          "id": "label_text",
+          "label": "Label Text",
+          "info": "optional"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image",
+          "info": "optional"
+        },
+        {
+          "type": "text",
+          "id": "product_title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "product_description",
+          "label": "Description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Voted Product",
+      "category": "Brand"
+    }
+  ]
+}
+{% endschema %}

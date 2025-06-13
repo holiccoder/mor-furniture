@@ -4177,3 +4177,35 @@ common-swiper {
     font-size: 12px;
   }
 }
+@media screen and (max-width: 1439px) {
+  .fs-50 {
+    font-size: 28px;
+  }
+  .fs-45 {
+    font-size: 25px;
+  }
+  .fs-40 {
+    font-size: 22px;
+  }
+  .fs-36 {
+    font-size: 20px;
+  }
+  .fs-30 {
+    font-size: 18px;
+  }
+  .fs-26 {
+    font-size: 16px;
+  }
+  .fs-24 {
+    font-size: 14px;
+  }
+  .fs-20 {
+    font-size: 12px;
+  }
+  .fs-16 {
+    font-size: 12px;
+  }
+  .fs-14 {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,145 @@
+<style>
+.review-slider-section {
+  padding: 0 0 7.5rem 0;
+  background: #fff;
+}
+.review-slider-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+.review-slider-subheading {
+  color: #222;
+  margin-bottom: 0.5rem;
+  font-family: 'Avenir Next LT Pro Medium';
+}
+.review-slider-heading {
+  font-family: var(--font-heading-family);
+  margin-bottom: 0;
+}
+.review-slider-grid {
+  display: flex;
+  gap: 2.3rem;
+  justify-content: center;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+.review-slider-card {
+  background: #d7e7fa;
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 2.5rem 4%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.review-slider-stars {
+  letter-spacing: 0.1em;
+  width: 6.2rem;
+  margin: 0 auto 1.2rem auto;
+}
+.review-slider-stars img {
+  width: 100%;
+}
+.review-slider-title {
+  font-family: 'Avenir Next LT Pro Medium';
+  color: #1e4f91;
+  margin-bottom: 1.4rem;
+  line-height: 2rem;
+}
+.review-slider-content {
+  color: #1e4f91;
+  margin-bottom: 2rem;
+  line-height: 2.4rem;
+}
+.review-slider-author {
+  color: #1D4F91;
+  line-height: 2rem;
+}
+@media (max-width: 990px) {
+  .review-slider-grid {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .review-slider-card {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}
+</style>
+
+<div class="review-slider-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  <div class="review-slider-header">
+    <div class="review-slider-subheading fs-20">{{ section.settings.subheading }}</div>
+    <div class="review-slider-heading fs-40">{{ section.settings.heading }}</div>
+  </div>
+  <div class="review-slider-grid page-width">
+    {% for block in section.blocks %}
+      <div class="review-slider-card">
+        <div class="review-slider-stars">
+          <img src="{{ 'stars.png' | asset_url }}" alt="stars" loading="lazy">
+        </div>
+        <div class="review-slider-title fs-26">{{ block.settings.title }}</div>
+        <div class="review-slider-content fs-16">{{ block.settings.content }}</div>
+        <div class="review-slider-author fs-16">{{ block.settings.author }}</div>
+      </div>
+    {% endfor %}
+  </div>
+</div> 
+{% schema %}
+{
+  "name": "Review Slider",
+  "settings": [
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Sleepers Love Sealy®"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Main Heading",
+      "default": "We Have 23,000+ 5-Star Reviews to Prove It"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Review Title",
+          "default": "\"Sleeping like a baby!\""
+        },
+        {
+          "type": "textarea",
+          "id": "content",
+          "label": "Review Content",
+          "default": "This bed has been amazing!!! I have been getting the best sleep of my life."
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Author",
+          "default": "- SleepingSam Columbus, OH"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Review Slider",
+      "category": "Brand",
+      "blocks": [
+        { "type": "review" },
+        { "type": "review" },
+        { "type": "review" }
+      ]
+    }
+  ]
+}
+{% endschema %}

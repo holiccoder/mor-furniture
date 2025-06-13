@@ -1,0 +1,129 @@
+{% style %}
+  .brand-full-width-button-section {
+    position: relative;
+  }
+  .brand-full-width-button-section__button {
+    font-family: 'Avenir Next LT Pro Medium';
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background: #1E4F91;
+    height: 8.1rem;
+    margin-bottom: 5.4rem;
+  }
+  .brand-full-width-button-section__image img {
+    width: 100%;
+    height: calc(100vw * 0.35);
+    object-fit: cover;
+  }
+  .brand-full-width-button-section__content {
+    margin-top: 5.9rem;
+  }
+  .brand-full-width-button-section__description {
+    line-height: 2.8rem;
+    margin-bottom: 5.1rem;
+    color: #000;
+  }
+  .brand-full-width-button-section__description p {
+    margin: 0;
+  }
+  .brand-full-width-button-section__sleep-solution strong {
+    font-family: 'Avenir Next LT Pro Medium';
+    font-size: 30px;
+  }
+  .brand-full-width-button-section__sleep-solution,
+  .brand-full-width-button-section__sleep-solution a {
+    color:#595959;
+  }
+  @media screen and (min-width: 1440px) and (max-width: 1799px) {
+    .brand-full-width-button-section__sleep-solution strong {
+      font-size: 24px;
+    }
+  }
+{% endstyle %}
+<div class="brand-full-width-button-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  {% if section.settings.show_button %}
+    <a href="{{ section.settings.button_link }}" class="brand-full-width-button-section__button fs-20">
+      {{ section.settings.content }}
+    </a>
+  {% endif %}
+  {% if section.settings.show_image %}
+    <div class="brand-full-width-button-section__image">
+      {{ section.settings.banner | image_url: width: 3840 | image_tag: loading: 'lazy', sizes: '100vw', widths: '375, 550, 750, 1100, 1500, 1920, 3840' }}
+    </div>
+  {% endif %}
+  <div class="brand-full-width-button-section__content page-width">
+    <div class="brand-full-width-button-section__description fs-20">
+      {{ section.settings.description }}
+    </div>
+    <div class="brand-full-width-button-section__sleep-solution">
+      {{ section.settings.sleep_solution }}
+    </div>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Brand Full Width Button",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_button",
+      "label": "Show Button",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "content",
+      "label": "Content"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "color_scheme",
+      "id": "section_color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_image",
+      "label": "Show Image",
+      "default":  true
+    },
+    {
+      "type": "image_picker",
+      "id": "banner",
+      "label": "Banner"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+    },
+    {
+      "type": "richtext",
+      "id": "sleep_solution",
+      "label": "Sleep Solution",
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.multirow.settings.container_color_scheme.label",
+      "default": "scheme-1"
+    },
+  ],
+  "presets": [
+    {
+      "name": "Brand Full Width Button",
+      "category": "Brand"
+    }
+  ]
+}
+{% endschema %}

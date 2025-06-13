@@ -1,0 +1,426 @@
+<style>
+  .brand-banner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+  }
+  .brand-banner p {
+    margin: 0;
+    padding: 0;
+  }
+  .brand-banner__container {
+    position: relative;
+    margin: 0 auto;
+    color: #fff;
+    text-align: center;
+  }
+
+  .brand-banner__image-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: var(--ratio)
+  }
+
+  .brand-banner__image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .brand-banner__content {
+    position: absolute;
+    top: 50%;
+    right: 4.2rem;
+    transform: translateY(-50%);
+    width: 26%;
+    padding: 2rem;
+    border-radius: 2px;
+    background-color: rgba(0,0,0,0.6);
+    padding: 6.8rem 0;
+    line-height: 2.4rem;
+    max-width: 50.1rem;
+  }
+
+  .brand-banner__end-time {
+    text-transform: uppercase;
+  }
+
+  .brand-banner__event-name {
+    margin-bottom: 3rem;
+    font-family: Avenir Next LT Pro Medium;
+  }
+
+  .brand-banner__discount {
+    margin-bottom: 1rem;
+    font-family: var(--font-heading-family);
+  }
+
+  .brand-banner__price {
+    margin-bottom: 3rem;
+  }
+
+  .brand-banner__price-original {
+    text-decoration: line-through;
+    margin-right: 1rem;
+  }
+
+  .brand-banner__gift-card {
+    margin-bottom: 0.5rem;
+    font-family: var(--font-heading-family);
+  }
+
+  .brand-banner__gift-condition {
+    margin-bottom: 2rem;
+  }
+
+  .brand-banner__button {
+    display: inline-block;
+    padding: 0.8rem 3rem;
+    background-color: #0086B2 ;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    margin-top: 4rem;
+  }
+
+  .brand-banner__button:hover {
+    background-color: #007a9d;
+  }
+
+  .brand-banner__items {
+    min-height: 12rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 22%;
+    flex-wrap: wrap;
+    background-color: {{ section.settings.banner_item-background }};
+  }
+
+  .brand-banner__item {
+    display: flex;
+    gap: 1.7rem;
+    min-width: 14.4rem;
+  }
+
+  .brand-banner__icon {
+    display: flex;
+    align-items: center;
+  }
+
+  .brand-banner__icon-image {
+    height: 4.6rem;
+    width: auto;
+  }
+
+  .brand-banner__title {
+    font-family: var(--font-heading-family);
+  }
+
+  .brand-banner-item__content {
+    padding-left: 1.7rem;
+    border-left: 2px solid #D6DADC;
+  }
+
+  .brand-banner__subtitle {
+    line-height: 1.6rem;
+  }
+  .brand-banner__divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 63%;
+    margin: 0 auto;
+    margin-bottom: 3rem;
+
+  }
+  .brand-banner__divider .divider {
+    flex: 1;
+    border-bottom: 2px solid white;
+    display: inline-block;
+  }
+  .brand-banner__divider>span {
+    border-right: 2px solid white;
+    display: inline-block;
+    height: 11px;
+  }
+  @media screen and (max-width: 1200px) {
+    .brand-banner__items {
+      padding: 0 15%;
+    }
+    .brand-banner__content {
+      width: 80%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      right: 0;
+      top: 50%;
+      padding: 2rem 0;
+    }
+  }
+  @media screen and (min-widthh: 769px) and (max-width: 989px) {
+    .brand-banner__event-name,
+    .brand-banner__price {
+      margin-bottom: 1.5rem;
+    }
+    .brand-banner__button {
+      margin-top: 2rem;
+    }
+    .brand-banner__divider {
+      margin-bottom: 2rem;
+    }
+  }
+  @media screen and (max-width: 990px) {
+    .brand-banner__items {
+      padding: 0 10%;
+    }
+
+  }
+
+  @media screen and (max-width: 768px) {
+    .brand-banner__items {
+      padding: 3%;
+      gap: 2rem;
+    }
+
+  }
+</style>
+
+<div class="brand-banner {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" >
+  <div class="brand-banner__container">
+      {% if section.settings.brand_logo_image != blank %}
+        {%- liquid
+          assign image_height = section.settings.brand_logo_image.width | divided_by: section.settings.brand_logo_image.aspect_ratio
+        -%}
+        {{ section.settings.brand_logo_image 
+          | image_url: width: 1920
+          | image_tag:
+            loading: 'lazy',
+            class: 'brand-banner__image',
+            sizes: '100vw',
+            widths: '375, 550, 750, 1100, 1500, 1920',
+            height: image_height 
+          }}
+      {% endif %}
+      {%- if section.settings.banner_image != blank -%}
+        {%- liquid
+          assign image_height = section.settings.banner_image.width | divided_by: section.settings.banner_image.aspect_ratio
+        -%}
+        <div class="brand-banner__image-wrapper {% if section.settings.mobile_banner_image != blank %} small:hide{% endif %}" style="--ratio: {{ 100 | divided_by: section.settings.banner_image.aspect_ratio }}%;">
+          {{
+            section.settings.banner_image
+            | image_url: width: 1920
+            | image_tag:
+              loading: 'lazy',
+              class: 'brand-banner__image',
+              sizes: '100vw',
+              widths: '375, 550, 750, 1100, 1500, 1920',
+              height: image_height
+          }}
+        </div>
+      {%- endif -%}
+      {% if section.settings.mobile_banner_image != blank %}
+        {%- liquid
+          assign image_height = section.settings.mobile_banner_image.width | divided_by: section.settings.mobile_banner_image.aspect_ratio
+        -%}
+        <div class="brand-banner__image-wrapper medium:hide" style="--ratio: {{ 100 | divided_by: section.settings.mobile_banner_image.aspect_ratio }}%;">
+          {{
+            section.settings.mobile_banner_image
+            | image_url: width: 750
+            | image_tag:
+              loading: 'lazy',
+              class: 'brand-banner__image',
+              sizes: '100vw',
+              widths: '375, 550, 750, 1100, 1500, 1920',
+              height: image_height
+          }}
+        </div>
+      {% endif %}
+    {% assign banner_content = section.blocks | where: 'type', 'banner_content' | first %}
+    {% if banner_content != blank %}
+      <div class="brand-banner__content">
+        {% if banner_content.settings.end_time != blank %}
+          <div class="brand-banner__end-time fs-12">{{ banner_content.settings.end_time }}</div>
+        {% endif %}
+
+        {% if banner_content.settings.event_name != blank %}
+          <div class="brand-banner__event-name fs-20">{{ banner_content.settings.event_name }}</div>
+        {% endif %}
+
+        {% if banner_content.settings.discount_percentage != blank %}
+          <div class="brand-banner__discount fs-30">Save Up To {{ banner_content.settings.discount_percentage }}%</div>
+        {% endif %}
+
+        {% if banner_content.settings.product_name != blank %}
+          <div class="brand-banner__product fs-12">on our most popular {{ banner_content.settings.product_name }}</div>
+        {% endif %}
+
+        {% if banner_content.settings.original_price != blank or banner_content.settings.sale_price != blank %}
+          <div class="brand-banner__price fs-12">
+            {% if banner_content.settings.original_price != blank %}
+              <span class="brand-banner__price-original">{{ banner_content.settings.original_price | money }}</span>
+            {% endif %}
+            {% if banner_content.settings.sale_price != blank %}
+              <span class="brand-banner__price-sale">{{ banner_content.settings.sale_price | money }}</span>
+            {% endif %}
+          </div>
+        {% endif %}
+        <div class="brand-banner__divider"><div class="divider"></div><span></span><div class="divider"></div></div>
+        {% if banner_content.settings.gift_card_amount != blank %}
+          <div class="brand-banner__gift-card fs-30">{{ banner_content.settings.gift_card_amount  | money }} Visa Gift Card</div>
+        {% endif %}
+
+        {% if banner_content.settings.gift_card_condition != blank %}
+          <div class="brand-banner__gift-condition fs-12">{{ banner_content.settings.gift_card_condition }}</div>
+        {% endif %}
+
+        {% if banner_content.settings.button_link != blank and banner_content.settings.button_text != blank %}
+          <a href="{{ banner_content.settings.button_link }}" class="brand-banner__button capitalize">
+            {{ banner_content.settings.button_text }}
+          </a>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+  <div class="brand-banner__items">
+    {% for block in section.blocks %}
+      {% if block.type == "banner_item" %}
+        <div class="brand-banner__item">
+          <div class="brand-banner__icon">
+            {%- if block.settings.item_icon != blank -%}
+              {{ block.settings.item_icon | image_url: width: block.settings.item_icon.width | image_tag:
+                loading: 'lazy',
+                class: 'brand-banner__icon-image'
+              }}
+            {%- endif -%}
+          </div>
+          <div class="brand-banner-item__content">
+            <p class="brand-banner__title fs-12">{{ block.settings.title }}</p>
+            <div class="brand-banner__subtitle fs-12">{{ block.settings.item_subtitle }}</div>
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Brand Page Banner",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "banner_image",
+      "label": "Banner Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_banner_image",
+      "label": "Mobile Banner Image"
+    },
+    {
+      "type": "color",
+      "id": "banner_item-background",
+      "label": "Banner Item Background"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "banner_content",
+      "name": "Banner Content",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "end_time",
+          "label": "End Time Text",
+          "default": "ENDS TOMORROW"
+        },
+        {
+          "type": "text",
+          "id": "event_name",
+          "label": "Event Name",
+          "default": "April Savings Event"
+        },
+        {
+          "type": "text",
+          "id": "discount_percentage",
+          "label": "Discount Percentage",
+          "default": "35"
+        },
+        {
+          "type": "text",
+          "id": "product_name",
+          "label": "Product Name",
+          "default": "Posturepedic® Hybrid mattress"
+        },
+        {
+          "type": "number",
+          "id": "original_price",
+          "label": "Original Price",
+          "default": 1249
+        },
+        {
+          "type": "number",
+          "id": "sale_price",
+          "label": "Sale Price",
+          "default": 799
+        },
+        {
+          "type": "number",
+          "id": "gift_card_amount",
+          "label": "Gift Card Amount",
+          "default": 200
+        },
+        {
+          "type": "text",
+          "id": "gift_card_condition",
+          "label": "Gift Card Condition",
+          "default": "with any Posturepedic® Plus mattress"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button Link"
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text",
+          "default": "View more"
+        }
+      ]
+    },
+    {
+      "type": "banner_item",
+      "name": "Banner Item",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "item_icon",
+          "label": "Banner Item Icon"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Banner Item Title"
+        },
+        {
+          "type": "richtext",
+          "id": "item_subtitle",
+          "label": "Banner Item Subtitle"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Brand Page Banner",
+      "category": "Brand"
+    }
+  ]
+}
+{% endschema %}
