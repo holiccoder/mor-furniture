@@ -73,31 +73,31 @@
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "COMFORT YOU CAN COUNT ON",
+            "title": "Comfort you can count on",
             "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
           }
         },
-        "feature_GdbPMg": {
+        "feature_yYXjgN": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/M4S94V4RV2XNM_2x_74b74b13-042c-485f-afa8-be64ffc556c7.png",
-            "title": "COMFORT YOU CAN COUNT ON",
+            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
+            "title": "Comfort you can count on",
             "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
           }
         },
-        "feature_H8H4KE": {
+        "feature_8Lw8pB": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/234740216_laurentia_champagne_table_lamp-styled_2x_61a71554-cd04-4998-87d4-32c28b1d2d7f.png",
-            "title": "COMFORT YOU CAN COUNT ON",
+            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
+            "title": "Comfort you can count on",
             "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
           }
         }
       },
       "block_order": [
         "feature_yH7ixD",
-        "feature_GdbPMg",
-        "feature_H8H4KE"
+        "feature_yYXjgN",
+        "feature_8Lw8pB"
       ],
       "name": "Brand Features",
       "settings": {
@@ -105,11 +105,63 @@
         "description": "<p>Rest & Renew brings next-level sleep innovation to your bedroom. Crafted with advanced materialslike graphene-infused cooling fabrics, pressure-relieving copper gel foams, and precision-engineeredzoned support, our mattresses are built to optimize your rest.</p>",
         "text_color": "#1A1B18"
       }
+    },
+    "brand_voted_product_XtFnwT": {
+      "type": "brand-voted-product",
+      "blocks": {
+        "product_XVVCp4": {
+          "type": "product",
+          "settings": {
+            "subtext_color": "#dc0069",
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "label_text": "Classic Comfort",
+            "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
+            "product_title": "Classic Comfort",
+            "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
+          }
+        },
+        "product_6aXCKk": {
+          "type": "product",
+          "settings": {
+            "subtext_color": "#dc0069",
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "label_text": "Classic Comfort",
+            "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
+            "product_title": "Classic Comfort",
+            "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
+          }
+        },
+        "product_xM7y69": {
+          "type": "product",
+          "settings": {
+            "subtext_color": "#dc0069",
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "label_text": "Classic Comfort",
+            "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
+            "product_title": "Classic Comfort",
+            "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "product_XVVCp4",
+        "product_6aXCKk",
+        "product_xM7y69"
+      ],
+      "name": "Voted Product",
+      "settings": {
+        "voted_banner_icon": "shopify://shop_images/Americas_1_Mattress_Brand_2x_3979d2f3-79bd-4e0c-bbcf-b6c2e152ec0e.png",
+        "voted_banner_heading": "Voted #1 Most Trusted Mattress Brand in America",
+        "voted_banner_subtext": "2024 BrandSpark® American Trust Study",
+        "voted_heading": "Featuring our latest cool",
+        "voted_subtext": "Featuring our latest cool"
+      }
     }
   },
   "order": [
     "main",
     "brand_page_banner_94iRHK",
-    "brand_features_YtbpzR"
+    "brand_features_YtbpzR",
+    "brand_voted_product_XtFnwT"
   ]
 }
