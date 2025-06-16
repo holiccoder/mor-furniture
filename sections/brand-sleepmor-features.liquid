@@ -1,0 +1,170 @@
+{% schema %}
+{
+  "name": "Mor Features Section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_background_image",
+      "label": "Mobile Background Image"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Feature Column",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Feature Title"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Description",
+          "default": "Feature description goes here."
+        }
+      ]
+    }
+  ],
+  "max_blocks": 4,
+  "presets": [
+    {
+      "name": "Sleep Mor Features",
+      "category": "Brand",
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "title": "MOR CREDIT",
+            "desc": "Get a decision in seconds\nwith no impact to your credit score."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "PRICE GUARANTEE",
+            "desc": "Get a 30-Day Price Guarantee & our Double the Difference Guarantee."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "FURNITURE PROTECTION",
+            "desc": "Life happens. Protect your investment with SafeGuard."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "CUSTOMER SERVICE",
+            "desc": "In-house design professionals turn your house into your dream home."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+<section class="mor-features-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  {% if section.settings.background_image != blank %}
+    {%- liquid
+      assign image_height = section.settings.background_image.width | divided_by: section.settings.background_image.aspect_ratio
+    -%}
+    <div class="brand-banner__image-wrapper {% if section.settings.mobile_background_image != blank %} small:hide{% endif %}" style="--ratio: {{ 100 | divided_by: section.settings.background_image.aspect_ratio }}%;">
+      {{ section.settings.background_image 
+        | image_url: width: 3840
+        | image_tag:
+          loading: 'lazy',
+          class: 'brand-banner__image',
+          sizes: '100vw',
+          widths: '375, 550, 750, 1100, 1500, 1920',
+          height: image_height 
+      }}
+    </div>
+  {% endif %}
+  {%- if section.settings.mobile_background_image != blank -%}
+    {%- liquid
+      assign image_height = section.settings.mobile_background_image.width | divided_by: section.settings.mobile_background_image.aspect_ratio
+    -%}
+    <div class="brand-banner__image-wrapper medium:hide" style="--ratio: {{ 100 | divided_by: section.settings.mobile_background_image.aspect_ratio }}%;">
+      {{
+        section.settings.mobile_background_image
+        | image_url: width: 750
+        | image_tag:
+          loading: 'lazy',
+          class: 'brand-banner__image',
+          sizes: '100vw',
+          widths: '375, 550, 750, 1100, 1500, 1920',
+          height: image_height
+      }}
+    </div>
+  {%- endif -%}
+  <div class="mor-features-overlay brand-page-width">
+    {% for block in section.blocks %}
+      <div class="mor-feature-item">
+        {% if block.settings.icon != blank %}
+          <img src="{{ block.settings.icon | image_url: width: 78 }}" alt="Feature Icon"  />
+        {% endif %}
+        <div class="fs-26 mor-feature-item__title">{{ block.settings.title }}</div>
+        <div class="fs-20 mor-feature-item__description">{{ block.settings.desc }}</div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<style>
+  .mor-features-section {
+    position: relative;
+    margin-bottom: 2.4rem;
+  }
+  .mor-features-overlay {
+    position: absolute;
+    bottom: 5.7rem;
+    display: flex;
+    left: 50%;
+    transform: translateX(-50%);
+    justify-content: space-between;
+  }
+  .mor-features-section .brand-banner__image-wrapper {
+    padding-bottom: 43%;
+    padding-top: 0;
+  }
+  .mor-features-overlay .mor-feature-item {
+    flex: 1;
+    max-width: 30.7rem;
+    text-align: center;
+    color: white;
+  }
+  .mor-features-overlay .mor-feature-item__title {
+    margin-bottom: 2.7rem;
+    line-height: 2.8rem;
+    margin-top: 5.3rem;
+    white-space: nowrap;
+  }
+  .mor-features-overlay .mor-feature-item__description  {
+    line-height: 2.8rem;
+  }
+@media (max-width: 768px) {
+  .mor-features-section .brand-banner__image-wrapper {
+    padding-bottom: 78%;
+  }
+  .mor-features-overlay {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 3rem;
+  }
+}
+</style>

@@ -24,7 +24,7 @@
   margin: 0 auto;
 }
 .review-slider-card {
-  background: #d7e7fa;
+  background: var(--background-color);
   flex: 1 1 0;
   min-width: 0;
   padding: 2.5rem 4%;
@@ -32,6 +32,7 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
+  justify-content: space-between;
 }
 .review-slider-stars {
   letter-spacing: 0.1em;
@@ -43,17 +44,17 @@
 }
 .review-slider-title {
   font-family: 'Avenir Next LT Pro Medium';
-  color: #1e4f91;
+  color: var(--text-color);
   margin-bottom: 1.4rem;
   line-height: 2.6rem;
 }
 .review-slider-content {
-  color: #1e4f91;
-  margin-bottom: 2rem;
+  color: var(--text-color);
+  margin-bottom: 4rem;
   line-height: 2.4rem;
 }
 .review-slider-author {
-  color: #1D4F91;
+  color: var(--text-color);
   line-height: 2rem;
 }
 @media (max-width: 990px) {
@@ -75,10 +76,12 @@
   </div>
   <div class="review-slider-grid brand-page-width">
     {% for block in section.blocks %}
-      <div class="review-slider-card">
-        <div class="review-slider-stars">
-          <img src="{{ 'stars.png' | asset_url }}" alt="stars" loading="lazy">
-        </div>
+      <div class="review-slider-card" style="--background-color: {{ block.settings.card_background_color }};--color: {{ block.settings.text-color }} ">
+        {% if block.settings.stars != blank %}
+          <div class="review-slider-stars">
+            {{ block.settings.stars | image_url: width: 62 | image_tag: loading: 'lazy', widths: '62' }}
+          </div>
+        {%endif %}
         <div class="review-slider-title fs-26">{{ block.settings.title }}</div>
         <div class="review-slider-content fs-16">{{ block.settings.content }}</div>
         <div class="review-slider-author fs-16">{{ block.settings.author }}</div>
@@ -110,6 +113,11 @@
       "limit": 6,
       "settings": [
         {
+          "type": "image_picker",
+          "id": "stars",
+          "label": "Stars Icon"
+        },
+        {
           "type": "text",
           "id": "title",
           "label": "Review Title",
@@ -126,6 +134,16 @@
           "id": "author",
           "label": "Author",
           "default": "- SleepingSam Columbus, OH"
+        },
+        {
+          "type": "color",
+          "id": "card_background_color",
+          "label": "Background Color"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Text Color"
         }
       ]
     }

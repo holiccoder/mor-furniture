@@ -1,0 +1,151 @@
+<style>
+.sleepmor-banner-section {
+  position: relative;
+  width: 100%;
+  margin-bottom: 8.1rem;
+  overflow: hidden;
+}
+.sleepmor-banner-bg {
+  width: 100%;
+  height: 100%;
+  
+}
+.sleepmor-banner-bg.small:hide {
+  padding-bottom: var(--ratio);
+}
+.sleepmor-banner-bg img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.sleepmor-banner-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100%;
+  gap: 15.3rem;
+  padding: 6.5rem;
+}
+.sleepmor-banner-logo {
+  flex: 0 0 auto;
+  max-width: 320px;
+  width: 30vw;
+  min-width: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sleepmor-banner-logo img {
+  width: 100%;
+  height: auto;
+  max-height: 90px;
+  object-fit: contain;
+  display: block;
+}
+.sleepmor-banner-text {
+  flex: 1 1 0;
+  color: #fff;
+  line-height: 40px;
+  font-family: var(--font-body-family);
+  text-align: left;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.18);
+  max-width: 42vw;
+}
+.sleepmor-banner-text p {
+  margin: 0;
+}
+@media (max-width: 900px) {
+  .sleepmor-banner-content {
+    flex-direction: column;
+    padding: 1.5rem 1rem;
+    gap: 0;
+    position: absolute;
+    z-index: 11;
+    text-align: center;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    align-items: center;
+  }
+  .sleepmor-banner-text {
+    max-width: 100%;
+    text-align: left;
+    line-height: 3rem;
+  }
+  .sleepmor-banner-logo {
+    margin-right: 0;
+    margin-bottom: 1.2rem;
+    width: 60vw;
+    max-width: 220px;
+    margin-bottom: 2rem;
+  }
+  .sleepmor-banner-text {
+    text-align: left;
+  }
+}
+</style>
+
+<div class="sleepmor-banner-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  {% if section.settings.background_image != blank %}
+    {%- liquid
+      assign image_height = section.settings.background_image.width | divided_by: section.settings.background_image.aspect_ratio
+    -%}
+    <div class="sleepmor-banner-bg {% if section.settings.background_image_mobile != blank %}small:hide{% endif %}" style="--ratio: {{ 100 | divided_by: section.settings.background_image.aspect_ratio }}%;">
+      {{ section.settings.background_image | image_url: width: 3840 | image_tag: loading: 'lazy', sizes: '100vw', widths: '3840', height: image_height }}
+    </div>
+  {% endif %}
+  {% if section.settings.background_image_mobile != blank %}
+    <div class="sleepmor-banner-bg-mobile medium:hide" style="--ratio: {{ 100 | divided_by: section.settings.background_image_mobile.aspect_ratio }}%;">
+      {{ section.settings.background_image_mobile | image_url: width: 750 | image_tag: loading: 'lazy', sizes: '100vw', widths: '750' }}
+    </div>
+  {% endif %}
+  <div class="sleepmor-banner-content brand-page-width">
+    {% if section.settings.logo != blank %}
+      <div class="sleepmor-banner-logo">
+        {{ section.settings.logo | image_url: width: 400 | image_tag: loading: 'lazy', widths: '120, 200, 320, 400' }}
+      </div>
+    {% endif %}
+    <div class="sleepmor-banner-text fs-20">
+      {{ section.settings.content }}
+    </div>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "SleepMor Banner",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image_mobile",
+      "label": "Background Image Mobile"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo Image"
+    },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Right Side Content",
+      "default": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
+    }
+  ],
+  "presets": [
+    {
+      "name": "SleepMor Banner",
+      "category": "Brand"
+    }
+  ]
+}
+{% endschema %}

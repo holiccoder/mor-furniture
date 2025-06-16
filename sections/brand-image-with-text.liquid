@@ -43,11 +43,24 @@
     font-family: var(--font-heading-family);
     letter-spacing: 0.2em;
   }
-  .brand-image-with-text .image-with-text__media-item {
-    /* flex: 0 0 45%; */
+  .brand-image-with-text .image-with-text__sub-title,
+  .brand-image-with-text .image-with-text__sub-title p {
+    margin: 0;
   }
-  .brand-image-with-text .image-with-text__media {
-
+  .brand-image-with-text .image-with-text__title {
+    font-family: var(--font-heading-family);
+    margin-bottom: 1.3rem;
+  }
+  .brand-image-with-text .image-with-text__sub-title {
+    max-width: 80.6rem;
+    margin: 0 auto;
+  }
+  .brand-image-with-text .image-with-text__header {
+    text-align: center;
+    margin-bottom: 5rem;
+  }
+  .brand-image-with-text .image-with-text__label {
+    font-family:'Avenir Next LT Pro It';
   }
   @media screen and (min-width: 768px) {
     .section-{{ section.id }}-padding {
@@ -93,6 +106,18 @@
 <div class="brand-image-with-text section-{{ section.id }}-padding gradient color-{{ section.settings.section_color_scheme }}" style="--theme-color: {{ section.settings.theme_color }};">
   <div class="brand-page-width{% if section.settings.inline_padding_m %} sm:px-0{% endif %}{% if section.settings.inline_padding %} px-0 max-full{% endif %}">
     <div class="image-with-text image-with-text--{{ section.settings.content_layout }} isolate{% if settings.text_boxes_border_thickness > 0 and settings.text_boxes_border_opacity > 0 and settings.media_border_thickness > 0 and settings.media_border_opacity > 0 %} collapse-borders{% endif %}{% unless section.settings.color_scheme == section.settings.section_color_scheme and settings.media_border_thickness > 0 and settings.text_boxes_shadow_opacity == 0 and settings.text_boxes_border_thickness == 0 or settings.text_boxes_border_opacity == 0 %} collapse-corners{% endunless %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+      <div class="image-with-text__header">
+        <div class="image-with-text__header">
+          {%- for block in section.blocks -%}
+            {% case block.type %}
+              {%- when 'title' -%}
+                <h2 class="image-with-text__title fs-40">{{ block.settings.title }}</h2>
+              {%- when 'sub_title' -%}
+                <div class="image-with-text__sub-title fs-18">{{ block.settings.sub_title }}</div>
+            {%- endcase -%}
+          {%- endfor -%}
+        </div>
+      </div>
       <div class="image-with-text__grid items-{{ section.settings.desktop_image_position }} grid grid--gapless grid--1-col grid--{% if section.settings.desktop_image_width == 'medium' %}2-col-tablet{% elsif section.settings.desktop_image_width == 'small-medium' %}md-col-tablet{% else %}3-col-tablet{% endif %}{% if section.settings.layout == 'text_first' %} image-with-text__grid--reverse{% endif %}">
         <div class="image-with-text__media-item image-with-text__media-item--{{ section.settings.desktop_image_width }} image-with-text__media-item--{{ section.settings.desktop_content_position }} grid__item">
           <div
@@ -132,6 +157,10 @@
           >
             {%- for block in section.blocks -%}
               {% case block.type %}
+              {%- when 'label' -%}
+                <div class="image-with-text__text image-with-text__text--caption image-with-text__label fs-26" {{ block.shopify_attributes }}>
+                  {{ block.settings.label }}
+                </div>
                 {%- when 'heading' -%}
                   <h2
                     class="image-with-text__heading inline-richtext fs-50"
@@ -477,6 +506,39 @@
     }
   ],
   "blocks": [
+    {
+      "type": "title",
+      "name": "Title",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        }
+      ]
+    },
+    {
+      "type": "sub_title",
+      "name": "Sub Title",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "sub_title",
+          "label": "Sub Title"
+        }
+      ]
+    },
+    {
+      "type": "label",
+      "name": "Label",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "label",
+          "label": "Label"
+        }
+      ]
+    },
     {
       "type": "heading",
       "name": "t:sections.image-with-text.blocks.heading.name",
