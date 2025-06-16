@@ -609,6 +609,71 @@
       "settings": {
         "theme_color": "#1e4f91"
       }
+    },
+    "brand_service_cards_JVDtck": {
+      "type": "brand-service-cards",
+      "blocks": {
+        "service_NNeAc9": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Track_My_Delivery_Icon_2x_59bd3e53-e5b5-43be-a1a8-9c89bae82280.png",
+            "title": "Track My Delivery",
+            "link": ""
+          }
+        },
+        "service_HMTTp4": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Find_a_Store_Icon_2x_252daf27-3515-4d61-8775-0e241f0b1523.png",
+            "title": "Find a Store",
+            "link": ""
+          }
+        },
+        "service_BiiBHC": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Help_Center_Icon_2x_73e42325-7884-4df6-8739-954055ec7268.png",
+            "title": "Help Center",
+            "link": ""
+          }
+        },
+        "service_8bDrjQ": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Financing_Options_Icon_2x_84862c39-6cbf-4b6a-9f2d-afba6df04809.png",
+            "title": "Financing Options",
+            "link": ""
+          }
+        },
+        "service_qYPxJK": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Manage_My_Order_Icon_2x_0e6c67b8-00e7-40bb-bd46-9a6e732d3b5b.png",
+            "title": "Manage My Order",
+            "link": ""
+          }
+        },
+        "service_JyMNkc": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Chat_With_a_Designer_Icon_2x_1acb653e-845e-45e4-bcdd-fbcca92a70ec.png",
+            "title": "Chat With a Designer",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "service_NNeAc9",
+        "service_HMTTp4",
+        "service_BiiBHC",
+        "service_8bDrjQ",
+        "service_qYPxJK",
+        "service_JyMNkc"
+      ],
+      "name": "Service Cards",
+      "settings": {
+        "background_color": "#fafafa"
+      }
     }
   },
   "order": [
@@ -625,6 +690,7 @@
     "brand_why_sealye_AWNtxA",
     "brand_product_with_button_X4zje3",
     "brand_review_slider_7gaFGE",
-    "brand_description_TPQ3Hr"
+    "brand_description_TPQ3Hr",
+    "brand_service_cards_JVDtck"
   ]
 }
