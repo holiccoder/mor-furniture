@@ -147,9 +147,8 @@
         "product_xM7y69"
       ],
       "settings": {
-        "voted_banner_icon": "shopify://shop_images/Americas_1_Mattress_Brand_2x_3979d2f3-79bd-4e0c-bbcf-b6c2e152ec0e.png",
-        "voted_banner_heading": "Voted #1 Most Trusted Mattress Brand in America",
-        "voted_banner_subtext": "2024 BrandSpark® American Trust Study",
+        "voted_banner_heading": "",
+        "voted_banner_subtext": "",
         "voted_heading": "Featuring our latest cool",
         "voted_subtext": "Featuring our latest cool"
       }
