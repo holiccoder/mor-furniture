@@ -97,7 +97,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 22%;
+    padding: 0 24%;
     flex-wrap: wrap;
     background-color: {{ section.settings.banner_item-background }};
   }
@@ -180,7 +180,11 @@
       gap: 3rem;
     }
   }
-
+  @media screen and (min-width: 1200px) and (max-width: 1440px) {
+    .brand-banner__items {
+      padding: 0 18%;
+    }
+  }
   @media screen and (max-width: 768px) {
     .brand-banner__items {
       padding: 3%;
