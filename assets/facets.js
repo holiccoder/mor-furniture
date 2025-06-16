@@ -463,7 +463,7 @@ class FacetFiltersForm1 extends HTMLElement {
 
     const facetWrapper = this.querySelector("#FacetsWrapperDesktop");
     const productGridContainer = this.querySelector('.product-grid-container');
-    productGridContainer.querySelector('.filter-header').style.opacity = 0
+    productGridContainer.querySelector('.filter-header').style.visibility = 'hidden'
     if (facetWrapper) facetWrapper.addEventListener("keyup", onKeyUpEscape);
     const filterAside = document.querySelector(".filter-aside"),
       verticalTitle = this.querySelectorAll(".verticalTitle");
@@ -474,12 +474,12 @@ class FacetFiltersForm1 extends HTMLElement {
           verticalTitle.forEach(v => v.removeAttribute("visible"));
           // filterAside.style.maxWidth = "0px";
           filterAside.style.display = "none"
-          productGridContainer.querySelector('.filter-header').style.opacity = 1
+          productGridContainer.querySelector('.filter-header').style.visibility = "visible"
         } else {
           verticalTitle.forEach(v => v.setAttribute("visible", ""));
           // filterAside.style.maxWidth = "286px";
           filterAside.style.display = "block"
-          productGridContainer.querySelector('.filter-header').style.opacity = 0
+          productGridContainer.querySelector('.filter-header').style.visibility = 'hidden'
         }
       });
     })
