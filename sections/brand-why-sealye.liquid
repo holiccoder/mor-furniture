@@ -23,7 +23,7 @@
 .why-sealye-content {
   position: relative;
   z-index: 1;
-  max-width: 1400px;
+  max-width: 84%;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
@@ -47,14 +47,18 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  position: relative;
 }
-.why-sealye-divider {
+.why-sealye-col::after {
+  content: '';
   display: inline-block !important;
   width: 1px;
   background: white;
   margin: 0 0.5rem;
   min-height: 220px;
   align-self: stretch;
+  position: absolute;
+  right: -3rem;
 }
 .why-sealye-col-title {
   font-weight: bold;
@@ -74,12 +78,19 @@
   .why-sealye-columns {
     flex-direction: column;
     gap: 2.5rem;
+    display: grid;
+    grid-template-columns: repeat(3, 30%)
   }
   .why-sealye-divider {
     display: none;
   }
   .why-sealye-col {
     padding: 0 0.5rem 2.5rem 0.5rem;
+  }
+}
+@media (max-width: 768px) {
+  .why-sealye-columns {
+    grid-template-columns: repeat(1, auto);
   }
 }
 </style>
@@ -102,12 +113,9 @@
       {% for block in section.blocks %}
         <div class="why-sealye-col">
           <div class="why-sealye-col-title fs-55">{{ block.settings.title }}</div>
-          <div class="why-sealye-col-subtitle fs-14">{{ block.settings.subtitle }}</div>
-          <div class="why-sealye-col-desc fs-12">{{ block.settings.desc }}</div>
+          <div class="why-sealye-col-subtitle fs-20">{{ block.settings.subtitle }}</div>
+          <div class="why-sealye-col-desc fs-16">{{ block.settings.desc }}</div>
         </div>
-        {% unless forloop.last %}
-          <div class="why-sealye-divider"></div>
-        {% endunless %}
       {% endfor %}
     </div>
   </div>

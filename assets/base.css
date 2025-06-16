@@ -32,17 +32,17 @@
   font-style: normal;
 }
 @font-face {
+  font-family: Avenir Next LT Pro Bold;
+  src: url(AvenirNextLTPro-Bold.otf) format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
   font-family: Avenir Next LT Pro It;
   src: url(AvenirNextLTPro-It.otf) format('opentype');
   font-weight: 500;
   font-style: normal;
 }
-/* @font-face {
-  font-family: Avenir Next LT Pro It;
-  src: url(AvenirNextLTPro-It.otf) format('opentype');
-  font-weight: 500;
-  font-style: normal;
-} */
 product-list,
 footer-menu {
   display: block;

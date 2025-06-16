@@ -115,7 +115,7 @@
                   </p>
                 {%- when 'heading' -%}
                   <h2
-                    class="image-with-text__heading inline-richtext fs-45"
+                    class="image-with-text__heading inline-richtext fs-40"
                     {{ block.shopify_attributes }}
                   >
                     {{ block.settings.heading }}
@@ -128,7 +128,7 @@
                     {{ block.settings.caption | escape }}
                   </p>
                 {%- when 'text' -%}
-                  <div class="image-with-text__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
+                  <div class="fs-16 image-with-text__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
                     {{ block.settings.text }}
                   </div>
                 {%- when 'button' -%}
@@ -139,7 +139,7 @@
                       {% else %}
                         href="{{ block.settings.button_link }}"
                       {% endif %}
-                      class="button1 fs-16"
+                      class="button1 fs-20"
                       {{ block.shopify_attributes }}
                     >
                       {{ block.settings.button_label | escape }}

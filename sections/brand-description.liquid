@@ -40,6 +40,55 @@
   .brand-full-width-button-section__sleep-solution a {
     color:#595959;
   }
+  .brand-full-width-button-section__banner {
+    position: relative;
+    padding-bottom: 35%;
+    margin-bottom: 3rem;
+  }
+  .brand-full-width-button-section__banner img {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .brand-full-width-button-section__banner-content {
+    z-index: 1;
+    width: 35%;
+    position: absolute;
+    left: 7rem;
+    top: 10rem;
+  }
+  .brand-full-width-button-section__banner-button {
+    width: 25.5rem;
+    height: 7.3rem;
+    max-width: 255px;
+    max-height: 73px;
+    color: white;
+    margin-top: 5rem;
+  }
+  .brand-full-width-button-section__banner-button-link {
+    background: var(--theme-color);
+    text-transform: uppercase;
+    width: 25.5rem;
+    height: 7.3rem;
+    color: white;
+    display: inline-block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-top: 3rem;
+    font-family: 'Avenir Next LT Pro Bold';
+    text-decoration: none;
+  }
+  .brand-full-width-button-section__banner-title {
+    marign-bottom: 2rem;
+  }
+  .brand-full-width-button-section__banner-subtitle p {
+    margin: 0;
+  }
   @media screen and (min-width: 1440px) and (max-width: 1799px) {
     .brand-full-width-button-section__sleep-solution strong {
       font-size: 24px;
@@ -51,79 +100,122 @@
     }
   }
 {% endstyle %}
-<div class="brand-full-width-button-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
-  {% if section.settings.show_button and section.settings.content != blank %}
-    <a href="{{ section.settings.button_link }}" class="brand-full-width-button-section__button fs-20">
-      {{ section.settings.content }}
-    </a>
-  {% endif %}
-  {% if section.settings.show_image and section.settings.banner != blank %}
-    <div class="brand-full-width-button-section__image">
-      {{ section.settings.banner | image_url: width: 3840 | image_tag: loading: 'lazy', sizes: '100vw', widths: '375, 550, 750, 1100, 1500, 1920, 3840' }}
-    </div>
-  {% endif %}
-  <div class="brand-full-width-button-section__content brand-page-width">
-    <div class="brand-full-width-button-section__description fs-20">
-      {{ section.settings.description }}
-    </div>
-    <div class="brand-full-width-button-section__sleep-solution">
-      {{ section.settings.sleep_solution }}
-    </div>
-  </div>
+<div class="brand-full-width-button-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="--theme-color: {{ section.settings.theme_color }};">
+  {% for block in section.blocks %}
+    {% if block.type == 'full_width_button' and block.settings.content != blank %}
+      <a href="{{ block.settings.button_link }}" class="brand-full-width-button-section__button fs-20">
+        {{ block.settings.content }}
+      </a>
+    {% endif %}
+    {% if block.type == 'banner' and block.settings.banner != blank %}
+      <div class="brand-full-width-button-section__banner">
+        <div class="brand-full-width-button-section__banner-content">
+          <div class="brand-full-width-button-section__banner-title fs-40">{{ block.settings.banner_title }}</div>
+          <div class="brand-full-width-button-section__banner-subtitle fs-24">{{ block.settings.banner_subtitle }}</div>
+          {% if block.settings.banner_button_text != blank %}
+          <div class="brand-full-width-button-section__banner-button">
+            <a href="{{ block.settings.banner_button_link }}" class="brand-full-width-button-section__banner-button-link fs-20">
+              {{ block.settings.banner_button_text }}
+            </a>
+          </div>
+          {% endif %}
+        </div>
+        {{ block.settings.banner | image_url: width: 3840 | image_tag: loading: 'lazy', sizes: '100vw', widths: '375, 550, 750, 1100, 1500, 1920, 3840' }}
+      </div>
+    {% endif %}
+    {% if block.type == 'description' %}
+      <div class="brand-full-width-button-section__description fs-20 brand-page-width">
+        {{ block.settings.description }}
+      </div>
+    {% endif %}
+    {% if block.type == 'sleep_solution' %}
+      <div class="brand-full-width-button-section__sleep-solution brand-page-width">
+        {{ block.settings.sleep_solution }}
+      </div>
+    {% endif %}
+  {% endfor %}
 </div>
 {% schema %}
 {
   "name": "Brand Full Width Button",
   "settings": [
     {
-      "type": "checkbox",
-      "id": "show_button",
-      "label": "Show Button",
-      "default": true
+      "type": "color",
+      "id": "theme_color",
+      "label": "Theme Color",
+      "default": "#1E4F91"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "full_width_button",
+      "name": "Full Width Button",
+      "settings": [
+        {
+          "type": "text",
+          "id": "content",
+          "label": "Content"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button Link"
+        }
+      ]
     },
     {
-      "type": "text",
-      "id": "content",
-      "label": "Content"
+      "type": "description",
+      "name": "Description",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description",
+        }
+      ]
     },
     {
-      "type": "url",
-      "id": "button_link",
-      "label": "Button Link"
+      "type": "sleep_solution",
+      "name": "Sleep Solution",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "sleep_solution",
+          "label": "Sleep Solution",
+        }
+      ]
     },
     {
-      "type": "color_scheme",
-      "id": "section_color_scheme",
-      "label": "t:sections.all.colors.label",
-      "default": "scheme-1"
-    },
-    {
-      "type": "checkbox",
-      "id": "show_image",
-      "label": "Show Image",
-      "default":  true
-    },
-    {
-      "type": "image_picker",
-      "id": "banner",
-      "label": "Banner"
-    },
-    {
-      "type": "richtext",
-      "id": "description",
-      "label": "Description",
-    },
-    {
-      "type": "richtext",
-      "id": "sleep_solution",
-      "label": "Sleep Solution",
-    },
-    {
-      "type": "color_scheme",
-      "id": "color_scheme",
-      "label": "t:sections.multirow.settings.container_color_scheme.label",
-      "default": "scheme-1"
-    },
+      "type": "banner",
+      "name": "Banner",
+      "settings": [
+        {
+          "type": "text",
+          "id": "banner_title",
+          "label": "Banner Title"
+        },
+        {
+          "type": "richtext",
+          "id": "banner_subtitle",
+          "label": "Banner Sub Title"
+        },
+        {
+          "type": "image_picker",
+          "id": "banner",
+          "label": "Banner"
+        },
+        {
+          "type": "url",
+          "id": "banner_button_link",
+          "label": "Banner Button Link"
+        },
+        {
+          "type": "text",
+          "id": "banner_button_text",
+          "label": "Banner Button Text"
+        }
+      ]
+    }
   ],
   "presets": [
     {

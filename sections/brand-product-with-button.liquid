@@ -98,7 +98,7 @@
 <div class="brand-product-with-button-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="--theme-color: {{ section.settings.theme_color }};">
   <div class="brand-product-with-button__header">
     <div class="brand-product-with-button__heading fs-40">{{ section.settings.heading }}</div>
-    <div class="brand-product-with-button__subheading fs-20">{{ section.settings.subheading }}</div>
+    <div class="brand-product-with-button__subheading fs-18">{{ section.settings.subheading }}</div>
   </div>
   <div class="brand-product-with-button__grid brand-page-width">
     {% for block in section.blocks %}
@@ -109,7 +109,7 @@
           </div>
         {% endif %}
         <div class="brand-product-card__cotnent">
-          <div class="brand-product-card__title fs-36">{{ block.settings.title }}</div>
+          <div class="brand-product-card__title fs-30">{{ block.settings.title }}</div>
           <div class="brand-product-card__desc fs-16">{{ block.settings.desc }}</div>
           {% if block.settings.button_text != blank %}
             <a href="{{ block.settings.product.url }}" class="brand-product-card__button uppercase">{{ block.settings.button_text }}</a>
