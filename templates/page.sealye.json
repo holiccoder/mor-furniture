@@ -586,11 +586,25 @@
             "banner_button_link": "",
             "banner_button_text": "Find a store"
           }
+        },
+        "description_qG6RGN": {
+          "type": "description",
+          "settings": {
+            "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.</p>"
+          }
+        },
+        "sleep_solution_nQBnA3": {
+          "type": "sleep_solution",
+          "settings": {
+            "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, Tempur-Pedic® has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.<br/><br/><strong>Show More</strong></p>"
+          }
         }
       },
       "block_order": [
         "full_width_button_Rh7ABV",
-        "banner_4JeFz6"
+        "banner_4JeFz6",
+        "description_qG6RGN",
+        "sleep_solution_nQBnA3"
       ],
       "settings": {
         "theme_color": "#1e4f91"
