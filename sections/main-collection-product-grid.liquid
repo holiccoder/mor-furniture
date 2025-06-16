@@ -23,11 +23,39 @@
 {%- endif -%}
 
 {%- style -%}
+  .section-{{ section.id }} {
+    position: relative;
+  }
   .section-{{ section.id }}-padding {
     padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
     padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
   }
-
+  .filter-header .facets__heading {
+    background: black;
+    color: white;
+    width: 20rem;
+    display: flex;
+    justify-content: center;
+    height: 4.8rem;
+    text-transform: uppercase;
+    font-size: 16px !important;
+  }
+  .product-grid-container .filter-header:has(.facets__heading:not([visible])) {
+    position: sticky;
+    top: 150px;
+    transition: width 0.3s ease-in-out;
+    z-index: 1000000;
+  }
+  .product-grid-container .filter-header .facets__heading.collapse {
+    width: 48px;
+    gap: 0;
+  }
+  .product-grid-container .filter-header .facets__heading.expend {
+    width: 20rem;
+  }
+  .product-grid-container .filter-header .facets__heading.collapse:not([visible]) span::before{
+    content: "";
+  }
   @media screen and (min-width: 768px) {
     .section-{{ section.id }}-padding {
       padding-top: {{ section.settings.padding_top }}px;
@@ -40,172 +68,184 @@
   {%- paginate collection.products by section.settings.products_per_page -%}
     {% comment %} Sort is the first tabbable element when filter type is vertical {% endcomment %}
     {%- if section.settings.enable_sorting and section.settings.filter_type == 'vertical' -%}
-      <facet-filters-form class="facets facets-vertical-sort page-width small-hide">
-        {%- if section.settings.filter_type == 'vertical' -%}
-          <div class="filter-header">
-            <h2 class="facets__heading caption-large text-body" id="verticalTitle" tabindex="-1" visible>
-              {{ "icon-new-filter" | inline_asset_content }}
-              <span data-hide="{{ 'products.facets.filter_by_label' | t }}" data-show="{{ 'products.facets.filter_by_label_show' | t }}"></span>
-            </h2>
-            <facet-filter-availability class="filter__availability">
-              <div class="filter__availability-item active" data-coor="all">View All</div>
-              <div class="filter__availability-item" data-coor="in-stock">In Stock</div>
-            </facet-filter-availability>
-          </div>
-        {%- endif -%}
-        <form class="facets-vertical-form" id="FacetSortForm">
-          <div class="product-count-vertical light" role="status">
-            <h2 class="product-count__text text-body">
-              <span id="ProductCountDesktop">
-                {%- if collection.results_count -%}
-                  {{
-                    'templates.search.results_with_count'
-                    | t: terms: collection.terms, count: collection.results_count
-                  }}
-                {%- elsif collection.products_count == collection.all_products_count -%}
-                  {{ 'products.facets.product_count_simple' | t: count: collection.products_count }}
-                {%- else -%}
-                  {{
-                    'products.facets.product_count'
-                    | t: product_count: collection.products_count, count: collection.all_products_count
-                  }}
-                {%- endif -%}
-              </span>
-            </h2>
-            {%- render 'loading-spinner' -%}
-          </div>
+      <facet-filters-form1 class="facets facets-vertical-sort page-width small-hide">
+        <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical page-width{% endif %}">
+          {{ 'component-facets.css' | asset_url | stylesheet_tag }}
+          <script src="{{ 'facets.js' | asset_url }}" defer="defer"></script>
 
-          <div class="facet-filters sorting caption">
-            <div class="facet-filters__field">
-              {% comment %} <h2 class="facet-filters__label caption-large text-body">
-                <label for="SortBy">{{ 'products.facets.sort_by_label' | t }}</label>
-              </h2> {% endcomment %}
-              <div class="select">
-                {%- assign sort_by = collection.sort_by | default: collection.default_sort_by -%}
-                <select
-                  name="sort_by"
-                  class="facet-filters__sort select__select caption-large"
-                  id="SortBy"
-                  aria-describedby="a11y-refresh-page-message"
-                >
-                  {%- for option in collection.sort_options -%}
-                    <option
-                      value="{{ option.value | escape }}"
-                      {% if option.value == sort_by %}
-                        selected="selected"
-                      {% endif %}
-                    >
-                      {{ option.name | escape }}
-                    </option>
-                  {%- endfor -%}
-                </select>
-                <span class="svg-wrapper">
-                  {{- 'icon-caret.svg' | inline_asset_content -}}
-                </span>
-              </div>
-            </div>
-          </div>
-        </form>
-      </facet-filters-form>
-    {%- endif -%}
-
-    <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical page-width{% endif %}">
-      {{ 'component-facets.css' | asset_url | stylesheet_tag }}
-      <script src="{{ 'facets.js' | asset_url }}" defer="defer"></script>
-      {%- if section.settings.enable_filtering or section.settings.enable_sorting -%}
-        <div class="filter-aside">
-        <aside
-          aria-labelledby="verticalTitle"
-          class="facets-wrapper{% unless section.settings.enable_filtering %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
-          id="main-collection-filters"
-          data-id="{{ section.id }}"
-        >
-          {% render 'facets',
-            results: collection,
-            enable_filtering: section.settings.enable_filtering,
-            enable_sorting: section.settings.enable_sorting,
-            filter_type: section.settings.filter_type,
-            paginate: paginate
-          %}
-        </aside>
-        </div>
-      {%- endif -%}
-
-      <div
-        class="product-grid-container{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
-        id="ProductGridContainer"
-        {% if settings.animations_reveal_on_scroll %}
-          data-cascade
-        {% endif %}
-      >
-        {%- if collection.products.size == 0 -%}
-          <div class="collection collection--empty page-width" id="product-grid" data-id="{{ section.id }}">
-            <div class="loading-overlay gradient"></div>
-            <div class="title-wrapper center">
-              <h2 class="title title--primary">
-                {{ 'sections.collection_template.empty' | t -}}
-                <br>
-                {{
-                  'sections.collection_template.use_fewer_filters_html'
-                  | t: link: collection.url, class: 'underlined-link link'
-                }}
-              </h2>
-            </div>
-          </div>
-        {%- else -%}
-          <product-list
-            class="collection{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
-          >
-            <div class="loading-overlay gradient"></div>
-            <ul
-              id="product-grid"
+          {%- if section.settings.enable_filtering or section.settings.enable_sorting -%}
+            <div class="filter-aside">
+              {%- if section.settings.filter_type == 'vertical' -%}
+                <div class="filter-header">
+                  <h2 class="facets__heading caption-large text-body verticalTitle" tabindex="-1" visible>
+                    {{ "filter-icon.svg" | inline_asset_content }}
+                    <span data-hide="{{ 'products.facets.filter_by_label' | t }}" data-show="{{ 'products.facets.filter_by_label_show' | t }}"></span>
+                  </h2>
+                  {% comment %} <facet-filter-availability class="filter__availability">
+                    <div class="filter__availability-item active" data-coor="all">View All</div>
+                    <div class="filter__availability-item" data-coor="in-stock">In Stock</div>
+                  </facet-filter-availability> {% endcomment %}
+                </div>
+              {%- endif -%}
+            <aside
+              aria-labelledby="verticalTitle"
+              class="facets-wrapper{% unless section.settings.enable_filtering %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
+              id="main-collection-filters"
               data-id="{{ section.id }}"
-              class="
-                grid product-grid grid--{{ section.settings.columns_mobile }}-col-tablet-down
-                grid--{{ section.settings.columns_desktop }}-col-desktop
-                {% if section.settings.quick_add == 'bulk' %} collection-quick-add-bulk{% endif %}
-              "
             >
-              {% assign skip_card_product_styles = false %}
-              {%- for product in collection.products -%}
-                {% assign lazy_load = false %}
-                {%- if forloop.index > 2 -%}
-                  {%- assign lazy_load = true -%}
-                {%- endif -%}
-                <li
-                  class="grid__item{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
-                  {% if settings.animations_reveal_on_scroll %}
-                    data-cascade
-                    style="--animation-order: {{ forloop.index }};"
-                  {% endif %}
-                >
-                  {% render 'card-product',
-                    card_product: product,
-                    media_aspect_ratio: section.settings.image_ratio,
-                    image_shape: section.settings.image_shape,
-                    show_secondary_image: section.settings.show_secondary_image,
-                    show_vendor: section.settings.show_vendor,
-                    show_rating: section.settings.show_rating,
-                    lazy_load: lazy_load,
-                    skip_styles: skip_card_product_styles,
-                    quick_add: section.settings.quick_add,
-                    section_id: section.id
-                  %}
-                </li>
-                {%- assign skip_card_product_styles = true -%}
-              {%- endfor -%}
-            </ul>
+              {% render 'facets',
+                results: collection,
+                enable_filtering: section.settings.enable_filtering,
+                enable_sorting: section.settings.enable_sorting,
+                filter_type: section.settings.filter_type,
+                paginate: paginate
+              %}
+            </aside>
+            </div>
+          {%- endif -%}
 
-            {%- if paginate.pages > 1 -%}
-              {% comment %} {% render 'pagination', paginate: paginate, anchor: '' %} {% endcomment %}
-              <div class="product-list-footer">
-                <div class="load-more button button--primary" section-id="{{ section.id }}" per-page="{{ section.settings.products_per_page }}">View More</div>
+          <div
+            class="product-grid-container{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+            id="ProductGridContainer"
+            {% if settings.animations_reveal_on_scroll %}
+              data-cascade
+            {% endif %}
+          >
+            {%- if section.settings.filter_type == 'vertical' -%}
+              <div class="filter-header">
+                <h2 class="facets__heading caption-large text-body verticalTitle" tabindex="-1" visible>
+                  {{ "filter-icon.svg" | inline_asset_content }}
+                  <span data-hide="{{ 'products.facets.filter_by_label' | t }}" data-show="{{ 'products.facets.filter_by_label_show' | t }}"></span>
+                </h2>
+                {% comment %} <facet-filter-availability class="filter__availability">
+                  <div class="filter__availability-item active" data-coor="all">View All</div>
+                  <div class="filter__availability-item" data-coor="in-stock">In Stock</div>
+                </facet-filter-availability> {% endcomment %}
               </div>
             {%- endif -%}
-          </product-list>
-        {%- endif -%}
-      </div>
-    </div>
+            <form class="facets-vertical-form" id="FacetSortForm">
+              <div class="product-count-vertical light" role="status">
+                <h2 class="product-count__text text-body">
+                  <span id="ProductCountDesktop">
+                    {%- if collection.results_count -%}
+                      {{
+                        'templates.search.results_with_count'
+                        | t: terms: collection.terms, count: collection.results_count
+                      }}
+                    {%- elsif collection.products_count == collection.all_products_count -%}
+                      {{ 'products.facets.product_count_simple' | t: count: collection.products_count }}
+                    {%- else -%}
+                      {{
+                        'products.facets.product_count'
+                        | t: product_count: collection.products_count, count: collection.all_products_count
+                      }}
+                    {%- endif -%}
+                  </span>
+                </h2>
+                {%- render 'loading-spinner' -%}
+              </div>
+
+              <div class="facet-filters sorting caption">
+                <div class="facet-filters__field">
+                  {% comment %} <h2 class="facet-filters__label caption-large text-body">
+                    <label for="SortBy">{{ 'products.facets.sort_by_label' | t }}</label>
+                  </h2> {% endcomment %}
+                  <div class="select">
+                    {%- assign sort_by = collection.sort_by | default: collection.default_sort_by -%}
+                    <select
+                      name="sort_by"
+                      class="facet-filters__sort select__select caption-large"
+                      id="SortBy"
+                      aria-describedby="a11y-refresh-page-message"
+                    >
+                      {%- for option in collection.sort_options -%}
+                        <option
+                          value="{{ option.value | escape }}"
+                          {% if option.value == sort_by %}
+                            selected="selected"
+                          {% endif %}
+                        >
+                          {{ option.name | escape }}
+                        </option>
+                      {%- endfor -%}
+                    </select>
+                    <span class="svg-wrapper">
+                      {{- 'icon-caret.svg' | inline_asset_content -}}
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </form>
+            {%- if collection.products.size == 0 -%}
+              <div class="collection collection--empty page-width" id="product-grid" data-id="{{ section.id }}">
+                <div class="loading-overlay gradient"></div>
+                <div class="title-wrapper center">
+                  <h2 class="title title--primary">
+                    {{ 'sections.collection_template.empty' | t -}}
+                    <br>
+                    {{
+                      'sections.collection_template.use_fewer_filters_html'
+                      | t: link: collection.url, class: 'underlined-link link'
+                    }}
+                  </h2>
+                </div>
+              </div>
+            {%- else -%}
+              <product-list
+                class="collection{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
+              >
+                <div class="loading-overlay gradient"></div>
+                <ul
+                  id="product-grid"
+                  data-id="{{ section.id }}"
+                  class="
+                    grid product-grid grid--{{ section.settings.columns_mobile }}-col-tablet-down
+                    grid--{{ section.settings.columns_desktop }}-col-desktop
+                    {% if section.settings.quick_add == 'bulk' %} collection-quick-add-bulk{% endif %}
+                  "
+                >
+                  {% assign skip_card_product_styles = false %}
+                  {%- for product in collection.products -%}
+                    {% assign lazy_load = false %}
+                    {%- if forloop.index > 2 -%}
+                      {%- assign lazy_load = true -%}
+                    {%- endif -%}
+                    <li
+                      class="grid__item{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+                      {% if settings.animations_reveal_on_scroll %}
+                        data-cascade
+                        style="--animation-order: {{ forloop.index }};"
+                      {% endif %}
+                    >
+                      {% render 'card-product',
+                        card_product: product,
+                        media_aspect_ratio: section.settings.image_ratio,
+                        image_shape: section.settings.image_shape,
+                        show_secondary_image: section.settings.show_secondary_image,
+                        show_vendor: section.settings.show_vendor,
+                        show_rating: section.settings.show_rating,
+                        lazy_load: lazy_load,
+                        skip_styles: skip_card_product_styles,
+                        quick_add: section.settings.quick_add,
+                        section_id: section.id
+                      %}
+                    </li>
+                    {%- assign skip_card_product_styles = true -%}
+                  {%- endfor -%}
+                </ul>
+
+                {%- if paginate.pages > 1 -%}
+                  {% comment %} {% render 'pagination', paginate: paginate, anchor: '' %} {% endcomment %}
+                  <div class="product-list-footer">
+                    <div class="load-more button button--primary" section-id="{{ section.id }}" per-page="{{ section.settings.products_per_page }}">View More</div>
+                  </div>
+                {%- endif -%}
+              </product-list>
+            {%- endif -%}
+          </div>
+        </div>
+      </facet-filters-form1>
+    {% endif %}
   {%- endpaginate -%}
   {% if section.settings.image_shape == 'arch' %}
     {{ 'mask-arch.svg' | inline_asset_content }}
