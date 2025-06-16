@@ -569,16 +569,110 @@
     },
     "brand_description_TPQ3Hr": {
       "type": "brand-description",
+      "blocks": {
+        "full_width_button_Rh7ABV": {
+          "type": "full_width_button",
+          "settings": {
+            "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
+            "button_link": ""
+          }
+        },
+        "banner_4JeFz6": {
+          "type": "banner",
+          "settings": {
+            "banner_title": "You Dream. Together We Give.",
+            "banner_subtitle": "<p>Test a mattress. Get a gift. We’ll make a donation. In 2023 alonewe raised over $1,500,000 for our partner charities.</p>",
+            "banner": "shopify://shop_images/40.png",
+            "banner_button_link": "",
+            "banner_button_text": "Find a store"
+          }
+        },
+        "description_qG6RGN": {
+          "type": "description",
+          "settings": {
+            "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.</p>"
+          }
+        },
+        "sleep_solution_nQBnA3": {
+          "type": "sleep_solution",
+          "settings": {
+            "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, Tempur-Pedic® has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.<br/><br/><strong>Show More</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_button_Rh7ABV",
+        "banner_4JeFz6",
+        "description_qG6RGN",
+        "sleep_solution_nQBnA3"
+      ],
       "settings": {
-        "show_button": true,
-        "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
-        "button_link": "",
-        "section_color_scheme": "",
-        "show_image": true,
-        "banner": "shopify://shop_images/40.png",
-        "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.<br/><br/></p>",
-        "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, <a href=\"/blogs/news\" title=\"News\">Tempur-Pedic®</a> has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.</p><p><strong><br/>Show More</strong></p>",
-        "color_scheme": ""
+        "theme_color": "#1e4f91"
+      }
+    },
+    "brand_service_cards_JVDtck": {
+      "type": "brand-service-cards",
+      "blocks": {
+        "service_NNeAc9": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Track_My_Delivery_Icon_2x_59bd3e53-e5b5-43be-a1a8-9c89bae82280.png",
+            "title": "Track My Delivery",
+            "link": ""
+          }
+        },
+        "service_HMTTp4": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Find_a_Store_Icon_2x_252daf27-3515-4d61-8775-0e241f0b1523.png",
+            "title": "Find a Store",
+            "link": ""
+          }
+        },
+        "service_BiiBHC": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Help_Center_Icon_2x_73e42325-7884-4df6-8739-954055ec7268.png",
+            "title": "Help Center",
+            "link": ""
+          }
+        },
+        "service_8bDrjQ": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Financing_Options_Icon_2x_84862c39-6cbf-4b6a-9f2d-afba6df04809.png",
+            "title": "Financing Options",
+            "link": ""
+          }
+        },
+        "service_qYPxJK": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Manage_My_Order_Icon_2x_0e6c67b8-00e7-40bb-bd46-9a6e732d3b5b.png",
+            "title": "Manage My Order",
+            "link": ""
+          }
+        },
+        "service_JyMNkc": {
+          "type": "service",
+          "settings": {
+            "icon": "shopify://shop_images/Chat_With_a_Designer_Icon_2x_1acb653e-845e-45e4-bcdd-fbcca92a70ec.png",
+            "title": "Chat With a Designer",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "service_NNeAc9",
+        "service_HMTTp4",
+        "service_BiiBHC",
+        "service_8bDrjQ",
+        "service_qYPxJK",
+        "service_JyMNkc"
+      ],
+      "name": "Service Cards",
+      "settings": {
+        "background_color": "#fafafa"
       }
     }
   },
@@ -596,6 +690,7 @@
     "brand_why_sealye_AWNtxA",
     "brand_product_with_button_X4zje3",
     "brand_review_slider_7gaFGE",
-    "brand_description_TPQ3Hr"
+    "brand_description_TPQ3Hr",
+    "brand_service_cards_JVDtck"
   ]
 }
