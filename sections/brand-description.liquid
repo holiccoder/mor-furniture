@@ -99,6 +99,21 @@
       font-size: 18px;
     }
   }
+  @media screen and (max-width: 768px) {
+    .brand-full-width-button-section__banner-button-link {
+      width: 20rem;
+      height: 5.3rem;
+    }
+    .brand-full-width-button-section__banner {
+      padding-bottom: 85%;
+    }
+    .brand-full-width-button-section__banner-content {
+      width: 80%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
 {% endstyle %}
 <div class="brand-full-width-button-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="--theme-color: {{ section.settings.theme_color }};">
   {% for block in section.blocks %}
@@ -120,7 +135,12 @@
           </div>
           {% endif %}
         </div>
-        {{ block.settings.banner | image_url: width: 3840 | image_tag: loading: 'lazy', sizes: '100vw', widths: '375, 550, 750, 1100, 1500, 1920, 3840' }}
+        {% if block.settings.banner != blank %}
+          <div class="{% if block.settings.mobile_banner%}small:hide{% endif %}">{{ block.settings.banner | image_url: width: 3840 | image_tag: loading: 'lazy', sizes: '100vw', widths: '375, 550, 750, 1100, 1500, 1920, 3840' }}</div>
+        {% endif %}
+        {% if block.settings.mobile_banner != blank %}
+          <div class="medium:hide">{{ block.settings.mobile_banner | image_url: width: 750 | image_tag: loading: 'lazy', sizes: '100vw', widths: '375, 550, 750' }}</div>
+        {% endif %}
       </div>
     {% endif %}
     {% if block.type == 'description' %}
@@ -203,6 +223,11 @@
           "type": "image_picker",
           "id": "banner",
           "label": "Banner"
+        },
+        {
+          "type": "image_picker",
+          "id": "mobile_banner",
+          "label": "Mobile Banner"
         },
         {
           "type": "url",

@@ -51,7 +51,7 @@
 }
 .why-sealye-col::after {
   content: '';
-  display: inline-block !important;
+  display: inline-block;
   width: 1px;
   background: white;
   margin: 0 0.5rem;
@@ -92,10 +92,13 @@
   .why-sealye-columns {
     grid-template-columns: repeat(1, auto);
   }
+  .why-sealye-col::after {
+    display: none;
+  }
 }
 </style>
 
-<div class="why-sealye-section  {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+<div class="why-sealye-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   {% if section.settings.background_image != blank %}
     <div class="why-sealye-bg {% if section.settings.background_mobile_image != blank %} small:hide{% endif %}">
       {{ section.settings.background_image | image_url: width: 2000 | image_tag: loading: 'lazy', sizes: '100vw', widths: '750, 1200, 1600, 2000' }}
