@@ -569,16 +569,20 @@
     },
     "brand_description_TPQ3Hr": {
       "type": "brand-description",
+      "blocks": {
+        "full_width_button_Rh7ABV": {
+          "type": "full_width_button",
+          "settings": {
+            "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "full_width_button_Rh7ABV"
+      ],
       "settings": {
-        "show_button": true,
-        "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
-        "button_link": "",
-        "section_color_scheme": "",
-        "show_image": true,
-        "banner": "shopify://shop_images/40.png",
-        "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.<br/><br/></p>",
-        "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, <a href=\"/blogs/news\" title=\"News\">Tempur-Pedic®</a> has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.</p><p><strong><br/>Show More</strong></p>",
-        "color_scheme": ""
+        "theme_color": "#1e4f91"
       }
     }
   },
