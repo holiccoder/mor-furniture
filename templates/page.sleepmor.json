@@ -38,7 +38,7 @@
         "banner_item_7qNgjF": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/banner-item-icon1.png",
+            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_3.png",
             "title": "90-Night Trial",
             "item_subtitle": "<p>Our risk-free<br/>promise</p>"
           }
@@ -46,25 +46,25 @@
         "banner_item_PbjMyA": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/banner-item-icon2.png",
-            "title": "Free Delivery",
-            "item_subtitle": "<p>Relax with our free<br/>in-home setup</p>"
+            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_2.png",
+            "title": "White Glove Delivery",
+            "item_subtitle": "<p>FREE with select</p><p>mattress purchases</p>"
           }
         },
         "banner_item_FA4MhK": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/banner-item-icon3.png",
+            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
             "title": "10-Year Warranty",
-            "item_subtitle": "<p>Sleep worry-free for<br/>a full decade</p>"
+            "item_subtitle": "<p>Sleep worry-free</p><p>for a full decade</p>"
           }
         },
         "banner_item_HWQWn7": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/banner-item-icon4.png",
-            "title": "America's #1 Mattress Brand*",
-            "item_subtitle": "<p>Quality you can trust</p>"
+            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
+            "title": "0% APR for 36 Months!",
+            "item_subtitle": "<p>Special financing</p><p>offer available</p>"
           }
         }
       },
@@ -88,15 +88,15 @@
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Comfort you can count on",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "title": "Materials Matter",
+            "description": "<p>From organic, sustainable fibers to innovative naturally derived foams, Sherwood searches the globe for sustainable materials that enhance comfort by eliminating waste and inefficiency in our manufacturing process. </p>"
           }
         },
         "feature_yYXjgN": {
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Comfort you can count on",
+            "title": "Leading Edge Technology",
             "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
           }
         },
@@ -115,8 +115,8 @@
         "feature_8Lw8pB"
       ],
       "settings": {
-        "heading": "Engineered for Excellence, Designed for Dreams",
-        "description": "<p>Rest & Renew brings next-level sleep innovation to your bedroom. Crafted with advanced materialslike graphene-infused cooling fabrics, pressure-relieving copper gel foams, and precision-engineeredzoned support, our mattresses are built to optimize your rest.</p>",
+        "heading": "WELCOME TO SHERWOOD",
+        "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
         "text_color": "#1a1b18"
       }
     },
