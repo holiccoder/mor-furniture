@@ -387,110 +387,6 @@
         "text_color": "#1e4f91"
       }
     },
-    "brand_video_with_text_HyBYzd": {
-      "type": "brand-video-with-text",
-      "blocks": {
-        "sub_title_CwVi8m": {
-          "type": "sub_title",
-          "settings": {
-            "sub_title": "Our Quality"
-          }
-        },
-        "heading_kqx6B8": {
-          "type": "heading",
-          "settings": {
-            "heading": "Industry-Leading Standards",
-            "heading_size": "h1"
-          }
-        },
-        "text_PdEgUq": {
-          "type": "text",
-          "settings": {
-            "text": "<p>When you sleep on a Sealy®, you can be confident that it’s built to last. All our mattresses are engineered to exceed industry testing standards to ensure they’ll stand the test of time. It’s next-level support and all-over comfort, backed by quality you can trust.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_6PQRef": {
-          "type": "button",
-          "settings": {
-            "button_label": "learn more",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "sub_title_CwVi8m",
-        "heading_kqx6B8",
-        "text_PdEgUq",
-        "button_6PQRef"
-      ],
-      "settings": {
-        "theme_color": "#1d4f91",
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "cover_image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-        "description": "",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_why_sealye_AWNtxA": {
-      "type": "brand-why-sealye",
-      "blocks": {
-        "column_rJtBCw": {
-          "type": "column",
-          "settings": {
-            "title": "Support",
-            "subtitle": "Perfect Sleep.Life Balance",
-            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
-          }
-        },
-        "column_KVzV4Q": {
-          "type": "column",
-          "settings": {
-            "title": "Support",
-            "subtitle": "Perfect Sleep.Life Balance",
-            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
-          }
-        },
-        "column_47pkzT": {
-          "type": "column",
-          "settings": {
-            "title": "Support",
-            "subtitle": "Perfect Sleep.Life Balance",
-            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
-          }
-        }
-      },
-      "block_order": [
-        "column_rJtBCw",
-        "column_KVzV4Q",
-        "column_47pkzT"
-      ],
-      "name": "Why Sealy",
-      "settings": {
-        "background_image": "shopify://shop_images/s-_13.png",
-        "heading": "Why Sealye?",
-        "subheading": "Inspired by Science. Trusted by Millions."
-      }
-    },
     "brand_product_with_button_X4zje3": {
       "type": "brand-product-with-button",
       "blocks": {
@@ -582,16 +478,6 @@
             "button_link": ""
           }
         },
-        "banner_4JeFz6": {
-          "type": "banner",
-          "settings": {
-            "banner_title": "You Dream. Together We Give.",
-            "banner_subtitle": "<p>Test a mattress. Get a gift. We’ll make a donation. In 2023 alonewe raised over $1,500,000 for our partner charities.</p>",
-            "banner": "shopify://shop_images/40.png",
-            "banner_button_link": "",
-            "banner_button_text": "Find a store"
-          }
-        },
         "description_qG6RGN": {
           "type": "description",
           "settings": {
@@ -607,12 +493,11 @@
       },
       "block_order": [
         "full_width_button_Rh7ABV",
-        "banner_4JeFz6",
         "description_qG6RGN",
         "sleep_solution_nQBnA3"
       ],
       "settings": {
-        "theme_color": "#1e4f91"
+        "theme_color": "#2b2b2b"
       }
     },
     "brand_service_cards_JVDtck": {
@@ -691,8 +576,6 @@
     "brand_image_with_text_ffYUEk",
     "brand_pay_UPiPbk",
     "brand_features_3VXKKr",
-    "brand_video_with_text_HyBYzd",
-    "brand_why_sealye_AWNtxA",
     "brand_product_with_button_X4zje3",
     "brand_review_slider_7gaFGE",
     "brand_description_TPQ3Hr",
