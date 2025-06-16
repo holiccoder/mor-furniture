@@ -120,56 +120,6 @@
         "text_color": "#1a1b18"
       }
     },
-    "brand_voted_product_XtFnwT": {
-      "type": "brand-voted-product",
-      "blocks": {
-        "product_XVVCp4": {
-          "type": "product",
-          "settings": {
-            "subtext_color": "#dc0069",
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "label_text": "Classic Comfort",
-            "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
-            "product_title": "Classic Comfort",
-            "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
-          }
-        },
-        "product_6aXCKk": {
-          "type": "product",
-          "settings": {
-            "subtext_color": "#dc0069",
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "label_text": "Classic Comfort",
-            "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
-            "product_title": "Classic Comfort",
-            "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
-          }
-        },
-        "product_xM7y69": {
-          "type": "product",
-          "settings": {
-            "subtext_color": "#dc0069",
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "label_text": "Classic Comfort",
-            "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
-            "product_title": "Classic Comfort",
-            "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "product_XVVCp4",
-        "product_6aXCKk",
-        "product_xM7y69"
-      ],
-      "settings": {
-        "voted_banner_icon": "shopify://shop_images/Americas_1_Mattress_Brand_2x_3979d2f3-79bd-4e0c-bbcf-b6c2e152ec0e.png",
-        "voted_banner_heading": "Voted #1 Most Trusted Mattress Brand in America",
-        "voted_banner_subtext": "2024 BrandSpark® American Trust Study",
-        "voted_heading": "Featuring our latest cool",
-        "voted_subtext": "Featuring our latest cool"
-      }
-    },
     "brand_image_with_text_WAXBwe": {
       "type": "brand_image-with-text",
       "blocks": {
@@ -202,7 +152,7 @@
         "button_TFzgCT"
       ],
       "settings": {
-        "theme_color": "#1d4f91",
+        "theme_color": "#2b2b2b",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -257,7 +207,7 @@
         "button_kzrmDg"
       ],
       "settings": {
-        "theme_color": "#1d4f91",
+        "theme_color": "#2b2b2b",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -312,7 +262,7 @@
         "button_wNYnP8"
       ],
       "settings": {
-        "theme_color": "#1d4f91",
+        "theme_color": "#2b2b2b",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -367,7 +317,7 @@
         "button_LPcfRD"
       ],
       "settings": {
-        "theme_color": "#1d4f91",
+        "theme_color": "#2b2b2b",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -394,8 +344,8 @@
       "type": "brand-pay",
       "settings": {
         "url": "",
-        "image": "shopify://shop_images/pay-ways.png",
-        "mobile_image": "shopify://shop_images/pay-ways.png"
+        "image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png",
+        "mobile_image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png"
       }
     },
     "brand_video_with_text_HyBYzd": {
@@ -696,7 +646,6 @@
     "main",
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
-    "brand_voted_product_XtFnwT",
     "brand_image_with_text_WAXBwe",
     "brand_image_with_text_gwJ7Pn",
     "brand_image_with_text_XyjwTD",
