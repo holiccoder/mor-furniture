@@ -78,7 +78,7 @@
     {% comment %} Sort is the first tabbable element when filter type is vertical {% endcomment %}
     {%- if section.settings.enable_sorting and section.settings.filter_type == 'vertical' -%}
       <facet-filters-form1 class="facets facets-vertical-sort page-width">
-        <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical page-width{% endif %}">
+        <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical{% endif %}">
           {{ 'component-facets.css' | asset_url | stylesheet_tag }}
           <script src="{{ 'facets.js' | asset_url }}" defer="defer"></script>
 
