@@ -62,13 +62,22 @@
       padding-bottom: {{ section.settings.padding_bottom }}px;
     }
   }
+  @media screen and (max-width: 768px) {
+    .product-grid-container {
+      z-index: 0;
+      position: relative;
+    }
+    .filter-aside {
+      z-index: 1;
+    }
+  } 
 {%- endstyle -%}
 
 <div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }}">
   {%- paginate collection.products by section.settings.products_per_page -%}
     {% comment %} Sort is the first tabbable element when filter type is vertical {% endcomment %}
     {%- if section.settings.enable_sorting and section.settings.filter_type == 'vertical' -%}
-      <facet-filters-form1 class="facets facets-vertical-sort page-width small-hide">
+      <facet-filters-form1 class="facets facets-vertical-sort page-width">
         <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical page-width{% endif %}">
           {{ 'component-facets.css' | asset_url | stylesheet_tag }}
           <script src="{{ 'facets.js' | asset_url }}" defer="defer"></script>
@@ -76,7 +85,7 @@
           {%- if section.settings.enable_filtering or section.settings.enable_sorting -%}
             <div class="filter-aside">
               {%- if section.settings.filter_type == 'vertical' -%}
-                <div class="filter-header">
+                <div class="filter-header small-hide">
                   <h2 class="facets__heading caption-large text-body verticalTitle" tabindex="-1" visible>
                     {{ "filter-icon.svg" | inline_asset_content }}
                     <span data-hide="{{ 'products.facets.filter_by_label' | t }}" data-show="{{ 'products.facets.filter_by_label_show' | t }}"></span>
@@ -123,7 +132,7 @@
                 </facet-filter-availability> {% endcomment %}
               </div>
             {%- endif -%}
-            <form class="facets-vertical-form" id="FacetSortForm">
+            <form class="facets-vertical-form small-hide" id="FacetSortForm">
               <div class="product-count-vertical light" role="status">
                 <h2 class="product-count__text text-body">
                   <span id="ProductCountDesktop">
