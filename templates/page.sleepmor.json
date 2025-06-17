@@ -140,7 +140,7 @@
         "button_KYcEBw": {
           "type": "button",
           "settings": {
-            "button_label": "Button label",
+            "button_label": "shop now",
             "button_link": "",
             "button_style_secondary": false
           }
@@ -168,6 +168,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
