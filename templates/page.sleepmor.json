@@ -120,205 +120,54 @@
         "text_color": "#1a1b18"
       }
     },
-    "brand_image_with_text_WAXBwe": {
-      "type": "brand_image-with-text",
+    "brand_image_with_text_jBxgCN": {
+      "type": "brand-image-with-text",
       "blocks": {
-        "heading_bLJgMe": {
+        "heading_T3iJWB": {
           "type": "heading",
           "settings": {
-            "heading": "RESERVE",
+            "heading": "Image with text",
             "heading_size": "h1"
           }
         },
-        "text_MqggkJ": {
+        "text_qziRL6": {
           "type": "text",
           "settings": {
-            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "text_style": "body"
           }
         },
-        "button_TFzgCT": {
+        "button_KYcEBw": {
           "type": "button",
           "settings": {
-            "button_label": "Shop now",
+            "button_label": "Button label",
             "button_link": "",
             "button_style_secondary": false
+          }
+        },
+        "title_GEcxbi": {
+          "type": "title",
+          "settings": {
+            "title": "Customize your sleep"
+          }
+        },
+        "sub_title_JxP8pp": {
+          "type": "sub_title",
+          "settings": {
+            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.</p>"
           }
         }
       },
       "block_order": [
-        "heading_bLJgMe",
-        "text_MqggkJ",
-        "button_TFzgCT"
+        "heading_T3iJWB",
+        "text_qziRL6",
+        "button_KYcEBw",
+        "title_GEcxbi",
+        "sub_title_JxP8pp"
       ],
+      "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_gwJ7Pn": {
-      "type": "brand_image-with-text",
-      "blocks": {
-        "heading_G4ppKY": {
-          "type": "heading",
-          "settings": {
-            "heading": "RESERVE",
-            "heading_size": "h1"
-          }
-        },
-        "text_zFgD3X": {
-          "type": "text",
-          "settings": {
-            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_kzrmDg": {
-          "type": "button",
-          "settings": {
-            "button_label": "Shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_G4ppKY",
-        "text_zFgD3X",
-        "button_kzrmDg"
-      ],
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_XyjwTD": {
-      "type": "brand_image-with-text",
-      "blocks": {
-        "heading_bDW6cJ": {
-          "type": "heading",
-          "settings": {
-            "heading": "RESERVE",
-            "heading_size": "h1"
-          }
-        },
-        "text_MpPUYM": {
-          "type": "text",
-          "settings": {
-            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_wNYnP8": {
-          "type": "button",
-          "settings": {
-            "button_label": "Shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_bDW6cJ",
-        "text_MpPUYM",
-        "button_wNYnP8"
-      ],
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_ffYUEk": {
-      "type": "brand_image-with-text",
-      "blocks": {
-        "heading_MXQR7V": {
-          "type": "heading",
-          "settings": {
-            "heading": "RESERVE",
-            "heading_size": "h1"
-          }
-        },
-        "text_jiXcec": {
-          "type": "text",
-          "settings": {
-            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_LPcfRD": {
-          "type": "button",
-          "settings": {
-            "button_label": "Shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_MXQR7V",
-        "text_jiXcec",
-        "button_LPcfRD"
-      ],
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -437,7 +286,9 @@
           "settings": {
             "title": "\"Sleeping like a baby!\"",
             "content": "This bed has been amazing!!! I have been getting the best sleep of my life.",
-            "author": "- SleepingSam Columbus, OH"
+            "author": "- SleepingSam Columbus, OH",
+            "card_background_color": "",
+            "text_color": ""
           }
         },
         "review_nQXqqV": {
@@ -445,7 +296,9 @@
           "settings": {
             "title": "\"Sleeping like a baby!\"",
             "content": "This bed has been amazing!!! I have been getting the best sleep of my life.",
-            "author": "- SleepingSam Columbus, OH"
+            "author": "- SleepingSam Columbus, OH",
+            "card_background_color": "",
+            "text_color": ""
           }
         },
         "review_9hmzCw": {
@@ -453,7 +306,9 @@
           "settings": {
             "title": "\"Sleeping like a baby!\"",
             "content": "This bed has been amazing!!! I have been getting the best sleep of my life.",
-            "author": "- SleepingSam Columbus, OH"
+            "author": "- SleepingSam Columbus, OH",
+            "card_background_color": "",
+            "text_color": ""
           }
         }
       },
@@ -570,10 +425,7 @@
     "main",
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
-    "brand_image_with_text_WAXBwe",
-    "brand_image_with_text_gwJ7Pn",
-    "brand_image_with_text_XyjwTD",
-    "brand_image_with_text_ffYUEk",
+    "brand_image_with_text_jBxgCN",
     "brand_pay_UPiPbk",
     "brand_features_3VXKKr",
     "brand_product_with_button_X4zje3",
