@@ -121,7 +121,7 @@
             {% endif %}
           >
             {%- if section.settings.filter_type == 'vertical' -%}
-              <div class="filter-header" style="visibility: hidden">
+              <div class="filter-header small-hide" style="visibility: hidden">
                 <h2 class="facets__heading caption-large text-body verticalTitle" tabindex="-1" visible>
                   {{ "filter-icon.svg" | inline_asset_content }}
                   <span data-hide="{{ 'products.facets.filter_by_label' | t }}" data-show="{{ 'products.facets.filter_by_label_show' | t }}"></span>
