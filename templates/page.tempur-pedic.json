@@ -20,21 +20,6 @@
     "brand_page_banner_94iRHK": {
       "type": "brand-page-banner",
       "blocks": {
-        "banner_content_9n7HRX": {
-          "type": "banner_content",
-          "settings": {
-            "end_time": "ENDS TOMORROW",
-            "event_name": "April Savings Event",
-            "discount_percentage": "35",
-            "product_name": "Posturepedic® Hybrid mattress",
-            "original_price": 1249,
-            "sale_price": 799,
-            "gift_card_amount": 200,
-            "gift_card_condition": "with any Posturepedic® Plus mattress",
-            "button_link": "shopify://products/dennon-sofa-1",
-            "button_text": "View more"
-          }
-        },
         "banner_item_7qNgjF": {
           "type": "banner_item",
           "settings": {
@@ -69,7 +54,6 @@
         }
       },
       "block_order": [
-        "banner_content_9n7HRX",
         "banner_item_7qNgjF",
         "banner_item_PbjMyA",
         "banner_item_FA4MhK",
