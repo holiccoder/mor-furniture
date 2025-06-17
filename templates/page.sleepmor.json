@@ -126,14 +126,14 @@
         "heading_T3iJWB": {
           "type": "heading",
           "settings": {
-            "heading": "Image with text",
+            "heading": "STUDIO",
             "heading_size": "h1"
           }
         },
         "text_qziRL6": {
           "type": "text",
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
             "text_style": "body"
           }
         },
