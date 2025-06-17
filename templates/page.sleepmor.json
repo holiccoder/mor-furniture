@@ -408,6 +408,79 @@
         "theme_color": "#1e4f91"
       }
     },
+    "brand_sleepmor_banner_3pppym": {
+      "type": "brand-sleepmor-banner",
+      "name": "SleepMor Banner",
+      "settings": {
+        "background_image": "shopify://shop_images/s-_13.png",
+        "background_image_mobile": "shopify://shop_images/s-_13.png",
+        "logo": "shopify://shop_images/1_110x_2x_fd1cb5a4-e01b-48fc-9e20-27c8bd9b930a.png",
+        "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
+      }
+    },
+    "brand_image_with_text_ywi6MG": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "label_6AUQqX": {
+          "type": "label",
+          "settings": {
+            "label": "<p>Our Quality</p>"
+          }
+        },
+        "heading_D9cwCe": {
+          "type": "heading",
+          "settings": {
+            "heading": "ESTATE",
+            "heading_size": "h1"
+          }
+        },
+        "text_n768im": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_gchrti": {
+          "type": "button",
+          "settings": {
+            "button_label": "learn more",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "label_6AUQqX",
+        "heading_D9cwCe",
+        "text_n768im",
+        "button_gchrti"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
     "brand_review_slider_7gaFGE": {
       "type": "brand-review-slider",
       "blocks": {
@@ -561,6 +634,8 @@
     "brand_image_with_text_6GhTJa",
     "brand_pay_UPiPbk",
     "brand_product_with_button_X4zje3",
+    "brand_sleepmor_banner_3pppym",
+    "brand_image_with_text_ywi6MG",
     "brand_review_slider_7gaFGE",
     "brand_description_TPQ3Hr",
     "brand_service_cards_JVDtck"
