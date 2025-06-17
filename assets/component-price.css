@@ -28,20 +28,17 @@
   margin-right: 0;
 }
 
-.price--large{
-
-  .price-item--regular{
+.price--large {
+  .price-item--regular {
     font-size: 15px;
   }
 
-  .price-item--last{
+  .price-item--last {
     font-size: 25px;
   }
-
 }
 
-
-.price-item--last{
+.price-item--last {
   color: var(--main-color);
 }
 
@@ -49,7 +46,7 @@
   margin: 0;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .price {
     margin-bottom: 0;
   }
@@ -61,7 +58,7 @@
   letter-spacing: 0.13rem;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .price--large {
     font-size: 1.8rem;
   }
@@ -118,8 +115,7 @@
   color: rgba(var(--color-foreground), 0.7);
 }
 
-
-.price-saving{
+.price-saving {
   display: inline-flex;
   color: #fff;
   gap: 1.2rem;
@@ -130,37 +126,35 @@
   padding: 8px 3rem 8px 2rem;
   background-color: rgb(var(--color-foreground));
 
-  .svg-wrapper{
+  .svg-wrapper {
     width: 2rem;
     height: 2rem;
 
-    svg{
+    svg {
       width: 100%;
       height: 100%;
     }
   }
 
-  .price-saving-info{
+  .price-saving-info {
     font-weight: 500;
     font-size: 15px;
     line-height: 1;
   }
 }
 
-
 @media screen and (max-width: 768px) {
-  
-  .price--large{
-    .price-item--regular{
+  .price--large {
+    .price-item--regular {
       font-size: 12px;
     }
 
-    .price-item--last{
+    .price-item--last {
       font-size: 18px;
     }
   }
 
-  .price-saving{
+  .price-saving {
     gap: 0.8rem;
     margin-bottom: 0;
     padding: 6px 1.6rem 6px 1.2rem;
@@ -170,9 +164,8 @@
       height: 1.6rem;
     }
 
-    .price-saving-info{
+    .price-saving-info {
       font-size: 10px;
     }
   }
-
 }

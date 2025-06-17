@@ -35,12 +35,12 @@
 }
 
 .share-button + .product__view-details::after {
-  content: '';
+  content: "";
   clear: both;
   display: table;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .featured-product .product__media-item {
     padding-bottom: 0;
   }

@@ -28,7 +28,7 @@
 
 .article-card__title a:after {
   bottom: 0;
-  content: '';
+  content: "";
   height: 100%;
   left: 0;
   position: absolute;
@@ -100,7 +100,7 @@
   padding-bottom: 33rem;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .article-card__image--small .ratio::before {
     padding-bottom: 14.3rem;
   }
@@ -134,7 +134,7 @@
     margin: 0 0 5rem 0;
   }
 
-  @media screen and (min-width: 768px) {
+  @media screen and (min-width: 769px) {
     .articles-wrapper.grid {
       margin-bottom: 7rem;
     }

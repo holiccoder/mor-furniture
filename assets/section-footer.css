@@ -31,102 +31,102 @@
 
   .footer__content-top {
     padding-bottom: 3rem;
-    padding-left: .8rem;
-    padding-right:.8rem;
+    padding-left: 0.8rem;
+    padding-right: 0.8rem;
 
-    .footer__blocks-wrapper{
+    .footer__blocks-wrapper {
       display: flex;
       flex-direction: column-reverse;
     }
   }
 
-  .footer-block .footer-block__details-content .list-menu__item--link{
+  .footer-block .footer-block__details-content .list-menu__item--link {
     color: #fff;
   }
 
-  .footer-block .footer-block__details-menu{
+  .footer-block .footer-block__details-menu {
     gap: 0px;
   }
 
-  .footer-block__details-menu > li{
+  .footer-block__details-menu > li {
     border-bottom: 1px solid #fff;
   }
 
-  .footer-block__details-submenu{
+  .footer-block__details-submenu {
     overflow: hidden;
   }
 
-  .footer-block__menu-header{
+  .footer-block__menu-header {
     display: flex;
     align-items: center;
     padding: 1.5rem 0 1rem;
     font-weight: bold;
     justify-content: space-between;
 
-    .svg-icon{
+    .svg-icon {
       width: 1.8rem;
       color: #fff;
-      transition: all .3s;      
+      transition: all 0.3s;
     }
 
-    & + .footer-block__details-submenu{
+    & + .footer-block__details-submenu {
       height: 0px;
     }
 
     &[open] {
-      .svg-icon{
+      .svg-icon {
         transform: rotate(180deg);
       }
 
-      & + .footer-block__details-submenu{
+      & + .footer-block__details-submenu {
         height: auto;
       }
     }
   }
 
-  .footer-block .list-menu__item{
+  .footer-block .list-menu__item {
     font-size: 1.5rem;
   }
 
-  .footer-block__details-submenu-list{
+  .footer-block__details-submenu-list {
     padding-bottom: 1rem;
 
-    li{
+    li {
       width: 100%;
     }
   }
 
-  .footer-block--contact{
+  .footer-block--contact {
     order: 1;
     text-align: center;
 
-    .footer-block__contact-content{
+    .footer-block__contact-content {
       display: flex;
       align-items: center;
       flex-direction: column;
     }
 
-    .footer-block__contact-info .list-social{
+    .footer-block__contact-info .list-social {
       justify-content: center;
     }
 
-    .footer-block__contact-info .contact-item{
+    .footer-block__contact-info .contact-item {
       justify-content: center;
-      padding: .5rem 1.4rem;
+      padding: 0.5rem 1.4rem;
       border: 1px solid #fff;
       min-height: 4rem;
       border-radius: 5rem;
     }
 
     .list-social__item .icon,
-    .svg-wrapper{
+    .svg-wrapper {
       width: 3.2rem;
       height: 3.2rem;
     }
   }
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .footer__content-top .grid {
     row-gap: 6rem;
     margin-bottom: 0;
@@ -193,7 +193,7 @@
   padding-right: 2rem;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .footer__column--info {
     padding-left: 0;
     padding-right: 0;
@@ -207,7 +207,7 @@
   margin: 0 auto;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .footer-block {
     display: block;
     margin-top: 0;
@@ -235,7 +235,7 @@
   }
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .footer-block--newsletter {
     flex-wrap: nowrap;
     justify-content: center;
@@ -277,7 +277,7 @@
   max-width: 36rem;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   /* Pushes other components to the right of the flexbox */
   .footer-block__newsletter:not(:only-child) {
     text-align: left;
@@ -338,7 +338,7 @@
   }
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .footer-block__newsletter + .footer__list-social {
     margin-top: 0;
   }
@@ -362,7 +362,7 @@
   color: rgba(var(--color-foreground), 0.75);
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .footer__localization {
     padding: 0.4rem 0;
     justify-content: flex-start;
@@ -373,7 +373,7 @@
   }
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .footer__payment {
     margin-top: 1.5rem;
   }
@@ -392,7 +392,7 @@
   justify-content: space-between;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .footer__content-bottom-wrapper:not(.footer__content-bottom-wrapper--center) .footer__copyright {
     text-align: right;
   }
@@ -413,7 +413,7 @@
   margin-bottom: 4rem;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .footer-block__details-content {
     margin-bottom: 0;
   }
@@ -443,7 +443,7 @@
   text-decoration: none;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .footer-block__details-content .list-menu__item--link:hover,
   .copyright__content a:hover {
     color: var(--main-color);
@@ -463,7 +463,7 @@
   }
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .footer-block__details-content .list-menu__item--link {
     display: inline-block;
     font-size: 1.4rem;
@@ -564,7 +564,7 @@
   display: block;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .policies li a {
     padding: 0;
   }
@@ -589,7 +589,7 @@
     }
   }
 
-  @media screen and (min-width: 768px) {
+  @media screen and (min-width: 769px) {
     .footer__content-top .grid {
       margin-left: -3rem;
     }
@@ -600,82 +600,82 @@
   }
 }
 
-.footer-block__menu-header{
+.footer-block__menu-header {
   text-align: left;
 }
 
-.footer-block__details-content .footer-block__menu-header .list-menu__item--link{
+.footer-block__details-content .footer-block__menu-header .list-menu__item--link {
   font-size: 2rem;
 }
 
-.footer-block__details-menu{
+.footer-block__details-menu {
   display: flex;
   gap: 2rem 0rem;
   justify-content: space-between;
 }
 
-.footer-block__details-submenu-list{
+.footer-block__details-submenu-list {
   display: flex;
   gap: 1rem;
   flex-direction: column;
   align-items: flex-start;
 }
 
-.footer-block__details-submenu .link{
+.footer-block__details-submenu .link {
   font-size: 1.5rem;
   width: 200px;
   text-align: left;
 }
 
 @media screen and (min-width: 769px) {
-  .footer-block__contact-info h2{
+  .footer-block__contact-info h2 {
     font-family: var(--font-body-family);
     font-weight: 400;
-    color: rgba(var(--color-foreground), .75);
+    color: rgba(var(--color-foreground), 0.75);
   }
 }
-.footer-block__contact-info{
-  h2{
+.footer-block__contact-info {
+  h2 {
     margin: 10px 0;
     font-size: 2rem;
   }
 
-  .footer-block__contact-content{
+  .footer-block__contact-content {
     margin-top: 6.4rem;
   }
 
-  .contact-item{
+  .contact-item {
     display: flex;
     gap: 1rem;
     align-items: center;
 
-    .svg-wrapper .icon{
+    .svg-wrapper .icon {
       width: 2.4rem;
       height: 2.4rem;
     }
 
-    a{
+    a {
       color: rgb(var(--color-foreground));
       font-size: 1.5rem;
       line-height: 2.1rem;
       text-decoration: none;
     }
-    >div {
+    > div {
       font-size: 1.5rem;
     }
-    & + .contact-item{
+    & + .contact-item {
       margin-top: 2.4rem;
     }
   }
 
-  .list-social{
+  .list-social {
     margin-top: 3.8rem;
     margin-left: -1rem;
     justify-content: flex-start;
   }
 }
 
-.footer__blocks-wrapper .footer-block--menu{
+.footer__blocks-wrapper .footer-block--menu {
   width: calc(65% - var(--grid-desktop-horizontal-spacing) * 3 / 4);
   margin-right: 10%;
 }
@@ -687,44 +687,44 @@
 }
 
 @media screen and (max-width: 768px) {
-  .footer-block__details-menu{
+  .footer-block__details-menu {
     flex-direction: column;
 
-    .list-menu__item--link{
+    .list-menu__item--link {
       padding: 4px 0;
     }
   }
-  .footer-block__details-submenu-list{
+  .footer-block__details-submenu-list {
     gap: 0px;
   }
-  .footer-block__contact-info{
-    h2{
+  .footer-block__contact-info {
+    h2 {
       font-size: 2.4rem;
     }
-  
-    .footer-block__contact-content{
+
+    .footer-block__contact-content {
       margin-top: 3.2rem;
     }
-  
-    .contact-item{
+
+    .contact-item {
       gap: 0.8rem;
-  
-      .svg-wrapper .icon{
+
+      .svg-wrapper .icon {
         width: 2.2rem;
         height: 2.2rem;
       }
-  
-      a{
+
+      a {
         font-size: 1.4rem;
         line-height: 2rem;
       }
-  
-      & + .contact-item{
+
+      & + .contact-item {
         margin-top: 2rem;
       }
     }
-  
-    .list-social{
+
+    .list-social {
       margin-top: 2rem;
     }
   }

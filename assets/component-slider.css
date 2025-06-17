@@ -1,8 +1,5 @@
 slider-component {
-  --desktop-margin-left-first-item: max(
-    5rem,
-    calc((100vw - var(--page-width) + 10rem - var(--grid-desktop-horizontal-spacing)) / 2)
-  );
+  --desktop-margin-left-first-item: max(5rem, calc((100vw - var(--page-width) + 10rem - var(--grid-desktop-horizontal-spacing)) / 2));
   position: relative;
   display: block;
 }
@@ -46,7 +43,7 @@ slider-component.slider-component-full-width {
 
   /* Fix to show some space at the end of our sliders in all browsers */
   .slider--mobile:after {
-    content: '';
+    content: "";
     width: 0;
     padding-left: 1.5rem;
   }
@@ -66,7 +63,7 @@ slider-component.slider-component-full-width {
   }
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .slider.slider--tablet-up {
     position: relative;
     flex-wrap: inherit;
@@ -96,7 +93,7 @@ slider-component.slider-component-full-width {
 
   /* Fix to show some space at the end of our sliders in all browsers */
   .slider--tablet:after {
-    content: '';
+    content: "";
     width: 0;
     padding-left: 1.5rem;
     margin-left: calc(-1 * var(--grid-desktop-horizontal-spacing));
@@ -150,7 +147,7 @@ slider-component.slider-component-full-width {
 
   /* Fix to show some space at the end of our sliders in all browsers */
   .slider--desktop:after {
-    content: '';
+    content: "";
     width: 0;
     padding-left: 5rem;
     margin-left: calc(-1 * var(--grid-desktop-horizontal-spacing));
@@ -247,7 +244,7 @@ slider-component.slider-component-full-width {
   min-width: 4.4rem;
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .slider-counter--dots {
     margin: 0 1.2rem;
   }
@@ -329,7 +326,7 @@ slider-component.slider-component-full-width {
   }
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .slider--mobile + .slider-buttons {
     display: none;
   }

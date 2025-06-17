@@ -19,9 +19,7 @@ product-recommendations:not(.is-accordion) .complementary-products__container {
 
 .complementary-slide {
   --shadow-padding-sides: calc((var(--shadow-horizontal-offset) + var(--shadow-blur-radius)) * var(--shadow-visible));
-  --shadow-padding-sides-negative: calc(
-    (var(--shadow-horizontal-offset) * -1 + var(--shadow-blur-radius)) * var(--shadow-visible)
-  );
+  --shadow-padding-sides-negative: calc((var(--shadow-horizontal-offset) * -1 + var(--shadow-blur-radius)) * var(--shadow-visible));
 }
 
 .complementary-slide > ul {
@@ -34,7 +32,7 @@ product-recommendations:not(.is-accordion) .complementary-products__container {
   gap: calc(var(--grid-mobile-vertical-spacing) + 8px);
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .complementary-slide > ul {
     gap: var(--grid-desktop-vertical-spacing);
   }
@@ -84,7 +82,7 @@ product-recommendations.is-accordion + .accordion {
   max-width: 20%;
 }
 
-@media screen and (min-width: 768px) and (max-width: 1200px) {
+@media screen and (min-width: 769px) and (max-width: 1200px) {
   .complementary-products__container .card--horizontal .card__inner {
     max-width: 25%;
   }
@@ -154,7 +152,7 @@ product-recommendations.is-accordion + .accordion {
   text-align: var(--text-alignment);
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .complementary-products__container .price--on-sale .price-item--regular {
     font-size: 1.3rem;
   }

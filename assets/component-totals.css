@@ -22,7 +22,7 @@
 }
 
 .totals__total {
-  margin-top: .5rem;
+  margin-top: 0.5rem;
 }
 
 .totals__total-value {
@@ -33,7 +33,7 @@
   margin-top: 2rem;
 }
 
-@media all and (min-width: 768px) {
+@media all and (min-width: 769px) {
   .totals {
     justify-content: flex-end;
   }
