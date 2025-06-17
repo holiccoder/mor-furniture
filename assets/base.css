@@ -3860,7 +3860,7 @@ common-swiper {
   }
 }
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 769px) {
   .medium\:hide {
     display: none !important;
   }
@@ -3872,7 +3872,7 @@ common-swiper {
   }
 }
 
-@media screen and (min-width: 1440px) {
+@media screen and (min-width: 1441px) {
   .large\:hide {
     display: none !important;
   }
