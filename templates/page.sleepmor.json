@@ -190,6 +190,174 @@
         "inline_padding_m": false
       }
     },
+    "brand_image_with_text_xGhdUq": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_arFmMJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "RESERVE",
+            "heading_size": "h1"
+          }
+        },
+        "text_WAg8kT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_zemgcY": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_arFmMJ",
+        "text_WAg8kT",
+        "button_zemgcY"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_RMUBRJ": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_9UXJHK": {
+          "type": "heading",
+          "settings": {
+            "heading": "LUX ESTATE",
+            "heading_size": "h1"
+          }
+        },
+        "text_Gw7zAB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Every mattress in the Lux Estate Collection provides an elevated level ofsupport by combining our exclusive TEMPUR-indulge\" Memory Foam andIntelliCoile innersprings to provide supportive pressure relief night after night.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_NKFGUn": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_9UXJHK",
+        "text_Gw7zAB",
+        "button_NKFGUn"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_6GhTJa": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_y7hGww": {
+          "type": "heading",
+          "settings": {
+            "heading": "ESTATE",
+            "heading_size": "h1"
+          }
+        },
+        "text_MEcfCz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_zB4FbR": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_y7hGww",
+        "text_MEcfCz",
+        "button_zB4FbR"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
       "settings": {
@@ -427,6 +595,9 @@
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
     "brand_image_with_text_jBxgCN",
+    "brand_image_with_text_xGhdUq",
+    "brand_image_with_text_RMUBRJ",
+    "brand_image_with_text_6GhTJa",
     "brand_pay_UPiPbk",
     "brand_features_3VXKKr",
     "brand_product_with_button_X4zje3",
