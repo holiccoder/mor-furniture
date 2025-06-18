@@ -62,7 +62,8 @@
       "settings": {
         "banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_152b9fd9-cc9f-41af-befe-882b4dfcd9ca.png",
         "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
-        "banner_item-background": "#efe8f5"
+        "banner_item-background": "#efe8f5",
+        "banner_item-text-color": "#1f1a5e"
       }
     },
     "brand_features_YtbpzR": {
@@ -111,6 +112,7 @@
         "heading": "SOLUTIONS FOR YOUR SLEEP PROBLEMS",
         "description": "",
         "text_color": "#1a1b18",
+        "card_background_color": "#f7f7f7",
         "columns": 4
       }
     },
@@ -157,6 +159,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -213,6 +216,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/3_2x_8e3214bd-ddbb-4ffc-ad6d-8396e10e7b2a.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -269,6 +273,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/2_2x_22648e9c-eb81-4313-b47c-32295765781d.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -333,6 +338,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -389,6 +395,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -445,6 +452,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -478,6 +486,7 @@
             "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
             "banner_button_link": "",
             "banner_button_text": "FIND A STORE>",
+            "button_text_color": "#ffffff",
             "is_text_button": true,
             "show_button": true,
             "content_position": "left"
