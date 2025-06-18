@@ -422,18 +422,26 @@
         "heading_96pPwc": {
           "type": "heading",
           "settings": {
-            "heading": "STUDIO",
+            "heading": "TEMPUR - ActiveBreeze",
             "heading_size": "h1"
           }
         },
         "text_4e98c7": {
           "type": "text",
           "settings": {
-            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
+            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.<br/></h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.<br/><br/></p><ul><li>Innovative ActiveAir Technology</li><li>Made with TEMPUR-Material</li><li>Pressure Relief</li><li>Personalized Climate Control</li><li>Cooling Technology<br/><br/></li></ul>",
             "text_style": "body"
           }
         },
         "button_prtbKH": {
+          "type": "button",
+          "settings": {
+            "button_label": "learn more",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        },
+        "button_dQKgtc": {
           "type": "button",
           "settings": {
             "button_label": "shop now",
@@ -458,6 +466,7 @@
         "heading_96pPwc",
         "text_4e98c7",
         "button_prtbKH",
+        "button_dQKgtc",
         "title_c33nne",
         "sub_title_CwNaGE"
       ],
@@ -479,7 +488,7 @@
         "section_color_scheme": "",
         "color_scheme": "",
         "padding_top": 0,
-        "padding_bottom": 0,
+        "padding_bottom": 40,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
