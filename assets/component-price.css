@@ -34,7 +34,7 @@
   }
 
   .price-item--last {
-    font-size: 25px;
+    font-size: 15px;
   }
 }
 
@@ -123,7 +123,7 @@
   border-radius: 4rem;
   margin-bottom: 0.8rem;
   justify-content: center;
-  padding: 8px 3rem 8px 2rem;
+  padding: 5px 3rem 5px 2rem;
   background-color: rgb(var(--color-foreground));
 
   .svg-wrapper {
@@ -138,7 +138,7 @@
 
   .price-saving-info {
     font-weight: 500;
-    font-size: 15px;
+    font-size: 12px;
     line-height: 1;
   }
 }

@@ -65,8 +65,8 @@ variant-selects {
   border-radius: var(--variant-pills-radius);
   color: rgb(var(--color-foreground));
   display: inline-block;
-  margin: 1.6rem 0.5rem 0 0;
-  padding: 0.9rem 2rem 1rem;
+  margin: 10px 5px 0 0;
+  padding: 6px 10px 5px;
   font-size: 1.5rem;
   letter-spacing: 0.1rem;
   line-height: 1;
@@ -148,8 +148,7 @@ variant-selects {
 }
 
 .product-form__input--swatch .swatch-input__input + .swatch-input__label {
-  --swatch-input--size: 40px;
-
+  --swatch-input--size: 36px;
   margin: 0.7rem 1.2rem 0.2rem 0;
 }
 
