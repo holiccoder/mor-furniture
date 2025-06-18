@@ -213,7 +213,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "image": "shopify://shop_images/3_2x_8e3214bd-ddbb-4ffc-ad6d-8396e10e7b2a.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -241,14 +241,14 @@
         "heading_9UXJHK": {
           "type": "heading",
           "settings": {
-            "heading": "LUX ESTATE",
+            "heading": "Adapt® Collection",
             "heading_size": "h1"
           }
         },
         "text_Gw7zAB": {
           "type": "text",
           "settings": {
-            "text": "<p>Every mattress in the Lux Estate Collection provides an elevated level ofsupport by combining our exclusive TEMPUR-indulge\" Memory Foam andIntelliCoile innersprings to provide supportive pressure relief night after night.</p>",
+            "text": "<h2>Tempur-Pedic's most pressure-relieving collection ever.<br/></h2><p>The TEMPUR-Adapt collection features the latest advancements in one-of-a-kind,infinitely adaptable,and body-conforming TEMPUR-Material\"_for exceptional pressure relief to reduce aches and pains and help you get your best night's sleep<br/></p><ul><li>Made with TEMPUR-Materia!\"</li><li>Pressure Relief</li><li>Motion Cancellation<br/><br/></li></ul>",
             "text_style": "body"
           }
         },
@@ -269,7 +269,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "image": "shopify://shop_images/2_2x_22648e9c-eb81-4313-b47c-32295765781d.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
