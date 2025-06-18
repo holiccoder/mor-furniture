@@ -496,7 +496,7 @@
         "section_color_scheme": "",
         "color_scheme": "",
         "padding_top": 0,
-        "padding_bottom": 0,
+        "padding_bottom": 40,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
