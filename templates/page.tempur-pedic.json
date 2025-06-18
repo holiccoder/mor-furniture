@@ -607,11 +607,14 @@
     "brand_description_TPQ3Hr": {
       "type": "brand-description",
       "blocks": {
-        "full_width_button_Rh7ABV": {
-          "type": "full_width_button",
+        "banner_ceQpca": {
+          "type": "banner",
           "settings": {
-            "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
-            "button_link": ""
+            "banner_title": "You Dream. Together We Give.",
+            "banner_subtitle": "<p>Test a mattress. Get a qift. We'll make a donation. In 2023 alone,<br/>we raised over $1,500,000 for our partner charities.</p>",
+            "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
+            "banner_button_link": "",
+            "banner_button_text": "FIND A STORE>"
           }
         },
         "description_qG6RGN": {
@@ -628,7 +631,7 @@
         }
       },
       "block_order": [
-        "full_width_button_Rh7ABV",
+        "banner_ceQpca",
         "description_qG6RGN",
         "sleep_solution_nQBnA3"
       ],
