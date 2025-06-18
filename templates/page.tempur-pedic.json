@@ -370,50 +370,19 @@
       "type": "brand-pay",
       "settings": {
         "url": "",
-        "image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png",
-        "mobile_image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png"
+        "image": "shopify://shop_images/5-_2x_3a21ecf1-da9b-4813-81f2-119783ea9e77.png",
+        "mobile_image": "shopify://shop_images/5-_2x_3a21ecf1-da9b-4813-81f2-119783ea9e77.png"
       }
     },
-    "brand_product_with_button_X4zje3": {
-      "type": "brand-product-with-button",
-      "blocks": {
-        "product_card_9Yd4ee": {
-          "type": "product_card",
-          "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
-            "button_text": ""
-          }
-        },
-        "product_card_iMm6Y9": {
-          "type": "product_card",
-          "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
-            "button_text": ""
-          }
-        },
-        "product_card_njh4JT": {
-          "type": "product_card",
-          "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
-            "button_text": ""
-          }
-        }
-      },
-      "block_order": [
-        "product_card_9Yd4ee",
-        "product_card_iMm6Y9",
-        "product_card_njh4JT"
-      ],
+    "brand_tempur_mattress_hero_bdekib": {
+      "type": "brand-tempur-mattress-hero",
+      "name": "Tempur Mattress Hero",
       "settings": {
-        "heading": "Customize your sleep",
-        "subheading": "",
-        "theme_color": "#1e4f91"
+        "background_image": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_7ea60ec1-7076-4d6c-a5e9-7ccdfbb48527.png",
+        "title": "A Mattress Like No Other",
+        "description": "<p>This isn't ordinary memory foam. TEMPUR-Material\" provides<br/><strong>unparalleled pressure relief and motion cancellation</strong> - to<br/>help you fall asleep faster and stay asleep longer.</p>",
+        "description_suffix": "",
+        "tagline": "Great Things Happen With Extraordinary Sleep"
       }
     },
     "brand_sleepmor_banner_3pppym": {
@@ -689,7 +658,7 @@
     "brand_image_with_text_RMUBRJ",
     "brand_tempur_product_cards_pEr34H",
     "brand_pay_UPiPbk",
-    "brand_product_with_button_X4zje3",
+    "brand_tempur_mattress_hero_bdekib",
     "brand_sleepmor_banner_3pppym",
     "brand_image_with_text_ywi6MG",
     "brand_review_slider_7gaFGE",
