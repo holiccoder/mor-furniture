@@ -400,6 +400,22 @@
         "voted_subtext": "Featuring our latest cool"
       }
     },
+    "video_fEtVmD": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "cover_image": "shopify://shop_images/580_2x_f7f42f51-5200-435c-93a2-d10fafbe3b7f.png",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "brand_video_with_text_HyBYzd": {
       "type": "brand-video-with-text",
       "blocks": {
@@ -708,6 +724,7 @@
     "brand_image_with_text_hC9UNj",
     "brand_pay_UPiPbk",
     "brand_voted_product_XtFnwT",
+    "video_fEtVmD",
     "brand_video_with_text_HyBYzd",
     "brand_why_sealye_AWNtxA",
     "brand_product_with_button_X4zje3",
