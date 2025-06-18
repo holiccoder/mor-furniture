@@ -412,7 +412,7 @@
         "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
         "cover_image": "shopify://shop_images/580_2x_f7f42f51-5200-435c-93a2-d10fafbe3b7f.png",
         "description": "",
-        "full_width": false,
+        "full_width": true,
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
