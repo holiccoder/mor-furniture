@@ -538,12 +538,19 @@
             "card_background_color": "",
             "text_color": ""
           }
+        },
+        "heading_t73DwW": {
+          "type": "heading",
+          "settings": {
+            "heading": "95% OF TEMPUR-PEDIC® OWNERS WOULDRECOMMEND THEIR MATTRESS*"
+          }
         }
       },
       "block_order": [
         "review_3qxqCA",
         "review_nQXqqV",
-        "review_9hmzCw"
+        "review_9hmzCw",
+        "heading_t73DwW"
       ],
       "name": "Review Slider",
       "settings": {}
