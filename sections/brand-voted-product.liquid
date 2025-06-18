@@ -1,5 +1,4 @@
 {%- style -%}
-
   .voted-product {
     padding: 3.1rem 0;
     text-align: center;
@@ -14,7 +13,7 @@
     justify-content: center;
     gap: 1rem;
     position: relative;
-    background-color: #B3D4FD;
+    background-color: #b3d4fd;
     padding-top: 6.5rem;
     padding-bottom: 1.4rem;
   }
@@ -59,40 +58,67 @@
   .voted-product__header {
     height: 28rem;
     padding-top: 5.6rem;
-    background-color: #1E4F91;
     color: white;
+    position: relative;
   }
-
+  .voted-product__header-background {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: -1;
+  }
+  .voted-product__header-background img {
+    width: 100%;
+    height: 100%;
+  }
   @media screen and (max-width: 749px) {
     .voted-product__badge {
       flex-direction: column;
       gap: 0.75rem;
     }
   }
+  {% if section.settings.section_background_color != blank %}
+    .voted-product__header {
+      background-color: {{ section.settings.section_background_color }};
+    }
+  {% endif %}
 {%- endstyle -%}
 
 <div class="voted-product {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
-  <div class="voted-product__badge">
-    {% if section.settings.voted_banner_icon != blank %}
+  {% if section.settings.voted_banner_icon != blank %}
+    <div class="voted-product__badge">
       <div class="voted-product__icon">
-        {{ section.settings.voted_banner_icon | image_url: width: 100 | image_tag:
-          loading: 'lazy',
-          width: 100,
-          height: 100
+        {{
+          section.settings.voted_banner_icon
+          | image_url: width: 100
+          | image_tag: loading: 'lazy', width: 100, height: 100
         }}
       </div>
-    {% endif %}
-    <div class="voted-product__content">
-      {% if section.settings.voted_banner_heading != blank %}
-        <p class="voted-product-banner__heading fs-20">{{ section.settings.voted_banner_heading }}</p>
-      {% endif %}
-      {% if section.settings.voted_banner_subtext != blank %}
-        <p class="voted-product-banner__subtext fs-20">{{ section.settings.voted_banner_subtext }}</p>
-      {% endif %}
+      <div class="voted-product__content">
+        {% if section.settings.voted_banner_heading != blank %}
+          <p class="voted-product-banner__heading fs-20">{{ section.settings.voted_banner_heading }}</p>
+        {% endif %}
+        {% if section.settings.voted_banner_subtext != blank %}
+          <p class="voted-product-banner__subtext fs-20">{{ section.settings.voted_banner_subtext }}</p>
+        {% endif %}
+      </div>
     </div>
-  </div>
+  {% endif %}
+
   <div class="voted-product__container">
     <div class="voted-product__header">
+      {% if section.settings.section_background_image != blank %}
+        <div class="voted-product__header-background {% if section.settings.section_mobile_background_image != blank %} small:hide {% endif %}">
+          {{ section.settings.section_background_image | image_url: width: 3840 | image_tag: loading: 'lazy'}}
+        </div>
+      {% endif %}
+      {% if section.settings.section_mobile_background_image != blank %}
+        <div class="voted-product__header-background medium:hide">
+          {{ section.settings.section_mobile_background_image | image_url: width: 750 | image_tag: loading: 'lazy'}}
+        </div>
+      {% endif %}
       {% if section.settings.voted_subtext != blank %}
         <p class="voted-product__subtext fs-16">{{ section.settings.voted_subtext }}</p>
       {% endif %}
@@ -100,7 +126,7 @@
         <p class="voted-product__heading fs-40">{{ section.settings.voted_heading }}</p>
       {% endif %}
     </div>
-    {% render 'voted-product-card', products: section.blocks %}
+    {% render 'voted-product-card', products: section.blocks, subtext_color: section.settings.subtext_color, button_background_color: section.settings.button_background_color %}
   </div>
 </div>
 
@@ -136,19 +162,39 @@
       "id": "voted_subtext",
       "label": "Voted Subtext",
       "default": "Featuring our latest cool"
-    }
+    },
+    {
+      "type": "image_picker",
+      "id": "section_background_image",
+      "label": "Section Background Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "section_mobile_background_image",
+      "label": "Section Mobile Background Image"
+    },
+    {
+      "type": "color",
+      "id": "section_background_color",
+      "label": "Section Background Color"
+    },
+    {
+      "type": "color",
+      "id": "button_background_color",
+      "label": "Button Background Color"
+    },
+    {
+      "type": "color",
+      "id": "subtext_color",
+      "label": "Subtext Color"
+    },
   ],
   "blocks": [
-    { 
-      "type": "product", 
+    {
+      "type": "product",
       "name": "Product",
       "limit": 3,
       "settings": [
-        {
-          "type": "color",
-          "id": "subtext_color",
-          "label": "Subtext Color"
-        },
         {
           "type": "product",
           "id": "product",

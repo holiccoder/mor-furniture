@@ -1,73 +1,73 @@
 <style>
-  
-.review-slider-section {
-  padding: 0 0 7.5rem 0;
-  background: #fff;
-}
-.review-slider-header {
-  text-align: center;
-  margin-bottom: 2.5rem;
-}
-.review-slider-subheading {
-  color: #222;
-  margin-bottom: 0.5rem;
-  font-family: 'Avenir Next LT Pro Medium';
-}
-.review-slider-heading {
-  font-family: var(--font-heading-family);
-  margin: 0 auto;
-  max-width: 82.9rem;
-}
-.review-slider-grid {
-  display: flex;
-  gap: 2.3rem;
-  margin: 0 auto;
-  overflow-x: auto;
-}
-.review-slider-card {
-  background: var(--background-color);
-  flex: 1 1 0;
-  min-width: 56rem;
-  padding: 2.5rem 4%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  justify-content: space-between;
-}
-.review-slider-stars {
-  letter-spacing: 0.1em;
-  width: 6.2rem;
-  margin: 0 auto 1.2rem auto;
-}
-.review-slider-stars img {
-  width: 100%;
-}
-.review-slider-title {
-  font-family: 'Avenir Next LT Pro Medium';
-  color: var(--text-color);
-  margin-bottom: 1.4rem;
-  line-height: 2.6rem;
-}
-.review-slider-content {
-  color: var(--text-color);
-  margin-bottom: 4rem;
-  line-height: 2.4rem;
-}
-.review-slider-author {
-  color: var(--text-color);
-  line-height: 2rem;
-}
-@media (max-width: 990px) {
+  .review-slider-section {
+    padding: 0 0 7.5rem 0;
+    background: #fff;
+  }
+  .review-slider-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+  }
+  .review-slider-subheading {
+    color: #222;
+    margin-bottom: 0.5rem;
+    font-family: 'Avenir Next LT Pro Medium';
+  }
+  .review-slider-heading {
+    font-family: var(--font-heading-family);
+    margin: 0 auto;
+    max-width: 82.9rem;
+  }
   .review-slider-grid {
-    flex-direction: column;
-    gap: 2rem;
+    display: flex;
+    gap: 2.3rem;
+    margin: 0 auto;
+    overflow-x: auto;
   }
   .review-slider-card {
-    max-width: 500px;
-    margin: 0 auto;
+    background: var(--background-color);
+    flex: 1 1 0;
+    min-width: 56rem;
+    padding: 2.5rem 4%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
   }
-}
+  .review-slider-stars {
+    letter-spacing: 0.1em;
+    width: 6.2rem;
+    margin: 0 auto 1.2rem auto;
+  }
+  .review-slider-stars img {
+    width: 100%;
+  }
+  .review-slider-title {
+    font-family: 'Avenir Next LT Pro Medium';
+    color: var(--text-color);
+    margin-bottom: 1.4rem;
+    line-height: 2.6rem;
+  }
+  .review-slider-content {
+    color: var(--text-color);
+    margin-bottom: 4rem;
+    line-height: 2.4rem;
+  }
+  .review-slider-author {
+    color: var(--text-color);
+    line-height: 2rem;
+  }
+  @media (max-width: 990px) {
+    .review-slider-grid {
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .review-slider-card {
+      max-width: 90%;
+      min-width: 90%;
+      margin: 0 auto;
+    }
+  }
 </style>
 
 <div class="review-slider-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
@@ -84,12 +84,15 @@
   <div class="review-slider-grid brand-page-width">
     {% for block in section.blocks %}
       {% if block.type == 'review' %}
-        <div class="review-slider-card" style="--background-color: {{ block.settings.card_background_color }};--text-color: {{ block.settings.text_color }} ">
+        <div
+          class="review-slider-card"
+          style="--background-color: {{ block.settings.card_background_color }};--text-color: {{ block.settings.text_color }} "
+        >
           {% if block.settings.stars != blank %}
             <div class="review-slider-stars">
               {{ block.settings.stars | image_url: width: 62 | image_tag: loading: 'lazy', widths: '62' }}
             </div>
-          {%endif %}
+          {% endif %}
           <div class="review-slider-title fs-26">{{ block.settings.title }}</div>
           <div class="review-slider-content fs-16">{{ block.settings.content }}</div>
           <div class="review-slider-author fs-16">{{ block.settings.author }}</div>
@@ -97,7 +100,7 @@
       {% endif %}
     {% endfor %}
   </div>
-</div> 
+</div>
 {% schema %}
 {
   "name": "Review Slider",
@@ -169,11 +172,7 @@
     {
       "name": "Review Slider",
       "category": "Brand",
-      "blocks": [
-        { "type": "review" },
-        { "type": "review" },
-        { "type": "review" }
-      ]
+      "blocks": [{ "type": "review" }, { "type": "review" }, { "type": "review" }]
     }
   ]
 }

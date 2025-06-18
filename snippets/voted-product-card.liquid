@@ -52,7 +52,7 @@
     text-decoration: none;
     border-radius: 2px;
     color: white;
-    background-color: #1E4F92;
+    background-color: var(--button-background-color);
     line-height: 1;
   }
   .voted-product__product {
@@ -110,7 +110,7 @@
       </div>
       
       <div class="voted-product__product-content">
-        <p class="voted-product__product-title fs-16" style="--text-color: {{ card.subtext_color }};">{{ card.label_text }}</p>
+        <p class="voted-product__product-title fs-16" style="--text-color: {{ subtext_color }};">{{ card.label_text }}</p>
         <p class="voted-product__product-name fs-20">{{ card.product_title }}</p>
         <div class="shop_best-product_star fs-14">
           <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
@@ -122,7 +122,7 @@
           Queens starting at
           <p class="fs-20">{{ card_product.price | money }}</p>
         </div>
-        <a class="shop_best-product_button fs-20" href="{{ card_product.url }}">Shop Now</a>
+        <a class="shop_best-product_button fs-20" style="--button-background-color: {{ button_background_color }};" href="{{ card_product.url }}">Shop Now</a>
       </div>
     </div>
   {% endfor %}

@@ -1,0 +1,182 @@
+{% style %}
+  .hospitality {
+    padding: 6rem 0;
+    text-align: center;
+  }
+
+  .hospitality__title {
+    font-weight: bold;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+  }
+
+  .hospitality__description {
+    max-width: 80rem;
+    margin: 0 auto 5rem;
+    line-height: 1.6;
+  }
+
+  .hospitality__card-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .hospitality__card {
+    padding: 3rem 2rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #1A293A;
+    color: white;
+  }
+
+  .hospitality__card-icon {
+    width: auto;
+    height: 12.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .hospitality__card-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .hospitality__card-title {
+    font-family: var(--font-heading-family);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    color: white;
+  }
+
+  .hospitality__card-description {
+    line-height: 1.5;
+  }
+
+  @media screen and (max-width: 990px) {
+    .hospitality__card-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .hospitality__card-container {
+      grid-template-columns: 1fr;
+    }
+  }
+{% endstyle %}
+
+<div class="hospitality">
+  <h2 class="hospitality__title fs-40">{{ section.settings.title }}</h2>
+  <p class="hospitality__description fs-16">
+    {{ section.settings.description }}
+  </p>
+
+  <div class="hospitality__card-container">
+    {% for block in section.blocks %}
+      <div class="hospitality__card" {{ block.shopify_attributes }}>
+        <div class="hospitality__card-icon">
+          {% if block.settings.icon != blank %}
+            {{ block.settings.icon | image_url: width: 200 | image_tag:
+              loading: 'lazy',
+              width: 80,
+              height: 80
+            }}
+          {% endif %}
+        </div>
+        <h3 class="hospitality__card-title fs-26">{{ block.settings.title }}</h3>
+        <p class="hospitality__card-description fs-20">
+          {{ block.settings.description }}
+        </p>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Hospitality Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "HOSDITALITY"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Section Description",
+      "default": "For organizations requiring large volume orders or high volume over time Sherwood Bedding provides special pricing and benefits for Commercial Accounts."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "service_card",
+      "name": "Service Card",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Card Icon"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Card Title",
+          "default": "HOSPITALITY"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Card Description",
+          "default": "Hotels, Resorts, Timeshares & Large AirBNB organizations"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hospitality Section",
+      "category": "Brand",
+      "blocks": [
+        {
+          "type": "service_card",
+          "settings": {
+            "title": "HOSPITALITY",
+            "description": "Hotels, Resorts, Timeshares & Large AirBNB organizations"
+          }
+        },
+        {
+          "type": "service_card",
+          "settings": {
+            "title": "CRUISE",
+            "description": "Cruise Lines and large commercial vessels"
+          }
+        },
+        {
+          "type": "service_card",
+          "settings": {
+            "title": "MILITARY",
+            "description": "Governmental & Military organizations"
+          }
+        },
+        {
+          "type": "service_card",
+          "settings": {
+            "title": "UNIVERSITY",
+            "description": "Large educational institutions and dormitories"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %} 
