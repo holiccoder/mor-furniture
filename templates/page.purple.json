@@ -467,195 +467,73 @@
         "inline_padding_m": false
       }
     },
-    "brand_tempur_mattress_hero_bdekib": {
-      "type": "brand-tempur-mattress-hero",
-      "name": "Tempur Mattress Hero",
-      "settings": {
-        "background_image": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_7ea60ec1-7076-4d6c-a5e9-7ccdfbb48527.png",
-        "title": "A Mattress Like No Other",
-        "description": "<p>This isn't ordinary memory foam. TEMPUR-Material\" provides<br/><strong>unparalleled pressure relief and motion cancellation</strong> - to<br/>help you fall asleep faster and stay asleep longer.</p>",
-        "description_suffix": "",
-        "tagline": "Great Things Happen With Extraordinary Sleep"
-      }
-    },
-    "brand_tempur_pedic_difference_dLwWTr": {
-      "type": "brand-tempur-pedic-difference",
-      "blocks": {
-        "heading_TFQWLd": {
-          "type": "heading",
-          "settings": {
-            "title": "<p>Discover the<br/>Tempur-Pedic® Difference</p>"
-          }
-        },
-        "card_PpqE3p": {
-          "type": "card",
-          "settings": {
-            "title": "One-of-a-Kind Materials",
-            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
-            "link_text": "Discover the Difference",
-            "link": "",
-            "image": "shopify://shop_images/Woman_Lying_on_Her_Breeze_mattress_2x_098af09b-389f-43f4-b792-02cf88173a2a.png"
-          }
-        },
-        "card_4aiaT3": {
-          "type": "card",
-          "settings": {
-            "title": "One-of-a-Kind Materials",
-            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
-            "link_text": "Discover the Difference",
-            "link": "",
-            "image": "shopify://shop_images/Pro_and_Luxe_breeze_mattresses_stacked_on_top_of_one_another_2x_9e655c5f-a76e-4cd4-8484-c6c23ea17402.png"
-          }
-        },
-        "card_BRnrjJ": {
-          "type": "card",
-          "settings": {
-            "title": "One-of-a-Kind Materials",
-            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
-            "link_text": "Discover the Difference",
-            "link": "",
-            "image": "shopify://shop_images/Cutaway_showing_LuxeBreeze_Soft_Layers_2x_9e727003-36d8-429e-a46d-b019cfc63d6b.png"
-          }
-        },
-        "card_yXhMrA": {
-          "type": "card",
-          "settings": {
-            "title": "One-of-a-Kind Materials",
-            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
-            "link_text": "Discover the Difference",
-            "link": "",
-            "image": "shopify://shop_images/level_view_of_the_Tempur-LuxeAdapt_Soft_mattress_2x_76db3394-3c32-4376-a264-009b22d7048a.png"
-          }
-        },
-        "button_jcDKP8": {
-          "type": "button",
-          "settings": {
-            "text": "Learn More",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "heading_TFQWLd",
-        "card_PpqE3p",
-        "card_4aiaT3",
-        "card_BRnrjJ",
-        "card_yXhMrA",
-        "button_jcDKP8"
-      ],
-      "name": "Tempur-Pedic Difference",
-      "settings": {
-        "accent_color": "#2f5d8a",
-        "button_color": "#0086b2"
-      }
-    },
-    "brand_image_with_text_ywi6MG": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_D9cwCe": {
-          "type": "heading",
-          "settings": {
-            "heading": "WHY TEMPUR-PEDIC®?",
-            "heading_size": "h1"
-          }
-        },
-        "text_n768im": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Crafted to help you achieve the deeply comfortable. Customizable<br/>rest you deserve. Tempur-Pedic is sleep, perfected.</p>",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "heading_D9cwCe",
-        "text_n768im"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/A_woman_in_bed_stretching._2x_8d16eb7f-112b-465f-a199-4b483f6779f6.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 40,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
     "brand_review_slider_7gaFGE": {
       "type": "brand-review-slider",
       "blocks": {
         "review_3qxqCA": {
           "type": "review",
           "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_2.png",
             "title": "Best mattress ever",
             "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
             "author": "-Zack A.",
-            "card_background_color": "",
-            "text_color": ""
+            "card_background_color": "#efe9f5",
+            "text_color": "#1f1960"
           }
         },
-        "review_AyzybC": {
+        "review_zL8c7B": {
           "type": "review",
           "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_2.png",
             "title": "Best mattress ever",
             "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
             "author": "-Zack A.",
-            "card_background_color": "",
-            "text_color": ""
+            "card_background_color": "#efe9f5",
+            "text_color": "#1f1960"
           }
         },
-        "review_gtHLac": {
+        "review_WfVUyN": {
           "type": "review",
           "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_2.png",
             "title": "Best mattress ever",
             "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
             "author": "-Zack A.",
-            "card_background_color": "",
-            "text_color": ""
+            "card_background_color": "#efe9f5",
+            "text_color": "#1f1960"
           }
         },
-        "review_Un6MgU": {
+        "review_7mRrD4": {
           "type": "review",
           "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_2.png",
             "title": "Best mattress ever",
             "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
             "author": "-Zack A.",
-            "card_background_color": "",
-            "text_color": ""
+            "card_background_color": "#efe9f5",
+            "text_color": "#1f1960"
           }
         },
         "heading_t73DwW": {
           "type": "heading",
           "settings": {
-            "heading": "95% OF TEMPUR-PEDIC® OWNERS WOULDRECOMMEND THEIR MATTRESS*"
+            "heading": "Purple Reviews"
+          }
+        },
+        "sub_heading_eeU89R": {
+          "type": "sub_heading",
+          "settings": {
+            "heading": "Don't take our word for it, read what real people like you are saying about Purple\" products!"
           }
         }
       },
       "block_order": [
         "review_3qxqCA",
-        "review_AyzybC",
-        "review_gtHLac",
-        "review_Un6MgU",
-        "heading_t73DwW"
+        "review_zL8c7B",
+        "review_WfVUyN",
+        "review_7mRrD4",
+        "heading_t73DwW",
+        "sub_heading_eeU89R"
       ],
       "name": "Review Slider",
       "settings": {}
@@ -812,9 +690,6 @@
     "brand_image_with_text_3Dgrkm",
     "brand_image_with_text_aB7D3C",
     "brand_image_with_text_NF7eFT",
-    "brand_tempur_mattress_hero_bdekib",
-    "brand_tempur_pedic_difference_dLwWTr",
-    "brand_image_with_text_ywi6MG",
     "brand_review_slider_7gaFGE",
     "brand_tempur_mattress_awards_wHNDTW",
     "brand_description_TPQ3Hr",
