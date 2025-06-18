@@ -183,6 +183,9 @@ product-info {
 .product-form__input .form__label {
   padding-left: 0;
 }
+.product-form__input .form__label [data-selected-value] {
+  font-weight: 700;
+}
 
 .product-form__input .select {
   max-width: 100%;
@@ -286,6 +289,7 @@ a.product__text {
 .product .price__container {
   margin-bottom: 1.8rem;
   line-height: 1;
+  width: 100%;
 }
 
 .product .price dl {
