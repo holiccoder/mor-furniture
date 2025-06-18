@@ -1,4 +1,4 @@
-<style>
+{% style %}
   
 .brand-features {
   padding: 6rem 0;
@@ -30,7 +30,7 @@
 
 .brand-features__grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat({{ section.settings.columns }}, 1fr);
   gap: 3rem;
 }
 
@@ -84,7 +84,7 @@
     padding: 3rem 0;
   }
 }
-</style>
+{% endstyle %}
 
 <div class="brand-features {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   <div class="brand-features__container">
@@ -146,13 +146,22 @@
       "id": "text_color",
       "label": "Text Color",
       "default": "#1A1B18"
+    },
+    {
+      "type": "range",
+      "id": "columns",
+      "label": "Columns",
+      "min": 2,
+      "max": 4,
+      "step": 1,
+      "default": 3
     }
   ],
   "blocks": [
     {
       "type": "feature",
       "name": "Feature",
-      "limit": 3,
+      "limit": 4,
       "settings": [
         {
           "type": "image_picker",

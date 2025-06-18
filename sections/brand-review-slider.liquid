@@ -15,18 +15,19 @@
 }
 .review-slider-heading {
   font-family: var(--font-heading-family);
-  margin-bottom: 0;
+  margin: 0 auto;
+  max-width: 82.9rem;
 }
 .review-slider-grid {
   display: flex;
   gap: 2.3rem;
-  justify-content: center;
   margin: 0 auto;
+  overflow-x: auto;
 }
 .review-slider-card {
   background: var(--background-color);
   flex: 1 1 0;
-  min-width: 0;
+  min-width: 56rem;
   padding: 2.5rem 4%;
   display: flex;
   flex-direction: column;
@@ -71,42 +72,58 @@
 
 <div class="review-slider-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   <div class="review-slider-header">
-    <div class="review-slider-subheading fs-20">{{ section.settings.subheading }}</div>
-    <div class="review-slider-heading fs-40">{{ section.settings.heading }}</div>
+    {% for block in section.blocks %}
+      {% if block.type == 'sub_heading' %}
+        <div class="review-slider-subheading fs-20">{{ block.settings.heading }}</div>
+      {% endif %}
+      {% if block.type == 'heading' %}
+        <div class="review-slider-heading fs-40">{{ block.settings.heading }}</div>
+      {% endif %}
+    {% endfor %}
   </div>
   <div class="review-slider-grid brand-page-width">
     {% for block in section.blocks %}
-      <div class="review-slider-card" style="--background-color: {{ block.settings.card_background_color }};--color: {{ block.settings.text-color }} ">
-        {% if block.settings.stars != blank %}
-          <div class="review-slider-stars">
-            {{ block.settings.stars | image_url: width: 62 | image_tag: loading: 'lazy', widths: '62' }}
-          </div>
-        {%endif %}
-        <div class="review-slider-title fs-26">{{ block.settings.title }}</div>
-        <div class="review-slider-content fs-16">{{ block.settings.content }}</div>
-        <div class="review-slider-author fs-16">{{ block.settings.author }}</div>
-      </div>
+      {% if block.type == 'review' %}
+        <div class="review-slider-card" style="--background-color: {{ block.settings.card_background_color }};--text-color: {{ block.settings.text_color }} ">
+          {% if block.settings.stars != blank %}
+            <div class="review-slider-stars">
+              {{ block.settings.stars | image_url: width: 62 | image_tag: loading: 'lazy', widths: '62' }}
+            </div>
+          {%endif %}
+          <div class="review-slider-title fs-26">{{ block.settings.title }}</div>
+          <div class="review-slider-content fs-16">{{ block.settings.content }}</div>
+          <div class="review-slider-author fs-16">{{ block.settings.author }}</div>
+        </div>
+      {% endif %}
     {% endfor %}
   </div>
 </div> 
 {% schema %}
 {
   "name": "Review Slider",
-  "settings": [
+  "blocks": [
     {
-      "type": "text",
-      "id": "subheading",
-      "label": "Subheading",
-      "default": "Sleepers Love Sealy®"
+      "type": "heading",
+      "name": "Heading",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        }
+      ]
     },
     {
-      "type": "text",
-      "id": "heading",
-      "label": "Main Heading",
-      "default": "We Have 23,000+ 5-Star Reviews to Prove It"
-    }
-  ],
-  "blocks": [
+      "type": "sub_heading",
+      "name": "Sub Heading",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Sub Heading"
+        }
+      ]
+    },
     {
       "type": "review",
       "name": "Review",

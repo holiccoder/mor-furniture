@@ -1,0 +1,327 @@
+{% style %}
+  .brand-tempur-product-cards {
+    padding: 6rem 0;
+    text-align: center;
+    position: relative;
+  }
+  .brand-tempur-product-cards p{
+    margin: 0;
+  }
+  .brand-tempur-product-cards__subtitle {
+    color: white;
+  }
+  .brand-tempur-product-cards__title {
+    color: #ffffff;
+    font-family: var(--font-heading-family);
+    margin: 2rem;
+  }
+
+  .brand-tempur-product-cards__grid {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+  .brand-tempur-product-cards-bg {
+    display: block !important;
+    position: absolute;
+    top: 0;
+    bottom: 50%;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to bottom, #494949 0%, #010101 100%);
+  }
+  .brand-tempur-product-cards__card {
+    flex: 0 0 15vw;
+    border-radius: 1rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+  }
+  .brand-tempur-product-cards__content {
+    background: #F7F7F7;
+    border-radius: 10px;
+    width: 100%;
+    padding-top: calc((75% / 1.75) / 2);
+    position: relative;
+    padding-bottom: 3.5rem;
+  }
+  
+  .brand-tempur-product-cards__image-container {
+    margin-bottom: 2rem;
+    position: relative;
+    position: absolute;
+    top: calc(((75% / 1.75) / 3) * -1);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 75%
+  }
+
+  .brand-tempur-product-cards__image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .brand-tempur-product-cards__status {
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+  }
+
+  .brand-tempur-product-cards__discount {
+    color: {{ section.settings.discount_color }};
+    margin-bottom: 1.5rem;
+    font-family: var(--font-heading-family);
+  }
+
+  .brand-tempur-product-cards__product-title {
+    margin-bottom: 1rem;
+    font-weight: 500;
+    max-width: 80%;
+    margin: 0 auto;
+  }
+
+  .brand-tempur-product-cards__savings {
+    color: {{ section.settings.discount_color }};
+    font-family: "Avenir Next LT Pro It";
+    margin-bottom: 2rem;
+  }
+
+  .brand-tempur-product-cards__button {
+    background-color: {{ section.settings.button_background }};
+    color: white;
+    border: none;
+    border-radius: 0.4rem;
+    padding: 1rem 3rem;
+    text-decoration: none;
+    text-transform: lowercase;
+    margin-bottom: 2rem;
+    transition: opacity 0.3s ease;
+  }
+
+  .brand-tempur-product-cards__button:hover {
+    opacity: 0.9;
+  }
+
+  .brand-tempur-product-cards__details {
+    color: {{ section.settings.button_background }};
+    text-decoration: none;
+    font-size: 1.4rem;
+    margin-top: 2.6rem;
+  }
+
+  .brand-tempur-product-cards__details:hover {
+    text-decoration: underline;
+  }
+
+  @media screen and (max-width: 1200px) {
+    .brand-tempur-product-cards__grid {
+      gap: 2rem;
+      display: grid;
+      grid-template-columns: repeat(4, auto);
+    }
+    .brand-tempur-product-cards__card {
+      width: 20vw;
+      padding: 0;
+
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .brand-tempur-product-cards__grid  {
+      display: grid;
+      grid-template-columns: repeat(2, auto);
+      gap: 4rem;
+    }
+    .brand-tempur-product-cards__card {
+      width: 40vw;
+      padding: 0;
+      margin-bottom: 70px;
+    }
+    .brand-tempur-product-cards__card:nth-child(3),
+    .brand-tempur-product-cards__card:nth-child(4) {
+      margin-bottom: 0;
+    }
+    .brand-tempur-product-cards__image-container  {
+      top: calc(((75% / 1.75) / 2) * -1);
+    }
+  }
+  @media screen and (max-width: 500px) {
+    .brand-tempur-product-cards__grid  {
+      display: grid;
+      grid-template-columns: repeat(1, auto);
+    }
+    .brand-tempur-product-cards__card {
+      width: 70vw;
+      padding: 0;
+      margin-bottom: 5rem;
+    }
+    .brand-tempur-product-cards__card:last-child {
+      margin-bottom: 0;
+    }
+  }
+{% endstyle %}
+
+<div class="brand-tempur-product-cards {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  <div class="brand-tempur-product-cards-bg"></div>
+  <p class="brand-tempur-product-cards__subtitle fs-16">{{ section.settings.sub_title }}</p>
+  <h2 class="brand-tempur-product-cards__title fs-40">{{ section.settings.title }}</h2>
+  
+  <div class="brand-tempur-product-cards__grid">
+    {% for block in section.blocks %}
+      <div class="brand-tempur-product-cards__card">
+        <div class="brand-tempur-product-cards__content"  style="--image-height: {{ block.settings.product_image.height }}px">
+          <div class="brand-tempur-product-cards__image-container">
+            {% if block.settings.product_image != blank %}
+              {{ block.settings.product_image | image_url: width: 210 | image_tag:
+                class: 'brand-tempur-product-cards__image',
+                loading: 'lazy',
+                widths: '200, 300, 400',
+                sizes: '(min-width: 990px) 25vw, (min-width: 750px) 50vw, 100vw'
+              }}
+            {% endif %}
+          </div>
+
+          <div class="brand-tempur-product-cards__status fs-14">{{ block.settings.status }}</div>
+          <div class="brand-tempur-product-cards__discount fs-20">{{ block.settings.discount }}</div>
+          <div class="brand-tempur-product-cards__product-title fs-16">{{ block.settings.product_title }}</div>
+          <div class="brand-tempur-product-cards__savings fs-16">{{ block.settings.savings_text }}</div>
+          
+          <a href="{{ block.settings.product.url }}" class="brand-tempur-product-cards__button">
+            {{ block.settings.button_text }}
+          </a>
+        </div>
+        <a href="{{ block.settings.details_link }}" class="brand-tempur-product-cards__details">
+          {{ block.settings.details_text }}
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Tempur Product Cards",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Featuring our latest cool"
+    },
+    {
+      "type": "text",
+      "id": "sub_title",
+      "label": "Sub Title",
+      "default": "Featuring our latest cool"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#1C1C1C"
+    },
+    {
+      "type": "color",
+      "id": "discount_color",
+      "label": "Discount Text Color",
+      "default": "#FF0066"
+    },
+    {
+      "type": "color",
+      "id": "button_background",
+      "label": "Button Background Color",
+      "default": "#0066CC"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "product_card",
+      "name": "Product Card",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Label"
+        },
+        {
+          "type": "image_picker",
+          "id": "product_image",
+          "label": "Product Image"
+        },
+        {
+          "type": "text",
+          "id": "status",
+          "label": "Status Text",
+          "default": "Ends Tomorrow"
+        },
+        {
+          "type": "richtext",
+          "id": "discount",
+          "label": "Discount Text",
+          "default": "<p>Save 30%</p>"
+        },
+        {
+          "type": "text",
+          "id": "product_title",
+          "label": "Product Title",
+          "default": "Previous Generation TEMPUR-Adapt® Closeouts"
+        },
+        {
+          "type": "text",
+          "id": "savings_text",
+          "label": "Savings Text",
+          "default": "up to $1,450+ in savings"
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text",
+          "default": "shop now"
+        },
+        {
+          "type": "text",
+          "id": "details_text",
+          "label": "Details Link Text",
+          "default": "See Details > >"
+        },
+        {
+          "type": "url",
+          "id": "details_link",
+          "label": "Details Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Tempur Product Cards",
+      "category": "Brand",
+      "blocks": [
+        {
+          "type": "product_card"
+        },
+        {
+          "type": "product_card"
+        },
+        {
+          "type": "product_card"
+        },
+        {
+          "type": "product_card"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %} 

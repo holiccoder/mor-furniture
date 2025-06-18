@@ -1,0 +1,263 @@
+{% style %}
+  .tempur-pedic-difference {
+    padding: 6rem 0;
+    text-align: center;
+  }
+  .tempur-pedic-difference__card-container {
+    display: flex;
+    gap: 2.3rem;
+    min-height: 49.6rem;
+  }
+  .tempur-pedic-difference__content {
+    position: relative;
+    z-index: 2;
+  }
+  .tempur-pedic-difference__title {
+    margin-bottom: 5rem;
+    font-family: var(--font-heading-family);
+  }
+
+  .tempur-pedic-difference__title-reg {
+    vertical-align: super;
+  }
+
+  .tempur-pedic-difference__card {
+    flex: 1;
+    min-width: 280px;
+    max-width: calc(25% - 1.5rem);
+    padding: 2rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    aspect-ratio: var(--aspect-ratio);
+  }
+
+  .tempur-pedic-difference__card-title {
+    color: {{ section.settings.accent_color }};
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+  }
+
+  .tempur-pedic-difference__card-text {
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    flex-grow: 1;
+  }
+
+  .tempur-pedic-difference__card-link {
+    text-decoration: underline;
+    color: var(--color-foreground);
+    font-weight: 500;
+    margin-bottom: 2rem;
+  }
+
+  .tempur-pedic-difference__card-image {
+    width: 100%;
+    height: auto;
+    margin-top: auto;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 0;
+  }
+
+  .tempur-pedic-difference__button {
+    display: inline-block;
+    margin-top: 4rem;
+    background-color: {{ section.settings.button_color }};
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: opacity 0.3s ease;
+    width: 25.3rem;
+    height: 7.2rem;
+    font-weight: var(--font-heading-family);
+    line-height: 7.2rem;
+    text-align: center;
+  }
+
+  .tempur-pedic-difference__button:hover {
+    opacity: 0.9;
+  }
+
+  @media screen and (max-width: 1200px) {
+    .tempur-pedic-difference__card-container {
+      display: grid;
+      grid-template-columns: repeat(2, auto);
+      justify-items: center;
+      gap: 4rem;
+    }
+    .tempur-pedic-difference__card {
+      max-width: 90%;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .tempur-pedic-difference__card-container {
+      display: grid;
+      grid-template-columns: repeat(1, auto);
+      justify-items: center;
+    }
+  }
+{% endstyle %}
+
+<div class="tempur-pedic-difference {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  {% assign cards = section.blocks | where: 'type', 'card' %}
+  {% assign heading = section.blocks | where: 'type', 'heading' %}
+  {% assign button = section.blocks | where: 'type', 'button' %}
+  {% if heading.size > 0 %}
+    <h2 class="tempur-pedic-difference__title fs-40">
+      {{ heading[0].settings.title }}
+    </h2>
+  {% endif %}
+  {% if cards.size > 0 %}
+    <div class="tempur-pedic-difference__card-container brand-page-width">
+      {% for block in cards %}
+        <div class="tempur-pedic-difference__card" 
+          style="--aspect-ratio: {{ block.settings.image.aspect_ratio }};"
+      >
+        <div class="tempur-pedic-difference__content">
+          <h3 class="tempur-pedic-difference__card-title">{{ block.settings.title }}</h3>
+          <p class="tempur-pedic-difference__card-text">{{ block.settings.text }}</p>
+          <a href="{{ block.settings.link }}" class="tempur-pedic-difference__card-link">{{ block.settings.link_text }}</a>
+        </div>
+        {% if block.settings.image != blank %}
+          {{ block.settings.image | image_url: width: 500 | image_tag: 
+            class: 'tempur-pedic-difference__card-image',
+            loading: 'lazy',
+            widths: '300, 400, 500, 600, 800, 1000, 1200',
+            sizes: '(min-width: 1200px) 25vw, (min-width: 750px) 50vw, 100vw'
+          }}
+        {% endif %}
+      </div>
+    {% endfor %}
+    </div>
+  {% endif %}
+  {% if button.size > 0 %}
+    <a href="{{ button[0].settings.link }}" class="tempur-pedic-difference__button fs-30">
+      {{ button[0].settings.text }}
+    </a>
+  {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "Tempur-Pedic Difference",
+  "settings": [
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent Color",
+      "default": "#0066CC"
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "label": "Button Background Color",
+      "default": "#0066CC"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "name": "Heading",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "title",
+          "label": "Title"
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "name": "Feature Card",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "One-of-a-Kind Materials"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support."
+        },
+        {
+          "type": "text",
+          "id": "link_text",
+          "label": "Link Text",
+          "default": "Discover the Difference"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link URL"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "background_image",
+          "label": "Background Image"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "name": "Button",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Button Text",
+          "default": "Learn More"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Button URL"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Tempur-Pedic Difference",
+      "category": "Brand",
+      "blocks": [
+        {
+          "type": "heading"
+        },
+        {
+          "type": "card"
+        },
+        {
+          "type": "card"
+        },
+        {
+          "type": "card"
+        },
+        {
+          "type": "card"
+        },
+        {
+          "type": "button"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %} 

@@ -1,0 +1,192 @@
+<style>
+  .brand-tempur-mattress-awards {
+    position: relative;
+    color: #fff;
+    text-align: center;
+    padding: 5.5rem 0 3rem 0;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #494949 0%, #010101 100%);
+  }
+  .tempur-mattress-awards-content {
+    position: relative;
+    z-index: 1;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+  .tempur-mattress-awards-title {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    font-family: var(--font-heading-family);
+    line-height: 1;
+    margin-bottom: 4rem;
+  }
+  .tempur-mattress-awards-subtitle {
+    margin-bottom: 3.5rem;
+  }
+  .tempur-mattress-awards-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 2rem;
+    padding: 0 10vw;
+  }
+  .tempur-mattress-awards-col {
+    flex: 1 1 0;
+    padding: 0 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+  }
+  .tempur-mattress-awards-col img {
+    width: 20rem;
+  }
+  .tempur-mattress-awards-col:nth-child(2) img{
+    width: 30rem;
+  }
+  .tempur-mattress-awards-icon {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1.5rem;
+  }
+  .tempur-mattress-awards-col::after {
+    content: '';
+    display: inline-block;
+    width: 1px;
+    background: white;
+    margin: 0 0.5rem;
+    height: 100%;
+    align-self: stretch;
+    position: absolute;
+    right: -3rem;
+  }
+  .tempur-mattress-awards-col:last-child::after {
+    display: none;
+  }
+  .tempur-mattress-awards-icon-container {
+    height: 25.6rem;
+    display: flex;
+    align-items: center;
+  }
+  .tempur-mattress-awards-col-title {
+    font-weight: bold;
+    margin-bottom: 0.7rem;
+    font-family: var(--font-heading-family);
+  }
+  .tempur-mattress-awards-col-subtitle {
+    font-weight: 500;
+    margin-bottom: 1.1rem;
+    font-family: 'Avenir Next LT Pro Medium';
+  }
+  .tempur-mattress-awards-col-desc {
+    line-height: 2rem;
+    font-family: var(--font-body-family);
+  }
+  .tempur-mattress-awards-col-description {
+    max-width: 90.2rem;
+    margin: 5rem auto;
+  }
+  @media (max-width: 900px) {
+    .tempur-mattress-awards-columns {
+      flex-direction: column;
+      gap: 2.5rem;
+      display: grid;
+      grid-template-columns: repeat(3, 30%);
+    }
+    .tempur-mattress-awards-divider {
+      display: none;
+    }
+    .tempur-mattress-awards-col {
+      padding: 0 0.5rem 2.5rem 0.5rem;
+    }
+  }
+  @media (max-width: 768px) {
+    .tempur-mattress-awards-columns {
+      grid-template-columns: repeat(1, auto);
+    }
+    .tempur-mattress-awards-col::after {
+      display: none;
+    }
+  }
+  </style>
+  
+  <div class="brand-tempur-mattress-awards {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+    <div class="tempur-mattress-awards-content">
+      <div class="tempur-mattress-awards-title fs-34">{{ section.settings.heading }}</div>
+      <div class="tempur-mattress-awards-subtitle fs-16">{{ section.settings.subheading }}</div>
+      <div class="tempur-mattress-awards-columns brand-page-width">
+        {% for block in section.blocks %}
+          <div class="tempur-mattress-awards-col">
+            {% if block.settings.award_icon != blank %}
+              <div class="tempur-mattress-awards-icon-container">
+                {{ block.settings.award_icon | image_url: width: 300 | image_tag: 
+                  loading: 'lazy',
+                  class: 'tempur-mattress-awards-icon',
+                  widths: '375, 550, 750',
+                  sizes: '(min-width: 900px) 30vw, (min-width: 768px) 30vw, 90vw'
+                }}
+              </div>
+            {% endif %}
+            <div class="tempur-mattress-awards-col-desc fs-16">{{ block.settings.desc }}</div>
+          </div>
+        {% endfor %}
+      </div>
+      <div class="tempur-mattress-awards-col-description fs-14">{{ section.settings.description }}</div>
+    </div>
+  </div>
+  
+  {% schema %}
+  {
+    "name": "Why Sealy",
+    "settings": [
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Main Heading",
+        "default": "Why Sealye?"
+      },
+      {
+        "type": "text",
+        "id": "subheading",
+        "label": "Subheading",
+        "default": "Inspired by Science. Trusted by Millions."
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Description"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "column",
+        "name": "Column",
+        "limit": 3,
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "award_icon",
+            "label": "Award Icon"
+          },
+          {
+            "type": "textarea",
+            "id": "desc",
+            "label": "Description",
+            "default": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Tempur Mattress Awards",
+        "category": "Brand",
+        "blocks": [
+          { "type": "column" },
+          { "type": "column" },
+          { "type": "column" }
+        ]
+      }
+    ]
+  }
+  {% endschema %}

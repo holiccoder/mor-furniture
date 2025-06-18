@@ -42,6 +42,9 @@
     line-height: 5.3rem;
     font-family: var(--font-heading-family);
     letter-spacing: 0.2em;
+    display: inline-block;
+    text-decoration: none;
+    margin-right: 2rem;
   }
   .brand-image-with-text .image-with-text__sub-title,
   .brand-image-with-text .image-with-text__sub-title p {
@@ -123,7 +126,7 @@
           <div
             class="image-with-text__media image-with-text__media--{{ section.settings.height }} global-media-settings{% unless remove_color_classes %} gradient color-{{ section.settings.color_scheme }}{% else %} background-transparent{% endunless %}{% if section.settings.image != blank %} media{% else %} image-with-text__media--placeholder placeholder{% endif %}{% if section.settings.image_behavior != 'none' %} animate--{{ section.settings.image_behavior }}{% endif %}"
             {% if section.settings.height == 'adapt' and section.settings.image != blank %}
-              style="padding-bottom: 68%;"
+              style="padding-bottom: {{ 1 | divided_by: section.settings.image.aspect_ratio | times: 100 }}%;"
             {% endif %}
           >
             {%- if section.settings.image != blank -%}
@@ -179,7 +182,7 @@
                   <div class="fs-16 image-with-text__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
                     {{ block.settings.text }}
                   </div>
-                {%- when 'button' -%}
+                {% comment %} {%- when 'button' -%}
                   {%- if block.settings.button_label != blank -%}
                     <a
                       {% if block.settings.button_link == blank %}
@@ -192,9 +195,16 @@
                     >
                       {{ block.settings.button_label | escape }}
                     </a>
-                  {%- endif -%}
+                  {%- endif -%} {% endcomment %}
               {%- endcase -%}
             {%- endfor -%}
+            <div class="image-with-text__buttons">
+              {% for block in section.blocks %}
+                {% if block.type == 'button' %}
+                  <a href="{{ block.settings.button_link }}" class="button1 fs-20">{{ block.settings.button_label | escape }}</a>
+                {% endif %}
+              {% endfor %}
+            </div>
           </div>
         </div>
       </div>
@@ -673,7 +683,7 @@
     {
       "type": "button",
       "name": "t:sections.image-with-text.blocks.button.name",
-      "limit": 1,
+      "limit": 2,
       "settings": [
         {
           "type": "text",
