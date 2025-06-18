@@ -291,87 +291,272 @@
         "inline_padding_m": false
       }
     },
-    "brand_tempur_product_cards_pEr34H": {
-      "type": "brand-tempur-product-cards",
-      "blocks": {
-        "product_card_FCYGrU": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "product_image": "shopify://shop_images/Sheets_Bundle_2x_24aba5c2-e26e-48d5-be65-0548d102b74c.png",
-            "status": "Ends Tomorrow",
-            "discount": "<p>Save 30%</p>",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "savings_text": "up to $1,450+ in savings",
-            "button_text": "shop now",
-            "details_text": "See Details > >",
-            "details_link": ""
-          }
-        },
-        "product_card_87cYgi": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "product_image": "shopify://shop_images/Cloud_mattress_with_bag_leaning_against_it_2x_56bf262f-943b-470b-b488-14cb2b2dee68.png",
-            "status": "Ends Tomorrow",
-            "discount": "<p>Save 30%</p>",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "savings_text": "up to $1,450+ in savings",
-            "button_text": "shop now",
-            "details_text": "See Details > >",
-            "details_link": ""
-          }
-        },
-        "product_card_LnALea": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "product_image": "shopify://shop_images/Bundle_And_Save_300_accessories_sheets_and_pillows_2x_d45ecbb6-a8dc-488f-9d36-38387db0b6c4.png",
-            "status": "Ends Tomorrow",
-            "discount": "<p>Save 30%</p>",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "savings_text": "up to $1,450+ in savings",
-            "button_text": "shop now",
-            "details_text": "See Details > >",
-            "details_link": ""
-          }
-        },
-        "product_card_6HjGU7": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "product_image": "shopify://shop_images/Two_TEMPUR-Cloud_Pillows_2x_db190a1c-0eef-4d8e-9a29-36cc435f3c24.png",
-            "status": "Ends Tomorrow",
-            "discount": "<p>Save 30%</p>",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "savings_text": "up to $1,450+ in savings",
-            "button_text": "shop now",
-            "details_text": "See Details > >",
-            "details_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "product_card_FCYGrU",
-        "product_card_87cYgi",
-        "product_card_LnALea",
-        "product_card_6HjGU7"
-      ],
-      "name": "Tempur Product Cards",
-      "settings": {
-        "title": "Featuring our latest cool",
-        "sub_title": "Featuring our latest cool",
-        "background_color": "#1c1c1c",
-        "discount_color": "#ff0066",
-        "button_background": "#0086b2"
-      }
-    },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
       "settings": {
         "url": "",
-        "image": "shopify://shop_images/5-_2x_3a21ecf1-da9b-4813-81f2-119783ea9e77.png",
+        "image": "shopify://shop_images/2x_02efeec4-6280-40b7-8b2a-ad54df69386d.png",
         "mobile_image": "shopify://shop_images/5-_2x_3a21ecf1-da9b-4813-81f2-119783ea9e77.png"
+      }
+    },
+    "brand_image_with_text_3Dgrkm": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_aX9eL4": {
+          "type": "heading",
+          "settings": {
+            "heading": "TEMPUR - ActiveBreeze",
+            "heading_size": "h1"
+          }
+        },
+        "text_M799LC": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Delivers a sleep temperature range of </h2><h2>up to 30 degrees.</h2><p><br/>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/><br/></li></ul>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_rMY9G8": {
+          "type": "button",
+          "settings": {
+            "button_label": "Learn more",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        },
+        "button_yCxPYp": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_aX9eL4",
+        "text_M799LC",
+        "button_rMY9G8",
+        "button_yCxPYp"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_aB7D3C": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_UDpn3w": {
+          "type": "heading",
+          "settings": {
+            "heading": "TEMPUR - ActiveBreeze",
+            "heading_size": "h1"
+          }
+        },
+        "text_Ei9yBq": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Delivers a sleep temperature range of </h2><h2>up to 30 degrees.</h2><p><br/>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/><br/></li></ul>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_W3tPkj": {
+          "type": "button",
+          "settings": {
+            "button_label": "Learn more",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        },
+        "button_BJXyqH": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_UDpn3w",
+        "text_Ei9yBq",
+        "button_W3tPkj",
+        "button_BJXyqH"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_NF7eFT": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_kNbLE4": {
+          "type": "heading",
+          "settings": {
+            "heading": "TEMPUR - ActiveBreeze",
+            "heading_size": "h1"
+          }
+        },
+        "text_Vi9FKb": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Delivers a sleep temperature range of </h2><h2>up to 30 degrees.</h2><p><br/>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/><br/></li></ul>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_zBdKmc": {
+          "type": "button",
+          "settings": {
+            "button_label": "Learn more",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        },
+        "button_zLYtdD": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_kNbLE4",
+        "text_Vi9FKb",
+        "button_zBdKmc",
+        "button_zLYtdD"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_MrhJyA": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_Bx6M6m": {
+          "type": "heading",
+          "settings": {
+            "heading": "TEMPUR - ActiveBreeze",
+            "heading_size": "h1"
+          }
+        },
+        "text_bbQqTq": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Delivers a sleep temperature range of </h2><h2>up to 30 degrees.</h2><p><br/>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/><br/></li></ul>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_QY77dJ": {
+          "type": "button",
+          "settings": {
+            "button_label": "Learn more",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        },
+        "button_XCVhq6": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Bx6M6m",
+        "text_bbQqTq",
+        "button_QY77dJ",
+        "button_XCVhq6"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
       }
     },
     "brand_tempur_mattress_hero_bdekib": {
@@ -715,8 +900,11 @@
     "brand_image_with_text_jBxgCN",
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_RMUBRJ",
-    "brand_tempur_product_cards_pEr34H",
     "brand_pay_UPiPbk",
+    "brand_image_with_text_3Dgrkm",
+    "brand_image_with_text_aB7D3C",
+    "brand_image_with_text_NF7eFT",
+    "brand_image_with_text_MrhJyA",
     "brand_tempur_mattress_hero_bdekib",
     "brand_tempur_pedic_difference_dLwWTr",
     "brand_image_with_text_ywi6MG",
