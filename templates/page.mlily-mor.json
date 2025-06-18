@@ -505,6 +505,77 @@
         "inline_padding_m": false
       }
     },
+    "brand_tempur_product_cards_gjkY3M": {
+      "type": "brand-tempur-product-cards",
+      "blocks": {
+        "product_card_DgmYgQ": {
+          "type": "product_card",
+          "settings": {
+            "product": "",
+            "status": "Ends Tomorrow",
+            "discount": "",
+            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
+            "savings_text": "",
+            "button_text": "shop now",
+            "details_text": "",
+            "details_link": ""
+          }
+        },
+        "product_card_mNnYVz": {
+          "type": "product_card",
+          "settings": {
+            "product": "",
+            "status": "Ends Tomorrow",
+            "discount": "",
+            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
+            "savings_text": "",
+            "button_text": "shop now",
+            "details_text": "",
+            "details_link": ""
+          }
+        },
+        "product_card_nyx9YX": {
+          "type": "product_card",
+          "settings": {
+            "product": "",
+            "status": "Ends Tomorrow",
+            "discount": "",
+            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
+            "savings_text": "",
+            "button_text": "shop now",
+            "details_text": "",
+            "details_link": ""
+          }
+        },
+        "product_card_q8nqzF": {
+          "type": "product_card",
+          "settings": {
+            "product": "",
+            "status": "Ends Tomorrow",
+            "discount": "",
+            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
+            "savings_text": "",
+            "button_text": "shop now",
+            "details_text": "",
+            "details_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "product_card_DgmYgQ",
+        "product_card_mNnYVz",
+        "product_card_nyx9YX",
+        "product_card_q8nqzF"
+      ],
+      "name": "Tempur Product Cards",
+      "settings": {
+        "title": "Featuring our latest cool",
+        "sub_title": "Featuring our latest cool",
+        "background_color": "#1C1C1C",
+        "discount_color": "#FF0066",
+        "button_background": "#0066CC"
+      }
+    },
     "brand_image_with_text_ywi6MG": {
       "type": "brand-image-with-text",
       "blocks": {
@@ -664,77 +735,6 @@
       "name": "Service Cards",
       "settings": {
         "background_color": "#fafafa"
-      }
-    },
-    "brand_tempur_product_cards_gjkY3M": {
-      "type": "brand-tempur-product-cards",
-      "blocks": {
-        "product_card_DgmYgQ": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "status": "Ends Tomorrow",
-            "discount": "<p>Save 30%</p>",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "savings_text": "up to $1,450+ in savings",
-            "button_text": "shop now",
-            "details_text": "See Details > >",
-            "details_link": ""
-          }
-        },
-        "product_card_REWKpR": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "status": "Ends Tomorrow",
-            "discount": "<p>Save 30%</p>",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "savings_text": "up to $1,450+ in savings",
-            "button_text": "shop now",
-            "details_text": "See Details > >",
-            "details_link": ""
-          }
-        },
-        "product_card_n43mCM": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "status": "Ends Tomorrow",
-            "discount": "<p>Save 30%</p>",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "savings_text": "up to $1,450+ in savings",
-            "button_text": "shop now",
-            "details_text": "See Details > >",
-            "details_link": ""
-          }
-        },
-        "product_card_rYM3rk": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "status": "Ends Tomorrow",
-            "discount": "<p>Save 30%</p>",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "savings_text": "up to $1,450+ in savings",
-            "button_text": "shop now",
-            "details_text": "See Details > >",
-            "details_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "product_card_DgmYgQ",
-        "product_card_REWKpR",
-        "product_card_n43mCM",
-        "product_card_rYM3rk"
-      ],
-      "name": "Tempur Product Cards",
-      "settings": {
-        "title": "Featuring our latest cool",
-        "sub_title": "Featuring our latest cool",
-        "background_color": "#1C1C1C",
-        "discount_color": "#FF0066",
-        "button_background": "#0066CC"
       }
     }
   },
