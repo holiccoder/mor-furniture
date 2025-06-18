@@ -467,6 +467,30 @@
         "inline_padding_m": false
       }
     },
+    "brand_description_TPQ3Hr": {
+      "type": "brand-description",
+      "blocks": {
+        "banner_ceQpca": {
+          "type": "banner",
+          "settings": {
+            "banner_title": "You Dream. Together We Give.",
+            "banner_subtitle": "<p>Test a mattress. Get a qift. We'll make a donation. In 2023 alone,<br/>we raised over $1,500,000 for our partner charities.</p>",
+            "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
+            "banner_button_link": "",
+            "banner_button_text": "FIND A STORE>",
+            "is_text_button": true,
+            "show_button": true,
+            "content_position": "left"
+          }
+        }
+      },
+      "block_order": [
+        "banner_ceQpca"
+      ],
+      "settings": {
+        "theme_color": "#ffffff"
+      }
+    },
     "brand_review_slider_7gaFGE": {
       "type": "brand-review-slider",
       "blocks": {
@@ -554,29 +578,16 @@
         "padding_bottom": 0
       }
     },
-    "brand_description_TPQ3Hr": {
+    "brand_description_JRtJUk": {
       "type": "brand-description",
       "blocks": {
-        "banner_ceQpca": {
-          "type": "banner",
-          "settings": {
-            "banner_title": "You Dream. Together We Give.",
-            "banner_subtitle": "<p>Test a mattress. Get a qift. We'll make a donation. In 2023 alone,<br/>we raised over $1,500,000 for our partner charities.</p>",
-            "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
-            "banner_button_link": "",
-            "banner_button_text": "FIND A STORE>",
-            "is_text_button": true,
-            "show_button": true,
-            "content_position": "left"
-          }
-        },
-        "description_qG6RGN": {
+        "description_jR3mYK": {
           "type": "description",
           "settings": {
             "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.</p>"
           }
         },
-        "sleep_solution_nQBnA3": {
+        "sleep_solution_tWzQ4d": {
           "type": "sleep_solution",
           "settings": {
             "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, Tempur-Pedic® has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.<br/><br/><strong>Show More</strong></p>"
@@ -584,9 +595,8 @@
         }
       },
       "block_order": [
-        "banner_ceQpca",
-        "description_qG6RGN",
-        "sleep_solution_nQBnA3"
+        "description_jR3mYK",
+        "sleep_solution_tWzQ4d"
       ],
       "settings": {
         "theme_color": "#ffffff"
@@ -669,9 +679,10 @@
     "brand_image_with_text_3Dgrkm",
     "brand_image_with_text_aB7D3C",
     "brand_image_with_text_NF7eFT",
+    "brand_description_TPQ3Hr",
     "brand_review_slider_7gaFGE",
     "video_9XKdEt",
-    "brand_description_TPQ3Hr",
+    "brand_description_JRtJUk",
     "brand_service_cards_JVDtck"
   ]
 }
