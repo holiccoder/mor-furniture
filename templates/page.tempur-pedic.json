@@ -615,7 +615,7 @@
             "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
             "banner_button_link": "",
             "banner_button_text": "FIND A STORE>",
-            "is_text_button": false
+            "is_text_button": true
           }
         },
         "description_qG6RGN": {
@@ -637,7 +637,7 @@
         "sleep_solution_nQBnA3"
       ],
       "settings": {
-        "theme_color": "#2b2b2b"
+        "theme_color": "#ffffff"
       }
     },
     "brand_service_cards_JVDtck": {
