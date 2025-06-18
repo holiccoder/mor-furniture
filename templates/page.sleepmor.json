@@ -117,7 +117,8 @@
       "settings": {
         "heading": "WELCOME TO SHERWOOD",
         "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
-        "text_color": "#1a1b18"
+        "text_color": "#1a1b18",
+        "columns": 3
       }
     },
     "brand_image_with_text_jBxgCN": {
@@ -182,8 +183,8 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 0,
+        "padding_bottom": 0,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
@@ -238,8 +239,8 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 0,
+        "padding_bottom": 0,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
@@ -294,8 +295,8 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 0,
+        "padding_bottom": 0,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
@@ -350,8 +351,8 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 0,
+        "padding_bottom": 0,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
@@ -448,13 +449,27 @@
             "button_link": "",
             "button_style_secondary": false
           }
+        },
+        "title_EciKmR": {
+          "type": "title",
+          "settings": {
+            "title": "Customize your sleep"
+          }
+        },
+        "sub_title_q9Ky3Q": {
+          "type": "sub_title",
+          "settings": {
+            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.<br/></p>"
+          }
         }
       },
       "block_order": [
         "label_6AUQqX",
         "heading_D9cwCe",
         "text_n768im",
-        "button_gchrti"
+        "button_gchrti",
+        "title_EciKmR",
+        "sub_title_q9Ky3Q"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
@@ -524,10 +539,7 @@
         "review_9hmzCw"
       ],
       "name": "Review Slider",
-      "settings": {
-        "subheading": "Read our five-star reviews and see why customers love us!",
-        "heading": "Why Love Us"
-      }
+      "settings": {}
     },
     "brand_sleepmor_features_FphYmb": {
       "type": "brand-sleepmor-features",

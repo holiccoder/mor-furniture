@@ -71,37 +71,47 @@
         "feature_yH7ixD": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Materials Matter",
-            "description": "<p>From organic, sustainable fibers to innovative naturally derived foams, Sherwood searches the globe for sustainable materials that enhance comfort by eliminating waste and inefficiency in our manufacturing process. </p>"
+            "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
+            "title": "DO you experience ACHES & PAINS?",
+            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
           }
         },
-        "feature_yYXjgN": {
+        "feature_Kz6KJk": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Leading Edge Technology",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
+            "title": "DO you experience ACHES & PAINS?",
+            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
           }
         },
-        "feature_8Lw8pB": {
+        "feature_DX6gDP": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Comfort you can count on",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
+            "title": "DO you experience ACHES & PAINS?",
+            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
+          }
+        },
+        "feature_f8wrwe": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
+            "title": "DO you experience ACHES & PAINS?",
+            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
           }
         }
       },
       "block_order": [
         "feature_yH7ixD",
-        "feature_yYXjgN",
-        "feature_8Lw8pB"
+        "feature_Kz6KJk",
+        "feature_DX6gDP",
+        "feature_f8wrwe"
       ],
       "settings": {
         "heading": "SOLUTIONS FOR YOUR SLEEP PROBLEMS",
         "description": "",
-        "text_color": "#1a1b18"
+        "text_color": "#1a1b18",
+        "columns": 4
       }
     },
     "brand_image_with_text_jBxgCN": {
@@ -110,35 +120,31 @@
         "heading_T3iJWB": {
           "type": "heading",
           "settings": {
-            "heading": "STUDIO",
+            "heading": "TEMPUR - ActiveBreeze",
             "heading_size": "h1"
           }
         },
         "text_qziRL6": {
           "type": "text",
           "settings": {
-            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
-            "text_style": "body"
+            "text": "<h2>Delivers a sleep temperature range of </h2><h2>up to 30 degrees.</h2><p><br/>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/><br/></li></ul>",
+            "text_style": "subtitle"
           }
         },
         "button_KYcEBw": {
           "type": "button",
           "settings": {
-            "button_label": "shop now",
+            "button_label": "Learn more",
             "button_link": "",
             "button_style_secondary": false
           }
         },
-        "title_GEcxbi": {
-          "type": "title",
+        "button_CwkHX9": {
+          "type": "button",
           "settings": {
-            "title": "Customize your sleep"
-          }
-        },
-        "sub_title_JxP8pp": {
-          "type": "sub_title",
-          "settings": {
-            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.</p>"
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
           }
         }
       },
@@ -146,13 +152,12 @@
         "heading_T3iJWB",
         "text_qziRL6",
         "button_KYcEBw",
-        "title_GEcxbi",
-        "sub_title_JxP8pp"
+        "button_CwkHX9"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -166,8 +171,8 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 0,
+        "padding_bottom": 0,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
@@ -180,14 +185,14 @@
         "heading_arFmMJ": {
           "type": "heading",
           "settings": {
-            "heading": "RESERVE",
+            "heading": "Breeze®Collection",
             "heading_size": "h1"
           }
         },
         "text_WAg8kT": {
           "type": "text",
           "settings": {
-            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
+            "text": "<h2>Feels up to 10° cooler* all night long.</h2><p></p><p>eaturing our latest cooling technologies, the TEMPUR-Breeze\" collection delivers trulycooler sleep* with our exclusive Pure Cool\" material lthat can help pull heat away fromyour body so you sleep cool all night long.<br/></p><ul><li>Made with TEMPUR-Materia!\"</li><li>Pressure Relief</li><li>eMotion Cancellation</li><li>Cooling Technology</li></ul>",
             "text_style": "body"
           }
         },
@@ -208,7 +213,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "image": "shopify://shop_images/3_2x_8e3214bd-ddbb-4ffc-ad6d-8396e10e7b2a.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -222,8 +227,8 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 0,
+        "padding_bottom": 0,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
@@ -236,14 +241,14 @@
         "heading_9UXJHK": {
           "type": "heading",
           "settings": {
-            "heading": "LUX ESTATE",
+            "heading": "Adapt® Collection",
             "heading_size": "h1"
           }
         },
         "text_Gw7zAB": {
           "type": "text",
           "settings": {
-            "text": "<p>Every mattress in the Lux Estate Collection provides an elevated level ofsupport by combining our exclusive TEMPUR-indulge\" Memory Foam andIntelliCoile innersprings to provide supportive pressure relief night after night.</p>",
+            "text": "<h2>Tempur-Pedic's most pressure-relieving collection ever.<br/></h2><p>The TEMPUR-Adapt collection features the latest advancements in one-of-a-kind,infinitely adaptable,and body-conforming TEMPUR-Material\"_for exceptional pressure relief to reduce aches and pains and help you get your best night's sleep<br/></p><ul><li>Made with TEMPUR-Materia!\"</li><li>Pressure Relief</li><li>Motion Cancellation<br/><br/></li></ul>",
             "text_style": "body"
           }
         },
@@ -264,7 +269,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "image": "shopify://shop_images/2_2x_22648e9c-eb81-4313-b47c-32295765781d.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -278,178 +283,211 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 0,
+        "padding_bottom": 0,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
       }
     },
-    "brand_image_with_text_6GhTJa": {
-      "type": "brand-image-with-text",
+    "brand_tempur_product_cards_pEr34H": {
+      "type": "brand-tempur-product-cards",
       "blocks": {
-        "heading_y7hGww": {
-          "type": "heading",
+        "product_card_FCYGrU": {
+          "type": "product_card",
           "settings": {
-            "heading": "ESTATE",
-            "heading_size": "h1"
+            "product": "",
+            "product_image": "shopify://shop_images/Sheets_Bundle_2x_24aba5c2-e26e-48d5-be65-0548d102b74c.png",
+            "status": "Ends Tomorrow",
+            "discount": "<p>Save 30%</p>",
+            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
+            "savings_text": "up to $1,450+ in savings",
+            "button_text": "shop now",
+            "details_text": "See Details > >",
+            "details_link": ""
           }
         },
-        "text_MEcfCz": {
-          "type": "text",
+        "product_card_87cYgi": {
+          "type": "product_card",
           "settings": {
-            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
-            "text_style": "body"
+            "product": "",
+            "product_image": "shopify://shop_images/Cloud_mattress_with_bag_leaning_against_it_2x_56bf262f-943b-470b-b488-14cb2b2dee68.png",
+            "status": "Ends Tomorrow",
+            "discount": "<p>Save 30%</p>",
+            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
+            "savings_text": "up to $1,450+ in savings",
+            "button_text": "shop now",
+            "details_text": "See Details > >",
+            "details_link": ""
           }
         },
-        "button_zB4FbR": {
-          "type": "button",
+        "product_card_LnALea": {
+          "type": "product_card",
           "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
+            "product": "",
+            "product_image": "shopify://shop_images/Bundle_And_Save_300_accessories_sheets_and_pillows_2x_d45ecbb6-a8dc-488f-9d36-38387db0b6c4.png",
+            "status": "Ends Tomorrow",
+            "discount": "<p>Save 30%</p>",
+            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
+            "savings_text": "up to $1,450+ in savings",
+            "button_text": "shop now",
+            "details_text": "See Details > >",
+            "details_link": ""
+          }
+        },
+        "product_card_6HjGU7": {
+          "type": "product_card",
+          "settings": {
+            "product": "",
+            "product_image": "shopify://shop_images/Two_TEMPUR-Cloud_Pillows_2x_db190a1c-0eef-4d8e-9a29-36cc435f3c24.png",
+            "status": "Ends Tomorrow",
+            "discount": "<p>Save 30%</p>",
+            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
+            "savings_text": "up to $1,450+ in savings",
+            "button_text": "shop now",
+            "details_text": "See Details > >",
+            "details_link": ""
           }
         }
       },
       "block_order": [
-        "heading_y7hGww",
-        "text_MEcfCz",
-        "button_zB4FbR"
+        "product_card_FCYGrU",
+        "product_card_87cYgi",
+        "product_card_LnALea",
+        "product_card_6HjGU7"
       ],
-      "name": "t:sections.image-with-text.presets.name",
+      "name": "Tempur Product Cards",
       "settings": {
-        "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
+        "title": "Featuring our latest cool",
+        "sub_title": "Featuring our latest cool",
+        "background_color": "#1c1c1c",
+        "discount_color": "#ff0066",
+        "button_background": "#0086b2"
       }
     },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
       "settings": {
         "url": "",
-        "image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png",
-        "mobile_image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png"
+        "image": "shopify://shop_images/5-_2x_3a21ecf1-da9b-4813-81f2-119783ea9e77.png",
+        "mobile_image": "shopify://shop_images/5-_2x_3a21ecf1-da9b-4813-81f2-119783ea9e77.png"
       }
     },
-    "brand_product_with_button_X4zje3": {
-      "type": "brand-product-with-button",
+    "brand_tempur_mattress_hero_bdekib": {
+      "type": "brand-tempur-mattress-hero",
+      "name": "Tempur Mattress Hero",
+      "settings": {
+        "background_image": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_7ea60ec1-7076-4d6c-a5e9-7ccdfbb48527.png",
+        "title": "A Mattress Like No Other",
+        "description": "<p>This isn't ordinary memory foam. TEMPUR-Material\" provides<br/><strong>unparalleled pressure relief and motion cancellation</strong> - to<br/>help you fall asleep faster and stay asleep longer.</p>",
+        "description_suffix": "",
+        "tagline": "Great Things Happen With Extraordinary Sleep"
+      }
+    },
+    "brand_tempur_pedic_difference_dLwWTr": {
+      "type": "brand-tempur-pedic-difference",
       "blocks": {
-        "product_card_9Yd4ee": {
-          "type": "product_card",
+        "heading_TFQWLd": {
+          "type": "heading",
           "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
-            "button_text": ""
+            "title": "<p>Discover the<br/>Tempur-Pedic® Difference</p>"
           }
         },
-        "product_card_iMm6Y9": {
-          "type": "product_card",
+        "card_PpqE3p": {
+          "type": "card",
           "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
-            "button_text": ""
+            "title": "One-of-a-Kind Materials",
+            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
+            "link_text": "Discover the Difference",
+            "link": "",
+            "image": "shopify://shop_images/Woman_Lying_on_Her_Breeze_mattress_2x_098af09b-389f-43f4-b792-02cf88173a2a.png"
           }
         },
-        "product_card_njh4JT": {
-          "type": "product_card",
+        "card_4aiaT3": {
+          "type": "card",
           "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
-            "button_text": ""
+            "title": "One-of-a-Kind Materials",
+            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
+            "link_text": "Discover the Difference",
+            "link": "",
+            "image": "shopify://shop_images/Pro_and_Luxe_breeze_mattresses_stacked_on_top_of_one_another_2x_9e655c5f-a76e-4cd4-8484-c6c23ea17402.png"
+          }
+        },
+        "card_BRnrjJ": {
+          "type": "card",
+          "settings": {
+            "title": "One-of-a-Kind Materials",
+            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
+            "link_text": "Discover the Difference",
+            "link": "",
+            "image": "shopify://shop_images/Cutaway_showing_LuxeBreeze_Soft_Layers_2x_9e727003-36d8-429e-a46d-b019cfc63d6b.png"
+          }
+        },
+        "card_yXhMrA": {
+          "type": "card",
+          "settings": {
+            "title": "One-of-a-Kind Materials",
+            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
+            "link_text": "Discover the Difference",
+            "link": "",
+            "image": "shopify://shop_images/level_view_of_the_Tempur-LuxeAdapt_Soft_mattress_2x_76db3394-3c32-4376-a264-009b22d7048a.png"
+          }
+        },
+        "button_jcDKP8": {
+          "type": "button",
+          "settings": {
+            "text": "Learn More",
+            "link": ""
           }
         }
       },
       "block_order": [
-        "product_card_9Yd4ee",
-        "product_card_iMm6Y9",
-        "product_card_njh4JT"
+        "heading_TFQWLd",
+        "card_PpqE3p",
+        "card_4aiaT3",
+        "card_BRnrjJ",
+        "card_yXhMrA",
+        "button_jcDKP8"
       ],
+      "name": "Tempur-Pedic Difference",
       "settings": {
-        "heading": "Customize your sleep",
-        "subheading": "",
-        "theme_color": "#1e4f91"
-      }
-    },
-    "brand_sleepmor_banner_3pppym": {
-      "type": "brand-sleepmor-banner",
-      "name": "SleepMor Banner",
-      "settings": {
-        "background_image": "shopify://shop_images/s-_13.png",
-        "background_image_mobile": "shopify://shop_images/s-_13.png",
-        "logo": "shopify://shop_images/1_110x_2x_fd1cb5a4-e01b-48fc-9e20-27c8bd9b930a.png",
-        "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
+        "accent_color": "#2f5d8a",
+        "button_color": "#0086b2"
       }
     },
     "brand_image_with_text_ywi6MG": {
       "type": "brand-image-with-text",
       "blocks": {
-        "label_6AUQqX": {
-          "type": "label",
-          "settings": {
-            "label": "<p>Our Quality</p>"
-          }
-        },
         "heading_D9cwCe": {
           "type": "heading",
           "settings": {
-            "heading": "ESTATE",
+            "heading": "WHY TEMPUR-PEDIC®?",
             "heading_size": "h1"
           }
         },
         "text_n768im": {
           "type": "text",
           "settings": {
-            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
+            "text": "<p>Crafted to help you achieve the deeply comfortable. Customizable<br/>rest you deserve. Tempur-Pedic is sleep, perfected.</p>",
             "text_style": "body"
-          }
-        },
-        "button_gchrti": {
-          "type": "button",
-          "settings": {
-            "button_label": "learn more",
-            "button_link": "",
-            "button_style_secondary": false
           }
         }
       },
       "block_order": [
-        "label_6AUQqX",
         "heading_D9cwCe",
-        "text_n768im",
-        "button_gchrti"
+        "text_n768im"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "image": "shopify://shop_images/A_woman_in_bed_stretching._2x_8d16eb7f-112b-465f-a199-4b483f6779f6.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
-        "desktop_content_position": "top",
+        "desktop_content_position": "middle",
         "desktop_image_position": "stretch",
         "custom_width": false,
         "page_width": 1440,
@@ -457,8 +495,8 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 0,
+        "padding_bottom": 40,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
@@ -471,7 +509,7 @@
         "review_3qxqCA": {
           "type": "review",
           "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
             "title": "Best mattress ever",
             "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
             "author": "-Zack A.",
@@ -479,96 +517,105 @@
             "text_color": ""
           }
         },
-        "review_nQXqqV": {
+        "review_AyzybC": {
           "type": "review",
           "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Amazing Mattress",
-            "content": "\"Had this bed for almost a year now! Love the color and the amount of storage space.\"",
-            "author": "-Michelle B.",
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
+            "title": "Best mattress ever",
+            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
+            "author": "-Zack A.",
             "card_background_color": "",
             "text_color": ""
           }
         },
-        "review_9hmzCw": {
+        "review_gtHLac": {
           "type": "review",
           "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Love my new Purple Hybrid Mattress",
-            "content": "\"Ordered the Oracle collection in a special configuration and it looks great. Super comfortable and supportive right from the get go though I know it’ll soften up a little. Super happy with it.\"",
-            "author": "- Linda A.",
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
+            "title": "Best mattress ever",
+            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
+            "author": "-Zack A.",
             "card_background_color": "",
             "text_color": ""
+          }
+        },
+        "review_Un6MgU": {
+          "type": "review",
+          "settings": {
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
+            "title": "Best mattress ever",
+            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
+            "author": "-Zack A.",
+            "card_background_color": "",
+            "text_color": ""
+          }
+        },
+        "heading_t73DwW": {
+          "type": "heading",
+          "settings": {
+            "heading": "95% OF TEMPUR-PEDIC® OWNERS WOULDRECOMMEND THEIR MATTRESS*"
           }
         }
       },
       "block_order": [
         "review_3qxqCA",
-        "review_nQXqqV",
-        "review_9hmzCw"
+        "review_AyzybC",
+        "review_gtHLac",
+        "review_Un6MgU",
+        "heading_t73DwW"
       ],
       "name": "Review Slider",
-      "settings": {
-        "subheading": "Read our five-star reviews and see why customers love us!",
-        "heading": "Why Love Us"
-      }
+      "settings": {}
     },
-    "brand_sleepmor_features_FphYmb": {
-      "type": "brand-sleepmor-features",
+    "brand_tempur_mattress_awards_wHNDTW": {
+      "type": "brand-tempur-mattress-awards",
       "blocks": {
-        "feature_B3x94g": {
-          "type": "feature",
+        "column_fcDjDC": {
+          "type": "column",
           "settings": {
-            "icon": "shopify://shop_images/Credit_Card_Icon_2x_69a93ee6-0892-4a96-9337-835456db6100.png",
-            "title": "MOR CREDIT",
-            "desc": "Get a decision in seconds\nwith no impact to your credit score."
+            "award_icon": "shopify://shop_images/1_Most_Highly_Recommended_2x_c62133db-a8b8-40d7-bffa-dab4621de94e.png",
+            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
           }
         },
-        "feature_dLrtBV": {
-          "type": "feature",
+        "column_pfaCzF": {
+          "type": "column",
           "settings": {
-            "icon": "shopify://shop_images/shopping_on_mobile_device_icon_2x_2c48ed5f-9846-4dec-8123-874615a354eb.png",
-            "title": "PRICE GUARANTEE",
-            "desc": "Get a 30-Day Price Guarantee & our Double the Difference Guarantee."
+            "award_icon": "shopify://shop_images/JD_Power_Award_Trophies_2024_2x_10858e8f-867c-46b6-b79a-0bd7ccec9a59.png",
+            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
           }
         },
-        "feature_Gxaptg": {
-          "type": "feature",
+        "column_NPedXR": {
+          "type": "column",
           "settings": {
-            "icon": "shopify://shop_images/2x_61f3ac01-77cf-42b7-8317-41c861584694.png",
-            "title": "FURNITURE PROTECTION",
-            "desc": "Life happens. Protect your investment with SafeGuard."
-          }
-        },
-        "feature_GVCJxg": {
-          "type": "feature",
-          "settings": {
-            "icon": "shopify://shop_images/customer_service_icon_2x_612e93ac-8ac4-45b7-99fa-48e47c284687.png",
-            "title": "CUSTOMER SERVICE",
-            "desc": "In-house design professionals turn your house into your dream home."
+            "award_icon": "shopify://shop_images/Certified_Space_Technology_2x_b1d599b0-f6ac-4895-bf1c-7a3d7e8b93ea.png",
+            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
           }
         }
       },
       "block_order": [
-        "feature_B3x94g",
-        "feature_dLrtBV",
-        "feature_Gxaptg",
-        "feature_GVCJxg"
+        "column_fcDjDC",
+        "column_pfaCzF",
+        "column_NPedXR"
       ],
-      "name": "Sleep Mor Features",
+      "name": "Tempur Mattress Awards",
       "settings": {
-        "background_image": "shopify://shop_images/40.png",
-        "mobile_background_image": "shopify://shop_images/40.png"
+        "heading": "America's #1 Mattress Brand",
+        "subheading": "Tempur-Pedic* is the most-awarded company in the history of the J.D. Power Mattress Satisfaction Study.",
+        "description": "<p>+ Tempur-Padic* has won more awards than any other brand in the .D, Power U's, Mattress Satislaction Studies from 2017-2024which measure customers' satisfaction with mattresses, Visit idpowercom/awards for more information.</p>"
       }
     },
     "brand_description_TPQ3Hr": {
       "type": "brand-description",
       "blocks": {
-        "full_width_button_Rh7ABV": {
-          "type": "full_width_button",
+        "banner_ceQpca": {
+          "type": "banner",
           "settings": {
-            "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
-            "button_link": ""
+            "banner_title": "You Dream. Together We Give.",
+            "banner_subtitle": "<p>Test a mattress. Get a qift. We'll make a donation. In 2023 alone,<br/>we raised over $1,500,000 for our partner charities.</p>",
+            "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
+            "banner_button_link": "",
+            "banner_button_text": "FIND A STORE>",
+            "is_text_button": true
           }
         },
         "description_qG6RGN": {
@@ -585,12 +632,12 @@
         }
       },
       "block_order": [
-        "full_width_button_Rh7ABV",
+        "banner_ceQpca",
         "description_qG6RGN",
         "sleep_solution_nQBnA3"
       ],
       "settings": {
-        "theme_color": "#2b2b2b"
+        "theme_color": "#ffffff"
       }
     },
     "brand_service_cards_JVDtck": {
@@ -666,13 +713,13 @@
     "brand_image_with_text_jBxgCN",
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_RMUBRJ",
-    "brand_image_with_text_6GhTJa",
+    "brand_tempur_product_cards_pEr34H",
     "brand_pay_UPiPbk",
-    "brand_product_with_button_X4zje3",
-    "brand_sleepmor_banner_3pppym",
+    "brand_tempur_mattress_hero_bdekib",
+    "brand_tempur_pedic_difference_dLwWTr",
     "brand_image_with_text_ywi6MG",
     "brand_review_slider_7gaFGE",
-    "brand_sleepmor_features_FphYmb",
+    "brand_tempur_mattress_awards_wHNDTW",
     "brand_description_TPQ3Hr",
     "brand_service_cards_JVDtck"
   ]

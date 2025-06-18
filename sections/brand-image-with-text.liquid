@@ -27,7 +27,6 @@
   .brand-image-with-text .image-with-text__heading{
     color: var(--theme-color);
     font-family: var(--font-heading-family);
-    text-transform: uppercase;
   }
   .brand-image-with-text .button1 {
     background: var(--theme-color);
@@ -64,6 +63,9 @@
   }
   .brand-image-with-text .image-with-text__label {
     font-family:'Avenir Next LT Pro It';
+  }
+  .brand-image-with-text .image-with-text__text h2{
+    margin: 0;
   }
   @media screen and (min-width: 769px) {
     .section-{{ section.id }}-padding {
@@ -179,7 +181,7 @@
                     {{ block.settings.caption | escape }}
                   </p>
                 {%- when 'text' -%}
-                  <div class="fs-16 image-with-text__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
+                  <div class="fs-16 image-with-text__text rte" {{ block.shopify_attributes }}>
                     {{ block.settings.text }}
                   </div>
                 {% comment %} {%- when 'button' -%}
@@ -470,7 +472,7 @@
       "step": 4,
       "unit": "px",
       "label": "t:sections.all.padding.padding_top",
-      "default": 36
+      "default": 0
     },
     {
       "type": "range",
@@ -480,7 +482,7 @@
       "step": 4,
       "unit": "px",
       "label": "t:sections.all.padding.padding_bottom",
-      "default": 36
+      "default": 0
     },
     {
       "type": "checkbox",
