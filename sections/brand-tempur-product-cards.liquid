@@ -97,21 +97,20 @@
   }
 
   .brand-tempur-product-cards__button {
-    background-color: {{ section.settings.button_background }};
-    color: white;
-    border: none;
+    border: 1px solid {{ section.settings.button_background }};
+    color: {{ section.settings.button_background }};
     border-radius: 0.4rem;
     padding: 1rem 3rem;
     text-decoration: none;
     text-transform: lowercase;
     margin-bottom: 2rem;
-    transition: opacity 0.3s ease;
+    transition: all 0.3s ease;
   }
 
   .brand-tempur-product-cards__button:hover {
-    opacity: 0.9;
+    background-color: {{ section.settings.button_background }};
+    color: white;
   }
-
   .brand-tempur-product-cards__details {
     color: {{ section.settings.button_background }};
     text-decoration: none;
@@ -254,7 +253,7 @@
         {
           "type": "product",
           "id": "product",
-          "label": "Label"
+          "label": "Product"
         },
         {
           "type": "image_picker",

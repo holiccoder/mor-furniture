@@ -63,6 +63,7 @@
   }
   .brand-image-with-text .image-with-text__label {
     font-family:'Avenir Next LT Pro It';
+    color: var(--color);
   }
   .brand-image-with-text .image-with-text__text h2{
     margin: 0;
@@ -167,7 +168,7 @@
             {%- for block in section.blocks -%}
               {% case block.type %}
               {%- when 'label' -%}
-                <div class="image-with-text__text image-with-text__text--caption image-with-text__label fs-26" {{ block.shopify_attributes }}>
+                <div class="image-with-text__text image-with-text__text--caption image-with-text__label fs-26" style="--color: {{ block.settings.label_color }};" {{ block.shopify_attributes }}>
                   {{ block.settings.label }}
                 </div>
                 {%- when 'heading' -%}
@@ -558,6 +559,11 @@
           "type": "richtext",
           "id": "label",
           "label": "Label"
+        },
+        {
+          "type": "color",
+          "id": "label_color",
+          "label": "Color"
         }
       ]
     },
