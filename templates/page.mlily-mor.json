@@ -78,7 +78,8 @@
       "settings": {
         "banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_152b9fd9-cc9f-41af-befe-882b4dfcd9ca.png",
         "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
-        "banner_item-background": "#f7f7f7"
+        "banner_item-background": "rgba(0,0,0,0)",
+        "banner_item-text-color": ""
       }
     },
     "brand_features_YtbpzR": {
@@ -118,6 +119,7 @@
         "heading": "WELCOME TO SHERWOOD",
         "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
         "text_color": "#1a1b18",
+        "card_background_color": "#f7f7f7",
         "columns": 3
       }
     },
@@ -139,6 +141,14 @@
           }
         },
         "button_KYcEBw": {
+          "type": "button",
+          "settings": {
+            "button_label": "learn more",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        },
+        "button_DAMgPm": {
           "type": "button",
           "settings": {
             "button_label": "shop now",
@@ -163,12 +173,14 @@
         "heading_T3iJWB",
         "text_qziRL6",
         "button_KYcEBw",
+        "button_DAMgPm",
         "title_GEcxbi",
         "sub_title_JxP8pp"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "theme_color": "#2b2b2b",
+        "theme_color": "#004194",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -224,7 +236,8 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "theme_color": "#2b2b2b",
+        "theme_color": "#004194",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -280,7 +293,8 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "theme_color": "#2b2b2b",
+        "theme_color": "#004194",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -303,24 +317,40 @@
         "inline_padding_m": false
       }
     },
-    "brand_image_with_text_6GhTJa": {
+    "brand_pay_UPiPbk": {
+      "type": "brand-pay",
+      "settings": {
+        "url": "",
+        "image": "shopify://shop_images/4-_2x_3b914504-3af1-4c37-a569-41ee7aaa98fb.png",
+        "mobile_image": "shopify://shop_images/4-_2x_3b914504-3af1-4c37-a569-41ee7aaa98fb.png"
+      }
+    },
+    "brand_image_with_text_tHja7e": {
       "type": "brand-image-with-text",
       "blocks": {
-        "heading_y7hGww": {
+        "heading_MPe6Eh": {
           "type": "heading",
           "settings": {
-            "heading": "ESTATE",
+            "heading": "LUX ESTATE",
             "heading_size": "h1"
           }
         },
-        "text_MEcfCz": {
+        "text_XMgmz3": {
           "type": "text",
           "settings": {
-            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
+            "text": "<p>Every mattress in the Lux Estate Collection provides an elevated level ofsupport by combining our exclusive TEMPUR-indulge\" Memory Foam andIntelliCoile innersprings to provide supportive pressure relief night after night.</p>",
             "text_style": "body"
           }
         },
-        "button_zB4FbR": {
+        "button_w3h8mH": {
+          "type": "button",
+          "settings": {
+            "button_label": "learn more",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        },
+        "button_MnX8iP": {
           "type": "button",
           "settings": {
             "button_label": "shop now",
@@ -330,13 +360,72 @@
         }
       },
       "block_order": [
-        "heading_y7hGww",
-        "text_MEcfCz",
-        "button_zB4FbR"
+        "heading_MPe6Eh",
+        "text_XMgmz3",
+        "button_w3h8mH",
+        "button_MnX8iP"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "theme_color": "#2b2b2b",
+        "theme_color": "#004194",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_rRDrTh": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_GTxLaf": {
+          "type": "heading",
+          "settings": {
+            "heading": "LUX ESTATE",
+            "heading_size": "h1"
+          }
+        },
+        "text_ihM4e4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Every mattress in the Lux Estate Collection provides an elevated level ofsupport by combining our exclusive TEMPUR-indulge\" Memory Foam andIntelliCoile innersprings to provide supportive pressure relief night after night.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_wKkKyc": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_GTxLaf",
+        "text_ihM4e4",
+        "button_wKkKyc"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#004194",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -359,12 +448,61 @@
         "inline_padding_m": false
       }
     },
-    "brand_pay_UPiPbk": {
-      "type": "brand-pay",
+    "brand_image_with_text_fUR67W": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_nqQkCE": {
+          "type": "heading",
+          "settings": {
+            "heading": "LUX ESTATE",
+            "heading_size": "h1"
+          }
+        },
+        "text_n3Py6q": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Every mattress in the Lux Estate Collection provides an elevated level ofsupport by combining our exclusive TEMPUR-indulge\" Memory Foam andIntelliCoile innersprings to provide supportive pressure relief night after night.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_PYiPGF": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_nqQkCE",
+        "text_n3Py6q",
+        "button_PYiPGF"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "url": "",
-        "image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png",
-        "mobile_image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png"
+        "theme_color": "#004194",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
       }
     },
     "brand_product_with_button_X4zje3": {
@@ -474,6 +612,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -694,8 +833,10 @@
     "brand_image_with_text_jBxgCN",
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_RMUBRJ",
-    "brand_image_with_text_6GhTJa",
     "brand_pay_UPiPbk",
+    "brand_image_with_text_tHja7e",
+    "brand_image_with_text_rRDrTh",
+    "brand_image_with_text_fUR67W",
     "brand_product_with_button_X4zje3",
     "brand_sleepmor_banner_3pppym",
     "brand_image_with_text_ywi6MG",
