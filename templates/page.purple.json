@@ -399,7 +399,7 @@
         "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
         "height": "adapt",
         "desktop_image_width": "medium",
-        "layout": "text_first",
+        "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
         "desktop_content_position": "top",
@@ -452,11 +452,11 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
+        "background_color": "#efe8f5",
         "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
         "height": "adapt",
         "desktop_image_width": "medium",
-        "layout": "image_first",
+        "layout": "text_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
         "desktop_content_position": "top",
@@ -587,6 +587,56 @@
         "padding_bottom": 48
       }
     },
+    "brand_purple_trusted_stats_URGcTa": {
+      "type": "brand-purple-trusted-stats",
+      "blocks": {
+        "stat_BLM383": {
+          "type": "stat",
+          "settings": {
+            "icon": "shopify://shop_images/pain_icon_2x_96d78ae1-9c70-4494-8eb4-d38adf616746.png",
+            "value": "40%",
+            "label": "Reduction in pain",
+            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+          }
+        },
+        "stat_LBND8J": {
+          "type": "stat",
+          "settings": {
+            "icon": "shopify://shop_images/cooling_icon_2x_7f0e416b-662b-47ae-b791-52d5c5f79cf6.png",
+            "value": "UP TO 4X",
+            "label": "Reduction in pain",
+            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+          }
+        },
+        "stat_R4mD3k": {
+          "type": "stat",
+          "settings": {
+            "icon": "shopify://shop_images/night_icon_2x_a0760a88-6fd1-4aeb-8bd5-1607635037b0.png",
+            "value": "21%",
+            "label": "Reduction in pain",
+            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+          }
+        }
+      },
+      "block_order": [
+        "stat_BLM383",
+        "stat_LBND8J",
+        "stat_R4mD3k"
+      ],
+      "name": "Trusted Stats",
+      "settings": {
+        "title": "Trusted by 12.6 million sleepers",
+        "background_color": "#F8F3FF",
+        "title_color": "#2D1657",
+        "card_background_color": "#F3E9FF",
+        "icon_color": "#6B4199",
+        "value_color": "#6B4199",
+        "label_color": "#6B4199",
+        "description_color": "#1F1A5D",
+        "footnote_color": "#666666",
+        "footnote": "<p>*Based on independent studies conducted with Purple's Restore Collection mattresses and competitors.</p>"
+      }
+    },
     "brand_description_JRtJUk": {
       "type": "brand-description",
       "blocks": {
@@ -691,6 +741,7 @@
     "brand_description_TPQ3Hr",
     "brand_review_slider_7gaFGE",
     "video_9XKdEt",
+    "brand_purple_trusted_stats_URGcTa",
     "brand_description_JRtJUk",
     "brand_service_cards_JVDtck"
   ]
