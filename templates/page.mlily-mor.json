@@ -511,7 +511,7 @@
         "product_card_DgmYgQ": {
           "type": "product_card",
           "settings": {
-            "product": "",
+            "product": "test-customized-product",
             "status": "Ends Tomorrow",
             "discount": "",
             "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
@@ -571,9 +571,9 @@
       "settings": {
         "title": "Featuring our latest cool",
         "sub_title": "Featuring our latest cool",
-        "background_color": "#1C1C1C",
-        "discount_color": "#FF0066",
-        "button_background": "#0066CC"
+        "background_color": "#1c1c1c",
+        "discount_color": "#ff0066",
+        "button_background": "#0066cc"
       }
     },
     "brand_image_with_text_ywi6MG": {
