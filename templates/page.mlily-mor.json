@@ -505,58 +505,6 @@
         "inline_padding_m": false
       }
     },
-    "brand_product_with_button_X4zje3": {
-      "type": "brand-product-with-button",
-      "blocks": {
-        "product_card_9Yd4ee": {
-          "type": "product_card",
-          "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
-            "button_text": ""
-          }
-        },
-        "product_card_iMm6Y9": {
-          "type": "product_card",
-          "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
-            "button_text": ""
-          }
-        },
-        "product_card_njh4JT": {
-          "type": "product_card",
-          "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
-            "button_text": ""
-          }
-        }
-      },
-      "block_order": [
-        "product_card_9Yd4ee",
-        "product_card_iMm6Y9",
-        "product_card_njh4JT"
-      ],
-      "settings": {
-        "heading": "Customize your sleep",
-        "subheading": "",
-        "theme_color": "#1e4f91"
-      }
-    },
-    "brand_sleepmor_banner_3pppym": {
-      "type": "brand-sleepmor-banner",
-      "name": "SleepMor Banner",
-      "settings": {
-        "background_image": "shopify://shop_images/s-_13.png",
-        "background_image_mobile": "shopify://shop_images/s-_13.png",
-        "logo": "shopify://shop_images/1_110x_2x_fd1cb5a4-e01b-48fc-9e20-27c8bd9b930a.png",
-        "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
-      }
-    },
     "brand_image_with_text_ywi6MG": {
       "type": "brand-image-with-text",
       "blocks": {
@@ -757,7 +705,7 @@
         "sleep_solution_nQBnA3"
       ],
       "settings": {
-        "theme_color": "#2b2b2b"
+        "theme_color": "#004194"
       }
     },
     "brand_service_cards_JVDtck": {
@@ -837,8 +785,6 @@
     "brand_image_with_text_tHja7e",
     "brand_image_with_text_rRDrTh",
     "brand_image_with_text_fUR67W",
-    "brand_product_with_button_X4zje3",
-    "brand_sleepmor_banner_3pppym",
     "brand_image_with_text_ywi6MG",
     "brand_review_slider_7gaFGE",
     "brand_sleepmor_features_FphYmb",
