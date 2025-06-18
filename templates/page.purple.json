@@ -538,6 +538,21 @@
       "name": "Review Slider",
       "settings": {}
     },
+    "video_9XKdEt": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "description": "",
+        "full_width": true,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "brand_tempur_mattress_awards_wHNDTW": {
       "type": "brand-tempur-mattress-awards",
       "blocks": {
@@ -691,6 +706,7 @@
     "brand_image_with_text_aB7D3C",
     "brand_image_with_text_NF7eFT",
     "brand_review_slider_7gaFGE",
+    "video_9XKdEt",
     "brand_tempur_mattress_awards_wHNDTW",
     "brand_description_TPQ3Hr",
     "brand_service_cards_JVDtck"
