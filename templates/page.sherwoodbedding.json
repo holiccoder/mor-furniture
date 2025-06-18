@@ -357,7 +357,6 @@
         "product_XVVCp4": {
           "type": "product",
           "settings": {
-            "subtext_color": "#0086b3",
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
             "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
@@ -368,7 +367,6 @@
         "product_6aXCKk": {
           "type": "product",
           "settings": {
-            "subtext_color": "#0086b3",
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
             "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
@@ -379,7 +377,6 @@
         "product_xM7y69": {
           "type": "product",
           "settings": {
-            "subtext_color": "#0086b3",
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
             "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
@@ -397,7 +394,12 @@
         "voted_banner_heading": "",
         "voted_banner_subtext": "",
         "voted_heading": "Featuring our latest cool",
-        "voted_subtext": "Featuring our latest cool"
+        "voted_subtext": "Featuring our latest cool",
+        "section_background_image": "shopify://shop_images/583_2x_1.png",
+        "section_mobile_background_image": "shopify://shop_images/583_2x_1.png",
+        "section_background_color": "",
+        "button_background_color": "#1a293a",
+        "subtext_color": "#0086b3"
       }
     },
     "video_fEtVmD": {
@@ -555,7 +557,9 @@
             "banner": "shopify://shop_images/40.png",
             "banner_button_link": "",
             "banner_button_text": "Find a store",
-            "is_text_button": false
+            "is_text_button": false,
+            "show_button": true,
+            "content_position": "left"
           }
         },
         "description_qG6RGN": {
