@@ -155,27 +155,13 @@
             "button_link": "",
             "button_style_secondary": false
           }
-        },
-        "title_GEcxbi": {
-          "type": "title",
-          "settings": {
-            "title": "Customize your sleep"
-          }
-        },
-        "sub_title_JxP8pp": {
-          "type": "sub_title",
-          "settings": {
-            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.</p>"
-          }
         }
       },
       "block_order": [
         "heading_T3iJWB",
         "text_qziRL6",
         "button_KYcEBw",
-        "button_DAMgPm",
-        "title_GEcxbi",
-        "sub_title_JxP8pp"
+        "button_DAMgPm"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
@@ -512,49 +498,7 @@
           "type": "product_card",
           "settings": {
             "product": "test-customized-product",
-            "product_image": "shopify://shop_images/Meadow_Panel_Bed_w_Storage_in_Brown_Front.jpg",
-            "status": "Ends Tomorrow",
-            "discount": "",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "savings_text": "",
-            "button_text": "shop now",
-            "details_text": "",
-            "details_link": ""
-          }
-        },
-        "product_card_4QCVip": {
-          "type": "product_card",
-          "settings": {
-            "product": "test-customized-product",
-            "product_image": "shopify://shop_images/Meadow_Panel_Bed_w_Storage_in_Brown_Front.jpg",
-            "status": "Ends Tomorrow",
-            "discount": "",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "savings_text": "",
-            "button_text": "shop now",
-            "details_text": "",
-            "details_link": ""
-          }
-        },
-        "product_card_4Yd4rF": {
-          "type": "product_card",
-          "settings": {
-            "product": "test-customized-product",
-            "product_image": "shopify://shop_images/Meadow_Panel_Bed_w_Storage_in_Brown_Front.jpg",
-            "status": "Ends Tomorrow",
-            "discount": "",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "savings_text": "",
-            "button_text": "shop now",
-            "details_text": "",
-            "details_link": ""
-          }
-        },
-        "product_card_CJDJJq": {
-          "type": "product_card",
-          "settings": {
-            "product": "test-customized-product",
-            "product_image": "shopify://shop_images/Meadow_Panel_Bed_w_Storage_in_Brown_Front.jpg",
+            "product_image": "shopify://shop_images/Bundle_And_Save_300_accessories_sheets_and_pillows_2x_d45ecbb6-a8dc-488f-9d36-38387db0b6c4.png",
             "status": "Ends Tomorrow",
             "discount": "",
             "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
@@ -566,10 +510,7 @@
         }
       },
       "block_order": [
-        "product_card_DgmYgQ",
-        "product_card_4QCVip",
-        "product_card_4Yd4rF",
-        "product_card_CJDJJq"
+        "product_card_DgmYgQ"
       ],
       "name": "Tempur Product Cards",
       "settings": {
@@ -586,7 +527,8 @@
         "label_6AUQqX": {
           "type": "label",
           "settings": {
-            "label": "<p>Our Commitment</p>"
+            "label": "<p>Our Commitment</p>",
+            "label_color": ""
           }
         },
         "heading_D9cwCe": {
