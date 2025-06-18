@@ -100,6 +100,7 @@
     padding: 0 24%;
     flex-wrap: wrap;
     background-color: {{ section.settings.banner_item-background }};
+    color: {{ section.settings.banner_item-text-color }};
   }
 
   .brand-banner__item {
@@ -292,7 +293,7 @@
   <div class="brand-banner__items">
     {% for block in section.blocks %}
       {% if block.type == "banner_item" %}
-        <div class="brand-banner__item">
+        <div class="brand-banner__item" style="align-items: {% if block.settings.item_subtitle != blank %}flex-start{% else %}center{% endif %};">
           <div class="brand-banner__icon">
             {%- if block.settings.item_icon != blank -%}
               {{ block.settings.item_icon | image_url: width: block.settings.item_icon.width | image_tag:
@@ -328,6 +329,11 @@
       "type": "color",
       "id": "banner_item-background",
       "label": "Banner Item Background"
+    },
+    {
+      "type": "color",
+      "id": "banner_item-text-color",
+      "label": "Banner Item Text Color"
     }
   ],
   "blocks": [

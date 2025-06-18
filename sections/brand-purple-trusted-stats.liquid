@@ -1,0 +1,244 @@
+{% style %}
+  .trusted-stats {
+    padding: 5rem 0;
+    background-color: {{ section.settings.background_color }};
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+
+  .trusted-stats__title {
+    color: {{ section.settings.title_color }};
+    margin-bottom: 5rem;
+    margin-top: 0;
+  }
+
+  .trusted-stats__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 20vw);
+    gap: 5rem;
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 0 2rem;
+    justify-content: center;
+  }
+
+  .trusted-stats__card {
+    background-color: {{ section.settings.card_background_color }};
+    padding: 3rem 2rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .trusted-stats__icon {
+    width: 4rem;
+    height: 4rem;
+    margin-bottom: 2rem;
+    color: {{ section.settings.icon_color }};
+  }
+
+  .trusted-stats__icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .trusted-stats__value {
+    font-family: var(--font-heading-family);
+    color: {{ section.settings.value_color }};
+    margin-bottom: 1rem;
+    line-height: 1;
+  }
+
+  .trusted-stats__label {
+    color: {{ section.settings.label_color }};
+    margin-bottom: 2rem;
+  }
+
+  .trusted-stats__description {
+    color: {{ section.settings.description_color }};
+    line-height: 1.6;
+  }
+
+  .trusted-stats__footnote {
+    color: {{ section.settings.footnote_color }};
+    margin-top: 3rem;
+    max-width: var(--page-width);
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 2rem;
+  }
+
+  @media screen and (max-width: 990px) {
+    .trusted-stats__grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .trusted-stats__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+{% endstyle %}
+
+<div class="trusted-stats">
+  <h2 class="trusted-stats__title fs-40">{{ section.settings.title }}</h2>
+  
+  <div class="trusted-stats__grid">
+    {% for block in section.blocks %}
+      <div class="trusted-stats__card" {{ block.shopify_attributes }}>
+        {% if block.settings.icon != blank %}
+          <div class="trusted-stats__icon">
+            {{ block.settings.icon | image_url: width: 100 | image_tag:
+              loading: 'lazy',
+              sizes: '100px',
+              widths: '50, 100',
+              class: 'trusted-stats__icon-image'
+            }}
+          </div>
+        {% endif %}
+        <div class="trusted-stats__value fs-55">{{ block.settings.value }}</div>
+        <div class="trusted-stats__label fs-20">{{ block.settings.label }}</div>
+        <div class="trusted-stats__description fs-16">{{ block.settings.description }}</div>
+      </div>
+    {% endfor %}
+  </div>
+
+  {% if section.settings.footnote != blank %}
+    <div class="trusted-stats__footnote fs-16">{{ section.settings.footnote }}</div>
+  {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "Trusted Stats",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Trusted by 12.6 million sleepers"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#F8F3FF"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title Color",
+      "default": "#2D1657"
+    },
+    {
+      "type": "color",
+      "id": "card_background_color",
+      "label": "Card Background Color",
+      "default": "#F3E9FF"
+    },
+    {
+      "type": "color",
+      "id": "icon_color",
+      "label": "Icon Color",
+      "default": "#6B4199"
+    },
+    {
+      "type": "color",
+      "id": "value_color",
+      "label": "Value Color",
+      "default": "#6B4199"
+    },
+    {
+      "type": "color",
+      "id": "label_color",
+      "label": "Label Color",
+      "default": "#6B4199"
+    },
+    {
+      "type": "color",
+      "id": "description_color",
+      "label": "Description Color",
+      "default": "#1F1A5D"
+    },
+    {
+      "type": "color",
+      "id": "footnote_color",
+      "label": "Footnote Color",
+      "default": "#666666"
+    },
+    {
+      "type": "richtext",
+      "id": "footnote",
+      "label": "Footnote",
+      "default": "<p>*Based on independent studies conducted with Purple's Restore Collection mattresses and competitors.</p>"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "stat",
+      "name": "Statistic",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon"
+        },
+        {
+          "type": "text",
+          "id": "value",
+          "label": "Value",
+          "default": "40%"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "Reduction in pain"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description",
+          "default": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Trusted Stats",
+      "category": "Brand",
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "40%",
+            "label": "Reduction in pain",
+            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "UP TO 4X",
+            "label": "Reduction in pain",
+            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "21%",
+            "label": "Reduction in pain",
+            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %} 

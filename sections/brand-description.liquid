@@ -92,10 +92,11 @@
     margin-top: 3rem;
     font-family: 'Avenir Next LT Pro Bold';
     text-decoration: none;
+    color: var(--text-color);
   }
   .brand-full-width-button-section__banner-button-link.text-button {
     background: transparent;
-    color: white;
+    color: var(--text-color);
     justify-content: flex-start;
     height: 2rem;
     line-height: 2rem;
@@ -175,7 +176,7 @@
           <div class="brand-full-width-button-section__banner-subtitle fs-24">{{ block.settings.banner_subtitle }}</div>
           {% if block.settings.banner_button_text != blank and block.settings.show_button %}
           <div class="brand-full-width-button-section__banner-button">
-            <a href="{{ block.settings.banner_button_link }}" class="brand-full-width-button-section__banner-button-link fs-20 {% if block.settings.is_text_button %} text-button {% endif %}"">
+            <a href="{{ block.settings.banner_button_link }}" class="brand-full-width-button-section__banner-button-link fs-20 {% if block.settings.is_text_button %} text-button {% endif %}" style="--text-color: {{ block.settings.button_text_color }};">
               {{ block.settings.banner_button_text }}
             </a>
           </div>
@@ -284,6 +285,12 @@
           "type": "text",
           "id": "banner_button_text",
           "label": "Banner Button Text"
+        },
+        {
+          "type": "color",
+          "id": "button_text_color",
+          "label": "Banner Button Text Color",
+          "default": "#fff"
         },
         {
           "type": "checkbox",

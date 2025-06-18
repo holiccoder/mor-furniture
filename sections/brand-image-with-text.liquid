@@ -67,6 +67,10 @@
   .brand-image-with-text .image-with-text__text h2{
     margin: 0;
   }
+  .section-{{ section.id }}-padding .image-with-text__text-item {
+    background-color: {{ section.settings.background_color }} !important;
+  }
+
   @media screen and (min-width: 769px) {
     .section-{{ section.id }}-padding {
       padding-top: {{ section.settings.padding_top }}px;
@@ -234,6 +238,12 @@
       "id": "theme_color",
       "label": "Theme Color",
       "default": "#1D4F91"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "transparent"
     },
     {
       "type": "image_picker",

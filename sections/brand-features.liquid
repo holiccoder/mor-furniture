@@ -36,7 +36,7 @@
 
 .feature-card {
   text-align: center;
-  background-color: #F7F7F7;
+  background-color: {{ section.settings.card_background_color }};
 }
 
 .feature-card__image-wrapper {
@@ -146,6 +146,12 @@
       "id": "text_color",
       "label": "Text Color",
       "default": "#1A1B18"
+    },
+    {
+      "type": "color",
+      "id": "card_background_color",
+      "label": "Card Background Color",
+      "default": "#F7F7F7"
     },
     {
       "type": "range",
