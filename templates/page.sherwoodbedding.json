@@ -175,13 +175,189 @@
         "inline_padding_m": false
       }
     },
+    "brand_image_with_text_Bmkaar": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_C4zjMw": {
+          "type": "heading",
+          "settings": {
+            "heading": "STUDIO",
+            "heading_size": "h1"
+          }
+        },
+        "text_VwGgN3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_b7zwy4": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_C4zjMw",
+        "text_VwGgN3",
+        "button_b7zwy4"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_JRdYwY": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_J4NgCH": {
+          "type": "heading",
+          "settings": {
+            "heading": "STUDIO",
+            "heading_size": "h1"
+          }
+        },
+        "text_GE4XmL": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_zUJnTH": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_J4NgCH",
+        "text_GE4XmL",
+        "button_zUJnTH"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_hC9UNj": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_t6twJD": {
+          "type": "heading",
+          "settings": {
+            "heading": "STUDIO",
+            "heading_size": "h1"
+          }
+        },
+        "text_JBjrJA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_43hFUW": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_t6twJD",
+        "text_JBjrJA",
+        "button_43hFUW"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_pay_UPiPbk": {
+      "type": "brand-pay",
+      "settings": {
+        "url": "",
+        "image": "shopify://shop_images/5-_2x_1.png",
+        "mobile_image": "shopify://shop_images/5-_2x_1.png"
+      }
+    },
     "brand_voted_product_XtFnwT": {
       "type": "brand-voted-product",
       "blocks": {
         "product_XVVCp4": {
           "type": "product",
           "settings": {
-            "subtext_color": "#dc0069",
+            "subtext_color": "#0086b3",
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
             "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
@@ -192,7 +368,7 @@
         "product_6aXCKk": {
           "type": "product",
           "settings": {
-            "subtext_color": "#dc0069",
+            "subtext_color": "#0086b3",
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
             "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
@@ -203,7 +379,7 @@
         "product_xM7y69": {
           "type": "product",
           "settings": {
-            "subtext_color": "#dc0069",
+            "subtext_color": "#0086b3",
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
             "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
@@ -222,14 +398,6 @@
         "voted_banner_subtext": "",
         "voted_heading": "Featuring our latest cool",
         "voted_subtext": "Featuring our latest cool"
-      }
-    },
-    "brand_pay_UPiPbk": {
-      "type": "brand-pay",
-      "settings": {
-        "url": "",
-        "image": "shopify://shop_images/pay-ways.png",
-        "mobile_image": "shopify://shop_images/pay-ways.png"
       }
     },
     "brand_video_with_text_HyBYzd": {
@@ -535,8 +703,11 @@
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
     "brand_image_with_text_qjikeL",
-    "brand_voted_product_XtFnwT",
+    "brand_image_with_text_Bmkaar",
+    "brand_image_with_text_JRdYwY",
+    "brand_image_with_text_hC9UNj",
     "brand_pay_UPiPbk",
+    "brand_voted_product_XtFnwT",
     "brand_video_with_text_HyBYzd",
     "brand_why_sealye_AWNtxA",
     "brand_product_with_button_X4zje3",
