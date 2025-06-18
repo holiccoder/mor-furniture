@@ -134,21 +134,17 @@
         "button_KYcEBw": {
           "type": "button",
           "settings": {
-            "button_label": "shop now",
+            "button_label": "Learn more",
             "button_link": "",
             "button_style_secondary": false
           }
         },
-        "title_GEcxbi": {
-          "type": "title",
+        "button_CwkHX9": {
+          "type": "button",
           "settings": {
-            "title": "Customize your sleep"
-          }
-        },
-        "sub_title_JxP8pp": {
-          "type": "sub_title",
-          "settings": {
-            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.</p>"
+            "button_label": "shop now",
+            "button_link": "",
+            "button_style_secondary": false
           }
         }
       },
@@ -156,13 +152,12 @@
         "heading_T3iJWB",
         "text_qziRL6",
         "button_KYcEBw",
-        "title_GEcxbi",
-        "sub_title_JxP8pp"
+        "button_CwkHX9"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
