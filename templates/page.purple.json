@@ -25,7 +25,7 @@
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_3.png",
             "title": "90-Night Trial",
-            "item_subtitle": "<p>Our risk-free<br/>promise</p>"
+            "item_subtitle": ""
           }
         },
         "banner_item_PbjMyA": {
@@ -33,7 +33,7 @@
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_2.png",
             "title": "White Glove Delivery",
-            "item_subtitle": "<p>FREE with select</p><p>mattress purchases</p>"
+            "item_subtitle": ""
           }
         },
         "banner_item_FA4MhK": {
@@ -41,7 +41,7 @@
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
             "title": "10-Year Warranty",
-            "item_subtitle": "<p>Sleep worry-free</p><p>for a full decade</p>"
+            "item_subtitle": ""
           }
         },
         "banner_item_HWQWn7": {
@@ -49,7 +49,7 @@
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
             "title": "0% APR for 36 Months!",
-            "item_subtitle": "<p>Special financing</p><p>offer available</p>"
+            "item_subtitle": ""
           }
         }
       },
@@ -62,7 +62,7 @@
       "settings": {
         "banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_152b9fd9-cc9f-41af-befe-882b4dfcd9ca.png",
         "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
-        "banner_item-background": "#f7f7f7"
+        "banner_item-background": "#efe8f5"
       }
     },
     "brand_features_YtbpzR": {
@@ -615,7 +615,9 @@
             "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
             "banner_button_link": "",
             "banner_button_text": "FIND A STORE>",
-            "is_text_button": true
+            "is_text_button": true,
+            "show_button": true,
+            "content_position": "left"
           }
         },
         "description_qG6RGN": {
