@@ -323,21 +323,12 @@
             "button_link": "",
             "button_style_secondary": false
           }
-        },
-        "button_yCxPYp": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
         }
       },
       "block_order": [
         "heading_aX9eL4",
         "text_M799LC",
-        "button_rMY9G8",
-        "button_yCxPYp"
+        "button_rMY9G8"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
@@ -388,21 +379,12 @@
             "button_link": "",
             "button_style_secondary": false
           }
-        },
-        "button_BJXyqH": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
         }
       },
       "block_order": [
         "heading_UDpn3w",
         "text_Ei9yBq",
-        "button_W3tPkj",
-        "button_BJXyqH"
+        "button_W3tPkj"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
@@ -453,21 +435,12 @@
             "button_link": "",
             "button_style_secondary": false
           }
-        },
-        "button_zLYtdD": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
         }
       },
       "block_order": [
         "heading_kNbLE4",
         "text_Vi9FKb",
-        "button_zBdKmc",
-        "button_zLYtdD"
+        "button_zBdKmc"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
@@ -476,71 +449,6 @@
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_MrhJyA": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_Bx6M6m": {
-          "type": "heading",
-          "settings": {
-            "heading": "TEMPUR - ActiveBreeze",
-            "heading_size": "h1"
-          }
-        },
-        "text_bbQqTq": {
-          "type": "text",
-          "settings": {
-            "text": "<h2>Delivers a sleep temperature range of </h2><h2>up to 30 degrees.</h2><p><br/>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/><br/></li></ul>",
-            "text_style": "subtitle"
-          }
-        },
-        "button_QY77dJ": {
-          "type": "button",
-          "settings": {
-            "button_label": "Learn more",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        },
-        "button_XCVhq6": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_Bx6M6m",
-        "text_bbQqTq",
-        "button_QY77dJ",
-        "button_XCVhq6"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
         "desktop_content_position": "top",
@@ -904,7 +812,6 @@
     "brand_image_with_text_3Dgrkm",
     "brand_image_with_text_aB7D3C",
     "brand_image_with_text_NF7eFT",
-    "brand_image_with_text_MrhJyA",
     "brand_tempur_mattress_hero_bdekib",
     "brand_tempur_pedic_difference_dLwWTr",
     "brand_image_with_text_ywi6MG",
