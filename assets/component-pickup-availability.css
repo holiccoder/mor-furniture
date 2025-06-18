@@ -38,6 +38,11 @@ pickup-availability[available] {
 
 .pickup-availability-info * {
   margin: 0 0 0.6rem;
+  font-size: 11px;
+}
+.pickup-availability-info .caption,
+.pickup-availability-info .link {
+  font-size: 11px;
 }
 
 pickup-availability-drawer {
