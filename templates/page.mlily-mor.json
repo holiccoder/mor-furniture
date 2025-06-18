@@ -511,7 +511,7 @@
         "label_6AUQqX": {
           "type": "label",
           "settings": {
-            "label": "<p>Our Quality</p>"
+            "label": "<p>Our Commitment</p>"
           }
         },
         "heading_D9cwCe": {
@@ -535,36 +535,22 @@
             "button_link": "",
             "button_style_secondary": false
           }
-        },
-        "title_EciKmR": {
-          "type": "title",
-          "settings": {
-            "title": "Customize your sleep"
-          }
-        },
-        "sub_title_q9Ky3Q": {
-          "type": "sub_title",
-          "settings": {
-            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.<br/></p>"
-          }
         }
       },
       "block_order": [
         "label_6AUQqX",
         "heading_D9cwCe",
         "text_n768im",
-        "button_gchrti",
-        "title_EciKmR",
-        "sub_title_q9Ky3Q"
+        "button_gchrti"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "theme_color": "#2b2b2b",
+        "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
-        "layout": "image_first",
+        "layout": "text_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
         "desktop_content_position": "top",
@@ -575,105 +561,12 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
+        "padding_top": 0,
+        "padding_bottom": 0,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
-      }
-    },
-    "brand_review_slider_7gaFGE": {
-      "type": "brand-review-slider",
-      "blocks": {
-        "review_3qxqCA": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Best mattress ever",
-            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
-            "author": "-Zack A.",
-            "card_background_color": "",
-            "text_color": ""
-          }
-        },
-        "review_nQXqqV": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Amazing Mattress",
-            "content": "\"Had this bed for almost a year now! Love the color and the amount of storage space.\"",
-            "author": "-Michelle B.",
-            "card_background_color": "",
-            "text_color": ""
-          }
-        },
-        "review_9hmzCw": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Love my new Purple Hybrid Mattress",
-            "content": "\"Ordered the Oracle collection in a special configuration and it looks great. Super comfortable and supportive right from the get go though I know it’ll soften up a little. Super happy with it.\"",
-            "author": "- Linda A.",
-            "card_background_color": "",
-            "text_color": ""
-          }
-        }
-      },
-      "block_order": [
-        "review_3qxqCA",
-        "review_nQXqqV",
-        "review_9hmzCw"
-      ],
-      "name": "Review Slider",
-      "settings": {}
-    },
-    "brand_sleepmor_features_FphYmb": {
-      "type": "brand-sleepmor-features",
-      "blocks": {
-        "feature_B3x94g": {
-          "type": "feature",
-          "settings": {
-            "icon": "shopify://shop_images/Credit_Card_Icon_2x_69a93ee6-0892-4a96-9337-835456db6100.png",
-            "title": "MOR CREDIT",
-            "desc": "Get a decision in seconds\nwith no impact to your credit score."
-          }
-        },
-        "feature_dLrtBV": {
-          "type": "feature",
-          "settings": {
-            "icon": "shopify://shop_images/shopping_on_mobile_device_icon_2x_2c48ed5f-9846-4dec-8123-874615a354eb.png",
-            "title": "PRICE GUARANTEE",
-            "desc": "Get a 30-Day Price Guarantee & our Double the Difference Guarantee."
-          }
-        },
-        "feature_Gxaptg": {
-          "type": "feature",
-          "settings": {
-            "icon": "shopify://shop_images/2x_61f3ac01-77cf-42b7-8317-41c861584694.png",
-            "title": "FURNITURE PROTECTION",
-            "desc": "Life happens. Protect your investment with SafeGuard."
-          }
-        },
-        "feature_GVCJxg": {
-          "type": "feature",
-          "settings": {
-            "icon": "shopify://shop_images/customer_service_icon_2x_612e93ac-8ac4-45b7-99fa-48e47c284687.png",
-            "title": "CUSTOMER SERVICE",
-            "desc": "In-house design professionals turn your house into your dream home."
-          }
-        }
-      },
-      "block_order": [
-        "feature_B3x94g",
-        "feature_dLrtBV",
-        "feature_Gxaptg",
-        "feature_GVCJxg"
-      ],
-      "name": "Sleep Mor Features",
-      "settings": {
-        "background_image": "shopify://shop_images/40.png",
-        "mobile_background_image": "shopify://shop_images/40.png"
       }
     },
     "brand_description_TPQ3Hr": {
@@ -786,8 +679,6 @@
     "brand_image_with_text_rRDrTh",
     "brand_image_with_text_fUR67W",
     "brand_image_with_text_ywi6MG",
-    "brand_review_slider_7gaFGE",
-    "brand_sleepmor_features_FphYmb",
     "brand_description_TPQ3Hr",
     "brand_service_cards_JVDtck"
   ]
