@@ -512,6 +512,7 @@
           "type": "product_card",
           "settings": {
             "product": "test-customized-product",
+            "product_image": "shopify://shop_images/Meadow_Panel_Bed_w_Storage_in_Brown_Front.jpg",
             "status": "Ends Tomorrow",
             "discount": "",
             "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
@@ -521,10 +522,11 @@
             "details_link": ""
           }
         },
-        "product_card_mNnYVz": {
+        "product_card_4QCVip": {
           "type": "product_card",
           "settings": {
-            "product": "",
+            "product": "test-customized-product",
+            "product_image": "shopify://shop_images/Meadow_Panel_Bed_w_Storage_in_Brown_Front.jpg",
             "status": "Ends Tomorrow",
             "discount": "",
             "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
@@ -534,10 +536,11 @@
             "details_link": ""
           }
         },
-        "product_card_nyx9YX": {
+        "product_card_4Yd4rF": {
           "type": "product_card",
           "settings": {
-            "product": "",
+            "product": "test-customized-product",
+            "product_image": "shopify://shop_images/Meadow_Panel_Bed_w_Storage_in_Brown_Front.jpg",
             "status": "Ends Tomorrow",
             "discount": "",
             "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
@@ -547,10 +550,11 @@
             "details_link": ""
           }
         },
-        "product_card_q8nqzF": {
+        "product_card_CJDJJq": {
           "type": "product_card",
           "settings": {
-            "product": "",
+            "product": "test-customized-product",
+            "product_image": "shopify://shop_images/Meadow_Panel_Bed_w_Storage_in_Brown_Front.jpg",
             "status": "Ends Tomorrow",
             "discount": "",
             "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
@@ -563,9 +567,9 @@
       },
       "block_order": [
         "product_card_DgmYgQ",
-        "product_card_mNnYVz",
-        "product_card_nyx9YX",
-        "product_card_q8nqzF"
+        "product_card_4QCVip",
+        "product_card_4Yd4rF",
+        "product_card_CJDJJq"
       ],
       "name": "Tempur Product Cards",
       "settings": {
