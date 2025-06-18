@@ -459,51 +459,35 @@
     "brand_image_with_text_ywi6MG": {
       "type": "brand-image-with-text",
       "blocks": {
-        "label_6AUQqX": {
-          "type": "label",
-          "settings": {
-            "label": "<p>Our Quality</p>"
-          }
-        },
         "heading_D9cwCe": {
           "type": "heading",
           "settings": {
-            "heading": "ESTATE",
+            "heading": "WHY TEMPUR-PEDIC®?",
             "heading_size": "h1"
           }
         },
         "text_n768im": {
           "type": "text",
           "settings": {
-            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
+            "text": "<p>Crafted to help you achieve the deeply comfortable. Customizable<br/>rest you deserve. Tempur-Pedic is sleep, perfected.</p>",
             "text_style": "body"
-          }
-        },
-        "button_gchrti": {
-          "type": "button",
-          "settings": {
-            "button_label": "learn more",
-            "button_link": "",
-            "button_style_secondary": false
           }
         }
       },
       "block_order": [
-        "label_6AUQqX",
         "heading_D9cwCe",
-        "text_n768im",
-        "button_gchrti"
+        "text_n768im"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "image": "shopify://shop_images/A_woman_in_bed_stretching._2x_8d16eb7f-112b-465f-a199-4b483f6779f6.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
-        "desktop_content_position": "top",
+        "desktop_content_position": "middle",
         "desktop_image_position": "stretch",
         "custom_width": false,
         "page_width": 1440,
