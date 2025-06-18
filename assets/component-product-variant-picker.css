@@ -189,7 +189,11 @@ variant-selects {
   font-size: 15px;
   line-height: 1;
 }
-
+@media screen and (max-width: 1440px) {
+  .product-form__input--pill input[type="radio"] + label {
+    font-size: 12px;
+  }
+}
 @media screen and (max-width: 768px) {
   .product-form__input--pill input[type="radio"] + label {
     min-width: 15rem;
