@@ -385,14 +385,75 @@
         "tagline": "Great Things Happen With Extraordinary Sleep"
       }
     },
-    "brand_sleepmor_banner_3pppym": {
-      "type": "brand-sleepmor-banner",
-      "name": "SleepMor Banner",
+    "brand_tempur_pedic_difference_dLwWTr": {
+      "type": "brand-tempur-pedic-difference",
+      "blocks": {
+        "heading_TFQWLd": {
+          "type": "heading",
+          "settings": {
+            "title": ""
+          }
+        },
+        "card_PpqE3p": {
+          "type": "card",
+          "settings": {
+            "title": "One-of-a-Kind Materials",
+            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
+            "link_text": "Discover the Difference",
+            "link": "",
+            "image": "shopify://shop_images/Woman_Lying_on_Her_Breeze_mattress_2x_098af09b-389f-43f4-b792-02cf88173a2a.png"
+          }
+        },
+        "card_4aiaT3": {
+          "type": "card",
+          "settings": {
+            "title": "One-of-a-Kind Materials",
+            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
+            "link_text": "Discover the Difference",
+            "link": "",
+            "image": "shopify://shop_images/Pro_and_Luxe_breeze_mattresses_stacked_on_top_of_one_another_2x_9e655c5f-a76e-4cd4-8484-c6c23ea17402.png"
+          }
+        },
+        "card_BRnrjJ": {
+          "type": "card",
+          "settings": {
+            "title": "One-of-a-Kind Materials",
+            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
+            "link_text": "Discover the Difference",
+            "link": "",
+            "image": "shopify://shop_images/Cutaway_showing_LuxeBreeze_Soft_Layers_2x_9e727003-36d8-429e-a46d-b019cfc63d6b.png"
+          }
+        },
+        "card_yXhMrA": {
+          "type": "card",
+          "settings": {
+            "title": "One-of-a-Kind Materials",
+            "text": "TEMPUR® technology precisely adapts to your weight, shape and temperature offering unmatched comfort and support.",
+            "link_text": "Discover the Difference",
+            "link": "",
+            "image": "shopify://shop_images/level_view_of_the_Tempur-LuxeAdapt_Soft_mattress_2x_76db3394-3c32-4376-a264-009b22d7048a.png"
+          }
+        },
+        "button_jcDKP8": {
+          "type": "button",
+          "settings": {
+            "text": "Learn More",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_TFQWLd",
+        "card_PpqE3p",
+        "card_4aiaT3",
+        "card_BRnrjJ",
+        "card_yXhMrA",
+        "button_jcDKP8"
+      ],
+      "name": "Tempur-Pedic Difference",
       "settings": {
-        "background_image": "shopify://shop_images/s-_13.png",
-        "background_image_mobile": "shopify://shop_images/s-_13.png",
-        "logo": "shopify://shop_images/1_110x_2x_fd1cb5a4-e01b-48fc-9e20-27c8bd9b930a.png",
-        "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
+        "accent_color": "#2f5d8a",
+        "button_color": "#0086b2"
       }
     },
     "brand_image_with_text_ywi6MG": {
@@ -659,7 +720,7 @@
     "brand_tempur_product_cards_pEr34H",
     "brand_pay_UPiPbk",
     "brand_tempur_mattress_hero_bdekib",
-    "brand_sleepmor_banner_3pppym",
+    "brand_tempur_pedic_difference_dLwWTr",
     "brand_image_with_text_ywi6MG",
     "brand_review_slider_7gaFGE",
     "brand_sleepmor_features_FphYmb",
