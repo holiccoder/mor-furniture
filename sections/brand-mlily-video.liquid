@@ -1,0 +1,47 @@
+{{ 'video-section.css' | asset_url | stylesheet_tag }}
+{{ 'component-deferred-media.css' | asset_url | stylesheet_tag }}
+{% style %}
+  .brand-mlily-video {
+
+  }
+{% endstyle %}
+<div class="brand-mlily-video {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  <div class="brand-mlily-video__container brand-page-width">
+    <div class="brand-mlily-video__header">
+      <div class="brand-mlily-video__title fs-40">{{ section.settings.title }}</div>
+      <div class="brand-mlily-video__subtitle fs-18">{{ section.settings.subtitle }}</div>
+    </div>
+    <div class="brand-mlily-video__content">
+      {% for block in section.blocks %}
+        {% render 'video', video: section.settings.video, cover_image: section.settings.cover_image, description: section.settings.description %}
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Brand Mlily Video",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "text",
+      "id": "subtitme",
+      "label": "Sub Title"
+    }
+  ],
+  "blocks": [
+
+  ],
+  "presets": [
+    {
+      "name": "Brand Mlily Video",
+      "category": "Brand"
+    }
+  ]
+}
+{% endschema %}

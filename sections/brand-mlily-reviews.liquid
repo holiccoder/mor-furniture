@@ -1,0 +1,124 @@
+{% style %}
+  .brand-mlily-reviews {
+    position: relative;
+    padding: 8rem 2rem;
+    text-align: center;
+    background: radial-gradient(
+      circle at center,
+      #2E93C1 0%,
+      #004194 100%
+    );
+  }
+
+  .brand-mlily-reviews__container {
+    max-width: var(--page-width);
+    margin: 0 auto;
+    color: white;
+  }
+
+  .brand-mlily-reviews__brand {
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 2rem;
+    font-weight: 500;
+  }
+
+  .brand-mlily-reviews__title {
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 3rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: white;
+  }
+
+  .brand-mlily-reviews__stars {
+    margin: 3rem auto;
+    max-width: 300px;
+  }
+
+  .brand-mlily-reviews__stars img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .brand-mlily-reviews__quote {
+    line-height: 1.6;
+    max-width: 1000px;
+    margin: 0 auto 2rem;
+  }
+
+  @media screen and (max-width: 749px) {
+    .brand-mlily-reviews {
+      padding: 6rem 1.5rem;
+    }
+    .brand-mlily-reviews__stars {
+      max-width: 200px;
+    }
+  }
+{% endstyle %}
+
+<div class="brand-mlily-reviews {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  <div class="brand-mlily-reviews__container">
+    <div class="brand-mlily-reviews__brand fs-18">{{ section.settings.brand_name }}</div>
+    <h2 class="brand-mlily-reviews__title fs-45">{{ section.settings.title }}</h2>
+    
+    {% if section.settings.stars_image != blank %}
+      <div class="brand-mlily-reviews__stars">
+        {{ section.settings.stars_image | image_url: width: 550 | image_tag:
+          loading: 'lazy',
+          sizes: '(min-width: 750px) 550px, 200px',
+          widths: '200, 550'
+        }}
+      </div>
+    {% endif %}
+
+    <div class="brand-mlily-reviews__quote fs-20">{{ section.settings.quote }}</div>
+    <div class="brand-mlily-reviews__author fs-20">- {{ section.settings.author }}</div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "MLily Reviews",
+  "settings": [
+    {
+      "type": "text",
+      "id": "brand_name",
+      "label": "Brand Name",
+      "default": "TEMPUR-LUXEADAPT"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "All-Night Comfort. All-Night Relief"
+    },
+    {
+      "type": "textarea",
+      "id": "quote",
+      "label": "Quote",
+      "default": "After sleeping on my mattress for a few months, I can confidently say that it has made a significant difference in my comfort and quality of sleep. I no longer wake up with pain, which has been a substantial improvement in my overall quality of life."
+    },
+    {
+      "type": "text",
+      "id": "author",
+      "label": "Author",
+      "default": "The Dane, Alabama"
+    },
+    {
+      "type": "image_picker",
+      "id": "stars_image",
+      "label": "Stars Rating Image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "MLily Reviews",
+      "category": "Brand"
+    }
+  ]
+}
+{% endschema %}

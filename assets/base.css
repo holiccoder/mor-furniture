@@ -4001,6 +4001,9 @@ common-swiper {
 .fs-34 {
   font-size: 34px;
 }
+.fs-32 {
+  font-size: 32px;
+}
 .fs-30 {
   font-size: 30px;
 }
@@ -4045,6 +4048,7 @@ common-swiper {
   .fs-34 {
     font-size: 25px;
   }
+  .fs-32 ,
   .fs-30 {
     font-size: 24px;
   }
@@ -4101,4 +4105,53 @@ common-swiper {
   .fs-14 {
     font-size: 12px;
   }
+}
+
+.faq-wrapper .faq-item {
+  border-bottom: 1px solid rgba(224, 224, 224, 1);
+  padding: 1.2rem 1.5rem;
+}
+
+.faq-wrapper .faq-question {
+  width: 100%;
+  font-weight: bold;
+  cursor: pointer;
+  background: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2.6rem;
+  align-items: center;
+  box-sizing: border-box;
+  color: rgba(42, 38, 96, 1);
+  padding: 0;
+  min-height: 5rem;
+  text-align: left;
+}
+
+.faq-wrapper .faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  color: #546e7a;
+  font-size: 1.4rem;
+}
+
+.faq-wrapper .faq-answer.open {
+  max-height: 300px;
+}
+
+.faq-wrapper .toggle-icon {
+  transition: transform 0.3s ease;
+  background-image: url(FAQ_Arrow-01.png);
+  display: inline-block;
+  width: 2.4rem;
+  height: 1.4rem;
+  background-repeat: no-repeat;
+  flex: 0 0 2.4rem;
+  background-size: contain;
+}
+.rotate {
+  transform: rotate(180deg);
 }

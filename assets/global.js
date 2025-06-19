@@ -2203,3 +2203,64 @@ customElements.define(
     }
   }
 );
+
+class FAQAccordion extends HTMLElement {
+  constructor() {
+    super();
+    this.attachShadow({ mode: "open" });
+    this.mode = this.getAttribute('data-mode') || 'accordion';
+    const style = document.createElement("style");
+    const slot = document.createElement("slot");
+    this.shadowRoot.append(style, slot);
+  }
+
+  connectedCallback() {
+    // Wait until the DOM is painted
+    requestAnimationFrame(() => this.setupItems());
+  }
+
+  setupItems() {
+    const items = this.querySelectorAll(".faq-item");
+
+    items.forEach((item) => {
+      const question = item.querySelector(".faq-question");
+      const answer = item.querySelector(".faq-answer");
+
+      let icon = item.querySelector(".toggle-icon");
+      if (!icon) {
+        icon = document.createElement("span");
+        icon.classList.add("toggle-icon");
+        question.appendChild(icon);
+      }
+
+      question.addEventListener("click", () => {
+        const isOpen = answer.classList.contains("open");
+        
+        // 获取当前模式
+        const mode = this.getAttribute('data-mode') || '';
+        
+        // 如果是accordion模式，在打开当前项目前关闭所有其他项目
+        if (mode === 'accordion' && !isOpen) {
+          const allItems = this.querySelectorAll(".faq-item");
+          allItems.forEach((otherItem) => {
+            if (otherItem !== item) {
+              const otherAnswer = otherItem.querySelector(".faq-answer");
+              const otherIcon = otherItem.querySelector(".toggle-icon");
+              
+              if (otherAnswer && otherAnswer.classList.contains("open")) {
+                otherAnswer.classList.remove("open");
+                if (otherIcon) otherIcon.classList.remove("rotate");
+              }
+            }
+          });
+        }
+        
+        console.log("isOpen", answer.classList);
+        answer.classList.toggle("open");
+        icon.classList.toggle("rotate", !isOpen);
+      });
+    });
+  }
+}
+
+customElements.define("faq-accordion", FAQAccordion);

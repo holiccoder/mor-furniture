@@ -40,6 +40,7 @@
     width: auto;
     height: 12.5rem;
     margin-bottom: 2rem;
+    max-width: 22.5rem;
   }
 
   .hospitality__card-icon img {
@@ -57,6 +58,7 @@
 
   .hospitality__card-description {
     line-height: 1.5;
+    max-width: 32.2rem;
   }
 
   @media screen and (max-width: 990px) {
@@ -84,9 +86,7 @@
         <div class="hospitality__card-icon">
           {% if block.settings.icon != blank %}
             {{ block.settings.icon | image_url: width: 200 | image_tag:
-              loading: 'lazy',
-              width: 80,
-              height: 80
+              loading: 'lazy'
             }}
           {% endif %}
         </div>

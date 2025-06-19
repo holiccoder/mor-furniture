@@ -9,8 +9,11 @@
     gap: 3.7rem;
   }
   .voted-product__products .product_image img{
-    width: 100%;
+    width: auto;
     height: auto;
+    max-height: 12vw;
+    max-width: 100%;
+    min-height: 150px;
   }
   .voted-product__products .voted-product__product-title {
     color: var(--text-color);
@@ -70,7 +73,7 @@
   }
   @media screen and (max-width: 768px) {
     .voted-product__product {
-      max-width: 70%;
+      width: 100%;
       margin: 0 auto;
     }
     .voted-product__products .voted-product__product-title {

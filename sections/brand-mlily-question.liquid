@@ -1,0 +1,149 @@
+{% style %}
+  .brand-mlily-question__container {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    margin-bottom: 5rem;
+  }
+  .brand-mlily-question__content {
+    flex: 1;
+  }
+  .brand-mlily-question__image {
+    flex: 0 0 60%;
+    max-width: 50vw;
+  }
+  .brand-mlily-question__image img {
+    width: 100%;
+    height: auto;
+  }
+  .brand-mlily-question__container .faq-wrapper .faq-question {
+    color: #000;
+    font-family: var(--font-heading-family);
+  }
+  .brand-mlily-question__container .faq-wrapper .faq-answer {
+    color: #000;
+  }
+  .brand-mlily-question__container .faq-answer a,
+  .brand-mlily-question__description a{
+    color: #486EA2;
+  }
+  .brand-mlily-question  .faq-question__icon{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .brand-mlily-question__container .faq-wrapper .faq-item {
+    padding-left: 0;
+  }
+  .brand-mlily-question__description {
+    margin-top: 3rem;
+  }
+  @media screen and (max-width: 768px) {
+    .brand-mlily-question__container {
+      flex-direction: column;
+    }
+    .brand-mlily-question__image {
+      width: 100%;
+      max-width: 100%;
+    }
+  }
+{% endstyle %}
+
+<div class="brand-mlily-question {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  <div class="brand-mlily-question__container brand-page-width">
+    <div class="brand-mlily-question__content">
+      <div class="brand-mlily-question__title fs-32">{{ section.settings.title }}</div>
+      <div class="brand-mlily-question__subtitle fs-16">{{ section.settings.subtitle }}</div>
+      <faq-accordion class="faq-wrapper">
+        {% for block in section.blocks %}
+          {% if block.settings.title != blank and block.settings.answer != blank %}
+            <div class="faq-item">
+              <button class="faq-question fs-20">
+                <div class="faq-question__icon">
+                  {% if block.settings.question_icon %}
+                    {{ block.settings.question_icon | image_url: width: 21 | image_tag:
+                      loading: 'lazy',
+                      sizes: '(min-width: 750px) 21px, 10px',
+                      widths: '10, 21'
+                    }}
+                  {% endif %}
+                  {{ block.settings.title }}
+                </div>
+              </button>
+              <div class="faq-answer fs-16">
+                {{ block.settings.answer }}
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </faq-accordion>
+      <div class="brand-mlily-question__description fs-16">{{ section.settings.description }}</div>
+    </div>
+    <div class="brand-mlily-question__image">
+      {% if section.settings.image != blank %}
+        {{ section.settings.image | image_url: width: 1000 | image_tag:
+          loading: 'lazy',
+          sizes: '(min-width: 750px) 1000px, 500px',
+          widths: '500, 1000'
+        }}
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Brand Mlily Question",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "richtext",
+      "id": "subtitle",
+      "label": "Subtitle"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "question",
+      "name": "Question",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "question_icon",
+          "label": "Icon"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Question Title"
+        },
+        {
+          "type": "richtext",
+          "id": "answer",
+          "label": "Answer"
+        }
+      ] 
+    }
+  ],
+  "presets": [
+    {
+      "name": "Brand Mlily Question",
+      "category": "Brand"
+    }
+  ]
+}
+{% endschema %}

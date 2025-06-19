@@ -44,6 +44,7 @@
     display: inline-block;
     text-decoration: none;
     margin-right: 2rem;
+    margin-top: 0;
   }
   .brand-image-with-text .image-with-text__sub-title,
   .brand-image-with-text .image-with-text__sub-title p {
@@ -65,13 +66,16 @@
     font-family:'Avenir Next LT Pro It';
     color: var(--color);
   }
-  .brand-image-with-text .image-with-text__text h2{
-    margin: 0;
+  .brand-image-with-text .image-with-text__text h2 + p,
+  .brand-image-with-text .image-with-text__text p + ul{
+    margin-top: 3rem;
   }
   .section-{{ section.id }}-padding .image-with-text__text-item {
     background-color: {{ section.settings.background_color }} !important;
   }
-
+  .brand-image-with-text  .rte p {
+    display: block;
+  }
   @media screen and (min-width: 769px) {
     .section-{{ section.id }}-padding {
       padding-top: {{ section.settings.padding_top }}px;
@@ -98,6 +102,11 @@
 
     #shopify-section-{{ section.id }} h4{
       margin: 15px 0;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .brand-image-with-text .button1:last-child {
+      margin-top: 2rem;
     }
   }
 {%- endstyle -%}
