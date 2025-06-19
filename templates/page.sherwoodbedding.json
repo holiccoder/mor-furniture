@@ -62,7 +62,8 @@
       "settings": {
         "banner_image": "shopify://shop_images/SHERWOOD_HERO_2_2x_6bea3c32-078d-401c-84cf-fb7a996f62ef.png",
         "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
-        "banner_item-background": ""
+        "banner_item-background": "",
+        "banner_item-text-color": ""
       }
     },
     "brand_features_YtbpzR": {
@@ -71,25 +72,25 @@
         "feature_yH7ixD": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Comfort you can count on",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "image": "shopify://shop_images/pocketed_springs_2x_01cee626-9785-4fda-809f-05d75b3d9eaf.png",
+            "title": "Materials Matter",
+            "description": "<p>From organic, sustainable fibers to innovative naturally derived foams, Sherwood searches the globe for sustainable materials that enhance comfort by eliminating waste and inefficiency in our manufacturing process. We know that our beds are only as good as the materials we make them with.</p>"
           }
         },
         "feature_yYXjgN": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Comfort you can count on",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "image": "shopify://shop_images/SHERWOOD_FACTORY_edited_2x_5da48396-8f9d-47d9-9bfe-d0e632fc298a.png",
+            "title": "Leading Edge Technology",
+            "description": "<p>Sherwood’s factories feature state-of-the-art machinery, information systems and custom designed equipment. This investment in technology allows the staff to consistently craft beautiful, technically sophisticated mattresses that deliver superior value to consumers at a wide variety of price points.</p>"
           }
         },
         "feature_8Lw8pB": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Comfort you can count on",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "image": "shopify://shop_images/sherwood_woman_on_bed_2x_665f80b7-f83f-409c-89c4-5f6f426f4874.png",
+            "title": "Start With Great People",
+            "description": "<p>The executive team at Sherwood has been joined by some of the most experienced business leaders, product designers, manufacturing pros and technologists from both inside and outside the mattress industry.</p>"
           }
         }
       },
@@ -102,6 +103,7 @@
         "heading": "Welcome to sherwoodbedding",
         "description": "<p>Rest & Renew brings next-level sleep innovation to your bedroom. Crafted with advanced materialslike graphene-infused cooling fabrics, pressure-relieving copper gel foams, and precision-engineeredzoned support, our mattresses are built to optimize your rest.</p>",
         "text_color": "#1a1b18",
+        "card_background_color": "#f7f7f7",
         "columns": 3
       }
     },
@@ -153,6 +155,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -209,6 +212,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -265,6 +269,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -321,6 +326,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -475,6 +481,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -557,6 +564,7 @@
             "banner": "shopify://shop_images/40.png",
             "banner_button_link": "",
             "banner_button_text": "Find a store",
+            "button_text_color": "#ffffff",
             "is_text_button": false,
             "show_button": true,
             "content_position": "left"
