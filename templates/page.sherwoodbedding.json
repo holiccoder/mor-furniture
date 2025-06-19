@@ -437,7 +437,7 @@
         "text_4e98c7": {
           "type": "text",
           "settings": {
-            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.<br/></h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.<br/><br/></p><ul><li>Innovative ActiveAir Technology</li><li>Made with TEMPUR-Material</li><li>Pressure Relief</li><li>Personalized Climate Control</li><li>Cooling Technology<br/><br/></li></ul>",
+            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.</h2><h2></h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.<br/><br/></p><ul><li>Innovative ActiveAir Technology</li><li>Made with TEMPUR-Material</li><li>Pressure Relief</li><li>Personalized Climate Control</li><li>Cooling Technology<br/><br/></li></ul>",
             "text_style": "body"
           }
         },
@@ -482,7 +482,7 @@
       "settings": {
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
+        "image": "shopify://shop_images/Barcelona_Firm_ET_2x_37f06d6c-ea85-4809-aa3c-3924ada5f5cd.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
