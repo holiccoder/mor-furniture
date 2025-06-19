@@ -4,14 +4,14 @@
   }
   .brand-full-width-button-section__button {
     font-family: 'Avenir Next LT Pro Medium';
-    color: white;
+    color: var(--text-color);
     text-decoration: none;
     text-transform: uppercase;
     display: flex;
     align-items: center;
     justify-content: center;
     height: 100%;
-    background: var(--theme-color);
+    background: var(--background-color);
     height: 8.1rem;
     margin-bottom: 5.4rem;
   }
@@ -54,7 +54,7 @@
   }
   .brand-full-width-button-section__banner-content {
     z-index: 1;
-    width: 35%;
+    width: 40%;
     position: absolute;
     left: 7rem;
     top: 10rem;
@@ -79,7 +79,7 @@
     margin-top: 5rem;
   }
   .brand-full-width-button-section__banner-button-link {
-    background: var(--theme-color);
+    background: var(--background-color);
     text-transform: uppercase;
     width: 25.5rem;
     height: 7.3rem;
@@ -103,14 +103,14 @@
   }
   .brand-full-width-button-section__banner-title {
     marign-bottom: 2rem;
-    color: var(--theme-color);
+    color: var(--text-color);
   }
   .center .brand-full-width-button-section__banner-title {
     color: white;
   }
   .brand-full-width-button-section__banner-subtitle p {
     margin: 0;
-    color: var(--theme-color);
+    color: var(--text-color);
   }
   .center .brand-full-width-button-section__banner-subtitle p {
     color: white;
@@ -152,10 +152,10 @@
     }
   }
 {% endstyle %}
-<div class="brand-full-width-button-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="--theme-color: {{ section.settings.theme_color }};">
+<div class="brand-full-width-button-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   {% for block in section.blocks %}
     {% if block.type == 'full_width_button' and block.settings.content != blank %}
-      <a href="{{ block.settings.button_link }}" class="brand-full-width-button-section__button fs-20">
+      <a href="{{ block.settings.button_link }}" class="brand-full-width-button-section__button fs-20" style="--background-color: {{ block.settings.background_color }};--text-color: {{ block.settings.text_color }}">
         {{ block.settings.content }}
       </a>
     {% endif %}
@@ -172,11 +172,11 @@
               }}
             </div>
           {%endif%}
-          <div class="brand-full-width-button-section__banner-title fs-40">{{ block.settings.banner_title }}</div>
-          <div class="brand-full-width-button-section__banner-subtitle fs-24">{{ block.settings.banner_subtitle }}</div>
+          <div class="brand-full-width-button-section__banner-title fs-40" style="--text-color: {{ block.settings.text_color }}">{{ block.settings.banner_title }}</div>
+          <div class="brand-full-width-button-section__banner-subtitle fs-24" style="--text-color: {{ block.settings.text_color }}">{{ block.settings.banner_subtitle }}</div>
           {% if block.settings.banner_button_text != blank and block.settings.show_button %}
           <div class="brand-full-width-button-section__banner-button">
-            <a href="{{ block.settings.banner_button_link }}" class="brand-full-width-button-section__banner-button-link fs-20 {% if block.settings.is_text_button %} text-button {% endif %}" style="--text-color: {{ block.settings.button_text_color }};">
+            <a href="{{ block.settings.banner_button_link }}" class="brand-full-width-button-section__banner-button-link fs-20 {% if block.settings.is_text_button %} text-button {% endif %}" style="--text-color: {{ block.settings.button_text_color }};--background-color: {{ block.settings.button_background_color }}">
               {{ block.settings.banner_button_text }}
             </a>
           </div>
@@ -205,14 +205,6 @@
 {% schema %}
 {
   "name": "Brand Full Width Button",
-  "settings": [
-    {
-      "type": "color",
-      "id": "theme_color",
-      "label": "Theme Color",
-      "default": "#1E4F91"
-    }
-  ],
   "blocks": [
     {
       "type": "full_width_button",
@@ -227,6 +219,18 @@
           "type": "url",
           "id": "button_link",
           "label": "Button Link"
+        },
+        {
+          "type": "color",
+          "id": "background_color",
+          "label": "Button Background Color",
+          "default": "#1E4F91"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Button Text Color",
+          "default": "#fff"
         }
       ]
     },
@@ -257,14 +261,8 @@
       "name": "Banner",
       "settings": [
         {
-          "type": "text",
-          "id": "banner_title",
-          "label": "Banner Title"
-        },
-        {
-          "type": "richtext",
-          "id": "banner_subtitle",
-          "label": "Banner Sub Title"
+          "type": "header",
+          "content": "Banner Image",
         },
         {
           "type": "image_picker",
@@ -275,6 +273,51 @@
           "type": "image_picker",
           "id": "mobile_banner",
           "label": "Mobile Banner"
+        },
+        {
+          "type": "header",
+          "content": "Banner Content",
+        },
+        
+        {
+          "type": "select",
+          "id": "content_position",
+          "label": "Content Position",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "center",
+              "label": "Center"
+            }
+          ]
+        },
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon",
+        },
+        {
+          "type": "text",
+          "id": "banner_title",
+          "label": "Banner Title"
+        },
+        {
+          "type": "richtext",
+          "id": "banner_subtitle",
+          "label": "Banner Sub Title"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Banner Text Color",
+          "default": "#000"
+        },
+        {
+          "type": "header",
+          "content": "Banner Button",
         },
         {
           "type": "url",
@@ -293,6 +336,12 @@
           "default": "#fff"
         },
         {
+          "type": "color",
+          "id": "button_background_color",
+          "label": "Banner Button Background Color",
+          "default": "#fff"
+        },
+        {
           "type": "checkbox",
           "id": "is_text_button",
           "label": "Is Text Button",
@@ -303,26 +352,6 @@
           "id": "show_button",
           "label": "Show Button",
           "default": true
-        },
-        {
-          "type": "image_picker",
-          "id": "icon",
-          "label": "Icon",
-        },
-        {
-          "type": "select",
-          "id": "content_position",
-          "label": "Content Position",
-          "options": [
-            {
-              "value": "left",
-              "label": "Left"
-            },
-            {
-              "value": "center",
-              "label": "Center"
-            }
-          ]
         }
       ]
     }
