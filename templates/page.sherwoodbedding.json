@@ -62,7 +62,8 @@
       "settings": {
         "banner_image": "shopify://shop_images/SHERWOOD_HERO_2_2x_6bea3c32-078d-401c-84cf-fb7a996f62ef.png",
         "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
-        "banner_item-background": ""
+        "banner_item-background": "",
+        "banner_item-text-color": ""
       }
     },
     "brand_features_YtbpzR": {
@@ -71,25 +72,25 @@
         "feature_yH7ixD": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Comfort you can count on",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "image": "shopify://shop_images/pocketed_springs_2x_01cee626-9785-4fda-809f-05d75b3d9eaf.png",
+            "title": "Materials Matter",
+            "description": "<p>From organic, sustainable fibers to innovative naturally derived foams, Sherwood searches the globe for sustainable materials that enhance comfort by eliminating waste and inefficiency in our manufacturing process. We know that our beds are only as good as the materials we make them with.</p>"
           }
         },
         "feature_yYXjgN": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Comfort you can count on",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "image": "shopify://shop_images/SHERWOOD_FACTORY_edited_2x_5da48396-8f9d-47d9-9bfe-d0e632fc298a.png",
+            "title": "Leading Edge Technology",
+            "description": "<p>Sherwood’s factories feature state-of-the-art machinery, information systems and custom designed equipment. This investment in technology allows the staff to consistently craft beautiful, technically sophisticated mattresses that deliver superior value to consumers at a wide variety of price points.</p>"
           }
         },
         "feature_8Lw8pB": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Comfort you can count on",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "image": "shopify://shop_images/sherwood_woman_on_bed_2x_665f80b7-f83f-409c-89c4-5f6f426f4874.png",
+            "title": "Start With Great People",
+            "description": "<p>The executive team at Sherwood has been joined by some of the most experienced business leaders, product designers, manufacturing pros and technologists from both inside and outside the mattress industry.</p>"
           }
         }
       },
@@ -99,9 +100,10 @@
         "feature_8Lw8pB"
       ],
       "settings": {
-        "heading": "Welcome to sherwoodbedding",
-        "description": "<p>Rest & Renew brings next-level sleep innovation to your bedroom. Crafted with advanced materialslike graphene-infused cooling fabrics, pressure-relieving copper gel foams, and precision-engineeredzoned support, our mattresses are built to optimize your rest.</p>",
+        "heading": "Welcome to Sherwoodbedding",
+        "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
         "text_color": "#1a1b18",
+        "card_background_color": "#f7f7f7",
         "columns": 3
       }
     },
@@ -139,7 +141,7 @@
         "sub_title_cXRCkh": {
           "type": "sub_title",
           "settings": {
-            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.<br/><br/></p>"
+            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.</p>"
           }
         }
       },
@@ -153,6 +155,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -181,14 +184,14 @@
         "heading_C4zjMw": {
           "type": "heading",
           "settings": {
-            "heading": "STUDIO",
+            "heading": "RESERVE",
             "heading_size": "h1"
           }
         },
         "text_VwGgN3": {
           "type": "text",
           "settings": {
-            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
+            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
             "text_style": "body"
           }
         },
@@ -209,7 +212,8 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/d12b1c_0816deeb33194bfa9d9868a3cf00ed7c_mv2_2x_064d9c98-8f45-449d-b012-5803b66f3e3d.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -237,14 +241,14 @@
         "heading_J4NgCH": {
           "type": "heading",
           "settings": {
-            "heading": "STUDIO",
+            "heading": "LUX ESTATE",
             "heading_size": "h1"
           }
         },
         "text_GE4XmL": {
           "type": "text",
           "settings": {
-            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
+            "text": "<p>Every mattress in the Lux Estate Collection provides an elevated level ofsupport by combining our exclusive TEMPUR-indulge\" Memory Foam andIntelliCoile innersprings to provide supportive pressure relief night after night.</p>",
             "text_style": "body"
           }
         },
@@ -265,7 +269,8 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/21_2x_10c4cbf5-43b2-4dbd-be89-a4496d8f78fb.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -293,14 +298,14 @@
         "heading_t6twJD": {
           "type": "heading",
           "settings": {
-            "heading": "STUDIO",
+            "heading": "ESTATE",
             "heading_size": "h1"
           }
         },
         "text_JBjrJA": {
           "type": "text",
           "settings": {
-            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
+            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
             "text_style": "body"
           }
         },
@@ -321,7 +326,8 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/22_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -359,7 +365,7 @@
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
-            "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
+            "image": "shopify://shop_images/bed_2x_5e70d8b9-2de6-401f-859d-d3b517eb7ecd.png",
             "product_title": "Classic Comfort",
             "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
           }
@@ -369,7 +375,7 @@
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
-            "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
+            "image": "shopify://shop_images/cutout_1_2x_f5478320-930c-4087-95bb-7a3fe9bfface.png",
             "product_title": "Classic Comfort",
             "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
           }
@@ -379,7 +385,7 @@
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
-            "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
+            "image": "shopify://shop_images/1_edited_edited_2x_52a435c1-527e-4ae3-8fc0-db2e49af9b27.png",
             "product_title": "Classic Comfort",
             "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
           }
@@ -431,7 +437,7 @@
         "text_4e98c7": {
           "type": "text",
           "settings": {
-            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.<br/></h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.<br/><br/></p><ul><li>Innovative ActiveAir Technology</li><li>Made with TEMPUR-Material</li><li>Pressure Relief</li><li>Personalized Climate Control</li><li>Cooling Technology<br/><br/></li></ul>",
+            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.</h2><h2></h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.<br/><br/></p><ul><li>Innovative ActiveAir Technology</li><li>Made with TEMPUR-Material</li><li>Pressure Relief</li><li>Personalized Climate Control</li><li>Cooling Technology<br/><br/></li></ul>",
             "text_style": "body"
           }
         },
@@ -475,7 +481,8 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Barcelona_Firm_ET_2x_37f06d6c-ea85-4809-aa3c-3924ada5f5cd.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -506,35 +513,49 @@
             "title": "\"Sleeping like a baby!\"",
             "content": "This bed has been amazing!!! I have been getting the best sleep of my life.",
             "author": "- SleepingSam Columbus, OH",
-            "card_background_color": "",
+            "card_background_color": "#f9f9fa",
             "text_color": ""
           }
         },
-        "review_nQXqqV": {
+        "review_3cMzCH": {
           "type": "review",
           "settings": {
             "title": "\"Sleeping like a baby!\"",
             "content": "This bed has been amazing!!! I have been getting the best sleep of my life.",
             "author": "- SleepingSam Columbus, OH",
-            "card_background_color": "",
+            "card_background_color": "#f9f9fa",
             "text_color": ""
           }
         },
-        "review_9hmzCw": {
+        "review_xyGAiJ": {
           "type": "review",
           "settings": {
             "title": "\"Sleeping like a baby!\"",
             "content": "This bed has been amazing!!! I have been getting the best sleep of my life.",
             "author": "- SleepingSam Columbus, OH",
-            "card_background_color": "",
+            "card_background_color": "#f9f9fa",
             "text_color": ""
+          }
+        },
+        "heading_WykPft": {
+          "type": "heading",
+          "settings": {
+            "heading": "Purple Reviews"
+          }
+        },
+        "sub_heading_xFe3Xz": {
+          "type": "sub_heading",
+          "settings": {
+            "heading": "Don't take our word for it, read what real people like you are saying about Purple\" products!"
           }
         }
       },
       "block_order": [
         "review_3qxqCA",
-        "review_nQXqqV",
-        "review_9hmzCw"
+        "review_3cMzCH",
+        "review_xyGAiJ",
+        "heading_WykPft",
+        "sub_heading_xFe3Xz"
       ],
       "name": "Review Slider",
       "settings": {}
@@ -552,14 +573,17 @@
         "banner_4JeFz6": {
           "type": "banner",
           "settings": {
-            "banner_title": "You Dream. Together We Give.",
-            "banner_subtitle": "<p>Test a mattress. Get a gift. We’ll make a donation. In 2023 alonewe raised over $1,500,000 for our partner charities.</p>",
-            "banner": "shopify://shop_images/40.png",
+            "banner_title": "Our Guarantees",
+            "banner_subtitle": "<p>Sherwood Bedding provides some of the best warranties in the business. We guarantee our mattresses are free from defects or we'll make it right, 100% of the time!</p>",
+            "banner": "shopify://shop_images/679_2x_f3a261af-a411-4b1d-abc4-09cc18d87b71.png",
+            "mobile_banner": "shopify://shop_images/679_2x_f3a261af-a411-4b1d-abc4-09cc18d87b71.png",
             "banner_button_link": "",
             "banner_button_text": "Find a store",
+            "button_text_color": "#ffffff",
             "is_text_button": false,
-            "show_button": true,
-            "content_position": "left"
+            "show_button": false,
+            "icon": "shopify://shop_images/d12b1c_dda8e204a772442a95b3c7aa891e9e51_mv2_2x_484490ad-9a11-4bcf-bee3-1703f85bf00c.png",
+            "content_position": "center"
           }
         },
         "description_qG6RGN": {
