@@ -614,6 +614,7 @@
             "banner_title": "You Dream. Together We Give.",
             "banner_subtitle": "<p>Test a mattress. Get a gift. We’ll make a donation. In 2023 alonewe raised over $1,500,000 for our partner charities.</p>",
             "banner": "shopify://shop_images/40.png",
+            "mobile_banner": "shopify://shop_images/40.png",
             "banner_button_link": "",
             "banner_button_text": "Find a store",
             "button_text_color": "#ffffff",
