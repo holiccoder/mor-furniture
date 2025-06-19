@@ -434,7 +434,7 @@
       "settings": {
         "theme_color": "#1d4f91",
         "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "cover_image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
+        "cover_image": "shopify://shop_images/2x_2.png",
         "description": "",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -503,35 +503,35 @@
         "product_card_9Yd4ee": {
           "type": "product_card",
           "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
+            "image": "shopify://shop_images/574_2x_ae86c73b-632d-4d31-9cd1-f8fb59c766fc.png",
             "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
+            "desc": "The all-new TEMPUR-Ergo® ProSmart\" Base poweredby Sleeptracker-Ale delivers an innovative sleepsolution that can detect snoring and automaticallyrespond, which may help reduce it,** and providesenhanced relaxation options designed to helpprepare your mind and body for sleep.",
             "button_text": "SHOP NOW"
           }
         },
-        "product_card_iMm6Y9": {
+        "product_card_WDUA8U": {
           "type": "product_card",
           "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
+            "image": "shopify://shop_images/574_2x_ae86c73b-632d-4d31-9cd1-f8fb59c766fc.png",
+            "title": "ERGO SMART BASE\"",
+            "desc": "The all-new TEMPUR-Ergo® Smart Base powered bySleeptracker-Al® delivers an innovative sleep solutiorthat can detect snoring and automatically respond,which may help reduce it,** and provides expert-levelsleep insights and coaching through an easy-to-useаpp.",
             "button_text": "SHOP NOW"
           }
         },
-        "product_card_njh4JT": {
+        "product_card_pA33RW": {
           "type": "product_card",
           "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
+            "image": "shopify://shop_images/574_2x_ae86c73b-632d-4d31-9cd1-f8fb59c766fc.png",
+            "title": "ERGO POWER BASE",
+            "desc": "The redesiqned TEMPUR-Ergo® Power Base is betterthan ever. With the addition of adjustable lumbarsupport and the pressure-relieving power of avirtually unlimited range of head and foot ergonomicpositions, including Zero Gravity, the TEMPUR-Ergo®Power base helps you fall asleep and stay asleepevery night.",
             "button_text": "SHOP NOW"
           }
         }
       },
       "block_order": [
         "product_card_9Yd4ee",
-        "product_card_iMm6Y9",
-        "product_card_njh4JT"
+        "product_card_WDUA8U",
+        "product_card_pA33RW"
       ],
       "settings": {
         "heading": "Customize your sleep",
