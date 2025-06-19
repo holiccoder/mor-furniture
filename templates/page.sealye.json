@@ -60,9 +60,10 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_152b9fd9-cc9f-41af-befe-882b4dfcd9ca.png",
+        "banner_image": "shopify://shop_images/2x_4bf0e70b-00bd-4b95-bdb2-77b860f28cf1.png",
         "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
-        "banner_item-background": ""
+        "banner_item-background": "",
+        "banner_item-text-color": ""
       }
     },
     "brand_features_YtbpzR": {
@@ -71,7 +72,7 @@
         "feature_yH7ixD": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
+            "image": "shopify://shop_images/1_2x_1_8288e123-d339-4243-93a7-c22ad0047841.png",
             "title": "Comfort you can count on",
             "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
           }
@@ -79,7 +80,7 @@
         "feature_yYXjgN": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
+            "image": "shopify://shop_images/1_2x_2.png",
             "title": "Comfort you can count on",
             "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
           }
@@ -87,7 +88,7 @@
         "feature_8Lw8pB": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
+            "image": "shopify://shop_images/1_2x_3.png",
             "title": "Comfort you can count on",
             "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
           }
@@ -102,6 +103,7 @@
         "heading": "Engineered for Excellence, Designed for Dreams",
         "description": "<p>Rest & Renew brings next-level sleep innovation to your bedroom. Crafted with advanced materialslike graphene-infused cooling fabrics, pressure-relieving copper gel foams, and precision-engineeredzoned support, our mattresses are built to optimize your rest.</p>",
         "text_color": "#1a1b18",
+        "card_background_color": "#f7f7f7",
         "columns": 3
       }
     },
@@ -111,7 +113,6 @@
         "product_XVVCp4": {
           "type": "product",
           "settings": {
-            "subtext_color": "#dc0069",
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
             "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
@@ -122,7 +123,6 @@
         "product_6aXCKk": {
           "type": "product",
           "settings": {
-            "subtext_color": "#dc0069",
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
             "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
@@ -133,7 +133,6 @@
         "product_xM7y69": {
           "type": "product",
           "settings": {
-            "subtext_color": "#dc0069",
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
             "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
@@ -152,7 +151,10 @@
         "voted_banner_heading": "Voted #1 Most Trusted Mattress Brand in America",
         "voted_banner_subtext": "2024 BrandSpark® American Trust Study",
         "voted_heading": "Featuring our latest cool",
-        "voted_subtext": "Featuring our latest cool"
+        "voted_subtext": "Featuring our latest cool",
+        "section_background_color": "#1e4f91",
+        "button_background_color": "#1e4f92",
+        "subtext_color": "#dc0069"
       }
     },
     "brand_image_with_text_j4ipyx": {
@@ -189,6 +191,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#1d4f91",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/M51TRF6G9IRRZ_2x_ebdee0f8-d1ec-4f61-a168-bf89503f8c0c.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -245,6 +248,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#1d4f91",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/CVW-Lifestyle_square.webp",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -301,6 +305,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#1d4f91",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -357,6 +362,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#1d4f91",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/M51TRF6G9IRRZ_2x_ebdee0f8-d1ec-4f61-a168-bf89503f8c0c.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -596,7 +602,10 @@
             "banner": "shopify://shop_images/40.png",
             "banner_button_link": "",
             "banner_button_text": "Find a store",
-            "is_text_button": false
+            "button_text_color": "#ffffff",
+            "is_text_button": false,
+            "show_button": true,
+            "content_position": "left"
           }
         },
         "description_qG6RGN": {
