@@ -517,31 +517,45 @@
             "text_color": ""
           }
         },
-        "review_nQXqqV": {
+        "review_3cMzCH": {
           "type": "review",
           "settings": {
             "title": "\"Sleeping like a baby!\"",
             "content": "This bed has been amazing!!! I have been getting the best sleep of my life.",
             "author": "- SleepingSam Columbus, OH",
-            "card_background_color": "",
+            "card_background_color": "#f9f9fa",
             "text_color": ""
           }
         },
-        "review_9hmzCw": {
+        "review_xyGAiJ": {
           "type": "review",
           "settings": {
             "title": "\"Sleeping like a baby!\"",
             "content": "This bed has been amazing!!! I have been getting the best sleep of my life.",
             "author": "- SleepingSam Columbus, OH",
-            "card_background_color": "",
+            "card_background_color": "#f9f9fa",
             "text_color": ""
+          }
+        },
+        "heading_WykPft": {
+          "type": "heading",
+          "settings": {
+            "heading": "Purple Reviews"
+          }
+        },
+        "sub_heading_xFe3Xz": {
+          "type": "sub_heading",
+          "settings": {
+            "heading": "Don't take our word for it, read what real people like you are saying about Purple\" products!"
           }
         }
       },
       "block_order": [
         "review_3qxqCA",
-        "review_nQXqqV",
-        "review_9hmzCw"
+        "review_3cMzCH",
+        "review_xyGAiJ",
+        "heading_WykPft",
+        "sub_heading_xFe3Xz"
       ],
       "name": "Review Slider",
       "settings": {}
