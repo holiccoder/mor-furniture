@@ -573,15 +573,17 @@
         "banner_4JeFz6": {
           "type": "banner",
           "settings": {
-            "banner_title": "You Dream. Together We Give.",
-            "banner_subtitle": "<p>Test a mattress. Get a gift. We’ll make a donation. In 2023 alonewe raised over $1,500,000 for our partner charities.</p>",
-            "banner": "shopify://shop_images/40.png",
+            "banner_title": "Our Guarantees",
+            "banner_subtitle": "<p>Sherwood Bedding provides some of the best warranties in the business. We guarantee our mattresses are free from defects or we'll make it right, 100% of the time!</p>",
+            "banner": "shopify://shop_images/679_2x_f3a261af-a411-4b1d-abc4-09cc18d87b71.png",
+            "mobile_banner": "shopify://shop_images/679_2x_f3a261af-a411-4b1d-abc4-09cc18d87b71.png",
             "banner_button_link": "",
             "banner_button_text": "Find a store",
             "button_text_color": "#ffffff",
             "is_text_button": false,
-            "show_button": true,
-            "content_position": "left"
+            "show_button": false,
+            "icon": "shopify://shop_images/d12b1c_dda8e204a772442a95b3c7aa891e9e51_mv2_2x_484490ad-9a11-4bcf-bee3-1703f85bf00c.png",
+            "content_position": "center"
           }
         },
         "description_qG6RGN": {
