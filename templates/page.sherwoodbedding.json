@@ -437,7 +437,7 @@
         "text_4e98c7": {
           "type": "text",
           "settings": {
-            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.</h2><h2></h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.<br/><br/></p><ul><li>Innovative ActiveAir Technology</li><li>Made with TEMPUR-Material</li><li>Pressure Relief</li><li>Personalized Climate Control</li><li>Cooling Technology<br/><br/></li></ul>",
+            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.</h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/></li></ul>",
             "text_style": "body"
           }
         },
@@ -567,23 +567,27 @@
           "type": "full_width_button",
           "settings": {
             "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
-            "button_link": ""
+            "button_link": "",
+            "background_color": "#1e4f91",
+            "text_color": "#ffffff"
           }
         },
         "banner_4JeFz6": {
           "type": "banner",
           "settings": {
-            "banner_title": "Our Guarantees",
-            "banner_subtitle": "<p>Sherwood Bedding provides some of the best warranties in the business. We guarantee our mattresses are free from defects or we'll make it right, 100% of the time!</p>",
             "banner": "shopify://shop_images/679_2x_f3a261af-a411-4b1d-abc4-09cc18d87b71.png",
             "mobile_banner": "shopify://shop_images/679_2x_f3a261af-a411-4b1d-abc4-09cc18d87b71.png",
+            "content_position": "center",
+            "icon": "shopify://shop_images/d12b1c_dda8e204a772442a95b3c7aa891e9e51_mv2_2x_484490ad-9a11-4bcf-bee3-1703f85bf00c.png",
+            "banner_title": "Our Guarantees",
+            "banner_subtitle": "<p>Sherwood Bedding provides some of the best warranties in the business. We guarantee our mattresses are free from defects or we'll make it right, 100% of the time!</p>",
+            "text_color": "#000000",
             "banner_button_link": "",
             "banner_button_text": "Find a store",
             "button_text_color": "#ffffff",
+            "button_background_color": "#ffffff",
             "is_text_button": false,
-            "show_button": false,
-            "icon": "shopify://shop_images/d12b1c_dda8e204a772442a95b3c7aa891e9e51_mv2_2x_484490ad-9a11-4bcf-bee3-1703f85bf00c.png",
-            "content_position": "center"
+            "show_button": false
           }
         },
         "description_qG6RGN": {
@@ -605,9 +609,7 @@
         "description_qG6RGN",
         "sleep_solution_nQBnA3"
       ],
-      "settings": {
-        "theme_color": "#1a293a"
-      }
+      "settings": {}
     },
     "brand_service_cards_JVDtck": {
       "type": "brand-service-cards",
