@@ -574,12 +574,26 @@
             "card_background_color": "#dce9fa",
             "text_color": "#1d4f91"
           }
+        },
+        "sub_heading_Axqmik": {
+          "type": "sub_heading",
+          "settings": {
+            "heading": "Sleepers Love Sealy®"
+          }
+        },
+        "heading_nQUd3h": {
+          "type": "heading",
+          "settings": {
+            "heading": "We Have 23,000+ 5-Star Reviews to Prove It"
+          }
         }
       },
       "block_order": [
         "review_3qxqCA",
         "review_nQXqqV",
-        "review_9hmzCw"
+        "review_9hmzCw",
+        "sub_heading_Axqmik",
+        "heading_nQUd3h"
       ],
       "name": "Review Slider",
       "settings": {}
@@ -628,7 +642,7 @@
         "sleep_solution_nQBnA3"
       ],
       "settings": {
-        "theme_color": "#1e4f91"
+        "theme_color": "#000000"
       }
     },
     "brand_service_cards_JVDtck": {
