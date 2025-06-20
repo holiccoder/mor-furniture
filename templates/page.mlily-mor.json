@@ -424,14 +424,14 @@
         "heading_nqQkCE": {
           "type": "heading",
           "settings": {
-            "heading": "LUX ESTATE",
+            "heading": "Adapt® Collection",
             "heading_size": "h1"
           }
         },
         "text_n3Py6q": {
           "type": "text",
           "settings": {
-            "text": "<p>Every mattress in the Lux Estate Collection provides an elevated level ofsupport by combining our exclusive TEMPUR-indulge\" Memory Foam andIntelliCoile innersprings to provide supportive pressure relief night after night.</p>",
+            "text": "<h2>Tempur-Pedic's most pressure-relieving collection ever.</h2><p>The TEMPUR-Adapt collection features the latest advancements in one-of-a-kind,infinitely adaptable,and body-conforming TEMPUR-Material\"_for exceptional pressure relief to reduce aches and pains and help you get your best night's sleep</p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Motion Cancellation</strong></li></ul>",
             "text_style": "body"
           }
         },
@@ -453,7 +453,7 @@
       "settings": {
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "image": "shopify://shop_images/MS300_Adjustable_Mattress_Base_Customizable_MassageSleep_Modes.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
