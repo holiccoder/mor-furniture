@@ -36,7 +36,7 @@
         "collection_KQEVMQ": {
           "type": "collection",
           "settings": {
-            "collection": "test-collection",
+            "collection": "dining-room",
             "collection_name": "Dining Room"
           }
         },
