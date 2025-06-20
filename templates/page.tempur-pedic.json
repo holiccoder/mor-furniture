@@ -516,10 +516,10 @@
           "type": "review",
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
-            "title": "Best mattress ever",
-            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
-            "author": "-Zack A.",
-            "card_background_color": "",
+            "title": "Amazing",
+            "content": "Our new Temper-Pedic Breeze is hands down, the best mattress l have ever slept in. l have insomnia but have slept every night since the bedarrived!!",
+            "author": "-linsomnia girl",
+            "card_background_color": "#f9f9fa",
             "text_color": ""
           }
         },
@@ -527,10 +527,10 @@
           "type": "review",
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
-            "title": "Best mattress ever",
-            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
-            "author": "-Zack A.",
-            "card_background_color": "",
+            "title": "Best mattress i've owned!",
+            "content": "We are so incredibly happy with our purchase! l no longer wake up withneck or back pain anymore.l absolutely love how cool the mattress istoo since l am a hot sleeper.",
+            "author": "-Janccn",
+            "card_background_color": "#f9f9fa",
             "text_color": ""
           }
         },
@@ -538,21 +538,10 @@
           "type": "review",
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
-            "title": "Best mattress ever",
-            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
-            "author": "-Zack A.",
-            "card_background_color": "",
-            "text_color": ""
-          }
-        },
-        "review_Un6MgU": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
-            "title": "Best mattress ever",
-            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
-            "author": "-Zack A.",
-            "card_background_color": "",
+            "title": "Why did l wait so long?",
+            "content": "BEST mattress l ever bouaht! Sleep better than l have in years! Add thiswith the power base's massage feature and I sleep so sound it'sAMAZING! lf it holds up as well as they say it does, this is probably theLAST mattress l will ever buy! THANKS GUYS.",
+            "author": "- Finaly Happy",
+            "card_background_color": "#f9f9fa",
             "text_color": ""
           }
         },
@@ -567,7 +556,6 @@
         "review_3qxqCA",
         "review_AyzybC",
         "review_gtHLac",
-        "review_Un6MgU",
         "heading_t73DwW"
       ],
       "name": "Review Slider",
