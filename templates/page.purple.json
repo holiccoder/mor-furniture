@@ -60,8 +60,8 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_152b9fd9-cc9f-41af-befe-882b4dfcd9ca.png",
-        "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
+        "banner_image": "shopify://shop_images/22.png",
+        "mobile_banner_image": "shopify://shop_images/22.png",
         "banner_item-background": "#efe8f5",
         "banner_item-text-color": "#1f1a5e"
       }
@@ -72,33 +72,33 @@
         "feature_yH7ixD": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
-            "title": "DO you experience ACHES & PAINS?",
-            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
+            "image": "shopify://shop_images/34.png",
+            "title": "Moves as You Move",
+            "description": "<p>The GelFlex® Grid is designed to offer auniversally life-changing sleep for all bodies and positions.</p>"
           }
         },
         "feature_Kz6KJk": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
-            "title": "DO you experience ACHES & PAINS?",
-            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
+            "image": "shopify://shop_images/35.png",
+            "title": "Balances Temperature",
+            "description": "<p>Fall asleep and stay asleep - Grid design features up to 1,400 air channels that naturally draw away excess heat ensuringan optimal sleep temperature and cooler sleep.</p>"
           }
         },
         "feature_DX6gDP": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
-            "title": "DO you experience ACHES & PAINS?",
-            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
+            "image": "shopify://shop_images/Clipboard_-_2025-04-28_19.50.52.png",
+            "title": "Instant Pressure Relief",
+            "description": "<p>Proprietary design conforms around the body and cradles pressure points for comfortable alignment that may reduce common aches and pains.</p>"
           }
         },
         "feature_f8wrwe": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
-            "title": "DO you experience ACHES & PAINS?",
-            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
+            "image": "shopify://shop_images/36.png",
+            "title": "Always Supportive",
+            "description": "<p>No sinking, no sagging, no problem. Airy,durable, bounce-back Grid keeps backand limbs supported.</p>"
           }
         }
       },
@@ -122,14 +122,14 @@
         "heading_T3iJWB": {
           "type": "heading",
           "settings": {
-            "heading": "TEMPUR - ActiveBreeze",
+            "heading": "Essentials Collection",
             "heading_size": "h1"
           }
         },
         "text_qziRL6": {
           "type": "text",
           "settings": {
-            "text": "<h2>Delivers a sleep temperature range of </h2><h2>up to 30 degrees.</h2><p><br/>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/><br/></li></ul>",
+            "text": "<p>Experience the instantly adaptive GelFlex® Grid - at Purple's best price.</p><ul><li><strong>Patented GelFlex® Grid relieves pressure + supports</strong></li><li><strong>Naturally balances temperature for cooler sleep</strong></li></ul>",
             "text_style": "subtitle"
           }
         },
@@ -166,7 +166,7 @@
         "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
-        "desktop_content_position": "top",
+        "desktop_content_position": "middle",
         "desktop_image_position": "stretch",
         "custom_width": false,
         "page_width": 1440,
