@@ -20,21 +20,6 @@
     "brand_page_banner_94iRHK": {
       "type": "brand-page-banner",
       "blocks": {
-        "banner_content_9n7HRX": {
-          "type": "banner_content",
-          "settings": {
-            "end_time": "ENDS TOMORROW",
-            "event_name": "April Savings Event",
-            "discount_percentage": "35",
-            "product_name": "Posturepedic® Hybrid mattress",
-            "original_price": 1249,
-            "sale_price": 799,
-            "gift_card_amount": 200,
-            "gift_card_condition": "with any Posturepedic® Plus mattress",
-            "button_link": "shopify://products/dennon-sofa-1",
-            "button_text": "View more"
-          }
-        },
         "banner_item_7qNgjF": {
           "type": "banner_item",
           "settings": {
@@ -69,15 +54,14 @@
         }
       },
       "block_order": [
-        "banner_content_9n7HRX",
         "banner_item_7qNgjF",
         "banner_item_PbjMyA",
         "banner_item_FA4MhK",
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_152b9fd9-cc9f-41af-befe-882b4dfcd9ca.png",
-        "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
+        "banner_image": "shopify://shop_images/581_599ccbbc-2b7a-4694-a73e-e1b899dcfc9f.png",
+        "mobile_banner_image": "shopify://shop_images/581_599ccbbc-2b7a-4694-a73e-e1b899dcfc9f.png",
         "banner_item-background": "rgba(0,0,0,0)",
         "banner_item-text-color": ""
       }
@@ -88,25 +72,25 @@
         "feature_yH7ixD": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Materials Matter",
-            "description": "<p>From organic, sustainable fibers to innovative naturally derived foams, Sherwood searches the globe for sustainable materials that enhance comfort by eliminating waste and inefficiency in our manufacturing process. </p>"
+            "image": "shopify://shop_images/2.png",
+            "title": "SUPPORT",
+            "description": "<p>Crafted with high-guality materials, includingexclusive hybrid and innerspring technologies thatprovide long-lasting stability night after night.</p>"
           }
         },
         "feature_yYXjgN": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Leading Edge Technology",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "image": "shopify://shop_images/1_8c3212ae-7248-413e-a682-87b8fd70583b.png",
+            "title": "PRESSURE RELIEF",
+            "description": "<p>Indulgent memory foam layers adapt to your uniquebody shape for pressure relief where you need it.</p>"
           }
         },
         "feature_8Lw8pB": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Comfort you can count on",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "image": "shopify://shop_images/MLily_Global_Partner_of_Manchester_United.png",
+            "title": "COOLING",
+            "description": "<p>Sleep comfortably in any season thanks to additionalcooling technology like improved airflow and cool-to-the-touch covers.</p>"
           }
         }
       },
@@ -119,7 +103,7 @@
         "heading": "WELCOME TO SHERWOOD",
         "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
         "text_color": "#1a1b18",
-        "card_background_color": "#f7f7f7",
+        "card_background_color": "#e8eaef",
         "columns": 3
       }
     },
@@ -129,14 +113,14 @@
         "heading_T3iJWB": {
           "type": "heading",
           "settings": {
-            "heading": "STUDIO",
+            "heading": "Mlily-Fusion Luxe",
             "heading_size": "h1"
           }
         },
         "text_qziRL6": {
           "type": "text",
           "settings": {
-            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
+            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.</h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/></li></ul>",
             "text_style": "body"
           }
         },
@@ -167,7 +151,7 @@
       "settings": {
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "image": "shopify://shop_images/45.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -550,7 +534,7 @@
         "title": "Featuring our latest cool",
         "sub_title": "Featuring our latest cool",
         "background_image": "shopify://shop_images/4_2x_a2fc5ed2-88ff-48bc-877f-a4f20099fa88.png",
-        "button_background": "#0066CC"
+        "button_background": "#0066cc"
       }
     },
     "brand_image_with_text_ywi6MG": {
@@ -625,7 +609,9 @@
           "type": "full_width_button",
           "settings": {
             "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
-            "button_link": ""
+            "button_link": "",
+            "background_color": "#1e4f91",
+            "text_color": "#ffffff"
           }
         },
         "description_qG6RGN": {
@@ -646,9 +632,7 @@
         "description_qG6RGN",
         "sleep_solution_nQBnA3"
       ],
-      "settings": {
-        "theme_color": "#004194"
-      }
+      "settings": {}
     },
     "brand_service_cards_JVDtck": {
       "type": "brand-service-cards",
