@@ -482,7 +482,7 @@
           "type": "product_card",
           "settings": {
             "product": "",
-            "product_image": "shopify://shop_images/Bundle_And_Save_300_accessories_sheets_and_pillows_2x_d45ecbb6-a8dc-488f-9d36-38387db0b6c4.png",
+            "product_image": "shopify://shop_images/Sheets_Bundle_2x_24aba5c2-e26e-48d5-be65-0548d102b74c.png",
             "status": "Ends Tomorrow",
             "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
             "product_subtitle": "<p>Previous Generation TEMPUR-Adapt® Closeouts</p>",
@@ -504,18 +504,7 @@
           "type": "product_card",
           "settings": {
             "product": "",
-            "product_image": "shopify://shop_images/Bundle_And_Save_300_accessories_sheets_and_pillows_2x_d45ecbb6-a8dc-488f-9d36-38387db0b6c4.png",
-            "status": "Ends Tomorrow",
-            "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
-            "product_subtitle": "<p>Previous Generation TEMPUR-Adapt® Closeouts</p>",
-            "button_text": "shop now"
-          }
-        },
-        "product_card_yBTaeM": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "product_image": "shopify://shop_images/Bundle_And_Save_300_accessories_sheets_and_pillows_2x_d45ecbb6-a8dc-488f-9d36-38387db0b6c4.png",
+            "product_image": "shopify://shop_images/5c1c18adb65c7850c0e95c123d529df6.png",
             "status": "Ends Tomorrow",
             "product_title": "Previous Generation TEMPUR-Adapt® Closeouts",
             "product_subtitle": "<p>Previous Generation TEMPUR-Adapt® Closeouts</p>",
@@ -526,8 +515,7 @@
       "block_order": [
         "product_card_xX3dpq",
         "product_card_kVpzew",
-        "product_card_nncVWW",
-        "product_card_yBTaeM"
+        "product_card_nncVWW"
       ],
       "name": "Mlily Product Cards",
       "settings": {
