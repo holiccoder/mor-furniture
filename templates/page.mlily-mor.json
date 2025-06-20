@@ -584,6 +584,17 @@
         "image": "shopify://shop_images/MS200_Adjustable_Mattress_Base_by_MLILIYWireless_Remote_Mlilyus.png"
       }
     },
+    "brand_mlily_reviews_WFtWrh": {
+      "type": "brand-mlily-reviews",
+      "name": "MLily Reviews",
+      "settings": {
+        "brand_name": "TEMPUR-LUXEADAPT",
+        "title": "All-Night Comfort. All-Night Relief",
+        "quote": "After sleeping on my mattress for a few months, I can confidently say that it has made a significant difference in my comfort and quality of sleep. I no longer wake up with pain, which has been a substantial improvement in my overall quality of life.",
+        "author": "The Dane, Alabama",
+        "stars_image": "shopify://shop_images/Sealy_Review_Stars_Light_Blue_2x_1.png"
+      }
+    },
     "brand_image_with_text_ywi6MG": {
       "type": "brand-image-with-text",
       "blocks": {
@@ -604,7 +615,7 @@
         "text_n768im": {
           "type": "text",
           "settings": {
-            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
+            "text": "<p>For over two decades, we have focused on perfect-ing AeroFusion Foam®, securing patents in China, theUnited States, Canada,and Denmark. lts slow-rebound.adaptive support ensures even distribution of pressure,closely conforming to the body's natural curves andremains consistent regardless of temperature changes.<br/></p>",
             "text_style": "body"
           }
         },
@@ -657,7 +668,7 @@
           "settings": {
             "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
             "button_link": "",
-            "background_color": "#1e4f91",
+            "background_color": "#004194",
             "text_color": "#ffffff"
           }
         },
@@ -760,6 +771,7 @@
     "brand_image_with_text_fUR67W",
     "brand_mlily_product_cards_8pWNEf",
     "brand_mlily_question_fpaNJP",
+    "brand_mlily_reviews_WFtWrh",
     "brand_image_with_text_ywi6MG",
     "brand_description_TPQ3Hr",
     "brand_service_cards_JVDtck"
