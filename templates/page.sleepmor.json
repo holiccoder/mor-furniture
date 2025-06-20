@@ -539,12 +539,26 @@
             "card_background_color": "",
             "text_color": ""
           }
+        },
+        "heading_DW7irX": {
+          "type": "heading",
+          "settings": {
+            "heading": "Why Love Us"
+          }
+        },
+        "sub_heading_iHprnt": {
+          "type": "sub_heading",
+          "settings": {
+            "heading": "Read our five-star reviews and see why customers love us!"
+          }
         }
       },
       "block_order": [
         "review_3qxqCA",
         "review_nQXqqV",
-        "review_9hmzCw"
+        "review_9hmzCw",
+        "heading_DW7irX",
+        "sub_heading_iHprnt"
       ],
       "name": "Review Slider",
       "settings": {}
@@ -593,8 +607,8 @@
       ],
       "name": "Sleep Mor Features",
       "settings": {
-        "background_image": "shopify://shop_images/40.png",
-        "mobile_background_image": "shopify://shop_images/40.png"
+        "background_image": "shopify://shop_images/581.png",
+        "mobile_background_image": "shopify://shop_images/581.png"
       }
     },
     "brand_description_TPQ3Hr": {
@@ -605,7 +619,7 @@
           "settings": {
             "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
             "button_link": "",
-            "background_color": "#1e4f91",
+            "background_color": "#2b2b2b",
             "text_color": "#ffffff"
           }
         },
