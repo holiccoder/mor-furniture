@@ -14,16 +14,16 @@
   .brand-tempur-product-cards__title {
     color: #ffffff;
     font-family: var(--font-heading-family);
-    margin: 2rem 0 4rem 0;
+    margin: 2rem 0 9rem 0;
     position: relative;
   }
 
   .brand-tempur-product-cards__grid {
     display: flex;
-    gap: 2rem;
+    gap: 3.1rem;
     justify-content: center;
     flex-wrap: wrap;
-    max-width: var(--page-width);
+    max-width: 130rem;
     margin: 0 auto;
     padding: 0 2rem;
   }
@@ -40,9 +40,8 @@
     background-repeat: no-repeat;
   }
   .brand-tempur-product-cards__card {
-    flex: 0 0 15vw;
+    flex: 1;
     border-radius: 1rem;
-    padding: 2rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -54,7 +53,8 @@
     width: 100%;
     padding-top: calc((75% / 1.6) / 2);
     position: relative;
-    padding-bottom: 3.5rem;
+    padding-bottom: 7.5rem;
+    flex: 1;
   }
   
   .brand-tempur-product-cards__image-container {
@@ -71,6 +71,8 @@
     width: 100%;
     height: 100%;
     object-fit: contain;
+    max-height: 15.7rem;
+    max-width: 24rem;
   }
 
   .brand-tempur-product-cards__status {
@@ -86,6 +88,7 @@
     max-width: 80%;
     margin: 0 auto;
     margin-bottom: 2rem;
+    font-family: var(--font-heading-family);
   }
   .brand-tempur-product-cards__product-subtitle {
     margin-bottom: 5rem;
@@ -94,11 +97,17 @@
     border: 1px solid {{ section.settings.button_background }};
     color: {{ section.settings.button_background }};
     border-radius: 0.4rem;
-    padding: 1rem 3rem;
+    padding: 0 3rem;
     text-decoration: none;
     text-transform: lowercase;
-    margin-bottom: 2rem;
     transition: all 0.3s ease;
+    position: absolute;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 5.2rem;
+    line-height: 5.2rem;
+    width: 13.4rem;
   }
 
   .brand-tempur-product-cards__button:hover {
