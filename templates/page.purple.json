@@ -160,7 +160,7 @@
       "settings": {
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
+        "image": "shopify://shop_images/Restore_mattress_in_bedroom_setting.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -188,14 +188,14 @@
         "heading_arFmMJ": {
           "type": "heading",
           "settings": {
-            "heading": "Breeze®Collection",
+            "heading": "Premium Collection",
             "heading_size": "h1"
           }
         },
         "text_WAg8kT": {
           "type": "text",
           "settings": {
-            "text": "<h2>Feels up to 10° cooler* all night long.</h2><p></p><p>eaturing our latest cooling technologies, the TEMPUR-Breeze\" collection delivers trulycooler sleep* with our exclusive Pure Cool\" material lthat can help pull heat away fromyour body so you sleep cool all night long.<br/></p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>eMotion Cancellation</strong></li><li><strong>Cooling Technology</strong></li></ul>",
+            "text": "<p>Sleep up to 4X cooler* with Restore hybrid mattresses, plus enjoy enhanced pressure relief and support with edge-to-edge coils + GelFlex® Grid technology.</p><ul><li><strong>Maximum cooling - up to 4X cooler* than competitors</strong></li><li><strong>Coil System delivers responsive support</strong></li><li><strong>GelFlex® Grid + Comfort Layers enhance</strong></li><li><strong>pressure relief</strong></li></ul>",
             "text_style": "body"
           }
         },
