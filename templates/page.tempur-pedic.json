@@ -60,9 +60,10 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_152b9fd9-cc9f-41af-befe-882b4dfcd9ca.png",
-        "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
-        "banner_item-background": "#f7f7f7"
+        "banner_image": "shopify://shop_images/7.png",
+        "mobile_banner_image": "shopify://shop_images/7.png",
+        "banner_item-background": "#f7f7f7",
+        "banner_item-text-color": ""
       }
     },
     "brand_features_YtbpzR": {
@@ -79,7 +80,7 @@
         "feature_Kz6KJk": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
+            "image": "shopify://shop_images/23.png",
             "title": "DO you experience ACHES & PAINS?",
             "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
           }
@@ -87,7 +88,7 @@
         "feature_DX6gDP": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
+            "image": "shopify://shop_images/24.png",
             "title": "DO you experience ACHES & PAINS?",
             "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
           }
@@ -95,7 +96,7 @@
         "feature_f8wrwe": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
+            "image": "shopify://shop_images/25.png",
             "title": "DO you experience ACHES & PAINS?",
             "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
           }
@@ -111,6 +112,7 @@
         "heading": "SOLUTIONS FOR YOUR SLEEP PROBLEMS",
         "description": "",
         "text_color": "#1a1b18",
+        "card_background_color": "#f7f7f7",
         "columns": 4
       }
     },
@@ -157,6 +159,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -213,6 +216,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/3_2x_8e3214bd-ddbb-4ffc-ad6d-8396e10e7b2a.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -269,6 +273,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/2_2x_22648e9c-eb81-4313-b47c-32295765781d.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -481,6 +486,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/A_woman_in_bed_stretching._2x_8d16eb7f-112b-465f-a199-4b483f6779f6.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -610,12 +616,17 @@
         "banner_ceQpca": {
           "type": "banner",
           "settings": {
+            "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
+            "content_position": "left",
             "banner_title": "You Dream. Together We Give.",
             "banner_subtitle": "<p>Test a mattress. Get a qift. We'll make a donation. In 2023 alone,<br/>we raised over $1,500,000 for our partner charities.</p>",
-            "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
+            "text_color": "#000000",
             "banner_button_link": "",
             "banner_button_text": "FIND A STORE>",
-            "is_text_button": true
+            "button_text_color": "#ffffff",
+            "button_background_color": "#ffffff",
+            "is_text_button": true,
+            "show_button": true
           }
         },
         "description_qG6RGN": {
@@ -636,9 +647,7 @@
         "description_qG6RGN",
         "sleep_solution_nQBnA3"
       ],
-      "settings": {
-        "theme_color": "#ffffff"
-      }
+      "settings": {}
     },
     "brand_service_cards_JVDtck": {
       "type": "brand-service-cards",
