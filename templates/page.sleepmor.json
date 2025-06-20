@@ -76,9 +76,10 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_152b9fd9-cc9f-41af-befe-882b4dfcd9ca.png",
-        "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
-        "banner_item-background": "#f7f7f7"
+        "banner_image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less_1.png",
+        "mobile_banner_image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less_1.png",
+        "banner_item-background": "#f7f7f7",
+        "banner_item-text-color": ""
       }
     },
     "brand_features_YtbpzR": {
@@ -87,7 +88,7 @@
         "feature_yH7ixD": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
+            "image": "shopify://shop_images/Designer_Series_1.png",
             "title": "Materials Matter",
             "description": "<p>From organic, sustainable fibers to innovative naturally derived foams, Sherwood searches the globe for sustainable materials that enhance comfort by eliminating waste and inefficiency in our manufacturing process. </p>"
           }
@@ -95,7 +96,7 @@
         "feature_yYXjgN": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
+            "image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less.png",
             "title": "Leading Edge Technology",
             "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
           }
@@ -103,9 +104,9 @@
         "feature_8Lw8pB": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "title": "Comfort you can count on",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+            "image": "shopify://shop_images/Designer_Series.png",
+            "title": "Start With Great People",
+            "description": "<p>The executive team at Sherwood has been joined by some of the most experienced business leaders, product designers, manufacturing pros and technologists from both inside and outside the mattress industry.</p>"
           }
         }
       },
@@ -118,6 +119,7 @@
         "heading": "WELCOME TO SHERWOOD",
         "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
         "text_color": "#1a1b18",
+        "card_background_color": "#f7f7f7",
         "columns": 3
       }
     },
@@ -169,7 +171,8 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Purple_Premier_Plus_Smart_Adju_Angled.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -225,7 +228,8 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Mlily_NE500S_Adjustable_Foundation_Full_Angled_Open.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -281,7 +285,8 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Tempur-Pedic_Ergo_Pro_Smart_Ad.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -337,7 +342,8 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Sealy.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -373,27 +379,27 @@
         "product_card_9Yd4ee": {
           "type": "product_card",
           "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
+            "image": "shopify://shop_images/SleepMor_1.png",
+            "title": "Premier Individualized Support",
+            "desc": "1000 Density Pocketed Coile Technology conforms to alldistinct shapes, providing individualized support from headto toe while separating movements between sleepers-sothey both rest undisturbed.",
             "button_text": ""
           }
         },
         "product_card_iMm6Y9": {
           "type": "product_card",
           "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
+            "image": "shopify://shop_images/SleepMor.png",
+            "title": "Responsive Pressure Relief",
+            "desc": "World Class Relief\" High Density Foam responds to bodytemperature for remarkable pressure relief, while\nBeautyrest ActiveResponse\" MAX Memory Foam providescontouring comfort designed to help alleviate aches andpains.",
             "button_text": ""
           }
         },
         "product_card_njh4JT": {
           "type": "product_card",
           "settings": {
-            "image": "shopify://shop_images/Garville_Table_Lamp_2x_4.png",
-            "title": "ERGO PROSMART\" BASE",
-            "desc": "The all-new TEMPUR-Ergo® ProSmart™ Base powered by Sleeptracker-AI® delivers an innovative sleep solution that can detect snoring and automatically respond, which may help reduce it,** and provides enhanced relaxation options designed to help prepare your mind and body for sleep.",
+            "image": "shopify://shop_images/SleepMor_Soft_Cool_Gel_Sleeper_Mattress_Queen.png",
+            "title": "Temperature Management",
+            "desc": "InfiniCool® MAX Technology\" features a cool-to-the-touchsleep surface designed to help move excess heat awayfrom the sleeper and natural lux fibers for added surfacebreathability.\n*Available in Quilted innerspring models only",
             "button_text": ""
           }
         }
@@ -406,7 +412,7 @@
       "settings": {
         "heading": "Customize your sleep",
         "subheading": "",
-        "theme_color": "#1e4f91"
+        "theme_color": "#000000"
       }
     },
     "brand_sleepmor_banner_3pppym": {
@@ -415,7 +421,7 @@
       "settings": {
         "background_image": "shopify://shop_images/s-_13.png",
         "background_image_mobile": "shopify://shop_images/s-_13.png",
-        "logo": "shopify://shop_images/1_110x_2x_fd1cb5a4-e01b-48fc-9e20-27c8bd9b930a.png",
+        "logo": "shopify://shop_images/20250516152108.png",
         "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
       }
     },
@@ -425,20 +431,21 @@
         "label_6AUQqX": {
           "type": "label",
           "settings": {
-            "label": "<p>Our Quality</p>"
+            "label": "<p>Our Quality</p>",
+            "label_color": ""
           }
         },
         "heading_D9cwCe": {
           "type": "heading",
           "settings": {
-            "heading": "ESTATE",
+            "heading": "Industry-Leading Standards",
             "heading_size": "h1"
           }
         },
         "text_n768im": {
           "type": "text",
           "settings": {
-            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
+            "text": "<p>When you sleep on a Sealy®, you can be confident that it’s built to last. All our mattresses are engineered to exceed industry testing standards to ensure they’ll stand the test of time. It’s next-level support and all-over comfort, backed by quality you can trust.</p>",
             "text_style": "body"
           }
         },
@@ -474,7 +481,8 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "theme_color": "#2b2b2b",
-        "image": "shopify://shop_images/20241218173747_2x_1.png",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less_2.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -596,7 +604,9 @@
           "type": "full_width_button",
           "settings": {
             "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
-            "button_link": ""
+            "button_link": "",
+            "background_color": "#1e4f91",
+            "text_color": "#ffffff"
           }
         },
         "description_qG6RGN": {
@@ -617,9 +627,7 @@
         "description_qG6RGN",
         "sleep_solution_nQBnA3"
       ],
-      "settings": {
-        "theme_color": "#2b2b2b"
-      }
+      "settings": {}
     },
     "brand_service_cards_JVDtck": {
       "type": "brand-service-cards",
