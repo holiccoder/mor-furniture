@@ -151,6 +151,15 @@
     display: inline-block;
     height: 11px;
   }
+  .brand-logo {
+    width: 17vw;
+    height: auto;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    position: absolute;
+  }
   @media screen and (max-width: 1200px) {
     .brand-banner__content {
       width: 80%;
@@ -201,13 +210,14 @@
           assign image_height = section.settings.brand_logo_image.width | divided_by: section.settings.brand_logo_image.aspect_ratio
         -%}
         {{ section.settings.brand_logo_image 
-          | image_url: width: 1920
+          | image_url: width: 700
           | image_tag:
             loading: 'lazy',
             class: 'brand-banner__image',
             sizes: '100vw',
-            widths: '375, 550, 750, 1100, 1500, 1920',
-            height: image_height 
+            widths: '375, 550, 750',
+            height: image_height,
+            class: "brand-logo"
           }}
       {% endif %}
       {%- if section.settings.banner_image != blank -%}

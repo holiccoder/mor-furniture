@@ -25,6 +25,11 @@
   .brand-mlily-video .deferred-media__poster-button {
     display: none;
   }
+  @media (max-width: 768px) {
+    .brand-mlily-video__content {
+      flex-direction: column;
+    }
+  }
 {% endstyle %}
 <div class="brand-mlily-video {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   <div class="brand-mlily-video__container brand-page-width">
