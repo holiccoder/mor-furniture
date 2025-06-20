@@ -160,7 +160,7 @@
       "settings": {
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/Restore_mattress_in_bedroom_setting.png",
+        "image": "shopify://shop_images/RestorePlus_mattress_in_bedroom_setting.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -217,7 +217,7 @@
       "settings": {
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/3_2x_8e3214bd-ddbb-4ffc-ad6d-8396e10e7b2a.png",
+        "image": "shopify://shop_images/Restore_mattress_in_bedroom_setting.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -245,14 +245,14 @@
         "heading_9UXJHK": {
           "type": "heading",
           "settings": {
-            "heading": "Adapt® Collection",
+            "heading": "Luxe Collection",
             "heading_size": "h1"
           }
         },
         "text_Gw7zAB": {
           "type": "text",
           "settings": {
-            "text": "<h2>Tempur-Pedic's most pressure-relieving collection ever.<br/></h2><p>The TEMPUR-Adapt collection features the latest advancements in one-of-a-kind,infinitely adaptable,and body-conforming TEMPUR-Material\"_for exceptional pressure relief to reduce aches and pains and help you get your best night's sleep<br/></p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Motion Cancellation</strong><br/><br/></li></ul>",
+            "text": "<p>Indulge in luxurious comfort with a Quilted Euro Top - Purple's Rejuvenate mattressesare supported by a zoned coil system and GelFlex Grid Plus\" for maximum bodysupport and pressure relief.</p><ul><li><strong>GelFlex Grid Plus\" offers maximum support + stability</strong></li><li><strong>Quilted Euro Top delivers decadent, pillowy comfort </strong></li><li><strong>Multiple top-tier comfort layers provide unmatched pressure relief</strong></li><li><strong>Zoned coils deliver targeted support promoting body alignment</strong></li></ul>",
             "text_style": "body"
           }
         },
