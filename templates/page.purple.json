@@ -421,17 +421,24 @@
     "brand_image_with_text_NF7eFT": {
       "type": "brand-image-with-text",
       "blocks": {
+        "label_TrjGzr": {
+          "type": "label",
+          "settings": {
+            "label": "<p>Why Purple®?</p>",
+            "label_color": ""
+          }
+        },
         "heading_kNbLE4": {
           "type": "heading",
           "settings": {
-            "heading": "TEMPUR - ActiveBreeze",
+            "heading": "Purple sleep is life-changing sleep",
             "heading_size": "h1"
           }
         },
         "text_Vi9FKb": {
           "type": "text",
           "settings": {
-            "text": "<h2>Delivers a sleep temperature range of </h2><h2>up to 30 degrees.</h2><p><br/>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/><br/></li></ul>",
+            "text": "<p>Nothing is as powerful as Purple sleep - The award-winning<br/>GelFlex Grid helps you fall asleep faster.stay asleep longer<br/>and wake up feeling your best.</p>",
             "text_style": "subtitle"
           }
         },
@@ -445,6 +452,7 @@
         }
       },
       "block_order": [
+        "label_TrjGzr",
         "heading_kNbLE4",
         "text_Vi9FKb",
         "button_zBdKmc"
@@ -453,7 +461,7 @@
       "settings": {
         "theme_color": "#2b2b2b",
         "background_color": "#efe8f5",
-        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
+        "image": "shopify://shop_images/26.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -481,14 +489,14 @@
         "banner_ceQpca": {
           "type": "banner",
           "settings": {
-            "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
+            "banner": "shopify://shop_images/33.png",
             "content_position": "left",
             "banner_title": "You Dream. Together We Give.",
             "banner_subtitle": "<p>Test a mattress. Get a qift. We'll make a donation. In 2023 alone,<br/>we raised over $1,500,000 for our partner charities.</p>",
             "text_color": "#000000",
             "banner_button_link": "",
             "banner_button_text": "FIND A STORE>",
-            "button_text_color": "#ffffff",
+            "button_text_color": "#000000",
             "button_background_color": "#ffffff",
             "is_text_button": true,
             "show_button": true
