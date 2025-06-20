@@ -535,16 +535,53 @@
             "title": "Power Base- Compatible",
             "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
           }
+        },
+        "question_ALfHPY": {
+          "type": "question",
+          "settings": {
+            "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
+            "title": "Flat Foundation-Compatible",
+            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+          }
+        },
+        "question_wE4djt": {
+          "type": "question",
+          "settings": {
+            "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
+            "title": "Platform Bed- Compatible",
+            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+          }
+        },
+        "question_aAn8cd": {
+          "type": "question",
+          "settings": {
+            "question_icon": "shopify://shop_images/2x_c63abb4d-663d-4aa5-bb84-bcd2b2952630.png",
+            "title": "Platform Bed- Compatible",
+            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+          }
+        },
+        "question_3Dhixq": {
+          "type": "question",
+          "settings": {
+            "question_icon": "shopify://shop_images/2x_c63abb4d-663d-4aa5-bb84-bcd2b2952630.png",
+            "title": "The Floor - incompatible",
+            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+          }
         }
       },
       "block_order": [
-        "question_gEzqha"
+        "question_gEzqha",
+        "question_ALfHPY",
+        "question_wE4djt",
+        "question_aAn8cd",
+        "question_3Dhixq"
       ],
       "name": "Brand Mlily Question",
       "settings": {
         "title": "What's Compatible?",
         "subtitle": "<p>Tempur-Pedic mattresses need a solid, elevated surface to deliver<br/>your best sleep ever.</p>",
-        "description": ""
+        "description": "<p>Additional Questions? <a href=\"/pages/find-store\" title=\"Furniture & Mattress Store Near Me\">Please Visit Our Help Center</a></p>",
+        "image": "shopify://shop_images/MS200_Adjustable_Mattress_Base_by_MLILIYWireless_Remote_Mlilyus.png"
       }
     },
     "brand_image_with_text_ywi6MG": {
