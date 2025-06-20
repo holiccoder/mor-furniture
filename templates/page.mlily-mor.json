@@ -525,6 +525,28 @@
         "button_background": "#0066cc"
       }
     },
+    "brand_mlily_question_fpaNJP": {
+      "type": "brand-mlily-question",
+      "blocks": {
+        "question_gEzqha": {
+          "type": "question",
+          "settings": {
+            "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
+            "title": "Power Base- Compatible",
+            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_gEzqha"
+      ],
+      "name": "Brand Mlily Question",
+      "settings": {
+        "title": "What's Compatible?",
+        "subtitle": "<p>Tempur-Pedic mattresses need a solid, elevated surface to deliver<br/>your best sleep ever.</p>",
+        "description": ""
+      }
+    },
     "brand_image_with_text_ywi6MG": {
       "type": "brand-image-with-text",
       "blocks": {
@@ -700,6 +722,7 @@
     "brand_image_with_text_rRDrTh",
     "brand_image_with_text_fUR67W",
     "brand_mlily_product_cards_8pWNEf",
+    "brand_mlily_question_fpaNJP",
     "brand_image_with_text_ywi6MG",
     "brand_description_TPQ3Hr",
     "brand_service_cards_JVDtck"
