@@ -4,6 +4,27 @@
   .brand-mlily-video {
 
   }
+  .brand-mlily-video__header {
+    max-width: 116.1rem;
+    margin: 0 auto;
+    line-height: 1;
+    margin-bottom: 4rem;
+    text-align: center;
+  }
+  .brand-mlily-video__content {
+    display: flex;
+    gap: 2rem;
+  }
+  .brand-mlily-video__content > div {
+    flex: 1;
+  }
+  .brand-mlily-video__title {
+    margin-bottom: 3rem;
+    font-family: var(--font-heading-family);
+  }
+  .brand-mlily-video .deferred-media__poster-button {
+    display: none;
+  }
 {% endstyle %}
 <div class="brand-mlily-video {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   <div class="brand-mlily-video__container brand-page-width">
@@ -13,7 +34,7 @@
     </div>
     <div class="brand-mlily-video__content">
       {% for block in section.blocks %}
-        {% render 'video', video: section.settings.video, cover_image: section.settings.cover_image, description: section.settings.description %}
+        {% render 'video', video: block.settings.video, cover_image: block.settings.cover_image, description: "", video_url: block.settings.video_url %}
       {% endfor %}
     </div>
   </div>
@@ -30,12 +51,35 @@
     },
     {
       "type": "text",
-      "id": "subtitme",
+      "id": "subtitle",
       "label": "Sub Title"
     }
   ],
   "blocks": [
-
+    {
+      "type": "video",
+      "name": "Video",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "cover_image",
+          "label": "Video Cover Image"
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "t:sections.video.settings.video.label"
+        },
+        {
+          "type": "video_url",
+          "id": "video_url",
+          "accept": ["youtube", "vimeo"],
+          "default": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+          "label": "t:sections.video.settings.video_url.label",
+          "info": "t:sections.video.settings.video_url.info"
+        }
+      ]
+    }
   ],
   "presets": [
     {

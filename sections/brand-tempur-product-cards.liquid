@@ -14,16 +14,16 @@
   .brand-tempur-product-cards__title {
     color: #ffffff;
     font-family: var(--font-heading-family);
-    margin: 2rem 0 4rem 0;
+    margin: 2rem 0 9rem 0;
     position: relative;
   }
 
   .brand-tempur-product-cards__grid {
     display: flex;
-    gap: 2rem;
+    gap: 3.1rem;
     justify-content: center;
     flex-wrap: wrap;
-    max-width: var(--page-width);
+    max-width: 130rem;
     margin: 0 auto;
     padding: 0 2rem;
   }
@@ -37,9 +37,8 @@
     background: linear-gradient(to bottom, #494949 0%, #010101 100%);
   }
   .brand-tempur-product-cards__card {
-    flex: 0 0 15vw;
+    flex: 0 0 14vw;
     border-radius: 1rem;
-    padding: 2rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -51,7 +50,8 @@
     width: 100%;
     padding-top: calc((75% / 1.75) / 2);
     position: relative;
-    padding-bottom: 3.5rem;
+    padding-bottom: 7.5rem;
+    flex: 1;
   }
   
   .brand-tempur-product-cards__image-container {
@@ -84,7 +84,6 @@
   }
 
   .brand-tempur-product-cards__product-title {
-    margin-bottom: 1rem;
     font-weight: 500;
     max-width: 80%;
     margin: 0 auto;
@@ -94,17 +93,23 @@
     color: {{ section.settings.discount_color }};
     font-family: "Avenir Next LT Pro It";
     margin-bottom: 2rem;
+    margin-top: 2rem;
   }
 
   .brand-tempur-product-cards__button {
     border: 1px solid {{ section.settings.button_background }};
     color: {{ section.settings.button_background }};
     border-radius: 0.4rem;
-    padding: 1rem 3rem;
     text-decoration: none;
     text-transform: lowercase;
-    margin-bottom: 2rem;
     transition: all 0.3s ease;
+    position: absolute;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 3.9rem;
+    width: 10.3rem;
+    line-height: 3.9rem;
   }
 
   .brand-tempur-product-cards__button:hover {
