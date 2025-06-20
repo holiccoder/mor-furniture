@@ -568,21 +568,21 @@
           "type": "column",
           "settings": {
             "award_icon": "shopify://shop_images/1_Most_Highly_Recommended_2x_c62133db-a8b8-40d7-bffa-dab4621de94e.png",
-            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
+            "desc": "Leading the industry in pressurerelief, motion cancellation and sleep satisfaction,Tempur-Pedic\"is the most highly recommended mattress brand in America."
           }
         },
         "column_pfaCzF": {
           "type": "column",
           "settings": {
             "award_icon": "shopify://shop_images/JD_Power_Award_Trophies_2024_2x_10858e8f-867c-46b6-b79a-0bd7ccec9a59.png",
-            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
+            "desc": "J.D.Power ranked Tempur-Pedichighest in customer satisfactionwith mattresses purchasedonline four years in a row-in2024, 2023, 2022 and 2021.*"
           }
         },
         "column_NPedXR": {
           "type": "column",
           "settings": {
             "award_icon": "shopify://shop_images/Certified_Space_Technology_2x_b1d599b0-f6ac-4895-bf1c-7a3d7e8b93ea.png",
-            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
+            "desc": "The Space Foundation inductedTEMPUR-Material' into its Hall ofFame in 1998 for improving sleeptechnology and the quality of lifefor people on Earth.*"
           }
         }
       },
@@ -606,15 +606,15 @@
           "settings": {
             "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
             "content_position": "left",
-            "banner_title": "A Mattress Like No Other",
-            "banner_subtitle": "<p>This isn't ordinary memory foam. TEMPUR-Material\" provides <strong>unparalleled pressure relief and motion cancellation</strong> - to help you fall asleep faster and stay asleep longer.<br/><br/><em>Great Things Happen With Extraordinary Sleep</em></p>",
+            "banner_title": "You Dream. Together We Give.",
+            "banner_subtitle": "<p>Test a mattress. Get a qift. We'll make a donation. In 2023 alone,<br/>we raised over $1,500,000 for our partner charities.</p>",
             "text_color": "#ffffff",
             "banner_button_link": "",
             "banner_button_text": "FIND A STORE>",
             "button_text_color": "#ffffff",
             "button_background_color": "#ffffff",
             "is_text_button": true,
-            "show_button": false
+            "show_button": true
           }
         },
         "description_qG6RGN": {
