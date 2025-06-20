@@ -516,7 +516,7 @@
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_2.png",
             "title": "Best mattress ever",
-            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
+            "content": "|'ve never been so comfortable while sleeping before. l am forever a Purple mattress customer.",
             "author": "-Zack A.",
             "card_background_color": "#efe9f5",
             "text_color": "#1f1960"
@@ -526,9 +526,9 @@
           "type": "review",
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_2.png",
-            "title": "Best mattress ever",
-            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
-            "author": "-Zack A.",
+            "title": "Amazing Mattress",
+            "content": "I absolutely love my Purple mattress and how it hugs every curve and corner of my body! l look forward to sleeping in my Purple every night.",
+            "author": "-Michelle B.",
             "card_background_color": "#efe9f5",
             "text_color": "#1f1960"
           }
@@ -537,20 +537,9 @@
           "type": "review",
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_2.png",
-            "title": "Best mattress ever",
-            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
-            "author": "-Zack A.",
-            "card_background_color": "#efe9f5",
-            "text_color": "#1f1960"
-          }
-        },
-        "review_7mRrD4": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_2.png",
-            "title": "Best mattress ever",
-            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
-            "author": "-Zack A.",
+            "title": "Love my new Purple Hybrid Mattress",
+            "content": "My new Purple Hybrid Mattress is the perfect mix offirm and comfort. Not too soft, not too firm.",
+            "author": "- Linda A.",
             "card_background_color": "#efe9f5",
             "text_color": "#1f1960"
           }
@@ -572,7 +561,6 @@
         "review_3qxqCA",
         "review_zL8c7B",
         "review_WfVUyN",
-        "review_7mRrD4",
         "heading_t73DwW",
         "sub_heading_eeU89R"
       ],
