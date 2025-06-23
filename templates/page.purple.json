@@ -109,11 +109,14 @@
         "feature_f8wrwe"
       ],
       "settings": {
+        "card_text_align": "left",
         "heading": "SOLUTIONS FOR YOUR SLEEP PROBLEMS",
+        "title_font_size": 28,
         "description": "",
         "text_color": "#1a1b18",
         "card_background_color": "#efe9f5",
-        "columns": 4
+        "columns": 4,
+        "card_padding": 20
       }
     },
     "brand_image_with_text_jBxgCN": {
