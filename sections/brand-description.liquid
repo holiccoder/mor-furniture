@@ -41,8 +41,13 @@
   }
   .brand-full-width-button-section__banner {
     position: relative;
-    padding-bottom: 35%;
     margin-bottom: 3rem;
+  }
+  .brand-full-width-button-section__banner:has(.small:hide) {
+    padding-bottom: var(--padding-bottom);
+  }
+  .brand-full-width-button-section__banner:has(.medium:hide) {
+    padding-bottom: var(--mobile-padding-bottom);
   }
   .brand-full-width-button-section__banner img {
     position: absolute;
@@ -185,10 +190,10 @@
           {% endif %}
         </div>
         {% if block.settings.banner != blank %}
-          <div class="{% if block.settings.mobile_banner%}small:hide{% endif %}">{{ block.settings.banner | image_url: width: 3840 | image_tag: loading: 'lazy', sizes: '100vw', widths: '375, 550, 750, 1100, 1500, 1920, 3840' }}</div>
+          <div style="padding-bottom: {{ 1 | divided_by: block.settings.banner.aspect_ratio | times: 100 }}%;" class="{% if block.settings.mobile_banner%}small:hide{% endif %}">{{ block.settings.banner | image_url: width: 3840 | image_tag: loading: 'lazy', sizes: '100vw', widths: '375, 550, 750, 1100, 1500, 1920, 3840' }}</div>
         {% endif %}
         {% if block.settings.mobile_banner != blank %}
-          <div class="medium:hide">{{ block.settings.mobile_banner | image_url: width: 750 | image_tag: loading: 'lazy', sizes: '100vw', widths: '375, 550, 750' }}</div>
+          <div class="medium:hide" style="padding-bottom: {{ 1 | divided_by: block.settings.mobile_banner.aspect_ratio | times: 100 }}%;">{{ block.settings.mobile_banner | image_url: width: 750 | image_tag: loading: 'lazy', sizes: '100vw', widths: '375, 550, 750' }}</div>
         {% endif %}
       </div>
     {% endif %}
