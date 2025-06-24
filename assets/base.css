@@ -3984,135 +3984,141 @@ common-swiper {
 
 /* 定义font-size */
 .fs-55 {
-  font-size: 55px;
+  font-size: 55px !important;
 }
 .fs-50 {
-  font-size: 50px;
+  font-size: 50px !important;
 }
 .fs-45 {
-  font-size: 45px;
+  font-size: 45px !important;
 }
 .fs-40 {
-  font-size: 40px;
+  font-size: 40px !important;
 }
 .fs-36 {
-  font-size: 36px;
+  font-size: 36px !important;
 }
 .fs-34 {
-  font-size: 34px;
+  font-size: 34px !important;
 }
 .fs-32 {
-  font-size: 32px;
+  font-size: 32px !important;
 }
 .fs-30 {
-  font-size: 30px;
+  font-size: 30px !important;
 }
 .fs-26 {
-  font-size: 26px;
+  font-size: 26px !important;
 }
 .fs-24 {
-  font-size: 24px;
+  font-size: 24px !important;
 }
 .fs-20 {
-  font-size: 20px;
+  font-size: 20px !important;
 }
 .fs-18 {
-  font-size: 18px;
+  font-size: 18px !important;
 }
 .fs-16 {
-  font-size: 16px;
+  font-size: 16px !important;
 }
 .fs-15 {
-  font-size: 15px;
+  font-size: 15px !important;
 }
 .fs-14 {
-  font-size: 14px;
+  font-size: 14px !important;
 }
 .fs-12 {
-  font-size: 12px;
+  font-size: 12px !important;
 }
 
 @media screen and (min-width: 1440px) and (max-width: 1799px) {
   .fs-55 {
-    font-size: 41px;
+    font-size: 41px !important;
   }
   .fs-50 {
-    font-size: 38px;
+    font-size: 38px !important;
   }
   .fs-45 {
-    font-size: 34px;
+    font-size: 34px !important;
   }
   .fs-40 {
-    font-size: 30px;
+    font-size: 30px !important;
   }
   .fs-36 {
-    font-size: 27px;
+    font-size: 27px !important;
   }
   .fs-34 {
-    font-size: 25px;
+    font-size: 25px !important;
   }
   .fs-32 ,
   .fs-30 {
-    font-size: 24px;
+    font-size: 24px !important;
   }
   .fs-26 {
-    font-size: 20px;
+    font-size: 20px !important;
+  }
+  .fs-25 {
+    font-size: 19px !important;
   }
   .fs-24 {
-    font-size: 18px;
+    font-size: 18px !important;
   }
   .fs-20 {
-    font-size: 15px;
+    font-size: 15px !important;
   }
   .fs-16 {
-    font-size: 12px;
+    font-size: 12px !important;
   }
   .fs-15 {
-    font-size: 12px;
+    font-size: 12px !important;
   }
   .fs-14 {
-    font-size: 12px;
+    font-size: 12px !important;
   }
 }
 @media screen and (max-width: 1439px) {
   .fs-55 {
-    font-size: 31px;
+    font-size: 31px !important;
   }
   .fs-50 {
-    font-size: 28px;
+    font-size: 28px !important;
   }
   .fs-45 {
-    font-size: 25px;
+    font-size: 25px !important;
   }
   .fs-40 {
-    font-size: 22px;
+    font-size: 22px !important;
   }
   .fs-36 {
-    font-size: 20px;
+    font-size: 20px !important;
   }
   .fs-34 {
-    font-size: 19px;
+    font-size: 19px !important;
   }
   .fs-30 {
-    font-size: 18px;
+    font-size: 18px !important;
   }
   .fs-26 {
-    font-size: 16px;
+    font-size: 16px !important;
+  }
+  .fs-25 {
+    font-size: 15px !important;
   }
   .fs-24 {
-    font-size: 14px;
+    font-size: 14px !important;
   }
   .fs-20 {
-    font-size: 12px;
+    font-size: 12px !important;
   }
   .fs-16 {
-    font-size: 12px;
+    font-size: 12px !important;
   }
   .fs-15 {
-    font-size: 12px;
+    font-size: 12px !important;
   }
   .fs-14 {
-    font-size: 12px;
+    font-size: 12px !important;
   }
 }
 
@@ -4163,4 +4169,10 @@ common-swiper {
 }
 .rotate {
   transform: rotate(180deg);
+}
+
+.delivery-page-width {
+  max-width: 1620px;
+  margin: 0 auto;
+  width: 91%;
 }

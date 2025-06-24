@@ -1,0 +1,47 @@
+{% style %}
+  .delivery-divider {
+    display: block !important;
+    border-bottom: 1px solid {{ section.settings.color }};
+  }
+  @media (max-width: 768px) {
+    .delivery-divider {
+      margin-top: 0 !important;
+      margin-bottom: 4rem !important;
+    }
+  }
+{% endstyle %}
+<div class="delivery-divider delivery-page-width" style="margin-top:{{ section.settings.margin-top | divided_by: 10 }}rem;margin-bottom: {{ section.settings.margin-bottom  | divided_by: 10 }}px"></div>
+{% schema %}
+{
+  "name": "Delivery Divider",
+  "settings": [
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Color"
+    },
+    {
+      "type": "range",
+      "id": "margin-top",
+      "label": "Margin Top",
+      "default": 80,
+      "min": 0,
+      "max": 100
+    },
+    {
+      "type": "range",
+      "id": "margin-bottom",
+      "label": "Margin Bottom",
+      "default": 80,
+      "min": 0,
+      "max": 100
+    }
+  ],
+  "presets": [
+    {
+      "name": "Delivery Divider",
+      "category": "Delivery"
+    }
+  ]
+}
+{% endschema %}

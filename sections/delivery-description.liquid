@@ -1,0 +1,120 @@
+{% style %}
+.delivery-description-section {
+  background: #fff;
+  color: #2b2b2b;
+  padding-top: 8rem;
+  padding-bottom: 4rem;
+}
+.delivery-description-heading {
+  margin-bottom: 3.6rem;
+  line-height: 7rem;
+  color: #222;
+  font-family: var(--font-heading-family);
+  margin-top: 0;
+}
+.delivery-description-text {
+  color: #2b2b2b;
+  line-height: 4.5rem;
+}
+.delivery-description-title {
+  font-family: var(--font-heading-family);
+}
+.delivery-description-text p {
+  font-size: 30px;
+  margin: 2.2rem 0 4.4rem 0;
+}
+.delivery-message {
+  margin-top: 4.9rem;
+}
+.delivery-description-description p {
+  margin-top: 0;
+  margin-bottom: 4rem;
+}
+@media (max-width: 768px) {
+  .delivery-description-section {
+    padding-bottom: 0;
+    padding-top: 0;
+  }
+}
+{% endstyle %} 
+<section class="delivery-description-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}" style="--theme-color: {{ section.settings.theme_color }}">
+  <div class="delivery-description-container delivery-page-width">
+    <h2 class="delivery-description-heading fs-50">
+      {{ section.settings.heading }}
+    </h2>
+    {% for block in section.blocks %}
+      {% case block.type %}
+        {% when "title" %}
+          <div class="delivery-description-title fs-40" style="color: {{ block.settings.title_color }}">
+            {{ block.settings.title | newline_to_br }}
+          </div>
+        {% when 'description' %}
+          <div class="delivery-description-description fs-{{ block.settings.size }}">
+            {{ block.settings.title | newline_to_br }}
+          </div>
+      {% endcase %}
+    {% endfor %}
+    <div class="delivery-message fs-20">{{ section.settings.message }}</div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Delivery Description",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "White Glove Furniture Delivery Service"
+    },
+    {
+      "type": "richtext",
+      "id": "message",
+      "label": "Message",
+    }
+  ],
+  "blocks": [
+    {
+      "type": "title",
+      "name": "Title",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "title",
+          "label": "Title",
+        },
+        {
+          "type": "color",
+          "id": "title_color",
+          "label": "Title Color"
+        }
+      ]
+    },
+    {
+      "type": "description",
+      "name": "Description",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "label": "Font Size",
+          "default": 30,
+          "min": 0,
+          "max": 50
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Delivery Description",
+      "category": "Delivery"
+    }
+  ]
+}
+{% endschema %}
