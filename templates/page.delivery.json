@@ -44,11 +44,64 @@
         "heading": "White Glove Furniture Delivery Service",
         "message": ""
       }
+    },
+    "delivery_image_width_text_wny3Ay": {
+      "type": "delivery-image-width-text",
+      "blocks": {
+        "heading_V9PiPw": {
+          "type": "heading",
+          "settings": {
+            "heading": "Service Includes",
+            "heading_size": 40,
+            "margin_heading_top": 0,
+            "margin_heading_bottom": 16,
+            "heading_color": "#0086b2"
+          }
+        },
+        "text_UGdyJw": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Delivery, assembly, and setup of furniture.</li><li>Removal of all packaging materials.</li><li>Free removal of old mattresses with new orders.</li><li>Confirm or reschedule your delivery or pickup.</li><li>Real-time delivery tracking.</li></ul>",
+            "text_style": "body",
+            "text_size": 20,
+            "strong_text_color": "",
+            "text_margin_top": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_V9PiPw",
+        "text_UGdyJw"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "background_color": "transparent",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
     }
   },
   "order": [
     "main",
     "delivery_banner_zaEnVd",
-    "delivery_description_hqPQ7w"
+    "delivery_description_hqPQ7w",
+    "delivery_image_width_text_wny3Ay"
   ]
 }
