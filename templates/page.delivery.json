@@ -52,7 +52,7 @@
           "type": "heading",
           "settings": {
             "heading": "Service Includes",
-            "heading_size": 40,
+            "heading_size": 30,
             "margin_heading_top": 0,
             "margin_heading_bottom": 16,
             "heading_color": "#0086b2"
@@ -72,7 +72,7 @@
           "type": "heading",
           "settings": {
             "heading": "Free Shipping",
-            "heading_size": 40,
+            "heading_size": 30,
             "margin_heading_top": 59,
             "margin_heading_bottom": 16,
             "heading_color": "#0086b2"
@@ -92,7 +92,7 @@
           "type": "heading",
           "settings": {
             "heading": "Expedited Delivery",
-            "heading_size": 40,
+            "heading_size": 30,
             "margin_heading_top": 59,
             "margin_heading_bottom": 16,
             "heading_color": "#0086b2"
@@ -250,6 +250,89 @@
         "heading": "Please Note ",
         "message": ""
       }
+    },
+    "delivery_banner_BLgDqT": {
+      "type": "delivery-banner",
+      "name": "Delivery Banner",
+      "settings": {
+        "desktop_image": "shopify://shop_images/20241218173747_2x_44c62f5c-e51e-4976-bd77-e88287a37234.png",
+        "mobile_image": "shopify://shop_images/20241218173747_2x_44c62f5c-e51e-4976-bd77-e88287a37234.png"
+      }
+    },
+    "delivery_image_width_text_RxFH6g": {
+      "type": "delivery-image-width-text",
+      "blocks": {
+        "heading_DGBmna": {
+          "type": "heading",
+          "settings": {
+            "heading": "Service Includes",
+            "heading_size": 40,
+            "margin_heading_top": 0,
+            "margin_heading_bottom": 16,
+            "heading_color": "#0086b2"
+          }
+        },
+        "text_LDpjiR": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Delivery, assembly, and setup of furniture.</li><li>Removal of all packaging materials.</li><li>Free removal of old mattresses with new orders.</li><li>Confirm or reschedule your delivery or pickup.</li><li>Real-time delivery tracking.</li></ul>",
+            "text_style": "body",
+            "text_size": 20,
+            "strong_text_color": "",
+            "text_margin_top": 0
+          }
+        },
+        "text_XVGrh9": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>All accents (pillows, bedding, boxes, candleholders, clocks, decorative</li><li>accents, lighting, mirrors, rugs, trays, vases and urns, and wall art).</li><li>Mattresses priced at $1499+, based on our local delivery area.</li></ul>",
+            "text_style": "body",
+            "text_size": 20,
+            "strong_text_color": "",
+            "text_margin_top": 0
+          }
+        },
+        "text_6kNekA": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Delivery, assembly, and setup of furniture.</li><li>Removal of all packaging materials.</li><li>Free removal of old mattresses with new orders.</li><li>Confirm or reschedule your delivery or pickup.</li><li>Real-time delivery tracking.</li></ul>",
+            "text_style": "body",
+            "text_size": 20,
+            "strong_text_color": "",
+            "text_margin_top": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_DGBmna",
+        "text_LDpjiR",
+        "text_XVGrh9",
+        "text_6kNekA"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "background_color": "transparent",
+        "image": "shopify://shop_images/457503976_1186800505873746_1668334439523144976_n_2x_33517a83-08f6-46eb-8c27-cce544869473.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
     }
   },
   "order": [
@@ -261,6 +344,8 @@
     "delivery_description_RnhtNH",
     "delivery_rate_table_wFdw8V",
     "delivery_divider_Xiq4ei",
-    "delivery_description_FcqQ8U"
+    "delivery_description_FcqQ8U",
+    "delivery_banner_BLgDqT",
+    "delivery_image_width_text_RxFH6g"
   ]
 }
