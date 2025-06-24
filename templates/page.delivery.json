@@ -321,6 +321,16 @@
             "strong_text_color": "#0086b2",
             "text_margin_top": 16
           }
+        },
+        "text_nnNqfJ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We want you to love your new furniture. Please check it for any defects or damage. If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home.</p>",
+            "text_style": "body",
+            "text_size": 20,
+            "strong_text_color": "",
+            "text_margin_top": 69
+          }
         }
       },
       "block_order": [
@@ -329,7 +339,8 @@
         "text_XVGrh9",
         "text_BMJHnz",
         "text_VKBKai",
-        "text_zhBAVp"
+        "text_zhBAVp",
+        "text_nnNqfJ"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
