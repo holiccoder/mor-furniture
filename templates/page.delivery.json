@@ -67,15 +67,60 @@
             "strong_text_color": "",
             "text_margin_top": 0
           }
+        },
+        "heading_GTcQ4B": {
+          "type": "heading",
+          "settings": {
+            "heading": "Free Shipping",
+            "heading_size": 40,
+            "margin_heading_top": 59,
+            "margin_heading_bottom": 16,
+            "heading_color": "#0086b2"
+          }
+        },
+        "text_Hc4VQG": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>All accents (pillows, bedding, boxes, candleholders, clocks, decorative</li><li>accents, lighting, mirrors, rugs, trays, vases and urns, and wall art).</li><li>Mattresses priced at $1499+, based on our local delivery area.</li></ul>",
+            "text_style": "body",
+            "text_size": 20,
+            "strong_text_color": "",
+            "text_margin_top": 0
+          }
+        },
+        "heading_DqRirc": {
+          "type": "heading",
+          "settings": {
+            "heading": "Expedited Delivery",
+            "heading_size": 40,
+            "margin_heading_top": 59,
+            "margin_heading_bottom": 16,
+            "heading_color": "#0086b2"
+          }
+        },
+        "text_9D8BPe": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Delivery, assembly, and setup of furniture.</li><li>Removal of all packaging materials.</li><li>Free removal of old mattresses with new orders.</li><li>Confirm or reschedule your delivery or pickup.</li><li>Real-time delivery tracking.</li></ul>",
+            "text_style": "body",
+            "text_size": 20,
+            "strong_text_color": "",
+            "text_margin_top": 0
+          }
         }
       },
       "block_order": [
         "heading_V9PiPw",
-        "text_UGdyJw"
+        "text_UGdyJw",
+        "heading_GTcQ4B",
+        "text_Hc4VQG",
+        "heading_DqRirc",
+        "text_9D8BPe"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "background_color": "transparent",
+        "image": "shopify://shop_images/457503976_1186800505873746_1668334439523144976_n_2x_33517a83-08f6-46eb-8c27-cce544869473.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -96,12 +141,22 @@
         "padding_bottom_m": 20,
         "inline_padding_m": false
       }
+    },
+    "delivery_divider_YcNCCw": {
+      "type": "delivery-divider",
+      "name": "Delivery Divider",
+      "settings": {
+        "color": "",
+        "margin-top": 80,
+        "margin-bottom": 0
+      }
     }
   },
   "order": [
     "main",
     "delivery_banner_zaEnVd",
     "delivery_description_hqPQ7w",
-    "delivery_image_width_text_wny3Ay"
+    "delivery_image_width_text_wny3Ay",
+    "delivery_divider_YcNCCw"
   ]
 }
