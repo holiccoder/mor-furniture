@@ -24,10 +24,19 @@
         "desktop_image": "shopify://shop_images/furniture-delivery-service.jpg",
         "mobile_image": "shopify://shop_images/furniture-delivery-service.jpg"
       }
+    },
+    "delivery_description_hqPQ7w": {
+      "type": "delivery-description",
+      "name": "Delivery Description",
+      "settings": {
+        "heading": "White Glove Furniture Delivery Service",
+        "message": "<p>Your search for \"furniture stores near me that deliver\" ends here. Finding the right piece of furniture at the right price is challenging enough. Still, if you cannot find an affordable furniture delivery service for the item, it can be a dealbreaker. At Mor Furniture, we know you want stylish furniture with convenient, timely, and well-priced delivery options. When you shop with us, you know that all our pieces of furniture can be delivered to you at affordable prices. We even have free delivery for many items in our stores. We are committed to offering our customers the lowest possible price on every item. We are also committed to providing furniture transport that is good value. <br/><br/></p>"
+      }
     }
   },
   "order": [
     "main",
-    "delivery_banner_zaEnVd"
+    "delivery_banner_zaEnVd",
+    "delivery_description_hqPQ7w"
   ]
 }
