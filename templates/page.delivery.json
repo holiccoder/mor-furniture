@@ -265,19 +265,19 @@
         "heading_DGBmna": {
           "type": "heading",
           "settings": {
-            "heading": "Service Includes",
+            "heading": "How to Prepare for Delivery",
             "heading_size": 40,
             "margin_heading_top": 0,
-            "margin_heading_bottom": 16,
+            "margin_heading_bottom": 42,
             "heading_color": "#0086b2"
           }
         },
         "text_LDpjiR": {
           "type": "text",
           "settings": {
-            "text": "<ul><li>Delivery, assembly, and setup of furniture.</li><li>Removal of all packaging materials.</li><li>Free removal of old mattresses with new orders.</li><li>Confirm or reschedule your delivery or pickup.</li><li>Real-time delivery tracking.</li></ul>",
+            "text": "<p><strong>There are 4 Simple Steps you need to work with us！</strong></p>",
             "text_style": "body",
-            "text_size": 20,
+            "text_size": 25,
             "strong_text_color": "",
             "text_margin_top": 0
           }
@@ -285,10 +285,10 @@
         "text_XVGrh9": {
           "type": "text",
           "settings": {
-            "text": "<ul><li>All accents (pillows, bedding, boxes, candleholders, clocks, decorative</li><li>accents, lighting, mirrors, rugs, trays, vases and urns, and wall art).</li><li>Mattresses priced at $1499+, based on our local delivery area.</li></ul>",
+            "text": "<p><strong>Step 1  </strong>Check our furniture delivery policies above.</p>",
             "text_style": "body",
             "text_size": 20,
-            "strong_text_color": "",
+            "strong_text_color": "#0086b2",
             "text_margin_top": 0
           }
         },
