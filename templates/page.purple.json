@@ -109,11 +109,14 @@
         "feature_f8wrwe"
       ],
       "settings": {
+        "card_text_align": "left",
         "heading": "SOLUTIONS FOR YOUR SLEEP PROBLEMS",
+        "title_font_size": 28,
         "description": "",
         "text_color": "#1a1b18",
         "card_background_color": "#efe9f5",
-        "columns": 4
+        "columns": 4,
+        "card_padding": 20
       }
     },
     "brand_image_with_text_jBxgCN": {
@@ -300,8 +303,8 @@
       "type": "brand-pay",
       "settings": {
         "url": "",
-        "image": "shopify://shop_images/2x_02efeec4-6280-40b7-8b2a-ad54df69386d.png",
-        "mobile_image": "shopify://shop_images/5-_2x_3a21ecf1-da9b-4813-81f2-119783ea9e77.png"
+        "image": "shopify://shop_images/25_5babe965-35c8-4573-a401-efbf76701150.png",
+        "mobile_image": "shopify://shop_images/25_5babe965-35c8-4573-a401-efbf76701150.png"
       }
     },
     "brand_image_with_text_3Dgrkm": {
