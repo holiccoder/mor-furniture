@@ -366,6 +366,50 @@
         "padding_bottom_m": 20,
         "inline_padding_m": false
       }
+    },
+    "delivery_description_w8kTYT": {
+      "type": "delivery-description",
+      "blocks": {
+        "title_jWaRPq": {
+          "type": "title",
+          "settings": {
+            "title": "<p>Free Furniture Warehouse Pickup</p>",
+            "title_color": "#0086b2"
+          }
+        },
+        "description_XLEEHH": {
+          "type": "description",
+          "settings": {
+            "title": "<p><strong>Customers can pick up orders at our warehouse free of charge.</strong></p>",
+            "size": 30
+          }
+        },
+        "description_nd9jEg": {
+          "type": "description",
+          "settings": {
+            "title": "<p>When the time comes, call Customer Service to confirm that your furniture is ready for pickup. This will save you energy and ensure our team is able to assist you more readily. Before you leave, make sure you have the necessary documents – you'll need a copy of your invoice and a photo ID. Make sure you or your designated pickup person is listed on the invoice. If you need to update it, don't worry! Just call ahead with the corrected pickup information. You'll also want to make sure you bring a vehicle with enough space to safely transport your furniture. Don't forget the rope, tiedowns, and blankets to properly secure and protect your furniture. Once your furniture has been picked up, it cannot be returned. Upon arrival, inspect the furniture for any damage that may have occurred during the shipping process. If you find anything that doesn't meet your approval, simply inform the Mor employee assisting you. Due to regulations, our staff is unable to assist you in securing your furniture.</p>",
+            "size": 20
+          }
+        },
+        "description_3FXJbn": {
+          "type": "description",
+          "settings": {
+            "title": "<p><strong>Questions? We're here to help.☺<br/>Contact customer service: TEXT 866-466-7435.</strong></p>",
+            "size": 30
+          }
+        }
+      },
+      "block_order": [
+        "title_jWaRPq",
+        "description_XLEEHH",
+        "description_nd9jEg",
+        "description_3FXJbn"
+      ],
+      "name": "Delivery Description",
+      "settings": {
+        "heading": "",
+        "message": ""
+      }
     }
   },
   "order": [
@@ -379,6 +423,7 @@
     "delivery_divider_Xiq4ei",
     "delivery_description_FcqQ8U",
     "delivery_banner_BLgDqT",
-    "delivery_image_width_text_RxFH6g"
+    "delivery_image_width_text_RxFH6g",
+    "delivery_description_w8kTYT"
   ]
 }
