@@ -307,11 +307,19 @@
             "title": "<p>We're growing - come join us on the journey !</p>",
             "subtitle_size": 25
           }
+        },
+        "button_NLpnD6": {
+          "type": "button",
+          "settings": {
+            "button_text": "Learn More",
+            "button_link": ""
+          }
         }
       },
       "block_order": [
         "title_7jL39G",
-        "subtitle_kFUtFh"
+        "subtitle_kFUtFh",
+        "button_NLpnD6"
       ],
       "name": "About Us Banner",
       "settings": {
