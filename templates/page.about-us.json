@@ -164,6 +164,48 @@
         "padding_bottom_m": 20,
         "inline_padding_m": false
       }
+    },
+    "about_us_value_equation_banner_UnaPKQ": {
+      "type": "about-us-value-equation-banner",
+      "blocks": {
+        "value_block_wAUr9m": {
+          "type": "value_block",
+          "settings": {
+            "block_title": "Always the Best Value",
+            "block_text": "We take pride in providing the highest possible quality at each price point. Our customers can depend on us for beautiful craftsmanship and detail, durability and style no matter their budget."
+          }
+        },
+        "value_block_XFWJTB": {
+          "type": "value_block",
+          "settings": {
+            "block_title": "Everyday Low Prices",
+            "block_text": "We have strong relationships with more furniture makers, allowing us to offer lower prices than anyone else. Customers can enjoy a high-value shopping experience every day, without waiting for holiday sales."
+          }
+        },
+        "value_block_FfKGB9": {
+          "type": "value_block",
+          "settings": {
+            "block_title": "Wow Customer Service",
+            "block_text": "We deliver exceptional customer service that exceeds expectations. We listen to our customers' needs and treat them with honesty and integrity. Notably, we have no return policy because our aim is to ensure customer happiness."
+          }
+        }
+      },
+      "block_order": [
+        "value_block_wAUr9m",
+        "value_block_XFWJTB",
+        "value_block_FfKGB9"
+      ],
+      "name": "Value Equation Banner",
+      "settings": {
+        "bg_image": "shopify://shop_images/153_2x_ea0f67bc-40aa-4a9d-93c2-a457d7e22675.png",
+        "bg_mobile_image": "shopify://shop_images/153_2x_ea0f67bc-40aa-4a9d-93c2-a457d7e22675.png",
+        "main_title": "Our Value Equation",
+        "subtitle": "quality + everyday low prices + wow customer service",
+        "main_title_color": "#fff",
+        "subtitle_color": "#fff",
+        "block_title_color": "#fff",
+        "block_text_color": "#fff"
+      }
     }
   },
   "order": [
@@ -171,6 +213,7 @@
     "widget_breadcrumb_QXYdMK",
     "about_us_banner_qxctWf",
     "brand_image_with_text_cwT6aK",
-    "brand_image_with_text_P4Y87z"
+    "brand_image_with_text_P4Y87z",
+    "about_us_value_equation_banner_UnaPKQ"
   ]
 }
