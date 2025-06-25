@@ -255,6 +255,40 @@
         "padding_bottom_m": 20,
         "inline_padding_m": false
       }
+    },
+    "about_us_banner_XjYXwh": {
+      "type": "about-us-banner",
+      "blocks": {
+        "title_XrwEdF": {
+          "type": "title",
+          "settings": {
+            "title": "Our Employees Are Our Most Valuable Asset.",
+            "title_size": 50,
+            "margin_bottom": 29
+          }
+        },
+        "subtitle_DB7chX": {
+          "type": "subtitle",
+          "settings": {
+            "title": "<p>As such, we’re dedicated to their long-term growth and success.<br/>We trust and empower our team, recognize their accomplishments, and seek to understand and fulfill their needs as partners in our shared success.</p>",
+            "subtitle_size": 30
+          }
+        }
+      },
+      "block_order": [
+        "title_XrwEdF",
+        "subtitle_DB7chX"
+      ],
+      "name": "About Us Banner",
+      "settings": {
+        "bg_image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
+        "bg_mobile_image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
+        "text_color": "#ffffff",
+        "is_full_width": true,
+        "content_position": "top",
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
     }
   },
   "order": [
@@ -264,6 +298,7 @@
     "brand_image_with_text_cwT6aK",
     "brand_image_with_text_P4Y87z",
     "about_us_value_equation_banner_UnaPKQ",
-    "brand_image_with_text_47ptQW"
+    "brand_image_with_text_47ptQW",
+    "about_us_banner_XjYXwh"
   ]
 }
