@@ -92,12 +92,61 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "custom_class": "abaout-us--page-width",
-        "theme_color": "#1D4F91",
+        "theme_color": "#2b2b2b",
         "background_color": "transparent",
         "image": "shopify://shop_images/Photo_of_Miramar_Showroom_2x_2a9bf5c8-6a7b-433a-8cba-204ecfff7374.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_P4Y87z": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_wrN9KG": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Story",
+            "heading_size": "h1"
+          }
+        },
+        "text_Eade96": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Mor Furniture for Less started in 1977 in San Diego, California as a single waterbed store and quickly grew to multiple locations.<br/>In 1983, the company opened a location in Spokane, Washington, followed by Portland, Oregon in 1984. By 1987, there were stores located throughout San Diego, Portland, Spokane, and Seattle, Washington.<br/>During the 1990’s, Mor Furniture for Less grew along the West Coast, under the name Bedroom Superstore, with locations throughout Washington, Oregon, and California, including Bakersfield and Fresno. In the 2000s, the first Mor Furniture for Less locations opened in Reno, Boise and Phoenix and we have been growing ever since! </p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_wrN9KG",
+        "text_Eade96"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "abaout-us--page-width",
+        "theme_color": "#2b2b2b",
+        "background_color": "transparent",
+        "image": "shopify://shop_images/454038998_527523629600134_6803821018450237794_n_2x_625e9869-cf3f-404e-8319-b1d5617e1c6e.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
         "desktop_content_position": "middle",
@@ -121,6 +170,7 @@
     "main",
     "widget_breadcrumb_QXYdMK",
     "about_us_banner_qxctWf",
-    "brand_image_with_text_cwT6aK"
+    "brand_image_with_text_cwT6aK",
+    "brand_image_with_text_P4Y87z"
   ]
 }
