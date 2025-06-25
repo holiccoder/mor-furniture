@@ -331,6 +331,73 @@
         "margin_top": 0,
         "margin_bottom": 0
       }
+    },
+    "about_us_widget_limited_sale_tJMC8f": {
+      "type": "about-us-widget-limited-sale",
+      "blocks": {
+        "item_NDXHfk": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/234740216_laurentia_champagne_table_lamp-styled_2x_5c4a54bb-a45b-48a0-81b9-5dccaa382a06.png",
+            "title": "Sofas",
+            "url": ""
+          }
+        },
+        "item_VKA9BT": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Picture2_2x_1.png",
+            "title": "Tables",
+            "url": ""
+          }
+        },
+        "item_qe6xgt": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Bellini_Coffee_Table_Gray_Styled_2x_23264720-a3fc-484b-a444-a82da58dd8b2.png",
+            "title": "Lamps",
+            "url": ""
+          }
+        },
+        "item_CfUjGz": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/M4S94V4RV2XNM_2x_456b5513-c93b-4d4f-8cf6-5e5538799da0.png",
+            "title": "Sleeper",
+            "url": ""
+          }
+        },
+        "item_tDYP4F": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Picture3_2x_b050b1a4-5176-48b6-b6bf-1364c298b60d.png",
+            "title": "Sofa & Loveseat Sets",
+            "url": ""
+          }
+        },
+        "item_8bqNGj": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Picture3_2x_b050b1a4-5176-48b6-b6bf-1364c298b60d.png",
+            "title": "Sofa and Couches",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_NDXHfk",
+        "item_VKA9BT",
+        "item_qe6xgt",
+        "item_CfUjGz",
+        "item_tDYP4F",
+        "item_8bqNGj"
+      ],
+      "name": "Limited time sales",
+      "settings": {
+        "heading": "Discover Your Perfect Living Room",
+        "heading_size": 50,
+        "color_scheme": ""
+      }
     }
   },
   "order": [
@@ -342,6 +409,7 @@
     "about_us_value_equation_banner_UnaPKQ",
     "brand_image_with_text_47ptQW",
     "about_us_banner_XjYXwh",
-    "about_us_banner_e3E63e"
+    "about_us_banner_e3E63e",
+    "about_us_widget_limited_sale_tJMC8f"
   ]
 }
