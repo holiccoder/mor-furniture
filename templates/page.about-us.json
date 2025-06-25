@@ -289,6 +289,40 @@
         "margin_top": 0,
         "margin_bottom": 0
       }
+    },
+    "about_us_banner_e3E63e": {
+      "type": "about-us-banner",
+      "blocks": {
+        "title_7jL39G": {
+          "type": "title",
+          "settings": {
+            "title": "Now Hiring",
+            "title_size": 50,
+            "margin_bottom": 29
+          }
+        },
+        "subtitle_kFUtFh": {
+          "type": "subtitle",
+          "settings": {
+            "title": "<p>We're growing - come join us on the journey !</p>",
+            "subtitle_size": 25
+          }
+        }
+      },
+      "block_order": [
+        "title_7jL39G",
+        "subtitle_kFUtFh"
+      ],
+      "name": "About Us Banner",
+      "settings": {
+        "bg_image": "shopify://shop_images/154_2x_c85b819d-0556-4ab9-b2af-342230f581bc.png",
+        "bg_mobile_image": "shopify://shop_images/154_2x_c85b819d-0556-4ab9-b2af-342230f581bc.png",
+        "text_color": "#ffffff",
+        "is_full_width": false,
+        "content_position": "left",
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
     }
   },
   "order": [
@@ -299,6 +333,7 @@
     "brand_image_with_text_P4Y87z",
     "about_us_value_equation_banner_UnaPKQ",
     "brand_image_with_text_47ptQW",
-    "about_us_banner_XjYXwh"
+    "about_us_banner_XjYXwh",
+    "about_us_banner_e3E63e"
   ]
 }
