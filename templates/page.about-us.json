@@ -91,7 +91,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "custom_class": "brand-page-width",
+        "custom_class": "abaout-us--page-width",
         "theme_color": "#1D4F91",
         "background_color": "transparent",
         "image": "shopify://shop_images/Photo_of_Miramar_Showroom_2x_2a9bf5c8-6a7b-433a-8cba-204ecfff7374.png",
