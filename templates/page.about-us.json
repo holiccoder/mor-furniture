@@ -66,11 +66,61 @@
         "margin_top": 0,
         "margin_bottom": 0
       }
+    },
+    "brand_image_with_text_cwT6aK": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_NwqqxB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Story",
+            "heading_size": "h1"
+          }
+        },
+        "text_fJecdz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Mor Furniture for Less started in 1977 in San Diego, California as a single waterbed store and quickly grew to multiple locations.<br/>In 1983, the company opened a location in Spokane, Washington, followed by Portland, Oregon in 1984. By 1987, there were stores located throughout San Diego, Portland, Spokane, and Seattle, Washington.<br/>During the 1990’s, Mor Furniture for Less grew along the West Coast, under the name Bedroom Superstore, with locations throughout Washington, Oregon, and California, including Bakersfield and Fresno. In the 2000s, the first Mor Furniture for Less locations opened in Reno, Boise and Phoenix and we have been growing ever since! </p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_NwqqxB",
+        "text_fJecdz"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "brand-page-width",
+        "theme_color": "#1D4F91",
+        "background_color": "transparent",
+        "image": "shopify://shop_images/Photo_of_Miramar_Showroom_2x_2a9bf5c8-6a7b-433a-8cba-204ecfff7374.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
     }
   },
   "order": [
     "main",
     "widget_breadcrumb_QXYdMK",
-    "about_us_banner_qxctWf"
+    "about_us_banner_qxctWf",
+    "brand_image_with_text_cwT6aK"
   ]
 }
