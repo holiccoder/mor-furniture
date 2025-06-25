@@ -241,7 +241,7 @@
                 </div>
                 {%- when 'heading' -%}
                   <h2
-                    class="image-with-text__heading inline-richtext fs-50"
+                    class="image-with-text__heading inline-richtext fs-{{ block.settings.heading_font_size }}" style="font-family: {{ block.settings.heading_family }}"
                     {{ block.shopify_attributes }}
                   >
                     {{ block.settings.heading }}
@@ -651,6 +651,20 @@
           "id": "heading",
           "default": "t:sections.image-with-text.blocks.heading.settings.heading.default",
           "label": "t:sections.image-with-text.blocks.heading.settings.heading.label"
+        },
+        {
+          "type": "text",
+          "id": "heading_family",
+          "label": "Heading Font Family",
+          "default": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif"
+        },
+        {
+          "type": "range",
+          "id": "heading_font_size",
+          "label": "Heading Font Size",
+          "default": 50,
+          "min": 20,
+          "max": 50
         },
         {
           "type": "select",
