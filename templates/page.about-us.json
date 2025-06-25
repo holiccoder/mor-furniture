@@ -25,10 +25,52 @@
         "background_color": "#ffffff",
         "margin_inline": 70
       }
+    },
+    "about_us_banner_qxctWf": {
+      "type": "about-us-banner",
+      "blocks": {
+        "logo_pqrAFa": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/logo_2x_5b4a1224-a1cd-40ee-9d47-7d4aae3e8bab.png"
+          }
+        },
+        "title_aKLhaE": {
+          "type": "title",
+          "settings": {
+            "title": "Mor Furniture For Less",
+            "title_size": 30,
+            "margin_bottom": 16
+          }
+        },
+        "subtitle_RLqBcQ": {
+          "type": "subtitle",
+          "settings": {
+            "title": "<p>From design to buying tips, Mor Furniture help you design, decorate, clean, and maximize functionality in every room.</p>",
+            "subtitle_size": 20
+          }
+        }
+      },
+      "block_order": [
+        "logo_pqrAFa",
+        "title_aKLhaE",
+        "subtitle_RLqBcQ"
+      ],
+      "name": "About Us Banner",
+      "settings": {
+        "bg_image": "shopify://shop_images/Picture2_2x_e1f1b16c-0e25-4f5b-b787-2638ae92bc6f.png",
+        "bg_mobile_image": "shopify://shop_images/Picture2_2x_e1f1b16c-0e25-4f5b-b787-2638ae92bc6f.png",
+        "text_color": "#000",
+        "is_full_width": true,
+        "content_position": "center",
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
     }
   },
   "order": [
     "main",
-    "widget_breadcrumb_QXYdMK"
+    "widget_breadcrumb_QXYdMK",
+    "about_us_banner_qxctWf"
   ]
 }
