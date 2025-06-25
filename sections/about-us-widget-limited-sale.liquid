@@ -1,0 +1,217 @@
+<div class="widget-limited brand-page-width {{ section.id }}">
+  <div>
+    <div class="section-heading">
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+  </div>
+  <div class="limited-container">
+    <common-swiper class="limited-wrapper">
+      <script type="application/json" data-swiper-config>
+        {
+          "slidesPerView": 1.6,
+          "spaceBetween": 12,
+          "ResizeObserverSize": true,
+          "scrollbar": {
+            "el": ".swiper-scrollbar"
+          },
+          "breakpoints": {
+            "768": {
+              "slidesPerView": 4,
+              "spaceBetween": 14
+            },
+            "1440": {
+              "slidesPerView": 7,
+              "spaceBetween": 16
+            }
+          }
+        }
+      </script>
+      <div class="swiper">
+        <div class="swiper-wrapper limited-list">
+          {% for block in section.blocks %}
+            <div class="swiper-slide limited-item-{{ block.type }}">
+              <div class="limited-item">
+                {% if block.settings.url != blank %}
+                <a href="{{ block.settings.url }}" class="full-link"></a>
+                {% endif %}
+                <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                  <img src="{{ block.settings.image | image_url: width: 428 }}" alt="{{ block.settings.title }}" width="214" height="{{ 214 | divided_by: block.settings.image.aspect_ratio }}">
+                </div>
+                {%- if block.type == "item" -%}
+                  <div class="item-title">{{ block.settings.title }}</div>
+                {%- endif -%}
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="swiper-scrollbar"></div>
+    </common-swiper>
+  </div>
+</div>
+
+<style>
+.widget-limited.{{ section.id }} {
+  --heading-size: {{ section.settings.heading_size }}px;
+}
+
+.widget-limited .section-heading h2 {
+  font-size: var(--heading-size);
+}
+</style>
+
+{% stylesheet 'scss' %}
+  @media screen and (min-width: 769px) {
+    .widget-limited .limited-container {
+      margin: 0 -4.4rem;
+    }
+  }
+  .brand-page-width.widget-limited  {
+    .item-title {
+      text-decoration: none;
+      text-align: left;
+      font-family: var(--font-heading-family);
+    }
+    .limited-container {
+      background: white !important;
+    }
+  } 
+  .widget-limited {
+    .section-heading {
+      margin: 7.7rem 0 1rem 0;
+    }
+    .limited-container{
+      background: #2b2b2b;
+      padding: 4.4rem;
+    }
+    .limited-wrapper {
+      position: relative;
+    }
+    .swiper-scrollbar-drag {
+      background: #ccc;
+    }
+    .swiper-scrollbar.swiper-scrollbar-horizontal {
+      top: unset;
+      bottom: -18px;
+      width: 100%;
+      left: 0;
+      overflow: hidden;
+      background: rgb(102, 102, 102);
+      height: 3px;
+    }
+
+    .limited-item{
+      background: #fff;
+      text-align: center;
+
+      &:hover{
+        .item-title{
+          color: var(--main-color);
+        }
+      }
+      
+    }
+    .limited-item-header {
+      width: 18.3rem;
+      height: 16.8rem;
+    }
+    .item-title{
+      font-size: 13px;
+      font-weight: 500;
+      margin: 1.3rem 0 0;
+      padding: 0 0 1.3rem;
+      text-decoration: underline;
+      text-underline-offset: 0.6rem;
+      text-decoration-color: currentColor;
+    }
+  }
+
+  @media screen and (min-width: 1440px) {
+    .widget-limited {
+
+      .limited-item-header{
+        order: 2;
+        align-self: center;
+        
+        .limited-item{
+          background: none;
+        }
+      }
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "limited time sales",
+    "class": "section",
+    "settings": [
+      { 
+        "type": "text", 
+        "id": "heading", 
+        "label": "Heading",
+        "default": "limited time sales"
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
+      },
+      {
+        "type": "color_scheme",
+        "id": "color_scheme",
+        "label": "Color Schema",
+        "default": "scheme-1"
+      }
+    ],
+    "blocks": [
+      { 
+        "type": "header", 
+        "name": "Header",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "url",
+            "id": "url",
+            "label": "URL"
+          }
+        ]
+      },
+      { 
+        "type": "item", 
+        "name": "Item",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "textarea",
+            "id": "title",
+            "label": "Title",
+            "default": "Living Room"
+          },
+          {
+            "type": "url",
+            "id": "url",
+            "label": "URL"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      { "name": "Limited time sales", "category": "About Us" }
+    ]
+  }
+{% endschema %}

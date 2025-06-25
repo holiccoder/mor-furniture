@@ -1,0 +1,278 @@
+{% style %}
+.about-us-banner-section {
+  position: relative;
+  width: 100%;
+}
+.about-us-banner__image {
+  position: relative;
+}
+.about-us-banner__image img{
+  position: absolute;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  object-fit: cover;
+}
+.about-us-banner-content {
+  position: absolute;
+  z-index: 2;
+  text-align: center;
+  color: var(--text_color);
+  max-width: 130rem;
+}
+.about-us-banner-content.center {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.about-us-banner-content.top {
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.about-us-banner-content.left {
+  left: 9%;
+  top: 19%;
+  text-align: left;
+}
+.about-us-banner-content .logo {
+  width: 28.4rem;
+  height: auto;
+  margin-bottom: 2.4rem;
+}
+.about-us-banner-title {
+  margin-bottom: 1.6rem;
+  line-height: 1.1;
+  font-family: var(--font-heading-family);
+  color: var(--text_color);
+}
+.about-us-banner-subtitle {
+  margin-bottom: 18px;
+  line-height: 1.2;
+  font-family: 'Avenir Next LT Pro Medium';
+}
+.about-us-banner-subtitle p {
+  margin: 0;
+}
+.about-us-banner__button {
+  color: black;
+  background: white;
+  text-decoration: none;
+  width: 22rem;
+  height: 5.2rem;
+  text-align: center;
+  line-height: 5.2rem;
+  display: inline-block;
+  margin-top: 10.6rem;
+}
+@media (max-width: 768px) {
+  .about-us-banner__image {
+    min-height: 600px;
+  }
+  .about-us-banner-content {
+    width: 90%;
+  }
+}
+{% endstyle %}
+<section 
+  class="about-us-banner-section {% if section.settings.is_full_width == false %}about-us-page-width{% endif %} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="margin: {{ section.settings.margin_top }}px auto {{ section.settings.margin_bottom }}px auto;">
+  {% if section.settings.bg_image != blank %}
+    <div class="about-us-banner__image {% if section.settings.bg_mobile_image != blank%}small:hide{% endif %}" style="padding-bottom: {{ 1 | divided_by: section.settings.bg_image.aspect_ratio |times: 100 }}%;">
+      {{ section.settings.bg_image | image_url: width: 3840 | image_tag: 
+        loading: "lazy",
+        sizes: '(min-width: 990px) 500px, (min-width: 750px) 400px, 300px',
+        widths: '375, 550, 750, 1100, 1500, 1920, 3840'
+      }}
+    </div>
+  {% endif %}
+  {% if section.settings.bg_mobile_image != blank %}
+    <div class="about-us-banner__image medium:hide" style="padding-bottom: {{ 1 | divided_by: section.settings.bg_mobile_image.aspect_ratio |times: 100 }}%;">
+      {{ section.settings.bg_mobile_image | image_url: width: 750 | image_tag: 
+        loading: "lazy",
+        sizes: '(min-width: 990px) 100vw, (min-width: 750px) 0px',
+        widths: '375, 550, 750'
+      }}
+    </div>
+  {% endif %}
+  <div class="about-us-banner-content {{ section.settings.content_position }}" style="color:{{ section.settings.text_color }};">
+    {% for block in section.blocks %}
+      {% case block.type %}
+        {% when 'logo' %}
+          {{ block.settings.logo 
+            | image_url: width: 568
+            | image_tag:
+              loading: 'lazy',
+              sizes: '100vw',
+              widths: '375, 550, 750',
+              class: "logo"
+            }}
+        {% when 'title' %}
+          <h1 class="about-us-banner-title fs-{{ block.settings.title_size }}" style="margin-bottom: {{ block.settings.margin_bottom | divided_by: 10 }}rem;">
+            {{ block.settings.title }}
+          </h1>
+        {% when 'subtitle' %}
+          <div class="about-us-banner-subtitle fs-{{ block.settings.subtitle_size }}">
+            {{ block.settings.title }}
+          {% when 'button' %}
+            <a class="about-us-banner__button" href="{{ block.settings.button_link }}">
+              {{ block.settings.button_text }}
+            </a>
+      {% endcase %}
+    {% endfor %}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "About Us Banner",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "bg_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "bg_mobile_image",
+      "label": "Mobile Background Image"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#000"
+    },
+    {
+      "type": "checkbox",
+      "id": "is_full_width",
+      "default": true,
+      "label": "Full Width"
+    },
+    {
+      "type": "select",
+      "id": "content_position",
+      "label": "Content Position",
+      "default": "center",
+      "options": [
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "top",
+          "label": "Top"
+        },
+        {
+          "value": "left",
+          "label": "Left"
+        }
+      ]
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "label": "Margin Top",
+      "min": 0,
+      "max": 120,
+      "step": 10,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "label": "Margin Bottom",
+      "min": 0,
+      "max": 120,
+      "step": 10,
+      "default": 0
+    },
+  ],
+  "blocks": [
+    {
+      "type": "logo",
+      "name": "Logo",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "logo",
+          "label": "Logo"
+        },
+      ]
+    },
+    {
+      "type": "title",
+      "name": "Title",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "range",
+          "id": "title_size",
+          "label": "Title Font Size (px)",
+          "min": 30,
+          "max": 120,
+          "step": 1,
+          "default": 80
+        },
+        {
+          "type": "range",
+          "id": "margin_bottom",
+          "label": "Title Margin Bottom",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 16
+        }
+      ]
+    },
+    {
+      "type": "subtitle",
+      "name": "Subtitle",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "range",
+          "id": "subtitle_size",
+          "label": "Subtitle Font Size (px)",
+          "min": 16,
+          "max": 60,
+          "step": 1,
+          "default": 32
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "name": "Button",
+      "settings": [
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text"
+        },
+        {
+          "type": "text",
+          "id": "button_link",
+          "label": "Button Url"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "About Us Banner",
+      "category": "About Us"
+    }
+  ]
+}
+{% endschema %}
+
+

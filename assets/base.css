@@ -4174,5 +4174,17 @@ common-swiper {
 .delivery-page-width {
   max-width: 1620px;
   margin: 0 auto;
-  width: 91%;
+  width: 84%;
+}
+
+.about-us-page-width {
+  max-width: 1320px;
+  margin: 0 auto;
+  width: 68%;
+}
+@media screen and (max-width: 768px) {
+  .about-us-page-width {
+    max-width: 90%;
+    width: 90%;
+  }
 }

@@ -1,0 +1,214 @@
+{% schema %}
+{
+  "name": "Value Equation Banner",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "bg_image",
+      "label": "Background Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "bg_mobile_image",
+      "label": "Mobile Background Image"
+    },
+    {
+      "type": "text",
+      "id": "main_title",
+      "label": "Main Title",
+      "default": "Our Value Equation"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "quality + everyday low prices + wow customer service"
+    },
+    {
+      "type": "color",
+      "id": "main_title_color",
+      "label": "Main Title Color",
+      "default": "#fff"
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Subtitle Color",
+      "default": "#fff"
+    },
+    {
+      "type": "color",
+      "id": "block_title_color",
+      "label": "Block Title Color",
+      "default": "#fff"
+    },
+    {
+      "type": "color",
+      "id": "block_text_color",
+      "label": "Block Text Color",
+      "default": "#fff"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "value_block",
+      "name": "Value Block",
+      "settings": [
+        {
+          "type": "text",
+          "id": "block_title",
+          "label": "Block Title",
+          "default": "Block Title"
+        },
+        {
+          "type": "textarea",
+          "id": "block_text",
+          "label": "Block Text",
+          "default": "Block description goes here."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Value Equation Banner",
+      "category": "About Us",
+      "blocks": [
+        {"type": "value_block", "settings": {"block_title": "Always the Best Value", "block_text": "We take pride in providing the highest possible quality at each price point. Our customers can depend on us for beautiful craftsmanship and detail, durability and style no matter their budget."}},
+        {"type": "value_block", "settings": {"block_title": "Everyday Low Prices", "block_text": "We have strong relationships with more furniture makers, allowing us to offer lower prices than anyone else. Customers can enjoy a high-value shopping experience every day, without waiting for holiday sales."}},
+        {"type": "value_block", "settings": {"block_title": "Wow Customer Service", "block_text": "We deliver exceptional customer service that exceeds expectations. We listen to our customers' needs and treat them with honesty and integrity. Notably, we have no return policy because our aim is to ensure customer happiness."}}
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+<section class="value-equation-banner-section brand-page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  {% if section.settings.bg_image != blank %}
+    <div class="value-equation-banner__image {% if section.settings.bg_mobile_image != blank %}small:hide{% endif %}" style="padding-bottom: {{ 1 | divided_by: section.settings.bg_image.aspect_ratio | times: 100 }}%;">
+      {{ section.settings.bg_image | image_url: width: 3840 | image_tag:
+        loading: 'lazy',
+        sizes: '(min-width: 990px) 1400px, (min-width: 750px) 900px, 600px',
+        widths: '375, 550, 750, 1100, 1500, 1920, 3840'
+      }}
+    </div>
+  {% endif %}
+  {% if section.settings.bg_mobile_image != blank %}
+    <div class="value-equation-banner__image medium:hide" style="padding-bottom: {{ 1 | divided_by: section.settings.bg_mobile_image.aspect_ratio | times: 100 }}%;">
+      {{ section.settings.bg_mobile_image | image_url: width: 750 | image_tag:
+        loading: 'lazy',
+        sizes: '(max-width: 749px) 100vw, 0px',
+        widths: '375, 550, 750'
+      }}
+    </div>
+  {% endif %}
+  <div class="value-equation-banner-content">
+    <h2 class="value-equation-main-title fs-50" style="color:{{ section.settings.main_title_color }};">
+      {{ section.settings.main_title }}
+    </h2>
+    <div class="value-equation-subtitle fs-30" style="color:{{ section.settings.subtitle_color }};">
+      {{ section.settings.subtitle }}
+    </div>
+    <div class="value-equation-blocks">
+      {% for block in section.blocks %}
+        <div class="value-equation-block">
+          <div class="value-equation-block-title fs-25" style="color:{{ section.settings.block_title_color }};">
+            {{ block.settings.block_title }}
+          </div>
+          <div class="value-equation-block-text fs-15" style="color:{{ section.settings.block_text_color }};">
+            {{ block.settings.block_text }}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% style %}
+.value-equation-banner-section {
+  position: relative;
+  width: 100%;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.value-equation-banner__image {
+  position: relative;
+  width: 100%;
+  height: 0;
+  overflow: hidden;
+}
+.value-equation-banner__image img {
+  position: absolute;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  object-fit: cover;
+}
+.value-equation-banner-content {
+  position: absolute;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 60px 20px 40px 20px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.value-equation-main-title {
+  margin-bottom: 1.2rem;
+  line-height: 1.1;
+  font-family: var(--font-heading-family);
+}
+.value-equation-subtitle {
+  font-weight: 400;
+  margin-bottom: 10.3rem;
+  line-height: 1.2;
+  font-family: 'Avenir Next LT Pro Medium';
+}
+.value-equation-blocks {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.value-equation-block {
+  flex: 1 1 300px;
+  min-width: 260px;
+  max-width: 340px;
+  margin: 0 10px;
+}
+.value-equation-block-title {
+  font-weight: 700;
+  margin-bottom: 1.1rem;
+  line-height: 1.2;
+}
+.value-equation-block-text {
+  font-weight: 400;
+  line-height: 1.7;
+}
+@media (max-width: 900px) {
+  .value-equation-blocks {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+  .value-equation-block {
+    max-width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .value-equation-banner-section,
+  .value-equation-banner__image {
+    min-height: 700px;
+  }
+  .value-equation-block {
+    flex: 1;
+  }
+}
+{% endstyle %} 
