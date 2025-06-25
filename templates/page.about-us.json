@@ -286,8 +286,8 @@
         "text_color": "#ffffff",
         "is_full_width": true,
         "content_position": "top",
-        "margin_top": 0,
-        "margin_bottom": 0
+        "margin_top": 50,
+        "margin_bottom": 50
       }
     },
     "about_us_banner_e3E63e": {
