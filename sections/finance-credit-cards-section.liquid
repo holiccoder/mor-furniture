@@ -111,15 +111,10 @@
           "label": "Features",
         },
         {
-          "type": "text",
+          "type": "richtext",
           "id": "footer_text",
           "label": "Footer Text",
-          "default": "*Already financed and need to make your payment? Please Click Here."
-        },
-        {
-          "type": "url",
-          "id": "footer_link",
-          "label": "Footer Link"
+          "default": "<p>*Already financed and need to make your payment? Please Click Here.</p>"
         },
         {
           "type": "text",
@@ -167,13 +162,13 @@
             {{ block.settings.features }}
           </div>
         </div>
-        <div class="credit-card-btn-wrap">
-          {% comment %} {% if block.settings.button_url != blank %} {% endcomment %}
-        <a class="credit-card-btn fs-{{ section.settings.button_font_size  }}" href="{{ block.settings.button_url }}" style="background:{{ section.settings.button_bg_color }};color:{{ section.settings.button_text_color }};" target="_blank">{{ block.settings.button_label }}</a>
-          {% comment %} {% endif %} {% endcomment %}
-        </div>
+        {% if block.settings.button_label != blank %}
+          <div class="credit-card-btn-wrap">
+            <a class="credit-card-btn fs-{{ section.settings.button_font_size  }}" href="{{ block.settings.button_url }}" style="background:{{ section.settings.button_bg_color }};color:{{ section.settings.button_text_color }};" target="_blank">{{ block.settings.button_label }}</a>
+          </div>
+        {% endif %}
       </div>
-      <div class="credit-card-footer fs-{{ section.settings.content_text_size }}"x;">
+      <div class="credit-card-footer fs-{{ section.settings.content_text_size }}">
         {{ block.settings.footer_text }}
         {% if block.settings.footer_link != blank %}
           <a href="{{ block.settings.footer_link }}" target="_blank">Here</a>
@@ -187,6 +182,13 @@
 .credit-cards-section.max-content {
   max-width: 1323px;
   margin: 0 auto;
+  width: 68%;
+}
+.credit-cards-section.max-content .credit-card-block {
+  gap: 7.13vw;
+}
+.credit-cards-section.max-content .credit-cards-list {
+  margin: 0 -4.3rem;
 }
 .credit-cards-section {
   margin: 0 auto;
@@ -199,7 +201,6 @@
 .credit-cards-list {
   display: flex;
   flex-direction: column;
-  gap: 56px;
 }
 .credit-card-block {
   display: flex;
@@ -210,15 +211,14 @@
   padding: 24px 0 0 0;
 }
 .credit-card-image {
-  width: 42.9rem;
+  flex: 1;
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 210px;
 }
 .card-img {
-  width: 95%;
+  width: 100%;
   height: auto;
   display: block;
 }
@@ -268,16 +268,20 @@
   margin: 8px 0 32px 0;
   color: #222;
 }
-@media (max-width: 900px) {
+.credit-card-footer a {
+  color: #0086B2;
+}
+@media (max-width: 989px) {
   .credit-card-block {
     flex-direction: column;
     align-items: stretch;
     gap: 20px;
   }
+  .credit-cards-section.max-content .credit-cards-list {
+    margin: 0;
+  }
   .credit-card-image {
-    min-width: 0;
-    max-width: 100%;
-    height: 180px;
+    flex: 1;
   }
 }
 {% endstyle %} 
