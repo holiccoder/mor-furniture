@@ -162,6 +162,13 @@
     "delivery_description_RnhtNH": {
       "type": "delivery-description",
       "blocks": {
+        "title_fdM63F": {
+          "type": "title",
+          "settings": {
+            "title": "<p>Delivery Free</p>",
+            "title_color": ""
+          }
+        },
         "description_PfQ33T": {
           "type": "description",
           "settings": {
@@ -171,6 +178,7 @@
         }
       },
       "block_order": [
+        "title_fdM63F",
         "description_PfQ33T"
       ],
       "name": "Delivery Description",
