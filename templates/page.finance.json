@@ -87,25 +87,25 @@
           "settings": {
             "title": "See If You Prequalify",
             "text": "<p>Get a decision in seconds with no impact to your credit score.</p>",
-            "link_label": "Pre-qualify",
+            "link_label": "",
             "link": ""
           }
         },
         "column_8Y9fH3": {
           "type": "column",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "link_label": "",
+            "title": "Ready to Apply",
+            "text": "<p>We will help find the financing options that work for you.</p>",
+            "link_label": "Apply",
             "link": ""
           }
         },
         "column_FQbNnx": {
           "type": "column",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "link_label": "",
+            "title": "Manage Your Account",
+            "text": "<p>Already financed with Synchrony and need to make your payment?</p>",
+            "link_label": "Manage",
             "link": ""
           }
         }
