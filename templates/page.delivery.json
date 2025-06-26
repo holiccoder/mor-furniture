@@ -28,6 +28,13 @@
     "delivery_description_hqPQ7w": {
       "type": "delivery-description",
       "blocks": {
+        "title_mNVqJM": {
+          "type": "title",
+          "settings": {
+            "title": "<p>White Glove Furniture Delivery Service</p>",
+            "title_color": ""
+          }
+        },
         "description_dgJaCz": {
           "type": "description",
           "settings": {
@@ -37,12 +44,13 @@
         }
       },
       "block_order": [
+        "title_mNVqJM",
         "description_dgJaCz"
       ],
       "name": "Delivery Description",
       "settings": {
-        "heading": "White Glove Furniture Delivery Service",
-        "message": ""
+        "margin_top": 0,
+        "margin_bottom": 0
       }
     },
     "delivery_image_width_text_wny3Ay": {
@@ -119,7 +127,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "background_color": "transparent",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/457503976_1186800505873746_1668334439523144976_n_2x_33517a83-08f6-46eb-8c27-cce544869473.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -167,8 +175,8 @@
       ],
       "name": "Delivery Description",
       "settings": {
-        "heading": "Delivery Free",
-        "message": "<p>* If your order qualifies for free shipping, your items will be delivered to your driveway or the threshold of your front door, ready for you to unwrap and install.</p>"
+        "margin_top": 0,
+        "margin_bottom": 0
       }
     },
     "delivery_rate_table_wFdw8V": {
@@ -247,8 +255,8 @@
       ],
       "name": "Delivery Description",
       "settings": {
-        "heading": "Please Note ",
-        "message": ""
+        "margin_top": 0,
+        "margin_bottom": 0
       }
     },
     "delivery_banner_BLgDqT": {
@@ -344,7 +352,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "background_color": "transparent",
+        "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/457503976_1186800505873746_1668334439523144976_n_2x_33517a83-08f6-46eb-8c27-cce544869473.png",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -407,8 +415,8 @@
       ],
       "name": "Delivery Description",
       "settings": {
-        "heading": "",
-        "message": ""
+        "margin_top": 0,
+        "margin_bottom": 0
       }
     }
   },
