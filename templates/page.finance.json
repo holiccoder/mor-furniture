@@ -78,12 +78,69 @@
         "button_bg_color": "#222",
         "button_text_color": "#fff"
       }
+    },
+    "finance_widget_multicolumn_MAnrmY": {
+      "type": "finance-widget-multicolumn",
+      "blocks": {
+        "column_FqhXJM": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_8Y9fH3": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_FQbNnx": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_FqhXJM",
+        "column_8Y9fH3",
+        "column_FQbNnx"
+      ],
+      "name": "Icon multicolumn",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "is_fix_height": false,
+        "image_height": 77,
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
     "main",
     "delivery_banner_b3YTbq",
     "delivery_description_VtnpR3",
-    "finance_credit_cards_section_QWfLqk"
+    "finance_credit_cards_section_QWfLqk",
+    "finance_widget_multicolumn_MAnrmY"
   ]
 }
