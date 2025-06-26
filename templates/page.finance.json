@@ -85,9 +85,9 @@
         "column_FqhXJM": {
           "type": "column",
           "settings": {
-            "title": "Column",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "link_label": "",
+            "title": "See If You Prequalify",
+            "text": "<p>Get a decision in seconds with no impact to your credit score.</p>",
+            "link_label": "Pre-qualify",
             "link": ""
           }
         },
