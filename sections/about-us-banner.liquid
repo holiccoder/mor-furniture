@@ -78,6 +78,9 @@
 {% endstyle %}
 <section 
   class="about-us-banner-section {% if section.settings.is_full_width == false %}about-us-page-width{% endif %} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="margin: {{ section.settings.margin_top }}px auto {{ section.settings.margin_bottom }}px auto;">
+  {% liquid if section.settings.banner_url != blank %}
+    <a href="{{ section.settings.banner_url }}">
+  {% endif %}
   {% if section.settings.bg_image != blank %}
     <div class="about-us-banner__image {% if section.settings.bg_mobile_image != blank%}small:hide{% endif %}" style="padding-bottom: {{ 1 | divided_by: section.settings.bg_image.aspect_ratio |times: 100 }}%;">
       {{ section.settings.bg_image | image_url: width: 3840 | image_tag: 
@@ -121,6 +124,9 @@
             </a>
       {% endcase %}
     {% endfor %}
+    {% liquid if section.settings.banner_url != blank %}
+    </a>
+    {% endif %}
   </div>
 </section>
 {% schema %}
@@ -136,6 +142,11 @@
       "type": "image_picker",
       "id": "bg_mobile_image",
       "label": "Mobile Background Image"
+    },
+    {
+      "type": "url",
+      "id": "banner_url",
+      "label": "Banner Url"
     },
     {
       "type": "color",
