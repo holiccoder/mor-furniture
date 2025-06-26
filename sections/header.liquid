@@ -458,7 +458,7 @@
           details.style.setProperty("--offset-left", summaryRect.left - 20 + "px");
         } else {
           // const wrapperWidth = wrapper ? wrapper.offsetWidth : 0;
-          const offsetLeft = summaryRect.right - 990;
+          const offsetLeft = summaryRect.right - 990 + summaryRect.width + 20;
           details.style.setProperty("--offset-left", offsetLeft + "px");
         }
       });
