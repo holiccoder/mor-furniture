@@ -2,8 +2,6 @@
 .delivery-description-section {
   background: #fff;
   color: #2b2b2b;
-  margin-top: {{ section.settings.margin_top | divided_by: 10 }}rem;
-  padding-bottom: {{ section.settings.margin_bottom | divided_by: 10 }}rem;
 }
 .delivery-description-heading {
   margin-bottom: 3.6rem;
@@ -38,7 +36,10 @@
   }
 }
 {% endstyle %} 
-<section class="delivery-description-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}" style="--theme-color: {{ section.settings.theme_color }}">
+<section 
+  class="delivery-description-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}" 
+  style="--theme-color: {{ section.settings.theme_color }};margin-top: {{ section.settings.margin_top | divided_by: 10}}rem;margin-bottom: {{ section.settings.margin_bottom | divided_by: 10}}rem;"
+>
   <div class="delivery-description-container delivery-page-width">
     {% for block in section.blocks %}
       {% case block.type %}
