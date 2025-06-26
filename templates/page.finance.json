@@ -16,9 +16,39 @@
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "delivery_banner_b3YTbq": {
+      "type": "delivery-banner",
+      "name": "Delivery Banner",
+      "settings": {
+        "desktop_image": "shopify://shop_images/mor-furniture-financing-on-credit_2x_9fb5b22c-a1c7-4b17-ae8c-c9f6d773ea72.png",
+        "mobile_image": "shopify://shop_images/mor-furniture-financing-on-credit_2x_9fb5b22c-a1c7-4b17-ae8c-c9f6d773ea72.png"
+      }
+    },
+    "delivery_description_VtnpR3": {
+      "type": "delivery-description",
+      "blocks": {
+        "description_T99RCr": {
+          "type": "description",
+          "settings": {
+            "title": "<p>Apply for one of our special furniture financing options and take home your purchases today. At Mor Furniture for Less, our mission is to deliver high-quality furniture at affordable prices. This is our commitment to our community, and we offer exceptional promotional financing options to suit any family’s budget.<br/><br/>Great furniture, the best prices, and special financing near you – what more can you ask for? Before you know it, you’ll be home relaxing and enjoying your new furniture.</p>",
+            "size": 30
+          }
+        }
+      },
+      "block_order": [
+        "description_T99RCr"
+      ],
+      "name": "Delivery Description",
+      "settings": {
+        "margin_top": 57,
+        "margin_bottom": 0
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "delivery_banner_b3YTbq",
+    "delivery_description_VtnpR3"
   ]
 }
