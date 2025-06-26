@@ -55,9 +55,9 @@
             "title": "Mor Furniture Synchrony Credit Card",
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Special Financing Offers</li><li>Early invitations to special events & Sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
-            "footer_text": "*Already financed and need to make your payment? Please Click Here.",
+            "footer_text": "",
             "footer_link": "",
-            "button_label": "Apply Now",
+            "button_label": "",
             "button_url": ""
           }
         }
@@ -67,7 +67,7 @@
       ],
       "name": "Credit Cards Section",
       "settings": {
-        "is_main_page_width": true,
+        "is_main_page_width": false,
         "main_title": "",
         "main_title_size": 40,
         "content_title_size": 28,
