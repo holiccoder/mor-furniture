@@ -218,6 +218,13 @@
     "delivery_description_FcqQ8U": {
       "type": "delivery-description",
       "blocks": {
+        "heading_cafJza": {
+          "type": "heading",
+          "settings": {
+            "heading": "Please Note",
+            "heading_font_size": 50
+          }
+        },
         "title_xVXFGT": {
           "type": "title",
           "settings": {
@@ -262,6 +269,7 @@
         }
       },
       "block_order": [
+        "heading_cafJza",
         "title_xVXFGT",
         "description_tJMUjL",
         "title_jjck9V",
