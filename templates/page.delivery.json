@@ -162,21 +162,37 @@
     "delivery_description_RnhtNH": {
       "type": "delivery-description",
       "blocks": {
+        "title_fdM63F": {
+          "type": "title",
+          "settings": {
+            "title": "<p>Delivery Free</p>",
+            "title_color": ""
+          }
+        },
         "description_PfQ33T": {
           "type": "description",
           "settings": {
             "title": "<p>Product purchases in the local area are subject to standard delivery rates. <br/> For extended delivery areas, there is a distance-based surcharge in addition to the standard fees. The delivery fees are determined by the order subtotal. </p>",
             "size": 30
           }
+        },
+        "message_CiXfY8": {
+          "type": "message",
+          "settings": {
+            "text": "<p>* If your order qualifies for free shipping, your items will be delivered to your driveway or the threshold of your front door, ready for you to unwrap and install.</p>",
+            "message_font_size": 20
+          }
         }
       },
       "block_order": [
-        "description_PfQ33T"
+        "title_fdM63F",
+        "description_PfQ33T",
+        "message_CiXfY8"
       ],
       "name": "Delivery Description",
       "settings": {
-        "margin_top": 0,
-        "margin_bottom": 0
+        "margin_top": 85,
+        "margin_bottom": 60
       }
     },
     "delivery_rate_table_wFdw8V": {
@@ -195,13 +211,20 @@
       "name": "Delivery Divider",
       "settings": {
         "color": "",
-        "margin-top": 80,
+        "margin-top": 50,
         "margin-bottom": 0
       }
     },
     "delivery_description_FcqQ8U": {
       "type": "delivery-description",
       "blocks": {
+        "heading_cafJza": {
+          "type": "heading",
+          "settings": {
+            "heading": "Please Note",
+            "heading_font_size": 50
+          }
+        },
         "title_xVXFGT": {
           "type": "title",
           "settings": {
@@ -246,6 +269,7 @@
         }
       },
       "block_order": [
+        "heading_cafJza",
         "title_xVXFGT",
         "description_tJMUjL",
         "title_jjck9V",
@@ -255,8 +279,8 @@
       ],
       "name": "Delivery Description",
       "settings": {
-        "margin_top": 0,
-        "margin_bottom": 0
+        "margin_top": 90,
+        "margin_bottom": 100
       }
     },
     "delivery_banner_BLgDqT": {
@@ -353,7 +377,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/457503976_1186800505873746_1668334439523144976_n_2x_33517a83-08f6-46eb-8c27-cce544869473.png",
+        "image": "shopify://shop_images/456686357_525657963440839_7304822068147718737_n_2x_890e3450-d0d9-4c29-922d-a4cc18aff205.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -367,8 +391,8 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
+        "padding_top": 20,
+        "padding_bottom": 56,
         "inline_padding": false,
         "padding_top_m": 20,
         "padding_bottom_m": 20,
