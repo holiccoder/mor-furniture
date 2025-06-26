@@ -242,7 +242,7 @@
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/20241218174510_2x_176225e5-6a3a-40d2-9a5f-e021cc2b7928.png",
         "height": "adapt",
-        "desktop_image_width": "medium",
+        "desktop_image_width": "large",
         "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
