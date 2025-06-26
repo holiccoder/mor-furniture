@@ -449,7 +449,7 @@
       this.detailsList = this.querySelectorAll("details.mega-menu");
       this.detailsList.forEach((details) => {
         const summary = details.querySelector("summary");
-        const wrapper = details.querySelector(".mega-menu__wrapper");
+        // const wrapper = details.querySelector(".mega-menu__wrapper");
         const summaryRect = summary.getBoundingClientRect();
         const viewportWidth = window.innerWidth;
         const isNearLeft = summaryRect.left < viewportWidth / 2;
@@ -457,8 +457,8 @@
         if (isNearLeft) {
           details.style.setProperty("--offset-left", summaryRect.left - 20 + "px");
         } else {
-          const wrapperWidth = wrapper ? wrapper.offsetWidth : 0;
-          const offsetLeft = summaryRect.right - wrapperWidth;
+          // const wrapperWidth = wrapper ? wrapper.offsetWidth : 0;
+          const offsetLeft = summaryRect.right - 990;
           details.style.setProperty("--offset-left", offsetLeft + "px");
         }
       });
