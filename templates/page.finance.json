@@ -263,13 +263,27 @@
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony</li></ul>",
             "footer_text": "",
             "footer_link": "",
-            "button_label": "",
+            "button_label": "Apply Now",
+            "button_url": ""
+          }
+        },
+        "card_dXtQQr": {
+          "type": "card",
+          "settings": {
+            "card_image": "shopify://shop_images/Mor_Furniture_stores_financing_silver_credit_card_2x_d38fed4a-5464-4faa-92e7-50d412409667.png",
+            "title": "American First Finance Card",
+            "subtitle": "Appropriate for a wider range of credit scores",
+            "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 Day Payment Options</li></ul>",
+            "footer_text": "",
+            "footer_link": "",
+            "button_label": "Apply Now",
             "button_url": ""
           }
         }
       },
       "block_order": [
-        "card_eaGeci"
+        "card_eaGeci",
+        "card_dXtQQr"
       ],
       "name": "Credit Cards Section",
       "settings": {
