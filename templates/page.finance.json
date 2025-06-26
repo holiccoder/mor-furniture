@@ -56,7 +56,6 @@
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Special Financing Offers</li><li>Early invitations to special events & Sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
             "footer_text": "",
-            "footer_link": "",
             "button_label": "",
             "button_url": ""
           }
@@ -261,8 +260,7 @@
             "title": "Mor Furniture Synchrony Credit Card",
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony</li></ul>",
-            "footer_text": "*Already financed with Fortiva Retail Credit and need to make your payment? Please Click here",
-            "footer_link": "",
+            "footer_text": "<p>*Already financed with Fortiva Retail Credit and need to make your payment? Please Click here</p>",
             "button_label": "Apply Now",
             "button_url": ""
           }
@@ -274,8 +272,7 @@
             "title": "American First Finance Card",
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 Day Payment Options</li></ul>",
-            "footer_text": "*Already financed with Fortiva Retail Credit and need to make your payment? Please Click here",
-            "footer_link": "",
+            "footer_text": "<p>*Already financed with Fortiva Retail Credit and need to make your payment? Please Click here</p>",
             "button_label": "Apply Now",
             "button_url": ""
           }
@@ -305,14 +302,14 @@
         "heading_zRQQnB": {
           "type": "heading",
           "settings": {
-            "heading": "Subscribe to our emails",
+            "heading": "SAVE $20",
             "heading_size": "h1"
           }
         },
         "paragraph_gjme3c": {
           "type": "paragraph",
           "settings": {
-            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+            "text": "<p>Subscribe to our newsletter and get $20 off your first purchase</p>"
           }
         },
         "email_form_XReKqx": {
