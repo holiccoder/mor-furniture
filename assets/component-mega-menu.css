@@ -92,79 +92,79 @@
   font-weight: normal;
 }
 
-.list-menu__item{
+.list-menu__item {
   color: #707070;
   font-size: 1.8rem;
   line-height: 2.8rem;
 }
 
-.header__inline-menu .list-menu__item{
+.header__inline-menu .list-menu__item {
   color: #707070;
 }
 
-.mega-menu__wrapper{
+.mega-menu__wrapper {
   position: relative;
   left: var(--offset-left, 0px);
   display: flex;
   padding-bottom: 3rem;
   padding-top: 2.3rem;
-  max-width: 99rem;
-  background: #EFEFEF;
+  width: 990px;
+  background: #efefef;
 }
 
-.mega-menu__inner{
+.mega-menu__inner {
   flex: 1 1 43%;
   max-height: 320px;
 }
 
-.mega-menu__media{
+.mega-menu__media {
   position: relative;
   width: 57%;
 
-  &::before{
+  &::before {
     content: "";
     position: absolute;
     top: 0;
     left: 0;
     width: 1px;
     height: calc(100% - 4.6rem);
-    background: #C7C7C7;
+    background: #c7c7c7;
   }
 
-  .swiper-father{
+  .swiper-father {
     padding: 0 7.6rem;
   }
 
   .swiper-button-prev,
-  .swiper-button-next{
+  .swiper-button-next {
     background: none;
     font-weight: bold;
     font-size: 3rem;
     color: rgb(var(--color-foreground));
   }
 
-  .swiper-button-prev{
+  .swiper-button-prev {
     left: 2.5rem;
   }
-  .swiper-button-next{
+  .swiper-button-next {
     right: 2.5rem;
   }
 
-  .swiper-pagination{
+  .swiper-pagination {
     bottom: 2.5rem;
     line-height: 1;
     --swiper-pagination-bullet-size: 6px;
   }
 
-  .swiper-pagination-horizontal .swiper-pagination-bullet{
+  .swiper-pagination-horizontal .swiper-pagination-bullet {
     margin: 0 1rem;
   }
 
-  .swiper-pagination-bullet-active{
+  .swiper-pagination-bullet-active {
     background: var(--main-color);
   }
 
-  .mega-menu__media-title{
+  .mega-menu__media-title {
     font-weight: 500;
     font-size: 1.5rem;
     line-height: 2.1rem;
