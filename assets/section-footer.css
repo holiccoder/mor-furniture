@@ -15,6 +15,9 @@
   font-family: var(--font-heading-family);
 }
 @media screen and (max-width: 768px) {
+  .footer {
+    padding-top: 0 !important;
+  }
   .footer .grid {
     display: block;
   }
@@ -27,6 +30,7 @@
 
   .footer-block.grid__item:first-child {
     margin-top: 0;
+    margin-bottom: 0;
   }
 
   .footer__content-top {
@@ -37,6 +41,7 @@
     .footer__blocks-wrapper {
       display: flex;
       flex-direction: column-reverse;
+      margin-bottom: 0;
     }
   }
 
@@ -46,6 +51,7 @@
 
   .footer-block .footer-block__details-menu {
     gap: 0px;
+    margin-bottom: 2rem;
   }
 
   .footer-block__details-menu > li {
