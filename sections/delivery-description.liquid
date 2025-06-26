@@ -2,8 +2,8 @@
 .delivery-description-section {
   background: #fff;
   color: #2b2b2b;
-  padding-top: 8rem;
-  padding-bottom: 4rem;
+  margin-top: {{ section.settings.margin_top | divided_by: 10 }}rem;
+  padding-bottom: {{ section.settings.margin_bottom | divided_by: 10 }}rem;
 }
 .delivery-description-heading {
   margin-bottom: 3.6rem;
@@ -29,6 +29,7 @@
 .delivery-description-description p {
   margin-top: 0;
   margin-bottom: 4rem;
+  font-family: "Avenir Next LT Pro Medium";
 }
 @media (max-width: 768px) {
   .delivery-description-section {
@@ -39,11 +40,12 @@
 {% endstyle %} 
 <section class="delivery-description-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}" style="--theme-color: {{ section.settings.theme_color }}">
   <div class="delivery-description-container delivery-page-width">
-    <h2 class="delivery-description-heading fs-50">
-      {{ section.settings.heading }}
-    </h2>
     {% for block in section.blocks %}
       {% case block.type %}
+        {% when "heading" %}
+          <h2 class="delivery-description-heading fs-{{ block.settings.heading_font_size }}">
+            {{ block.settings.heading }}
+          </h2>
         {% when "title" %}
           <div class="delivery-description-title fs-40" style="color: {{ block.settings.title_color }}">
             {{ block.settings.title | newline_to_br }}
@@ -52,9 +54,10 @@
           <div class="delivery-description-description fs-{{ block.settings.size }}">
             {{ block.settings.title | newline_to_br }}
           </div>
+        {% when 'message' %}
+          <div class="delivery-message fs-{{ block.settings.message_font_size }}">{{ block.settings.text }}</div>
       {% endcase %}
     {% endfor %}
-    <div class="delivery-message fs-20">{{ section.settings.message }}</div>
   </div>
 </section>
 {% schema %}
@@ -62,18 +65,43 @@
   "name": "Delivery Description",
   "settings": [
     {
-      "type": "text",
-      "id": "heading",
-      "label": "Heading",
-      "default": "White Glove Furniture Delivery Service"
+      "type": "range",
+      "id": "margin_top",
+      "label": "Margin Top",
+      "min": 0,
+      "max": 100,
+      "default": 0
     },
     {
-      "type": "richtext",
-      "id": "message",
-      "label": "Message",
+      "type": "range",
+      "id": "margin_bottom",
+      "label": "Margin Bottom",
+      "min": 0,
+      "max": 100,
+      "default": 0
     }
   ],
   "blocks": [
+    {
+      "type": "heading",
+      "name": "Heading",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "White Glove Furniture Delivery Service"
+        },
+        {
+          "type": "range",
+          "id": "heading_font_size",
+          "label": "Heading Font Size",
+          "min": 0,
+          "max": 100,
+          "default": 20
+        },
+      ]
+    },
     {
       "type": "title",
       "name": "Title",
@@ -108,7 +136,26 @@
           "max": 50
         }
       ]
-    }
+    },
+    {
+      "type": "message",
+      "name": "Message",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+        },
+        {
+          "type": "range",
+          "id": "message_font_size",
+          "label": "Message Font Size",
+          "min": 0,
+          "max": 100,
+          "default": 20
+        },
+      ]
+    },
   ],
   "presets": [
     {
