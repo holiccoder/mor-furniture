@@ -448,12 +448,17 @@
     initDetailsEvent(){
       this.detailsList = this.querySelectorAll("details.mega-menu");
       this.detailsList.forEach((details) => {
-        details.style.setProperty("--offset-left", details.querySelector("summary").getBoundingClientRect().left - 20 + "px");
-        // details.addEventListener("toggle", () => {
-        //   if(details.open){
-        //     details.style.setProperty("--offset-left", details.querySelector("summary").getBoundingClientRect().left + "px");
-        //   }
-        // });
+        const summary = details.querySelector("summary");
+        const summaryRect = summary.getBoundingClientRect();
+        const viewportWidth = window.innerWidth;
+        const isNearLeft = summaryRect.left < viewportWidth / 2;
+
+        if (isNearLeft) {
+          details.style.setProperty("--offset-left", summaryRect.left - 20 + "px");
+        } else {
+          const offsetLeft = summaryRect.right - 990;
+          details.style.setProperty("--offset-left", offsetLeft + "px");
+        }
       });
     }
 

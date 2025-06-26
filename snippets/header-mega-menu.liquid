@@ -62,45 +62,52 @@
                       {%- endfor -%}
                     </ul>
                   </div>
-                  <div class="mega-menu__media">
-                    <common-swiper class="swiper-father">
-                      <script type="application/json" data-swiper-config>
-                        {
-                          "slidesPerView": 1,
-                          "spaceBetween": 10,
-                          "navigation": {
-                            "nextEl": ".swiper-button-next",
-                            "prevEl": ".swiper-button-prev"
-                          },
-                          "pagination": {
-                            "el": ".swiper-pagination",
-                            "clickable": true
-                          }
-                        }
-                      </script>
-                      <div class="swiper">
-                        <div class="swiper-wrapper">
-                          {% for block in menu_image_blocks %}
-                            {%- if block.settings.menu_name == link.title -%}
-                              <div class="swiper-slide">
-                                <a href="{{ block.settings.url }}" class="full-link"></a>
-                                <div class="mega-menu__media--image">
-                                  {% assign image = block.settings.image %}
-                                  <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
-                                    <img src="{{ image | image_url: width: 600 }}" alt="{{ block.settings.title }}" width="400" height="{{ 400 | divided_by: image.aspect_ratio }}">
-                                  </div>
-                                </div>
-                                <div class="mega-menu__media-title">{{ block.settings.title }}</div>
+                  {%- if menu_image_blocks.size > 0 -%}
+                    {%- assign slides = "" -%}
+                    {% for block in menu_image_blocks %}
+                      {%- if block.settings.menu_name == link.title -%}
+                        {%- capture slide -%}
+                          <div class="swiper-slide">
+                            <a href="{{ block.settings.url }}" class="full-link"></a>
+                            <div class="mega-menu__media--image">
+                              {% assign image = block.settings.image %}
+                              <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
+                                <img src="{{ image | image_url: width: 600 }}" alt="{{ block.settings.title }}" width="400" height="{{ 400 | divided_by: image.aspect_ratio }}">
                               </div>
-                            {%- endif -%}
-                          {% endfor %}
-                        </div>
+                            </div>
+                            <div class="mega-menu__media-title">{{ block.settings.title }}</div>
+                          </div>
+                        {%- endcapture -%}
+                        {%- assign slides = slides | append: slide -%}
+                      {%- endif -%}
+                    {% endfor %}
+                    {%- if slides != blank -%}
+                      <div class="mega-menu__media">
+                        <common-swiper class="swiper-father">
+                          <script type="application/json" data-swiper-config>
+                            {
+                              "slidesPerView": 1,
+                              "spaceBetween": 10,
+                              "navigation": {
+                                "nextEl": ".swiper-button-next",
+                                "prevEl": ".swiper-button-prev"
+                              },
+                              "pagination": {
+                                "el": ".swiper-pagination",
+                                "clickable": true
+                              }
+                            }
+                          </script>
+                          <div class="swiper">
+                            <div class="swiper-wrapper">{{ slides }}</div>
+                          </div>
+                          <div class="swiper-button-prev"></div>
+                          <div class="swiper-button-next"></div>
+                          <div class="swiper-pagination"></div>
+                        </common-swiper>
                       </div>
-                      <div class="swiper-button-prev"></div>
-                      <div class="swiper-button-next"></div>
-                      <div class="swiper-pagination"></div>
-                    </common-swiper>
-                  </div>
+                    {%- endif -%}
+                  {%- endif -%}
                 </div>
               </div>
             </details>
