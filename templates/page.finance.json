@@ -298,6 +298,40 @@
         "button_bg_color": "#222222",
         "button_text_color": "#ffffff"
       }
+    },
+    "newsletter_YqMcm7": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_zRQQnB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Subscribe to our emails",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_gjme3c": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+          }
+        },
+        "email_form_XReKqx": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_zRQQnB",
+        "paragraph_gjme3c",
+        "email_form_XReKqx"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
@@ -307,6 +341,7 @@
     "finance_credit_cards_section_QWfLqk",
     "finance_widget_multicolumn_MAnrmY",
     "finance_tab_JdqdH6",
-    "finance_credit_cards_section_RRk94a"
+    "finance_credit_cards_section_RRk94a",
+    "newsletter_YqMcm7"
   ]
 }
