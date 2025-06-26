@@ -44,11 +44,46 @@
         "margin_top": 57,
         "margin_bottom": 0
       }
+    },
+    "finance_credit_cards_section_QWfLqk": {
+      "type": "finance-credit-cards-section",
+      "blocks": {
+        "card_VBhqLM": {
+          "type": "card",
+          "settings": {
+            "card_image": "shopify://shop_images/Special_furniture_financing_offers_with_Mor_Furniture_Credit_Card_by_S_2x_364a0e4d-ce65-4336-be2f-14f8ab0d2391.png",
+            "title": "Mor Furniture Synchrony Credit Card",
+            "subtitle": "Appropriate for a wider range of credit scores",
+            "features": "<ul><li>Special Financing Offers</li><li>Early invitations to special events & Sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
+            "footer_text": "*Already financed and need to make your payment? Please Click Here.",
+            "footer_link": "",
+            "button_label": "Apply Now",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "card_VBhqLM"
+      ],
+      "name": "Credit Cards Section",
+      "settings": {
+        "is_main_page_width": true,
+        "main_title": "",
+        "main_title_size": 40,
+        "content_title_size": 28,
+        "content_title_color": "#1793c7",
+        "content_subtitle_size": 18,
+        "content_text_size": 16,
+        "button_font_size": 16,
+        "button_bg_color": "#222",
+        "button_text_color": "#fff"
+      }
     }
   },
   "order": [
     "main",
     "delivery_banner_b3YTbq",
-    "delivery_description_VtnpR3"
+    "delivery_description_VtnpR3",
+    "finance_credit_cards_section_QWfLqk"
   ]
 }
