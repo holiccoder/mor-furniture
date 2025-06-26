@@ -175,15 +175,23 @@
             "title": "<p>Product purchases in the local area are subject to standard delivery rates. <br/> For extended delivery areas, there is a distance-based surcharge in addition to the standard fees. The delivery fees are determined by the order subtotal. </p>",
             "size": 30
           }
+        },
+        "message_CiXfY8": {
+          "type": "message",
+          "settings": {
+            "text": "<p>* If your order qualifies for free shipping, your items will be delivered to your driveway or the threshold of your front door, ready for you to unwrap and install.</p>",
+            "message_font_size": 20
+          }
         }
       },
       "block_order": [
         "title_fdM63F",
-        "description_PfQ33T"
+        "description_PfQ33T",
+        "message_CiXfY8"
       ],
       "name": "Delivery Description",
       "settings": {
-        "margin_top": 0,
+        "margin_top": 85,
         "margin_bottom": 0
       }
     },
