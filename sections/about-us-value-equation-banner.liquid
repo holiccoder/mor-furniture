@@ -83,7 +83,7 @@
 }
 {% endschema %}
 
-<section class="value-equation-banner-section brand-page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+<section class="value-equation-banner-section delivery-page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   {% if section.settings.bg_image != blank %}
     <div class="value-equation-banner__image {% if section.settings.bg_mobile_image != blank %}small:hide{% endif %}" style="padding-bottom: {{ 1 | divided_by: section.settings.bg_image.aspect_ratio | times: 100 }}%;">
       {{ section.settings.bg_image | image_url: width: 3840 | image_tag:
@@ -127,7 +127,6 @@
 {% style %}
 .value-equation-banner-section {
   position: relative;
-  width: 100%;
   background: none;
   display: flex;
   align-items: center;

@@ -76,6 +76,13 @@
   .brand-image-with-text  .rte p {
     display: block;
   }
+  .brand-image-with-text .image-with-text__media-item--large {
+    width: calc(23.125% - var(--grid-desktop-horizontal-spacing) * 2 / 3) !important;
+    flex: 0 0 calc(57.125% - var(--grid-desktop-horizontal-spacing) * 2 / 3);
+  }
+  .brand-image-with-text .image-with-text__media-item--large+.image-with-text__text-item {
+    flex-grow: 1;
+  }
   .delivery-page-width .image-with-text__text h2,
   .delivery-page-width .image-with-text__text h1,
   .delivery-page-width .image-with-text__text h4{
