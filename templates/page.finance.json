@@ -134,6 +134,45 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "finance_tab_JdqdH6": {
+      "type": "finance-tab",
+      "blocks": {
+        "tab_dg37LB": {
+          "type": "tab",
+          "settings": {
+            "tab_button_text": "No Interest if Paid in Full Within Promotiomal Period"
+          }
+        },
+        "tab_item_66pRwj": {
+          "type": "tab_item",
+          "settings": {
+            "months": "60 Months",
+            "date_range": "2023.3.16 - 2025.12.31",
+            "title": "9.99% APR With Fixed Monthly Payments For 60 Months",
+            "desc": "<p>On promo purchases of $499 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 60 Months. Minimum monthly payments required.</p>",
+            "details": "<p>*Monthly interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
+          }
+        },
+        "tab_8YifCz": {
+          "type": "tab",
+          "settings": {
+            "tab_button_text": "No Interst with Equal Monthly Payments"
+          }
+        }
+      },
+      "block_order": [
+        "tab_dg37LB",
+        "tab_item_66pRwj",
+        "tab_8YifCz"
+      ],
+      "name": "Finance Tab Section",
+      "settings": {
+        "header_title": "Mor Furniture Credit Card Special Financing Offers",
+        "header_title_size": 32,
+        "header_subtitle": "Offered by Synchrony Bank",
+        "header_subtitle_size": 20
+      }
     }
   },
   "order": [
@@ -141,6 +180,7 @@
     "delivery_banner_b3YTbq",
     "delivery_description_VtnpR3",
     "finance_credit_cards_section_QWfLqk",
-    "finance_widget_multicolumn_MAnrmY"
+    "finance_widget_multicolumn_MAnrmY",
+    "finance_tab_JdqdH6"
   ]
 }
