@@ -160,7 +160,7 @@
                   <div class="finance-tab-row-desc fs-20">{{ item_block.settings.desc }}</div>
                   {% if item_block.settings.details != blank %}
                     <button type="button" class="finance-tab-more-btn fs-25">
-                      + More details <span class="more-details-tip">（点击显示下列文字）</span>
+                      + More details
                     </button>
                     <div class="finance-tab-row-details fs-20" style="display:none;">
                       {{ item_block.settings.details }}
@@ -208,8 +208,8 @@
 
         details.style.display = isExpanded ? 'none' : 'block';
         button.innerHTML = isExpanded
-          ? '+ More details <span class="more-details-tip">（点击显示下列文字）</span>'
-          : '- Less details <span class="more-details-tip">（点击收起下列文字）</span>';
+          ? '+ More details'
+          : '- Less details';
       });
     }
   }
