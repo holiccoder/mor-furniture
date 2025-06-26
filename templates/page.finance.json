@@ -16,9 +16,332 @@
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "delivery_banner_b3YTbq": {
+      "type": "delivery-banner",
+      "name": "Delivery Banner",
+      "settings": {
+        "desktop_image": "shopify://shop_images/mor-furniture-financing-on-credit_2x_9fb5b22c-a1c7-4b17-ae8c-c9f6d773ea72.png",
+        "mobile_image": "shopify://shop_images/mor-furniture-financing-on-credit_2x_9fb5b22c-a1c7-4b17-ae8c-c9f6d773ea72.png"
+      }
+    },
+    "delivery_description_VtnpR3": {
+      "type": "delivery-description",
+      "blocks": {
+        "description_T99RCr": {
+          "type": "description",
+          "settings": {
+            "title": "<p>Apply for one of our special furniture financing options and take home your purchases today. At Mor Furniture for Less, our mission is to deliver high-quality furniture at affordable prices. This is our commitment to our community, and we offer exceptional promotional financing options to suit any family’s budget.<br/><br/>Great furniture, the best prices, and special financing near you – what more can you ask for? Before you know it, you’ll be home relaxing and enjoying your new furniture.</p>",
+            "size": 30
+          }
+        }
+      },
+      "block_order": [
+        "description_T99RCr"
+      ],
+      "name": "Delivery Description",
+      "settings": {
+        "margin_top": 57,
+        "margin_bottom": 0
+      }
+    },
+    "finance_credit_cards_section_QWfLqk": {
+      "type": "finance-credit-cards-section",
+      "blocks": {
+        "card_VBhqLM": {
+          "type": "card",
+          "settings": {
+            "card_image": "shopify://shop_images/Special_furniture_financing_offers_with_Mor_Furniture_Credit_Card_by_S_2x_364a0e4d-ce65-4336-be2f-14f8ab0d2391.png",
+            "title": "Mor Furniture Synchrony Credit Card",
+            "subtitle": "Appropriate for a wider range of credit scores",
+            "features": "<ul><li>Special Financing Offers</li><li>Early invitations to special events & Sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
+            "footer_text": "",
+            "footer_link": "",
+            "button_label": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "card_VBhqLM"
+      ],
+      "name": "Credit Cards Section",
+      "settings": {
+        "is_main_page_width": false,
+        "main_title": "",
+        "main_title_size": 40,
+        "content_title_size": 28,
+        "content_title_color": "#1793c7",
+        "content_subtitle_size": 18,
+        "content_text_size": 16,
+        "button_font_size": 16,
+        "button_bg_color": "#222222",
+        "button_text_color": "#ffffff"
+      }
+    },
+    "finance_widget_multicolumn_MAnrmY": {
+      "type": "finance-widget-multicolumn",
+      "blocks": {
+        "column_FqhXJM": {
+          "type": "column",
+          "settings": {
+            "title": "See If You Prequalify",
+            "text": "<p>Get a decision in seconds with no impact to your credit score.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_8Y9fH3": {
+          "type": "column",
+          "settings": {
+            "title": "Ready to Apply",
+            "text": "<p>We will help find the financing options that work for you.</p>",
+            "link_label": "Apply",
+            "link": ""
+          }
+        },
+        "column_FQbNnx": {
+          "type": "column",
+          "settings": {
+            "title": "Manage Your Account",
+            "text": "<p>Already financed with Synchrony and need to make your payment?</p>",
+            "link_label": "Manage",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_FqhXJM",
+        "column_8Y9fH3",
+        "column_FQbNnx"
+      ],
+      "name": "Icon multicolumn",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "is_fix_height": false,
+        "image_height": 77,
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "finance_tab_JdqdH6": {
+      "type": "finance-tab",
+      "blocks": {
+        "tab_dg37LB": {
+          "type": "tab",
+          "settings": {
+            "tab_button_text": "No Interest if Paid in Full Within Promotiomal Period"
+          }
+        },
+        "tab_item_66pRwj": {
+          "type": "tab_item",
+          "settings": {
+            "months": "60 Months",
+            "date_range": "2023.3.16 - 2025.12.31",
+            "title": "9.99% APR With Fixed Monthly Payments For 60 Months",
+            "desc": "<p>On promo purchases of $499 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 60 Months. Minimum monthly payments required.</p>",
+            "details": "<p>*Monthly interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
+          }
+        },
+        "tab_item_gDmPGc": {
+          "type": "tab_item",
+          "settings": {
+            "months": "10 Months",
+            "date_range": "2024.5.13 - 2025.4.16",
+            "title": "No Interest if Paid in Full Within 10 Months",
+            "desc": "<p>On promo purchases of $999 or more made with your Mor Furniture Credit Card between May 13, 2024 - April 16, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 10 Months. Minimum monthly payments required.</p>",
+            "details": "<p>*No Interest Charges will be assessed if the promotional purchase balance is paid in full within the Promotional Period, which is in 10 months. If the promotional purchase balance is not paid in full by the end of this Promotional Period, interest will be imposed from the date of purchase at the Annual Percentage Rate of 34.99%. If the word variable appears in the previous sentence, that APR will vary with the market based on the prime rate. Minimum monthly payments are required.  Regular account terms apply to non-promotional purchases and, after promotion ends, to promotional purchase.</p>"
+          }
+        },
+        "tab_item_eknR4J": {
+          "type": "tab_item",
+          "settings": {
+            "months": "6 Months",
+            "date_range": "2023.3.16 - 2025.12.31",
+            "title": "No Interest if Paid in Full Within 6 Months",
+            "desc": "<p>On promo purchases of $300 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 6 Months. Minimum monthly payments required.</p>",
+            "details": "<p>*No Interest Charges will be assessed if the promotional purchase balance is paid in full within the Promotional Period, which is in 6 months. If the promotional purchase balance is not paid in full by the end of this Promotional Period, interest will be imposed from the date of purchase at the Annual Percentage Rate of 34.99%. If the word variable appears in the previous sentence, that APR will vary with the market based on the prime rate. Minimum monthly payments are required.  Regular account terms apply to non-promotional purchases and, after promotion ends, to promotional purchase.</p>"
+          }
+        },
+        "tab_8YifCz": {
+          "type": "tab",
+          "settings": {
+            "tab_button_text": "No Interst with Equal Monthly Payments"
+          }
+        },
+        "tab_item_hFxY6M": {
+          "type": "tab_item",
+          "settings": {
+            "months": "60 Months",
+            "date_range": "2024.3.13 - 2025.5.14",
+            "title": "",
+            "desc": "<p>On promo purchases of $300 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 6 Months. Minimum monthly payments required.</p>",
+            "details": ""
+          }
+        },
+        "tab_item_VwrVCw": {
+          "type": "tab_item",
+          "settings": {
+            "months": "51 Months",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "title": "",
+            "desc": "<p>On Promo purchases of  $5000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 51 Months.  Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "details": ""
+          }
+        },
+        "tab_item_DxCVRN": {
+          "type": "tab_item",
+          "settings": {
+            "months": "41 Months",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "title": "",
+            "desc": "<p>On Promo purchases of  $4000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 41 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "details": ""
+          }
+        },
+        "tab_item_gNcPwp": {
+          "type": "tab_item",
+          "settings": {
+            "months": "31 Months",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "title": "",
+            "desc": "<p>On Promo purchases of  $3000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 31 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "details": ""
+          }
+        },
+        "tab_item_MRHm7e": {
+          "type": "tab_item",
+          "settings": {
+            "months": "21 Months",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "title": "",
+            "desc": "<p>On Promo purchases of  $2000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 21 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "details": ""
+          }
+        }
+      },
+      "block_order": [
+        "tab_dg37LB",
+        "tab_item_66pRwj",
+        "tab_item_gDmPGc",
+        "tab_item_eknR4J",
+        "tab_8YifCz",
+        "tab_item_hFxY6M",
+        "tab_item_VwrVCw",
+        "tab_item_DxCVRN",
+        "tab_item_gNcPwp",
+        "tab_item_MRHm7e"
+      ],
+      "name": "Finance Tab Section",
+      "settings": {
+        "header_title": "Mor Furniture Credit Card Special Financing Offers",
+        "header_title_size": 32,
+        "header_subtitle": "Offered by Synchrony Bank",
+        "header_subtitle_size": 20
+      }
+    },
+    "finance_credit_cards_section_RRk94a": {
+      "type": "finance-credit-cards-section",
+      "blocks": {
+        "card_eaGeci": {
+          "type": "card",
+          "settings": {
+            "card_image": "shopify://shop_images/Mor_Furniture_stores_financing_silver_credit_card_2x_d38fed4a-5464-4faa-92e7-50d412409667.png",
+            "title": "Mor Furniture Synchrony Credit Card",
+            "subtitle": "Appropriate for a wider range of credit scores",
+            "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony</li></ul>",
+            "footer_text": "*Already financed with Fortiva Retail Credit and need to make your payment? Please Click here",
+            "footer_link": "",
+            "button_label": "Apply Now",
+            "button_url": ""
+          }
+        },
+        "card_dXtQQr": {
+          "type": "card",
+          "settings": {
+            "card_image": "shopify://shop_images/Mor_Furniture_stores_financing_silver_credit_card_2x_d38fed4a-5464-4faa-92e7-50d412409667.png",
+            "title": "American First Finance Card",
+            "subtitle": "Appropriate for a wider range of credit scores",
+            "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 Day Payment Options</li></ul>",
+            "footer_text": "*Already financed with Fortiva Retail Credit and need to make your payment? Please Click here",
+            "footer_link": "",
+            "button_label": "Apply Now",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "card_eaGeci",
+        "card_dXtQQr"
+      ],
+      "name": "Credit Cards Section",
+      "settings": {
+        "is_main_page_width": true,
+        "main_title": "",
+        "main_title_size": 40,
+        "content_title_size": 28,
+        "content_title_color": "#1793c7",
+        "content_subtitle_size": 18,
+        "content_text_size": 16,
+        "button_font_size": 16,
+        "button_bg_color": "#222222",
+        "button_text_color": "#ffffff"
+      }
+    },
+    "newsletter_YqMcm7": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_zRQQnB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Subscribe to our emails",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_gjme3c": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+          }
+        },
+        "email_form_XReKqx": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_zRQQnB",
+        "paragraph_gjme3c",
+        "email_form_XReKqx"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "delivery_banner_b3YTbq",
+    "delivery_description_VtnpR3",
+    "finance_credit_cards_section_QWfLqk",
+    "finance_widget_multicolumn_MAnrmY",
+    "finance_tab_JdqdH6",
+    "finance_credit_cards_section_RRk94a",
+    "newsletter_YqMcm7"
   ]
 }

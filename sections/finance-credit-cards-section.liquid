@@ -1,0 +1,283 @@
+{% schema %}
+{
+  "name": "Credit Cards Section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "is_main_page_width",
+      "label": "Main Page Width",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "main_title",
+      "label": "Main Title",
+      "default": "Less than perfect credit? No worries."
+    },
+    {
+      "type": "range",
+      "id": "main_title_size",
+      "label": "Main Title Font Size (px)",
+      "min": 24,
+      "max": 60,
+      "step": 1,
+      "default": 40
+    },
+    {
+      "type": "image_picker",
+      "id": "card_image",
+      "label": "Default Card Image"
+    },
+    {
+      "type": "range",
+      "id": "content_title_size",
+      "label": "Content Title Font Size (px)",
+      "min": 18,
+      "max": 40,
+      "step": 1,
+      "default": 28
+    },
+    {
+      "type": "color",
+      "id": "content_title_color",
+      "label": "Content Title Color",
+      "default": "#1793c7"
+    },
+    {
+      "type": "range",
+      "id": "content_subtitle_size",
+      "label": "Content Subtitle Font Size (px)",
+      "min": 14,
+      "max": 28,
+      "step": 1,
+      "default": 18
+    },
+    {
+      "type": "range",
+      "id": "content_text_size",
+      "label": "Content Text Font Size (px)",
+      "min": 12,
+      "max": 22,
+      "step": 1,
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "button_font_size",
+      "label": "Button Font Size (px)",
+      "min": 12,
+      "max": 28,
+      "step": 1,
+      "default": 16
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color",
+      "label": "Button Background Color",
+      "default": "#222"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button Text Color",
+      "default": "#fff"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Credit Card Block",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "card_image",
+          "label": "Card Image (optional)"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Card Title",
+          "default": "Card Title"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Card Subtitle",
+          "default": "Card Subtitle"
+        },
+        {
+          "type": "richtext",
+          "id": "features",
+          "label": "Features",
+        },
+        {
+          "type": "text",
+          "id": "footer_text",
+          "label": "Footer Text",
+          "default": "*Already financed and need to make your payment? Please Click Here."
+        },
+        {
+          "type": "url",
+          "id": "footer_link",
+          "label": "Footer Link"
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Button Label",
+          "default": "Apply Now"
+        },
+        {
+          "type": "url",
+          "id": "button_url",
+          "label": "Button Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Credit Cards Section",
+      "category": "Finance"
+    }
+  ]
+}
+{% endschema %}
+
+<section class="credit-cards-section {%  if section.settings.is_main_page_width %}delivery-page-width{% else %}max-content{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  <h2 class="credit-cards-main-title fs-{{ section.settings.main_title_size }}">{{ section.settings.main_title }}</h2>
+  <div class="credit-cards-list">
+    {% for block in section.blocks %}
+      <div class="credit-card-block">
+        <div class="credit-card-image">
+          {% if block.settings.card_image != blank %}
+            {{ block.settings.card_image | image_url: width: 400 | image_tag: loading: 'lazy', class: 'card-img' }}
+          {% elsif section.settings.card_image != blank %}
+            {{ section.settings.card_image | image_url: width: 400 | image_tag: loading: 'lazy', class: 'card-img' }}
+          {% endif %}
+        </div>
+        <div class="credit-card-content">
+          <div class="credit-card-title fs-{{ section.settings.content_title_size }}" style="color:{{ section.settings.content_title_color }};">
+            {{ block.settings.title }}
+          </div>
+          <div class="credit-card-subtitle fs-{{ section.settings.content_subtitle_size }}">
+            <strong>{{ block.settings.subtitle }}</strong>
+          </div>
+          <div class="credit-card-features fs-{{ section.settings.content_text_size  }}">
+            {{ block.settings.features }}
+          </div>
+        </div>
+        <div class="credit-card-btn-wrap">
+          {% comment %} {% if block.settings.button_url != blank %} {% endcomment %}
+        <a class="credit-card-btn fs-{{ section.settings.button_font_size  }}" href="{{ block.settings.button_url }}" style="background:{{ section.settings.button_bg_color }};color:{{ section.settings.button_text_color }};" target="_blank">{{ block.settings.button_label }}</a>
+          {% comment %} {% endif %} {% endcomment %}
+        </div>
+      </div>
+      <div class="credit-card-footer fs-{{ section.settings.content_text_size }}"x;">
+        {{ block.settings.footer_text }}
+        {% if block.settings.footer_link != blank %}
+          <a href="{{ block.settings.footer_link }}" target="_blank">Here</a>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% style %}
+.credit-cards-section.max-content {
+  max-width: 1323px;
+  margin: 0 auto;
+}
+.credit-cards-section {
+  margin: 0 auto;
+}
+.credit-cards-main-title {
+  text-align: left;
+  margin-bottom: 8rem;
+  font-family: var(--font-heading-family);
+}
+.credit-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+.credit-card-block {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px 0 0 0;
+}
+.credit-card-image {
+  width: 42.9rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 210px;
+}
+.card-img {
+  width: 95%;
+  height: auto;
+  display: block;
+}
+.credit-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 12px;
+  min-width: 0;
+}
+.credit-card-title {
+  margin-bottom: 4px;
+  font-family: var(--font-heading-family);
+  line-height: 3.5rem;
+}
+.credit-card-subtitle {
+  margin-bottom: 8px;
+  color: #222;
+  font-family: var(--font-heading-family);
+  line-height: 3.5rem;
+}
+.credit-card-features ul{
+  list-style: none;
+  padding-left: 0;
+}
+.credit-card-features li::before {
+  content: "✓";
+  color: #0086B2;
+  margin-right: 2rem;
+}
+.credit-card-btn-wrap {
+  margin-top: 8px;
+}
+.credit-card-btn {
+  display: inline-block;
+  padding: 8px 28px;
+  border-radius: 4px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s;
+  border: none;
+  cursor: pointer;
+}
+.credit-card-footer {
+  margin: 8px 0 32px 0;
+  color: #222;
+}
+@media (max-width: 900px) {
+  .credit-card-block {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+  .credit-card-image {
+    min-width: 0;
+    max-width: 100%;
+    height: 180px;
+  }
+}
+{% endstyle %} 
