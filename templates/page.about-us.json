@@ -404,6 +404,40 @@
         "heading_size": 50,
         "color_scheme": ""
       }
+    },
+    "newsletter_YirWkC": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_BdjABi": {
+          "type": "heading",
+          "settings": {
+            "heading": "Subscribe to our emails",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_AKpNFE": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+          }
+        },
+        "email_form_9eFytq": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_BdjABi",
+        "paragraph_AKpNFE",
+        "email_form_9eFytq"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
@@ -416,6 +450,7 @@
     "brand_image_with_text_47ptQW",
     "about_us_banner_XjYXwh",
     "about_us_banner_e3E63e",
-    "about_us_widget_limited_sale_tJMC8f"
+    "about_us_widget_limited_sale_tJMC8f",
+    "newsletter_YirWkC"
   ]
 }
