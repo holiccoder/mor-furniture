@@ -465,7 +465,7 @@
           // 原有逻辑
           const isNearLeft = summaryRect.left < viewportWidth / 2;
           if (isNearLeft) {
-            details.style.setProperty("--offset-left", summaryRect.left - 20 + "px");
+            details.style.setProperty("--offset-left", summaryRect.left - (viewportWidth > 1010 ? 20 : 0) + "px");
           } else {
             const offsetLeft = summaryRect.right - 990;
             details.style.setProperty("--offset-left", offsetLeft + "px");
