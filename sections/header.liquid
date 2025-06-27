@@ -442,9 +442,9 @@
 
       this.createObserver();
 
-      setTimeout(() => {
-        this.initDetailsEvent();
-      }, 100);
+      this.initDetailsEvent();
+
+      window.addEventListener('resize', this.setHeaderHeight.bind(this));
     }
 
     initDetailsEvent(){
