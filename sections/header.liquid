@@ -460,7 +460,7 @@
         if (leftSpace < 990 && rightSpace < 990) {
           // 居中显示
           const centerOffset = (viewportWidth - 990) / 2;
-          details.style.setProperty("--offset-left", centerOffset + "px");
+          details.style.setProperty("--offset-left", (centerOffset > 0 ? centerOffset : 0) + "px");
         } else {
           // 原有逻辑
           const isNearLeft = summaryRect.left < viewportWidth / 2;
