@@ -442,7 +442,9 @@
 
       this.createObserver();
 
-      this.initDetailsEvent();
+      setTimeout(() => {
+        this.initDetailsEvent();
+      }, 100);
     }
 
     initDetailsEvent(){
@@ -451,13 +453,23 @@
         const summary = details.querySelector("summary");
         const summaryRect = summary.getBoundingClientRect();
         const viewportWidth = window.innerWidth;
-        const isNearLeft = summaryRect.left < viewportWidth / 2;
-
-        if (isNearLeft) {
-          details.style.setProperty("--offset-left", summaryRect.left - 20 + "px");
+        const leftSpace = summaryRect.left;
+        const rightSpace = viewportWidth - summaryRect.right;
+        
+        // 判断两边空间是否都不足990px
+        if (leftSpace < 990 && rightSpace < 990) {
+          // 居中显示
+          const centerOffset = (viewportWidth - 990) / 2;
+          details.style.setProperty("--offset-left", centerOffset + "px");
         } else {
-          const offsetLeft = summaryRect.right - 990;
-          details.style.setProperty("--offset-left", offsetLeft + "px");
+          // 原有逻辑
+          const isNearLeft = summaryRect.left < viewportWidth / 2;
+          if (isNearLeft) {
+            details.style.setProperty("--offset-left", summaryRect.left - 20 + "px");
+          } else {
+            const offsetLeft = summaryRect.right - 990;
+            details.style.setProperty("--offset-left", offsetLeft + "px");
+          }
         }
       });
     }
