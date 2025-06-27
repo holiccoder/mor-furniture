@@ -109,6 +109,7 @@
   padding-bottom: 3rem;
   padding-top: 2.3rem;
   width: 990px;
+  max-width: 100%;
   background: #efefef;
 }
 
