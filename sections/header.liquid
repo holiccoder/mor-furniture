@@ -452,7 +452,7 @@
       this.detailsList.forEach((details) => {
         const summary = details.querySelector("summary");
         const summaryRect = summary.getBoundingClientRect();
-        const viewportWidth = window.innerWidth;
+        const viewportWidth = window.innerWidth - 15;
         const leftSpace = summaryRect.left;
         const rightSpace = viewportWidth - summaryRect.right;
         
