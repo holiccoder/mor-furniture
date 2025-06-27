@@ -444,7 +444,7 @@
 
       this.initDetailsEvent();
 
-      window.addEventListener('resize', this.setHeaderHeight.bind(this));
+      window.addEventListener('resize', this.initDetailsEvent.bind(this));
     }
 
     initDetailsEvent(){
