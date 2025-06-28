@@ -72,6 +72,7 @@
           "type": "text",
           "settings": {
             "text": "Can't find your customer code?",
+            "text1": "",
             "link_text": "View Example",
             "link": "",
             "font_size": 14
@@ -129,7 +130,8 @@
           "type": "text",
           "settings": {
             "text": "Can't find your customer code?",
-            "link_text": "Text Support: 866-466-7435.",
+            "text1": "Text Support: 866-466-7435.",
+            "link_text": "",
             "link": "",
             "font_size": 14
           }
