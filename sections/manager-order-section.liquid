@@ -1,0 +1,375 @@
+{% assign section_id = 'delivery-confirm-' | append: section.id %}
+
+<div class="delivery-confirm page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="background: {{ section.settings.background_color }}; margin-top: {{ section.settings.margin_top | divided_by: 10 }}rem;">
+  <div class="delivery-confirm__container">
+    {% for block in section.blocks %}
+      {% case block.type %}
+        {% when 'heading' %}
+          <h2 class="delivery-confirm__heading fs-{{ block.settings.font_size }}" {{ block.shopify_attributes }}>
+            {{ block.settings.heading }}
+          </h2>
+        {% when 'subheading' %}
+          <p class="delivery-confirm__subheading fs-{{ block.settings.font_size }}" {{ block.shopify_attributes }}>
+            {{ block.settings.subheading }}
+          </p>
+        {% when 'input' %}
+          <div class="delivery-confirm__input-wrapper" {{ block.shopify_attributes }}>
+            <input 
+              type="text" 
+              class="delivery-confirm__input fs-{{ block.settings.font_size }}"
+              placeholder="{{ block.settings.placeholder }}"
+              aria-label="{{ block.settings.placeholder }}"
+            >
+          </div>
+          <div class="delivery-confirm__button-wrapper">
+            {% assign buttons = section.blocks | where: 'type', 'button' %}
+            {% for button in buttons %}
+              {% if button.settings.url != blank %}
+                <a 
+                  href="{{ button.settings.url }}"
+                  class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %} fs-{{ button.settings.font_size }}"
+                  {{ button.shopify_attributes }}
+                >
+                  {{ button.settings.text }}
+                </a>
+              {% else %}
+                <button 
+                  type="button" 
+                  class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %} fs-{{ button.settings.font_size }}"
+                  {{ button.shopify_attributes }}
+                >
+                  {{ button.settings.text }}
+                </button>
+              {% endif %}
+            {% endfor %}
+          </div>
+        {% when 'text' %}
+          <div class="delivery-confirm__text-wrapper" {{ block.shopify_attributes }}>
+            <span class="delivery-confirm__text fs-{{ block.settings.font_size }}">{{ block.settings.text }}</span>
+            {% if block.settings.link_text != blank %}
+              <a href="{{ block.settings.link }}" class="delivery-confirm__link fs-{{ block.settings.font_size }}">
+                {{ block.settings.link_text }}
+              </a>
+            {% endif %}
+          </div>
+      {% endcase %}
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Delivery Confirm",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#f4f4f4"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "label": "Margin Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 80
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "name": "Heading",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Confirm/Adjust Your Delivery Time"
+        },
+        {
+          "type": "range",
+          "id": "font_size",
+          "min": 12,
+          "max": 60,
+          "step": 1,
+          "unit": "px",
+          "label": "Font Size",
+          "default": 32
+        }
+      ]
+    },
+    {
+      "type": "subheading",
+      "name": "Subheading",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "subheading",
+          "label": "Subheading",
+          "default": "24 hours after your order is placed, enter your customer code below to confirm or reschedule your delivery or pickup."
+        },
+        {
+          "type": "range",
+          "id": "font_size",
+          "min": 12,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "label": "Font Size",
+          "default": 16
+        }
+      ]
+    },
+    {
+      "type": "input",
+      "name": "Input Field",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "placeholder",
+          "label": "Placeholder Text",
+          "default": "Enter Customer Code/Phone"
+        },
+        {
+          "type": "range",
+          "id": "font_size",
+          "min": 12,
+          "max": 24,
+          "step": 1,
+          "unit": "px",
+          "label": "Font Size",
+          "default": 16
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "name": "Button",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Button Text",
+          "default": "Confirm Now"
+        },
+        {
+          "type": "url",
+          "id": "url",
+          "label": "Button Link"
+        },
+        {
+          "type": "select",
+          "id": "style",
+          "label": "Button Style",
+          "options": [
+            {
+              "value": "primary",
+              "label": "Primary"
+            },
+            {
+              "value": "secondary",
+              "label": "Secondary"
+            }
+          ],
+          "default": "primary"
+        },
+        {
+          "type": "range",
+          "id": "font_size",
+          "min": 12,
+          "max": 24,
+          "step": 1,
+          "unit": "px",
+          "label": "Font Size",
+          "default": 16
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "Text with Link",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Can't find your customer code?"
+        },
+        {
+          "type": "text",
+          "id": "link_text",
+          "label": "Link Text",
+          "default": "View Example"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link URL"
+        },
+        {
+          "type": "range",
+          "id": "font_size",
+          "min": 12,
+          "max": 24,
+          "step": 1,
+          "unit": "px",
+          "label": "Font Size",
+          "default": 14
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Delivery Confirm",
+      "category": "Manager Order",
+      "blocks": [
+        {
+          "type": "heading"
+        },
+        {
+          "type": "subheading"
+        },
+        {
+          "type": "input"
+        },
+        {
+          "type": "button",
+          "settings": {
+            "text": "Confirm Now"
+          }
+        },
+        {
+          "type": "button",
+          "settings": {
+            "text": "Adjust Time",
+            "style": "secondary"
+          }
+        },
+        {
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+{% style %}
+.delivery-confirm {
+  padding: 4rem 0;
+}
+
+.delivery-confirm__container {
+  max-width: 1456px;
+  margin: 0 auto;
+  padding: 4rem;
+  text-align: center;
+  width: 75%;
+}
+
+.delivery-confirm__heading {
+  margin-bottom: 2rem;
+  color: #333;
+  font-family: var(--font-heading-family);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.delivery-confirm__subheading {
+  margin-bottom: 3rem;
+  color: #333;
+  line-height: 1.5;
+  max-width: 972px;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: "Avenir Next LT Pro Medium";
+}
+
+.delivery-confirm__input-wrapper {
+  margin-bottom: 2rem;
+}
+
+.delivery-confirm__input {
+  width: 100%;
+  width: 58rem;
+  padding: 1.2rem;
+  border: 1px solid #707070;
+  text-align: center;
+  border-radius: 0;
+}
+.delivery-confirm__button-wrapper {
+  width: 58rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 0 auto;
+}
+
+.delivery-confirm__button {
+  min-width: 28rem;
+  padding: 1rem 2rem;
+  border: none;
+  background: #2b2b2b;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  border-radius: 0;
+  text-decoration: none;
+  display: inline-block;
+  flex: 1;
+}
+
+.delivery-confirm__button:hover {
+  background: #444;
+}
+
+.delivery-confirm__button.button--secondary {
+  background: #666;
+}
+
+.delivery-confirm__button.button--secondary:hover {
+  background: #888;
+}
+
+.delivery-confirm__text-wrapper {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: "Avenir Next LT Pro Medium";
+}
+
+.delivery-confirm__text {
+  margin-right: 3rem;
+}
+
+.delivery-confirm__link {
+  color: #2b2b2b;
+  text-decoration: underline;
+}
+
+.delivery-confirm__link:hover {
+  color: #444;
+}
+
+@media screen and (max-width: 749px) {
+  .delivery-confirm__container {
+    padding: 2rem;
+  }
+
+  .delivery-confirm__button {
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+}
+{% endstyle %} 
