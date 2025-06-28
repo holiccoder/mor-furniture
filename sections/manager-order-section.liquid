@@ -46,6 +46,9 @@
         {% when 'text' %}
           <div class="delivery-confirm__text-wrapper" {{ block.shopify_attributes }}>
             <span class="delivery-confirm__text fs-{{ block.settings.font_size }}">{{ block.settings.text }}</span>
+            {% if block.settings.text1 != blank %}
+              <span class="delivery-confirm__text fs-{{ block.settings.font_size }}">{{ block.settings.text1 }}</span>
+            {% endif %}
             {% if block.settings.link_text != blank %}
               <a href="{{ block.settings.link }}" class="delivery-confirm__link fs-{{ block.settings.font_size }}">
                 {{ block.settings.link_text }}
@@ -202,6 +205,11 @@
           "id": "text",
           "label": "Text",
           "default": "Can't find your customer code?"
+        },
+        {
+          "type": "text",
+          "id": "text1",
+          "label": "Text 1",
         },
         {
           "type": "text",
