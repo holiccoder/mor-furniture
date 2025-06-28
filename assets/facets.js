@@ -322,7 +322,7 @@ class FacetFiltersForm extends HTMLElement {
 
     document
       .getElementById("FacetFiltersFormMobile")
-      .closest("menu-drawer")
+      .closest("menu-drawer1")
       .bindEvents();
   }
 
@@ -491,15 +491,25 @@ class FacetFiltersForm1 extends HTMLElement {
     })
   }
   connectedCallback() {
+    this.querySelector("#product-grid").classList.add("one-columns");
+    this.twoColumns = this.querySelector(".two-columns-btn");
+    this.oneColumns = this.querySelector(".one-columns-btn");
+    this.oneColumns.classList.add("active")
+    this.twoColumns.addEventListener("click", this.onTwoColumnsClick.bind(this));
+    this.oneColumns.addEventListener("click", this.onOneColumnsClick.bind(this));
     const filterBtns = document.querySelectorAll('.facets__heading');
     window.addEventListener('scroll', () => {
       const currentScrollY = window.scrollY;
       if (currentScrollY > this.lastScrollY) {
+        this.classList.add("collapse");
+        this.classList.remove("expend");
         filterBtns.forEach(e => {
           e.classList.add('collapse');
           e.classList.remove('expend');
         })
       } else if (currentScrollY < this.lastScrollY) {
+        this.classList.remove("collapse")
+        this.classList.add("expend");
         filterBtns.forEach(e => {
           e.classList.add('expend');
           e.classList.remove('collapse');
@@ -508,6 +518,18 @@ class FacetFiltersForm1 extends HTMLElement {
     
       this.lastScrollY = currentScrollY <= 0 ? 0 : currentScrollY;
     });
+  }
+  onTwoColumnsClick() {
+    this.twoColumns.classList.add("active")
+    this.oneColumns.classList.remove("active")
+    this.querySelector("#product-grid").classList.add("two-columns");
+    this.querySelector("#product-grid").classList.remove("one-columns");
+  }
+  onOneColumnsClick() {
+    this.twoColumns.classList.remove("active")
+    this.oneColumns.classList.add("active")
+    this.querySelector("#product-grid").classList.remove("two-columns");
+    this.querySelector("#product-grid").classList.add("one-columns");
   }
   initShowControlEvent(){
     this.querySelectorAll("[id^='Details-filter']").forEach((filter) => {
