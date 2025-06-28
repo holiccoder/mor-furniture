@@ -11,13 +11,148 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "widget_breadcrumb_Q3kHjx": {
+      "type": "widget-breadcrumb",
+      "name": "Breadcrumbs",
+      "settings": {
+        "text": "Breadcrumbs",
+        "background_color": "#ffffff",
+        "margin_inline": 70
+      }
+    },
+    "manager_order_section_LyCNtG": {
+      "type": "manager-order-section",
+      "blocks": {
+        "heading_wzFq4U": {
+          "type": "heading",
+          "settings": {
+            "heading": "Confirm/Adjust Your Delivery Time",
+            "font_size": 32
+          }
+        },
+        "subheading_QWVgWe": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "24 hours after your order is placed, enter your customer code below to confirm or reschedule your delivery or pickup.",
+            "font_size": 16
+          }
+        },
+        "input_xtCkQc": {
+          "type": "input",
+          "settings": {
+            "placeholder": "Enter Customer Code/Phone",
+            "font_size": 16
+          }
+        },
+        "button_gL8fMW": {
+          "type": "button",
+          "settings": {
+            "text": "Confirm Now",
+            "url": "",
+            "style": "primary",
+            "font_size": 16
+          }
+        },
+        "button_AaHjEa": {
+          "type": "button",
+          "settings": {
+            "text": "Adjust Time",
+            "url": "",
+            "style": "primary",
+            "font_size": 16
+          }
+        },
+        "text_M4Vdz8": {
+          "type": "text",
+          "settings": {
+            "text": "Can't find your customer code?",
+            "link_text": "View Example",
+            "link": "",
+            "font_size": 14
+          }
+        }
+      },
+      "block_order": [
+        "heading_wzFq4U",
+        "subheading_QWVgWe",
+        "input_xtCkQc",
+        "button_gL8fMW",
+        "button_AaHjEa",
+        "text_M4Vdz8"
+      ],
+      "name": "Delivery Confirm",
+      "settings": {
+        "background_color": "#f4f4f4",
+        "margin_top": 80
+      }
+    },
+    "manager_order_section_hXjwYN": {
+      "type": "manager-order-section",
+      "blocks": {
+        "heading_b97YVF": {
+          "type": "heading",
+          "settings": {
+            "heading": "Track Your Delivery Progress & ETA",
+            "font_size": 32
+          }
+        },
+        "subheading_qncypC": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "On your furniture delivery day, input your details to track the real-timelocation of the delivery truck and its estimated arrival time.",
+            "font_size": 16
+          }
+        },
+        "input_MR4dy6": {
+          "type": "input",
+          "settings": {
+            "placeholder": "Enter Customer Code/Phone",
+            "font_size": 16
+          }
+        },
+        "button_grYiBU": {
+          "type": "button",
+          "settings": {
+            "text": "Track Now",
+            "url": "",
+            "style": "primary",
+            "font_size": 16
+          }
+        },
+        "text_tLrrgQ": {
+          "type": "text",
+          "settings": {
+            "text": "Can't find your customer code?",
+            "link_text": "Text Support: 866-466-7435.",
+            "link": "",
+            "font_size": 14
+          }
+        }
+      },
+      "block_order": [
+        "heading_b97YVF",
+        "subheading_qncypC",
+        "input_MR4dy6",
+        "button_grYiBU",
+        "text_tLrrgQ"
+      ],
+      "name": "Delivery Confirm",
+      "settings": {
+        "background_color": "#ffffff",
+        "margin_top": 80
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "widget_breadcrumb_Q3kHjx",
+    "manager_order_section_LyCNtG",
+    "manager_order_section_hXjwYN"
   ]
 }
