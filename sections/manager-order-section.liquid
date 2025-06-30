@@ -1,11 +1,11 @@
 {% assign section_id = 'delivery-confirm-' | append: section.id %}
 
-<div class="delivery-confirm page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="background: {{ section.settings.background_color }}; margin-top: {{ section.settings.margin_top | divided_by: 10 }}rem;">
-  <div class="delivery-confirm__container">
+<div class="delivery-confirm {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="margin-top: {{ section.settings.margin_top | divided_by: 10 }}rem;">
+  <div class="delivery-confirm__container" style="background: {{ section.settings.background_color }};">
     {% for block in section.blocks %}
       {% case block.type %}
         {% when 'heading' %}
-          <h2 class="delivery-confirm__heading fs-{{ block.settings.font_size }}" {{ block.shopify_attributes }}>
+          <h2 class="delivery-confirm__heading fs-{{ block.settings.font_size }}" {{ block.shopify_attributes }} >
             {{ block.settings.heading }}
           </h2>
         {% when 'subheading' %}
@@ -373,7 +373,7 @@
 @media screen and (max-width: 749px) {
   .delivery-confirm__container {
     padding: 2rem;
-    width: 100%;
+    width: 90%;
   }
 
   .delivery-confirm__button {
