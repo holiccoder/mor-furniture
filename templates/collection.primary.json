@@ -119,7 +119,7 @@
         "notebook_slide_gap": 16,
         "tablet_slides": 3.3,
         "tablet_slide_gap": 14,
-        "mobile_slides": 1.6,
+        "mobile_slides": 2.6,
         "mobile_slide_gap": 10
       }
     },
@@ -139,7 +139,7 @@
         "notebook_slide_gap": 16,
         "tablet_slides": 2.1,
         "tablet_slide_gap": 14,
-        "mobile_slides": 1.5,
+        "mobile_slides": 2.6,
         "mobile_slide_gap": 10
       }
     },
