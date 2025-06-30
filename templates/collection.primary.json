@@ -207,8 +207,8 @@
         "notebook_slide_gap": 24,
         "tablet_slides": 4,
         "tablet_slide_gap": 24,
-        "mobile_slides": 1.5,
-        "mobile_slide_gap": 24
+        "mobile_slides": 2.6,
+        "mobile_slide_gap": 8
       }
     },
     "widget_collection_banner_TqGXUd": {
@@ -364,6 +364,7 @@
       "name": "More Options",
       "settings": {
         "heading": "More Options By Style",
+        "heading_size": 30,
         "alignment": "center"
       }
     },
