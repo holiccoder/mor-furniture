@@ -119,7 +119,7 @@
 
             <script src="{{ 'show-more.js' | asset_url }}" defer="defer"></script>
             {% comment %} Filters for both horizontal and vertical filter {% endcomment %}
-            {% if enable_sorting %}
+            {% if enable_sorting and results.products.size > 0 %}
               <details
                 id="Details-sort-by-{{ section.id }}"
                 class="{% if filter_type == 'horizontal' %}disclosure-has-popup facets__disclosure{% else %} facets__disclosure-vertical{% endif %} js-filter"
