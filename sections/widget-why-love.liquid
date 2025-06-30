@@ -7,7 +7,7 @@
             <h2>{{ section.settings.heading }}</h2>
             <div class="description">{{ section.settings.description }}</div>
           </div>
-          <a href="{{ section.settings.button_url }}" class="button button--primary">{{ section.settings.button_label }}</a>
+          <a href="{{ section.settings.button_url }}" class="button button--primary small:hide">{{ section.settings.button_label }}</a>
           <div class="swiper-button small:hide">
             <div class="swiper-button-prev"></div>
             <div class="swiper-button-next"></div>
@@ -58,6 +58,10 @@
         </div>
       </div>
     </common-swiper>
+
+    <div class="love-main medium:hide">
+      <a href="{{ section.settings.button_url }}" class="button button--primary">{{ section.settings.button_label }}</a>
+    </div>
   </div>
 </div>
 
