@@ -1,52 +1,52 @@
-class FacetFilterAvailability extends HTMLElement {
-  constructor() {
-    super();
+// class FacetFilterAvailability extends HTMLElement {
+//   constructor() {
+//     super();
 
-    this.availabilityFilter = document.querySelector(
-      'facet-filters-form details[data-availability="true"]'
-    );
-    if (!this.availabilityFilter) return;
+//     this.availabilityFilter = document.querySelector(
+//       'facet-filters-form details[data-availability="true"]'
+//     );
+//     if (!this.availabilityFilter) return;
 
-    this.items = this.querySelectorAll(".filter__availability-item");
-    this.items.forEach((item) => {
-      item.addEventListener("click", this.onClick.bind(this));
-    });
-  }
-  onClick(event) {
-    if (event.currentTarget.classList.contains("active")) return;
-    this.items.forEach((item) => {
-      item.classList.remove("active");
-    });
-    event.currentTarget.classList.add("active");
+//     this.items = this.querySelectorAll(".filter__availability-item");
+//     this.items.forEach((item) => {
+//       item.addEventListener("click", this.onClick.bind(this));
+//     });
+//   }
+//   onClick(event) {
+//     if (event.currentTarget.classList.contains("active")) return;
+//     this.items.forEach((item) => {
+//       item.classList.remove("active");
+//     });
+//     event.currentTarget.classList.add("active");
 
-    const setCheckboxes = (condition) => {
-      this.availabilityFilter
-        .querySelectorAll('input[type="checkbox"]')
-        .forEach((checkbox) => {
-          checkbox.checked = condition(checkbox);
-        });
-    };
+//     const setCheckboxes = (condition) => {
+//       this.availabilityFilter
+//         .querySelectorAll('input[type="checkbox"]')
+//         .forEach((checkbox) => {
+//           checkbox.checked = condition(checkbox);
+//         });
+//     };
 
-    const coor = event.currentTarget.dataset.coor;
-    switch (coor) {
-      case "all":
-        setCheckboxes(() => false);
-        break;
-      case "in-stock":
-        setCheckboxes((checkbox) => checkbox.value === "1");
-        break;
-      case "out-of-stock":
-        setCheckboxes((checkbox) => checkbox.value === "0");
-        break;
-    }
+//     const coor = event.currentTarget.dataset.coor;
+//     switch (coor) {
+//       case "all":
+//         setCheckboxes(() => false);
+//         break;
+//       case "in-stock":
+//         setCheckboxes((checkbox) => checkbox.value === "1");
+//         break;
+//       case "out-of-stock":
+//         setCheckboxes((checkbox) => checkbox.value === "0");
+//         break;
+//     }
 
-    // 模拟触发facet-filters-form表单的input事件
-    const inputEvent = new Event("input", { bubbles: true });
-    document.querySelector("facet-filters-form form").dispatchEvent(inputEvent);
-  }
-}
+//     // 模拟触发facet-filters-form表单的input事件
+//     const inputEvent = new Event("input", { bubbles: true });
+//     document.querySelector("facet-filters-form form").dispatchEvent(inputEvent);
+//   }
+// }
 
-customElements.define("facet-filter-availability", FacetFilterAvailability);
+// customElements.define("facet-filter-availability", FacetFilterAvailability);
 
 class FacetFiltersForm1 extends HTMLElement {
   constructor() {
@@ -64,7 +64,7 @@ class FacetFiltersForm1 extends HTMLElement {
 
     const facetWrapper = this.querySelector("#FacetsWrapperDesktop");
     const productGridContainer = this.querySelector('.product-grid-container');
-    productGridContainer.querySelector('.filter-header').style.visibility = 'hidden'
+    productGridContainer && (productGridContainer.querySelector('.filter-header').style.visibility = 'hidden')
     if (facetWrapper) facetWrapper.addEventListener("keyup", onKeyUpEscape);
     const filterAside = document.querySelector(".filter-aside"),
       verticalTitle = this.querySelectorAll(".verticalTitle");
@@ -253,7 +253,7 @@ class FacetFiltersForm1 extends HTMLElement {
       containerDesktop.classList.remove("loading");
     }
     const loadingSpinners = document.querySelectorAll(
-      ".facets-container .loading__spinner, facet-filters-form .loading__spinner"
+      ".facets-container .loading__spinner, facet-filters-form1 .loading__spinner"
     );
     loadingSpinners.forEach((spinner) => spinner.classList.add("hidden"));
   }
@@ -376,11 +376,10 @@ class FacetFiltersForm1 extends HTMLElement {
       document.querySelector(selector).innerHTML =
         html.querySelector(selector).innerHTML;
     });
-
-    document
-      .getElementById("FacetFiltersFormMobile")
-      .closest("menu-drawer1")
-      .bindEvents();
+    const menuDrawer = document.getElementById("FacetFiltersFormMobile").closest("menu-drawer1");
+    // if (menuDrawer) {
+    //   menuDrawer.bindEvents();
+    // }
   }
 
   static renderCounts(source, target) {
@@ -454,7 +453,7 @@ class FacetFiltersForm1 extends HTMLElement {
   onSubmitHandler(event) {
     event.preventDefault();
     const sortFilterForms = document.querySelectorAll(
-      "facet-filters-form form"
+      "facet-filters-form1 form"
     );
     if (event.srcElement.className == "mobile-facets__checkbox") {
       const searchParams = this.createSearchParams(
@@ -464,7 +463,7 @@ class FacetFiltersForm1 extends HTMLElement {
     } else {
       const forms = [];
       const isMobile =
-        event.target.closest("form").id === "FacetFiltersFormMobile";
+      event.target.closest("form") && (event.target.closest("form").id === "FacetFiltersFormMobile");
 
       sortFilterForms.forEach((form) => {
         if (!isMobile) {
@@ -479,6 +478,7 @@ class FacetFiltersForm1 extends HTMLElement {
           forms.push(this.createSearchParams(form));
         }
       });
+      console.log(forms)
       this.onSubmitForm(forms.join("&"), event);
     }
   }
@@ -562,8 +562,8 @@ class FacetRemove extends HTMLElement {
   closeFilter(event) {
     event.preventDefault();
     const form =
-      this.closest("facet-filters-form") ||
-      document.querySelector("facet-filters-form");
+      this.closest("facet-filters-form1") ||
+      document.querySelector("facet-filters-form1");
     form.onActiveFilterClick(event);
   }
 }

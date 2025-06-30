@@ -15,7 +15,17 @@
 {{ 'component-show-more.css' | asset_url | stylesheet_tag }}
 {{ 'component-swatch-input.css' | asset_url | stylesheet_tag }}
 {{ 'component-swatch.css' | asset_url | stylesheet_tag }}
-
+{% style %}
+  .facets-container_new .facets__disclosure-vertical[open] .plus {
+    display: none;
+  }
+  .facets-container_new .facets__disclosure-vertical[open] .minus {
+    display: block;
+  }
+  .facets-container_new .facets__label input[type="radio"] {
+    accent-color: black;
+  }
+{% endstyle %}
 {%- liquid
   assign sort_by = results.sort_by | default: results.default_sort_by
   assign total_active_values = 0
@@ -109,6 +119,61 @@
 
             <script src="{{ 'show-more.js' | asset_url }}" defer="defer"></script>
             {% comment %} Filters for both horizontal and vertical filter {% endcomment %}
+            {% if enable_sorting %}
+              <details
+                id="Details-sort-by-{{ section.id }}"
+                class="{% if filter_type == 'horizontal' %}disclosure-has-popup facets__disclosure{% else %} facets__disclosure-vertical{% endif %} js-filter"
+                open
+              >
+                <summary class="facets__summary caption-large focus-offset">
+                  <div>
+                    <span>{{ 'Sort By' }}</span>
+                    <span class="svg-wrapper plus">
+                      {{- 'icon-plus.svg' | inline_asset_content -}}
+                    </span>
+                    <span class="svg-wrapper minus">
+                      {{- 'icon-minus.svg' | inline_asset_content -}}
+                    </span>
+                  </div>
+                </summary>
+                <div class="parent-display facets__display-vertical">
+                  <fieldset class="facets-wrap parent-wrap facets-wrap-vertical">
+                    <ul
+                      class="{{ visual_layout_class }}{% if filter_type == 'vertical' %} facets__list--vertical{% else %} facets__list{% endif %} list-unstyled"
+                      role="list"
+                    >
+                      {%- for option in results.sort_options -%}
+                        {% liquid
+                          assign input_id = 'Sort-' | append: option.value | escape | append: '-' | append: forloop.index
+                          assign is_disabled = false
+                          if value.count == 0 and value.active == false
+                            assign is_disabled = true
+                          endif
+                        %}
+                        {%- capture label_class -%}
+                        facets__label facet-checkbox{% if is_disabled %} disabled{% endif %}{% if option.value == sort_by %} active{% endif %}
+                        {%- endcapture -%}
+
+                        {%- capture text_value -%}
+                          <span class="facet-checkbox__text" aria-hidden="true">
+                            <span class="facet-checkbox__text-label">{{- option.name | escape }}</span>
+                          </span>
+                          <span class="visually-hidden">
+                            {{- option.name | escape }}
+                          </span>
+                        {%- endcapture -%}
+                        <li class="list-menu__item facets__item{% if forloop.index > show_more_number and filter_type == 'vertical' %} show-more-item hidden{% endif %}">
+                          <label for="{{ input_id }}" class="{{ label_class }}">
+                            <input type="radio" name="sort_by" id="{{ input_id }}" value="{{ option.value | escape }}" {% if option.value == sort_by %}checked{% endif %}>
+                            {{ option.name | escape }}
+                          </label>
+                        </li>
+                      {%- endfor -%}
+                    </ul>
+                  </fieldset>
+                </div>
+              </details>
+            {% endif %}
             {%- for filter in results.filters -%}
               {% liquid
                 assign total_active_values = total_active_values | plus: filter.active_values.size
@@ -154,7 +219,12 @@
                             {{ 'products.facets.filter_and_operator_subtitle' | t }}
                           </span>
                         {%- endif -%}
-                        {{- 'icon-plus.svg' | inline_asset_content -}}
+                        <span class="svg-wrapper plus">
+                          {{- 'icon-plus.svg' | inline_asset_content -}}
+                        </span>
+                        <span class="svg-wrapper minus">
+                          {{- 'icon-minus.svg' | inline_asset_content -}}
+                        </span>
                       </div>
                     </summary>
                     <div
@@ -471,7 +541,7 @@
           </span>
         </span>
       </summary>
-      <facet-filters-form>
+      <facet-filters-form1>
         <form id="FacetFiltersFormMobile" class="mobile-facets">
           <div class="mobile-facets__inner gradient">
             <div class="mobile-facets__header">
@@ -786,7 +856,7 @@
             {%- endif -%}
           </div>
         </form>
-      </facet-filters-form>
+      </facet-filters-form1>
     </details>
     <div class="mobile-facets__btns">
       <button class="mobile-facets__btn two-columns-btn">{% render 'two-columns' %}</button>
