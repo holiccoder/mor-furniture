@@ -319,9 +319,9 @@
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
-        "link_to_sub_nav": "",
-        "caption": "q_and_a",
-        "heading": "Collapsible content",
+        "link_to_sub_nav": "q_and_a",
+        "caption": "",
+        "heading": "",
         "heading_size": "h1",
         "heading_alignment": "center",
         "layout": "none",
