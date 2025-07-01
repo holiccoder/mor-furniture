@@ -266,6 +266,7 @@
         "block_j4VD66"
       ],
       "settings": {
+        "link_to_sub_nav": "description",
         "header": "Dive into the Features",
         "image_on_left": false
       }
