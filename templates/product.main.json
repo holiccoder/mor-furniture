@@ -223,6 +223,7 @@
         "text_wchjfm"
       ],
       "settings": {
+        "link_to_sub_nav": "description",
         "image": "shopify://shop_images/234740216_laurentia_champagne_table_lamp-styled_2x_97b6cf9c-5c68-4efd-b536-9cd5ccfb9edf.png",
         "full_width": false,
         "desktop_content_position": "bottom-right",
@@ -317,6 +318,7 @@
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
+        "link_to_sub_nav": "",
         "caption": "q_and_a",
         "heading": "Collapsible content",
         "heading_size": "h1",
