@@ -155,68 +155,6 @@
         "header": "Product Dimensions"
       }
     },
-    "collapsible_content_chefWz": {
-      "type": "collapsible-content",
-      "blocks": {
-        "collapsible_row_j7nJDC": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Collapsible row",
-            "icon": "check_mark",
-            "row_content": "",
-            "page": ""
-          }
-        },
-        "collapsible_row_hRNF6d": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Collapsible row",
-            "icon": "check_mark",
-            "row_content": "",
-            "page": ""
-          }
-        },
-        "collapsible_row_W7B6VU": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Collapsible row",
-            "icon": "check_mark",
-            "row_content": "",
-            "page": ""
-          }
-        },
-        "collapsible_row_d4iKrE": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Collapsible row",
-            "icon": "check_mark",
-            "row_content": "",
-            "page": ""
-          }
-        }
-      },
-      "block_order": [
-        "collapsible_row_j7nJDC",
-        "collapsible_row_hRNF6d",
-        "collapsible_row_W7B6VU",
-        "collapsible_row_d4iKrE"
-      ],
-      "name": "t:sections.collapsible_content.presets.name",
-      "settings": {
-        "caption": "",
-        "heading": "Collapsible content",
-        "heading_size": "h1",
-        "heading_alignment": "center",
-        "layout": "none",
-        "container_color_scheme": "scheme-1",
-        "color_scheme": "scheme-6b006f23-f34e-4d46-b020-180be67140aa",
-        "open_first_collapsible_row": false,
-        "image_ratio": "adapt",
-        "desktop_layout": "image_second",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "image_with_text_3EVc7W": {
       "type": "image-with-text",
       "blocks": {
@@ -329,6 +267,68 @@
       "settings": {
         "header": "Dive into the Features",
         "image_on_left": false
+      }
+    },
+    "collapsible_content_chefWz": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_j7nJDC": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_hRNF6d": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_W7B6VU": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_d4iKrE": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_j7nJDC",
+        "collapsible_row_hRNF6d",
+        "collapsible_row_W7B6VU",
+        "collapsible_row_d4iKrE"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "q_and_a",
+        "heading": "Collapsible content",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "scheme-1",
+        "color_scheme": "scheme-6b006f23-f34e-4d46-b020-180be67140aa",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "widget_credit_PzgRCt": {
@@ -474,10 +474,10 @@
   "order": [
     "main",
     "product_subnavigation_qRxL8z",
-    "collapsible_content_chefWz",
     "image_with_text_3EVc7W",
     "image_banner_easy_qmNYmL",
     "image_with_text_list_9wnfq4",
+    "collapsible_content_chefWz",
     "widget_credit_PzgRCt",
     "widget_product_more_RaMBQz",
     "widget_cards_CY3gNp",
