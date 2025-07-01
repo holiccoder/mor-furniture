@@ -9,7 +9,15 @@
   endif
 -%}
 
-<div class="image-with-text-list">
+<div class="image-with-text-list
+  {% if section.settings.link_to_sub_nav != blank %}
+    pdp-subnavigation-item 
+  {% endif %}
+  "
+  {% if section.settings.link_to_sub_nav != blank %}
+    data-subnavigation-target="{{ section.settings.link_to_sub_nav | handle }}"
+  {% endif %}
+>
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.header }}</h2>
@@ -194,6 +202,11 @@
     "name": "Image with text list",
     "class": "section",
     "settings": [
+      {
+        "type": "text",
+        "id": "link_to_sub_nav",
+        "label": "Link to subnavigation"
+      },
       {
         "type": "textarea",
         "id": "header",
