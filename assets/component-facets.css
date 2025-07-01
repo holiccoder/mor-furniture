@@ -1483,7 +1483,7 @@ details:not([show]) {
   border-width: 0 0 0 var(--drawer-border-width);
   filter: drop-shadow(var(--drawer-shadow-horizontal-offset) var(--drawer-shadow-vertical-offset) var(--drawer-shadow-blur-radius) rgba(var(--color-shadow), var(--drawer-shadow-opacity)));
   position: absolute;
-  bottom: 105%;
+  bottom: 0;
   max-width: 100%;
   border-top-left-radius: 12px;
   border-top-right-radius: 12px;
