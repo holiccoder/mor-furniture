@@ -120,7 +120,7 @@
           "type": "tab",
           "settings": {
             "name": "Description",
-            "target_id": ""
+            "target_id": "description"
           }
         },
         "tab_qytYJ4": {
@@ -239,7 +239,7 @@
         "tips_CQCCYc"
       ],
       "settings": {
-        "link_to_sub_nav": "",
+        "link_to_sub_nav": "description",
         "image": "shopify://shop_images/Picture1_2x_44952355-15f4-41b4-9987-a885fe7a82e8.png",
         "height": "adapt",
         "desktop_image_width": "small-medium",
