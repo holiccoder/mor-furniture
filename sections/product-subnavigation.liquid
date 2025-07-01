@@ -6,7 +6,7 @@
       </div>
       <div class="subnavigation-tabs">
         {% for block in section.blocks %}
-          <div class="subnavigation-tab{% if forloop.first %} active{% endif %}" {% if block.settings.target_id != blank %}data-target="#{{ block.settings.target_id }}"{% endif %}>
+          <div class="subnavigation-tab{% if forloop.first %} active{% endif %}" {% if block.settings.target_id != blank %}data-target="{{ block.settings.target_id }}"{% endif %}>
             <span>{{ block.settings.name }}</span>
             {{ "icon-arrow-down.svg" | inline_asset_content }}
           </div>
@@ -24,31 +24,49 @@
       this.tabs = this.querySelectorAll(".subnavigation-tab");
       if(!this.tabs?.length) return;
       this.tabs.forEach(tab => {
-        if(tab.dataset.target){
-          try{
-            tab.target = document.querySelector(`${tab.dataset.target}`) || null;
-          }catch(e){
-            // console.error(e);
-          }
-        }
+        
 
         tab.addEventListener("click", (event) => {
+          let tabTarget = null
           this.tabs.forEach(item => item.classList.remove("active"));
           tab.classList.add("active");
 
-          if(tab.target){
-            this.scrollToTarget(tab.target);
+          this.hideAllTargets()
+          console.log('tab', tab)
+
+          if(tab.dataset.target){
+            try{
+              tabTarget = document.querySelector(`[data-subnavigation-target=${tab.dataset.target}].pdp-subnavigation-item`) || null;
+            }catch(e){
+              console.error(e);
+            }
+          }
+          if(tabTarget){
+            this.showTarget(tabTarget);
           }
         });
       });
     }
 
-    scrollToTarget(target){
-      const targetTop = target.getBoundingClientRect().top;
-      const scrollTop = window.scrollY;
-      const targetOffset = targetTop + scrollTop - 60;
-      window.scrollTo({ top: targetOffset, behavior: 'smooth' });
+    // show target section
+    showTarget(target){
+      if(!target) return;
+      target.style.display = "block";
     }
+    // hide other target sections
+    hideAllTargets(){
+      const targets = document.querySelectorAll(".pdp-subnavigation-item");
+      targets.forEach(item => {
+        item.style.display = "none";
+      });
+    }
+    // scroll to target section
+    // scrollToTarget(target){
+    //   const targetTop = target.getBoundingClientRect().top;
+    //   const scrollTop = window.scrollY;
+    //   const targetOffset = targetTop + scrollTop - 60;
+    //   window.scrollTo({ top: targetOffset, behavior: 'smooth' });
+    // }
   });
 {%- endjavascript -%}
 
