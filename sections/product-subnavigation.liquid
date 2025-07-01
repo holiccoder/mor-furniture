@@ -24,7 +24,12 @@
       this.tabs = this.querySelectorAll(".subnavigation-tab");
       if(!this.tabs?.length) return;
       this.tabs.forEach(tab => {
-        
+        // hide inactive section
+        const targetId = tab.dataset.target;
+        if(!tab.classList.contains("active")){
+          const target = document.querySelector(`[data-subnavigation-target=${targetId}].pdp-subnavigation-item`);
+          if(target) target.style.display = "none";
+        }
 
         tab.addEventListener("click", (event) => {
           let tabTarget = null
