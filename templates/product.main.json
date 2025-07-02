@@ -276,46 +276,15 @@
       "blocks": {
         "collapsible_row_j7nJDC": {
           "type": "collapsible_row",
+          "repeater": "{{ product.metafields.custom.faqs.value }}",
           "settings": {
-            "heading": "Collapsible row",
-            "icon": "check_mark",
-            "row_content": "",
-            "page": ""
-          }
-        },
-        "collapsible_row_hRNF6d": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Collapsible row",
-            "icon": "check_mark",
-            "row_content": "",
-            "page": ""
-          }
-        },
-        "collapsible_row_W7B6VU": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Collapsible row",
-            "icon": "check_mark",
-            "row_content": "",
-            "page": ""
-          }
-        },
-        "collapsible_row_d4iKrE": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Collapsible row",
-            "icon": "check_mark",
-            "row_content": "",
-            "page": ""
+            "heading": "{{ block.repeater.question.value }}",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}"
           }
         }
       },
       "block_order": [
-        "collapsible_row_j7nJDC",
-        "collapsible_row_hRNF6d",
-        "collapsible_row_W7B6VU",
-        "collapsible_row_d4iKrE"
+        "collapsible_row_j7nJDC"
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
