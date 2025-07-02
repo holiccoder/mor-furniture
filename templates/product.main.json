@@ -271,6 +271,17 @@
         "image_on_left": false
       }
     },
+    "pdp_addtional_info_DRMLHe": {
+      "type": "pdp-addtional-info",
+      "name": "PDP addtional info",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/3f43670ccfe0fa0e0025afb5a167f6bda20585d8.png",
+        "color_schema": "scheme-6b006f23-f34e-4d46-b020-180be67140aa",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "collapsible_content_chefWz": {
       "type": "collapsible-content",
       "blocks": {
@@ -468,6 +479,7 @@
     "image_with_text_3EVc7W",
     "image_banner_easy_qmNYmL",
     "image_with_text_list_9wnfq4",
+    "pdp_addtional_info_DRMLHe",
     "collapsible_content_chefWz",
     "175143539433a7f7b5",
     "widget_credit_PzgRCt",
