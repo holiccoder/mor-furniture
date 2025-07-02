@@ -279,7 +279,9 @@
           "repeater": "{{ product.metafields.custom.faqs.value }}",
           "settings": {
             "heading": "{{ block.repeater.question.value }}",
-            "row_content": "{{ block.repeater.answer | metafield_tag }}"
+            "icon": "check_mark",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": ""
           }
         }
       },
@@ -301,6 +303,22 @@
         "desktop_layout": "image_second",
         "padding_top": 36,
         "padding_bottom": 36
+      }
+    },
+    "175143539433a7f7b5": {
+      "type": "apps",
+      "blocks": {
+        "s_store_locator_storeify_storelocator_Edemfb": {
+          "type": "shopify://apps/s-store-locator/blocks/storeify-storelocator/e7003487-cc51-4321-9488-2c47c07a5b17",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "s_store_locator_storeify_storelocator_Edemfb"
+      ],
+      "settings": {
+        "link_to_sub_nav": "",
+        "include_margins": true
       }
     },
     "widget_credit_PzgRCt": {
@@ -439,6 +457,7 @@
         "judge_me_reviews_review_widget_PHJLre"
       ],
       "settings": {
+        "link_to_sub_nav": "",
         "include_margins": true
       }
     }
@@ -450,6 +469,7 @@
     "image_banner_easy_qmNYmL",
     "image_with_text_list_9wnfq4",
     "collapsible_content_chefWz",
+    "175143539433a7f7b5",
     "widget_credit_PzgRCt",
     "widget_product_more_RaMBQz",
     "widget_cards_CY3gNp",
