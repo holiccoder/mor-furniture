@@ -127,7 +127,7 @@
           "type": "tab",
           "settings": {
             "name": "Additional Info",
-            "target_id": ""
+            "target_id": "additional_info"
           }
         },
         "tab_9RFUN7": {
@@ -275,7 +275,7 @@
       "type": "pdp-addtional-info",
       "name": "PDP addtional info",
       "settings": {
-        "link_to_sub_nav": "",
+        "link_to_sub_nav": "additional_info",
         "image": "shopify://shop_images/3f43670ccfe0fa0e0025afb5a167f6bda20585d8.png",
         "color_schema": "scheme-6b006f23-f34e-4d46-b020-180be67140aa",
         "padding_top": 36,
