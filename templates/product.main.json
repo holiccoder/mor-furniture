@@ -141,7 +141,7 @@
           "type": "tab",
           "settings": {
             "name": "See in Store",
-            "target_id": ""
+            "target_id": "see_in_store"
           }
         }
       },
@@ -317,7 +317,7 @@
         "s_store_locator_storeify_storelocator_Edemfb"
       ],
       "settings": {
-        "link_to_sub_nav": "",
+        "link_to_sub_nav": "see_in_store",
         "include_margins": true
       }
     },
