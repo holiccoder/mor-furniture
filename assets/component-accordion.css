@@ -1,8 +1,15 @@
+.collapsible-section {
+  margin-top: 10px !important;
+}
+.accordion {
+  --icon-size: 10px;
+}
 .accordion summary {
   display: flex;
   position: relative;
   line-height: 1;
   padding: 1.5rem 0;
+  justify-content: space-between;
 }
 
 .accordion .summary__title {
@@ -13,7 +20,20 @@
 .accordion .summary__title + .icon-caret {
   height: calc(var(--font-heading-scale) * 0.6rem);
 }
-
+.accordion summary .icon {
+  height: var(--icon-size);
+}
+.accordion summary .icon.icon-minus {
+  width: var(--icon-size);
+  height: auto;
+  display: none;
+}
+.accordion details[open] summary .icon-plus{
+  display: none;
+}
+.accordion details[open] summary .icon-minus{
+  display: inline-block;
+}
 .accordion + .accordion {
   margin-top: 0;
   border-top: none;
@@ -22,10 +42,9 @@
 .accordion {
   margin-top: 2.5rem;
   margin-bottom: 0;
-  border-top: 0.1rem solid rgba(var(--color-foreground), 0.08);
-  border-bottom: 0.1rem solid rgba(var(--color-foreground), 0.08);
+  /* border-top: 0.1rem solid #707070; */
+  border-bottom: 0.1rem solid #707070;
 }
-
 .accordion__title {
   display: inline-block;
   max-width: calc(100% - 6rem);
@@ -51,6 +70,7 @@
   word-break: break-word;
   overflow-x: auto;
   padding: 0 0.6rem;
+  color: #B0B0B0;
 }
 
 .accordion__content img {

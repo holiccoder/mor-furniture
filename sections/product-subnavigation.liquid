@@ -28,7 +28,12 @@
         const targetId = tab.dataset.target;
         if(!tab.classList.contains("active")){
           const target = document.querySelector(`[data-subnavigation-target=${targetId}].pdp-subnavigation-item`);
-          if(target) target.style.display = "none";
+          
+          if(target) {
+            // There is margin between sections, so we need to hide the section
+            const targetSection = target.closest(".shopify-section");
+            targetSection.style.display = "none";
+          }
         }
 
         tab.addEventListener("click", (event) => {
@@ -56,13 +61,16 @@
     // show target section
     showTarget(target){
       if(!target) return;
-      target.style.display = "block";
+      const targetSection = target.closest(".shopify-section");
+      targetSection.style.display = "block";
     }
     // hide other target sections
     hideAllTargets(){
       const targets = document.querySelectorAll(".pdp-subnavigation-item");
       targets.forEach(item => {
-        item.style.display = "none";
+        const targetSection = item.closest(".shopify-section");
+        if(!targetSection) return;
+        targetSection.style.display = "none";
       });
     }
     // scroll to target section
