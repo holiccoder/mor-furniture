@@ -1,0 +1,126 @@
+{%- style -%}
+.section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+  padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+}
+@media screen and (min-width: 750px) {
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+}
+{%- endstyle -%}
+{{ 'pdp-addtional-info.css' | asset_url | stylesheet_tag }}
+{% liquid
+    assign attrs = 'ADJ_FOUNDATION,ADJ_FOUND_FOOT_LIFT,ADJ_FOUND_HEAD_LIFT,ARM_HEIGHT,ARM_TYPE,ARM_WIDTH,BASE,BED_TYPE,BLUETOOTH,COMP_ADJ_FOUND,CONSOLE,CORD_MGMT_HOLES,COUNTRY,CUP,DEPTH,DESIGN1,DRAWERS,DRAWER_COMP,DRAWER_GLIDE,DRAWER_GLIDE2,DRAWER_JOINT,FABRIC_TYPE,FLR_CLEARANCE_HT,FOAM_DENSITY,FRAME,FRAME2,HEIGHT,JOINT,LADDER_INCL,LEAF,LEAF_SIZE,LEAF_TYPE,LEG_COLOR,LEG_HEIGHT,LEG_MATERIAL,LEG_TYPE,LIGHTING,MATERIAL,MATTRESS_INCL,MATTRESS_TYPE,MAX_WEIGHT,MOTION_MECH_TYPE,MOTION_MECH_TYPE2,MOTION_TYPE2,PRODUCT_CARE,PRODUCT_FEATURES,PRODUCT_FINISH,RECLINERS,REVERSIBLE_CHAISE,SEAT_BACK_COMP,SEAT_BACK_HEIGHT,SEAT_DEPTH,SEAT_SUPPORT,SEAT_TYPE,SLEEPER_SOFA,SMART,SPECIAL_NOTES,SUSPENSION_SYS,TABLE_BASE,TABLE_TOP_MTRL,THROW_PILLOWS,TOP_TYPE,USB_PORTS,WALL_HUG,WARRANTY,WEIGHT,WIDTH,WIRELESS_CHARGING,WIRELESS_REMOTE,ZIPPER'
+    assign attrs_array = attrs | split: ','
+    assign actual_attr_number = 0
+%}
+<div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}
+    {% if section.settings.link_to_sub_nav != blank %}
+        pdp-subnavigation-item 
+    {% endif %}
+    "
+    {% if section.settings.link_to_sub_nav != blank %}
+        data-subnavigation-target="{{ section.settings.link_to_sub_nav | handle }}"
+    {% endif %}
+>
+    <div class="page-width">
+        <div class="info-top">
+            <div class="info-top__left">
+                {% for y in (1..3) %}
+                <div class="info-top__left-item">
+                    <div class="info-top__left-item__title">Storage Tux Sofa in Gray, Left Facing Measurements</div>
+                    <div class="info-top__left-item__content">
+                        {% for i in (1..3) %}
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Width{{ i }}</span>
+                            <span class="info-top__left-item__content__item__value">35"</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% if section.settings.image != blank %}
+            <div class="info-top__right">
+                <img src="{{ section.settings.image | image_url: width: 900 }}" 
+                    alt="{{ section.settings.image.alt }}" 
+                    width="100%" height="auto"
+                >
+            </div>
+            {% endif %}
+        </div>
+        <div class="info-bottom">
+            {% for attr in attrs_array %}
+                {% liquid
+                    assign attr_handle = attr | handleize
+                    assign attr_title = attr | replace: '_', ' ' | capitalize
+                    assign attr_value = product.metafields.custom[attr_handle]
+                %}
+                {% if attr_value != blank %}
+                    {% assign actual_attr_number = actual_attr_number | plus: 1 %}
+                    <div class="info-bottom__item">
+                        <div class="info-bottom__item-title">{{ attr_title }}</div>
+                        <div class="info-bottom__item-value">{{ attr_value }}</div>
+                    </div>
+                {% endif %}
+            {% endfor %}
+            {% assign actual_attr_number_modulo  = actual_attr_number | modulo: 2 %}
+            {% if actual_attr_number > 0 and  actual_attr_number_modulo > 0 %}
+                <div class="info-bottom__item small:hide">
+                    <div class="info-bottom__item-title">&nbsp;</div>
+                    <div class="info-bottom__item-value">&nbsp;</div>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% schema %}
+ {
+    "name": "PDP addtional info",
+    "tag": "section",
+    "class": "section--pdp-additional-info",
+    "settings":[
+        {
+            "type": "text",
+            "id": "link_to_sub_nav",
+            "label": "Link to subnavigation"
+        },
+        {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+        },
+        {
+            "type": "color_scheme",
+            "id": "color_schema",
+            "label": "Color Schema",
+            "default": "background-1",
+        },
+        {
+            "type": "range",
+            "id": "padding_top",
+            "label": "Padding Top",
+            "min": 0,
+            "max": 100,
+            "step": 4,
+            "unit": "px",
+            "default": 36
+        },
+        {
+            "type": "range",
+            "id": "padding_bottom",
+            "label": "Padding Bottom",
+            "min": 0,
+            "max": 100,
+            "step": 4,
+            "unit": "px",
+            "default": 36
+        }
+    ],
+    "presets": [
+        {"name": "PDP addtional info"}
+    ],
+ }
+{% endschema %}
