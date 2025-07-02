@@ -32,6 +32,11 @@
     display: flex;
     align-items: center;
 }
+.info-top__right img {
+    max-height: 432px;
+    max-width: 100%;
+    width: auto;
+}
 
 .info-top__left-item__content {
     display: flex;
