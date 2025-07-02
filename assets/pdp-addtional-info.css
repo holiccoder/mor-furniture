@@ -31,6 +31,7 @@
 .info-top__right {
     display: flex;
     align-items: center;
+    justify-content: center
 }
 .info-top__right img {
     max-height: 432px;
@@ -71,8 +72,18 @@
     border-top: 1px solid #787878;
     border-left: 1px solid #787878;
     border-right: 1px solid #787878;
+}
+
+.info-bottom__title {
+    background: #2B2B2B;
+    color: #fff;
+    padding: 26px;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1em;
     margin-top: 30px;
 }
+
 .info-bottom__item {
     display: flex;
     width: 50%;
