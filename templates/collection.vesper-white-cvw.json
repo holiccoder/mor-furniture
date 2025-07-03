@@ -18,6 +18,76 @@
         "margin_inline": 0
       }
     },
+    "kitchen_cabinets_product_info_Kr88M6": {
+      "type": "kitchen-cabinets-product-info",
+      "blocks": {
+        "title_wUWCBG": {
+          "type": "title",
+          "settings": {}
+        },
+        "simple_features_eWNUjG": {
+          "type": "simple_features",
+          "settings": {}
+        },
+        "features_RKnFW6": {
+          "type": "features",
+          "settings": {}
+        },
+        "variant_picker_VerKwC": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "price_pLjyFY": {
+          "type": "price",
+          "settings": {}
+        },
+        "shopping_button_GgjACN": {
+          "type": "shopping_button",
+          "settings": {}
+        },
+        "divider_ynBABV": {
+          "type": "divider",
+          "settings": {}
+        },
+        "design_help_Htj3yn": {
+          "type": "design_help",
+          "settings": {
+            "title": "Need Design Help?",
+            "description": "<p>Our team of expert designers is here to help! Speak with a member of the team today at</p>",
+            "button_text": "Get Free Design",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_wUWCBG",
+        "simple_features_eWNUjG",
+        "features_RKnFW6",
+        "variant_picker_VerKwC",
+        "price_pLjyFY",
+        "shopping_button_GgjACN",
+        "divider_ynBABV",
+        "design_help_Htj3yn"
+      ],
+      "name": "Cabinets Product Info",
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "hide",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "banner": {
       "type": "main-collection-banner",
       "disabled": true,
@@ -184,76 +254,6 @@
         "full_width": true,
         "padding_top": 40,
         "padding_bottom": 52
-      }
-    },
-    "kitchen_cabinets_product_info_Kr88M6": {
-      "type": "kitchen-cabinets-product-info",
-      "blocks": {
-        "title_wUWCBG": {
-          "type": "title",
-          "settings": {}
-        },
-        "simple_features_eWNUjG": {
-          "type": "simple_features",
-          "settings": {}
-        },
-        "features_RKnFW6": {
-          "type": "features",
-          "settings": {}
-        },
-        "variant_picker_VerKwC": {
-          "type": "variant_picker",
-          "settings": {
-            "picker_type": "button"
-          }
-        },
-        "price_pLjyFY": {
-          "type": "price",
-          "settings": {}
-        },
-        "shopping_button_GgjACN": {
-          "type": "shopping_button",
-          "settings": {}
-        },
-        "divider_ynBABV": {
-          "type": "divider",
-          "settings": {}
-        },
-        "design_help_Htj3yn": {
-          "type": "design_help",
-          "settings": {
-            "title": "Need Design Help?",
-            "description": "<p>Our team of expert designers is here to help! Speak with a member of the team today at</p>",
-            "button_text": "Get Free Design",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "title_wUWCBG",
-        "simple_features_eWNUjG",
-        "features_RKnFW6",
-        "variant_picker_VerKwC",
-        "price_pLjyFY",
-        "shopping_button_GgjACN",
-        "divider_ynBABV",
-        "design_help_Htj3yn"
-      ],
-      "name": "Cabinets Product Info",
-      "settings": {
-        "enable_sticky_info": true,
-        "color_scheme": "",
-        "media_size": "large",
-        "constrain_to_viewport": true,
-        "media_fit": "contain",
-        "gallery_layout": "stacked",
-        "mobile_thumbnails": "hide",
-        "media_position": "left",
-        "image_zoom": "lightbox",
-        "hide_variants": false,
-        "enable_video_looping": false,
-        "padding_top": 36,
-        "padding_bottom": 36
       }
     }
   },
