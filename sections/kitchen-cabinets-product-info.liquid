@@ -383,7 +383,10 @@
       onload="this.media='all'"
     >
   {%- endif -%}
-
+  {% assign variant_mappings_json = product.metafields.custom.variant_related_collections.value %}
+  {% assign default_variant = variant_mappings_json
+    | where: 'collection', collection.handle
+    | first %}
   {% assign medias = product.media %}
   <div class="page-width">
     <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
@@ -405,11 +408,7 @@
                 </div>
               {% when 'simple_features' %}
                 <div class="product__sample-features fs-20">
-                  {% if collection.handle == 'white-shaker' %}
-                    Slim Shaker | RTF | Vesper White
-                  {% elsif collection.handle == 'veiled-gray-cvg' %}
-                    Slim Shaker | RTF | Veiled Gray
-                  {% endif %}
+                  Slim Shaker | RTF | {{ default_variant.variant_name }}
                 </div>
               {% when 'description' %}
                 <expandable-text
@@ -431,13 +430,12 @@
                 </div>
               {% when 'variant_picker' %}
                 {% assign option = product.options_with_values | where: 'name', 'Color' | first %}
-                {% assign variant_mappings_json = product.metafields.custom.variant_related_collections.value %}
                 {%- unless product.has_only_default_variant -%}
                   <fieldset class="js product-form__input product-form__input--swatch">
                     <legend class="form__label">
                       Color Options:
                       <span data-selected-value>
-                        {{- option.selected_value -}}
+                        {{ default_variant.variant_name }}
                       </span>
                     </legend>
 
