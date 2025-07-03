@@ -502,9 +502,9 @@ class MenuDrawer extends HTMLElement {
 
     openDetailsElement === this.mainDetailsToggle
       ? this.closeMenuDrawer(
-          event,
-          this.mainDetailsToggle.querySelector("summary")
-        )
+        event,
+        this.mainDetailsToggle.querySelector("summary")
+      )
       : this.closeSubmenu(openDetailsElement);
   }
 
@@ -546,9 +546,9 @@ class MenuDrawer extends HTMLElement {
         !reducedMotion || reducedMotion.matches
           ? addTrapFocus()
           : summaryElement.nextElementSibling.addEventListener(
-              "transitionend",
-              addTrapFocus
-            );
+            "transitionend",
+            addTrapFocus
+          );
       }, 100);
     }
   }
@@ -668,9 +668,9 @@ class MenuDrawer1 extends HTMLElement {
 
     openDetailsElement === this.mainDetailsToggle
       ? this.closeMenuDrawer(
-          event,
-          this.mainDetailsToggle.querySelector("summary")
-        )
+        event,
+        this.mainDetailsToggle.querySelector("summary")
+      )
       : this.closeSubmenu(openDetailsElement);
   }
 
@@ -680,7 +680,7 @@ class MenuDrawer1 extends HTMLElement {
     const parentMenuElement = detailsElement.closest(".has-submenu");
     const isOpen = detailsElement.hasAttribute("open");
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    
+
     function addTrapFocus() {
       trapFocus(
         summaryElement.nextElementSibling,
@@ -712,9 +712,9 @@ class MenuDrawer1 extends HTMLElement {
         !reducedMotion || reducedMotion.matches
           ? addTrapFocus()
           : summaryElement.nextElementSibling.addEventListener(
-              "transitionend",
-              addTrapFocus
-            );
+            "transitionend",
+            addTrapFocus
+          );
       }, 100);
     }
   }
@@ -814,9 +814,9 @@ class HeaderDrawer extends MenuDrawer {
     this.header = this.header || document.querySelector(".section-header");
     this.borderOffset =
       this.borderOffset ||
-      this.closest(".header-wrapper").classList.contains(
-        "header-wrapper--border-bottom"
-      )
+        this.closest(".header-wrapper").classList.contains(
+          "header-wrapper--border-bottom"
+        )
         ? 1
         : 0;
     document.documentElement.style.setProperty(
@@ -1043,7 +1043,7 @@ class SliderComponent extends HTMLElement {
       this.sliderItemsToShow[0].offsetLeft;
     this.slidesPerPage = Math.floor(
       (this.slider.clientWidth - this.sliderItemsToShow[0].offsetLeft) /
-        this.sliderItemOffset
+      this.sliderItemOffset
     );
     this.totalPages = this.sliderItemsToShow.length - this.slidesPerPage + 1;
     this.update();
@@ -1391,9 +1391,9 @@ class SlideshowComponent extends SliderComponent {
     const slideScrollPosition =
       this.slider.scrollLeft +
       this.sliderFirstItemNode.clientWidth *
-        (this.sliderControlLinksArray.indexOf(event.currentTarget) +
-          1 -
-          this.currentPage);
+      (this.sliderControlLinksArray.indexOf(event.currentTarget) +
+        1 -
+        this.currentPage);
     this.slider.scrollTo({
       left: slideScrollPosition,
     });
@@ -1836,7 +1836,62 @@ customElements.define(
     }
   }
 );
+customElements.define(
+  "common-swiper1",
+  class CommonSwiper1 extends HTMLElement {
+    constructor() {
+      super();
 
+      this.only_mobile = this.hasAttribute("only-mobile");
+    }
+    connectedCallback() {
+      if (this.only_mobile && window.innerWidth > 768) return;
+      this.container = this.querySelector(".swiper");
+      if (!this.container) return;
+      if (!this.querySelectorAll(".swiper-slide")?.length) return;
+      this.initSwiper();
+    }
+    initSwiper() {
+      this.config = this.getConfig();
+      this.swiper = new Swiper(this.container, this.config);
+      this.querySelectorAll(".swiper-pagination .swiper-pagination-bullet").forEach((item, index) => {
+        item.style.backgroundImage = `url(${this.config.medias[index].preview_image.src + '?width=90&height=90'})`;
+      });
+    }
+
+    getConfig() {
+      let config = window.kitchenProductInfoSwiperConfig;
+      if (config.navigation) {
+        // 判断config.navigation.nextEl是dom对象还是字符串
+        if (typeof config.navigation.nextEl === "string") {
+          config.navigation.nextEl = this.querySelector(
+            config.navigation.nextEl
+          );
+        }
+        if (typeof config.navigation.prevEl === "string") {
+          config.navigation.prevEl = this.querySelector(
+            config.navigation.prevEl
+          );
+        }
+      }
+      if (config.scrollbar) {
+        // 判断config.pagination.el是dom对象还是字符串
+        if (typeof config.scrollbar.el === "string") {
+          config.scrollbar.el = this.querySelector(config.scrollbar.el);
+        }
+      }
+      if (this.querySelector(".swiper-pagination")) {
+        config.pagination = {
+          el: this.querySelector(".swiper-pagination"),
+          clickable: true
+        };
+      } else {
+        delete config.pagination;
+      }
+      return config;
+    }
+  }
+);
 customElements.define(
   "countdown-timer",
   class extends HTMLElement {
@@ -2400,10 +2455,10 @@ class FAQAccordion extends HTMLElement {
 
       question.addEventListener("click", () => {
         const isOpen = answer.classList.contains("open");
-        
+
         // 获取当前模式
         const mode = this.getAttribute('data-mode') || '';
-        
+
         // 如果是accordion模式，在打开当前项目前关闭所有其他项目
         if (mode === 'accordion' && !isOpen) {
           const allItems = this.querySelectorAll(".faq-item");
@@ -2411,7 +2466,7 @@ class FAQAccordion extends HTMLElement {
             if (otherItem !== item) {
               const otherAnswer = otherItem.querySelector(".faq-answer");
               const otherIcon = otherItem.querySelector(".toggle-icon");
-              
+
               if (otherAnswer && otherAnswer.classList.contains("open")) {
                 otherAnswer.classList.remove("open");
                 if (otherIcon) otherIcon.classList.remove("rotate");
@@ -2419,7 +2474,7 @@ class FAQAccordion extends HTMLElement {
             }
           });
         }
-        
+
         console.log("isOpen", answer.classList);
         answer.classList.toggle("open");
         icon.classList.toggle("rotate", !isOpen);
@@ -2429,3 +2484,61 @@ class FAQAccordion extends HTMLElement {
 }
 
 customElements.define("faq-accordion", FAQAccordion);
+
+class ExpandableText extends HTMLElement {
+  constructor() {
+    super();
+    this.isCollapsed = true;
+    this.maxLength = parseInt(this.getAttribute('max-length')) || 220;
+    this.fullText = this.getAttribute('full-text') || '';
+  }
+
+  connectedCallback() {
+    this.render();
+    this.setupEventListeners();
+  }
+
+  truncateText(text, maxLength) {
+    if (text.length <= maxLength) return text;
+    
+    const truncated = text.substr(0, maxLength);
+    const lastSpace = truncated.lastIndexOf(' ');
+    
+    return text.substr(0, lastSpace > 0 ? lastSpace : maxLength);
+  }
+
+  render() {
+    const previewText = this.truncateText(this.fullText, this.maxLength);
+    
+    this.innerHTML = `
+      <div class="description-preview">
+        <span>${previewText}...</span>
+        <button class="product__description-toggle fs-20">Read More</button>
+      </div>
+      <div class="description-content">
+        <span>${this.fullText}</span>
+        <button class="product__description-toggle fs-20">Read Less</button>
+      </div>
+    `;
+
+    this.classList.add('collapsed');
+    
+    if (this.fullText.length > this.maxLength) {
+      this.querySelectorAll('.product__description-toggle').forEach(button => {
+        button.classList.add('visible');
+      });
+    }
+  }
+
+  setupEventListeners() {
+    this.querySelectorAll('.product__description-toggle').forEach(button => {
+      button.addEventListener('click', () => this.toggle());
+    });
+  }
+
+  toggle() {
+    this.classList.toggle('collapsed');
+  }
+}
+
+customElements.define('expandable-text', ExpandableText);

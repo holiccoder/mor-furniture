@@ -1,0 +1,895 @@
+{% style %}
+  .kitchen-cabinets-product-info .page-width {
+    padding: 0;
+    width: 86%;
+  }
+  .kitchen-cabinets-product-info .product--large:not(.product--no-media) .product__media-wrapper {
+    max-width: 55%;
+  }
+  .kitchen-cabinets-product-info .product-media-container.constrain-height.media-fit-contain {
+    width: 100%;
+    padding-left: 11.3rem;
+    border: none;
+  }
+  .kitchen-cabinets-product-info .product__info-container {
+    box-shadow: none;
+    max-width: 100%;
+    padding: 0;
+  }
+  .kitchen-cabinets-product-info .product--large:not(.product--no-media) .product__info-wrapper {
+    padding-left: 6rem;
+    max-width: 45%;
+  }
+  .kitchen-cabinets-product-info .product__title {
+    font-family: var(--font-heading-family);
+  }
+  .kitchen-cabinets-product-info .product__description {
+    position: relative;
+  }
+  .kitchen-cabinets-product-info .product__description .description-preview,
+  .kitchen-cabinets-product-info .product__description .description-content {
+    display: inline;
+  }
+  .kitchen-cabinets-product-info .product__description.collapsed .description-content {
+    display: none;
+  }
+  .kitchen-cabinets-product-info .product__description.collapsed .description-preview {
+    display: inline;
+  }
+  .kitchen-cabinets-product-info .product__description:not(.collapsed) .description-content p {
+    display: inline;
+  }
+  .kitchen-cabinets-product-info .product__description:not(.collapsed) .description-preview {
+    display: none;
+  }
+  .kitchen-cabinets-product-info .product__description-toggle {
+    color: rgb(var(--color-link));
+    text-decoration: underline;
+    cursor: pointer;
+    display: none;
+    border: none;
+    background: transparent;
+    padding: 0;
+    margin-left: 4px;
+  }
+  .kitchen-cabinets-product-info .product__description-toggle.visible {
+    display: inline;
+  }
+  .kitchen-cabinets-product-info .product__features {
+    margin-bottom: 3.3rem;
+    margin-top: 3.1rem;
+  }
+  .kitchen-cabinets-product-info .product__features ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding-left: 20px;
+  }
+  .kitchen-cabinets-product-info .product__features ul li {
+    line-height: 1.6rem;
+    margin-bottom: 1.2rem;
+  }
+  .kitchen-cabinets-product-info .swatch-list {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+  }  
+  .kitchen-cabinets-product-info .swatch-list li {
+    height: 5.8rem;
+    width: 5.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .kitchen-cabinets-product-info .swatch-list li.active {
+    border: 1px solid black;
+  }
+  .kitchen-cabinets-product-info .swatch-list label {
+    cursor: pointer;
+    display: block;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .kitchen-cabinets-product-info .info-icon {
+    vertical-align: middle;
+    margin-left: 1.7rem;
+  }
+  .kitchen-cabinets-product-info .swatch-list input[type='radio']:checked + label {
+    border-color: rgb(var(--color-base-accent-1));
+  }
+
+  .kitchen-cabinets-product-info .swatch-list img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .kitchen-cabinets-product-info .form__label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+  }
+  .kitchen-cabinets-product-info .price-content {
+    display: flex;
+    align-items: center;
+  }
+  .kitchen-cabinets-product-info .price-content p {
+    margin: 0;
+  }
+  .kitchen-cabinets-product-info .price-content .price {
+    font-family: 'Avenir Next LT Pro Bold';
+    margin-right: 1rem;
+  }
+  .kitchen-cabinets-product-info .price-content .price-compare {
+    line-height: 1;
+    margin-bottom: 5px;
+  }
+  .kitchen-cabinets-product-info .price-content .price-save {
+    line-height: 1;
+    color: #FF0000;
+  }
+  .kitchen-cabinets-product-info .shopping-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 1.6rem;
+    width: 42.4rem;
+    height: 6.2rem;
+    border: 1px solid #FF7F00;
+    color: #FF7F00;
+    text-align: center;
+    background: transparent;
+    font-family: 'Avenir Next LT Pro Demi';
+    cursor: pointer;
+  }
+
+  .kitchen-cabinets-product-info .shopping-button:hover {
+    background: #FF7F00;
+    color: white;
+  }
+
+  .kitchen-cabinets-product-info .shopping-button svg {
+    width: 1.5rem;
+    margin-left: 1rem;
+  }
+
+  .kitchen-cabinets-product-info .divider {
+    width: 100%;
+    height: 2px;
+    background: #000000;
+    margin: 2.7rem 0;
+    display: block;
+  }
+
+  .kitchen-cabinets-product-info .design-help {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .kitchen-cabinets-product-info .design-help__image {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+
+  .kitchen-cabinets-product-info .design-help__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .kitchen-cabinets-product-info .design-help__content {
+    flex: 1;
+  }
+
+  .kitchen-cabinets-product-info .design-help__title {
+    font-family: var(--font-heading-family);
+    margin-bottom: 1rem;
+  }
+
+  .kitchen-cabinets-product-info .design-help__text {
+    margin-bottom: 1rem;
+  }
+
+  .kitchen-cabinets-product-info a{
+    color: #666666;
+    text-decoration: underline;
+  }
+
+  .kitchen-cabinets-product-info .design-help__button {
+    display: inline-block;
+    padding: 1.5rem 2.5rem;
+    background: #FF7F00;
+    color: white;
+    text-decoration: none;
+    font-family: 'Avenir Next LT Pro Demi';
+    border-radius: 0.4rem;
+  }
+  .kitchen-cabinets-product-info .product__price {
+    margin-bottom: 3.3rem;
+  }
+  .kitchen-cabinets-product-info .product__info-wrapper {
+    padding-top: 4.4rem;
+  }
+  @media screen and (min-width: 750px) and (max-width: 991px) {    
+    .kitchen-cabinets-product-info .product {
+      flex-direction: column;
+    }
+    .kitchen-cabinets-product-info .product--large:not(.product--no-media) .product__media-wrapper {
+      max-width: 50%;
+      margin: 0 auto;
+      width: 50%;
+    }
+    .kitchen-cabinets-product-info .product--large:not(.product--no-media) .product__info-wrapper {
+      max-width: 100%;
+      width: 100%;
+    }
+    .kitchen-cabinets-product-info .product-media-gallery-new .thumbnail-slider {
+      display: none;
+    }
+    .kitchen-cabinets-product-info .product-media-gallery-new .thumbnail-slider .thumbnail-list.slider--tablet-up {
+      flex-direction: row;
+    }
+    .kitchen-cabinets-product-info .slider.slider--mobile {
+      position: relative;
+      flex-wrap: inherit;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      scroll-padding-left: 1.5rem;
+      -webkit-overflow-scrolling: touch;
+      margin-bottom: 0rem;
+    }
+    .kitchen-cabinets-product-info .product-media-container.constrain-height.media-fit-contain {
+      padding-left: 0;
+    }
+    .kitchen-cabinets-product-info .product__media-list .product__media-item {
+      width: 86%;
+    }
+  }
+  @media screen and (max-width: 749px) {
+    .kitchen-cabinets-product-info .product--large:not(.product--no-media) .product__info-wrapper {
+      padding: 0;
+      width: 86%;
+      margin: 0 auto;
+    }
+    .kitchen-cabinets-product-info .product--large:not(.product--no-media) .product__media-wrapper {
+      max-width: 100%;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .kitchen-cabinets-product-info .product__media-list .product__media-item {
+      width: 100%;
+    }
+    .kitchen-cabinets-product-info .shopping-button {
+      width: 100%;
+    }
+  }
+{% endstyle %}
+
+{% assign product = collection.metafields.custom.customized_product.value %}
+<product-info
+  id="MainProduct-{{ section.id }}"
+  class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }} kitchen-cabinets-product-info"
+  data-section="{{ section.id }}"
+  data-product-id="{{ product.id }}"
+  data-update-url="true"
+  data-url="{{ product.url }}"
+  {% if section.settings.image_zoom == 'hover' %}
+    data-zoom-on-hover
+  {% endif %}
+>
+  {{ 'section-main-product.css' | asset_url | stylesheet_tag }}
+  {{ 'component-accordion.css' | asset_url | stylesheet_tag }}
+  {{ 'component-price.css' | asset_url | stylesheet_tag }}
+  {{ 'component-slider.css' | asset_url | stylesheet_tag }}
+  {{ 'component-rating.css' | asset_url | stylesheet_tag }}
+  {{ 'component-deferred-media.css' | asset_url | stylesheet_tag }}
+  {{ 'component-tooltip.css' | asset_url | stylesheet_tag }}
+
+  {% unless product.has_only_default_variant %}
+    {{ 'component-product-variant-picker.css' | asset_url | stylesheet_tag }}
+    {{ 'component-swatch-input.css' | asset_url | stylesheet_tag }}
+    {{ 'component-swatch.css' | asset_url | stylesheet_tag }}
+  {% endunless %}
+  {%- if product.quantity_price_breaks_configured? -%}
+    {{ 'component-volume-pricing.css' | asset_url | stylesheet_tag }}
+  {%- endif -%}
+
+  {%- style -%}
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+      padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+    }
+
+    @media screen and (min-width: 769px) {
+      .section-{{ section.id }}-padding {
+        padding-top: {{ section.settings.padding_top }}px;
+        padding-bottom: {{ section.settings.padding_bottom }}px;
+      }
+    }
+  {%- endstyle -%}
+
+  <script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+  {%- if product.quantity_price_breaks_configured? -%}
+    <script src="{{ 'show-more.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'price-per-item.js' | asset_url }}" defer="defer"></script>
+  {%- endif -%}
+  <script src="{{ 'component-tooltip.js' | asset_url }}" defer="defer"></script>
+
+  <script>
+    class ShoppingButton extends HTMLElement {
+      constructor() {
+        super();
+      }
+      connectedCallback() {
+        setTimeout(() => {
+          this.button = this.querySelector('button');
+          console.log(this.button);
+          if (!this.button) return;
+          this.button.addEventListener('click', this.handleClick.bind(this));
+        }, 100)
+        
+      }
+      handleClick(event) {
+        event.preventDefault();
+        const targetElement = document.querySelector('#ProductGridContainer');
+        if (!targetElement) return;
+
+        const headerOffset = 100; // 根据实际头部高度调整
+        const elementPosition = targetElement.getBoundingClientRect().top;
+        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: 'smooth'
+        });
+      }
+    }
+
+    customElements.define('shopping-button', ShoppingButton);
+  </script>
+
+  {% if section.settings.image_zoom == 'hover' %}
+    <script id="EnableZoomOnHover-main" src="{{ 'magnify.js' | asset_url }}" defer="defer"></script>
+  {% endif %}
+  {%- if request.design_mode -%}
+    <script src="{{ 'theme-editor.js' | asset_url }}" defer="defer"></script>
+  {%- endif -%}
+
+  {%- assign first_3d_model = product.media | where: 'media_type', 'model' | first -%}
+  {%- if first_3d_model -%}
+    {{ 'component-product-model.css' | asset_url | stylesheet_tag }}
+    <link
+      id="ModelViewerStyle"
+      rel="stylesheet"
+      href="https://cdn.shopify.com/shopifycloud/model-viewer-ui/assets/v1.0/model-viewer-ui.css"
+      media="print"
+      onload="this.media='all'"
+    >
+    <link
+      id="ModelViewerOverride"
+      rel="stylesheet"
+      href="{{ 'component-model-viewer-ui.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'"
+    >
+  {%- endif -%}
+
+  {% assign medias = product.media %}
+  <div class="page-width">
+    <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
+      <div class="grid__item product__media-wrapper">
+        {% assign guarantee_block = section.blocks | where: 'type', 'guarantee' | first %}
+        {% render 'product-media-gallery_new', variant_images: medias, guarantee: guarantee_block, product: product %}
+      </div>
+      <div class="product__info-wrapper grid__item{% if settings.page_width > 1400 and section.settings.media_size == "small" %} product__info-wrapper--extra-padding{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+        <section
+          id="ProductInfo-{{ section.id }}"
+          class="product__info-container{% if section.settings.enable_sticky_info %} product__column-sticky{% endif %}"
+        >
+          {%- assign product_form_id = 'product-form-' | append: section.id -%}
+          {% for block in section.blocks %}
+            {% case block.type %}
+              {% when 'title' %}
+                <div class="product__title fs-40">
+                  <h1 class="fs-40">{{ product.title | escape }}</h1>
+                </div>
+              {% when 'simple_features' %}
+                <div class="product__sample-features fs-20">
+                  {% if collection.handle == 'white-shaker' %}
+                    Slim Shaker | RTF | Vesper White
+                  {% elsif collection.handle == 'veiled-gray-cvg' %}
+                    Slim Shaker | RTF | Veiled Gray
+                  {% endif %}
+                </div>
+              {% when 'description' %}
+                <expandable-text
+                  class="product__description fs-20"
+                  full-text="{{ product.description }}"
+                  max-length="220"
+                ></expandable-text>
+              {% when 'features' %}
+                <div class="product__features fs-16">
+                  <ul>
+                    <li>All Plywood Cabinet Construction</li>
+                    <li>All Plywood Cabinet Construction</li>
+                    <li>All Plywood Cabinet Construction</li>
+                    <li>All Plywood Cabinet Construction</li>
+                    <li>All Plywood Cabinet Construction</li>
+                    <li>All Plywood Cabinet Construction</li>
+                    <li>All Plywood Cabinet Construction</li>
+                  </ul>
+                </div>
+              {% when 'variant_picker' %}
+                {% assign option = product.options_with_values | where: 'name', 'Color' | first %}
+                {% assign variant_mappings_json = product.metafields.custom.variant_related_collections.value %}
+                {%- unless product.has_only_default_variant -%}
+                  <fieldset class="js product-form__input product-form__input--swatch">
+                    <legend class="form__label">
+                      Color Options:
+                      <span data-selected-value>
+                        {{- option.selected_value -}}
+                      </span>
+                    </legend>
+
+                    <ul class="swatch-list">
+                      {% for value in option.values %}
+                        {% assign variant = product.variants | where: 'option1', value | first %}
+                        {% if variant.available %}
+                          {% assign collection_handle = variant_mappings_json
+                            | where: 'variant_name', variant.title
+                            | first
+                          %}
+                          <a href="{{ routes.collections_url }}/{{ collection_handle.collection }}">
+                            <li
+                              {% if collection.handle == collection_handle.collection %}
+                                class="active"
+                              {% endif %}
+                            >
+                              <label for="{{ section.id }}-{{ option.name }}-{{ forloop.index0 }}">
+                                <img
+                                  src="{{ variant.image | image_url: width: 100 }}"
+                                  alt="{{ value }}"
+                                  width="100"
+                                  height="100"
+                                  loading="lazy"
+                                >
+                              </label>
+                            </li>
+                          </a>
+                        {% endif %}
+                      {% endfor %}
+                    </ul>
+                  </fieldset>
+                {%- endunless -%}
+              {% when 'price' %}
+                <div class="product__price">
+                  <div classs="price-header">
+                    <span class="fs-12">10x10 Kitchen Price:</span>
+                    <tool-tip trigger="click" position="bottom">
+                      <img 
+                        slot="trigger"
+                        src="{{ 'info-icon.png' | asset_url }}" 
+                        class="info-icon" 
+                        alt="Info Icon" 
+                        width="24" 
+                        height="23" 
+                        loading="lazy"
+                      >
+                      <div slot="content" class="tooltip-content" style="text-align: center;" data-position="top">
+                        <p class="fs-14">*Starting price based on
+                          10x10 standard kitchen.
+                        </p>
+                        <p class="fs-14"><strong>What's this?</strong></p>
+                      </div>
+                    </tool-tip>
+                  </div>
+                  <div class="price-content">
+                    <div class="fs-36 price">{{ product.price | money }}</div>
+                    <div>
+                      <p class="fs-12 price-compare">{{ product.compare_at_price | money }}</p>
+                      <p class="fs-16 price-save">
+                        Save 
+                        {{ product.compare_at_price | minus: product.price | money }}
+                        ({{ product.compare_at_price | minus: product.price | times: 100.0 | divided_by: product.compare_at_price | round }}% OFF)
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              {% when 'shopping_button' %}
+                <shopping-button>
+                  <button class="shopping-button">Start Shopping</button>
+                </shopping-button>
+              {% when 'divider' %}
+                <div class="divider"></div>
+              {% when 'design_help' %}
+                <div class="design-help">
+                  <div class="design-help__image">
+                    {%- if block.settings.image != blank -%}
+                      {{ block.settings.image | image_url: width: 200 | image_tag:
+                        loading: 'lazy',
+                        sizes: '100px',
+                        widths: '100, 200'
+                      }}
+                    {%- endif -%}
+                  </div>
+                  <div class="design-help__content">
+                    <h3 class="design-help__title fs-20">{{ block.settings.title }}</h3>
+                    <p class="design-help__text fs-16">
+                      {{ block.settings.description }}
+                      <a href="{{ block.settings.consultation_link }}" class="design-help__link">{{ block.settings.consultation_text }}</a>
+                    </p>
+                  </div>
+                  <a href="{{ block.settings.button_link }}" class="design-help__button fs-16">{{ block.settings.button_text }}</a>
+                </div>
+            {% endcase %}
+          {% endfor %}
+          <a href="{{ product.url }}" class="link product__view-details animate-arrow">
+            View Full Details
+            {{- 'icon-arrow.svg' | inline_asset_content -}}
+          </a>
+        </section>
+      </div>
+    </div>
+
+    {% render 'product-media-modal', variant_images: medias, product: product %}
+
+    {% assign popups = section.blocks | where: 'type', 'popup' %}
+    {%- for block in popups -%}
+      <modal-dialog id="PopupModal-{{ block.id }}" class="product-popup-modal" {{ block.shopify_attributes }}>
+        <div
+          role="dialog"
+          aria-label="{{ block.settings.text }}"
+          aria-modal="true"
+          class="product-popup-modal__content"
+          tabindex="-1"
+        >
+          <button
+            id="ModalClose-{{ block.id }}"
+            type="button"
+            class="product-popup-modal__toggle"
+            aria-label="{{ 'accessibility.close' | t }}"
+          >
+            {{- 'icon-close.svg' | inline_asset_content -}}
+          </button>
+          <div class="product-popup-modal__content-info">
+            <h1 class="h2">{{ block.settings.page.title | escape }}</h1>
+            {{ block.settings.page.content }}
+          </div>
+        </div>
+      </modal-dialog>
+    {%- endfor -%}
+
+    {%- if product.media.size > 0 -%}
+      <script src="{{ 'product-modal.js' | asset_url }}" defer="defer"></script>
+      <script src="{{ 'media-gallery.js' | asset_url }}" defer="defer"></script>
+    {%- endif -%}
+
+    {%- if first_3d_model -%}
+      <script type="application/json" id="ProductJSON-{{ product.id }}">
+        {{ product.media | where: 'media_type', 'model' | json }}
+      </script>
+      <script src="{{ 'product-model.js' | asset_url }}" defer></script>
+    {%- endif -%}
+
+    {%- liquid
+      if product.selected_or_first_available_variant.featured_media
+        assign seo_media = product.selected_or_first_available_variant.featured_media
+      else
+        assign seo_media = product.featured_media
+      endif
+    -%}
+
+    <script type="application/ld+json">
+      {{ product | structured_data }}
+    </script>
+  </div>
+</product-info>
+
+{% schema %}
+{
+  "name": "Cabinets Product Info",
+  "tag": "section",
+  "class": "section",
+  "blocks": [
+    {
+      "type": "@app"
+    },
+    {
+      "type": "text",
+      "name": "t:sections.main-product.blocks.text.name",
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "text",
+          "default": "t:sections.main-product.blocks.text.settings.text.default",
+          "label": "t:sections.main-product.blocks.text.settings.text.label"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "name": "t:sections.main-product.blocks.title.name",
+      "limit": 1
+    },
+    {
+      "type": "simple_features",
+      "name": "Simple Features",
+      "limit": 1
+    },
+    {
+      "type": "description",
+      "name": "t:sections.main-product.blocks.description.name",
+      "limit": 1
+    },
+    {
+      "type": "features",
+      "name": "Features",
+      "limit": 1
+    },
+    {
+      "type": "price",
+      "name": "t:sections.main-product.blocks.price.name",
+      "limit": 1
+    },
+    {
+      "type": "variant_picker",
+      "name": "t:sections.main-product.blocks.variant_picker.name",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "select",
+          "id": "picker_type",
+          "options": [
+            {
+              "value": "dropdown",
+              "label": "t:sections.main-product.blocks.variant_picker.settings.picker_type.options__1.label"
+            },
+            {
+              "value": "button",
+              "label": "t:sections.main-product.blocks.variant_picker.settings.picker_type.options__2.label"
+            }
+          ],
+          "default": "button",
+          "label": "t:sections.main-product.blocks.variant_picker.settings.picker_type.label"
+        }
+      ]
+    },
+    {
+      "type": "shopping_button",
+      "name": "Shopping Button",
+      "limit": 1
+    },
+    {
+      "type": "divider",
+      "name": "Divider",
+      "limit": 1
+    },
+    {
+      "type": "design_help",
+      "name": "Design Help",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Need Design Help?"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description",
+          "default": "<p>Our team of expert designers is here to help! Speak with a member of the team today at</p>"
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text",
+          "default": "Get Free Design"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button Link URL"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "enable_sticky_info",
+      "default": true,
+      "label": "t:sections.main-product.settings.enable_sticky_info.label"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.main-product.settings.header.content"
+    },
+    {
+      "type": "select",
+      "id": "media_size",
+      "options": [
+        {
+          "value": "small",
+          "label": "t:sections.main-product.settings.media_size.options__1.label"
+        },
+        {
+          "value": "medium",
+          "label": "t:sections.main-product.settings.media_size.options__2.label"
+        },
+        {
+          "value": "large",
+          "label": "t:sections.main-product.settings.media_size.options__3.label"
+        }
+      ],
+      "default": "large",
+      "label": "t:sections.main-product.settings.media_size.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "constrain_to_viewport",
+      "default": true,
+      "label": "t:sections.main-product.settings.constrain_to_viewport.label"
+    },
+    {
+      "type": "select",
+      "id": "media_fit",
+      "options": [
+        {
+          "value": "contain",
+          "label": "t:sections.main-product.settings.media_fit.options__1.label"
+        },
+        {
+          "value": "cover",
+          "label": "t:sections.main-product.settings.media_fit.options__2.label"
+        }
+      ],
+      "default": "contain",
+      "label": "t:sections.main-product.settings.media_fit.label"
+    },
+    {
+      "type": "select",
+      "id": "gallery_layout",
+      "options": [
+        {
+          "value": "stacked",
+          "label": "t:sections.main-product.settings.gallery_layout.options__1.label"
+        },
+        {
+          "value": "columns",
+          "label": "t:sections.main-product.settings.gallery_layout.options__2.label"
+        },
+        {
+          "value": "thumbnail",
+          "label": "t:sections.main-product.settings.gallery_layout.options__3.label"
+        },
+        {
+          "value": "thumbnail_slider",
+          "label": "t:sections.main-product.settings.gallery_layout.options__4.label"
+        }
+      ],
+      "default": "stacked",
+      "label": "t:sections.main-product.settings.gallery_layout.label"
+    },
+    {
+      "type": "select",
+      "id": "mobile_thumbnails",
+      "options": [
+        {
+          "value": "columns",
+          "label": "t:sections.main-product.settings.mobile_thumbnails.options__1.label"
+        },
+        {
+          "value": "show",
+          "label": "t:sections.main-product.settings.mobile_thumbnails.options__2.label"
+        },
+        {
+          "value": "hide",
+          "label": "t:sections.main-product.settings.mobile_thumbnails.options__3.label"
+        }
+      ],
+      "default": "hide",
+      "label": "t:sections.main-product.settings.mobile_thumbnails.label"
+    },
+    {
+      "type": "select",
+      "id": "media_position",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.main-product.settings.media_position.options__1.label"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.main-product.settings.media_position.options__2.label"
+        }
+      ],
+      "default": "left",
+      "label": "t:sections.main-product.settings.media_position.label"
+    },
+    {
+      "type": "select",
+      "id": "image_zoom",
+      "options": [
+        {
+          "value": "lightbox",
+          "label": "t:sections.main-product.settings.image_zoom.options__1.label"
+        },
+        {
+          "value": "hover",
+          "label": "t:sections.main-product.settings.image_zoom.options__2.label"
+        },
+        {
+          "value": "none",
+          "label": "t:sections.main-product.settings.image_zoom.options__3.label"
+        }
+      ],
+      "default": "lightbox",
+      "label": "t:sections.main-product.settings.image_zoom.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_variants",
+      "default": false,
+      "label": "t:sections.main-product.settings.hide_variants.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_video_looping",
+      "default": false,
+      "label": "t:sections.main-product.settings.enable_video_looping.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Cabinets Product Info"
+    }
+  ]
+}
+{% endschema %}

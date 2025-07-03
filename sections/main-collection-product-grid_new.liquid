@@ -1,0 +1,719 @@
+{{ 'template-collection.css' | asset_url | stylesheet_tag }}
+{{ 'component-card.css' | asset_url | stylesheet_tag }}
+{{ 'component-price.css' | asset_url | stylesheet_tag }}
+
+{% if section.settings.image_shape == 'blob' %}
+  {{ 'mask-blobs.css' | asset_url | stylesheet_tag }}
+{%- endif -%}
+
+{%- unless section.settings.quick_add == 'none' -%}
+  {{ 'quick-add.css' | asset_url | stylesheet_tag }}
+{%- endunless -%}
+
+{%- if section.settings.quick_add == 'standard' -%}
+  <script src="{{ 'quick-add.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+{%- endif -%}
+
+{%- if section.settings.quick_add == 'bulk' -%}
+  <script src="{{ 'quick-add-bulk.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'quantity-popover.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'price-per-item.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'quick-order-list.js' | asset_url }}" defer="defer"></script>
+{%- endif -%}
+
+{%- style -%}
+  .section-{{ section.id }} {
+    position: relative;
+  }
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  .filter-header .facets__heading {
+    background: black;
+    color: white;
+    width: 20rem;
+    display: flex;
+    justify-content: center;
+    height: 4.8rem;
+    text-transform: uppercase;
+    font-size: 16px !important;
+  }
+  .product-grid-container .filter-header:has(.facets__heading:not([visible])) {
+    position: sticky;
+    top: 150px;
+    transition: width 0.3s ease-in-out;
+    z-index: 1000000;
+  }
+  .product-grid-container .filter-header .facets__heading.collapse {
+    width: 48px;
+    gap: 0;
+  }
+  .product-grid-container .filter-header .facets__heading.expend {
+    width: 20rem;
+  }
+  .product-grid-container .filter-header .facets__heading.collapse:not([visible]) span::before{
+    content: "";
+  }
+  .main-collection-product-grid-new .facets {
+    padding: 0;
+    width: 86%;
+  }
+  @media screen and (min-width: 769px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .product-grid-container {
+      z-index: 0;
+      position: relative;
+    }
+    .filter-aside {
+      z-index: 1;
+    }
+  } 
+  
+  .collection-banner {
+    grid-column-start: 1;
+    grid-column-end: 5;
+    margin: 2rem 0;
+    width: 100%;
+    padding-right: 5.7rem;
+    border: 2px solid #D2D1CD;
+    box-sizing: border-box;
+    display: none;
+  }
+  .collection-banner.last {
+    display: flex;
+  }
+  .design-services-banner {
+    background: #fff;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+  .design-services-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 2rem;
+  }
+
+  .design-services-text {
+    flex: 1;
+  }
+
+  .design-services-title {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #000;
+    font-family: Avenir Next LT Pro Bold;
+  }
+
+  .design-services-value {
+    color: #FF7F00;
+    font-family: var(--font-heading-family);
+  }
+
+  .design-services-description {
+    line-height: 1.5;
+    color: #777777;
+  }
+
+  .design-services-cta .button {
+    background: #FF7F00;
+    color: #fff;
+    padding: 0;
+    font-size: 1.6rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 21.1rem;
+    height: 6rem;
+    border: none;
+  }
+  .design-services-cta .button::after,
+  .design-services-cta .button:not([disabled]):hover:after {
+    box-shadow: none;
+  }
+  .design-services-cta .button:hover {
+    background: #e67300;
+  }
+  @media screen and (max-width: 768px) {
+    .design-services-content {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .design-services-title {
+      font-size: 2.4rem;
+    }
+
+    .design-services-value {
+      font-size: 1.6rem;
+    }
+
+    .design-services-description {
+      font-size: 1.4rem;
+    }
+  }
+
+  .banner-number {
+    display: inline-block;
+    background: #FF7F00;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+  .main-collection-product-grid-new .product-grid {
+    display: grid;
+    grid-gap: 1rem;
+    justify-content: start;
+  }
+  .main-collection-product-grid-new .product-grid .grid__item {
+    width: 100%;
+    max-width: 100%;
+  }
+  @media screen and (min-width: 1440px) {
+    .main-collection-product-grid-new .product-grid {
+      grid-template-columns: repeat(auto-fill, calc(100% / 4 - 1rem));
+    }
+    .collection-banner-4 {
+      display: flex;
+    }
+  }
+  @media screen and (min-width: 992px) and  (max-width: 1439px) {
+    .main-collection-product-grid-new .product-grid {
+      grid-template-columns: repeat(3, 33%);
+    }
+    .collection-banner-3 {
+      display: flex;
+    }
+    .collection-banner {
+      grid-column-end: 4;
+    }
+  }
+  @media screen and (min-width: 681px) and (max-width: 991px) {
+    .collection-banner-2 {
+      display: flex;
+    }
+    .main-collection-product-grid-new .product-grid  {
+      grid-template-columns: repeat(2, 50%);
+    }
+    .collection-banner {
+      grid-column-end: 3;
+    }
+    .design-services-banner {
+      flex-direction: column;
+      padding: 2rem 0;
+    }
+    .design-services-text {
+      text-align: center;
+    }
+  }
+  @media screen and (min-width: 769px) {
+    .main-collection-product-grid-new .product-grid .grid__item {
+      padding-right: 0;
+    }
+    .main-collection-product-grid-new .facets-vertical .product-grid-container {
+      max-width: calc(100% - 200px);
+      justify-content: center;
+      align-items: center;
+    }
+  }
+  @media screen and (max-width: 680px) {
+    .collection-banner {
+      grid-column-end: 2;
+    }
+    .main-collection-product-grid-new .product-grid  {
+      grid-template-columns: repeat(1, 100%);
+    }
+    .main-collection-product-grid-new .card-wrapper {
+      max-width: 60%;
+      margin: 0 auto;
+    }
+    .main-collection-product-grid-new .product-grid .grid__item {
+      padding: 0 2rem;
+    }
+  } 
+{%- endstyle -%}
+
+<div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }} main-collection-product-grid-new">
+  {%- paginate collection.products by section.settings.products_per_page -%}
+    {% comment %} Sort is the first tabbable element when filter type is vertical {% endcomment %}
+    {%- if section.settings.enable_sorting and section.settings.filter_type == 'vertical' -%}
+      <facet-filters-form1 class="facets facets-vertical-sort page-width">
+        <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical{% endif %}">
+          {{ 'component-facets.css' | asset_url | stylesheet_tag }}
+          <script src="{{ 'facets_new.js' | asset_url }}" defer="defer"></script>
+          {%- if section.settings.enable_filtering or section.settings.enable_sorting -%}
+            <div class="filter-aside">
+              {%- if section.settings.filter_type == 'vertical' -%}
+                <div class="filter-header small-hide">
+                  <h2 class="facets__heading caption-large text-body verticalTitle" tabindex="-1" visible>
+                    {{ "filter-icon.svg" | inline_asset_content }}
+                    <span data-hide="{{ 'products.facets.filter_by_label' | t }}" data-show="{{ 'products.facets.filter_by_label_show' | t }}"></span>
+                  </h2>
+                  {% comment %} <facet-filter-availability class="filter__availability">
+                    <div class="filter__availability-item active" data-coor="all">View All</div>
+                    <div class="filter__availability-item" data-coor="in-stock">In Stock</div>
+                  </facet-filter-availability> {% endcomment %}
+                </div>
+              {%- endif -%}
+            <aside
+              aria-labelledby="verticalTitle"
+              class="facets-wrapper{% unless section.settings.enable_filtering %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
+              id="main-collection-filters"
+              data-id="{{ section.id }}"
+            >
+              {% render 'facets_new',
+                results: collection,
+                enable_filtering: section.settings.enable_filtering,
+                enable_sorting: section.settings.enable_sorting,
+                filter_type: section.settings.filter_type,
+                paginate: paginate
+              %}
+            </aside>
+            </div>
+          {%- endif -%}
+
+          <div
+            class="product-grid-container{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+            id="ProductGridContainer"
+            {% if settings.animations_reveal_on_scroll %}
+              data-cascade
+            {% endif %}
+          >
+            {%- if section.settings.filter_type == 'vertical' -%}
+              <div class="filter-header small-hide" style="visibility: hidden">
+                <h2 class="facets__heading caption-large text-body verticalTitle" tabindex="-1" visible>
+                  {{ "filter-icon.svg" | inline_asset_content }}
+                  <span data-hide="{{ 'products.facets.filter_by_label' | t }}" data-show="{{ 'products.facets.filter_by_label_show' | t }}"></span>
+                </h2>
+                {% comment %} <facet-filter-availability class="filter__availability">
+                  <div class="filter__availability-item active" data-coor="all">View All</div>
+                  <div class="filter__availability-item" data-coor="in-stock">In Stock</div>
+                </facet-filter-availability> {% endcomment %}
+              </div>
+            {%- endif -%}
+            {%- if collection.products.size == 0 -%}
+              <div class="collection collection--empty page-width" id="product-grid" data-id="{{ section.id }}">
+                <div class="loading-overlay gradient"></div>
+                <div class="title-wrapper center">
+                  <h2 class="title title--primary">
+                    {{ 'sections.collection_template.empty' | t -}}
+                    <br>
+                    {{
+                      'sections.collection_template.use_fewer_filters_html'
+                      | t: link: collection.url, class: 'underlined-link link'
+                    }}
+                  </h2>
+                </div>
+              </div>
+            {%- else -%}
+              <product-list
+                class="collection{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
+              >
+                <div class="loading-overlay gradient"></div>
+                <ul
+                  id="product-grid"
+                  data-id="{{ section.id }}"
+                  class="
+                    grid product-grid grid--{{ section.settings.columns_mobile }}-col-tablet-down
+                    grid--{{ section.settings.columns_desktop }}-col-desktop
+                    {% if section.settings.quick_add == 'bulk' %} collection-quick-add-bulk{% endif %}
+                  "
+                >
+                  {% assign skip_card_product_styles = false %}
+                  {%- for product in collection.products -%}
+                    {% assign lazy_load = false %}
+                    {%- if forloop.index > 2 -%}
+                      {%- assign lazy_load = true -%}
+                    {%- endif -%}
+                    <li
+                      class="grid__item{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+                      {% if settings.animations_reveal_on_scroll %}
+                        data-cascade
+                        style="--animation-order: {{ forloop.index }};"
+                      {% endif %}
+                    >
+                      {% render 'card-product_new',
+                        card_product: product,
+                        media_aspect_ratio: section.settings.image_ratio,
+                        image_shape: section.settings.image_shape,
+                        show_secondary_image: section.settings.show_secondary_image,
+                        show_vendor: section.settings.show_vendor,
+                        show_rating: section.settings.show_rating,
+                        lazy_load: lazy_load,
+                        skip_styles: skip_card_product_styles,
+                        quick_add: section.settings.quick_add,
+                        section_id: section.id,
+                        tool_tip_image: section.settings.tool_tip_image
+                      %}
+                    </li>
+                    {%- assign skip_card_product_styles = true -%}
+                    {%- assign modulo_check = forloop.index | modulo: 4 -%}
+                    {% if modulo_check == 0 and forloop.index <= 16 %}
+                      {%- assign banner_number = forloop.index | divided_by: 4 -%}
+                      <li class="collection-banner grid__item collection-banner-{{ banner_number }}">
+                        {% for block in section.blocks %}
+                          {% case block.type %}
+                            {% when 'design_services' %}
+                              {% if block.settings.postion == 'middle' %}
+                                <div class="design-services-banner" {{ block.shopify_attributes }}>
+                                  <div class="design-services-image">
+                                    {{ block.settings.image | image_url: width: 293 | image_tag: loading: 'lazy'}}
+                                  </div>
+                                  <div class="design-services-text">
+                                    <p class="design-services-value fs-20">{{ block.settings.value_text }}</p>
+                                    <h2 class="design-services-title fs-32">{{ block.settings.title }}</h2>
+                                    <p class="design-services-description fs-18">{{ block.settings.description }}</p>
+                                  </div>
+                                  <div class="design-services-cta">
+                                    <a href="{{ block.settings.button_link }}" class="button button--primary">{{ block.settings.button_text }}</a>
+                                  </div>
+                                </div>
+                              {% endif %}
+                          {% endcase %}
+                        {% endfor %}
+                      </li>
+                    {% endif %}
+                  {%- endfor -%}
+
+                  {% assign banners = section.blocks | where: 'type', 'design_services' %}
+                  {% assign lastBanner = null %}
+                  {% for banner in banners %}
+                    {% if banner.settings.postion == 'last' %}
+                      {% assign lastBanner = banner %}
+                    {% endif %}
+                  {% endfor %}
+                  {% if lastBanner != blank %}
+                    <li class="collection-banner grid__item collection-banner last">
+                      <div class="design-services-banner" {{ lastBanner.shopify_attributes }}>
+                        <div class="design-services-image">
+                          {{ lastBanner.settings.image | image_url: width: 293 | image_tag: loading: 'lazy'}}
+                        </div>
+                        <div class="design-services-text">
+                          <p class="design-services-value fs-20">{{ lastBanner.settings.value_text }}</p>
+                          <h2 class="design-services-title fs-32">{{ lastBanner.settings.title }}</h2>
+                          <p class="design-services-description fs-18">{{ lastBanner.settings.description }}</p>
+                        </div>
+                        <div class="design-services-cta">
+                          <a href="{{ lastBanner.settings.button_link }}" class="button button--primary">{{ lastBanner.settings.button_text }}</a>
+                        </div>
+                      </div>
+                    </li>
+                   {% endif %}
+                </ul>
+
+                {%- if paginate.pages > 1 -%}
+                  {% comment %} {% render 'pagination', paginate: paginate, anchor: '' %} {% endcomment %}
+                  <div class="product-list-footer">
+                    <div class="load-more button button--primary" section-id="{{ section.id }}" per-page="{{ section.settings.products_per_page }}">View More</div>
+                  </div>
+                {%- endif -%}
+              </product-list>
+            {%- endif -%}
+          </div>
+        </div>
+      </facet-filters-form1>
+    {% endif %}
+  {%- endpaginate -%}
+  {% if section.settings.image_shape == 'arch' %}
+    {{ 'mask-arch.svg' | inline_asset_content }}
+  {%- endif -%}
+</div>
+
+{% schema %}
+{
+  "name": "Product Grid New",
+  "class": "section",
+  "settings": [
+    {
+      "type": "range",
+      "id": "products_per_page",
+      "min": 8,
+      "max": 36,
+      "step": 4,
+      "default": 16,
+      "label": "t:sections.main-collection-product-grid.settings.products_per_page.label"
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "default": 4,
+      "label": "t:sections.main-collection-product-grid.settings.columns_desktop.label"
+    },
+    {
+      "type": "select",
+      "id": "columns_mobile",
+      "default": "2",
+      "label": "t:sections.main-collection-product-grid.settings.columns_mobile.label",
+      "options": [
+        {
+          "value": "1",
+          "label": "t:sections.main-collection-product-grid.settings.columns_mobile.options__1.label"
+        },
+        {
+          "value": "2",
+          "label": "t:sections.main-collection-product-grid.settings.columns_mobile.options__2.label"
+        }
+      ]
+    },    
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "info": "t:sections.all.colors.has_cards_info",
+      "default": "scheme-1"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.main-collection-product-grid.settings.header__3.content"
+    },
+    {
+      "type": "select",
+      "id": "image_ratio",
+      "options": [
+        {
+          "value": "adapt",
+          "label": "t:sections.main-collection-product-grid.settings.image_ratio.options__1.label"
+        },
+        {
+          "value": "portrait",
+          "label": "t:sections.main-collection-product-grid.settings.image_ratio.options__2.label"
+        },
+        {
+          "value": "square",
+          "label": "t:sections.main-collection-product-grid.settings.image_ratio.options__3.label"
+        }
+      ],
+      "default": "adapt",
+      "label": "t:sections.main-collection-product-grid.settings.image_ratio.label"
+    },
+    {
+      "type": "select",
+      "id": "image_shape",
+      "options": [
+        {
+          "value": "default",
+          "label": "t:sections.all.image_shape.options__1.label"
+        },
+        {
+          "value": "arch",
+          "label": "t:sections.all.image_shape.options__2.label"
+        },
+        {
+          "value": "blob",
+          "label": "t:sections.all.image_shape.options__3.label"
+        },
+        {
+          "value": "chevronleft",
+          "label": "t:sections.all.image_shape.options__4.label"
+        },
+        {
+          "value": "chevronright",
+          "label": "t:sections.all.image_shape.options__5.label"
+        },
+        {
+          "value": "diamond",
+          "label": "t:sections.all.image_shape.options__6.label"
+        },
+        {
+          "value": "parallelogram",
+          "label": "t:sections.all.image_shape.options__7.label"
+        },
+        {
+          "value": "round",
+          "label": "t:sections.all.image_shape.options__8.label"
+        }
+      ],
+      "default": "default",
+      "label": "t:sections.all.image_shape.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_secondary_image",
+      "default": false,
+      "label": "t:sections.main-collection-product-grid.settings.show_secondary_image.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_vendor",
+      "default": false,
+      "label": "t:sections.main-collection-product-grid.settings.show_vendor.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_rating",
+      "default": false,
+      "label": "t:sections.main-collection-product-grid.settings.show_rating.label",
+      "info": "t:sections.main-collection-product-grid.settings.show_rating.info"
+    },
+    {
+      "type": "select",
+      "id": "quick_add",
+      "default": "none",
+      "label": "t:sections.main-collection-product-grid.settings.quick_add.label",
+      "options": [
+        {
+          "value": "none",
+          "label": "t:sections.main-collection-product-grid.settings.quick_add.options.option_1"
+        },
+        {
+          "value": "standard",
+          "label": "t:sections.main-collection-product-grid.settings.quick_add.options.option_2"
+        },
+        {
+          "value": "bulk",
+          "label": "t:sections.main-collection-product-grid.settings.quick_add.options.option_3"
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": "t:sections.main-collection-product-grid.settings.header__1.content"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_filtering",
+      "default": true,
+      "label": "t:sections.main-collection-product-grid.settings.enable_filtering.label",
+      "info": "t:sections.main-collection-product-grid.settings.enable_filtering.info"
+    },
+    {
+      "type": "select",
+      "id": "filter_type",
+      "options": [
+        {
+          "value": "horizontal",
+          "label": "t:sections.main-collection-product-grid.settings.filter_type.options__1.label"
+        },
+        {
+          "value": "vertical",
+          "label": "t:sections.main-collection-product-grid.settings.filter_type.options__2.label"
+        },
+        {
+          "value": "drawer",
+          "label": "t:sections.main-collection-product-grid.settings.filter_type.options__3.label"
+        }
+      ],
+      "default": "horizontal",
+      "label": "t:sections.main-collection-product-grid.settings.filter_type.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_sorting",
+      "default": true,
+      "label": "t:sections.main-collection-product-grid.settings.enable_sorting.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    },
+    {
+      "type": "image_picker",
+      "id": "tool_tip_image",
+      "label": "Tool Tip Image"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "design_services",
+      "name": "Design Services Banner",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "FREE DESIGN SERVICES"
+        },
+        {
+          "type": "text",
+          "id": "value_text",
+          "label": "Value Text",
+          "default": "$249 Value! + Free Depth Modification!"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description",
+          "default": "Work with an expert designer and receive a 3D design and quote in 48 hours for FREE!"
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text",
+          "default": "Get Started"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button Link"
+        },
+        {
+          "type": "select",
+          "id": "postion",
+          "label": "Postion",
+          "options": [
+            {
+              "value": "middle",
+              "label": "Middle"
+            },
+            {
+              "value": "last",
+              "label": "Last"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Grid New",
+      "blocks": [
+        {
+          "type": "design_services"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

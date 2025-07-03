@@ -1,0 +1,282 @@
+{{ 'component-rating.css' | asset_url | stylesheet_tag }}
+
+<div class="testimonials-section page-width{% if section.settings.show_background %} section-{{ section.id }}-padding{% endif %}">
+  <div class="testimonials-header center">
+    <h2 class="title fs-50">{{ section.settings.title }}</h2>
+    <p class="subtitle fs-20">{{ section.settings.subtitle }}</p>
+  </div>
+
+  <div class="testimonials-grid">
+    {% for block in section.blocks %}
+      {% case block.type %}
+        {% when 'testimonial' %}
+          <div class="testimonial-card" {{ block.shopify_attributes }}>
+            {% if block.settings.image != blank %}
+              <div class="rating">
+                {{ block.settings.image | image_url: width: 246 | image_tag: class: 'stars', loading: 'lazy' }}
+              </div>
+            {% endif %}
+            <h3 class="testimonial-title fs-16">{{ block.settings.title }}</h3>
+            <div class="testimonial-content fs-16">{{ block.settings.content }}</div>
+            <div class="testimonial-author fs-16">
+              {{ block.settings.author }} - {{ block.settings.location }}
+            </div>
+          </div>
+        {% when 'button' %}
+          <div class="testimonials-button-wrapper center" {{ block.shopify_attributes }}>
+            <a href="{{ block.settings.button_link }}" class="button button--primary fs-30">
+              {{ block.settings.button_text }}
+            </a>
+          </div>
+      {% endcase %}
+    {% endfor %}
+  </div>
+</div>
+
+{% style %}
+.testimonials-section {
+  margin: 3rem auto;
+}
+
+.testimonials-header {
+  margin-bottom: 4rem;
+}
+
+.testimonials-header .title {
+  margin: 0;
+  font-size: 3.2rem;
+  font-family: var(--font-heading-family);
+}
+
+.testimonials-header .subtitle {
+  margin-top: 1rem;
+  font-size: 1.6rem;
+  color: #666;
+  font-family: 'Avenir Next LT Pro Medium';
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3.1rem;
+  margin-bottom: 3rem;
+}
+
+.testimonial-card {
+  padding: 2.7rem 2.5rem;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+
+.rating {
+  margin-bottom: 1.5rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.stars {
+  width: 64%;
+  height: auto;
+  max-width: 246px;
+}
+
+.testimonial-title {
+  margin: 0 0 1rem;
+  color: #000;
+  font-family: var(--font-heading-family);
+}
+
+.testimonial-content {
+  line-height: 1.6;
+  color: #888;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial-author {
+  color: #0086B2;
+}
+
+.testimonials-button-wrapper {
+  grid-column: 1 / -1;
+  margin-top: 2rem;
+}
+
+.button--primary {
+  padding: 2.5rem 5.3rem;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: 'Avenir Next LT Pro Medium';
+}
+
+.button--primary:hover {
+  background: #000;
+}
+
+.center {
+  text-align: center;
+}
+
+@media screen and (max-width: 1200px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .testimonials-header .title {
+    font-size: 2.4rem;
+  }
+  
+  .testimonials-header .subtitle {
+    font-size: 1.4rem;
+  }
+}
+
+{% if section.settings.show_background %}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+
+  @media screen and (max-width: 749px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+      padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+    }
+  }
+{% endif %}
+{% endstyle %}
+
+{% schema %}
+{
+  "name": "Testimonials",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "What people have to say"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Don't just take our word for it. Here's what past customers have to say."
+    },
+    {
+      "type": "checkbox",
+      "id": "show_background",
+      "default": false,
+      "label": "Show background"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "testimonial",
+      "name": "Testimonial",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Seriously couldn't be happier"
+        },
+        {
+          "type": "textarea",
+          "id": "content",
+          "label": "Content",
+          "default": "We are absolutely so happy with our cabinets. Very good quality, everything works perfectly with out soft close drawers and cabinet doors. They shipped on time as they said, with no damage. Installation was quick and easy and they were all true to measurement."
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Author Name",
+          "default": "Nicole I"
+        },
+        {
+          "type": "text",
+          "id": "location",
+          "label": "Location",
+          "default": "Nathrop CO"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "name": "Button",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button text",
+          "default": "View More"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonials",
+      "blocks": [
+        {
+          "type": "testimonial"
+        },
+        {
+          "type": "testimonial"
+        },
+        {
+          "type": "testimonial"
+        },
+        {
+          "type": "testimonial"
+        },
+        {
+          "type": "button"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %} 
