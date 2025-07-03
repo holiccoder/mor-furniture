@@ -120,28 +120,28 @@
           "type": "tab",
           "settings": {
             "name": "Description",
-            "target_id": ""
+            "target_id": "description"
           }
         },
         "tab_qytYJ4": {
           "type": "tab",
           "settings": {
             "name": "Additional Info",
-            "target_id": ""
+            "target_id": "additional_info"
           }
         },
         "tab_9RFUN7": {
           "type": "tab",
           "settings": {
             "name": "Question & Answers",
-            "target_id": "1"
+            "target_id": "q_and_a"
           }
         },
         "tab_QbfGXx": {
           "type": "tab",
           "settings": {
             "name": "See in Store",
-            "target_id": ""
+            "target_id": "see_in_store"
           }
         }
       },
@@ -177,6 +177,7 @@
         "tips_CQCCYc"
       ],
       "settings": {
+        "link_to_sub_nav": "description",
         "image": "shopify://shop_images/Picture1_2x_44952355-15f4-41b4-9987-a885fe7a82e8.png",
         "height": "adapt",
         "desktop_image_width": "small-medium",
@@ -222,6 +223,7 @@
         "text_wchjfm"
       ],
       "settings": {
+        "link_to_sub_nav": "description",
         "image": "shopify://shop_images/234740216_laurentia_champagne_table_lamp-styled_2x_97b6cf9c-5c68-4efd-b536-9cd5ccfb9edf.png",
         "full_width": false,
         "desktop_content_position": "bottom-right",
@@ -264,8 +266,70 @@
         "block_j4VD66"
       ],
       "settings": {
+        "link_to_sub_nav": "description",
         "header": "Dive into the Features",
         "image_on_left": false
+      }
+    },
+    "pdp_addtional_info_DRMLHe": {
+      "type": "pdp-addtional-info",
+      "name": "PDP addtional info",
+      "settings": {
+        "link_to_sub_nav": "additional_info",
+        "image": "shopify://shop_images/3f43670ccfe0fa0e0025afb5a167f6bda20585d8.png",
+        "color_schema": "scheme-6b006f23-f34e-4d46-b020-180be67140aa",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_chefWz": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_j7nJDC": {
+          "type": "collapsible_row",
+          "repeater": "{{ product.metafields.custom.faqs.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "icon": "check_mark",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_j7nJDC"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "link_to_sub_nav": "q_and_a",
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "scheme-1",
+        "color_scheme": "scheme-6b006f23-f34e-4d46-b020-180be67140aa",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "175143539433a7f7b5": {
+      "type": "apps",
+      "blocks": {
+        "s_store_locator_storeify_storelocator_Edemfb": {
+          "type": "shopify://apps/s-store-locator/blocks/storeify-storelocator/e7003487-cc51-4321-9488-2c47c07a5b17",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "s_store_locator_storeify_storelocator_Edemfb"
+      ],
+      "settings": {
+        "link_to_sub_nav": "see_in_store",
+        "include_margins": true
       }
     },
     "widget_credit_PzgRCt": {
@@ -404,6 +468,7 @@
         "judge_me_reviews_review_widget_PHJLre"
       ],
       "settings": {
+        "link_to_sub_nav": "",
         "include_margins": true
       }
     }
@@ -414,6 +479,9 @@
     "image_with_text_3EVc7W",
     "image_banner_easy_qmNYmL",
     "image_with_text_list_9wnfq4",
+    "pdp_addtional_info_DRMLHe",
+    "collapsible_content_chefWz",
+    "175143539433a7f7b5",
     "widget_credit_PzgRCt",
     "widget_product_more_RaMBQz",
     "widget_cards_CY3gNp",

@@ -9,7 +9,15 @@
   endif
 -%}
 
-<div class="widget-image-banner">
+<div class="widget-image-banner 
+  {% if section.settings.link_to_sub_nav != blank %}
+    pdp-subnavigation-item 
+  {% endif %}
+  "
+  {% if section.settings.link_to_sub_nav != blank %}
+    data-subnavigation-target="{{ section.settings.link_to_sub_nav | handle }}"
+  {% endif %}
+>
   {%- unless section.settings.full_width -%}
   <div class="page-width">
   {%- endunless -%}
@@ -192,6 +200,11 @@
     "name": "Image banner(easy)",
     "class": "section",
     "settings": [
+      {
+        "type": "text",
+        "id": "link_to_sub_nav",
+        "label": "Link to subnavigation"
+      },
       {
         "type": "image_picker",
         "id": "image",

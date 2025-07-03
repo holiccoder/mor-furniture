@@ -1,15 +1,32 @@
-<div class="{% if section.settings.include_margins %}page-width{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+<div class="{% if section.settings.include_margins %}page-width{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}
+  {% if section.settings.link_to_sub_nav != blank %}
+    pdp-subnavigation-item 
+  {% endif %}
+  "
+  {% if section.settings.link_to_sub_nav != blank %}
+    data-subnavigation-target="{{ section.settings.link_to_sub_nav | handle }}"
+  {% endif %}
+>
   {%- for block in section.blocks -%}
     {% render block %}
   {%- endfor -%}
 </div>
-
+<style>
+  .storeifyapps-storelocator-shortcode .section-header {
+    display: none;
+  }
+</style>
 {% schema %}
 {
   "name": "t:sections.apps.name",
   "tag": "section",
   "class": "section",
   "settings": [
+    {
+      "type": "text",
+      "id": "link_to_sub_nav",
+      "label": "Link to subnavigation"
+    },
     {
       "type": "checkbox",
       "id": "include_margins",
