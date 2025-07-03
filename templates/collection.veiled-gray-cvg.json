@@ -18,6 +18,76 @@
         "margin_inline": 0
       }
     },
+    "kitchen_cabinets_product_info_UTHKe8": {
+      "type": "kitchen-cabinets-product-info",
+      "blocks": {
+        "title_adwgJL": {
+          "type": "title",
+          "settings": {}
+        },
+        "simple_features_VrtwLq": {
+          "type": "simple_features",
+          "settings": {}
+        },
+        "features_hUMyK4": {
+          "type": "features",
+          "settings": {}
+        },
+        "variant_picker_wjdn3K": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "price_WUf7HR": {
+          "type": "price",
+          "settings": {}
+        },
+        "shopping_button_ryN3Rb": {
+          "type": "shopping_button",
+          "settings": {}
+        },
+        "divider_nDxyAR": {
+          "type": "divider",
+          "settings": {}
+        },
+        "design_help_mBczAa": {
+          "type": "design_help",
+          "settings": {
+            "title": "Need Design Help?",
+            "description": "<p>Our team of expert designers is here to help! Speak with a member of the team today at</p>",
+            "button_text": "Get Free Design",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_adwgJL",
+        "simple_features_VrtwLq",
+        "features_hUMyK4",
+        "variant_picker_wjdn3K",
+        "price_WUf7HR",
+        "shopping_button_ryN3Rb",
+        "divider_nDxyAR",
+        "design_help_mBczAa"
+      ],
+      "name": "Cabinets Product Info",
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "mobile_thumbnails": "hide",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "banner": {
       "type": "main-collection-banner",
       "disabled": true,
@@ -184,25 +254,6 @@
         "full_width": true,
         "padding_top": 40,
         "padding_bottom": 52
-      }
-    },
-    "kitchen_cabinets_product_info_UTHKe8": {
-      "type": "kitchen-cabinets-product-info",
-      "name": "Cabinets Product Info",
-      "settings": {
-        "enable_sticky_info": true,
-        "color_scheme": "",
-        "media_size": "large",
-        "constrain_to_viewport": true,
-        "media_fit": "contain",
-        "gallery_layout": "stacked",
-        "mobile_thumbnails": "hide",
-        "media_position": "left",
-        "image_zoom": "lightbox",
-        "hide_variants": false,
-        "enable_video_looping": false,
-        "padding_top": 36,
-        "padding_bottom": 36
       }
     }
   },
