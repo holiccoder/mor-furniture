@@ -264,7 +264,7 @@
         <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical{% endif %}">
           {{ 'component-facets.css' | asset_url | stylesheet_tag }}
           <script src="{{ 'facets_new.js' | asset_url }}" defer="defer"></script>
-          {%- if (section.settings.enable_filtering or section.settings.enable_sorting) and collection.products.size > 0 -%}
+          {%- if section.settings.enable_filtering or section.settings.enable_sorting-%}
             <div class="filter-header-container">
               {%- if section.settings.filter_type == 'vertical' -%}
                 <div class="filter-header small-hide">
