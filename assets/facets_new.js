@@ -63,8 +63,6 @@ class FacetFiltersForm1 extends HTMLElement {
     this.initShowControlEvent();
 
     const facetWrapper = this.querySelector("#FacetsWrapperDesktop");
-    const productGridContainer = this.querySelector('.product-grid-container');
-    productGridContainer && (productGridContainer.querySelector('.filter-header').style.visibility = 'hidden')
     if (facetWrapper) facetWrapper.addEventListener("keyup", onKeyUpEscape);
     const filterAside = document.querySelector(".filter-aside"),
       verticalTitle = this.querySelectorAll(".verticalTitle");
@@ -74,13 +72,15 @@ class FacetFiltersForm1 extends HTMLElement {
         if (e.hasAttribute("visible")) {
           verticalTitle.forEach(v => v.removeAttribute("visible"));
           // filterAside.style.maxWidth = "0px";
+          this.closest(".facets").classList.add("collapse");
+          this.closest(".facets").classList.remove("expend");
           filterAside.style.display = "none"
-          productGridContainer.querySelector('.filter-header').style.visibility = "visible"
         } else {
           verticalTitle.forEach(v => v.setAttribute("visible", ""));
           // filterAside.style.maxWidth = "286px";
           filterAside.style.display = "block"
-          productGridContainer.querySelector('.filter-header').style.visibility = 'hidden'
+          this.closest(".facets").classList.remove("collapse");
+          this.closest(".facets").classList.add("expend");
         }
       });
     })
@@ -105,15 +105,15 @@ class FacetFiltersForm1 extends HTMLElement {
     window.addEventListener('scroll', () => {
       const currentScrollY = window.scrollY;
       if (currentScrollY > this.lastScrollY) {
-        this.classList.add("collapse");
-        this.classList.remove("expend");
+        this.querySelector(".filter-header-container").classList.add("collapse");
+        this.querySelector(".filter-header-container").classList.remove("expend");
         filterBtns.forEach(e => {
           e.classList.add('collapse');
           e.classList.remove('expend');
         })
       } else if (currentScrollY < this.lastScrollY) {
-        this.classList.remove("collapse")
-        this.classList.add("expend");
+        this.querySelector(".filter-header-container").classList.remove("collapse")
+        this.querySelector(".filter-header-container").classList.add("expend");
         filterBtns.forEach(e => {
           e.classList.add('expend');
           e.classList.remove('collapse');
