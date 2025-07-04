@@ -54,6 +54,7 @@
         "design_help_mBczAa": {
           "type": "design_help",
           "settings": {
+            "image": "shopify://shop_images/3f43670ccfe0fa0e0025afb5a167f6bda20585d8.png",
             "title": "Need Design Help?",
             "description": "<p>Our team of expert designers is here to help! Speak with a member of the team today at</p>",
             "button_text": "Get Free Design",
