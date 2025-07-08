@@ -679,6 +679,7 @@ hr {
   text-decoration: none;
   color: currentColor;
   display: block;
+  text-align: left;
 }
 
 .placeholder {
