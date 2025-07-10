@@ -327,17 +327,17 @@
         "item_qGne7M": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Lexington_Strand_Poster_Bed_-_Size_King_2x_538ad9d2-92fa-4155-aa57-9d61eeffb053.png",
+            "image": "shopify://shop_images/Explore_LivingRoom.jpg",
             "title": "Living Room",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/living-room"
           }
         },
         "item_NDUUw3": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Lexington_Strand_Poster_Bed_-_Size_King_2x_1.png",
-            "title": "Living Room",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "image": "shopify://shop_images/Explore_Bedroom.jpg",
+            "title": "Bedroom",
+            "url": "shopify://collections/bedroom"
           }
         },
         "item_3zgC8R": {
@@ -448,6 +448,7 @@
         "button_fpcyrF"
       ],
       "settings": {
+        "link_to_sub_nav": "",
         "image": "shopify://shop_images/18_2x_de79af5b-7406-40eb-8e4e-87b1b6d8dc41.png",
         "height": "adapt",
         "desktop_image_width": "large",
@@ -879,6 +880,7 @@
         "button_bchgkC"
       ],
       "settings": {
+        "link_to_sub_nav": "",
         "image": "shopify://shop_images/20241218174510_2x_c38924cf-833f-4a76-b5d8-0a83b7d230a6.png",
         "height": "adapt",
         "desktop_image_width": "large",
