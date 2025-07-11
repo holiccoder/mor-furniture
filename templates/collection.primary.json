@@ -22,11 +22,11 @@
       "type": "widget-collection-banner",
       "name": "Collection Banner",
       "settings": {
-        "image": "shopify://shop_images/M4QRPHHX0APRJ_2x_aa159365-b62c-40f1-8dba-5487751b8955.png",
-        "image_mobile": "shopify://shop_images/M4QRPHHX0APRJ.png",
+        "image": "shopify://shop_images/Living_Room.jpg",
+        "image_mobile": "shopify://shop_images/Living_Room_Mobile.jpg",
         "title": "",
         "title_font_size": 40,
-        "description": "Step into your living room, where comfort meets style",
+        "description": "",
         "content_position": "bottom",
         "text_color": "#fffffc",
         "show_title_wrapper": false
@@ -38,19 +38,19 @@
         "product_4Efhg6": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/234740216_laurentia_champagne_table_lamp-styled_2x_61a71554-cd04-4998-87d4-32c28b1d2d7f.png",
-            "image_mobile": "shopify://shop_images/20241218163319.png",
-            "title": "Sofa",
+            "image": "shopify://shop_images/Sectionals.jpg",
+            "image_mobile": "shopify://shop_images/Sectionals.jpg",
+            "title": "Sectionals",
             "url": "shopify://collections/sofa"
           }
         },
         "product_VVA6bb": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_c023b6b7-a34a-4256-894a-977d1936ca71.png",
-            "image_mobile": "shopify://shop_images/Picture2.png",
-            "title": "Tables",
-            "url": "shopify://collections/sofa"
+            "image": "shopify://shop_images/Sofa_Batteries.jpg",
+            "image_mobile": "shopify://shop_images/Sofa_Batteries.jpg",
+            "title": "Sofa Batteries",
+            "url": "shopify://collections/living-room-sofa-batteries"
           }
         },
         "product_LJLW8w": {
