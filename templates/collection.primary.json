@@ -65,10 +65,10 @@
         "product_K7URwU": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/M4S94V4RV2XNM_2x_74b74b13-042c-485f-afa8-be64ffc556c7.png",
-            "image_mobile": "shopify://shop_images/Picture2.png",
-            "title": "Sleeper",
-            "url": ""
+            "image": "shopify://shop_images/Coffee_Tables.jpg",
+            "image_mobile": "shopify://shop_images/Coffee_Tables.jpg",
+            "title": "Coffee Tables",
+            "url": "shopify://collections/living-room-coffee-tables"
           }
         },
         "product_xm4LAU": {
