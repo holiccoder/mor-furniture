@@ -1,7 +1,36 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "name": "t:sections.footer.name",
   "type": "footer",
   "sections": {
+    "widget_collection_product_zjCNwg": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "",
+        "collection": "",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 24,
+        "medium_slides": 4,
+        "medium_slide_gap": 24,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 24,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 24,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 24
+      }
+    },
     "footer": {
       "type": "footer",
       "blocks": {
@@ -43,6 +72,7 @@
     }
   },
   "order": [
+    "widget_collection_product_zjCNwg",
     "footer"
   ]
 }
