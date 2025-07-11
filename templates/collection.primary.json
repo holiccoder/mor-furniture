@@ -88,6 +88,42 @@
             "title": "Sofa and Couches",
             "url": "shopify://collections/living-room-sofas"
           }
+        },
+        "product_EEqBkc": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/View_All_1.jpg",
+            "image_mobile": "shopify://shop_images/View_All_1.jpg",
+            "title": "View All",
+            "url": "shopify://collections/living-room"
+          }
+        },
+        "product_RJDUYi": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "title": "Sofa and Couches",
+            "url": "shopify://collections/living-room-sofas"
+          }
+        },
+        "product_YNBbde": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "title": "Sofa and Couches",
+            "url": "shopify://collections/living-room-sofas"
+          }
+        },
+        "product_PwEznJ": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "title": "Sofa and Couches",
+            "url": "shopify://collections/living-room-sofas"
+          }
         }
       },
       "block_order": [
@@ -96,7 +132,11 @@
         "product_LJLW8w",
         "product_K7URwU",
         "product_xm4LAU",
-        "product_gXWNLf"
+        "product_gXWNLf",
+        "product_EEqBkc",
+        "product_RJDUYi",
+        "product_YNBbde",
+        "product_PwEznJ"
       ],
       "name": "Card carousel",
       "settings": {
@@ -108,7 +148,7 @@
       "name": "Collection Products",
       "settings": {
         "heading": "Sofas",
-        "collection": "sofa",
+        "collection": "living-room-sofas",
         "button_label": "Shop All",
         "button_url": "",
         "desktop_slides": 4,
