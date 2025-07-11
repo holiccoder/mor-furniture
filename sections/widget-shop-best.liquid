@@ -36,32 +36,61 @@
         </script>
         <div class="swiper">
           <div class="swiper-wrapper">
-            {% for block in section.blocks %}
-              <div class="swiper-slide">
-                <div class="shop_best-product">
-                  <div>
-                    {% assign card_product = block.settings.product %}
-                    {% assign image = block.settings.image | default: card_product.featured_image %}
-                    <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
-                      <img src="{{ image | image_url: width: 460 }}" alt="{{ block.settings.title | default: card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
-                    </div>
-                    <h3 class="ellipsis2">{{ block.settings.title | default: card_product.title }}</h3>
-                    <div class="shop_best-product_footer">
-                      <div class="shop_best-product_star">
-                        <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
-                          {{ card_product.metafields.judgeme.badge }}
+            {% if section.settings.collection %}
+              {% assign collection = collections[section.settings.collection] %}
+              {% for card_product in collection.products %}
+                <div class="swiper-slide">
+                  <div class="shop_best-product">
+                    <div>
+                      {% assign image = card_product.featured_image %}
+                      <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
+                        <img src="{{ image | image_url: width: 460 }}" alt="{{ card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
+                      </div>
+                      <h3 class="ellipsis2">{{ card_product.title }}</h3>
+                      <div class="shop_best-product_footer">
+                        <div class="shop_best-product_star">
+                          <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
+                            {{ card_product.metafields.judgeme.badge }}
+                          </div>
                         </div>
+                        <div class="">
+                          <div class="shop_best-product_price">{{ card_product.price | money }}</div>
+                          <a class="shop_best-product_button" href="{{ card_product.url }}">Shop Now</a>
+                        </div>
+                        
                       </div>
-                      <div class="">
-                        <div class="shop_best-product_price">{{ card_product.price | money }}</div>
-                        <a class="shop_best-product_button" href="{{ card_product.url }}">Shop Now</a>
-                      </div>
-                      
                     </div>
                   </div>
                 </div>
-              </div>
-            {% endfor %}
+              {% endfor %}
+            {% else %}
+              {% for block in section.blocks %}
+                <div class="swiper-slide">
+                  <div class="shop_best-product">
+                    <div>
+                      {% assign card_product = block.settings.product %}
+                      {% assign image = block.settings.image | default: card_product.featured_image %}
+                      <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
+                        <img src="{{ image | image_url: width: 460 }}" alt="{{ block.settings.title | default: card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
+                      </div>
+                      <h3 class="ellipsis2">{{ block.settings.title | default: card_product.title }}</h3>
+                      <div class="shop_best-product_footer">
+                        <div class="shop_best-product_star">
+                          <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
+                            {{ card_product.metafields.judgeme.badge }}
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="shop_best-product_price">{{ card_product.price | money }}</div>
+                          <a class="shop_best-product_button" href="{{ card_product.url }}">Shop Now</a>
+                        </div>
+                        
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              {% endfor %}
+            {% endif %}
           </div>
         </div>
         <div class="swiper-button-prev small:hide"></div>
@@ -196,6 +225,11 @@
         "max": 60,
         "step": 1,
         "unit": "px"
+      },
+      {
+        "type": "collection",
+        "id": "collection",
+        "label": "Collection"
       },
       {
         "type": "text",
