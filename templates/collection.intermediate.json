@@ -20,6 +20,7 @@
     },
     "image_banner_w66Xty": {
       "type": "image-banner",
+      "disabled": true,
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/Picture4_2x_dcb1539d-e8e2-4495-b983-aba6894f2e55.png",
