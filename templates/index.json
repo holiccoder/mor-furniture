@@ -126,49 +126,49 @@
         "item_Nb7fbV": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/20241218163319_2x_082492f7-6eab-44cf-9374-e0c809c8e3f9.png",
+            "image": "shopify://shop_images/LimTime_LivingRoom.jpg",
             "title": "Living Room",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen"
+            "url": "shopify://collections/living-room"
           }
         },
         "item_GaJKUw": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/M4QNBDGXM8A42_2x_ebe26d79-320e-4d56-9b64-c6df96fa7765.png",
-            "title": "Living Room",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen"
+            "image": "shopify://shop_images/LimTime_Bedroom.jpg",
+            "title": "BedRoom",
+            "url": "shopify://collections/bedroom"
           }
         },
         "item_QQpbfX": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/20241218164517_2x_403633a8-2b82-49a6-bba8-abc9cae7ae76.png",
-            "title": "Living Room",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen"
+            "image": "shopify://shop_images/LimTime_DIning.jpg",
+            "title": "Dining Room",
+            "url": "shopify://collections/dining-room"
           }
         },
         "item_q6BHWQ": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Hooker_Furniture_Curata_Rectangle_Dining_Table_w2-20in_leaves_2x_e6d81335-6b1d-479a-bb9a-4db2f5aa68ce.png",
-            "title": "Living Room",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen"
+            "image": "shopify://shop_images/LimTime_Mattresses.jpg",
+            "title": "Mattresses",
+            "url": "shopify://collections/mattresses"
           }
         },
         "item_QDGGBK": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/M4QPMEKCEEUW5_2x_07c360e3-7859-4a03-aadd-384a1a24d4db.png",
-            "title": "Living Room",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen"
+            "image": "shopify://shop_images/LimTime_Reclining.jpg",
+            "title": "Reclining",
+            "url": "shopify://collections/living-room-recliners"
           }
         },
         "item_itPg9m": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/M4QNB7HJ8H85A_2x_3cb0f4d1-2db3-466e-b21c-7792767e5d24.png",
-            "title": "Living Room",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen"
+            "image": "shopify://shop_images/LimTime_Accents.jpg",
+            "title": "Accents",
+            "url": "shopify://collections/accents"
           }
         }
       },
