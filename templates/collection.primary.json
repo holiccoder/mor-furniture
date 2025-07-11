@@ -101,28 +101,28 @@
         "product_RJDUYi": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sofas_and_Couches.jpg",
-            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
-            "title": "Sofa and Couches",
-            "url": "shopify://collections/living-room-sofas"
+            "image": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
+            "image_mobile": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
+            "title": "Sofa and End Tables",
+            "url": "shopify://collections/living-room-sofa-end-tables"
           }
         },
         "product_YNBbde": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sofas_and_Couches.jpg",
-            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
-            "title": "Sofa and Couches",
-            "url": "shopify://collections/living-room-sofas"
+            "image": "shopify://shop_images/Chairs_1.jpg",
+            "image_mobile": "shopify://shop_images/Chairs_1.jpg",
+            "title": "Chairs",
+            "url": "shopify://collections/living-room-accent-chairs"
           }
         },
         "product_PwEznJ": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sofas_and_Couches.jpg",
-            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
-            "title": "Sofa and Couches",
-            "url": "shopify://collections/living-room-sofas"
+            "image": "shopify://shop_images/Loveseats_1.jpg",
+            "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
+            "title": "Loveseats",
+            "url": "shopify://collections/living-room-loveseats"
           }
         }
       },
