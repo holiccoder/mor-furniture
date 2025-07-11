@@ -124,6 +124,15 @@
             "title": "Loveseats",
             "url": "shopify://collections/living-room-loveseats"
           }
+        },
+        "product_ep3mdK": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/Recliner_1.jpg",
+            "image_mobile": "shopify://shop_images/Recliner_1.jpg",
+            "title": "Recliners",
+            "url": "shopify://collections/living-room-recliners"
+          }
         }
       },
       "block_order": [
@@ -136,7 +145,8 @@
         "product_EEqBkc",
         "product_RJDUYi",
         "product_YNBbde",
-        "product_PwEznJ"
+        "product_PwEznJ",
+        "product_ep3mdK"
       ],
       "name": "Card carousel",
       "settings": {
