@@ -131,6 +131,14 @@
             "url": "shopify://collections/living-room"
           }
         },
+        "item_EWhXbF": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/LimitedTimeSales_Outdoor_Dektop.jpg",
+            "title": "Outdoor",
+            "url": "shopify://collections/outdoor-furniture"
+          }
+        },
         "item_GaJKUw": {
           "type": "item",
           "settings": {
@@ -175,6 +183,7 @@
       "block_order": [
         "header_UYRYD6",
         "item_Nb7fbV",
+        "item_EWhXbF",
         "item_GaJKUw",
         "item_QQpbfX",
         "item_q6BHWQ",
