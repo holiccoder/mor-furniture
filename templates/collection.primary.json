@@ -35,6 +35,15 @@
     "widget_card_carousel_QMN3Vr": {
       "type": "widget-card-carousel",
       "blocks": {
+        "product_gXWNLf": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "title": "Sofa and Couches",
+            "url": "shopify://collections/living-room-sofas"
+          }
+        },
         "product_4Efhg6": {
           "type": "product",
           "settings": {
@@ -44,13 +53,40 @@
             "url": "shopify://collections/sectional-couches-and-sofas"
           }
         },
-        "product_VVA6bb": {
+        "product_PwEznJ": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sofa_Batteries.jpg",
-            "image_mobile": "shopify://shop_images/Sofa_Batteries.jpg",
-            "title": "Sofa Batteries",
-            "url": "shopify://collections/living-room-sofa-batteries"
+            "image": "shopify://shop_images/Loveseats_1.jpg",
+            "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
+            "title": "Loveseats",
+            "url": "shopify://collections/living-room-loveseats"
+          }
+        },
+        "product_ep3mdK": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/Recliner_1.jpg",
+            "image_mobile": "shopify://shop_images/Recliner_1.jpg",
+            "title": "Recliners",
+            "url": "shopify://collections/living-room-recliners"
+          }
+        },
+        "product_xm4LAU": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
+            "image_mobile": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
+            "title": "Sofa & Loveseat Sets",
+            "url": "shopify://collections/living-room-sofa-loveseat-sets"
+          }
+        },
+        "product_RJDUYi": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
+            "image_mobile": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
+            "title": "Sofa and End Tables",
+            "url": "shopify://collections/living-room-sofa-end-tables"
           }
         },
         "product_LJLW8w": {
@@ -71,22 +107,22 @@
             "url": "shopify://collections/living-room-coffee-tables"
           }
         },
-        "product_xm4LAU": {
+        "product_YNBbde": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
-            "image_mobile": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
-            "title": "Sofa & Loveseat Sets",
-            "url": "shopify://collections/living-room-sofa-loveseat-sets"
+            "image": "shopify://shop_images/Chairs_1.jpg",
+            "image_mobile": "shopify://shop_images/Chairs_1.jpg",
+            "title": "Chairs",
+            "url": "shopify://collections/living-room-accent-chairs"
           }
         },
-        "product_gXWNLf": {
+        "product_VVA6bb": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sofas_and_Couches.jpg",
-            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
-            "title": "Sofa and Couches",
-            "url": "shopify://collections/living-room-sofas"
+            "image": "shopify://shop_images/Sofa_Batteries.jpg",
+            "image_mobile": "shopify://shop_images/Sofa_Batteries.jpg",
+            "title": "Sofa Batteries",
+            "url": "shopify://collections/living-room-sofa-batteries"
           }
         },
         "product_EEqBkc": {
@@ -97,56 +133,20 @@
             "title": "View All",
             "url": "shopify://collections/living-room"
           }
-        },
-        "product_RJDUYi": {
-          "type": "product",
-          "settings": {
-            "image": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
-            "image_mobile": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
-            "title": "Sofa and End Tables",
-            "url": "shopify://collections/living-room-sofa-end-tables"
-          }
-        },
-        "product_YNBbde": {
-          "type": "product",
-          "settings": {
-            "image": "shopify://shop_images/Chairs_1.jpg",
-            "image_mobile": "shopify://shop_images/Chairs_1.jpg",
-            "title": "Chairs",
-            "url": "shopify://collections/living-room-accent-chairs"
-          }
-        },
-        "product_PwEznJ": {
-          "type": "product",
-          "settings": {
-            "image": "shopify://shop_images/Loveseats_1.jpg",
-            "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
-            "title": "Loveseats",
-            "url": "shopify://collections/living-room-loveseats"
-          }
-        },
-        "product_ep3mdK": {
-          "type": "product",
-          "settings": {
-            "image": "shopify://shop_images/Recliner_1.jpg",
-            "image_mobile": "shopify://shop_images/Recliner_1.jpg",
-            "title": "Recliners",
-            "url": "shopify://collections/living-room-recliners"
-          }
         }
       },
       "block_order": [
+        "product_gXWNLf",
         "product_4Efhg6",
-        "product_VVA6bb",
+        "product_PwEznJ",
+        "product_ep3mdK",
+        "product_xm4LAU",
+        "product_RJDUYi",
         "product_LJLW8w",
         "product_K7URwU",
-        "product_xm4LAU",
-        "product_gXWNLf",
-        "product_EEqBkc",
-        "product_RJDUYi",
         "product_YNBbde",
-        "product_PwEznJ",
-        "product_ep3mdK"
+        "product_VVA6bb",
+        "product_EEqBkc"
       ],
       "name": "Card carousel",
       "settings": {
