@@ -458,7 +458,7 @@
       ],
       "settings": {
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/18_2x_de79af5b-7406-40eb-8e4e-87b1b6d8dc41.png",
+        "image": "shopify://shop_images/CustmOrder.jpg",
         "height": "adapt",
         "desktop_image_width": "large",
         "layout": "image_first",
@@ -486,40 +486,40 @@
         "item_RbxTb6": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/6_2x_1.png",
-            "title": "Living Room",
+            "image": "shopify://shop_images/ModernFarmhouse_Desktop.jpg",
+            "title": "Modern Farmhouse",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_ME4GMz": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/3_2x_1.png",
-            "title": "Living Room",
+            "image": "shopify://shop_images/Transitional_Desktop.jpg",
+            "title": "Transitional",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_k8fKxm": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/1_2x_1.png",
-            "title": "Living Room",
+            "image": "shopify://shop_images/Traditional_Desktop.jpg",
+            "title": "Traditional",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_hKbzXp": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/6_2x_2.png",
-            "title": "Living Room",
+            "image": "shopify://shop_images/Contmporary_Desktop.jpg",
+            "title": "Contemporary",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_VyQY7H": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/37_2x_96c00d38-8ea3-46b7-92b3-ba3b6b049d21.png",
-            "title": "Living Room",
+            "image": "shopify://shop_images/Casual_Desktop.jpg",
+            "title": "Casual",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         }
