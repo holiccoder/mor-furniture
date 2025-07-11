@@ -74,19 +74,19 @@
         "product_xm4LAU": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Picture3_2x_932461e3-ea09-4bfc-a2f0-48d0b9b8bfaa.png",
-            "image_mobile": "shopify://shop_images/Picture2.png",
+            "image": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
+            "image_mobile": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
             "title": "Sofa & Loveseat Sets",
-            "url": ""
+            "url": "shopify://collections/living-room-sofa-loveseat-sets"
           }
         },
         "product_gXWNLf": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/M4S94V4RV2XNM_2x_74b74b13-042c-485f-afa8-be64ffc556c7.png",
-            "image_mobile": "shopify://shop_images/Picture2.png",
+            "image": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
             "title": "Sofa and Couches",
-            "url": ""
+            "url": "shopify://collections/living-room-sofas"
           }
         }
       },
