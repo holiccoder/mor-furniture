@@ -340,14 +340,6 @@
             "url": "shopify://collections/bedroom"
           }
         },
-        "item_3zgC8R": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Explore_Mattresse.jpg",
-            "title": "Mattress",
-            "url": "shopify://collections/mattresses"
-          }
-        },
         "item_R4MgGn": {
           "type": "item",
           "settings": {
@@ -380,6 +372,14 @@
             "url": "shopify://collections/youth-bedroom"
           }
         },
+        "item_3zgC8R": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Explore_Mattresse.jpg",
+            "title": "Mattress",
+            "url": "shopify://collections/mattresses"
+          }
+        },
         "item_zNMwBH": {
           "type": "item",
           "settings": {
@@ -392,11 +392,11 @@
       "block_order": [
         "item_qGne7M",
         "item_NDUUw3",
-        "item_3zgC8R",
         "item_R4MgGn",
         "item_X9jLnh",
         "item_VH8Nae",
         "item_6yjQUt",
+        "item_3zgC8R",
         "item_zNMwBH"
       ],
       "settings": {
@@ -705,37 +705,37 @@
         "item_ykB8qg": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/13_2x_24e27965-0a37-4242-8773-c1e5888e6ed1.png"
+            "image": "shopify://shop_images/MLILY.jpg"
           }
         },
         "item_74dGpV": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/14_2x_cfc7ad94-0bc6-4df7-88d7-71bcc90a5562.png"
+            "image": "shopify://shop_images/Sealy.jpg"
           }
         },
         "item_3P7pwE": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/15_2x_40369428-7e83-45b9-b41e-9f2fc3ff473a.png"
+            "image": "shopify://shop_images/Stearns_Foster.jpg"
           }
         },
         "item_rWbUQF": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/16_2x_8e85e06c-0beb-44d3-9535-9ede0d655259.png"
+            "image": "shopify://shop_images/Tempur_Pedic.jpg"
           }
         },
         "item_Ldkffw": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/17_2x_8049cbad-d7c6-4b7d-b862-d2c7747712b5.png"
+            "image": "shopify://shop_images/sleepmor.jpg"
           }
         },
         "item_YmimxU": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/18_2x_9ffa05e2-286f-4b08-a4ab-410ad776cd6f.png"
+            "image": "shopify://shop_images/Sherwood.jpg"
           }
         }
       },
