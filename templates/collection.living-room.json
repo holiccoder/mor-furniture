@@ -289,56 +289,56 @@
           "type": "item",
           "settings": {
             "text": "Sofas",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/living-room-sofas"
           }
         },
         "item_XfRnag": {
           "type": "item",
           "settings": {
             "text": "Mattress",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/mattresses-mattresses"
           }
         },
         "item_8qXNK6": {
           "type": "item",
           "settings": {
             "text": "Chairs",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/living-room-accent-chairs"
           }
         },
         "item_TkRbQx": {
           "type": "item",
           "settings": {
             "text": "Tables",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/dining-room-dining-tables"
           }
         },
         "item_fMpiY6": {
           "type": "item",
           "settings": {
             "text": "Dressers",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/bedroom-dressers-mirrors"
           }
         },
         "item_iTBBnU": {
           "type": "item",
           "settings": {
             "text": "Nightstands",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/bedroom-nightstands-bedside-tables"
           }
         },
         "item_YpA6RD": {
           "type": "item",
           "settings": {
             "text": "Pillows",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/mattresses-pillows"
           }
         },
         "item_aD3a7g": {
           "type": "item",
           "settings": {
             "text": "Desk",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/office-entertainment-desks-chairs-file-cabinets"
           }
         }
       },
