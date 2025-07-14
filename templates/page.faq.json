@@ -241,11 +241,105 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "collapsible_content_AepY6z": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_ECLfxE": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What forms of payment are accepted?",
+            "icon": "check_mark",
+            "row_content": "<p>We accept all major credit card payments (Visa, Mastercard, American Express, or Discover), and personal checks. We also have quite a few purchase options. For more details, ask a Sales Associate.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_pA7cVh": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do you accept wire transfers as a form of payment?",
+            "icon": "check_mark",
+            "row_content": "<p>We do not accept wire transfers.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_hAjmnJ": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do you offer financing?",
+            "icon": "check_mark",
+            "row_content": "<p>Yes we do!  Please visit our <a href=\"https://www.morfurniture.com/mor-credit-furniture-financing\">financing page </a>or ask a sales associate for more details.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_FjQRE3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I apply for credit on Mor Furniture’s website?",
+            "icon": "check_mark",
+            "row_content": "<p>Yes!  Apply for the Mor Furniture for less Credit Card by clicking <a href=\"https://www.morfurniture.com/mor-credit-furniture-financing\">here</a>.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_HrdWAh": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I pay my financing bill at a store?",
+            "icon": "check_mark",
+            "row_content": "<p>We are not able to process those payments at our stores.  Contact the finance company directly and they will be able to assist with your payment.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_9mAG3t": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do you accept cash on delivery (COD)?",
+            "icon": "check_mark",
+            "row_content": "<p>We do not accept cash on delivery (COD). All furniture must be paid in full prior to delivery.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_3JqQbf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do you accept international credit cards?",
+            "icon": "check_mark",
+            "row_content": "<p>We are only able to accept US credit cards.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_ECLfxE",
+        "collapsible_row_pA7cVh",
+        "collapsible_row_hAjmnJ",
+        "collapsible_row_FjQRE3",
+        "collapsible_row_HrdWAh",
+        "collapsible_row_9mAG3t",
+        "collapsible_row_3JqQbf"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "caption": "",
+        "heading": "Payment and Billing",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
     "main",
     "collapsible_content_QemyFj",
-    "collapsible_content_7HXiaQ"
+    "collapsible_content_7HXiaQ",
+    "collapsible_content_AepY6z"
   ]
 }
