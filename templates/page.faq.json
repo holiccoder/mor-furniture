@@ -15,9 +15,42 @@
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "collapsible_content_4DLQkE": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_xgb4Ue": {
+          "type": "collapsible_row",
+          "repeater": "{{ page.metafields.custom.faq.value }}",
+          "settings": {
+            "heading": "{{ block.repeater.question.value }}",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_xgb4Ue"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "caption": "FAQs",
+        "heading": "FAQs",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "collapsible_content_4DLQkE"
   ]
 }
