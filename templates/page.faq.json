@@ -16,40 +16,6 @@
         "padding_bottom": 28
       }
     },
-    "collapsible_content_4DLQkE": {
-      "type": "collapsible-content",
-      "blocks": {
-        "collapsible_row_xgb4Ue": {
-          "type": "collapsible_row",
-          "repeater": "{{ page.metafields.custom.faq.value }}",
-          "settings": {
-            "heading": "{{ block.repeater.question.value }}",
-            "icon": "check_mark",
-            "row_content": "<p>{{ block.repeater.answer | metafield_tag }}</p>",
-            "page": ""
-          }
-        }
-      },
-      "block_order": [
-        "collapsible_row_xgb4Ue"
-      ],
-      "name": "t:sections.collapsible_content.presets.name",
-      "settings": {
-        "link_to_sub_nav": "",
-        "caption": "",
-        "heading": "",
-        "heading_size": "h1",
-        "heading_alignment": "center",
-        "layout": "none",
-        "container_color_scheme": "",
-        "color_scheme": "",
-        "open_first_collapsible_row": true,
-        "image_ratio": "adapt",
-        "desktop_layout": "image_second",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "collapsible_content_QemyFj": {
       "type": "collapsible-content",
       "blocks": {
@@ -149,36 +115,99 @@
         "collapsible_row_DLhPD6": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Collapsible row",
+            "heading": "Are your prices the same in-store and online?",
             "icon": "check_mark",
-            "row_content": "",
+            "row_content": "<p>Yes, our prices are the same in-store and online within the same region. However, there may occasionally be special in-store offers or promotions. The price of the sofa, for example, should be consistent both online and in-store unless a specific offer applies.</p>",
             "page": ""
           }
         },
         "collapsible_row_T4TMGY": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Collapsible row",
+            "heading": "Can I order by telephone?",
             "icon": "check_mark",
-            "row_content": "",
+            "row_content": "<p>You can shop by phone and we can connect you with a Sales Associate by calling or texting toll free (866)-466-7435 during our normal operating hours.  You can also place your order online or by visiting one of our showrooms.​</p>",
             "page": ""
           }
         },
         "collapsible_row_cixKx8": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Collapsible row",
+            "heading": "How do I make changes to my order?",
             "icon": "check_mark",
-            "row_content": "",
+            "row_content": "<p>For purchases made in-store, contact your sales associate or the showroom where your purchase was made. For purchases made online, please call or text us toll free (866)-466-7435. We request that you contact us 48 hours prior to your delivery.</p>",
             "page": ""
           }
         },
         "collapsible_row_FrFydX": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Collapsible row",
+            "heading": "How can I cancel my order?",
             "icon": "check_mark",
-            "row_content": "",
+            "row_content": "<p>For purchases made in-store, contact your sales associate or the showroom where your purchase was made. For purchases made online, please call or text us toll free (866)-466-7435. We request that you please cancel at least 48 hours prior to delivery.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_dcWdgR": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if my billing address and shipping addresses different?",
+            "icon": "check_mark",
+            "row_content": "<p>If placing an order in-store or online, we will ask for both your shipping and billing address.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_aNLLhg": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is a backorder?",
+            "icon": "check_mark",
+            "row_content": "<p>A backorder is a delay in product arrival from our vendors. We work to minimize them, but they can still happen.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_mgBrRy": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Why was my order delayed?",
+            "icon": "check_mark",
+            "row_content": "<p>Occasionally, vendor delays may affect product delivery. While we aim to meet quoted lead times, some items may be delayed. If this happens, we try notify customers as soon as possible.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_cDF6eH": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What size mattresses do you sell?",
+            "icon": "check_mark",
+            "row_content": "<p>We sell Twin (38” wide x 75” long), Twin XL (38” wide x 80” long), Full (54” wide x 75” long), Queen (60” wide x 80” long), Cal-King (72” wide x 84” long), Split Cal-King (36” wide x 84” long), and Eastern King (76\" wide x 80” long),</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_Bm63Rr": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What size foundations do you sell?",
+            "icon": "check_mark",
+            "row_content": "<p>We offer various options based on your bedframe and sleep height preference:</p><p>· Standard height foundations: 9 inches</p><p>· Low profile foundations: 5 inches</p><p>· Bunkie boards: 1.5 - 2 inches</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_VdHagM": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I update my billing address for the invoice?",
+            "icon": "check_mark",
+            "row_content": "<p>If items have been delivered and in your possession, you would need to contact your finance company to update your billing information.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_FYtaTH": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I exchange an item for a different size or color?",
+            "icon": "check_mark",
+            "row_content": "<p>· Yes you can! You must notify Mor Furniture within 48 hours of receiving your item(s) to begin the exchange process.  Beyond the initial 48 hours Mor will not accommodate an exchange. </p><p>· If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p><p>· If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p>",
             "page": ""
           }
         }
@@ -187,13 +216,20 @@
         "collapsible_row_DLhPD6",
         "collapsible_row_T4TMGY",
         "collapsible_row_cixKx8",
-        "collapsible_row_FrFydX"
+        "collapsible_row_FrFydX",
+        "collapsible_row_dcWdgR",
+        "collapsible_row_aNLLhg",
+        "collapsible_row_mgBrRy",
+        "collapsible_row_cDF6eH",
+        "collapsible_row_Bm63Rr",
+        "collapsible_row_VdHagM",
+        "collapsible_row_FYtaTH"
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
         "link_to_sub_nav": "",
         "caption": "",
-        "heading": "Collapsible content",
+        "heading": "Order Help",
         "heading_size": "h1",
         "heading_alignment": "center",
         "layout": "none",
@@ -209,7 +245,6 @@
   },
   "order": [
     "main",
-    "collapsible_content_4DLQkE",
     "collapsible_content_QemyFj",
     "collapsible_content_7HXiaQ"
   ]
