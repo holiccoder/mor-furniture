@@ -24,7 +24,9 @@
           "repeater": "{{ page.metafields.custom.faq.value }}",
           "settings": {
             "heading": "{{ block.repeater.question.value }}",
-            "row_content": "{{ block.repeater.answer | metafield_tag }}"
+            "icon": "check_mark",
+            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "page": ""
           }
         }
       },
@@ -34,8 +36,8 @@
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
         "link_to_sub_nav": "",
-        "caption": "FAQs",
-        "heading": "FAQs",
+        "caption": "",
+        "heading": "",
         "heading_size": "h1",
         "heading_alignment": "center",
         "layout": "none",
