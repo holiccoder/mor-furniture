@@ -25,7 +25,7 @@
           "settings": {
             "heading": "{{ block.repeater.question.value }}",
             "icon": "check_mark",
-            "row_content": "{{ block.repeater.answer | metafield_tag }}",
+            "row_content": "<p>{{ block.repeater.answer | metafield_tag }}</p>",
             "page": ""
           }
         }
@@ -56,22 +56,97 @@
         "collapsible_row_arEBGN": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Collapsible row",
+            "heading": "What is your return policy?",
             "icon": "check_mark",
-            "row_content": "",
+            "row_content": "<p>If the item(s) you chose from Mor do not meet your needs or you simply change your mind, Mor has you covered! Reselecting, returning, or refunding your items is as easy as 1-2-3:</p><p>1. Notify Mor within 48 hours of receiving your item(s) to begin the process. Beyond the initial 48 hours Mor will not be able to accommodate a reselection, return and refund.  </p><p>2. A Mor associate will help you with your reselection or return request.  The product being returned must be returned to Mor within a brief and reasonable time frame (7 days or less) and be in comparable condition as you received it. In the event the items you reselect are not readily available you may end up with an “empty room” until the new items arrive.</p><p>3. After reviewing the products condition (If the items appear to be used or damaged Mor will be unable to provide a credit or refund) and receiving the item(s) back into our inventory, Mor will process any refunds due back to your original form of payment (less any delivery fees paid to the contract delivery service.) </p><p>Now, there are a few rules we need to follow:</p><p>1. Items must be returned to the location from which they were picked up or delivered out of.</p><p>2. If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates. </p><p>3. The item(s) being exchanged must be returned to Mor in the same condition in which they were picked up or delivered.  No exchanges or refunds can be given for items that have been damaged or soiled while in your possession.  </p><p>4. <strong>This offer does not apply to</strong> <span style=\"text-decoration:underline\"><strong>floor samples, custom order items, mattresses or bases</strong></span><span style=\"text-decoration:underline\">.</span></p><p><em>Refunds or exchanges are only allowed during the initial 48 hours after delivery. For longer term manufacture warranty issues, Mor will continue to assist you for the duration of the warranty terms</em></p>",
             "page": ""
           }
         },
         "collapsible_row_RwK878": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Collapsible row",
+            "heading": "When can I expect a refund for a cancelled item?",
             "icon": "check_mark",
-            "row_content": "",
+            "row_content": "<p>Please allow 10 business days to receive your refund. Refund timeframes depend on the form of payment as well as the banking institution.</p>",
             "page": ""
           }
         },
         "collapsible_row_tqrQgw": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does my furniture come with a warranty?",
+            "icon": "check_mark",
+            "row_content": "<p>Mor Furniture for Less Inc. warrants it’s furniture to be free from defects in materials and workmanship under normal usage for a period of one year from the date of possession.  This warranty is limited to the individual(s) listed on the original invoice and a valid copy of the original invoice is required for all warranty claims.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_pY43XE": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Are certain items excluded from warranties?",
+            "icon": "check_mark",
+            "row_content": "<p>· Furniture that has been modified by anyone other than Mor Furniture for Less, Inc. will be excluded. </p><p>· Clearance, damaged, or “as-is” merchandise, as well as accessories and bed linens, are not applicable under this warranty program.</p><p>· Normal wear and tear (such as fabric fading, fabric pulling, etc.) is to be expected and not covered under the program. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_mxJepe": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I report damages or defects?",
+            "icon": "check_mark",
+            "row_content": "<p>You have (48) hours to report any damages or defects to our Customer Service department.  Call or text us at (866)-466-7435. We are not responsible for damages that occur as a result of customers moving or assembling products. To help expedite your claim, we might ask to send clear photographs to arrange appropriate services. </p><p>If you don't plan on using your item(s) immediately, we recommend that you inspect all of your items fully to ensure there is no damage since all damages must be reported to us within 48 hours of delivery.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_hhWEjw": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I unsubscribe from your email list?",
+            "icon": "check_mark",
+            "row_content": "<p>Each email we send contains an unsubscribe link.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_dQ48Hi": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if the price changes after my purchase?",
+            "icon": "check_mark",
+            "row_content": "<p>We’re so confident in our ability to save you money that we offer a 30-Day Price Guarantee. Here’s how it works:</p><p>· Purchase your furniture at Mor online or in-store.</p><p>· If the sum of your total purchase is offered for less during the 30 days after receiving your merchandise, we will issue you an in-store credit for the difference.</p><p>· Notify us by TEXTING <a href=\"tel:866.466.7435\"><span style=\"text-decoration:underline\">866-466-7435</span></a> </p><p>· Your credit may be used on anything we offer.</p><p>· Financing note: If your adjusted total is below the price threshold that allowed you to qualify for tiered financing, your finance plan may be adjusted based on your new purchase sub-total.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_arEBGN",
+        "collapsible_row_RwK878",
+        "collapsible_row_tqrQgw",
+        "collapsible_row_pY43XE",
+        "collapsible_row_mxJepe",
+        "collapsible_row_hhWEjw",
+        "collapsible_row_dQ48Hi"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "caption": "",
+        "heading": "Policies and Services",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_7HXiaQ": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_DLhPD6": {
           "type": "collapsible_row",
           "settings": {
             "heading": "Collapsible row",
@@ -80,7 +155,25 @@
             "page": ""
           }
         },
-        "collapsible_row_pY43XE": {
+        "collapsible_row_T4TMGY": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_cixKx8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_FrFydX": {
           "type": "collapsible_row",
           "settings": {
             "heading": "Collapsible row",
@@ -91,10 +184,10 @@
         }
       },
       "block_order": [
-        "collapsible_row_arEBGN",
-        "collapsible_row_RwK878",
-        "collapsible_row_tqrQgw",
-        "collapsible_row_pY43XE"
+        "collapsible_row_DLhPD6",
+        "collapsible_row_T4TMGY",
+        "collapsible_row_cixKx8",
+        "collapsible_row_FrFydX"
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
@@ -117,6 +210,7 @@
   "order": [
     "main",
     "collapsible_content_4DLQkE",
-    "collapsible_content_QemyFj"
+    "collapsible_content_QemyFj",
+    "collapsible_content_7HXiaQ"
   ]
 }
