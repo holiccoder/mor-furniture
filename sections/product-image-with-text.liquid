@@ -1,0 +1,153 @@
+<style>
+  .product-image-with-text .section-title {
+    margin-bottom: 3rem;
+    text-align: left;
+    color: #344054;
+  }
+
+  .product-image-with-text .image-with-text {
+    margin-bottom: 5rem;
+  }
+  
+  .product-image-with-text .image-with-text__grid {
+    align-items: center;
+    display: flex;
+    margin-bottom: 3rem;
+    background: white;
+    color: #5A6E72;
+  }
+  .product-image-with-text .image-with-text__grid.image-with-text__grid--reverse {
+    flex-direction: row-reverse;
+  }
+  .product-image-with-text .image-with-text__grid > div {
+    flex: 1;
+  }
+  
+  .product-image-with-text .image-with-text__media {
+    position: relative;
+    min-height: 200px;
+  }
+  
+  .product-image-with-text .image-with-text__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+  
+  .product-image-with-text .image-with-text__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .product-image-with-text .image-with-text__content-inner {
+    width: 64%;
+  }
+  .product-image-with-text .image-with-text__heading {
+    margin: 0;
+    color: #5A6E72;
+    font-family: Figtree Bold;
+    margin-bottom: 2.5rem;
+  }
+  
+  .product-image-with-text .image-with-text__text {
+    margin: 0;
+    color: #5A6E72;
+    font-family: Figtree Regular;
+  }
+  @media screen and (max-width: 990px) {
+    .product-image-with-text .image-with-text__grid {
+      flex-direction: column !important;
+      margin-bottom: 5rem;
+    }
+    .product-image-with-text .image-with-text__content-inner {
+      width: 100%;
+    }
+    .product-image-with-text .image-with-text__content {
+      max-width: 100%;
+      margin-top: 3rem;
+    }
+  }
+</style>
+<div class="page-width delivery-page-width product-image-with-text {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+  {% if section.settings.title != blank %}
+    <h2 class="section-title fs-34">
+      {{ section.settings.title | escape }}
+    </h2>
+  {% endif %}
+  
+  <div class=" image-with-text">
+    {% for block in section.blocks %}
+    <div class="image-with-text__grid {% if block.settings.image_position == "right" %}image-with-text__grid--reverse{% endif %}">
+      {% assign image = 'pic' | append: forloop.index %}
+      {%- if product.metafields.custom[image] != blank -%}
+        <div class="image-with-text__media">
+            {{ product.metafields.custom[image] | image_url: width: 800 | image_tag:
+              loading: 'lazy',
+              width: product.metafields.custom[image].width,
+              height: product.metafields.custom[image].height,
+              class: 'image-with-text__image',
+              sizes: '(min-width: 750px) 50vw, 100vw',
+              widths: '400, 800, 1200'
+            }}
+        </div>
+      {%- endif -%}
+      <div class="image-with-text__content">
+        {% assign feature = 'feature' | append: forloop.index %}
+        {% assign description = 'description' | append: forloop.index %}
+        <div class="image-with-text__content-inner">
+          <h2 class="image-with-text__heading fs-34">{{ product.metafields.custom[feature] }}</h2>
+          <div class="image-with-text__text fs-16">{{ product.metafields.custom[description] }}</div>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Product Image With Text",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Product Image With Text"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Feature",
+      "settings": [
+        {
+          "type": "select",
+          "id": "image_position",
+          "label": "Image Position",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Image With Text"
+    }
+  ]
+}
+{% endschema %}

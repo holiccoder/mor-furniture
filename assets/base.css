@@ -42,6 +42,19 @@
   font-weight: 500;
   font-style: normal;
 }
+@font-face {
+  font-family: Figtree Bold;
+  src: url(Figtree-Bold.ttf) format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: Figtree Regular;
+  src: url(Figtree-Regular.ttf) format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
 product-list,
 footer-menu {
   display: block;
