@@ -19,6 +19,9 @@ product-info {
   padding-left: 0;
 }
 
+.product__media-wrapper .slide-count {
+  display: none;
+}
 @media screen and (min-width: 769px) {
   .product__column-sticky {
     display: block;
@@ -32,7 +35,7 @@ product-info {
   }
 
   .product__info-wrapper {
-    padding: 0 0 0 5rem;
+    padding-left: 30px;
   }
 
   .product__info-wrapper--extra-padding {
@@ -61,6 +64,41 @@ product-info {
 }
 
 @media screen and (min-width: 990px) {
+  .product__media-wrapper.thumbnail_layout_left media-gallery.product__column-sticky {
+    display: flex;
+  }
+  .product__media-wrapper.thumbnail_layout_left media-gallery.product__column-sticky slider-component:not(.thumbnail-slider) {
+    margin-left: 100px;
+    width: calc( 100% - 100px);
+    order: 3;
+  }
+  .product__media-wrapper.thumbnail_layout_left media-gallery.product__column-sticky slider-component.thumbnail-slider {
+    order: 0;
+    transform: rotate(90deg);
+    transform-origin: left;
+    position: absolute;
+    max-width: calc(var(--thumbnail-height) + 110px);
+    left: 41px;
+    top: -63px;
+    overflow: hidden;
+  }
+  .product__media-wrapper.thumbnail_layout_left media-gallery.product__column-sticky slider-component.thumbnail-slider ul {
+    max-width: var(--thumbnail-height);
+    overflow: hidden;
+    margin-right: 26px;
+  }
+  .product__media-wrapper.thumbnail_layout_left .thumbnail-list.slider--tablet-up .thumbnail-list__item.slider__slide {
+    width: 90px;
+    transform: rotate(-90deg);
+  }
+  .product__media-wrapper.thumbnail_layout_left .slide-count {
+    display: block;
+    transform: rotate(-90deg);
+    position: absolute;
+    right: 13px;
+    font-size: 14px;
+    color: #686868;
+  }
   .product--large:not(.product--no-media) .product__media-wrapper {
     max-width: 60%;
     width: calc(60% - var(--grid-desktop-horizontal-spacing) / 2);
@@ -303,16 +341,13 @@ a.product__text {
 }
 
 .product__info-container {
-  max-width: 60rem;
-  padding: 0 1.5rem 1.8rem;
-  background: #ffffff;
-  box-shadow: 0px 3px 6px 1px rgba(0, 0, 0, 0.16);
+  padding: 30px;
+  background: #fff;
 }
 
 @media screen and (min-width: 769px) {
   .product__info-container {
-    max-width: 60rem;
-    padding: 2.5rem 4.8rem;
+   
   }
 
   .product__info-container .price--on-sale .price-item--regular {
@@ -1022,7 +1057,7 @@ a.product__text {
   }
 
   .thumbnail-list.slider--tablet-up .thumbnail-list__item.slider__slide {
-    width: calc(100% / 7 - 1.142rem);
+    width: calc(100% / 5 - 1.142rem);
   }
 }
 

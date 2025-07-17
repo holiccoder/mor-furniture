@@ -103,7 +103,7 @@
           </div>
         </div>
       </div>
-      <div class="grid__item product__media-wrapper">
+      <div class="grid__item product__media-wrapper thumbnail_layout_{{ section.settings.thumbnail_layout }}">
         {% assign guarantee_block = section.blocks | where: "type", "guarantee" | first %}
         {% render 'product-media-gallery', variant_images: variant_images, guarantee: guarantee_block %}
       </div>
@@ -2407,6 +2407,22 @@
       ],
       "default": "stacked",
       "label": "t:sections.main-product.settings.gallery_layout.label"
+    },
+    {
+      "type": "select",
+      "id": "thumbnail_layout",
+      "label": "Thumbnail slider layout",
+      "info": "Only works with the thumbnail slider.",
+      "options": [
+        {
+          "value": "bottom",
+          "label": "Bottom"
+        },
+        {
+          "value": "left",
+          "label": "Left"
+        }
+      ],
     },
     {
       "type": "select",

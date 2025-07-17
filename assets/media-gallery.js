@@ -17,6 +17,7 @@ if (!customElements.get("media-gallery")) {
           mediaToSwitch.querySelector("button").addEventListener("click", this.setActiveMedia.bind(this, mediaToSwitch.dataset.target, false));
         });
         if (this.dataset.desktopLayout.includes("thumbnail") && this.mql.matches) this.removeListSemantic();
+        this.recalculateThumbnailHeight(this.elements.viewer.querySelector("[data-media-id]")?.dataset.mediaId || this.elements.viewer.querySelector("[data-media-id]").dataset.mediaId);
       }
 
       onSlideChanged(event) {
@@ -62,6 +63,28 @@ if (!customElements.get("media-gallery")) {
         const activeThumbnail = this.elements.thumbnails.querySelector(`[data-target="${mediaId}"]`);
         this.setActiveThumbnail(activeThumbnail);
         this.announceLiveRegion(activeMedia, activeThumbnail.dataset.mediaPosition);
+        this.setCurrentItemIndex(mediaId);
+        this.recalculateThumbnailHeight(mediaId);
+      }
+
+      setCurrentItemIndex(mediaId) {
+        const activeThumbnail = this.elements.thumbnails.querySelector(`[data-target="${mediaId}"]`);
+        const index = Array.from(this.elements.thumbnails.querySelectorAll("[data-target]")).indexOf(activeThumbnail);
+        const slideCountCurrentDom = this.querySelector('.slide-count .slide-count__current')
+
+        if (slideCountCurrentDom) {
+          slideCountCurrentDom.innerHTML = index + 1;
+        }
+      }
+
+      /* recalculate thumbnail hegiht when it is on left */
+      recalculateThumbnailHeight(mediaId) {
+        if (!this.elements.thumbnails) return;
+        const activeMedia = this.elements.viewer.querySelector(`[data-media-id="${mediaId}"]`) || this.elements.viewer.querySelector("[data-media-id]");
+        console.log("activeMedia", activeMedia);
+        const viewerHeight = activeMedia.offsetHeight;
+        if (viewerHeight < 200) return 
+        this.elements.thumbnails.style.setProperty('--thumbnail-height', `${viewerHeight - 100}px`);
       }
 
       setActiveThumbnail(thumbnail) {
