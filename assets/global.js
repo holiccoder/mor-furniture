@@ -2500,16 +2500,16 @@ class ExpandableText extends HTMLElement {
 
   truncateText(text, maxLength) {
     if (text.length <= maxLength) return text;
-    
+
     const truncated = text.substr(0, maxLength);
     const lastSpace = truncated.lastIndexOf(' ');
-    
+
     return text.substr(0, lastSpace > 0 ? lastSpace : maxLength);
   }
 
   render() {
     const previewText = this.truncateText(this.fullText, this.maxLength);
-    
+
     this.innerHTML = `
       <div class="description-preview">
         <span>${previewText}...</span>
@@ -2522,7 +2522,7 @@ class ExpandableText extends HTMLElement {
     `;
 
     this.classList.add('collapsed');
-    
+
     if (this.fullText.length > this.maxLength) {
       this.querySelectorAll('.product__description-toggle').forEach(button => {
         button.classList.add('visible');
@@ -2542,3 +2542,364 @@ class ExpandableText extends HTMLElement {
 }
 
 customElements.define('expandable-text', ExpandableText);
+
+
+class ProductQuicklookButton extends HTMLElement {
+  constructor() {
+    super();
+  }
+  
+  connectedCallback() {
+    this.addEventListener('click', () => {
+      this.classList.add('loading');
+      
+      // 获取产品数据
+      fetch(`/products/${this.dataset.productHandle}.js`)
+        .then(response => response.json())
+        .then(productData => {
+          // 获取 metafields 数据
+          const modal = document.querySelector('product-quicklook-modal');
+          const metafieldsScript = modal?.querySelector('[data-product-metafields]');
+          const metafields = metafieldsScript ? JSON.parse(metafieldsScript.textContent) : {};
+          // 合并产品数据和 metafields
+          const product = {
+            ...productData,
+            metafields: {
+              reviews: {
+                rating: metafields.rating,
+                rating_count: metafields.rating_count,
+                rating_scale_max: metafields.rating_scale_max,
+                rating_decimal: metafields.rating_decimal
+              }
+            }
+          };
+          this.closest('product-quicklook-modal').showModal({
+            bubbles: true,
+            detail: { product }
+          });
+        })
+        .finally(() => {
+          this.classList.remove('loading');
+        });
+    });
+  }
+}
+
+class ProductQuicklookModal extends HTMLElement {
+  constructor() {
+    super();
+    this.attachShadow({ mode: 'open' });
+    
+    // 初始化样式内容
+    this.styleContent = `
+      :host {
+        display: none;
+      }
+      :host([open]) {
+        display: block;
+      }
+      .modal {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 1000;
+      }
+      .modal__content {
+        background: white;
+        padding: 5rem;
+        position: relative;
+        max-width: 90%;
+        max-height: 90vh;
+        overflow: auto;
+        width: 1000px;
+        display: flex;
+        gap: 3.5rem;
+      }
+      .modal__close {
+        position: absolute;
+        right: 1rem;
+        top: 1rem;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0.5rem;
+        font-size: 2rem;
+      }
+      .modal__media {
+        width: 100%;
+        width: 57rem;
+        flex: 0 0 57rem;
+      }
+      .modal__media img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .modal__info {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        flex: 1;
+        justify-content: space-between;
+      }
+      .modal__title {
+        font-size: 2rem;
+        margin: 0;
+        font-size: 2.6rem;
+        color: #333;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .modal__title:hover {
+        text-decoration: underline;
+      }
+      .modal__price {
+        font-weight: 700;
+        color: #B9170F;
+        font-size: 2.4rem;
+        display: inline;
+      }
+      .modal__rating {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        --font-size: 1.7;
+        --letter-spacing: 0;
+      }
+      .modal__details {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .modal__detail-item {
+        display: flex;
+        gap: 0.5rem;
+      }
+      .button {
+        background: #B22222;
+        color: white;
+        border: none;
+        cursor: pointer;
+        text-align: center;
+        text-decoration: none;
+        display: block;
+        margin-top: 1rem;
+        border-radius: 6px;
+        font-size: 1.8rem;
+        font-weight: 600;
+        height: 4.5rem;
+      }
+      .button.outline {
+        background: white;
+        color: #000;
+        border: 1px solid #ddd;
+      }
+      .rating-star {
+        --color-rating-star: rgb(var(--color-foreground));
+        --percent: calc(
+          (
+              var(--rating) / var(--rating-max) + var(--rating-decimal) * var(--font-size) /
+                (var(--rating-max) * (var(--letter-spacing) + var(--font-size)))
+            ) * 100%
+        );
+        letter-spacing: calc(var(--letter-spacing) * 1rem);
+        font-size: calc(var(--font-size) * 1rem);
+        line-height: 1;
+        display: inline-block;
+        font-family: Times;
+        margin: 0;
+      }
+
+      .rating-star::before {
+        content: '★★★★★';
+        background: linear-gradient(
+          90deg,
+          var(--color-rating-star) var(--percent),
+          rgba(var(--color-foreground), 0.15) var(--percent)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .modal__price-container {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+      }
+      .modal__buttons {
+        display: flex;
+        flex-direction: column;
+      }
+      .modal__medias {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem;
+        margin-top: 2rem;
+      }
+      .modal__medias-item {
+        position: relative;
+        padding-top: 100%;
+        cursor: pointer;
+      }
+      .modal__medias-item img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 4px;
+      }
+      .modal__medias-item.active img {
+        border: 2px solid #B22222;
+      }
+    `;
+    
+    this.initializeContent();
+    
+    // 监听自定义事件
+    document.addEventListener('quicklook:loaded', this.handleQuicklook.bind(this));
+  }
+
+  initializeContent() {
+    // 创建并添加样式
+    const style = document.createElement('style');
+    style.textContent = this.styleContent;
+    this.shadowRoot.appendChild(style);
+  }
+
+  handleQuicklook(event) {
+    const { product } = event.detail;
+    this.showModal(product);
+  }
+
+  showModal(product) {
+    // 创建模态框内容
+    const modalContent = document.createElement('div');
+    modalContent.className = 'modal';
+    
+    // 使用产品的 metafields 数据
+    const rating = product.metafields?.reviews?.rating || 4.5;
+    const rating_count = product.metafields?.reviews?.rating_count || 1079;
+    const rating_scale_max = product.metafields?.reviews?.rating_scale_max || 5;
+    const rating_decimal = product.metafields?.reviews?.rating_decimal || 0;
+
+    modalContent.innerHTML = `
+      <div class="modal__content">
+        <button class="modal__close" aria-label="Close">×</button>
+        <div class="modal__media">
+          <img 
+            src="${product.featured_image}"
+            alt="${product.title}"
+            width="500"
+            height="500"
+            loading="lazy"
+          >
+        </div>
+        <div class="modal__info">
+          <div class="modal__info-header">
+            <a href="${product.url}" class="modal__title">${product.title}</a>
+            <div class="modal__price-container">
+              <div class="modal__price">$${product.price / 100}</div>
+              <div class="modal__rating">
+                <div class="rating-star" style="--rating: ${rating}; --rating-max: ${rating_scale_max}; --rating-decimal: ${rating_decimal}"></div>
+                <span>(${rating_count})</span>
+              </div>
+            </div>
+          </div>
+          <div class="modal__buttons">
+            <button class="button">Add to Cart</button>
+            <a href="${product.url}" class="button outline">More Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="modal__medias">
+        ${product.images.map((image, index) => `
+          <div class="modal__medias-item ${index === 0 ? 'active' : ''}" data-index="${index}">
+            <img 
+              src="${image}"
+              alt="${product.title} - Image ${index + 1}"
+              loading="lazy"
+            >
+          </div>
+        `).join('')}
+      </div>
+    `;
+
+    // 添加关闭按钮事件
+    modalContent.querySelector('.modal__close').addEventListener('click', () => this.close());
+    modalContent.addEventListener('click', (e) => {
+      if (e.target.classList.contains('modal')) this.close();
+    });
+
+    // 添加缩略图点击事件
+    modalContent.querySelectorAll('.modal__medias-item').forEach(item => {
+      item.addEventListener('click', () => {
+        // 更新主图
+        const mainImage = modalContent.querySelector('.modal__media img');
+        mainImage.src = item.querySelector('img').src;
+        
+        // 更新激活状态
+        modalContent.querySelectorAll('.modal__medias-item').forEach(i => i.classList.remove('active'));
+        item.classList.add('active');
+      });
+    });
+
+    // 清空并重新初始化内容
+    this.shadowRoot.innerHTML = '';
+    this.initializeContent();
+    this.shadowRoot.appendChild(modalContent);
+
+    // 显示弹窗
+    this.setAttribute('open', '');
+
+    // 阻止背景滚动
+    document.body.style.overflow = 'hidden';
+  }
+
+  close() {
+    this.removeAttribute('open');
+    document.body.style.overflow = '';
+  }
+
+  disconnectedCallback() {
+    // 清理事件监听
+    document.removeEventListener('quicklook:loaded', this.handleQuicklook);
+  }
+}
+
+customElements.define('product-quicklook-button', ProductQuicklookButton);
+customElements.define('product-quicklook-modal', ProductQuicklookModal);
+
+
+
+function closeQuickView() {
+  document.getElementById('quick-view-modal').style.display = 'none';
+  document.querySelector('#quick-view-modal .modal-content').innerHTML = '';
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.quick-view-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const handle = this.dataset.productHandle;
+      fetch(`/sections/quick-view-product?handle=${handle}`)
+        .then(res => res.text())
+        .then(html => {
+          document.querySelector('#quick-view-modal .modal-content').innerHTML = html;
+          document.getElementById('quick-view-modal').style.display = 'flex';
+
+          // 读取 metafields（可用于 JS 内部逻辑）
+          const metafieldsJson = document.getElementById('metafield-json')?.dataset?.metafields;
+          if (metafieldsJson) {
+            const metafields = JSON.parse(metafieldsJson);
+            console.log('Quick View Metafields:', metafields);
+          }
+        });
+    });
+  });
+});

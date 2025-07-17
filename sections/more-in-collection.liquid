@@ -1,0 +1,280 @@
+{% style %}
+  .more-in-collection__title {
+    margin-bottom: 2rem;
+    font-family: Figtree;
+    color: #344054;
+    margin-top: 0;
+    font-weight: 700;
+  }
+
+  .more-in-collection__grid {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 20px) / 5);
+    gap: 0.5rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .more-in-collection__card {
+    position: relative;
+    scroll-snap-align: start;
+    padding: 2rem;
+    background: white;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .more-in-collection__image {
+    width: 77%;
+    height: auto;
+    margin: 0 auto;
+    object-fit: cover;
+    max-height: 80%;
+  }
+
+  .more-in-collection__image-wrapper {
+    height: 18.9rem;
+    display: flex;
+    background: #e5e5e5;
+    align-items: center;
+    position: relative;
+  }
+
+  .more-in-collection__wishlist {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.6rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 3rem;
+    height: 3rem;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .more-in-collection__wishlist product-collect svg {
+    height: 1.6rem;
+    width: 1.6rem;
+  }
+  .more-in-collection__info {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+  }
+
+  .more-in-collection__title-link {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: inherit;
+    text-decoration: none;
+    color: #5b6e72;
+    font-family: Figtree Regular;
+  }
+
+  .more-in-collection__price {
+    font-family: Figtree;
+    color: #5b6e72;
+    font-weight: 700;
+  }
+
+  .more-in-collection__rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    --font-size: 1.7;
+    --letter-spacing: 0;
+  }
+
+  .more-in-collection__quicklook {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    margin-top: 1rem;
+    text-align: center;
+    background: #f5f5f5;
+    border: none;
+    cursor: pointer;
+  }
+  .more-in-collection .rating-star {
+    display: inline-block;
+  }
+  .more-in-collection__price-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  @media screen and (min-width: 1400px) {
+    .more-in-collection__grid {
+      grid-auto-columns: calc((100% - 10px) / 5);
+    }
+  }
+  @media screen and (min-width: 990px) and (max-width: 1399px) {
+    .more-in-collection__grid {
+      grid-auto-columns: calc((100% - 10px) / 4);
+    }
+  }
+  @media screen and (max-width: 989px) {
+    .more-in-collection__grid {
+      grid-auto-columns: calc((100% - 10px) / 3);
+    }
+    .more-in-collection {
+      padding-bottom: 4rem ;
+    }
+    .more-in-collection.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
+      padding-top: {{ section.settings.mobile_padding_top }}px !important;
+    }
+    .more-in-collection.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
+      padding-bottom: {{ section.settings.mobile_padding_bottom }}px !important;
+    }
+  }
+  @media screen and (max-width: 748px) {
+    .more-in-collection__grid {
+      grid-auto-columns: calc((100% - 10px) / 2);
+    }
+  }
+{% endstyle %}
+{{ 'component-rating.css' | asset_url | stylesheet_tag }}
+
+<div 
+  class="more-in-collection color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}" 
+  style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;">
+  <div class="more-in-collection__inner delivery-page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+    <h2 class="more-in-collection__title fs-34">{{ section.settings.title }}</h2>
+
+    <div class="more-in-collection__grid">
+      {%- for product in collections[section.settings.collection].products -%}
+        <div class="more-in-collection__card">
+          <div class="more-in-collection__image-wrapper">
+            <img
+              src="{{ product.featured_image | image_url: width: 500 }}"
+              sizes="
+                (min-width: 1200px) 19vw,
+                (min-width: 750px) 33vw,
+                77vw
+              "
+              alt="{{ product.featured_image.alt | escape }}"
+              class="more-in-collection__image"
+              width="{{ product.featured_image.width }}"
+              height="{{ product.featured_image.height }}"
+              loading="lazy"
+            >
+            <div class="wishlist-badge more-in-collection__wishlist">
+              {% render 'wishlist-button', id: product.id %}
+            </div>
+          </div>
+
+          <div class="more-in-collection__info">
+            <a href="{{ product.url }}" class="more-in-collection__title-link">
+              {{ product.title }}
+            </a>
+            <div class="more-in-collection__info-inner">
+              <div class="more-in-collection__price-wrapper">
+                <div class="more-in-collection__price">
+                  {{ product.price | money }}
+                </div>
+                {% assign rating = product.metafields.reviews.rating.value | default: 4.5 %}
+                {% comment %} {% if product.metafields.reviews.rating.value != blank %} {% endcomment %}
+                  <div class="more-in-collection__rating">
+                    {% liquid
+                      assign rating_decimal = 0
+                      assign decimal = product.metafields.reviews.rating.value.rating | modulo: 1
+                      if decimal >= 0.3 and decimal <= 0.7
+                        assign rating_decimal = 0.5
+                      elsif decimal > 0.7
+                        assign rating_decimal = 1
+                      endif
+                    %}
+                    <div 
+                      class="rating-star" 
+                      style="--rating: {{ product.metafields.reviews.rating | default: 4.5 }};--rating-max: {{ product.metafields.reviews.rating.value.scale_max | default: 5 }}; --rating-decimal: {{ rating_decimal }}"></div>
+                    <span>({{ product.metafields.reviews.rating_count | default: 121 }})</span>
+                  </div>
+                {% comment %} {% endif %} {% endcomment %}
+              </div>
+              <button class="more-in-collection__quicklook quick-view-btn" data-product-handle="{{ product.handle }}">Quicklook</button>
+            </div>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "More in Collection",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "More in Collection"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "label": "Mobile Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "label": "Mobile Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "More in Collection"
+    }
+  ]
+}
+{% endschema %}
