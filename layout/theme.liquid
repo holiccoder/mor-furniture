@@ -333,6 +333,16 @@
       <li id="a11y-new-window-message">{{ 'accessibility.link_messages.new_window' | t }}</li>
     </ul>
 
+
+
+    {% comment %} quick-view弹窗 {% endcomment %}
+    <div id="quick-view-modal" style="display: none;">
+      <div class="overlay" onclick="closeQuickView()"></div>
+      <div class="modal-content"></div>
+    </div>
+
+
+    
     <script>
       window.shopUrl = '{{ request.origin }}';
       window.routes = {

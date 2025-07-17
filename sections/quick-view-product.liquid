@@ -1,0 +1,21 @@
+{% assign product = all_products[request.params.handle] %}
+
+{% if product != blank %}
+  <div class="quick-view-product">
+    <div class="quick-view-product__media">
+      <img src="{{ product.featured_image | image_url: width: 800 }}" alt="{{ product.title }}" width="800" height="800">
+    </div>
+    <div class="quick-view-product__info">
+      <h2 class="quick-view-product__title">{{ product.title }}</h2>
+    </div>
+  </div>
+{% endif %}
+
+
+{% schema %}
+{
+  "name": "Quick View Product",
+  "tag": "section",
+  "settings": []
+}
+{% endschema %}

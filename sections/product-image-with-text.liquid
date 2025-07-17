@@ -4,11 +4,13 @@
     text-align: left;
     color: #344054;
   }
-
+  .product-image-with-text .image-with-text__grid:last-child,
+  .product-image-with-text .image-with-text:last-child {
+    margin-bottom: 0;
+  }
   .product-image-with-text .image-with-text {
     margin-bottom: 5rem;
   }
-  
   .product-image-with-text .image-with-text__grid {
     align-items: center;
     display: flex;
@@ -50,8 +52,9 @@
   .product-image-with-text .image-with-text__heading {
     margin: 0;
     color: #5A6E72;
-    font-family: Figtree Bold;
+    font-family: Figtree;
     margin-bottom: 2.5rem;
+    font-weight: 700;
   }
   
   .product-image-with-text .image-with-text__text {
@@ -60,52 +63,67 @@
     font-family: Figtree Regular;
   }
   @media screen and (max-width: 990px) {
+    .product-image-with-text {
+      padding: 5rem 0 !important;
+    }
     .product-image-with-text .image-with-text__grid {
       flex-direction: column !important;
       margin-bottom: 5rem;
     }
     .product-image-with-text .image-with-text__content-inner {
-      width: 100%;
+      width: 70%;
+      margin-bottom: 3rem;
     }
     .product-image-with-text .image-with-text__content {
       max-width: 100%;
       margin-top: 3rem;
     }
+    .product-image-with-text.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
+      padding-top: {{ section.settings.mobile_padding_top }}px !important;
+    }
+    .product-image-with-text.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
+      padding-bottom: {{ section.settings.mobile_padding_bottom }}px !important;
+    }
   }
 </style>
-<div class="page-width delivery-page-width product-image-with-text {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
-  {% if section.settings.title != blank %}
-    <h2 class="section-title fs-34">
-      {{ section.settings.title | escape }}
-    </h2>
-  {% endif %}
-  
-  <div class=" image-with-text">
-    {% for block in section.blocks %}
-    <div class="image-with-text__grid {% if block.settings.image_position == "right" %}image-with-text__grid--reverse{% endif %}">
-      {% assign image = 'pic' | append: forloop.index %}
-      {%- if product.metafields.custom[image] != blank -%}
-        <div class="image-with-text__media">
-            {{ product.metafields.custom[image] | image_url: width: 800 | image_tag:
-              loading: 'lazy',
-              width: product.metafields.custom[image].width,
-              height: product.metafields.custom[image].height,
-              class: 'image-with-text__image',
-              sizes: '(min-width: 750px) 50vw, 100vw',
-              widths: '400, 800, 1200'
-            }}
-        </div>
-      {%- endif -%}
-      <div class="image-with-text__content">
-        {% assign feature = 'feature' | append: forloop.index %}
-        {% assign description = 'description' | append: forloop.index %}
-        <div class="image-with-text__content-inner">
-          <h2 class="image-with-text__heading fs-34">{{ product.metafields.custom[feature] }}</h2>
-          <div class="image-with-text__text fs-16">{{ product.metafields.custom[description] }}</div>
+<div 
+  class="product-image-with-text color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" 
+  style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;"
+>
+  <div class="delivery-page-width">
+    {% if section.settings.title != blank %}
+      <h2 class="section-title fs-34">
+        {{ section.settings.title | escape }}
+      </h2>
+    {% endif %}
+    
+    <div class=" image-with-text">
+      {% for block in section.blocks %}
+      <div class="image-with-text__grid {% if block.settings.image_position == "right" %}image-with-text__grid--reverse{% endif %}">
+        {% assign image = 'pic' | append: forloop.index %}
+        {%- if product.metafields.custom[image] != blank -%}
+          <div class="image-with-text__media">
+              {{ product.metafields.custom[image] | image_url: width: 800 | image_tag:
+                loading: 'lazy',
+                width: product.metafields.custom[image].width,
+                height: product.metafields.custom[image].height,
+                class: 'image-with-text__image',
+                sizes: '(min-width: 750px) 50vw, 100vw',
+                widths: '400, 800, 1200'
+              }}
+          </div>
+        {%- endif -%}
+        <div class="image-with-text__content">
+          {% assign feature = 'feature' | append: forloop.index %}
+          {% assign description = 'description' | append: forloop.index %}
+          <div class="image-with-text__content-inner">
+            <h2 class="image-with-text__heading fs-34">{{ product.metafields.custom[feature] }}</h2>
+            <div class="image-with-text__text fs-16">{{ product.metafields.custom[description] }}</div>
+          </div>
         </div>
       </div>
+      {% endfor %}
     </div>
-    {% endfor %}
   </div>
 </div>
 
@@ -115,16 +133,63 @@
   "class": "section",
   "settings": [
     {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
       "type": "text",
       "id": "title",
       "label": "Section Title",
       "default": "Product Image With Text"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "label": "Mobile Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "label": "Mobile Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
     }
   ],
   "blocks": [
     {
       "type": "feature",
       "name": "Feature",
+      "limit": 3,
       "settings": [
         {
           "type": "select",

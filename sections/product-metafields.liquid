@@ -1,0 +1,17 @@
+{%- comment -%}
+  This section is used to return product metafields in JSON format
+{%- endcomment -%}
+
+<script type="application/json" data-product-metafields>
+  {
+    "rating": {{ product.metafields.reviews.rating | json }},
+    "rating_count": {{ product.metafields.reviews.rating_count | json }}
+  }
+</script>
+
+{% schema %}
+{
+  "name": "Product Metafields",
+  "settings": []
+}
+{% endschema %} 
