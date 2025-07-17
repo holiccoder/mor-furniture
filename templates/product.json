@@ -149,6 +149,19 @@
         "title": "More in Collection",
         "collection": "tina-test-collection",
         "padding_top": 0,
+        "padding_bottom": 100,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
+      }
+    },
+    "more_in_collection_mcjTRy": {
+      "type": "more-in-collection",
+      "name": "More in Collection",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "title": "More in Collection",
+        "collection": "tina-test-collection",
+        "padding_top": 0,
         "padding_bottom": 0,
         "mobile_padding_top": 0,
         "mobile_padding_bottom": 0
@@ -159,6 +172,7 @@
     "main",
     "related-products",
     "product_image_with_text_QLiM63",
-    "more_in_collection_48CJBq"
+    "more_in_collection_48CJBq",
+    "more_in_collection_mcjTRy"
   ]
 }
