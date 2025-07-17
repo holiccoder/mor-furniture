@@ -255,7 +255,7 @@
       ],
       "name": "Picture Wall",
       "settings": {
-        "color_scheme": "",
+        "color_scheme": "scheme-2",
         "title": "Picture Wall",
         "padding_top": 36,
         "padding_bottom": 36,
