@@ -166,6 +166,70 @@
         "mobile_padding_top": 40,
         "mobile_padding_bottom": 40
       }
+    },
+    "product_picture_wall_m9tCAE": {
+      "type": "product-picture-wall",
+      "blocks": {
+        "desktop_image_UgejFg": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/bac7ea44d850927b3306460d88c43b4380ed630e_1.jpg",
+            "link": ""
+          }
+        },
+        "desktop_image_wKkqUK": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/8fb1b2fa7cda94b1bcc0208bae213808a37fe55d.jpg",
+            "link": ""
+          }
+        },
+        "desktop_image_UicmWB": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/492c9cf7c4ddc28dc009b9b28d3c64379db68c35.jpg",
+            "link": ""
+          }
+        },
+        "desktop_image_DCBy8N": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/ad35a8508b36b652afdfdf4310dd6c8723374ab6.jpg",
+            "link": ""
+          }
+        },
+        "desktop_image_QBBYAh": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/c87e6c437c9d660c6bacf3948b70b135f379950d.jpg",
+            "link": ""
+          }
+        },
+        "desktop_image_x97CHR": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/7e9f6406f28558710eea5e68d6f305787f7d4b82.jpg",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "desktop_image_UgejFg",
+        "desktop_image_wKkqUK",
+        "desktop_image_UicmWB",
+        "desktop_image_DCBy8N",
+        "desktop_image_QBBYAh",
+        "desktop_image_x97CHR"
+      ],
+      "name": "Picture Wall",
+      "settings": {
+        "color_scheme": "",
+        "title": "Picture Wall",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
+      }
     }
   },
   "order": [
@@ -173,6 +237,7 @@
     "related-products",
     "product_image_with_text_QLiM63",
     "more_in_collection_48CJBq",
-    "more_in_collection_mcjTRy"
+    "more_in_collection_mcjTRy",
+    "product_picture_wall_m9tCAE"
   ]
 }
