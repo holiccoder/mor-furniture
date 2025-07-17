@@ -211,6 +211,34 @@
             "image": "shopify://shop_images/7e9f6406f28558710eea5e68d6f305787f7d4b82.jpg",
             "link": ""
           }
+        },
+        "mobile_image_7JHAxc": {
+          "type": "mobile_image",
+          "settings": {
+            "image": "shopify://shop_images/bac7ea44d850927b3306460d88c43b4380ed630e.jpg",
+            "link": ""
+          }
+        },
+        "mobile_image_ehKQV7": {
+          "type": "mobile_image",
+          "settings": {
+            "image": "shopify://shop_images/492c9cf7c4ddc28dc009b9b28d3c64379db68c35.jpg",
+            "link": ""
+          }
+        },
+        "mobile_image_EnR3iM": {
+          "type": "mobile_image",
+          "settings": {
+            "image": "shopify://shop_images/7e9f6406f28558710eea5e68d6f305787f7d4b82.jpg",
+            "link": ""
+          }
+        },
+        "mobile_image_DCtMDG": {
+          "type": "mobile_image",
+          "settings": {
+            "image": "shopify://shop_images/ad35a8508b36b652afdfdf4310dd6c8723374ab6.jpg",
+            "link": ""
+          }
         }
       },
       "block_order": [
@@ -219,7 +247,11 @@
         "desktop_image_UicmWB",
         "desktop_image_DCBy8N",
         "desktop_image_QBBYAh",
-        "desktop_image_x97CHR"
+        "desktop_image_x97CHR",
+        "mobile_image_7JHAxc",
+        "mobile_image_ehKQV7",
+        "mobile_image_EnR3iM",
+        "mobile_image_DCtMDG"
       ],
       "name": "Picture Wall",
       "settings": {
