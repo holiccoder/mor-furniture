@@ -132,8 +132,21 @@
       ],
       "name": "Product Image With Text",
       "settings": {
-        "color_scheme": "",
+        "color_scheme": "scheme-2",
         "title": "Product Image With Text",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
+      }
+    },
+    "more_in_collection_48CJBq": {
+      "type": "more-in-collection",
+      "name": "More in Collection",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "title": "More in Collection",
+        "collection": "tina-test-collection",
         "padding_top": 0,
         "padding_bottom": 0,
         "mobile_padding_top": 0,
@@ -144,6 +157,7 @@
   "order": [
     "main",
     "related-products",
-    "product_image_with_text_QLiM63"
+    "product_image_with_text_QLiM63",
+    "more_in_collection_48CJBq"
   ]
 }
