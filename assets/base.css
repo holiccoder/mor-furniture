@@ -43,13 +43,19 @@
   font-style: normal;
 }
 @font-face {
-  font-family: Figtree Bold;
+  font-family: Figtree;
   src: url(Figtree-Bold.ttf) format("opentype");
   font-weight: 700;
   font-style: normal;
 }
 @font-face {
-  font-family: Figtree Regular;
+  font-family: Figtree;
+  src: url(Figtree-Medium.ttf) format("opentype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: Figtree;
   src: url(Figtree-Regular.ttf) format("opentype");
   font-weight: 400;
   font-style: normal;
