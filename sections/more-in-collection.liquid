@@ -15,6 +15,7 @@
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     -webkit-overflow-scrolling: touch;
+    padding-bottom: 3rem;
   }
 
   .more-in-collection__card {
@@ -121,6 +122,36 @@
     text-decoration: underline;
     text-decoration-color: #333;
   }
+
+  /* 滚动条样式 */
+.more-in-collection__grid::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.more-in-collection__grid::-webkit-scrollbar-track {
+  background: red;
+  border-radius: 3px;
+}
+.more-in-collection__grid::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 4px;
+}
+.more-in-collection__grid::-webkit-scrollbar-thumb {
+  background: #5B6E72;
+  border-radius: 3px;
+}
+
+.more-in-collection__grid::-webkit-scrollbar-thumb:hover {
+  background: #8b989b;
+}
+
+/* Firefox 滚动条样式 */
+.more-in-collection__grid {
+  scrollbar-width: auto;
+  scrollbar-color: #5B6E72 transparent;
+}
+
   @media screen and (min-width: 1400px) {
     .more-in-collection__grid {
       grid-auto-columns: calc((100% - 10px) / 5);
@@ -164,7 +195,7 @@
   <div class="more-in-collection__inner delivery-page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
     <h2 class="more-in-collection__title fs-34">{{ section.settings.title }}</h2>
 
-    <div class="more-in-collection__grid">
+    <div class="more-in-collection__grid slider">
       {%- for product in collections[section.settings.collection].products -%}
         <div class="more-in-collection__card">
           <div class="more-in-collection__image-wrapper">
