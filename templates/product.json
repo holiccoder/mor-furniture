@@ -136,7 +136,7 @@
         "color_scheme": "scheme-2",
         "title": "Why You'll Love It",
         "padding_top": 0,
-        "padding_bottom": 0,
+        "padding_bottom": 100,
         "mobile_padding_top": 0,
         "mobile_padding_bottom": 0
       }
