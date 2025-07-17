@@ -137,8 +137,8 @@
         "title": "Why You'll Love It",
         "padding_top": 0,
         "padding_bottom": 100,
-        "mobile_padding_top": 0,
-        "mobile_padding_bottom": 0
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 40
       }
     },
     "more_in_collection_48CJBq": {
@@ -150,7 +150,7 @@
         "collection": "tina-test-collection",
         "padding_top": 0,
         "padding_bottom": 100,
-        "mobile_padding_top": 0,
+        "mobile_padding_top": 40,
         "mobile_padding_bottom": 0
       }
     },
@@ -162,9 +162,9 @@
         "title": "More in Collection",
         "collection": "tina-test-collection",
         "padding_top": 0,
-        "padding_bottom": 0,
-        "mobile_padding_top": 0,
-        "mobile_padding_bottom": 0
+        "padding_bottom": 100,
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 40
       }
     }
   },
