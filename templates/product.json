@@ -12,12 +12,9 @@
     "main": {
       "type": "main-product",
       "blocks": {
-        "vendor": {
-          "type": "text",
-          "settings": {
-            "text": "{{ product.vendor }}",
-            "text_style": "uppercase"
-          }
+        "stock_z3GCfD": {
+          "type": "stock",
+          "settings": {}
         },
         "title": {
           "type": "title",
@@ -60,7 +57,7 @@
         }
       },
       "block_order": [
-        "vendor",
+        "stock_z3GCfD",
         "title",
         "price",
         "variant_picker",
