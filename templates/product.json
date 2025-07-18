@@ -83,24 +83,6 @@
         "padding_bottom": 12
       }
     },
-    "related-products": {
-      "type": "related-products",
-      "settings": {
-        "heading": "You may also like",
-        "heading_size": "h2",
-        "products_to_show": 4,
-        "columns_desktop": 4,
-        "columns_mobile": "2",
-        "color_scheme": "scheme-1",
-        "image_ratio": "square",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "padding_top": 36,
-        "padding_bottom": 28
-      }
-    },
     "product_image_with_text_QLiM63": {
       "type": "product-image-with-text",
       "blocks": {
@@ -263,7 +245,6 @@
   },
   "order": [
     "main",
-    "related-products",
     "product_image_with_text_QLiM63",
     "more_in_collection_48CJBq",
     "more_in_collection_mcjTRy",
