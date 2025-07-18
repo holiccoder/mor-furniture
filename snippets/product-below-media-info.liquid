@@ -1,0 +1,13 @@
+<div class="product-below-media-info">
+    <details>
+        <summary>
+            Description
+            <span>
+                {{ 'icon-caret.svg' | inline_asset_content }}
+            </span>
+        </summary>
+        <div class="accordion__content rte">
+          {{ product.description | escape }}
+        </div>
+      </details>
+</div>

@@ -66,6 +66,7 @@ product-info {
 @media screen and (min-width: 990px) {
   .product__media-wrapper.thumbnail_layout_left media-gallery.product__column-sticky {
     display: flex;
+    flex-wrap: wrap;
   }
   .product__media-wrapper.thumbnail_layout_left media-gallery.product__column-sticky slider-component:not(.thumbnail-slider) {
     margin-left: 100px;
@@ -128,6 +129,13 @@ product-info {
     width: calc(45% - var(--grid-desktop-horizontal-spacing) / 2);
   }
 }
+
+/* product-below-media-info */
+.product-below-media-info {
+  order: 6;
+  width: 100%;
+}
+/* product-below-media-info end */
 
 /* Dynamic checkout */
 
@@ -356,6 +364,7 @@ a.product__text {
 }
 .product__info-container .price--on-sale .price-item--regular {
   margin-top; 10px;
+  color: #B0B0B0;
 }
 @media screen and (min-width: 769px) {
   .product__info-container {
