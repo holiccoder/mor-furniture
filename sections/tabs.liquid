@@ -12,7 +12,7 @@
 .section--tabs {
     font-weight: 700;
     font-size: 34px;
-    line-height: 56px;
+    line-height: 1.6em;
     text-align: center;
 }
 
@@ -41,6 +41,14 @@
     left: 0;
 }
 
+@media (max-width: 990px) {
+    .section--tabs {
+        font-size: 20px;
+    }
+    .section--tabs .tab-item.active::before {
+        height: 6px;
+    }
+} 
 {%- endstyle -%}
 <div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
     <div class="delivery-page-width">
