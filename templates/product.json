@@ -120,6 +120,15 @@
         "mobile_padding_bottom": 40
       }
     },
+    "product_info_table_Ber7je": {
+      "type": "product-info-table",
+      "name": "Product Info Table",
+      "settings": {
+        "color_schema": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "more_in_collection_48CJBq": {
       "type": "more-in-collection",
       "name": "More in Collection",
@@ -246,6 +255,7 @@
   "order": [
     "main",
     "product_image_with_text_QLiM63",
+    "product_info_table_Ber7je",
     "more_in_collection_48CJBq",
     "more_in_collection_mcjTRy",
     "product_picture_wall_m9tCAE"
