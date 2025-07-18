@@ -9,9 +9,87 @@
     padding-bottom: {{ section.settings.padding_bottom }}px;
   }
 }
+.section--tabs {
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 56px;
+    text-align: center;
+}
+
+.section--tabs__content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.section--tabs .tab-item {
+    position: relative;
+    width: 50%;
+    color: #344054;
+    cursor: pointer;
+    padding-bottom: 18px;
+}
+
+.section--tabs .tab-item.active::before {
+    position: absolute;
+    content: '';
+    width: 100%;
+    height: 8px;
+    border-radius: 30px;
+    background: #5B6E72;
+    bottom: 0;
+    left: 0;
+}
 {%- endstyle -%}
 <div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    <div class="delivery-page-width">
+        <tab class="section--tabs__content">
+            {% for block in section.blocks %}
+                {% if block.settings.tab_title %}
+                    <div 
+                        class="tab-item {% if forloop.index == 1 %}active{% endif %}"
+                        data-tab-id="{{ tab_id | handle }}"
+                    >
+                        {{ block.settings.tab_title }}
+                    </div>
+                {% endif %}
+            {% endfor %}
+        </tab>
+    </div>
 </div>
+
+{%- javascript -%}
+customElements.define("tab", class extends HTMLElement {
+    constructor() {
+        super();
+        this.tabs = this.querySelectorAll('.section--tabs .tab-item');
+        this.tabs.forEach(tab => {
+            tab.addEventListener('click', this.tabClick.bind(this));
+        });
+    }
+
+    tabClick(tab) {
+      this.tabs.forEach(tab => tab.classList.remove('active'));
+      tab.classList.add('active');
+      const tabId = tab.getAttribute('data-tab-id');
+      const content = document.getElementById(tabId);
+      if (content) {
+        content.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    hideAllTargets(){
+      const targets = document.querySelectorAll(".tab-section-target");
+      targets.forEach(item => {
+        const targetSection = item.closest(".shopify-section");
+        if(!targetSection) return;
+        targetSection.style.display = "none";
+      });
+    }
+})
+
+{% endjavascript %}
+
 {% schema %}
  {
   "name": "tabs",
@@ -47,6 +125,7 @@
   "blocks": [{
     "name": "Tab",
     "type": "tab",
+    "limit": 2,
     "settings": [{
         "type": "text",
         "id": "tab_title",
