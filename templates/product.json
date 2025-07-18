@@ -290,6 +290,22 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "17528194369031857f": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_ffKxDm": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_ffKxDm"
+      ],
+      "settings": {
+        "link_to_sub_nav": "",
+        "include_margins": true
+      }
     }
   },
   "order": [
@@ -300,6 +316,7 @@
     "more_in_collection_48CJBq",
     "more_in_collection_mcjTRy",
     "product_picture_wall_m9tCAE",
-    "tabs_VmegzB"
+    "tabs_VmegzB",
+    "17528194369031857f"
   ]
 }
