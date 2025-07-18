@@ -304,6 +304,7 @@
       ],
       "settings": {
         "link_to_sub_nav": "",
+        "link_to_tab": "customer_reviews",
         "include_margins": true
       }
     },
