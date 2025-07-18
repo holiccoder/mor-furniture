@@ -19,9 +19,15 @@
   {% if section.settings.link_to_sub_nav != blank %}
     pdp-subnavigation-item 
   {% endif %}
+  {% if section.settings.link_to_tab %}
+   tab-section-target
+  {% endif %}
   "
   {% if section.settings.link_to_sub_nav != blank %}
     data-subnavigation-target="{{ section.settings.link_to_sub_nav | handle }}"
+  {% endif %}
+  {% if section.settings.link_to_tab %}
+    data-tab-target="{{ section.settings.link_to_tab | handle }}"
   {% endif %}
 >
   <div class="collapsible-content collapsible-{{ section.settings.layout }}-layout isolate{% if section.settings.layout == 'section' %} page-width{% elsif section.settings.layout == 'none' %} content-container content-container--full-width{% endif %}">
@@ -130,6 +136,11 @@
       "type": "text",
       "id": "link_to_sub_nav",
       "label": "Link to subnavigation"
+    },
+    {
+      "type": "text",
+      "id": "link_to_tab",
+      "label": "Link to tab"
     },
     {
       "type": "text",
