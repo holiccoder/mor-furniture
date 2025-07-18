@@ -1,0 +1,65 @@
+{%- style -%}
+.section-{{ section.id }}-padding {
+  padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+  padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+}
+@media screen and (min-width: 750px) {
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+}
+{%- endstyle -%}
+<div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+</div>
+{% schema %}
+ {
+  "name": "tabs",
+  "class": "section--tabs",
+  "settings": [
+      {
+        "type": "color_scheme",
+        "id": "color_schema",
+        "label": "Color Schema",
+        "default": "background-1",
+      },
+      {
+        "type": "range",
+        "id": "padding_top",
+        "label": "Padding Top",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "default": 36
+      },
+      {
+        "type": "range",
+        "id": "padding_bottom",
+        "label": "Padding Bottom",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "default": 36
+      }
+    ],
+  "blocks": [{
+    "name": "Tab",
+    "type": "tab",
+    "settings": [{
+        "type": "text",
+        "id": "tab_title",
+        "label": "Tab Title"
+    },{
+        "type": "text",
+        "id": "tab_id",
+        "label": "Tab id",
+        "info": "No spaces, use dashes instead"
+    }]
+}],
+  "presets": [
+      {"name": "tabs"}
+   ],
+ }
+{% endschema %}
