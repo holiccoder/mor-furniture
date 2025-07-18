@@ -86,10 +86,12 @@ product-info {
     max-width: var(--thumbnail-height);
     overflow: hidden;
     margin-right: 26px;
+    padding: 14px 0;
   }
   .product__media-wrapper.thumbnail_layout_left .thumbnail-list.slider--tablet-up .thumbnail-list__item.slider__slide {
     width: 90px;
     transform: rotate(-90deg);
+    margin-right: -10px;
   }
   .product__media-wrapper.thumbnail_layout_left .slide-count {
     display: block;
@@ -973,7 +975,7 @@ a.product__text {
 
 .thumbnail-list {
   flex-wrap: wrap;
-  grid-gap: 1rem;
+  /* grid-gap: 1rem; */
 }
 
 /* Fix to show some space at the end of our sliders in all browsers to be applied on thumbnails */
@@ -1221,7 +1223,7 @@ a.product__text {
 .thumbnail-list__item::before {
   content: "";
   display: block;
-  padding-bottom: 100%;
+  padding-bottom: 75%;
 }
 
 .product:not(.featured-product) .product__view-details {
