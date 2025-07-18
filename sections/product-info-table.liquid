@@ -9,13 +9,89 @@
     padding-bottom: {{ section.settings.padding_bottom }}px;
   }
 }
+
+.section--product-info-table .section-content {
+    background: #fff;
+    padding: 5.5% 4%;
+    color: #434341;
+}
+.section--product-info-table .info-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 14px;
+    border-top: 1px solid #EFEBE180;
+    border-left: 1px solid #EFEBE180;
+    border-right: 1px solid #EFEBE180;
+}
+
+.section--product-info-table .info-bottom__title {
+    background: #EFEBE180;
+    padding: 12px 26px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1em;
+    border: 1px solid #E4E4E4;
+}
+
+.section--product-info-table .info-bottom__item {
+    display: flex;
+    width: 50%;
+    justify-content: space-between;
+    border-bottom: 1px solid #EFEBE180;
+}
+.section--product-info-table .info-bottom__item > * {
+    padding: 10px 26px;
+}
+.section--product-info-table .info-bottom__item-title {
+    font-weight: 700;
+}
+.section--product-info-table .info-bottom__item-value{
+    font-weight: 500;
+    width: 50%;
+}
 {%- endstyle -%}
+
+{% liquid
+    assign attrs = 'ADJ_FOUNDATION,ADJ_FOUND_FOOT_LIFT,ADJ_FOUND_HEAD_LIFT,ARM_HEIGHT,ARM_TYPE,ARM_WIDTH,BASE,BED_TYPE,BLUETOOTH,COMP_ADJ_FOUND,CONSOLE,CORD_MGMT_HOLES,COUNTRY,CUP,DEPTH,DESIGN1,DRAWERS,DRAWER_COMP,DRAWER_GLIDE,DRAWER_GLIDE2,DRAWER_JOINT,FABRIC_TYPE,FLR_CLEARANCE_HT,FOAM_DENSITY,FRAME,FRAME2,HEIGHT,JOINT,LADDER_INCL,LEAF,LEAF_SIZE,LEAF_TYPE,LEG_COLOR,LEG_HEIGHT,LEG_MATERIAL,LEG_TYPE,LIGHTING,MATERIAL,MATTRESS_INCL,MATTRESS_TYPE,MAX_WEIGHT,MOTION_MECH_TYPE,MOTION_MECH_TYPE2,MOTION_TYPE2,PRODUCT_CARE,PRODUCT_FEATURES,PRODUCT_FINISH,RECLINERS,REVERSIBLE_CHAISE,SEAT_BACK_COMP,SEAT_BACK_HEIGHT,SEAT_DEPTH,SEAT_SUPPORT,SEAT_TYPE,SLEEPER_SOFA,SMART,SPECIAL_NOTES,SUSPENSION_SYS,TABLE_BASE,TABLE_TOP_MTRL,THROW_PILLOWS,TOP_TYPE,USB_PORTS,WALL_HUG,WARRANTY,WEIGHT,WIDTH,WIRELESS_CHARGING,WIRELESS_REMOTE,ZIPPER'
+    assign attrs_array = attrs | split: ','
+    assign actual_attr_number = 0
+%}
 <div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    <div class="delivery-page-width">
+        <h2 class="section-title2">Product Details</h2>
+        <div class="section-content">
+            <div class="info-bottom__title">Other Info</div>
+            <div class="info-bottom">
+                {% for attr in attrs_array %}
+                    {% liquid
+                        assign attr_handle = attr | handleize
+                        assign attr_title = attr | replace: '_', ' ' | capitalize
+                        assign attr_value = product.metafields.custom[attr_handle]
+                    %}
+                    {% if attr_value != blank %}
+                        {% assign actual_attr_number = actual_attr_number | plus: 1 %}
+                        <div class="info-bottom__item">
+                            <div class="info-bottom__item-title">{{ attr_title }}</div>
+                            <div class="info-bottom__item-value">{{ attr_value }}</div>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+                {% assign actual_attr_number_modulo  = actual_attr_number | modulo: 2 %}
+                {% if actual_attr_number > 0 and  actual_attr_number_modulo > 0 %}
+                    <div class="info-bottom__item small:hide">
+                        <div class="info-bottom__item-title">&nbsp;</div>
+                        <div class="info-bottom__item-value">&nbsp;</div>
+                    </div>
+                {% endif %}
+            </div>
+
+        </div>
+    </div>
 </div>
 {% schema %}
  {
   "name": "Product Info Table",
-  "class": "product-info-table",
+  "class": "section--product-info-table",
   "settings": [
       {
         "type": "color_scheme",

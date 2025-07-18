@@ -25,7 +25,8 @@
         data-subnavigation-target="{{ section.settings.link_to_sub_nav | handle }}"
     {% endif %}
 >
-    <div class="page-width">
+    <div class="delivery-page-width">
+        <h2 class="section-title2">Product Dimensions</h2>
         <div class="info-top">
             <div class="info-top__left">
                 {% for y in (1..3) %}
@@ -49,30 +50,6 @@
                     width="100%" height="auto"
                 >
             </div>
-            {% endif %}
-        </div>
-        <div class="info-bottom__title">Other Info</div>
-        <div class="info-bottom">
-            {% for attr in attrs_array %}
-                {% liquid
-                    assign attr_handle = attr | handleize
-                    assign attr_title = attr | replace: '_', ' ' | capitalize
-                    assign attr_value = product.metafields.custom[attr_handle]
-                %}
-                {% if attr_value != blank %}
-                    {% assign actual_attr_number = actual_attr_number | plus: 1 %}
-                    <div class="info-bottom__item">
-                        <div class="info-bottom__item-title">{{ attr_title }}</div>
-                        <div class="info-bottom__item-value">{{ attr_value }}</div>
-                    </div>
-                {% endif %}
-            {% endfor %}
-            {% assign actual_attr_number_modulo  = actual_attr_number | modulo: 2 %}
-            {% if actual_attr_number > 0 and  actual_attr_number_modulo > 0 %}
-                <div class="info-bottom__item small:hide">
-                    <div class="info-bottom__item-title">&nbsp;</div>
-                    <div class="info-bottom__item-value">&nbsp;</div>
-                </div>
             {% endif %}
         </div>
     </div>

@@ -50,8 +50,14 @@
 }
 @font-face {
   font-family: Figtree;
-  src: url(Figtree-Medium.ttf) format("opentype");
+  src: url(Figtree-SemiBold.ttf) format("opentype");
   font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: Figtree;
+  src: url(Figtree-Medium.ttf) format("opentype");
+  font-weight: 500;
   font-style: normal;
 }
 @font-face {
