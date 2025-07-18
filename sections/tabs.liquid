@@ -40,41 +40,50 @@
     bottom: 0;
     left: 0;
 }
+.tab-section-target {
+    display: none;
+}
 {%- endstyle -%}
 <div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
     <div class="delivery-page-width">
-        <tab class="section--tabs__content">
+        <custom-tab class="section--tabs__content">
             {% for block in section.blocks %}
                 {% if block.settings.tab_title %}
                     <div 
                         class="tab-item {% if forloop.index == 1 %}active{% endif %}"
-                        data-tab-id="{{ tab_id | handle }}"
+                        data-tab-id="{{ block.settings.tab_id | handle }}"
                     >
                         {{ block.settings.tab_title }}
                     </div>
                 {% endif %}
             {% endfor %}
-        </tab>
+        </custom-tab>
     </div>
 </div>
 
 {%- javascript -%}
-customElements.define("tab", class extends HTMLElement {
+customElements.define("custom-tab", class extends HTMLElement {
     constructor() {
         super();
         this.tabs = this.querySelectorAll('.section--tabs .tab-item');
         this.tabs.forEach(tab => {
-            tab.addEventListener('click', this.tabClick.bind(this));
+            tab.addEventListener('click', this.tabClick.bind(this, tab));
         });
+
+        this.tabClick.bind(this, this.tabs[0])
     }
 
     tabClick(tab) {
       this.tabs.forEach(tab => tab.classList.remove('active'));
       tab.classList.add('active');
       const tabId = tab.getAttribute('data-tab-id');
-      const content = document.getElementById(tabId);
+      const content = document.querySelector(`.tab-section-target [data-tab-target=${tabId}]`);
       if (content) {
-        content.scrollIntoView({ behavior: 'smooth' });
+        this.hideAllTargets()
+        const targetSection = content.closest(".shopify-section");
+        if (targetSection) {
+          targetSection.style.display = "block";
+        }
       }
     }
 

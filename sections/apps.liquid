@@ -2,9 +2,15 @@
   {% if section.settings.link_to_sub_nav != blank %}
     pdp-subnavigation-item 
   {% endif %}
+  {% if section.settings.link_to_tab %}
+   tab-section-target
+  {% endif %}
   "
   {% if section.settings.link_to_sub_nav != blank %}
     data-subnavigation-target="{{ section.settings.link_to_sub_nav | handle }}"
+  {% endif %}
+  {% if section.settings.link_to_tab %}
+    data-tab-target="{{ section.settings.link_to_tab | handle }}"
   {% endif %}
 >
   {%- for block in section.blocks -%}
@@ -26,6 +32,11 @@
       "type": "text",
       "id": "link_to_sub_nav",
       "label": "Link to subnavigation"
+    },
+    {
+      "type": "text",
+      "id": "link_to_tab",
+      "label": "Link to tab"
     },
     {
       "type": "checkbox",
