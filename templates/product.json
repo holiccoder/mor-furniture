@@ -357,6 +357,7 @@
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
         "link_to_sub_nav": "",
+        "link_to_tab": "Q_A",
         "caption": "",
         "heading": "",
         "heading_size": "h1",
