@@ -50,6 +50,7 @@
     },
     "product-grid": {
       "type": "main-collection-product-grid",
+      "disabled": true,
       "settings": {
         "products_per_page": 16,
         "columns_desktop": 4,
@@ -65,6 +66,27 @@
         "filter_type": "vertical",
         "enable_sorting": true,
         "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "main_collection_product_grid_new1_pnK8NK": {
+      "type": "main-collection-product-grid_new1",
+      "name": "Main Collection New1",
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "padding_top": 36,
         "padding_bottom": 36
       }
     },
@@ -357,6 +379,7 @@
     "image_banner_w66Xty",
     "banner",
     "product-grid",
+    "main_collection_product_grid_new1_pnK8NK",
     "widget_more_links_rj69gj",
     "widget_collection_product_n7eV8L",
     "widget_recommended_product_fBGaJL",
