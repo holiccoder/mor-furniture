@@ -66,6 +66,7 @@ product-info {
 @media screen and (min-width: 990px) {
   .product__media-wrapper.thumbnail_layout_left media-gallery.product__column-sticky {
     display: flex;
+    flex-wrap: wrap;
   }
   .product__media-wrapper.thumbnail_layout_left media-gallery.product__column-sticky slider-component:not(.thumbnail-slider) {
     margin-left: 100px;
@@ -86,10 +87,12 @@ product-info {
     max-width: var(--thumbnail-height);
     overflow: hidden;
     margin-right: 26px;
+    padding: 14px 0;
   }
   .product__media-wrapper.thumbnail_layout_left .thumbnail-list.slider--tablet-up .thumbnail-list__item.slider__slide {
     width: 90px;
     transform: rotate(-90deg);
+    margin-right: -10px;
   }
   .product__media-wrapper.thumbnail_layout_left .slide-count {
     display: block;
@@ -126,6 +129,13 @@ product-info {
     width: calc(45% - var(--grid-desktop-horizontal-spacing) / 2);
   }
 }
+
+/* product-below-media-info */
+.product-below-media-info {
+  order: 6;
+  width: 100%;
+}
+/* product-below-media-info end */
 
 /* Dynamic checkout */
 
@@ -292,11 +302,12 @@ a.product__text {
 
 .product__title {
   word-break: break-word;
-  margin-bottom: 1.5rem;
+  margin-bottom: 24px;
 
   h1 {
+    font-family: var(--font-body-family);
     font-size: 19px;
-    font-weight: 500;
+    font-weight: 600;
     line-height: 1.3;
   }
 }
@@ -328,7 +339,14 @@ a.product__text {
 .product .price__container {
   margin-bottom: 1.8rem;
   line-height: 1;
-  width: 100%;
+  max-width: 276px;
+}
+
+.product__info-wrapper .price__container .price-item--last {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: #35454E;
 }
 
 .product .price dl {
@@ -344,7 +362,10 @@ a.product__text {
   padding: 30px;
   background: #fff;
 }
-
+.product__info-container .price--on-sale .price-item--regular {
+  margin-top; 10px;
+  color: #B0B0B0;
+}
 @media screen and (min-width: 769px) {
   .product__info-container {
    
@@ -352,7 +373,9 @@ a.product__text {
 
   .product__info-container .price--on-sale .price-item--regular {
     font-size: 1.5rem;
+    font-size: 18px;
   }
+  
 
   .product__info-container > *:first-child {
     margin-top: 0;
@@ -961,7 +984,7 @@ a.product__text {
 
 .thumbnail-list {
   flex-wrap: wrap;
-  grid-gap: 1rem;
+  /* grid-gap: 1rem; */
 }
 
 /* Fix to show some space at the end of our sliders in all browsers to be applied on thumbnails */
@@ -1209,7 +1232,7 @@ a.product__text {
 .thumbnail-list__item::before {
   content: "";
   display: block;
-  padding-bottom: 100%;
+  padding-bottom: 75%;
 }
 
 .product:not(.featured-product) .product__view-details {

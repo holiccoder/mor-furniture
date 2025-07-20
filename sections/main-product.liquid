@@ -134,7 +134,7 @@
                       {% comment %} <span class="svg-wrapper">
                         {{- 'icon-inventory-status.svg' | inline_asset_content -}}
                       </span> {% endcomment %}
-                      {{- 'products.product.inventory_in_stock' | t -}}
+                      {{- 'products.product.inventory_in_stock' | t -}}!
                     </div>
                   {% elsif product.selected_or_first_available_variant.inventory_policy == 'continue' -%}
                     <div class="in_stock">

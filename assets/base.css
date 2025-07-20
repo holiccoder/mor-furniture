@@ -50,8 +50,14 @@
 }
 @font-face {
   font-family: Figtree;
-  src: url(Figtree-Medium.ttf) format("opentype");
+  src: url(Figtree-SemiBold.ttf) format("opentype");
   font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: Figtree;
+  src: url(Figtree-Medium.ttf) format("opentype");
+  font-weight: 500;
   font-style: normal;
 }
 @font-face {
@@ -4209,5 +4215,24 @@ common-swiper {
   .about-us-page-width {
     max-width: 90%;
     width: 90%;
+  }
+}
+
+.section-title2 {
+  margin-bottom: 3rem;
+  text-align: left;
+  color: #344054;
+  font-size: 34px;
+}
+
+@media screen and (min-width: 1440px) and (max-width: 1799px) {
+  .section-title2 {
+      font-size: 25px;
+  }
+}
+
+@media screen and (max-width: 1439px) {
+  .section-title2 {
+      font-size: 19px;
   }
 }

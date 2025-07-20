@@ -100,9 +100,9 @@
           <span>
             <s class="price-item price-item--regular">
               {% if settings.currency_code_enabled %}
-                ({{ compare_at_price | money_with_currency }})
+                {{ compare_at_price | money_with_currency }}
               {% else %}
-                ({{ compare_at_price | money }})
+                {{ compare_at_price | money }}
               {% endif %}
             </s>
           </span>
@@ -134,7 +134,9 @@
     {%- endif -%}
     {%- if show_saving and compare_at_price > price -%}
       <div class="price-saving">
-        <span class="svg-wrapper">{{ 'icon-saving.svg' | inline_asset_content }}</span>
+        <span class="svg-wrapper">
+          <img src="{{ 'icon-discount.png' | asset_url }}">
+        </span>
         <div class="price-saving-info">You Save <span data-saving-percent>17%</span> (<span data-saving-amount>$405</span>)</div>
       </div>
     {%- endif -%}

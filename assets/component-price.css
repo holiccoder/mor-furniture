@@ -120,11 +120,11 @@
   color: #fff;
   gap: 1.2rem;
   align-items: center;
-  border-radius: 4rem;
+  border-radius: 8px;
   margin-bottom: 0.8rem;
   justify-content: center;
   padding: 5px 3rem 5px 2rem;
-  background-color: rgb(var(--color-foreground));
+  background-color: #5A6E72;
 
   .svg-wrapper {
     width: 2rem;
