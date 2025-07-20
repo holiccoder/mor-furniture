@@ -107,6 +107,9 @@
     height: 3rem;
     border-radius: 4px;
   }
+  .more-in-collection__quicklook:hover {
+    text-decoration: underline;
+  }
   .more-in-collection .rating-star {
     display: inline-block;
   }
@@ -125,31 +128,31 @@
 
   /* 滚动条样式 */
 .more-in-collection__grid::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 8px !important;
+  height: 8px !important;
 }
 
 .more-in-collection__grid::-webkit-scrollbar-track {
-  background: red;
+  background:  #5B6E72 !important;
   border-radius: 3px;
 }
 .more-in-collection__grid::-webkit-scrollbar-track {
-  background: transparent;
+  background: transparent !important;
   border-radius: 4px;
 }
 .more-in-collection__grid::-webkit-scrollbar-thumb {
-  background: #5B6E72;
+  background: #5B6E72 !important;
   border-radius: 3px;
 }
 
 .more-in-collection__grid::-webkit-scrollbar-thumb:hover {
-  background: #8b989b;
+  background: #8b989b !important;
 }
 
 /* Firefox 滚动条样式 */
 .more-in-collection__grid {
-  scrollbar-width: auto;
-  scrollbar-color: #5B6E72 transparent;
+  scrollbar-width: auto !important;
+  scrollbar-color: #5B6E72 transparent !important;
 }
 
   @media screen and (min-width: 1400px) {
@@ -234,7 +237,7 @@
                       assign decimal = product.metafields.reviews.rating.value.rating | modulo: 1
                       if decimal >= 0.3 and decimal <= 0.7
                         assign rating_decimal = 0.5
-                      elsif decimal > 0.7
+                      elsif decimal > 0.7 
                         assign rating_decimal = 1
                       endif
                     %}
@@ -245,7 +248,9 @@
                   </div>
                 {% endif %}
               </div>
-              <a href="{{ product.url }}"><button class="more-in-collection__quicklook quick-view-btn fs-14">View</button></a>
+              <quick-view data-product-url="{{ product.url }}">
+                <button class="more-in-collection__quicklook">Quicklook</button>
+              </quick-view>
             </div>
           </div>
         </div>

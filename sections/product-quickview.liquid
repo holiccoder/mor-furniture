@@ -1,0 +1,66 @@
+{% style %}
+[data-drawer="quick-view-drawer"] {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none !important;
+  z-index: 998;
+}
+[data-drawer="quick-view-drawer"].show {
+  display: block !important;
+  background: rgba(0, 0, 0, 0.5);
+}
+[data-drawer="quick-view-drawer"] .thumbnail-slider {
+  --thumbnail-height: 100% !important;
+}
+[data-drawer="quick-view-drawer"] .slider-button {
+  display: block !important;
+}
+[data-drawer="quick-view-drawer"] .product__media-icon {
+  display: none !important;
+}
+.quickview-modal {
+  position: absolute;
+  width: 90%;
+  max-width: 1200px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  padding: 20px;
+  min-height: 600px;
+}
+
+.quickview-modal[open] {
+  display: block;
+}
+
+.quickview-modal__close {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  font-size: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.quickview-modal .page-width {
+  background: white;
+}
+{% endstyle %}
+
+<quickview-modal data-drawer="quick-view-drawer" data-section-id="{{ section.id }}">
+  <div class="quickview-modal__overlay"></div>
+  <div class="quickview-modal" role="dialog" aria-modal="true">
+    <div class="quickview-modal__header">
+      <button class="quickview-modal__close" data-drawer-close aria-label="Close">
+        <span class="svg-wrapper">
+          {{- 'icon-close.svg' | inline_asset_content -}}
+        </span>
+      </button>
+    </div>
+    <div class="quickview-modal__content"></div>
+  </div>
+</quickview-modal>
