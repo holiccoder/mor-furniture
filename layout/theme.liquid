@@ -328,21 +328,12 @@
 
     {% sections 'footer-group' %}
 
+    {% section "product-quickview" %}
+
     <ul hidden>
       <li id="a11y-refresh-page-message">{{ 'accessibility.refresh_page' | t }}</li>
       <li id="a11y-new-window-message">{{ 'accessibility.link_messages.new_window' | t }}</li>
-    </ul>
-
-
-
-    {% comment %} quick-view弹窗 {% endcomment %}
-    <div id="quick-view-modal" style="display: none;">
-      <div class="overlay" onclick="closeQuickView()"></div>
-      <div class="modal-content"></div>
-    </div>
-
-
-    
+    </ul>    
     <script>
       window.shopUrl = '{{ request.origin }}';
       window.routes = {

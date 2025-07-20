@@ -2542,3 +2542,59 @@ class ExpandableText extends HTMLElement {
 }
 
 customElements.define('expandable-text', ExpandableText);
+
+// 添加快速查看按钮的处理
+class Quickview extends HTMLElement {
+  constructor() {
+    super();
+    this.selector = '[data-drawer="quick-view-drawer"]';
+    this.drawer = document.querySelector(this.selector);
+    if (!this.drawer) return;
+    this.data_close_drawer = this.drawer.querySelector('[data-drawer-close]');
+    this.data_close_drawer.addEventListener('click', this.close.bind(this));
+    this.addEventListener('click', this.onClick.bind(this));
+  }
+
+  onClick(event) {
+    event.preventDefault();
+    this.fetchProduct();
+  }
+
+  open() {
+    if (this.drawer) {
+      setTimeout(() => {
+        this.drawer.classList.add('show');
+      }, 200);
+      setTimeout(() => {
+        this.drawer.classList.add('shadow');
+        document.body.style.overflow = 'hidden';
+        this.data_close_drawer.tabIndex = 0;
+        this.drawer.querySelector('[data-drawer-close]').focus();
+        this.drawer.querySelector(".thumbnail-slider").style.setProperty('--thumbnail-height', '100% !important');
+
+      }, 600);
+      this.drawer.style.display = 'flex';
+    }
+  }
+  close() {
+    this.drawer.classList.remove('show');
+    document.body.style.overflow = 'auto';
+
+  }
+  fetchProduct() {
+    const sectionId = document.querySelector(".main-product-section").dataset.section;
+    const sectionUrl = `${this.dataset.productUrl}?section_id=${sectionId}`;
+
+    fetch(sectionUrl)
+      .then((response) => response.text())
+      .then((responseText) => {
+        // const productElement = new DOMParser().parseFromString(responseText, 'text/html').querySelector(this.selector);
+        this.drawer.querySelector('.quickview-modal__content').innerHTML = responseText;
+        this.open();
+      })
+      .catch((error) => {
+        console.info('Error fetching or parsing product content:', error);
+      });
+  }
+}
+customElements.define('quick-view', Quickview);
