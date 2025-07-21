@@ -1,5 +1,5 @@
 <div class="product-below-media-info">
-    <details>
+    <details open>
         <summary>
             Description
             <span>
@@ -11,36 +11,48 @@
         </div>
       </details>
 </div>
-<div class="product-below-media-info">
-    <details>
-        <summary>
-            Shipping & Returns
-            <span>
-                {{ 'icon-caret.svg' | inline_asset_content }}
-            </span>
-        </summary>
-        <div class="product-below-media-info__content rte">
-          {% for block in section.blocks %}
-            {% if block.type == 'shipping_and_returns' %}
+
+{% for block in section.blocks %}
+    {% if block.type == 'shipping_and_returns' %}
+    <div class="product-below-media-info">
+        <details open>
+            <summary>
+                Shipping & Returns
+                <span>
+                    {{ 'icon-caret.svg' | inline_asset_content }}
+                </span>
+            </summary>
+            <div class="product-below-media-info__content shipping-and-returns rte">
                 {% for index in (1..4) %}
                     <div class="product-below-media-info__content--item">
                         <div class="product-below-media-info__content--item-title">
-                            {% assign image_index = 'image' | append: index %}
-                            {{ image_index }}
-                            {% comment %} {% assign block_img = block.settings[image_index] %} {% endcomment %}
-                            {% comment %} <img src="{{ block_img | image_url: width: 100 }}" 
-                                alt="{{ block.settings["title" | append: index] }}" 
+                            {% liquid
+                                assign image_index = 'image' | append: index 
+                                assign title_index = "title" | append: index
+                                assign link_index = "link" | append: index
+                                assign content_index = "content" | append: index
+                            %}
+                            {% assign block_img = block.settings[image_index] %}
+                            {% if block_img != blank %}
+                            <img src="{{ block_img | image_url: width: 100 }}" 
+                                alt="{{ block.settings[title_index] }}" 
                                 class="product-below-media-info__content--item-image"
                                 width="auto"
                                 height="24"
-                            /> {% endcomment %}
-                            {% comment %} <span>{{ block.settings["title" | append: index] }}</span> {% endcomment %}
-                            {% comment %} <a href="{{ block.settings['link' | append: index] }}"></a> {% endcomment %}
+                            />
+                            {% endif %}
+                            <span>{{ block.settings[title_index] }}</span>
+                            {% if block.settings[link_index] %}
+                                <a href="{{ block.settings[link_index] }}">Learn More</a>
+                            {% endif %}
+                        </div>
+                        <div class="product-below-media-info__content--item-content">
+                            {{ block.settings[content_index] }}
                         </div>
                     </div>
                 {% endfor %}
-            {% endif %}
-          {% endfor %}
-        </div>
-    </details>
-</div>
+            </div>
+        </details>
+    </div>
+    {% endif %}
+{% endfor %}
