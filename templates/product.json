@@ -15,9 +15,18 @@
         "shipping_and_returns_nWF8Fk": {
           "type": "shipping_and_returns",
           "settings": {
-            "text1": "White Glove Delivery",
+            "title1": "White Glove Delivery",
             "link1": "",
-            "content1": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee."
+            "content1": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee.",
+            "title2": "Returns",
+            "link2": "",
+            "content2": "We accept returns within 30 days of purchase. Please contact us for more information.",
+            "title3": "Returns",
+            "link3": "",
+            "content3": "We accept returns within 30 days of purchase. Please contact us for more information.",
+            "title4": "Shipping",
+            "link4": "",
+            "content4": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee."
           }
         },
         "stock_z3GCfD": {
@@ -59,6 +68,7 @@
         },
         "share": {
           "type": "share",
+          "disabled": true,
           "settings": {
             "share_label": "Share"
           }
