@@ -437,6 +437,12 @@ a.product__text {
 .product__info-container .price--on-sale .price-item--regular {
   margin-top; 10px;
   color: #B0B0B0;
+  font-weight: 400;
+  display: block;
+}
+.product__info-container .price.price--large.price--on-sale {
+  max-width: 300px;
+
 }
 @media screen and (min-width: 769px) {
   .product__info-container {
