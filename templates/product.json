@@ -12,6 +12,14 @@
     "main": {
       "type": "main-product",
       "blocks": {
+        "shipping_and_returns_nWF8Fk": {
+          "type": "shipping_and_returns",
+          "settings": {
+            "text1": "White Glove Delivery",
+            "link1": "",
+            "content1": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee."
+          }
+        },
         "stock_z3GCfD": {
           "type": "stock",
           "settings": {}
@@ -57,6 +65,7 @@
         }
       },
       "block_order": [
+        "shipping_and_returns_nWF8Fk",
         "stock_z3GCfD",
         "title",
         "price",
