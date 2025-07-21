@@ -156,7 +156,7 @@
                   </a>
                 </div>
               {%- when 'price' -%}
-                <div class="small:hide" id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
+                <div class="wyw-product-info_price small:hide" id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
                   {%- render 'price',
                     product: product,
                     use_variant: true,
@@ -164,6 +164,12 @@
                     show_saving: true,
                     price_class: 'price--large'
                   -%}
+                  <div class="flex justify-between gap-10">
+                    <div class='jdgm-widget jdgm-preview-badge' data-id="{{ product.id }}">
+                      {{ product.metafields.judgeme.badge }}
+                    </div>
+                    {% render 'pdp-share' %}
+                  </div>
                 </div>
                 {%- if product.quantity_price_breaks_configured? -%}
                   <div class="volume-pricing-note" id="Volume-Note-{{ section.id }}">
