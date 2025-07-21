@@ -135,6 +135,26 @@ product-info {
   order: 6;
   width: 100%;
 }
+
+.product-below-media-info summary {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 11px;
+}
+.product-below-media-info summary svg {
+  width: 15px;
+  height: 9px;
+  color: #666666;
+  transition: transform .3s ease;
+}
+.product-below-media-info [open] summary svg {
+  transform: rotate(180deg);
+}
+.product-below-media-info__content {
+  font-size: 16px;
+  color: #333333;
+  line-height: 25px;
+}
 /* product-below-media-info end */
 
 /* Dynamic checkout */

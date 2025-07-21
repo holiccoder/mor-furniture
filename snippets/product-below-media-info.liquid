@@ -6,8 +6,41 @@
                 {{ 'icon-caret.svg' | inline_asset_content }}
             </span>
         </summary>
-        <div class="accordion__content rte">
-          {{ product.description | escape }}
+        <div class="product-below-media-info__content rte">
+          {{ product.description }}
         </div>
       </details>
+</div>
+<div class="product-below-media-info">
+    <details>
+        <summary>
+            Shipping & Returns
+            <span>
+                {{ 'icon-caret.svg' | inline_asset_content }}
+            </span>
+        </summary>
+        <div class="product-below-media-info__content rte">
+          {% for block in section.blocks %}
+            {% if block.type == 'shipping_and_returns' %}
+                {% for index in (1..4) %}
+                    <div class="product-below-media-info__content--item">
+                        <div class="product-below-media-info__content--item-title">
+                            {% assign image_index = 'image' | append: index %}
+                            {{ image_index }}
+                            {% comment %} {% assign block_img = block.settings[image_index] %} {% endcomment %}
+                            {% comment %} <img src="{{ block_img | image_url: width: 100 }}" 
+                                alt="{{ block.settings["title" | append: index] }}" 
+                                class="product-below-media-info__content--item-image"
+                                width="auto"
+                                height="24"
+                            /> {% endcomment %}
+                            {% comment %} <span>{{ block.settings["title" | append: index] }}</span> {% endcomment %}
+                            {% comment %} <a href="{{ block.settings['link' | append: index] }}"></a> {% endcomment %}
+                        </div>
+                    </div>
+                {% endfor %}
+            {% endif %}
+          {% endfor %}
+        </div>
+    </details>
 </div>
