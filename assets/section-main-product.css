@@ -1805,6 +1805,19 @@ a.product__text {
     --buttons-radius-outset: 2px;
   }
 }
+
+product-form .product__action .product-form__submit {
+  height: 59px;
+  border-radius: 8px;
+  font-size: 22px;
+  color: #fff;
+  --color-button: 51, 69, 78;
+}
+product-form .product-form__submit::after,
+product-form .product-form__submit::before {
+  --buttons-radius-outset: 8px;
+  --buttons-radius: 8px;
+}
 @media screen and (min-width: 769px) and (max-width: 900px) {
   .product__action {
     flex-wrap: wrap;
