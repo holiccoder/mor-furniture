@@ -22,8 +22,8 @@
       "type": "widget-collection-banner",
       "name": "Collection Banner",
       "settings": {
-        "image": "shopify://shop_images/Living_Room.jpg",
-        "image_mobile": "shopify://shop_images/Living_Room_Mobile.jpg",
+        "image": "shopify://shop_images/category_top_banner.jpg",
+        "image_mobile": "shopify://shop_images/category_top_banner_7ae0e758-49df-44bf-afc6-a385e24d2a0b.jpg",
         "title": "",
         "title_font_size": 40,
         "description": "",
@@ -265,8 +265,8 @@
       "type": "widget-collection-banner",
       "name": "Collection Banner",
       "settings": {
-        "image": "shopify://shop_images/M51TRF6G9IRRZ.png",
-        "image_mobile": "shopify://shop_images/M51TRF6G9IRRZ_2x_ebdee0f8-d1ec-4f61-a168-bf89503f8c0c.png",
+        "image": "shopify://shop_images/category_2_top_banner.jpg",
+        "image_mobile": "shopify://shop_images/category_2_top_banner_f56b0483-a014-40f2-b5a5-a584aef35a79.jpg",
         "title": "Get Customer Series",
         "title_font_size": 35,
         "description": "Discover the latest trends and styles from our local design",
