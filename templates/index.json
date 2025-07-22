@@ -279,7 +279,7 @@
         "product_grid_TrBeNa": {
           "type": "product_grid",
           "settings": {
-            "image": "shopify://shop_images/24_2x_a41a4e05-20f6-465b-b780-027a15458ed0.png",
+            "image": "shopify://shop_images/Sofas_starting_at_475c610b-e94c-4b35-8029-0f6ac191b12b.jpg",
             "title": "Sofas Starting at $399",
             "description": "Freshen Up Your Living Room With Our Stand-out Sofas.",
             "button_link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen",
@@ -289,7 +289,7 @@
         "product_grid_TWPAwP": {
           "type": "product_grid",
           "settings": {
-            "image": "shopify://shop_images/5_2x_1.png",
+            "image": "shopify://shop_images/Bedrooms_starting_at_0aacaa81-0c9e-4c7b-b42e-390b0d61d951.jpg",
             "title": "Bedrooms Starting at $299",
             "description": "Our Latest Trends In Stylish Bedrooms.",
             "button_link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
@@ -300,9 +300,9 @@
           "type": "product_grid",
           "settings": {
             "image": "shopify://shop_images/5_2x_1.png",
-            "title": "Bedrooms Starting at $299",
-            "description": "Our Latest Trends In Stylish Bedrooms.",
-            "button_link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "title": "Accents starting at $19",
+            "description": "Accessorize your home to make it feel more you.",
+            "button_link": "shopify://collections/accents",
             "button_text": "Shop Now"
           }
         }
