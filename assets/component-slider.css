@@ -29,7 +29,7 @@ slider-component.slider-component-full-width {
   padding-bottom: 0;
 }
 
-@media screen and (max-width: 749px) {
+/* @media screen and (max-width: 749px) { */
   .slider.slider--mobile {
     position: relative;
     flex-wrap: inherit;
@@ -61,7 +61,7 @@ slider-component.slider-component-full-width {
   .slider.slider--mobile.contains-content-container .slider__slide {
     --focus-outline-padding: 0rem;
   }
-}
+/* } */
 
 @media screen and (min-width: 769px) {
   .slider.slider--tablet-up {

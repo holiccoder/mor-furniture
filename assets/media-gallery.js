@@ -16,6 +16,7 @@ if (!customElements.get("media-gallery")) {
         this.elements.thumbnails.querySelectorAll("[data-target]").forEach((mediaToSwitch) => {
           mediaToSwitch.querySelector("button").addEventListener("click", this.setActiveMedia.bind(this, mediaToSwitch.dataset.target, false));
         });
+        this.slideCountCurrentDom = this.querySelector('.slide-count .slide-count__current')
         if (this.dataset.desktopLayout.includes("thumbnail") && this.mql.matches) this.removeListSemantic();
         this.recalculateThumbnailHeight(this.elements.viewer.querySelector("[data-media-id]")?.dataset.mediaId || this.elements.viewer.querySelector("[data-media-id]").dataset.mediaId);
       }
@@ -70,10 +71,9 @@ if (!customElements.get("media-gallery")) {
       setCurrentItemIndex(mediaId) {
         const activeThumbnail = this.elements.thumbnails.querySelector(`[data-target="${mediaId}"]`);
         const index = Array.from(this.elements.thumbnails.querySelectorAll("[data-target]")).indexOf(activeThumbnail);
-        const slideCountCurrentDom = this.querySelector('.slide-count .slide-count__current')
-
-        if (slideCountCurrentDom) {
-          slideCountCurrentDom.innerHTML = index + 1;
+        
+        if (this.slideCountCurrentDom) {
+          this.slideCountCurrentDom.innerHTML = index + 1;
         }
       }
 
@@ -81,7 +81,7 @@ if (!customElements.get("media-gallery")) {
       recalculateThumbnailHeight(mediaId) {
         if (!this.elements.thumbnails) return;
         const activeMedia = this.elements.viewer.querySelector(`[data-media-id="${mediaId}"]`) || this.elements.viewer.querySelector("[data-media-id]");
-        console.log("activeMedia", activeMedia);
+        // console.log("activeMedia", activeMedia);
         const viewerHeight = activeMedia.offsetHeight;
         if (viewerHeight < 200) return 
         this.elements.thumbnails.style.setProperty('--thumbnail-height', `${viewerHeight - 100}px`);
@@ -92,6 +92,9 @@ if (!customElements.get("media-gallery")) {
 
         this.elements.thumbnails.querySelectorAll("button").forEach((element) => element.removeAttribute("aria-current"));
         thumbnail.querySelector("button").setAttribute("aria-current", true);
+        if (this.slideCountCurrentDom) {
+          this.slideCountCurrentDom.innerHTML = Array.from(this.elements.thumbnails.querySelectorAll("[data-target]")).indexOf(thumbnail) + 1;
+        }
         if (this.elements.thumbnails.isSlideVisible(thumbnail, 10)) return;
 
         this.elements.thumbnails.slider.scrollTo({ left: thumbnail.offsetLeft });
