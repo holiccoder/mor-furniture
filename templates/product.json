@@ -166,7 +166,7 @@
       "settings": {
         "color_scheme": "scheme-2",
         "title": "Shop the Collection",
-        "collection": "tina-test-collection",
+        "collection": "{{ product.metafields.custom.collection.value }}",
         "padding_top": 0,
         "padding_bottom": 100,
         "mobile_padding_top": 40,
