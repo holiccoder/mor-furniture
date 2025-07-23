@@ -35,6 +35,13 @@
                 <div class="info-top__left-item">
                     <div class="info-top__left-item__title">Overall Dimensions</div>
                     <div class="info-top__left-item__content">
+                          {% if product_metafield.width %}
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Width</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.width }}</span>
+                        </div>
+                        {% endif %}
+
                         {% if product_metafield.depth %}
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Depth</span>
@@ -45,12 +52,6 @@
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Height</span>
                             <span class="info-top__left-item__content__item__value">{{ product_metafield.height }}</span>
-                        </div>
-                        {% endif %}
-                        {% if product_metafield.width %}
-                        <div class="info-top__left-item__content__item">
-                            <span class="info-top__left-item__content__item__title">Width</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.width }}</span>
                         </div>
                         {% endif %}
                     </div>
