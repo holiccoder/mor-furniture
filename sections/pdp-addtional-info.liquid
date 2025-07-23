@@ -35,15 +35,32 @@
                     <div class="info-top__left-item__content">
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Depth</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.depth }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.depth | default: '-' }}</span>
                         </div>
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Height</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.height }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.height | default: '-' }}</span>
                         </div>
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Width</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.width }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.width | default: '-' }}</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="info-top__left-item">
+                    <div class="info-top__left-item__title">Seating Measurements</div>
+                    <div class="info-top__left-item__content">
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Arm Height</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.arm_height | default: '-' }}</span>
+                        </div>
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Seat Back Height</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.seat_back_height | default: '-' }}</span>
+                        </div>
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Seat Depth</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.seat_depth | default: '-' }}</span>
                         </div>
                     </div>
                 </div>
