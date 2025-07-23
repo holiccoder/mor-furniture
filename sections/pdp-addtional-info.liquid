@@ -71,14 +71,18 @@
                             <span class="info-top__left-item__content__item__title">Weight</span>
                             <span class="info-top__left-item__content__item__value">{{ product_metafield.weight | default: '-' }}</span>
                         </div>
+                        {% if product_metafield.max_weight %}
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Max Weight</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.max_weight | default: '-' }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.max_weight }}</span>
                         </div>
+                        {% endif %}
+                        {% if product_metafield.fl_clearance_ht %}
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Floor Clearance Height</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.fl_clearance_ht | default: '-' }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.fl_clearance_ht }}</span>
                         </div>
+                        {% endif %}
                     </div>
                 </div>
             </div>
