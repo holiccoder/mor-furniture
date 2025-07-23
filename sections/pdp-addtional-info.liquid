@@ -35,15 +35,15 @@
                     <div class="info-top__left-item__content">
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Depth</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.depth | default: '-' }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.depth }}</span>
                         </div>
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Height</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.height | default: '-' }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.height }}</span>
                         </div>
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Width</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.width | default: '-' }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.width }}</span>
                         </div>
                     </div>
                 </div>
@@ -52,15 +52,15 @@
                     <div class="info-top__left-item__content">
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Arm Height</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.arm_height | default: '-' }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.arm_height }}</span>
                         </div>
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Seat Back Height</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.seat_back_height | default: '-' }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.seat_back_height }}</span>
                         </div>
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Seat Depth</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.seat_depth | default: '-' }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.seat_depth }}</span>
                         </div>
                     </div>
                 </div>
@@ -71,7 +71,7 @@
                         {% if product_metafield.weight %}
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Weight</span>
-                            <span class="info-top__left-item__content__item__value">{{ product_metafield.weight | default: '-' }}</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.weight }}</span>
                         </div>
                         {% endif %}
                         {% if product_metafield.max_weight %}
