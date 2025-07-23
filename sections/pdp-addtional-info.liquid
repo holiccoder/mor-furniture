@@ -64,13 +64,16 @@
                         </div>
                     </div>
                 </div>
+                {% if product_metafield.weight != blank or product_metafield.max_weight != blank or product_metafield.fl_clearance_ht != blank %}
                 <div class="info-top__left-item">
                     <div class="info-top__left-item__title">Weight & Capacity</div>
                     <div class="info-top__left-item__content">
+                        {% if product_metafield.weight %}
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Weight</span>
                             <span class="info-top__left-item__content__item__value">{{ product_metafield.weight | default: '-' }}</span>
                         </div>
+                        {% endif %}
                         {% if product_metafield.max_weight %}
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Max Weight</span>
@@ -85,6 +88,7 @@
                         {% endif %}
                     </div>
                 </div>
+                {% endif %}
             </div>
             {% if section.settings.image != blank %}
             <div class="info-top__right">
