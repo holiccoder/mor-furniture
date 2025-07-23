@@ -279,30 +279,30 @@
         "product_grid_TrBeNa": {
           "type": "product_grid",
           "settings": {
-            "image": "shopify://shop_images/24_2x_a41a4e05-20f6-465b-b780-027a15458ed0.png",
+            "image": "shopify://shop_images/Sofas_starting_at_475c610b-e94c-4b35-8029-0f6ac191b12b.jpg",
             "title": "Sofas Starting at $399",
             "description": "Freshen Up Your Living Room With Our Stand-out Sofas.",
-            "button_link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen",
+            "button_link": "shopify://collections/living-room-sofas",
             "button_text": "Shop Now"
           }
         },
         "product_grid_TWPAwP": {
           "type": "product_grid",
           "settings": {
-            "image": "shopify://shop_images/5_2x_1.png",
+            "image": "shopify://shop_images/Bedrooms_starting_at_0aacaa81-0c9e-4c7b-b42e-390b0d61d951.jpg",
             "title": "Bedrooms Starting at $299",
             "description": "Our Latest Trends In Stylish Bedrooms.",
-            "button_link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "button_link": "shopify://collections/bedroom",
             "button_text": "Shop Now"
           }
         },
         "product_grid_PwjThG": {
           "type": "product_grid",
           "settings": {
-            "image": "shopify://shop_images/5_2x_1.png",
-            "title": "Bedrooms Starting at $299",
-            "description": "Our Latest Trends In Stylish Bedrooms.",
-            "button_link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "image": "shopify://shop_images/Accents_starting_at_508c5865-fa70-4f30-9b12-33a6de1c6274.jpg",
+            "title": "Accents starting at $19",
+            "description": "Accessorize your home to make it feel more you.",
+            "button_link": "shopify://collections/accents",
             "button_text": "Shop Now"
           }
         }
@@ -459,7 +459,7 @@
       ],
       "settings": {
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/CustmOrder.jpg",
+        "image": "shopify://shop_images/Custom_Order.jpg",
         "height": "adapt",
         "desktop_image_width": "large",
         "layout": "image_first",
@@ -573,8 +573,8 @@
         "buttons_EnzFMX"
       ],
       "settings": {
-        "image": "shopify://shop_images/20241218141700_2x_abcbc8d8-29a6-48db-b46b-71aa52784bf8.png",
-        "image_mobile": "shopify://shop_images/20241218141700_2x_dd5ced61-97f3-4c45-8fdb-c69a39b7748c.png",
+        "image": "shopify://shop_images/Designer_Series_67838826-72a8-426f-8ab6-4e932e094a85.jpg",
+        "image_mobile": "shopify://shop_images/designer_series_c586200c-1f12-4b96-9e19-86e3a9cc6a93.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -692,6 +692,7 @@
         "text_LErUJy",
         "buttons_76TG6B"
       ],
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/20241218173747_2x_73a9c80e-4534-47e7-9a3c-17c4e6f6be5e.png",
         "image_mobile": "shopify://shop_images/20241218141700_2x_dd5ced61-97f3-4c45-8fdb-c69a39b7748c.png",

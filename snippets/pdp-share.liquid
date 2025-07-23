@@ -1,0 +1,68 @@
+<share-button id="Share-template--18751727796414__main" class="share-button quick-add-hidden">
+  <button class="share-button__button">
+    {% comment %} <span class="svg-wrapper">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-share" viewBox="0 0 13 12">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M1.625 8.125v2.167a1.083 1.083 0 0 0 1.083 1.083h7.584a1.083 1.083 0 0 0 1.083-1.083V8.125"></path><path fill="currentColor" fill-rule="evenodd" d="M6.148 1.271a.5.5 0 0 1 .707 0L9.563 3.98a.5.5 0 0 1-.707.707L6.501 2.332 4.147 4.687a.5.5 0 1 1-.708-.707z" clip-rule="evenodd"></path><path fill="currentColor" fill-rule="evenodd" d="M6.5 1.125a.5.5 0 0 1 .5.5v6.5a.5.5 0 0 1-1 0v-6.5a.5.5 0 0 1 .5-.5" clip-rule="evenodd"></path>
+      </svg>
+    </span>
+    Share {% endcomment %}
+
+    <img
+        src="{{ 'icon-share.png' | asset_url}}"
+        alt="click to share"
+        width="34"
+        height="auto"
+    >
+  </button>
+  <details id="Details-share-template--18751727796414__main" hidden="">
+    <summary class="share-button__button" role="button" aria-expanded="false">
+      <span class="svg-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-share" viewBox="0 0 13 12">
+          <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M1.625 8.125v2.167a1.083 1.083 0 0 0 1.083 1.083h7.584a1.083 1.083 0 0 0 1.083-1.083V8.125"></path><path fill="currentColor" fill-rule="evenodd" d="M6.148 1.271a.5.5 0 0 1 .707 0L9.563 3.98a.5.5 0 0 1-.707.707L6.501 2.332 4.147 4.687a.5.5 0 1 1-.708-.707z" clip-rule="evenodd"></path><path fill="currentColor" fill-rule="evenodd" d="M6.5 1.125a.5.5 0 0 1 .5.5v6.5a.5.5 0 0 1-1 0v-6.5a.5.5 0 0 1 .5-.5" clip-rule="evenodd"></path>
+        </svg>
+      </span>
+      Share
+    </summary>
+    <div class="share-button__fallback motion-reduce">
+      <div class="field">
+        <span id="ShareMessage-template--18751727796414__main" class="share-button__message hidden" role="status">
+        </span>
+        <input
+          type="text"
+          class="field__input"
+          id="ShareUrl-template--18751727796414__main"
+          value="https://mor-furniture.myshopify.com/products/opal-gliding-console-loveseat-in-dove"
+          placeholder="Link"
+          onclick="this.select();"
+          readonly=""
+        >
+        <label class="field__label" for="ShareUrl-template--18751727796414__main">Link</label>
+      </div>
+      <button class="share-button__close hidden">
+        <span class="svg-wrapper">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close" viewBox="0 0 18 17">
+            <path fill="currentColor" d="M.865 15.978a.5.5 0 0 0 .707.707l7.433-7.431 7.579 7.282a.501.501 0 0 0 .846-.37.5.5 0 0 0-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 1 0-.707-.708L8.991 7.853 1.413.573a.5.5 0 1 0-.693.72l7.563 7.268z"></path>
+          </svg>
+        </span>
+        <span class="visually-hidden">Close share</span>
+      </button>
+      <button class="share-button__copy">
+        <span class="svg-wrapper">
+          <svg
+            class="icon icon-clipboard"
+            width="11"
+            height="13"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+            focusable="false"
+            viewBox="0 0 11 13"
+          >
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M2 1a1 1 0 011-1h7a1 1 0 011 1v9a1 1 0 01-1 1V1H2zM1 2a1 1 0 00-1 1v9a1 1 0 001 1h7a1 1 0 001-1V3a1 1 0 00-1-1H1zm0 10V3h7v9H1z" fill="currentColor"></path>
+          </svg>
+        </span>
+        <span class="visually-hidden">Copy link</span>
+      </button>
+    </div>
+  </details>
+</share-button>

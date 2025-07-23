@@ -199,23 +199,11 @@
   overflow: hidden;
   max-width: 286px;
   position: sticky;
-  top: 36px;
+  top: 108px;
   z-index: 2;
 }
 .filter-header-container {
   top: 120px;
-}
-.collapse .filter-header-container .facets__heading{
-  width: 40px;
-}
-.collapse .filter-header-container .facets__heading span {
-  display: none;
-}
-.filter-header-container.expend .facets__heading{
-  width: 20rem;
-}
-.filter-header-container.expend .facets__heading span {
-  display: inline;
 }
 @media screen and (max-width: 768px) {
   .filter-aside {

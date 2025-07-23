@@ -156,7 +156,7 @@
                   </a>
                 </div>
               {%- when 'price' -%}
-                <div class="small:hide" id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
+                <div class="wyw-product-info_price small:hide" id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
                   {%- render 'price',
                     product: product,
                     use_variant: true,
@@ -164,6 +164,12 @@
                     show_saving: true,
                     price_class: 'price--large'
                   -%}
+                  <div class="flex justify-between gap-10">
+                    <div class='jdgm-widget jdgm-preview-badge' data-id="{{ product.id }}">
+                      {{ product.metafields.judgeme.badge }}
+                    </div>
+                    {% render 'pdp-share' %}
+                  </div>
                 </div>
                 {%- if product.quantity_price_breaks_configured? -%}
                   <div class="volume-pricing-note" id="Volume-Note-{{ section.id }}">
@@ -791,6 +797,83 @@
   "blocks": [
     {
       "type": "@app"
+    },
+    {
+      "type": "shipping_and_returns",
+      "name": "Shipping and returns",
+      "settings": [{
+        "type": "image_picker",
+        "id": "image1",
+        "label": "image1"
+      }, {
+        "type": "text",
+        "id": "title1",
+        "label": "Title1",
+        "default": "White Glove Delivery"
+      }, {
+        "type": "url",
+        "id": "link1",
+        "label": "Link1"
+      }, {
+        "type": "inline_richtext",
+        "id": "content1",
+        "label": "Content1",
+        "default": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee."
+      }, {
+        "type": "image_picker",
+        "id": "image2",
+        "label": "image2"
+      }, {
+        "type": "text",
+        "id": "title2",
+        "label": "Title2",
+        "default": "Returns"
+      }, {
+        "type": "url",
+        "id": "link2",
+        "label": "Link2"
+      }, {
+        "type": "inline_richtext",
+        "id": "content2",
+        "label": "Content2",
+        "default": "We accept returns within 30 days of purchase. Please contact us for more information."
+      },  {
+        "type": "image_picker",
+        "id": "image3",
+        "label": "image3"
+      }, {
+        "type": "text",
+        "id": "title3",
+        "label": "Title3",
+        "default": "Returns"
+      }, {
+        "type": "url",
+        "id": "link3",
+        "label": "Link3"
+      }, {
+        "type": "inline_richtext",
+        "id": "content3",
+        "label": "Content3",
+        "default": "We accept returns within 30 days of purchase. Please contact us for more information."
+      }, {
+        "type": "image_picker",
+        "id": "image4",
+        "label": "Image4"
+      }, {
+        "type": "text",
+        "id": "title4",
+        "label": "Title4",
+        "default": "Shipping"
+      }, {
+        "type": "url",
+        "id": "link4",
+        "label": "Link4"
+      }, {
+        "type": "inline_richtext",
+        "id": "content4",
+        "label": "Content4",
+        "default": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee."
+      }]
     },
     {
       "type": "text",

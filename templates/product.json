@@ -12,6 +12,23 @@
     "main": {
       "type": "main-product",
       "blocks": {
+        "shipping_and_returns_nWF8Fk": {
+          "type": "shipping_and_returns",
+          "settings": {
+            "title1": "White Glove Delivery",
+            "link1": "",
+            "content1": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee.",
+            "title2": "Returns",
+            "link2": "",
+            "content2": "We accept returns within 30 days of purchase. Please contact us for more information.",
+            "title3": "Returns",
+            "link3": "",
+            "content3": "We accept returns within 30 days of purchase. Please contact us for more information.",
+            "title4": "Shipping",
+            "link4": "",
+            "content4": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee."
+          }
+        },
         "stock_z3GCfD": {
           "type": "stock",
           "settings": {}
@@ -38,7 +55,7 @@
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
-            "show_dynamic_checkout": true,
+            "show_dynamic_checkout": false,
             "show_gift_card_recipient": true,
             "show_quantity": false,
             "quantity_options": "1,2,4,6,9",
@@ -47,16 +64,19 @@
         },
         "description": {
           "type": "description",
+          "disabled": true,
           "settings": {}
         },
         "share": {
           "type": "share",
+          "disabled": true,
           "settings": {
             "share_label": "Share"
           }
         }
       },
       "block_order": [
+        "shipping_and_returns_nWF8Fk",
         "stock_z3GCfD",
         "title",
         "price",
@@ -68,7 +88,7 @@
       ],
       "settings": {
         "enable_sticky_info": true,
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-2",
         "media_size": "large",
         "constrain_to_viewport": true,
         "media_fit": "contain",
@@ -146,7 +166,7 @@
       "settings": {
         "color_scheme": "scheme-2",
         "title": "Shop the Collection",
-        "collection": "tina-test-collection",
+        "collection": "",
         "padding_top": 0,
         "padding_bottom": 100,
         "mobile_padding_top": 40,

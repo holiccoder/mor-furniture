@@ -4236,3 +4236,19 @@ common-swiper {
       font-size: 19px;
   }
 }
+
+.flex {
+  display: flex;
+}
+.flex-row {
+  flex-direction: row;
+}
+.align-center {
+  align-items: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.gap-10 {
+  gap: 10px;
+}

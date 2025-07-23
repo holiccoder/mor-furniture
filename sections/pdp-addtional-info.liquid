@@ -29,19 +29,83 @@
         <h2 class="section-title2">Product Dimensions</h2>
         <div class="info-top">
             <div class="info-top__left">
-                {% for y in (1..3) %}
+                {% assign product_metafield = product.metafields.custom %}
+
+                {% if product_metafield.depth != blank or product_metafield.height != blank or product_metafield.width %}
                 <div class="info-top__left-item">
-                    <div class="info-top__left-item__title">Storage Tux Sofa in Gray, Left Facing Measurements</div>
+                    <div class="info-top__left-item__title">Overall Dimensions</div>
                     <div class="info-top__left-item__content">
-                        {% for i in (1..3) %}
+                        {% if product_metafield.depth %}
                         <div class="info-top__left-item__content__item">
-                            <span class="info-top__left-item__content__item__title">Width{{ i }}</span>
-                            <span class="info-top__left-item__content__item__value">35"</span>
+                            <span class="info-top__left-item__content__item__title">Depth</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.depth }}</span>
                         </div>
-                        {% endfor %}
+                        {% endif %}
+                        {% if product_metafield.height %}
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Height</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.height }}</span>
+                        </div>
+                        {% endif %}
+                        {% if product_metafield.width %}
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Width</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.width }}</span>
+                        </div>
+                        {% endif %}
                     </div>
                 </div>
-                {% endfor %}
+                {% endif %}
+                {% if product_metafield.arm_height != blank or product_metafield.seat_back_height != blank or product_metafield.seat_depth != blank %}
+                <div class="info-top__left-item">
+                    <div class="info-top__left-item__title">Seating Measurements</div>
+                    <div class="info-top__left-item__content">
+                        {% if product_metafield.arm_height %}
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Arm Height</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.arm_height }}</span>
+                        </div>
+                        {% endif %}
+                        {% if product_metafield.seat_back_height %}
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Seat Back Height</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.seat_back_height }}</span>
+                        </div>
+                        {% endif %}
+                        {% if product_metafield.seat_depth %}
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Seat Depth</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.seat_depth }}</span>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+                {% endif %}
+                {% if product_metafield.weight != blank or product_metafield.max_weight != blank or product_metafield.fl_clearance_ht != blank %}
+                <div class="info-top__left-item">
+                    <div class="info-top__left-item__title">Weight & Capacity</div>
+                    <div class="info-top__left-item__content">
+                        {% if product_metafield.weight %}
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Weight</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.weight }}</span>
+                        </div>
+                        {% endif %}
+                        {% if product_metafield.max_weight %}
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Max Weight</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.max_weight }}</span>
+                        </div>
+                        {% endif %}
+                        {% if product_metafield.fl_clearance_ht %}
+                        <div class="info-top__left-item__content__item">
+                            <span class="info-top__left-item__content__item__title">Floor Clearance Height</span>
+                            <span class="info-top__left-item__content__item__value">{{ product_metafield.fl_clearance_ht }}</span>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+                {% endif %}
             </div>
             {% if section.settings.image != blank %}
             <div class="info-top__right">
