@@ -199,7 +199,7 @@
     <h2 class="more-in-collection__title fs-34">{{ section.settings.title }}</h2>
 
     <div class="more-in-collection__grid slider">
-      {% assign products = product.metafields.custom.collections.value %}
+      {% assign products = collections[product.metafields.custom.collections.value].products %}
       {%- for product in products -%}
         <div class="more-in-collection__card">
           <div class="more-in-collection__image-wrapper">
@@ -275,11 +275,6 @@
       "id": "title",
       "label": "Title",
       "default": "More in Collection"
-    },
-    {
-      "type": "collection",
-      "id": "collection",
-      "label": "Collection"
     },
     {
       "type": "range",
