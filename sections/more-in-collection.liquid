@@ -198,15 +198,9 @@
   style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;">
   <div class="more-in-collection__inner delivery-page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
     <h2 class="more-in-collection__title fs-34">{{ section.settings.title }}</h2>
-
     <div class="more-in-collection__grid slider">
-      {% assign products = "" | split: "" %}
-
-      {% for collection in collections %}
-        {% if collection.title == product.metafields.custom.collections.value %}
-          {% assign products = collection.products %}
-        {% endif %}
-      {% endfor %}
+      {% assign collection_handle = product.metafields.custom.collections.value | handleize %}
+      {% assign products = collections[collection_handle].products %}
       {% if products != empty %}
         {%- for product in products -%}
           <div class="more-in-collection__card">
