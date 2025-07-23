@@ -132,6 +132,7 @@ product-info {
 
 /* product-below-media-info */
 .product-below-media-info {
+  width: 100%;
   order: 6;
   padding-bottom: 30px;
   padding-top: 30px;
