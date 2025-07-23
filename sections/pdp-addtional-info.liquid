@@ -47,23 +47,31 @@
                         </div>
                     </div>
                 </div>
+                {% if product_metafield.arm_height != blank or product_metafield.seat_back_height != blank or product_metafield.seat_depth != blank %}
                 <div class="info-top__left-item">
                     <div class="info-top__left-item__title">Seating Measurements</div>
                     <div class="info-top__left-item__content">
+                        {% if product_metafield.arm_height %}
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Arm Height</span>
                             <span class="info-top__left-item__content__item__value">{{ product_metafield.arm_height }}</span>
                         </div>
+                        {% endif %}
+                        {% if product_metafield.seat_back_height %}
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Seat Back Height</span>
                             <span class="info-top__left-item__content__item__value">{{ product_metafield.seat_back_height }}</span>
                         </div>
+                        {% endif %}
+                        {% if product_metafield.seat_depth %}
                         <div class="info-top__left-item__content__item">
                             <span class="info-top__left-item__content__item__title">Seat Depth</span>
                             <span class="info-top__left-item__content__item__value">{{ product_metafield.seat_depth }}</span>
                         </div>
+                        {% endif %}
                     </div>
                 </div>
+                {% endif %}
                 {% if product_metafield.weight != blank or product_metafield.max_weight != blank or product_metafield.fl_clearance_ht != blank %}
                 <div class="info-top__left-item">
                     <div class="info-top__left-item__title">Weight & Capacity</div>
