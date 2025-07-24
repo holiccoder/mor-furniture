@@ -609,6 +609,9 @@ a.product__text {
   border-top: 1px solid #E4E4E4;
   padding-top: 40px;
 }
+.product-form .product-form__buttons .product__action {
+  flex: 1;
+}
 .product-form__quantity--select {
   position: relative;
   width: 90px;
@@ -633,6 +636,25 @@ a.product__text {
   width: 60px;
   font-size: 18px;
 }
+
+.product-form .product__wishlist-wrapper {
+  background: #F3F3F3;
+  width: 59px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.product-form .product__wishlist-wrapper product-collect svg {
+  width: 26px;
+  height: 26px;
+  fill: #33454E;
+}
+.product-form .product__wishlist-wrapper product-collect svg path {
+  fill: #33454E;
+}
+
 .product--no-media .product__info-container > modal-opener {
   display: block;
   text-align: center;
