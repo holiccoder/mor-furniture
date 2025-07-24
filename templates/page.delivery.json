@@ -79,7 +79,7 @@
         "heading_GTcQ4B": {
           "type": "heading",
           "settings": {
-            "heading": "Free Shipping",
+            "heading": "Free Shipping Includes",
             "heading_size": 30,
             "margin_heading_top": 59,
             "margin_heading_bottom": 16,
@@ -89,7 +89,7 @@
         "text_Hc4VQG": {
           "type": "text",
           "settings": {
-            "text": "<ul><li>All accents (pillows, bedding, boxes, candleholders, clocks, decorative</li><li>accents, lighting, mirrors, rugs, trays, vases and urns, and wall art).</li><li>Mattresses priced at $1499+, based on our local delivery area.</li></ul>",
+            "text": "<ul><li>If your order includes free shipping, it will be delivered to your driveway or front door ready for you to unwrap and install. </li><li>All accents include free shipping (pillows, bedding, boxes, candleholders, clocks, decorative accents, lighting, mirrors, rugs, trays, vases and urns, and wall art).</li><li>Mattresses priced at $1499+, based on our local delivery area include free shipping.</li></ul>",
             "text_style": "body",
             "text_size": 20,
             "strong_text_color": "",
@@ -99,7 +99,7 @@
         "heading_DqRirc": {
           "type": "heading",
           "settings": {
-            "heading": "Expedited Delivery",
+            "heading": "Free Warehouse Pickup",
             "heading_size": 30,
             "margin_heading_top": 59,
             "margin_heading_bottom": 16,
@@ -109,7 +109,7 @@
         "text_9D8BPe": {
           "type": "text",
           "settings": {
-            "text": "<ul><li>Delivery, assembly, and setup of furniture.</li><li>Removal of all packaging materials.</li><li>Free removal of old mattresses with new orders.</li><li>Confirm or reschedule your delivery or pickup.</li><li>Real-time delivery tracking.</li></ul>",
+            "text": "<ul><li>Customers can pick up orders at our warehouse free of charge.<br/><br/></li></ul>",
             "text_style": "body",
             "text_size": 20,
             "strong_text_color": "",
@@ -125,6 +125,7 @@
         "heading_DqRirc",
         "text_9D8BPe"
       ],
+      "custom_css": [],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "background_color": "rgba(0,0,0,0)",
@@ -134,7 +135,7 @@
         "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
-        "desktop_content_position": "top",
+        "desktop_content_position": "middle",
         "desktop_image_position": "stretch",
         "custom_width": false,
         "page_width": 1440,
@@ -426,7 +427,7 @@
         "description_3FXJbn": {
           "type": "description",
           "settings": {
-            "title": "<p><strong>Questions? We're here to help!<br/>Contact customer service: TEXT 866-466-7435.</strong></p>",
+            "title": "<p><strong>Questions? We're here to help!<br/>Contact customer service: Call or Text us at 866-466-7435.</strong></p>",
             "size": 30
           }
         }
