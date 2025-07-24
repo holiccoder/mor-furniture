@@ -357,7 +357,7 @@
         "text_nnNqfJ": {
           "type": "text",
           "settings": {
-            "text": "<p>We want you to love your new furniture. Please check it for any defects or damage. If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home.</p>",
+            "text": "<p>We want you to love your new furniture. Please check it for any defects or damage.  If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home.</p>",
             "text_style": "body",
             "text_size": 20,
             "strong_text_color": "",
@@ -426,7 +426,7 @@
         "description_3FXJbn": {
           "type": "description",
           "settings": {
-            "title": "<p><strong>Questions? We're here to help.☺<br/>Contact customer service: TEXT 866-466-7435.</strong></p>",
+            "title": "<p><strong>Questions? We're here to help!<br/>Contact customer service: TEXT 866-466-7435.</strong></p>",
             "size": 30
           }
         }
