@@ -1,0 +1,150 @@
+{%- style -%}
+.scroll-to-bar {
+    background: #fff;
+    padding: 20px 0;
+    font-size: 16px;
+    color: #434341;
+}
+.scroll-to-bar .scroll-to-bar__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.scroll-to-bar__menu {
+    width: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+}
+.scroll-to-bar__menu--item {
+    cursor: pointer;
+}
+.scroll-to-bar__menu--item:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 990px) {
+    .scroll-to-bar {
+        display: none;
+    }
+}
+{%- endstyle -%}
+<scroll-to-bar class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    <div class="delivery-page-width scroll-to-bar__content">
+        <div class="scroll-to-bar__menu">
+            {% for block in section.blocks %}
+                <div class="scroll-to-bar__menu--item" data-target-id="{{ block.settings.title | handle }}">
+                    {{ block.settings.title }}
+                </div>
+            {% endfor %}
+        </div>
+        <div class="scroll-to-bar__actions">
+
+        </div>
+    </div>
+</scroll-to-bar>
+
+<script>
+    customElements.define("scroll-to-bar", class extends HTMLElement {
+        constructor() {
+            super();
+            this.scrollItems = this.querySelectorAll('.scroll-to-bar__menu--item');
+            this.scrollItems.forEach(item => {
+                item.addEventListener('click', this.handleClick.bind(this, item));
+            });
+        }
+
+        handleClick(item) {
+            const targetId = item.getAttribute('data-target-id');
+            
+            if (targetId === 'additional-images') {
+                // scroll to top
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            } else if (targetId === 'product-details') {
+                const targetElement = document.querySelector('.section--product-info-table');
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            } else if (targetId === 'reviews') {
+                const targetTab = document.querySelector('.section--tabs [data-tab-id=customer_reviews]');
+
+                // trigger click
+                if (targetTab) {
+                    targetTab.click();
+                }
+                targetTab.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            } else if (targetId === 'q-a') {
+                const targetTab = document.querySelector('.section--tabs [data-tab-id=q_a]');
+
+                // trigger click
+                if (targetTab) {
+                    targetTab.click();
+                }
+                targetTab.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+    });
+</script>
+{% schema %}
+ {
+  "name": "Scroll to Bar",
+  "class": "scroll-to-bar",
+  "settings": [
+      {
+        "type": "color_scheme",
+        "id": "color_schema",
+        "label": "Color Schema",
+        "default": "background-1",
+      },
+      {
+        "type": "range",
+        "id": "padding_top",
+        "label": "Padding Top",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "default": 36
+      },
+      {
+        "type": "range",
+        "id": "padding_bottom",
+        "label": "Padding Bottom",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "default": 36
+      }
+    ],
+  "blocks": [{
+    "type": "item",
+    "name": "Item",
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Item Text"
+      }]
+    }],
+    "presets": [
+        {
+            "name": "scroll-to-bar", 
+            "category": "Custom"
+        }
+    ],
+ }
+{% endschema %}
