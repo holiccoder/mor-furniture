@@ -31,7 +31,33 @@
 .scroll-to-bar__menu--item:hover {
     text-decoration: underline;
 }
-
+.scroll-to-bar .product-form__buttons {
+    padding-top: 0;
+    border-top: 0;
+}
+.scroll-to-bar .product-form__buttons .product-form__submit {
+    height: 36px;
+    font-size: 16px;
+}
+.scroll-to-bar .product-form__buttons .product__wishlist-wrapper {
+    width: 36px;
+    height: 36px;
+}
+.scroll-to-bar .product-form__buttons .product__wishlist-wrapper product-collect svg {
+    width: 20px;
+    height: 20px;
+}
+.scroll-to-bar .product-form__quantity--select{
+    padding: 6px 12px;
+    width: 69px;
+}
+.scroll-to-bar .product-form__quantity--select--title {
+    font-size: 12px;
+    top: -15px;
+}
+.scroll-to-bar .product-form__quantity--select select {
+    font-size: 15px;
+}
 @media (max-width: 990px) {
     .scroll-to-bar {
         display: none !important;
@@ -48,7 +74,7 @@
             {% endfor %}
         </div>
         <div class="scroll-to-bar__actions">
-
+            {% render 'buy-buttons' %}
         </div>
     </div>
 </scroll-to-bar>
