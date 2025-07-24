@@ -605,12 +605,14 @@ a.product__text {
 }
 .product-form .product-form__buttons {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
   border-top: 1px solid #E4E4E4;
   padding-top: 40px;
 }
 .product-form .product-form__buttons .product__action {
   flex: 1;
+  min-width: 180px;
 }
 .product-form__quantity--select {
   position: relative;
@@ -640,6 +642,7 @@ a.product__text {
 .product-form .product__wishlist-wrapper {
   background: #F3F3F3;
   width: 59px;
+  height: 59px;
   display: flex;
   justify-content: center;
   align-items: center;
