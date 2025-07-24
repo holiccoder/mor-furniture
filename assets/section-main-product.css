@@ -603,7 +603,34 @@ a.product__text {
 .product-form__buttons {
   max-width: 44rem;
 }
-
+.product-form .product-form__buttons {
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid #E4E4E4;
+  padding-top: 40px;
+}
+.product-form__quantity--select {
+  position: relative;
+  width: 90px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 14px 12px;
+}
+.product-form__quantity--select--title {
+  font-size: 14px;
+  color: rgba(102, 102, 102, 1);
+  position: absolute;
+  background: #fff;
+  top: -13px;
+  padding: 2px 5px;
+}
+.product-form__quantity--select select {
+  border: none;
+  outline: none;
+  box-shadow: none;
+  width: 60px;
+  font-size: 18px;
+}
 .product--no-media .product__info-container > modal-opener {
   display: block;
   text-align: center;
