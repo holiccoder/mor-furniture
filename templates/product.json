@@ -166,7 +166,6 @@
       "settings": {
         "color_scheme": "scheme-2",
         "title": "Shop the Collection",
-        "collection": "",
         "padding_top": 0,
         "padding_bottom": 100,
         "mobile_padding_top": 40,
@@ -179,7 +178,6 @@
       "settings": {
         "color_scheme": "scheme-2",
         "title": "You May Also Like",
-        "collection": "tina-test-collection",
         "padding_top": 0,
         "padding_bottom": 100,
         "mobile_padding_top": 40,
@@ -328,6 +326,23 @@
         "include_margins": true
       }
     },
+    "1753324125ea42a863": {
+      "type": "apps",
+      "blocks": {
+        "bazaarvoice_reviews_photos_questions_and_answers_block_QCLHAe": {
+          "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/questions_and_answers_block/766ed9d3-b120-48f3-8444-448f45152f47",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "bazaarvoice_reviews_photos_questions_and_answers_block_QCLHAe"
+      ],
+      "settings": {
+        "link_to_sub_nav": "",
+        "link_to_tab": "Q_A",
+        "include_margins": true
+      }
+    },
     "collapsible_content_xzMPx3": {
       "type": "collapsible-content",
       "blocks": {
@@ -374,6 +389,7 @@
         "collapsible_row_xAhT4g",
         "collapsible_row_C34BBU"
       ],
+      "disabled": true,
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
         "link_to_sub_nav": "",
@@ -403,6 +419,7 @@
     "product_picture_wall_m9tCAE",
     "tabs_VmegzB",
     "17528194369031857f",
+    "1753324125ea42a863",
     "collapsible_content_xzMPx3"
   ]
 }
