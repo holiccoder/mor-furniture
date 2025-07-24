@@ -415,7 +415,8 @@ a.product__text {
   max-width: 276px;
 }
 
-.product__info-wrapper .price__container .price-item--last {
+.product__info-wrapper .price__container .price-item--last,
+.product__info-wrapper .price__container .price-item.price-item--regular {
   font-size: 34px;
   font-weight: 700;
   letter-spacing: 0;
