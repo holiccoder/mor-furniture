@@ -204,8 +204,8 @@ product-info {
 }
 @media (max-width: 768px) {
   .product-below-media-info {
-    margin-left: 30px;
-    margin-right: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
   }
 }
 /* product-below-media-info end */
