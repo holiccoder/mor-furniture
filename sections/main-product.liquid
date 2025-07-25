@@ -159,7 +159,7 @@
                   </a>
                 </div>
               {%- when 'price' -%}
-                <div class="wyw-product-info_price small:hide" id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
+                <div class="wyw-product-info_price" id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
                   {%- render 'price',
                     product: product,
                     use_variant: true,

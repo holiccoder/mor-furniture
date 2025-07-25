@@ -1797,7 +1797,7 @@ a.product__text {
 
 .product__stock {
   font-weight: 500;
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1;
 
   .in_stock {
@@ -2187,9 +2187,9 @@ product-form .product-form__submit::before {
   .product-media-container {
     border: none;
   }
-  .product__title h1 {
+  /* .product__title h1 {
     font-size: 15px;
-  }
+  } */
   .form__label {
     font-size: 18px;
   }
