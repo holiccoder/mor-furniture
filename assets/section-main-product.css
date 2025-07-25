@@ -201,7 +201,7 @@ product-info {
   font-size: 14px;
 }
 @media (min-width: 990px) {
-  .product-below-media-info {
+  .product-below-media-info.small\:hide {
     margin-left: 100px;
   }
 }
