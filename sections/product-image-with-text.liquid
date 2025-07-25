@@ -24,19 +24,19 @@
   .product-image-with-text .image-with-text__grid > div {
     flex: 1;
   }
-  
+
   .product-image-with-text .image-with-text__media {
     position: relative;
     min-height: 200px;
   }
-  
+
   .product-image-with-text .image-with-text__image {
     display: block;
     width: 100%;
     height: auto;
     object-fit: cover;
   }
-  
+
   .product-image-with-text .image-with-text__content {
     display: flex;
     flex-direction: column;
@@ -56,7 +56,7 @@
     margin-bottom: 2.5rem;
     font-weight: 700;
   }
-  
+
   .product-image-with-text .image-with-text__text {
     margin: 0;
     color: #5A6E72;
@@ -87,52 +87,66 @@
     }
   }
 </style>
-<div 
-  class="product-image-with-text color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" 
-  style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;"
->
-  <div class="delivery-page-width">
-    {% if section.settings.title != blank %}
-      <h2 class="section-title fs-34">
-        {{ section.settings.title | escape }}
-      </h2>
-    {% endif %}
-    
-    <div class=" image-with-text">
-      {% for block in section.blocks %}
-        {% assign feature = 'feature' | append: forloop.index %}
-        {% assign description = 'description' | append: forloop.index %}
-        {% assign image = 'pic' | append: forloop.index %}
+{% assign pics = product.metafields.custom.pic1
+  | append: ','
+  | append: product.metafields.custom.pic2
+  | append: ','
+  | append: product.metafields.custom.pic3
+%}
+{% assign _pics = pics | split: ',' %}
+{% if _pics.size > 0 %}
+  <div
+    class="product-image-with-text color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+    style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;"
+  >
+    <div class="delivery-page-width">
+      {% if section.settings.title != blank %}
+        <h2 class="section-title fs-34">
+          {{ section.settings.title | escape }}
+        </h2>
+      {% endif %}
 
-        {% if product.metafields.custom[image] != blank or product.metafields.custom[feature] != blank or product.metafields.custom[description] != blank %}
-          <div class="image-with-text__grid {% if block.settings.image_position == "right" %}image-with-text__grid--reverse{% endif %}">
-            {%- if product.metafields.custom[image] != blank -%}
-              <div class="image-with-text__media">
-                  {{ product.metafields.custom[image] | image_url: width: 800 | image_tag:
-                    loading: 'lazy',
-                    width: product.metafields.custom[image].width,
-                    height: product.metafields.custom[image].height,
-                    class: 'image-with-text__image',
-                    sizes: '(min-width: 750px) 50vw, 100vw',
-                    widths: '400, 800, 1200'
+      <div class=" image-with-text">
+        {% for block in section.blocks %}
+          {% assign feature = 'feature' | append: forloop.index %}
+          {% assign description = 'description' | append: forloop.index %}
+          {% assign image = 'pic' | append: forloop.index %}
+
+          {% if product.metafields.custom[image] != blank
+            or product.metafields.custom[feature] != blank
+            or product.metafields.custom[description] != blank
+          %}
+            <div class="image-with-text__grid {% if block.settings.image_position == "right" %}image-with-text__grid--reverse{% endif %}">
+              {%- if product.metafields.custom[image] != blank -%}
+                <div class="image-with-text__media">
+                  {{
+                    product.metafields.custom[image]
+                    | image_url: width: 800
+                    | image_tag:
+                      loading: 'lazy',
+                      width: product.metafields.custom[image].width,
+                      height: product.metafields.custom[image].height,
+                      class: 'image-with-text__image',
+                      sizes: '(min-width: 750px) 50vw, 100vw',
+                      widths: '400, 800, 1200'
                   }}
-              </div>
-            {%- endif -%}
-            {% if feature != blank and description != blank %}
-              <div class="image-with-text__content">
-                <div class="image-with-text__content-inner">
-                  <h2 class="image-with-text__heading fs-34">{{ product.metafields.custom[feature] }}</h2>
-                  <div class="image-with-text__text fs-16">{{ product.metafields.custom[description] }}</div>
                 </div>
-              </div>
-            {% endif %}
-          </div>
-        {% endif %}
-      {% endfor %}
+              {%- endif -%}
+              {% if feature != blank and description != blank %}
+                <div class="image-with-text__content">
+                  <div class="image-with-text__content-inner">
+                    <h2 class="image-with-text__heading fs-34">{{ product.metafields.custom[feature] }}</h2>
+                    <div class="image-with-text__text fs-16">{{ product.metafields.custom[description] }}</div>
+                  </div>
+                </div>
+              {% endif %}
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
     </div>
   </div>
-</div>
-
+{% endif %}
 {% schema %}
 {
   "name": "Product Image With Text",

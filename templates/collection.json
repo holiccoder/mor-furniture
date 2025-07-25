@@ -119,9 +119,9 @@
         "padding_bottom": 36
       }
     },
-    "customized_collection_product_grid_6AXUw4": {
-      "type": "customized-collection-product-grid",
-      "name": "Customized Collection Product Grid",
+    "main_collection_product_grid_new1_yhAcpX": {
+      "type": "main-collection-product-grid_new1",
+      "name": "Intermediate Collection",
       "settings": {
         "products_per_page": 16,
         "columns_desktop": 4,
@@ -180,7 +180,7 @@
     "banner",
     "product-grid",
     "collection_customized_product_pUC8r6",
-    "customized_collection_product_grid_6AXUw4",
+    "main_collection_product_grid_new1_yhAcpX",
     "newsletter_YY9XPQ"
   ]
 }

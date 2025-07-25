@@ -192,77 +192,78 @@
   }
 {% endstyle %}
 {{ 'component-rating.css' | asset_url | stylesheet_tag }}
-
-<div 
-  class="more-in-collection color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}" 
-  style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;">
-  <div class="more-in-collection__inner delivery-page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
-    <h2 class="more-in-collection__title fs-34">{{ section.settings.title }}</h2>
-    <div class="more-in-collection__grid slider">
-      {% assign collection_handle = product.metafields.custom.collections.value | handleize %}
-      {% assign products = collections[collection_handle].products %}
-      {% if products != empty %}
-        {%- for product in products -%}
-          <div class="more-in-collection__card">
-            <div class="more-in-collection__image-wrapper">
-              <img
-                src="{{ product.featured_image | image_url: width: 500 }}"
-                sizes="
-                  (min-width: 1200px) 19vw,
-                  (min-width: 750px) 33vw,
-                  77vw
-                "
-                alt="{{ product.featured_image.alt | escape }}"
-                class="more-in-collection__image"
-                width="{{ product.featured_image.width }}"
-                height="{{ product.featured_image.height }}"
-                loading="lazy"
-              >
-              <div class="wishlist-badge more-in-collection__wishlist">
-                {% render 'wishlist-button', id: product.id %}
-              </div>
-            </div>
-
-            <div class="more-in-collection__info">
-              <a href="{{ product.url }}" class="more-in-collection__title-link">
-                {{ product.title }}
-              </a>
-              <div class="more-in-collection__info-inner">
-                <div class="more-in-collection__price-wrapper">
-                  <div class="more-in-collection__price">
-                    {{ product.price | money }}
-                  </div>
-                  {% assign rating = product.metafields.reviews.rating.value %}
-                  {% if product.metafields.reviews.rating.value != blank %}
-                    <div class="more-in-collection__rating">
-                      {% liquid
-                        assign rating_decimal = 0
-                        assign decimal = product.metafields.reviews.rating.value.rating | modulo: 1
-                        if decimal >= 0.3 and decimal <= 0.7
-                          assign rating_decimal = 0.5
-                        elsif decimal > 0.7 
-                          assign rating_decimal = 1
-                        endif
-                      %}
-                      <div 
-                        class="rating-star" 
-                        style="--rating: {{ product.metafields.reviews.rating}};--rating-max: {{ product.metafields.reviews.rating.value.scale_max}}; --rating-decimal: {{ rating_decimal }}"></div>
-                      <span>({{ product.metafields.reviews.rating_count }})</span>
-                    </div>
-                  {% endif %}
+{% assign currentCollection = product.metafields.custom.collections.value %}
+{% if currentCollection != blank %}
+  <div 
+    class="more-in-collection color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}" 
+    style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;">
+    <div class="more-in-collection__inner delivery-page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+      <h2 class="more-in-collection__title fs-34">{{ section.settings.title }}</h2>
+      <div class="more-in-collection__grid slider">
+        {% assign collection_handle = currentCollection | handleize %}
+        {% assign products = collections[collection_handle].products %}
+        {% if products != empty %}
+          {%- for product in products -%}
+            <div class="more-in-collection__card">
+              <div class="more-in-collection__image-wrapper">
+                <img
+                  src="{{ product.featured_image | image_url: width: 500 }}"
+                  sizes="
+                    (min-width: 1200px) 19vw,
+                    (min-width: 750px) 33vw,
+                    77vw
+                  "
+                  alt="{{ product.featured_image.alt | escape }}"
+                  class="more-in-collection__image"
+                  width="{{ product.featured_image.width }}"
+                  height="{{ product.featured_image.height }}"
+                  loading="lazy"
+                >
+                <div class="wishlist-badge more-in-collection__wishlist">
+                  {% render 'wishlist-button', id: product.id %}
                 </div>
-                <quick-view data-product-url="{{ product.url }}">
-                  <button class="more-in-collection__quicklook">Quicklook</button>
-                </quick-view>
+              </div>
+
+              <div class="more-in-collection__info">
+                <a href="{{ product.url }}" class="more-in-collection__title-link">
+                  {{ product.title }}
+                </a>
+                <div class="more-in-collection__info-inner">
+                  <div class="more-in-collection__price-wrapper">
+                    <div class="more-in-collection__price">
+                      {{ product.price | money }}
+                    </div>
+                    {% assign rating = product.metafields.reviews.rating.value %}
+                    {% if product.metafields.reviews.rating.value != blank %}
+                      <div class="more-in-collection__rating">
+                        {% liquid
+                          assign rating_decimal = 0
+                          assign decimal = product.metafields.reviews.rating.value.rating | modulo: 1
+                          if decimal >= 0.3 and decimal <= 0.7
+                            assign rating_decimal = 0.5
+                          elsif decimal > 0.7 
+                            assign rating_decimal = 1
+                          endif
+                        %}
+                        <div 
+                          class="rating-star" 
+                          style="--rating: {{ product.metafields.reviews.rating}};--rating-max: {{ product.metafields.reviews.rating.value.scale_max}}; --rating-decimal: {{ rating_decimal }}"></div>
+                        <span>({{ product.metafields.reviews.rating_count }})</span>
+                      </div>
+                    {% endif %}
+                  </div>
+                  <quick-view data-product-url="{{ product.url }}">
+                    <button class="more-in-collection__quicklook">Quicklook</button>
+                  </quick-view>
+                </div>
               </div>
             </div>
-          </div>
-        {%- endfor -%}
-      {% endif %}
+          {%- endfor -%}
+        {% endif %}
+      </div>
     </div>
   </div>
-</div>
-
+{% endif %}
 {% schema %}
 {
   "name": "More in Collection",
