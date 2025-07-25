@@ -1,0 +1,50 @@
+<nav class="breadcrumbs capitalize" role="navigation" aria-label="breadcrumbs">
+    <a href="{{ routes.root_url }}" title="Home">Home</a>
+
+    {% if template.name == 'product' %}
+
+      {% if collection %}
+        <span class="breadcrumb__divider" aria-hidden="true">></span>
+        {% capture url %}{{ routes.collections_url }}/{{ collection.handle }}{% endcapture %}
+        {{ collection.title | capitalize | link_to: url }}
+      {% endif %}
+
+      <span class="breadcrumb__divider" aria-hidden="true">></span>
+      <span>{{ product.title }}</span>
+
+      {% comment %} {% if product.tags.first != null %}
+        <span>/ <span class="last-one">{{ product.tags.first }}</span></span>
+      {% endif %} {% endcomment %}
+
+    {% elsif template.name == 'collection' and collection.handle %}
+      <span class="breadcrumb__divider" aria-hidden="true">></span>
+      {% capture url %}{{ routes.collections_url }}/{{ collection.handle }}{% endcapture %}
+      {{ collection.title | capitalize | link_to: url }}
+
+    {% elsif template.name == 'blog' %}
+
+      <span class="breadcrumb__divider" aria-hidden="true">></span>
+      {{ blog.title | link_to: blog.url }}
+
+    {% elsif template.name == 'article' %}
+
+      <span class="breadcrumb__divider" aria-hidden="true">></span>
+      {{ blog.title | link_to: blog.url }}
+
+    {% elsif template.name == 'page' %}
+
+      <span class="breadcrumb__divider" aria-hidden="true">></span>
+      <span>{{ page.title }}</span>
+
+    {% elsif template.name == 'search' %}
+
+      <span class="breadcrumb__divider" aria-hidden="true">></span>
+      <span>Search</span>
+
+    {% else %}
+
+      <span class="breadcrumb__divider" aria-hidden="true">></span>
+      <span>{{ section.settings.text }}</span>
+
+    {% endif %}
+  </nav>

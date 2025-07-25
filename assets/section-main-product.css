@@ -433,7 +433,13 @@ a.product__text {
   letter-spacing: 0;
   color: #35454E;
 }
-
+.product-breadcrmb {
+  padding: 8px 30px;
+  color: #666666;
+}
+.product-breadcrmb a {
+  color: #666666;
+}
 .product .price dl {
   margin-top: 0.5rem;
   margin-bottom: 0.5rem;
