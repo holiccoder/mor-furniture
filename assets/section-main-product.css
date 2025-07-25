@@ -678,6 +678,18 @@ a.product__text {
   fill: #33454E;
 }
 
+@media(max-width: 440px) {
+  .product-form .product-form__buttons .product__action {
+    min-width: unset;
+  }
+  product-form .product__action .product-form__submit {
+    font-size: 20px;
+  }
+  .product-form__quantity--select {
+    width: 80px;
+  }
+}
+
 .product--no-media .product__info-container > modal-opener {
   display: block;
   text-align: center;
