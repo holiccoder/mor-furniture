@@ -38,7 +38,6 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 2rem;
   }
   .main-collection-product-grid-new1 .facets-container {
     padding-top: 0;
@@ -311,7 +310,7 @@
                     style="--animation-order: {{ forloop.index }};"
                   {% endif %}
                 >
-                  {% render 'card-product_new',
+                  {% render 'card-product',
                     card_product: product,
                     media_aspect_ratio: section.settings.image_ratio,
                     image_shape: section.settings.image_shape,
@@ -346,7 +345,7 @@
 
 {% schema %}
 {
-  "name": "Main Collection New1",
+  "name": "Intermediate Collection",
   "class": "section",
   "settings": [
     {
@@ -557,7 +556,7 @@
   ],
   "presets": [
     {
-      "name": "Main Collection New1"
+      "name": "Intermediate Collection"
     }
   ]
 }
