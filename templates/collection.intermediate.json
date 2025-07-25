@@ -50,7 +50,6 @@
     },
     "product-grid": {
       "type": "main-collection-product-grid",
-      "disabled": true,
       "settings": {
         "products_per_page": 16,
         "columns_desktop": 4,
@@ -71,6 +70,7 @@
     },
     "main_collection_product_grid_new1_pnK8NK": {
       "type": "main-collection-product-grid_new1",
+      "disabled": true,
       "name": "Main Collection New1",
       "settings": {
         "products_per_page": 16,

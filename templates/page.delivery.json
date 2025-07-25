@@ -59,7 +59,7 @@
         "heading_V9PiPw": {
           "type": "heading",
           "settings": {
-            "heading": "Service Includes",
+            "heading": "White Glove Delivery Includes",
             "heading_size": 30,
             "margin_heading_top": 0,
             "margin_heading_bottom": 16,
@@ -79,7 +79,7 @@
         "heading_GTcQ4B": {
           "type": "heading",
           "settings": {
-            "heading": "Free Shipping",
+            "heading": "Free Shipping Includes",
             "heading_size": 30,
             "margin_heading_top": 59,
             "margin_heading_bottom": 16,
@@ -89,7 +89,7 @@
         "text_Hc4VQG": {
           "type": "text",
           "settings": {
-            "text": "<ul><li>All accents (pillows, bedding, boxes, candleholders, clocks, decorative</li><li>accents, lighting, mirrors, rugs, trays, vases and urns, and wall art).</li><li>Mattresses priced at $1499+, based on our local delivery area.</li></ul>",
+            "text": "<ul><li> Free delivery to your driveway or front door ready for you to unwrap and install. </li><li>Free shipping is included on all accents (pillows, bedding, boxes, candleholders, clocks, decorative accents, lighting, mirrors, rugs, trays, vases, and wall art).</li><li>Free shipping is included on all mattresses priced at $1499+, based on our local delivery area.</li></ul>",
             "text_style": "body",
             "text_size": 20,
             "strong_text_color": "",
@@ -99,7 +99,7 @@
         "heading_DqRirc": {
           "type": "heading",
           "settings": {
-            "heading": "Expedited Delivery",
+            "heading": "Free Warehouse Pickup",
             "heading_size": 30,
             "margin_heading_top": 59,
             "margin_heading_bottom": 16,
@@ -109,7 +109,7 @@
         "text_9D8BPe": {
           "type": "text",
           "settings": {
-            "text": "<ul><li>Delivery, assembly, and setup of furniture.</li><li>Removal of all packaging materials.</li><li>Free removal of old mattresses with new orders.</li><li>Confirm or reschedule your delivery or pickup.</li><li>Real-time delivery tracking.</li></ul>",
+            "text": "<ul><li>Customers can pick up orders at our warehouse free of charge.<br/><br/></li></ul>",
             "text_style": "body",
             "text_size": 20,
             "strong_text_color": "",
@@ -125,6 +125,7 @@
         "heading_DqRirc",
         "text_9D8BPe"
       ],
+      "custom_css": [],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "background_color": "rgba(0,0,0,0)",
@@ -134,7 +135,7 @@
         "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
-        "desktop_content_position": "top",
+        "desktop_content_position": "middle",
         "desktop_image_position": "stretch",
         "custom_width": false,
         "page_width": 1440,
@@ -165,7 +166,7 @@
         "title_fdM63F": {
           "type": "title",
           "settings": {
-            "title": "<p>Delivery Free</p>",
+            "title": "<p>White Glove Delivery Fees</p>",
             "title_color": ""
           }
         },
@@ -357,7 +358,7 @@
         "text_nnNqfJ": {
           "type": "text",
           "settings": {
-            "text": "<p>We want you to love your new furniture. Please check it for any defects or damage. If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home.</p>",
+            "text": "<p>We want you to love your new furniture. Please check it for any defects or damage.  If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home.</p>",
             "text_style": "body",
             "text_size": 20,
             "strong_text_color": "",
@@ -419,14 +420,14 @@
         "description_nd9jEg": {
           "type": "description",
           "settings": {
-            "title": "<p>When the time comes, call Customer Service to confirm that your furniture is ready for pickup. This will save you energy and ensure our team is able to assist you more readily. Before you leave, make sure you have the necessary documents – you'll need a copy of your invoice and a photo ID. Make sure you or your designated pickup person is listed on the invoice. If you need to update it, don't worry! Just call ahead with the corrected pickup information. You'll also want to make sure you bring a vehicle with enough space to safely transport your furniture. Don't forget the rope, tiedowns, and blankets to properly secure and protect your furniture. Once your furniture has been picked up, it cannot be returned. Upon arrival, inspect the furniture for any damage that may have occurred during the shipping process. If you find anything that doesn't meet your approval, simply inform the Mor employee assisting you. Due to regulations, our staff is unable to assist you in securing your furniture.</p>",
+            "title": "<p>When the time comes, call or text Customer Service to confirm that your furniture is ready for pickup. This will save you energy and ensure our team is able to assist you more readily. Before you leave, make sure you have the necessary documents – you'll need a copy of your invoice and a photo ID. Make sure you or your designated pickup person is listed on the invoice. If you need to update it, don't worry! Just call ahead with the corrected pickup information. You'll also want to make sure you bring a vehicle with enough space to safely transport your furniture. Don't forget the rope, tiedowns, and blankets to properly secure and protect your furniture. Once your furniture has been picked up, it cannot be returned. Upon arrival, inspect the furniture for any damage that may have occurred during the shipping process. If you find anything that doesn't meet your approval, simply inform the Mor employee assisting you. Due to regulations, our staff is unable to assist you in securing your furniture.</p>",
             "size": 20
           }
         },
         "description_3FXJbn": {
           "type": "description",
           "settings": {
-            "title": "<p><strong>Questions? We're here to help.☺<br/>Contact customer service: TEXT 866-466-7435.</strong></p>",
+            "title": "<p><strong>Questions? We're here to help!<br/>Contact customer service: Call or Text us at 866-466-7435.</strong></p>",
             "size": 30
           }
         }

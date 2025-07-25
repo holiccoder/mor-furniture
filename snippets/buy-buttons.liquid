@@ -61,6 +61,7 @@
         {%- endif -%}
 
         <div class="product-form__buttons">
+          {% render 'qty' %}
           {%- liquid
             assign check_against_inventory = true
             if product.selected_or_first_available_variant.inventory_management != 'shopify' or product.selected_or_first_available_variant.inventory_policy == 'continue'
@@ -142,6 +143,12 @@
           {%- if show_dynamic_checkout -%}
             {{ form | payment_button }}
           {%- endif -%}
+          <div class="product__wishlist-wrapper">
+            <product-collect class="wishlist-wrapper" product-id="{{ product.id }}">
+              <span>{{ 'icon-heart.svg' | inline_asset_content }}</span>
+              <span>{{ 'icon-wishlist-active.svg' | inline_asset_content }}</span>
+            </product-collect>
+          </div>
         </div>
       {%- endform -%}
     </product-form>

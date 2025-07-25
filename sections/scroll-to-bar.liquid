@@ -1,0 +1,208 @@
+{%- style -%}
+.scroll-to-bar {
+    display: none;
+    position: fixed;
+    top: 0;
+    z-index: 8;
+    width: 100%;
+    background: #fff;
+    padding: 20px 0;
+    font-size: 16px;
+    color: #434341;
+    box-shadow: 0px 7px 15.7px 1px #0000000D;
+}
+.scroll-to-bar scroll-to-bar {
+    width: 100%;
+}
+.scroll-to-bar .scroll-to-bar__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.scroll-to-bar__menu {
+    width: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+}
+.scroll-to-bar__menu--item {
+    cursor: pointer;
+}
+.scroll-to-bar__menu--item:hover {
+    text-decoration: underline;
+}
+.scroll-to-bar .product-form__buttons {
+    padding-top: 0;
+    border-top: 0;
+}
+.scroll-to-bar .product-form__buttons .product-form__submit {
+    height: 36px;
+    font-size: 16px;
+}
+.scroll-to-bar .product-form__buttons .product__wishlist-wrapper {
+    width: 36px;
+    height: 36px;
+}
+.scroll-to-bar .product-form__buttons .product__wishlist-wrapper product-collect svg {
+    width: 20px;
+    height: 20px;
+}
+.scroll-to-bar .product-form__quantity--select{
+    padding: 6px 12px;
+    width: 69px;
+}
+.scroll-to-bar .product-form__quantity--select--title {
+    font-size: 12px;
+    top: -15px;
+}
+.scroll-to-bar .product-form__quantity--select select {
+    font-size: 15px;
+}
+@media (max-width: 990px) {
+    .scroll-to-bar {
+        display: none !important;
+    }
+}
+{%- endstyle -%}
+<scroll-to-bar class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    <div class="delivery-page-width scroll-to-bar__content">
+        <div class="scroll-to-bar__menu">
+            {% for block in section.blocks %}
+                <div class="scroll-to-bar__menu--item" data-target-id="{{ block.settings.title | handle }}">
+                    {{ block.settings.title }}
+                </div>
+            {% endfor %}
+        </div>
+        <div class="scroll-to-bar__actions">
+            {% render 'buy-buttons' %}
+        </div>
+    </div>
+</scroll-to-bar>
+
+<script>
+    customElements.define("scroll-to-bar", class extends HTMLElement {
+        constructor() {
+            super();
+            this.scrollItems = this.querySelectorAll('.scroll-to-bar__menu--item');
+            this.scrollItems.forEach(item => {
+                item.addEventListener('click', this.handleClick.bind(this, item));
+            });
+
+            this.init()
+        }
+
+        init() {
+            // when add to cart btn scroll to invisiblely, show the scroll to bar
+            // otherwise hide it
+            const addToCartBtn = document.querySelector('.product-form .product-form__buttons');
+            const that = this
+            if (addToCartBtn) {
+                //this.parentElement.style.display = 'show';
+                window.addEventListener('scroll', () => {
+                    const rect = addToCartBtn.getBoundingClientRect();
+                    console.log('rect', rect)
+                    if (rect.bottom < 0) {
+                        console.log('that', that)
+                        that.parentElement.style.display = 'flex';
+                    } else {
+                        that.parentElement.style.display = 'none';
+                    }
+                });
+            }
+        }
+
+        handleClick(item) {
+            const targetId = item.getAttribute('data-target-id');
+            
+            if (targetId === 'additional-images') {
+                // scroll to top
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            } else if (targetId === 'product-details') {
+                const targetElement = document.querySelector('.section--product-info-table');
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            } else if (targetId === 'reviews') {
+                const targetTab = document.querySelector('.section--tabs [data-tab-id=customer_reviews]');
+
+                // trigger click
+                if (targetTab) {
+                    targetTab.click();
+                }
+                targetTab.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            } else if (targetId === 'q-a') {
+                const targetTab = document.querySelector('.section--tabs [data-tab-id=q_a]');
+
+                // trigger click
+                if (targetTab) {
+                    targetTab.click();
+                }
+                targetTab.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+        
+    });
+</script>
+{% schema %}
+ {
+  "name": "Scroll to Bar",
+  "class": "scroll-to-bar",
+  "settings": [
+      {
+        "type": "color_scheme",
+        "id": "color_schema",
+        "label": "Color Schema",
+        "default": "background-1",
+      },
+      {
+        "type": "range",
+        "id": "padding_top",
+        "label": "Padding Top",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "default": 36
+      },
+      {
+        "type": "range",
+        "id": "padding_bottom",
+        "label": "Padding Bottom",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "default": 36
+      }
+    ],
+  "blocks": [{
+    "type": "item",
+    "name": "Item",
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Item Text"
+      }]
+    }],
+    "presets": [
+        {
+            "name": "scroll-to-bar", 
+            "category": "Custom"
+        }
+    ],
+ }
+{% endschema %}
