@@ -812,7 +812,14 @@ a.product__text {
 .product__modal-opener:hover .product__media-icon {
   border: 0.1rem solid rgba(var(--color-foreground), 0.1);
 }
-
+modal-opener .product__media-icon {
+  display: none;
+}
+@media (max-width: 768px) {
+  modal-opener .product__media-toggle::after {
+    content: unset;
+  }
+}
 @media screen and (min-width: 769px) {
   .grid__item.product__media-item--full {
     width: 100%;
