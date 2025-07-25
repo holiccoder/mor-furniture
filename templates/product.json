@@ -350,11 +350,17 @@
       "blocks": {
         "judge_me_reviews_review_widget_ffKxDm": {
           "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "bazaarvoice_reviews_photos_reviews_block_KEPbB3": {
+          "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/reviews-block/766ed9d3-b120-48f3-8444-448f45152f47",
           "settings": {}
         }
       },
       "block_order": [
-        "judge_me_reviews_review_widget_ffKxDm"
+        "judge_me_reviews_review_widget_ffKxDm",
+        "bazaarvoice_reviews_photos_reviews_block_KEPbB3"
       ],
       "settings": {
         "link_to_sub_nav": "",
@@ -443,6 +449,14 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "1753432045ea81044e": {
+      "type": "apps",
+      "settings": {
+        "link_to_sub_nav": "",
+        "link_to_tab": "",
+        "include_margins": true
+      }
     }
   },
   "order": [
@@ -457,6 +471,7 @@
     "tabs_VmegzB",
     "17528194369031857f",
     "1753324125ea42a863",
-    "collapsible_content_xzMPx3"
+    "collapsible_content_xzMPx3",
+    "1753432045ea81044e"
   ]
 }
