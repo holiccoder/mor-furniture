@@ -156,6 +156,7 @@ product-info {
   color: #434341;
   line-height: 25px;
   margin-bottom: 30px;
+  margin-top: 20px;
 }
 .product-below-media-info__content.shipping-and-returns {
   display: flex;
@@ -208,6 +209,11 @@ product-info {
   .product-below-media-info {
     padding-left: 30px;
     padding-right: 30px;
+  }
+  .product-below-media-info__content--item {
+    width: 100%;
+    background: #fff;
+    padding: 16px 23px;
   }
 }
 .mobile-product-below-media-info {
