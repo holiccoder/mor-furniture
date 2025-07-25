@@ -2229,11 +2229,11 @@ product-form .product-form__submit::before {
   .mobile-product-header {
     display: none;
   }
+  .product .product__media-wrapper:hover .slider-buttons {
+    display: flex !important;
+  }
 }
 
-.product .product__media-wrapper:hover .slider-buttons {
-  display: flex !important;
-}
 .product .product__media-wrapper .slider-buttons {
   position: absolute;
   top: 50%;
