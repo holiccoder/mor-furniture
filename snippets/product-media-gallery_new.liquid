@@ -71,7 +71,9 @@
 <media-gallery
   id="MediaGallery-{{ section.id }}"
   role="region"
-  class="product-media-gallery-new {% if section.settings.enable_sticky_info %}product__column-sticky{% endif %}"
+  {% if section.settings.enable_sticky_info %}
+    class="product__column-sticky"
+  {% endif %}
   aria-label="{{ 'products.product.media.gallery_viewer' | t }}"
   data-desktop-layout="{{ section.settings.gallery_layout }}"
 >
@@ -149,7 +151,8 @@
         {%- endunless -%}
       {%- endfor -%}
     </ul>
-    <div class="slider-buttons quick-add-hidden{% if hide_mobile_slider %} small-hide{% endif %} small-hide">
+    {% comment %} <div class="slider-buttons quick-add-hidden{% if hide_mobile_slider %} small-hide{% endif %} small-hide"> {% endcomment %}
+    <div class="slider-buttons quick-add-hidden small:hide">
       <button
         type="button"
         class="slider-button slider-button--prev"
@@ -208,6 +211,7 @@
     <slider-component
       id="GalleryThumbnails-{{ section.id }}"
       class="thumbnail-slider slider-mobile-gutter quick-add-hidden{% unless section.settings.gallery_layout contains 'thumbnail' %} medium-hide large-up-hide{% endunless %}{% if section.settings.mobile_thumbnails != 'show' %} small-hide{% endif %}{% if media_count <= 3 %} thumbnail-slider--no-slide{% endif %}"
+      style="--thumbnail-height: 300px;"
     >
       <button
         type="button"
@@ -215,7 +219,6 @@
         name="previous"
         aria-label="{{ 'general.slider.previous_slide' | t }}"
         aria-controls="GalleryThumbnails-{{ section.id }}"
-        data-step="3"
       >
         <span class="svg-wrapper">
           {{- 'icon-caret.svg' | inline_asset_content -}}
@@ -302,11 +305,11 @@
                   </span>
                 </span>
               {%- elsif media.media_type == 'video' or media.media_type == 'external_video' -%}
-                {% comment %} <span class="thumbnail__badge" aria-hidden="true">
+                <span class="thumbnail__badge" aria-hidden="true">
                   <span class="svg-wrapper">
                     {{- 'icon-play.svg' | inline_asset_content -}}
                   </span>
-                </span> {% endcomment %}
+                </span>
               {%- endif -%}
               {%- capture thumbnail_id -%}
                 Thumbnail-{{ section.id }}-{{ forloop.index }}
@@ -339,13 +342,15 @@
           {%- endunless -%}
         {%- endfor -%}
       </ul>
+      <div class="slide-count">
+        <span class="slide-count__current">1</span>of {{ media_index }} items
+      </div>
       <button
         type="button"
         class="slider-button slider-button--next{% if media_count <= 3 %} small-hide{% endif %}{% if media_count <= 4 %} medium-hide large-up-hide{% endif %}"
         name="next"
         aria-label="{{ 'general.slider.next_slide' | t }}"
         aria-controls="GalleryThumbnails-{{ section.id }}"
-        data-step="3"
       >
         <span class="svg-wrapper">
           {{- 'icon-caret.svg' | inline_asset_content -}}
@@ -357,4 +362,5 @@
   {% if guarantee != blank %}
     {%- render 'block-guarantee', block: guarantee -%}
   {% endif %}
+
 </media-gallery>

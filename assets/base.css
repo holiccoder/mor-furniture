@@ -4042,6 +4042,9 @@ common-swiper {
 .fs-24 {
   font-size: 24px !important;
 }
+.fs-22 {
+  font-size: 22px !important;
+}
 .fs-20 {
   font-size: 20px !important;
 }
@@ -4093,6 +4096,9 @@ common-swiper {
   .fs-24 {
     font-size: 18px !important;
   }
+  .fs-22 {
+    font-size: 17px !important;
+  }
   .fs-20 {
     font-size: 15px !important;
   }
@@ -4136,6 +4142,9 @@ common-swiper {
   }
   .fs-24 {
     font-size: 14px !important;
+  }
+  .fs-22 {
+    font-size: 13px !important;
   }
   .fs-20 {
     font-size: 12px !important;

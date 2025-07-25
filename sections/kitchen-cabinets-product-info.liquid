@@ -218,6 +218,9 @@
   .kitchen-cabinets-product-info .product__info-wrapper {
     padding-top: 4.4rem;
   }
+  .kitchen-cabinets-product-info .product-media-gallery-new .thumbnail-slider {
+    height: 100%
+  }
   @media screen and (min-width: 750px) and (max-width: 991px) {    
     .kitchen-cabinets-product-info .product {
       flex-direction: column;
@@ -396,7 +399,7 @@
   {% assign medias = product.media %}
   <div class="page-width">
     <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
-      <div class="grid__item product__media-wrapper">
+      <div class="grid__item product__media-wrapper thumbnail_layout_{{ section.settings.thumbnail_layout }}">
         {% assign guarantee_block = section.blocks | where: 'type', 'guarantee' | first %}
         {% render 'product-media-gallery_new', variant_images: medias, guarantee: guarantee_block, product: product %}
       </div>
@@ -852,6 +855,22 @@
       ],
       "default": "lightbox",
       "label": "t:sections.main-product.settings.image_zoom.label"
+    },
+    {
+      "type": "select",
+      "id": "thumbnail_layout",
+      "label": "Thumbnail slider layout",
+      "info": "Only works with the thumbnail slider.",
+      "options": [
+        {
+          "value": "bottom",
+          "label": "Bottom"
+        },
+        {
+          "value": "left",
+          "label": "Left"
+        }
+      ],
     },
     {
       "type": "checkbox",

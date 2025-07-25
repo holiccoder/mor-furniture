@@ -180,14 +180,16 @@
       padding-bottom: {{ section.settings.mobile_padding_bottom }}px !important;
     }
   }
-  @media screen and (max-width: 748px) {
+  @media screen and (max-width: 768px) {
     .more-in-collection__grid {
-      grid-auto-columns: calc((100% - 10px) / 2);
+      grid-auto-flow: row;
+      grid-template-columns: repeat(2, auto);
     }
   }
-  @media screen and (max-width: 500px) {
+  @media screen and (max-width: 376px) {
     .more-in-collection__grid {
-      grid-auto-columns: calc((100% - 10px) / 1);
+      grid-auto-flow: row;
+      grid-template-columns: repeat(1, auto);
     }
   }
 {% endstyle %}
