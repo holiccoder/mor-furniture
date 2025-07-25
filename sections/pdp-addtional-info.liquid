@@ -16,6 +16,7 @@
     assign attrs_array = attrs | split: ','
     assign actual_attr_number = 0
 %}
+{% if section.settings.image %}
 <div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}
     {% if section.settings.link_to_sub_nav != blank %}
         pdp-subnavigation-item 
@@ -119,6 +120,7 @@
         </div>
     </div>
 </div>
+{% endif %}
 {% schema %}
  {
     "name": "PDP addtional info",
