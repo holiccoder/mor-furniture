@@ -427,7 +427,7 @@ a.product__text {
 }
 
 .product__info-wrapper .price__container .price-item--last,
-.product__info-wrapper .price__container .price-item.price-item--regular {
+.product__info-wrapper .price__container .price-item.price-item--regular:not(s) {
   font-size: 34px;
   font-weight: 700;
   letter-spacing: 0;
