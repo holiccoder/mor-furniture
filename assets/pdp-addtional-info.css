@@ -13,6 +13,9 @@
     width: calc(50% - 10px);
 }
 @media (max-width: 768px) {
+    .section--pdp-additional-info .info-top {
+        padding: 0;
+    }
     .section--pdp-additional-info .info-top__left,
     .section--pdp-additional-info .info-top__right {
         width: 100%;

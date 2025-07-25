@@ -106,6 +106,9 @@
       <div class="grid__item product__media-wrapper thumbnail_layout_{{ section.settings.thumbnail_layout }}">
         {% assign guarantee_block = section.blocks | where: "type", "guarantee" | first %}
         {% render 'product-media-gallery', variant_images: variant_images, guarantee: guarantee_block %}
+        <div class="product-breadcrmb medium-hide large-up-hide">
+          {%render 'breadcrumb' %}
+        </div>
       </div>
       <div class="product__info-wrapper grid__item{% if settings.page_width > 1400 and section.settings.media_size == "small" %} product__info-wrapper--extra-padding{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
         <section
@@ -156,7 +159,7 @@
                   </a>
                 </div>
               {%- when 'price' -%}
-                <div class="wyw-product-info_price small:hide" id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
+                <div class="wyw-product-info_price" id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
                   {%- render 'price',
                     product: product,
                     use_variant: true,
@@ -733,6 +736,10 @@
             {{- 'icon-arrow.svg' | inline_asset_content -}}
           </a>
         </section>
+      </div>
+
+      <div class="mobile-product-below-media-info w-full medium-hide large-up-hide">
+        {% render 'product-below-media-info' %}
       </div>
     </div>
 
