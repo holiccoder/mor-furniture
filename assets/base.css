@@ -66,7 +66,18 @@
   font-weight: 400;
   font-style: normal;
 }
-
+@font-face {
+  font-family: Aleo;
+  src: url(Aleo-SemiBold.ttf) format("opentype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: Aleo;
+  src: url(Aleo-Bold.ttf) format("opentype");
+  font-weight: bold;
+  font-style: normal;
+}
 product-list,
 footer-menu {
   display: block;

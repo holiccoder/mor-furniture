@@ -83,7 +83,7 @@
 }
 {% endschema %}
 
-<section class="value-equation-banner-section delivery-page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+<section class="value-equation-banner-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   {% if section.settings.bg_image != blank %}
     <div class="value-equation-banner__image {% if section.settings.bg_mobile_image != blank %}small:hide{% endif %}" style="padding-bottom: {{ 1 | divided_by: section.settings.bg_image.aspect_ratio | times: 100 }}%;">
       {{ section.settings.bg_image | image_url: width: 3840 | image_tag:
@@ -109,7 +109,7 @@
     <div class="value-equation-subtitle fs-30" style="color:{{ section.settings.subtitle_color }};">
       {{ section.settings.subtitle }}
     </div>
-    <div class="value-equation-blocks">
+    <div class="value-equation-blocks  small:hide">
       {% for block in section.blocks %}
         <div class="value-equation-block">
           <div class="value-equation-block-title fs-25" style="color:{{ section.settings.block_title_color }};">
@@ -123,6 +123,18 @@
     </div>
   </div>
 </section>
+<div class="value-equation-blocks  medium:hide">
+  {% for block in section.blocks %}
+    <div class="value-equation-block">
+      <div class="value-equation-block-title fs-25">
+        {{ block.settings.block_title }}
+      </div>
+      <div class="value-equation-block-text fs-15">
+        {{ block.settings.block_text }}
+      </div>
+    </div>
+  {% endfor %}
+</div>
 
 {% style %}
 .value-equation-banner-section {
@@ -194,7 +206,6 @@
 @media (max-width: 900px) {
   .value-equation-blocks {
     flex-direction: column;
-    align-items: center;
     gap: 24px;
   }
   .value-equation-block {
@@ -202,12 +213,53 @@
   }
 }
 @media (max-width: 768px) {
+  .value-equation-main-title {
+    font-family: Aleo;
+    font-weight: 600;
+    font-size: 20px !important;
+  }
+  .value-equation-subtitle {
+    font-size: 12px !important;
+    font-family: Figtree;
+    font-weight: 500;
+    margin-bottom: 0;
+  }
   .value-equation-banner-section,
   .value-equation-banner__image {
-    min-height: 700px;
+    
   }
   .value-equation-block {
     flex: 1;
+  }
+  .value-equation-blocks {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    gap: 14px;
+    padding-bottom: 27px;
+    padding: 22px 0 27px 0;
+    margin: 0 10px;
+  }
+  .value-equation-block {
+    min-height: 200px;
+    width: 220px;
+    background: #F1F1F1;
+    padding: 23px;
+    border-radius: 5px;
+    text-align: center;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .value-equation-block-title {
+    font-family: Aleo;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  .value-equation-block-text {
+    font-family: Figtree;
+    font-weight: 500;
   }
 }
 {% endstyle %} 

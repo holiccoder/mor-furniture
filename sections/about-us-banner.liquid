@@ -69,16 +69,38 @@
 }
 @media (max-width: 768px) {
   .about-us-banner__image {
-    min-height: 600px;
+    padding-bottom: 262px !important;
+  }
+  .about-us-banner__button {
+    margin-top: 42px;
+    width: 100px;
+    height: 24px;
+    line-height: 24px;
   }
   .about-us-banner-content {
     width: 90%;
+  }
+  .about-us-banner-content .logo {
+    display: none;
+  }
+  .about-us-banner-title {
+    font-family: Aleo;
+    font-weight: 600;
+    font-size: 22px !important;
+    color: white;
+    margin-bottom: 1.7rem !important;
+  }
+  .about-us-banner-subtitle {
+    color: white;
+    font-size: 12px !important;
+    font-family: Figtree;
+    font-weight: 500;
   }
 }
 {% endstyle %}
 <section 
   class="about-us-banner-section {% if section.settings.is_full_width == false %}about-us-page-width{% endif %} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="margin: {{ section.settings.margin_top }}px auto {{ section.settings.margin_bottom }}px auto;">
-  {% liquid if section.settings.banner_url != blank %}
+  {% if section.settings.banner_url != blank %}
     <a href="{{ section.settings.banner_url }}">
   {% endif %}
   {% if section.settings.bg_image != blank %}
@@ -124,7 +146,7 @@
             </a>
       {% endcase %}
     {% endfor %}
-    {% liquid if section.settings.banner_url != blank %}
+    {% if section.settings.banner_url != blank %}
     </a>
     {% endif %}
   </div>
