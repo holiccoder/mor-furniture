@@ -18,6 +18,12 @@
     padding-bottom: 3rem;
   }
 
+  .more-in-collection__card:hover {
+    transition: box-shadow .3s ease;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.15);
+    z-index: 6;
+  }
+
   .more-in-collection__card {
     position: relative;
     scroll-snap-align: start;
@@ -133,7 +139,7 @@
 }
 
 .more-in-collection__grid::-webkit-scrollbar-track {
-  background:  #5B6E72 !important;
+  background:  #c1c1c1 !important;
   border-radius: 3px;
 }
 .more-in-collection__grid::-webkit-scrollbar-track {
@@ -141,7 +147,7 @@
   border-radius: 4px;
 }
 .more-in-collection__grid::-webkit-scrollbar-thumb {
-  background: #5B6E72 !important;
+  background: #c1c1c1 !important;
   border-radius: 3px;
 }
 
@@ -152,7 +158,11 @@
 /* Firefox 滚动条样式 */
 .more-in-collection__grid {
   scrollbar-width: auto !important;
-  scrollbar-color: #5B6E72 transparent !important;
+  scrollbar-color: transparent transparent !important;
+}
+
+.more-in-collection__grid:hover {
+  scrollbar-color: #c1c1c1 transparent !important;
 }
 
   @media screen and (min-width: 1400px) {
