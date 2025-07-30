@@ -729,6 +729,8 @@
                 </product-recommendations>
               {%- when 'icon-with-text' -%}
                 {% render 'icon-with-text', block: block %}
+              {%- when 'custom_variant' -%}
+                {% render 'custom-variant' %}
             {%- endcase -%}
           {%- endfor -%}
           <a href="{{ product.url }}" class="link product__view-details animate-arrow">
@@ -804,6 +806,10 @@
   "blocks": [
     {
       "type": "@app"
+    },
+    {
+      "type": "custom_variant",
+      "name": "Custom variant"
     },
     {
       "type": "shipping_and_returns",
