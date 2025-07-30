@@ -1,11 +1,12 @@
-.custom-variant {
-    border-top: 1px solid #E4E4E4;
-    padding-top: 20px;
+.custom-variant + div {
+    margin-top: -15px;
 }
 .custom-variants__title {
     text-transform: capitalize;
     font-size: 18px;
     color: #434341;
+    border-top: 1px solid #E4E4E4;
+    padding-top: 20px;
 }
 .custom-variants__title--bold {
     font-size: 22px;
@@ -16,6 +17,7 @@
     flex-wrap: wrap;
     gap: 11px;
     margin-top: 14px;
+    margin-bottom: 35px;
 }
 .custom-variant-item {
     position: relative;
