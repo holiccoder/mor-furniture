@@ -50,6 +50,7 @@
 
 .info-top__left-item__content__item {
     flex: 1;
+    max-width: calc(33% - 4.5px);
     gap: 9px;
     background-color: #fff;
     padding: 17px 22px 11px;
