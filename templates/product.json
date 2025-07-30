@@ -225,7 +225,7 @@
         "color_scheme": "scheme-2",
         "title": "You May Also Like",
         "padding_top": 0,
-        "padding_bottom": 100,
+        "padding_bottom": 40,
         "mobile_padding_top": 40,
         "mobile_padding_bottom": 40
       }
