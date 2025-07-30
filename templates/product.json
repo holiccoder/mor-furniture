@@ -43,10 +43,15 @@
         },
         "variant_picker": {
           "type": "variant_picker",
+          "disabled": true,
           "settings": {
             "picker_type": "button",
             "swatch_shape": "circle"
           }
+        },
+        "custom_variant_qg9biM": {
+          "type": "custom_variant",
+          "settings": {}
         },
         "buy_buttons": {
           "type": "buy_buttons",
@@ -77,6 +82,7 @@
         "title",
         "price",
         "variant_picker",
+        "custom_variant_qg9biM",
         "buy_buttons",
         "description",
         "share"
