@@ -181,6 +181,7 @@
         },
         "tab_item_hFxY6M": {
           "type": "tab_item",
+          "name": "60 Months",
           "settings": {
             "months": "60 Months",
             "date_range": "2024.3.13 - 2025.5.14",
@@ -191,6 +192,7 @@
         },
         "tab_item_VwrVCw": {
           "type": "tab_item",
+          "name": "51 Months",
           "settings": {
             "months": "51 Months",
             "date_range": "2025.3.13 - 2025.5.14",
@@ -201,6 +203,7 @@
         },
         "tab_item_DxCVRN": {
           "type": "tab_item",
+          "name": "41 Months",
           "settings": {
             "months": "41 Months",
             "date_range": "2025.3.13 - 2025.5.14",
@@ -211,6 +214,7 @@
         },
         "tab_item_gNcPwp": {
           "type": "tab_item",
+          "name": "31 Months",
           "settings": {
             "months": "31 Months",
             "date_range": "2025.3.13 - 2025.5.14",
@@ -221,6 +225,7 @@
         },
         "tab_item_MRHm7e": {
           "type": "tab_item",
+          "name": "21 months ",
           "settings": {
             "months": "21 Months",
             "date_range": "2025.3.13 - 2025.5.14",
