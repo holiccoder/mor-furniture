@@ -290,9 +290,9 @@
         "content_title_size": 28,
         "content_title_color": "#35454e",
         "content_subtitle_size": 18,
-        "content_text_size": 16,
-        "button_font_size": 16,
-        "button_bg_color": "#222222",
+        "content_text_size": 18,
+        "button_font_size": 18,
+        "button_bg_color": "#35454e",
         "button_text_color": "#ffffff"
       }
     },
