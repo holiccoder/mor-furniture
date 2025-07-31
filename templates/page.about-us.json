@@ -96,7 +96,7 @@
       ],
       "name": "About Us Image With Text",
       "settings": {
-        "theme_color": "#1D4F91",
+        "theme_color": "#2b2b2b",
         "background_color": "transparent",
         "image": "shopify://shop_images/Photo_of_Miramar_Showroom_2x_2a9bf5c8-6a7b-433a-8cba-204ecfff7374.png",
         "height": "adapt",
@@ -149,7 +149,7 @@
       ],
       "name": "About Us Image With Text",
       "settings": {
-        "theme_color": "#1D4F91",
+        "theme_color": "#2b2b2b",
         "background_color": "transparent",
         "image": "shopify://shop_images/454038998_527523629600134_6803821018450237794_n_2x_625e9869-cf3f-404e-8319-b1d5617e1c6e.png",
         "height": "adapt",
