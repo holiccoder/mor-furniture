@@ -1,5 +1,5 @@
 {% liquid
-    assign custom_variant_product = product.metafields.custom.variant 
+    assign custom_variant_product = product.metafields.custom.related_product_group 
     assign custom_variant_product_array = custom_variant_product | replace: '[', '' | replace: ']', '' | split: ','
 %}
 
@@ -33,7 +33,7 @@
                         assign linked_product = all_products[linked_product_handle]
                         assign linked_product_attr_value = linked_product.metafields.custom[custom_attr_handle]
                     %}
-                    {% unless current_product_variant == linked_product_attr_value %}
+                    {% unless current_product_variant == linked_product_attr_value or linked_product_attr_value == blank%}
                         <a class="custom-variant-item {% unless linked_product.available %} custom-variant-item__disabled {% endunless %}" 
                             href="{{ linked_product.url }}" 
                             alt="{{ linked_product.title }}"
