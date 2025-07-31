@@ -260,7 +260,7 @@
             "title": "Mor Furniture Silver Card",
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony or the Mor Furniture for Less credit card</li></ul>",
-            "footer_text": "<p>*Already financed with Fortiva Retail Credit and need to make your payment? Please Click here</p>",
+            "footer_text": "<p>*Already financed with Fortiva Retail Credit and need to make your payment? Please <a href=\"https://www.myfortiva.com/my-account/login\" title=\"https://www.myfortiva.com/my-account/login\">Click here.</a></p>",
             "button_label": "Apply Now",
             "button_url": ""
           }
