@@ -73,7 +73,7 @@
   {%- endif -%}
 
   {% assign variant_images = product.images | where: 'attached_to_variant?', true | map: 'src' %}
-  <div class="page-width">
+  <div class="delivery-page-width">
     <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
       {% comment %} <div class="mobile-product-header">
         <div class="page-width">
@@ -167,7 +167,7 @@
                     show_saving: true,
                     price_class: 'price--large'
                   -%}
-                  <div class="flex justify-between gap-10">
+                  <div class="flex justify-between align-center gap-10">
                     <div class='jdgm-widget jdgm-preview-badge' data-id="{{ product.id }}">
                       {{ product.metafields.judgeme.badge }}
                     </div>
@@ -729,6 +729,8 @@
                 </product-recommendations>
               {%- when 'icon-with-text' -%}
                 {% render 'icon-with-text', block: block %}
+              {%- when 'custom_variant' -%}
+                {% render 'custom-variant' %}
             {%- endcase -%}
           {%- endfor -%}
           <a href="{{ product.url }}" class="link product__view-details animate-arrow">
@@ -804,6 +806,10 @@
   "blocks": [
     {
       "type": "@app"
+    },
+    {
+      "type": "custom_variant",
+      "name": "Custom variant"
     },
     {
       "type": "shipping_and_returns",

@@ -15,15 +15,19 @@
         "shipping_and_returns_nWF8Fk": {
           "type": "shipping_and_returns",
           "settings": {
+            "image1": "shopify://shop_images/delivery.svg",
             "title1": "White Glove Delivery",
             "link1": "",
             "content1": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee.",
+            "image2": "shopify://shop_images/pick_up.svg",
             "title2": "Returns",
             "link2": "",
             "content2": "We accept returns within 30 days of purchase. Please contact us for more information.",
+            "image3": "shopify://shop_images/threshold.svg",
             "title3": "Returns",
             "link3": "",
             "content3": "We accept returns within 30 days of purchase. Please contact us for more information.",
+            "image4": "shopify://shop_images/shipping.svg",
             "title4": "Shipping",
             "link4": "",
             "content4": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee."
@@ -43,10 +47,15 @@
         },
         "variant_picker": {
           "type": "variant_picker",
+          "disabled": true,
           "settings": {
             "picker_type": "button",
             "swatch_shape": "circle"
           }
+        },
+        "custom_variant_qg9biM": {
+          "type": "custom_variant",
+          "settings": {}
         },
         "buy_buttons": {
           "type": "buy_buttons",
@@ -77,6 +86,7 @@
         "title",
         "price",
         "variant_picker",
+        "custom_variant_qg9biM",
         "buy_buttons",
         "description",
         "share"
@@ -203,7 +213,7 @@
         "color_scheme": "scheme-2",
         "title": "Shop the Collection",
         "padding_top": 0,
-        "padding_bottom": 100,
+        "padding_bottom": 37,
         "mobile_padding_top": 40,
         "mobile_padding_bottom": 0
       }
@@ -215,7 +225,7 @@
         "color_scheme": "scheme-2",
         "title": "You May Also Like",
         "padding_top": 0,
-        "padding_bottom": 100,
+        "padding_bottom": 40,
         "mobile_padding_top": 40,
         "mobile_padding_bottom": 40
       }

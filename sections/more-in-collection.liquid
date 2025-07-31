@@ -8,6 +8,7 @@
   }
 
   .more-in-collection__grid {
+    position: relative;
     display: grid;
     grid-auto-flow: column;
     grid-auto-columns: calc((100% - 20px) / 5);
@@ -16,6 +17,30 @@
     scroll-snap-type: x mandatory;
     -webkit-overflow-scrolling: touch;
     padding-bottom: 3rem;
+  }
+
+  .more-in-collection__grid:after {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 25px;
+    height: calc(100% - 25px);
+    content: "";
+    width: 16.4rem;
+    z-index: 2;
+    opacity: 1;
+    pointer-events: none;
+    transition: .3s;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, #fff 100%);
+  }
+  .more-in-collection__grid:hover:after{
+    opacity: 0;
+  }
+
+  .more-in-collection__card:hover {
+    transition: box-shadow .3s ease;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.15);
+    z-index: 6;
   }
 
   .more-in-collection__card {
@@ -29,7 +54,6 @@
   }
 
   .more-in-collection__image {
-    width: 77%;
     height: auto;
     margin: 0 auto;
     object-fit: cover;
@@ -134,7 +158,7 @@
 }
 
 .more-in-collection__grid::-webkit-scrollbar-track {
-  background:  #5B6E72 !important;
+  background:  #c1c1c1 !important;
   border-radius: 3px;
 }
 .more-in-collection__grid::-webkit-scrollbar-track {
@@ -142,7 +166,7 @@
   border-radius: 4px;
 }
 .more-in-collection__grid::-webkit-scrollbar-thumb {
-  background: #5B6E72 !important;
+  background: #c1c1c1 !important;
   border-radius: 3px;
 }
 
@@ -153,7 +177,11 @@
 /* Firefox 滚动条样式 */
 .more-in-collection__grid {
   scrollbar-width: auto !important;
-  scrollbar-color: #5B6E72 transparent !important;
+  scrollbar-color: transparent transparent !important;
+}
+
+.more-in-collection__grid:hover {
+  scrollbar-color: #c1c1c1 transparent !important;
 }
 
   @media screen and (min-width: 1400px) {
