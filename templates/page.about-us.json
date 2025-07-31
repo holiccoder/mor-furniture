@@ -299,9 +299,9 @@
       "settings": {
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/20241218174510_2x_176225e5-6a3a-40d2-9a5f-e021cc2b7928.png",
+        "image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
         "height": "adapt",
-        "desktop_image_width": "large",
+        "desktop_image_width": "medium",
         "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
@@ -320,7 +320,7 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false,
-        "only_show_on_mobile": false
+        "only_show_on_mobile": true
       }
     },
     "about_us_banner_XjYXwh": {
