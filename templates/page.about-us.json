@@ -270,6 +270,59 @@
         "only_show_on_mobile": false
       }
     },
+    "about_us_image_width_AMEJQC": {
+      "type": "about-us-image-width",
+      "blocks": {
+        "heading_tNNPh6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Committed to Community.",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
+            "heading_size": "h1",
+            "mobile_heading_position": "image_bottom"
+          }
+        },
+        "text_XV7tFa": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The first Mor Furniture for Less locations opened in Reno, Boise and Phoenix and we have been growing ever since!</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_tNNPh6",
+        "text_XV7tFa"
+      ],
+      "name": "About Us Image With Text",
+      "settings": {
+        "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/20241218174510_2x_176225e5-6a3a-40d2-9a5f-e021cc2b7928.png",
+        "height": "adapt",
+        "desktop_image_width": "large",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "full_width_on_mobile": true,
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false,
+        "only_show_on_mobile": false
+      }
+    },
     "about_us_banner_XjYXwh": {
       "type": "about-us-banner",
       "blocks": {
@@ -460,6 +513,7 @@
     "about_us_image_width_FhyynW",
     "about_us_value_equation_banner_UnaPKQ",
     "about_us_image_width_qUndFt",
+    "about_us_image_width_AMEJQC",
     "about_us_banner_XjYXwh",
     "about_us_banner_e3E63e",
     "about_us_widget_limited_sale_tJMC8f",
