@@ -349,7 +349,7 @@
       "name": "About Us Banner",
       "settings": {
         "bg_image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
-        "bg_mobile_image": "shopify://shop_images/154_2x_c85b819d-0556-4ab9-b2af-342230f581bc.png",
+        "bg_mobile_image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
         "banner_url": "",
         "text_color": "#ffffff",
         "is_full_width": true,
