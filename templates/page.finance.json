@@ -260,7 +260,7 @@
             "title": "Mor Furniture Silver Card",
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony or the Mor Furniture for Less credit card</li></ul>",
-            "footer_text": "<p>*Already financed with Fortiva Retail Credit and need to make your payment? Please <a href=\"https://www.myfortiva.com/my-account/login\" title=\"https://www.myfortiva.com/my-account/login\">Click here.</a></p>",
+            "footer_text": "<p>*Already financed with Fortiva Retail Credit and need to make your payment? Please <a href=\"https://www.myfortiva.com/my-account/login\" target=\"_blank\" title=\"https://www.myfortiva.com/my-account/login\"><strong>Click here.</strong></a></p>",
             "button_label": "Apply Now",
             "button_url": ""
           }
@@ -272,7 +272,7 @@
             "title": "American First Finance",
             "subtitle": "Financing options regardless of credit",
             "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 day payment options</li></ul>",
-            "footer_text": "<p>*Already financed with American First Finance and need to make your payment? Please Click here</p>",
+            "footer_text": "<p>*Already financed with American First Finance and need to make your payment? Please <a href=\"https://sv1.americanfirstfinance.com/locations/d/2415?utm_campaign=rem2mmffr_h24e2&utm_content=mor&utm_medium=re&utm_source=m2&utm_term=manage\" target=\"_blank\" title=\"https://sv1.americanfirstfinance.com/locations/d/2415?utm_campaign=rem2mmffr_h24e2&utm_content=mor&utm_medium=re&utm_source=m2&utm_term=manage\"><strong>Click here.</strong></a></p>",
             "button_label": "Apply Now",
             "button_url": ""
           }
