@@ -87,11 +87,9 @@
       font-family: Aleo;
       font-weight: 600;
       font-size: 22px !important;
-      color: white;
       margin-bottom: 1.7rem !important;
     }
     .about-us-banner-subtitle {
-      color: white;
       font-size: 12px !important;
       font-family: Figtree;
       font-weight: 500;
@@ -104,7 +102,7 @@
   }
 {% endstyle %}
 <section
-  class="about-us-banner-section {% if section.settings.is_full_width == false %}about-us-page-width{% endif %} {% if section.settings.full_width_on_mobile == true %}full-width-mobile{% endif %} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+  class="about-us-banner-section {% if section.settings.show_device == 'desktop' %}small:hide{% endif %}{% if section.settings.show_device == 'mobile' %}medium:hide{% endif %} {% if section.settings.is_full_width == false %}about-us-page-width{% endif %} {% if section.settings.full_width_on_mobile == true %}full-width-mobile{% endif %} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
   style="margin: {{ section.settings.margin_top }}px auto {{ section.settings.margin_bottom }}px auto;"
 >
   {% if section.settings.banner_url != blank %}
@@ -174,6 +172,26 @@
 {
   "name": "About Us Banner",
   "settings": [
+    {
+      "type": "select",
+      "id": "show_device",
+      "label": "Show Device",
+      "default": "all",
+      "options": [
+        {
+          "value": "all",
+          "label": "All"
+        },
+        {
+          "value": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "value": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
     {
       "type": "image_picker",
       "id": "bg_image",
