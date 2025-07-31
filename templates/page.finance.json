@@ -145,6 +145,7 @@
         },
         "tab_item_eknR4J": {
           "type": "tab_item",
+          "name": "6 Months",
           "settings": {
             "months": "6 Months",
             "date_range": "2023.3.16 - 2025.12.31",
@@ -155,6 +156,7 @@
         },
         "tab_item_gDmPGc": {
           "type": "tab_item",
+          "name": "10 Months",
           "settings": {
             "months": "10 Months",
             "date_range": "2024.5.13 - 2025.4.16",
@@ -165,6 +167,7 @@
         },
         "tab_item_66pRwj": {
           "type": "tab_item",
+          "name": "60 Months",
           "settings": {
             "months": "60 Months",
             "date_range": "2023.3.16 - 2025.12.31",
