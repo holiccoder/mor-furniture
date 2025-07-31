@@ -329,7 +329,7 @@
         "title_7jL39G": {
           "type": "title",
           "settings": {
-            "title": "Now Hiring",
+            "title": "Our Employees Are Our Most Valuable Asset.",
             "title_size": 50,
             "margin_bottom": 29
           }
@@ -337,32 +337,24 @@
         "subtitle_kFUtFh": {
           "type": "subtitle",
           "settings": {
-            "title": "<p>We're growing - come join us on the journey !</p>",
+            "title": "<p>As such, we’re dedicated to their long-term growth and success.<br/>We trust and empower our team, recognize their accomplishments, and seek to understand and fulfill their needs as partners in our shared success.</p>",
             "subtitle_size": 25
-          }
-        },
-        "button_NLpnD6": {
-          "type": "button",
-          "settings": {
-            "button_text": "Learn More",
-            "button_link": ""
           }
         }
       },
       "block_order": [
         "title_7jL39G",
-        "subtitle_kFUtFh",
-        "button_NLpnD6"
+        "subtitle_kFUtFh"
       ],
       "name": "About Us Banner",
       "settings": {
-        "bg_image": "shopify://shop_images/154_2x_c85b819d-0556-4ab9-b2af-342230f581bc.png",
+        "bg_image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
         "bg_mobile_image": "shopify://shop_images/154_2x_c85b819d-0556-4ab9-b2af-342230f581bc.png",
         "banner_url": "",
         "text_color": "#ffffff",
         "is_full_width": true,
         "full_width_on_mobile": false,
-        "content_position": "left",
+        "content_position": "top",
         "margin_top": 0,
         "margin_bottom": 30
       }
