@@ -74,9 +74,27 @@
       "name": "Value Equation Banner",
       "category": "About Us",
       "blocks": [
-        {"type": "value_block", "settings": {"block_title": "Always the Best Value", "block_text": "We take pride in providing the highest possible quality at each price point. Our customers can depend on us for beautiful craftsmanship and detail, durability and style no matter their budget."}},
-        {"type": "value_block", "settings": {"block_title": "Everyday Low Prices", "block_text": "We have strong relationships with more furniture makers, allowing us to offer lower prices than anyone else. Customers can enjoy a high-value shopping experience every day, without waiting for holiday sales."}},
-        {"type": "value_block", "settings": {"block_title": "Wow Customer Service", "block_text": "We deliver exceptional customer service that exceeds expectations. We listen to our customers' needs and treat them with honesty and integrity. Notably, we have no return policy because our aim is to ensure customer happiness."}}
+        {
+          "type": "value_block",
+          "settings": {
+            "block_title": "Always the Best Value",
+            "block_text": "We take pride in providing the highest possible quality at each price point. Our customers can depend on us for beautiful craftsmanship and detail, durability and style no matter their budget."
+          }
+        },
+        {
+          "type": "value_block",
+          "settings": {
+            "block_title": "Everyday Low Prices",
+            "block_text": "We have strong relationships with more furniture makers, allowing us to offer lower prices than anyone else. Customers can enjoy a high-value shopping experience every day, without waiting for holiday sales."
+          }
+        },
+        {
+          "type": "value_block",
+          "settings": {
+            "block_title": "Wow Customer Service",
+            "block_text": "We deliver exceptional customer service that exceeds expectations. We listen to our customers' needs and treat them with honesty and integrity. Notably, we have no return policy because our aim is to ensure customer happiness."
+          }
+        }
       ]
     }
   ]
@@ -85,20 +103,29 @@
 
 <section class="value-equation-banner-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   {% if section.settings.bg_image != blank %}
-    <div class="value-equation-banner__image {% if section.settings.bg_mobile_image != blank %}small:hide{% endif %}" style="padding-bottom: {{ 1 | divided_by: section.settings.bg_image.aspect_ratio | times: 100 }}%;">
-      {{ section.settings.bg_image | image_url: width: 3840 | image_tag:
-        loading: 'lazy',
-        sizes: '(min-width: 990px) 1400px, (min-width: 750px) 900px, 600px',
-        widths: '375, 550, 750, 1100, 1500, 1920, 3840'
+    <div
+      class="value-equation-banner__image {% if section.settings.bg_mobile_image != blank %}small:hide{% endif %}"
+      style="padding-bottom: {{ 1 | divided_by: section.settings.bg_image.aspect_ratio | times: 100 }}%;"
+    >
+      {{
+        section.settings.bg_image
+        | image_url: width: 3840
+        | image_tag:
+          loading: 'lazy',
+          sizes: '(min-width: 990px) 1400px, (min-width: 750px) 900px, 600px',
+          widths: '375, 550, 750, 1100, 1500, 1920, 3840'
       }}
     </div>
   {% endif %}
   {% if section.settings.bg_mobile_image != blank %}
-    <div class="value-equation-banner__image medium:hide" style="padding-bottom: {{ 1 | divided_by: section.settings.bg_mobile_image.aspect_ratio | times: 100 }}%;">
-      {{ section.settings.bg_mobile_image | image_url: width: 750 | image_tag:
-        loading: 'lazy',
-        sizes: '(max-width: 749px) 100vw, 0px',
-        widths: '375, 550, 750'
+    <div
+      class="value-equation-banner__image medium:hide"
+      style="padding-bottom: {{ 1 | divided_by: section.settings.bg_mobile_image.aspect_ratio | times: 100 }}%;"
+    >
+      {{
+        section.settings.bg_mobile_image
+        | image_url: width: 750
+        | image_tag: loading: 'lazy', sizes: '(max-width: 749px) 100vw, 0px', widths: '375, 550, 750'
       }}
     </div>
   {% endif %}
@@ -123,143 +150,160 @@
     </div>
   </div>
 </section>
-<div class="value-equation-blocks  medium:hide">
-  {% for block in section.blocks %}
-    <div class="value-equation-block">
-      <div class="value-equation-block-title fs-25">
-        {{ block.settings.block_title }}
-      </div>
-      <div class="value-equation-block-text fs-15">
-        {{ block.settings.block_text }}
-      </div>
+<common-swiper class="value-equation-blocks medium:hide">
+  <script type="application/json" data-swiper-config>
+    {
+      "slidesPerView": 1.6,
+      "spaceBetween": 12,
+      "ResizeObserverSize": true,
+      "scrollbar": {
+        "el": ".swiper-scrollbar"
+      },
+      "breakpoints": {
+        "768": {
+          "slidesPerView": 4,
+          "spaceBetween": 14
+        }
+      }
+    }
+  </script>
+  <div class="swiper">
+    <div class="swiper-wrapper limited-list">
+      {% for block in section.blocks %}
+        <div class="swiper-slide limited-item-{{ block.type }}">
+          <div class="value-equation-block">
+            <div class="value-equation-block-title fs-25">
+              {{ block.settings.block_title }}
+            </div>
+            <div class="value-equation-block-text fs-15">
+              {{ block.settings.block_text }}
+            </div>
+          </div>
+        </div>
+      {% endfor %}
     </div>
-  {% endfor %}
-</div>
+  </div>
+
+  <div class="swiper-scrollbar"></div>
+</common-swiper>
 
 {% style %}
-.value-equation-banner-section {
-  position: relative;
-  background: none;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.value-equation-banner__image {
-  position: relative;
-  width: 100%;
-  height: 0;
-  overflow: hidden;
-}
-.value-equation-banner__image img {
-  position: absolute;
-  left: 0;
-  right: 0;
-  width: 100%;
-  height: 100%;
-  top: 0;
-  object-fit: cover;
-}
-.value-equation-banner-content {
-  position: absolute;
-  z-index: 2;
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  text-align: center;
-  padding: 60px 20px 40px 20px;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-}
-.value-equation-main-title {
-  margin-bottom: 1.2rem;
-  line-height: 1.1;
-  font-family: var(--font-heading-family);
-}
-.value-equation-subtitle {
-  font-weight: 400;
-  margin-bottom: 10.3rem;
-  line-height: 1.2;
-  font-family: 'Avenir Next LT Pro Medium';
-}
-.value-equation-blocks {
-  display: flex;
-  justify-content: center;
-  gap: 32px;
-  flex-wrap: wrap;
-}
-.value-equation-block {
-  flex: 1 1 300px;
-  min-width: 260px;
-  max-width: 340px;
-  margin: 0 10px;
-}
-.value-equation-block-title {
-  font-weight: 700;
-  margin-bottom: 1.1rem;
-  line-height: 1.2;
-}
-.value-equation-block-text {
-  font-weight: 400;
-  line-height: 1.7;
-}
-@media (max-width: 900px) {
-  .value-equation-blocks {
-    flex-direction: column;
-    gap: 24px;
+  .value-equation-banner-section {
+    position: relative;
+    background: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
-  .value-equation-block {
-    max-width: 100%;
+  .value-equation-banner__image {
+    position: relative;
+    width: 100%;
+    height: 0;
+    overflow: hidden;
   }
-}
-@media (max-width: 768px) {
+  .value-equation-banner__image img {
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    object-fit: cover;
+  }
+  .value-equation-banner-content {
+    position: absolute;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 60px 20px 40px 20px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
   .value-equation-main-title {
-    font-family: Aleo;
-    font-weight: 600;
-    font-size: 20px !important;
+    margin-bottom: 1.2rem;
+    line-height: 1.1;
+    font-family: var(--font-heading-family);
   }
   .value-equation-subtitle {
-    font-size: 12px !important;
-    font-family: Figtree;
-    font-weight: 500;
-    margin-bottom: 0;
-  }
-  .value-equation-banner-section,
-  .value-equation-banner__image {
-    
-  }
-  .value-equation-block {
-    flex: 1;
+    font-weight: 400;
+    margin-bottom: 10.3rem;
+    line-height: 1.2;
+    font-family: 'Avenir Next LT Pro Medium';
   }
   .value-equation-blocks {
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    overflow-x: auto;
-    gap: 14px;
-    padding-bottom: 27px;
-    padding: 22px 0 27px 0;
-    margin: 0 10px;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
   }
   .value-equation-block {
-    min-height: 200px;
-    width: 220px;
-    background: #F1F1F1;
-    padding: 23px;
-    border-radius: 5px;
-    text-align: center;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
+    flex: 1 1 300px;
+    min-width: 260px;
+    max-width: 340px;
+    margin: 0 10px;
+    background: transparent;
   }
   .value-equation-block-title {
-    font-family: Aleo;
-    font-weight: bold;
-    margin-bottom: 20px;
+    font-weight: 700;
+    margin-bottom: 1.1rem;
+    line-height: 1.2;
   }
   .value-equation-block-text {
-    font-family: Figtree;
-    font-weight: 500;
+    font-weight: 400;
+    line-height: 1.7;
   }
-}
-{% endstyle %} 
+  @media screen and (max-width: 900px) {
+    .value-equation-blocks {
+      flex-direction: column;
+      gap: 24px;
+    }
+    .value-equation-block {
+      max-width: 100%;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .value-equation-main-title {
+      font-family: Aleo;
+      font-weight: 600;
+      font-size: 20px !important;
+    }
+    .value-equation-subtitle {
+      font-size: 12px !important;
+      font-family: Figtree;
+      font-weight: 500;
+      margin-bottom: 0;
+    }
+    .value-equation-banner-section,
+    .value-equation-banner__image {
+    }
+    .value-equation-blocks {
+      position: relative;
+      margin-top: 22px;
+      margin: 22px 10px 0 10px;
+    }
+    .value-equation-block {
+      min-height: 200px;
+      background: #f1f1f1;
+      padding: 23px;
+      border-radius: 5px;
+      text-align: center;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      min-width: 200px;
+      flex: 1;
+    }
+    .value-equation-block-title {
+      font-family: Aleo;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .value-equation-block-text {
+      font-family: Figtree;
+      font-weight: 500;
+    }
+  }
+{% endstyle %}
