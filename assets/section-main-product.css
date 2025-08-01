@@ -151,11 +151,16 @@ product-info {
 .product-below-media-info [open] summary svg {
   transform: rotate(180deg);
 }
+.product-below-media-info + .product-below-media-info {
+  margin-top: 30px;
+}
+.product-below-media-info + .product-below-media-info details {
+  padding-top: 30px;
+}
 .product-below-media-info__content {
   font-size: 16px;
   color: #434341;
   line-height: 25px;
-  margin-bottom: 30px;
   margin-top: 20px;
 }
 .product-below-media-info__content.shipping-and-returns {
@@ -207,8 +212,14 @@ product-info {
 }
 @media (max-width: 768px) {
   .product-below-media-info {
-    padding-left: 30px;
-    padding-right: 30px;
+    /* padding-left: 30px;
+    padding-right: 30px; */
+  }
+  .product-below-media-info + .product-below-media-info {
+    margin-top: 0 !important;
+  }
+  .product-below-media-info + .product-below-media-info details {
+    padding-top: 10px;
   }
   .product-below-media-info__content--item {
     width: 100%;
@@ -680,7 +691,7 @@ a.product__text {
 
 @media(max-width: 440px) {
   .product-form .product-form__buttons .product__action {
-    min-width: unset;
+    min-width: 180px;
   }
   product-form .product__action .product-form__submit {
     font-size: 20px;
