@@ -149,14 +149,30 @@
           }}
         {% when 'title' %}
           <h1
-            class="about-us-banner-title fs-{{ block.settings.title_size }}"
-            style="margin-bottom: {{ block.settings.margin_bottom | divided_by: 10 }}rem;"
+            class="about-us-banner-title fs-{{ block.settings.title_size }} small:hide"
+            style="margin-bottom: {{ block.settings.margin_bottom | divided_by: 10 }}rem;color: {{ section.settings.text_color }};"
+          >
+            {{ block.settings.title }}
+          </h1>
+          <h1
+            class="about-us-banner-title fs-{{ block.settings.title_size }} medium:hide"
+            style="margin-bottom: {{ block.settings.margin_bottom | divided_by: 10 }}rem;color: {{ section.settings.mobile_text_color }};"
           >
             {{ block.settings.title }}
           </h1>
         {% when 'subtitle' %}
-          <div class="about-us-banner-subtitle fs-{{ block.settings.subtitle_size }}">
+          <div
+            class="about-us-banner-subtitle fs-{{ block.settings.subtitle_size }} small:hide"
+            style="color: {{ section.settings.text_color }};"
+          >
             {{ block.settings.title }}
+          </div>
+          <div
+            class="about-us-banner-subtitle fs-{{ block.settings.subtitle_size }} medium:hide"
+            style="color: {{ section.settings.mobile_text_color }};"
+          >
+            {{ block.settings.title }}
+          </div>
         {% when 'button' %}
           <a class="about-us-banner__button" href="{{ block.settings.button_link }}">
             {{ block.settings.button_text }}
@@ -211,6 +227,12 @@
       "type": "color",
       "id": "text_color",
       "label": "Text Color",
+      "default": "#000"
+    },
+    {
+      "type": "color",
+      "id": "mobile_text_color",
+      "label": "Mobile Text Color",
       "default": "#000"
     },
     {
