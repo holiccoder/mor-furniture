@@ -1905,7 +1905,7 @@ product-form .product__action .product-form__submit {
   height: 59px;
   border-radius: 8px;
   font-size: 22px;
-  font-widget: 600;
+  font-weight: 600;
   color: #fff;
   --color-button: 51, 69, 78;
 }
