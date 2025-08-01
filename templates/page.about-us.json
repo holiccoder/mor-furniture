@@ -172,7 +172,7 @@
         "padding_bottom": 0,
         "inline_padding": false,
         "padding_top_m": 0,
-        "padding_bottom_m": 20,
+        "padding_bottom_m": 0,
         "inline_padding_m": false,
         "only_show_on_mobile": false
       }
