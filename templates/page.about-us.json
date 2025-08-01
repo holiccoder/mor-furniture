@@ -350,7 +350,7 @@
       ],
       "name": "About Us Banner",
       "settings": {
-        "show_device": "all",
+        "show_device": "desktop",
         "bg_image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
         "bg_mobile_image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
         "banner_url": "",
@@ -401,9 +401,9 @@
         "bg_mobile_image": "shopify://shop_images/1_2x_938a8c50-698e-4131-9cd6-a4a930e556be.png",
         "banner_url": "",
         "text_color": "#ffffff",
-        "mobile_text_color": "#000000",
+        "mobile_text_color": "#ffffff",
         "is_full_width": false,
-        "full_width_on_mobile": false,
+        "full_width_on_mobile": true,
         "content_position": "left",
         "margin_top": 0,
         "margin_bottom": 30
