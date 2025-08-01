@@ -37,9 +37,8 @@
     justify-content: center
 }
 .info-top__right img {
-    max-height: 432px;
-    max-width: 100%;
-    width: auto;
+    height: auto;
+    width: 100%;
 }
 
 .info-top__left-item__content {
@@ -53,7 +52,7 @@
     max-width: calc(33% - 4.5px);
     gap: 9px;
     background-color: #fff;
-    padding: 17px 22px 11px;
+    padding: 10px 22px 4px;
     display: flex;
     flex-direction: column;
     justify-content: center;
