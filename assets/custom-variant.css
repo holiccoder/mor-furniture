@@ -29,6 +29,7 @@
     text-decoration: none;
     color: #726C6C;
     line-height: 1em;
+    transition: background-color 1s ease;
 }
 .custom-variant-item::before {
     content: '';
@@ -64,4 +65,9 @@
     pointer-events: none;
     opacity: 0.6;
     text-decoration: line-through;
+}
+
+.custom-variant .custom-variants__wrapper .custom-variant-item__current,
+.custom-variant .custom-variants__wrapper .custom-variant-item:hover {
+    background:#E6F0F3;
 }

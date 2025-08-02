@@ -152,10 +152,10 @@ product-info {
   transform: rotate(180deg);
 }
 .product-below-media-info + .product-below-media-info {
-  margin-top: 30px;
+  margin-top: 11px;
 }
 .product-below-media-info + .product-below-media-info details {
-  padding-top: 30px;
+  padding-top: 22px;
 }
 .product-below-media-info__content {
   font-size: 16px;
@@ -170,9 +170,9 @@ product-info {
   --item-gap: 32px;
   gap: var(--item-gap);
 }
-.product-below-media-info details {
+/* .product-below-media-info details {
   padding-top: 10px;
-}
+} */
 .product-below-media-info + .product-below-media-info details {
   border-top: 1px solid #707070;
   padding-bottom: 0;
