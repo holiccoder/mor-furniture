@@ -52,11 +52,11 @@
       "type": "tab_item",
       "name": "Tab Item",
       "settings": [
-        { "type": "text", "id": "months", "label": "Months", "default": "60 Months" },
+        { "type": "text", "id": "title", "label": "Months", "default": "60 Months" },
         { "type": "text", "id": "date_range", "label": "Date Range", "default": "2023.3.16 - 2025.12.31" },
         {
           "type": "text",
-          "id": "title",
+          "id": "item_title",
           "label": "Title",
           "default": "9.99% APR With Fixed Monthly Payments For 60 Months"
         },
@@ -153,10 +153,10 @@
             {% assign item_block = section.blocks | where: 'id', item_id | first %}
             {% if item_block %}
               <div class="finance-tab-row">
-                <div class="finance-tab-row-left fs-25">{{ item_block.settings.months }}</div>
+                <div class="finance-tab-row-left fs-25">{{ item_block.settings.title }}</div>
                 <div class="finance-tab-row-right">
                   <div class="finance-tab-row-date fs-25">{{ item_block.settings.date_range }}</div>
-                  <div class="finance-tab-row-title fs-30">{{ item_block.settings.title }}</div>
+                  <div class="finance-tab-row-title fs-30">{{ item_block.settings.item_title }}</div>
                   <div class="finance-tab-row-desc fs-20">{{ item_block.settings.desc }}</div>
                   {% if item_block.settings.details != blank %}
                     <button type="button" class="finance-tab-more-btn fs-25">+ More details</button>
