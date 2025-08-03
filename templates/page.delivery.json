@@ -40,7 +40,8 @@
           "type": "description",
           "settings": {
             "title": "<p>Your search for \"furniture stores near me that deliver\" ends here. Finding the right piece of furniture at the right price is challenging enough. Still, if you cannot find an affordable furniture delivery service for the item, it can be a dealbreaker. At Mor Furniture, we know you want stylish furniture with convenient, timely, and well-priced delivery options. When you shop with us, you know that all our pieces of furniture can be delivered to you at affordable prices. We even have free delivery for many items in our stores. We are committed to offering our customers the lowest possible price on every item. We are also committed to providing furniture transport that is good value. <br/><br/></p>",
-            "size": 30
+            "size": 30,
+            "mobile_text_color": "#2b2b2b"
           }
         }
       },
@@ -50,8 +51,11 @@
       ],
       "name": "Delivery Description",
       "settings": {
-        "margin_top": 80,
-        "margin_bottom": 0
+        "mobile_background_color": "",
+        "padding_top": 80,
+        "padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
       }
     },
     "delivery_image_width_text_wny3Ay": {
@@ -178,7 +182,8 @@
           "type": "description",
           "settings": {
             "title": "<p>Product purchases in the local area are subject to standard delivery rates. <br/> For extended delivery areas, there is a distance-based surcharge in addition to the standard fees. The delivery fees are determined by the order subtotal. </p>",
-            "size": 30
+            "size": 30,
+            "mobile_text_color": "#2b2b2b"
           }
         },
         "message_CiXfY8": {
@@ -196,8 +201,11 @@
       ],
       "name": "Delivery Description",
       "settings": {
-        "margin_top": 85,
-        "margin_bottom": 60
+        "mobile_background_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
       }
     },
     "delivery_rate_table_wFdw8V": {
@@ -244,7 +252,8 @@
           "type": "description",
           "settings": {
             "title": "<p>Confirm or reschedule delivery within 24 hours of ordering using your customer code.<br/>A 4-hour delivery window will be confirmed 2 days prior to your scheduled date. Contact us at least 24 hours in advance to reschedule.</p>",
-            "size": 30
+            "size": 30,
+            "mobile_text_color": "#2b2b2b"
           }
         },
         "title_jjck9V": {
@@ -259,7 +268,8 @@
           "type": "description",
           "settings": {
             "title": "<p>An adult (18+) must be present to accept delivery.<br/>Inspect furniture before the team leaves. Report defects/damage within 48 hours.</p>",
-            "size": 30
+            "size": 30,
+            "mobile_text_color": "#2b2b2b"
           }
         },
         "title_CAeKp9": {
@@ -274,7 +284,8 @@
           "type": "description",
           "settings": {
             "title": "<p>Non-stock items may have tentative delivery dates based on manufacturer lead times. Adjustments will be communicated proactively.</p>",
-            "size": 30
+            "size": 30,
+            "mobile_text_color": "#2b2b2b"
           }
         }
       },
@@ -289,8 +300,11 @@
       ],
       "name": "Delivery Description",
       "settings": {
-        "margin_top": 90,
-        "margin_bottom": 100
+        "mobile_background_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
       }
     },
     "delivery_banner_BLgDqT": {
@@ -470,21 +484,24 @@
           "type": "description",
           "settings": {
             "title": "<p><strong>Customers can pick up orders at our warehouse free of charge.</strong></p>",
-            "size": 30
+            "size": 30,
+            "mobile_text_color": "#2b2b2b"
           }
         },
         "description_nd9jEg": {
           "type": "description",
           "settings": {
             "title": "<p>When the time comes, call or text Customer Service to confirm that your furniture is ready for pickup. This will save you energy and ensure our team is able to assist you more readily. Before you leave, make sure you have the necessary documents – you'll need a copy of your invoice and a photo ID. Make sure you or your designated pickup person is listed on the invoice. If you need to update it, don't worry! Just call ahead with the corrected pickup information. You'll also want to make sure you bring a vehicle with enough space to safely transport your furniture. Don't forget the rope, tiedowns, and blankets to properly secure and protect your furniture. Once your furniture has been picked up, it cannot be returned. Upon arrival, inspect the furniture for any damage that may have occurred during the shipping process. If you find anything that doesn't meet your approval, simply inform the Mor employee assisting you. Due to regulations, our staff is unable to assist you in securing your furniture.</p>",
-            "size": 20
+            "size": 20,
+            "mobile_text_color": "#2b2b2b"
           }
         },
         "description_3FXJbn": {
           "type": "description",
           "settings": {
             "title": "<p><strong>Questions? We're here to help.☺<br/>Contact customer service: TEXT 866-466-7435.</strong></p>",
-            "size": 30
+            "size": 30,
+            "mobile_text_color": "#2b2b2b"
           }
         }
       },
@@ -496,8 +513,11 @@
       ],
       "name": "Delivery Description",
       "settings": {
-        "margin_top": 0,
-        "margin_bottom": 0
+        "mobile_background_color": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
       }
     },
     "newsletter_EyKmR8": {
