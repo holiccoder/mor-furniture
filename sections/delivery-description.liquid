@@ -2,6 +2,13 @@
   .delivery-description-section {
     background: #fff;
     color: #2b2b2b;
+    position: relative;
+  }
+  .delivery-description-section.padding-top-{{ section.settings.padding_top }} {
+    padding-top: {{ section.settings.padding_top }}px;
+  }
+  .delivery-description-section.padding-bottom-{{ section.settings.padding_bottom }} {
+    padding-bottom: {{ section.settings.padding_bottom }}px;
   }
   .delivery-description-heading {
     margin-bottom: 3.6rem;
@@ -29,7 +36,29 @@
     margin-bottom: 4rem;
     font-family: 'Avenir Next LT Pro Medium';
   }
+  .delivery-description-description:last-child p {
+    margin-bottom: 0;
+  }
+  .delivery-description-container {
+    position: relative;
+    z-index: 2;
+  }
   @media (max-width: 768px) {
+    .delivery-description-section.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
+      padding-top: {{ section.settings.mobile_padding_top }}px;
+    }
+    .delivery-description-section.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
+      padding-bottom: {{ section.settings.mobile_padding_bottom }}px;
+    }
+    div.mobile-background-color {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      display: block;
+    }
     .delivery-description-heading {
       font-family: Aleo;
       font-weight: 600;
@@ -38,7 +67,6 @@
     .delivery-description-section {
       padding-bottom: 0;
       padding-top: 0;
-      margin-top: 24px !important;
     }
     .delivery-description-title {
       font-family: Aleo;
@@ -50,14 +78,16 @@
       font-size: 12px !important;
       font-family: Figtree;
       font-weight: 400;
-      color: #2b2b2b;
     }
   }
 {% endstyle %}
 <section
-  class="delivery-description-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}"
-  style="--theme-color: {{ section.settings.theme_color }};margin-top: {{ section.settings.margin_top | divided_by: 10}}rem;margin-bottom: {{ section.settings.margin_bottom | divided_by: 10}}rem;"
+  class="delivery-description-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} padding-top-{{ section.settings.padding_top }} padding-bottom-{{ section.settings.padding_bottom }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
+  style="--theme-color: {{ section.settings.theme_color }};"
 >
+  {% if section.settings.mobile_background_color %}
+    <div class="mobile-background-color" style="background-color: {{ section.settings.mobile_background_color }}"></div>
+  {% endif %}
   <div class="delivery-description-container delivery-page-width">
     {% for block in section.blocks %}
       {% case block.type %}
@@ -76,7 +106,13 @@
             {{ block.settings.title | newline_to_br }}
           </div>
         {% when 'description' %}
-          <div class="delivery-description-description fs-{{ block.settings.size }}">
+          <div class="delivery-description-description fs-{{ block.settings.size }} small:hide">
+            {{ block.settings.title | newline_to_br }}
+          </div>
+          <div
+            class="delivery-description-description fs-{{ block.settings.size }} medium:hide"
+            style="color: {{ block.settings.mobile_text_color }}"
+          >
             {{ block.settings.title | newline_to_br }}
           </div>
         {% when 'message' %}
@@ -90,17 +126,38 @@
   "name": "Delivery Description",
   "settings": [
     {
+      "type": "color",
+      "id": "mobile_background_color",
+      "label": "Mobile Background Color"
+    },
+    {
       "type": "range",
-      "id": "margin_top",
-      "label": "Margin Top",
+      "id": "padding_top",
+      "label": "Padding Top",
       "min": 0,
       "max": 100,
       "default": 0
     },
     {
       "type": "range",
-      "id": "margin_bottom",
-      "label": "Margin Bottom",
+      "id": "padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "label": "Mobile Padding Top",
+      "min": 0,
+      "max": 100,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "label": "Mobile Padding Bottom",
       "min": 0,
       "max": 100,
       "default": 0
@@ -164,6 +221,12 @@
           "default": 30,
           "min": 0,
           "max": 50
+        },
+        {
+          "type": "color",
+          "id": "mobile_text_color",
+          "label": "Mobile Text Color",
+          "default": "#2b2b2b"
         }
       ]
     },
