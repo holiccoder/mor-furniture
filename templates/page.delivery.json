@@ -202,7 +202,7 @@
       "name": "Delivery Description",
       "settings": {
         "mobile_background_color": "",
-        "padding_top": 0,
+        "padding_top": 30,
         "padding_bottom": 0,
         "mobile_padding_top": 0,
         "mobile_padding_bottom": 0
@@ -226,7 +226,7 @@
       "settings": {
         "show_device": "desktop",
         "color": "",
-        "margin-top": 50,
+        "margin-top": 0,
         "margin-bottom": 0
       }
     },
@@ -301,8 +301,8 @@
       "name": "Delivery Description",
       "settings": {
         "mobile_background_color": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
+        "padding_top": 40,
+        "padding_bottom": 20,
         "mobile_padding_top": 0,
         "mobile_padding_bottom": 0
       }
