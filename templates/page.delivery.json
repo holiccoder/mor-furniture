@@ -488,6 +488,51 @@
         "padding_top": 40,
         "padding_bottom": 52
       }
+    },
+    "delivery_prepare_YC4Pih": {
+      "type": "delivery-prepare",
+      "blocks": {
+        "step_ybqdVf": {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 1",
+            "step_content": "Check our furniture delivery policies above."
+          }
+        },
+        "step_zcTNV9": {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 2",
+            "step_content": "Confirm your delivery time and provide any necessary details (such as HOA rules, gate codes, and parking info)."
+          }
+        },
+        "step_8VpB4m": {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 3",
+            "step_content": "Our insurance prevents us from moving around any of the existing furniture and electronics in your home, so please clear the area before delivery."
+          }
+        },
+        "step_ABUmyQ": {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 4",
+            "step_content": "Ensure your furniture fits by measuring the space in advance."
+          }
+        }
+      },
+      "block_order": [
+        "step_ybqdVf",
+        "step_zcTNV9",
+        "step_8VpB4m",
+        "step_ABUmyQ"
+      ],
+      "name": "Delivery Prepare",
+      "settings": {
+        "title": "How to Prepare for Delivery",
+        "subtitle": "There are 4 Simple Steps you need to work with us !",
+        "footer_text": "We want you to love your new furniture. Please check it for any defects or damage. If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home."
+      }
     }
   },
   "order": [
@@ -502,6 +547,7 @@
     "delivery_description_FcqQ8U",
     "delivery_banner_BLgDqT",
     "delivery_image_width_text_RxFH6g",
+    "delivery_prepare_YC4Pih",
     "delivery_description_w8kTYT",
     "newsletter_EyKmR8"
   ]
