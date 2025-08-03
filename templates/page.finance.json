@@ -32,7 +32,8 @@
           "type": "description",
           "settings": {
             "title": "<p>Apply for one of our special furniture financing options and take home your purchases today. At Mor Furniture for Less, our mission is to deliver high-quality furniture at affordable prices. This is our commitment to our community, and we offer exceptional promotional financing options to suit any family’s budget.<br/><br/>Great furniture, the best prices, and special financing near you – what more can you ask for? Before you know it, you’ll be home relaxing and enjoying your new furniture.</p>",
-            "size": 30
+            "size": 30,
+            "mobile_text_color": "#ffffff"
           }
         }
       },
@@ -41,8 +42,11 @@
       ],
       "name": "Delivery Description",
       "settings": {
-        "margin_top": 57,
-        "margin_bottom": 0
+        "mobile_background_color": "#35454e",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
       }
     },
     "finance_credit_cards_section_QWfLqk": {
