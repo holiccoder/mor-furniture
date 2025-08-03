@@ -149,13 +149,23 @@
             "tab_button_text": "No Interest if Paid in Full Within Promotiomal Period"
           }
         },
+        "tab_item_B9yb7T": {
+          "type": "tab_item",
+          "settings": {
+            "title": "60 Months",
+            "date_range": "2023.3.16 - 2025.12.31",
+            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
+            "desc": "<p>On promo purchases of $499 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 60 Months. Minimum monthly payments required.</p>",
+            "details": "<p>*Monthly interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
+          }
+        },
         "tab_item_66pRwj": {
           "type": "tab_item",
           "name": "60 Months",
           "settings": {
-            "months": "60 Months",
+            "title": "60 Months",
             "date_range": "2023.3.16 - 2025.12.31",
-            "title": "9.99% APR With Fixed Monthly Payments For 60 Months",
+            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
             "desc": "<p>On promo purchases of $499 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 60 Months. Minimum monthly payments required.</p>",
             "details": "<p>*Monthly interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
           }
@@ -164,9 +174,9 @@
           "type": "tab_item",
           "name": "10 Months",
           "settings": {
-            "months": "10 Months",
-            "date_range": "2024.5.13 - 2025.4.16",
             "title": "No Interest if Paid in Full Within 10 Months",
+            "date_range": "2024.5.13 - 2025.4.16",
+            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
             "desc": "<p>On promo purchases of $999 or more made with your Mor Furniture Credit Card between May 13, 2024 - April 16, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 10 Months. Minimum monthly payments required.</p>",
             "details": "<p>*No interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
           }
@@ -175,9 +185,9 @@
           "type": "tab_item",
           "name": "6 Months",
           "settings": {
-            "months": "6 Months",
-            "date_range": "2023.3.16 - 2025.12.31",
             "title": "No Interest if Paid in Full Within 6 Months",
+            "date_range": "2023.3.16 - 2025.12.31",
+            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
             "desc": "<p>On promo purchases of $300 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 6 Months. Minimum monthly payments required.</p>",
             "details": "<p>*Monthly interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
           }
@@ -192,9 +202,9 @@
           "type": "tab_item",
           "name": "61 Months",
           "settings": {
-            "months": "60 Months",
-            "date_range": "2024.3.13 - 2025.5.14",
             "title": "",
+            "date_range": "2024.3.13 - 2025.5.14",
+            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
             "desc": "<p>On Promo purchases of  $6000 made with your Mor Furniture Credit Card between March 13, 2024 - May 14, 2025. Equal Monthly payments required for 61 Months.  Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
             "details": ""
           }
@@ -203,9 +213,9 @@
           "type": "tab_item",
           "name": "51 Months",
           "settings": {
-            "months": "50 Months",
-            "date_range": "2025.3.13 - 2025.5.14",
             "title": "",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
             "desc": "<p>On Promo purchases of  $5000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 51 Months.  Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
             "details": ""
           }
@@ -214,9 +224,9 @@
           "type": "tab_item",
           "name": "41 Months",
           "settings": {
-            "months": "40 Months",
-            "date_range": "2025.3.13 - 2025.5.14",
             "title": "",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
             "desc": "<p>On Promo purchases of  $4000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 41 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
             "details": ""
           }
@@ -225,9 +235,9 @@
           "type": "tab_item",
           "name": "31 Months",
           "settings": {
-            "months": "30 Months",
-            "date_range": "2025.3.13 - 2025.5.14",
             "title": "",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
             "desc": "<p>On Promo purchases of  $3000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 31 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
             "details": ""
           }
@@ -236,9 +246,9 @@
           "type": "tab_item",
           "name": "21 months ",
           "settings": {
-            "months": "20 Months",
-            "date_range": "2025.3.13 - 2025.5.14",
             "title": "",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
             "desc": "<p>On Promo purchases of  $2000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 21 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
             "details": ""
           }
@@ -246,6 +256,7 @@
       },
       "block_order": [
         "tab_dg37LB",
+        "tab_item_B9yb7T",
         "tab_item_66pRwj",
         "tab_item_gDmPGc",
         "tab_item_eknR4J",
