@@ -90,7 +90,11 @@
       "name": "Delivery Confirm",
       "settings": {
         "background_color": "#f4f4f4",
-        "margin_top": 80
+        "mobile_background_color": "#efebe1",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "mobile_padding_top": 80,
+        "mobile_padding_bottom": 80
       }
     },
     "manager_order_section_hXjwYN": {
@@ -147,7 +151,11 @@
       "name": "Delivery Confirm",
       "settings": {
         "background_color": "#ffffff",
-        "margin_top": 80
+        "mobile_background_color": "#ffffff",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 80
       }
     },
     "newsletter_gkDrfn": {
