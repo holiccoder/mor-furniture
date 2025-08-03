@@ -267,52 +267,6 @@
         "header_subtitle_size": 24
       }
     },
-    "finance_credit_cards_section_RRk94a": {
-      "type": "finance-credit-cards-section",
-      "blocks": {
-        "card_eaGeci": {
-          "type": "card",
-          "settings": {
-            "card_image": "shopify://shop_images/Mor_Furniture_stores_financing_silver_credit_card_2x_d38fed4a-5464-4faa-92e7-50d412409667.png",
-            "title": "Mor Furniture Fortiva Silver Card",
-            "subtitle": "Appropriate for a wider range of credit scores",
-            "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony</li></ul>",
-            "footer_text": "<p>*Already financed with Fortiva Retail Credit and need to make your payment? Please <a href=\"https://www.myfortiva.com/my-account/login\" target=\"_blank\" title=\"https://www.myfortiva.com/my-account/login\"><strong>Click here.</strong></a></p>",
-            "button_label": "Apply Now",
-            "button_url": ""
-          }
-        },
-        "card_dXtQQr": {
-          "type": "card",
-          "settings": {
-            "card_image": "shopify://shop_images/Mor_Furniture_stores_financing_silver_credit_card_2x_d38fed4a-5464-4faa-92e7-50d412409667.png",
-            "title": "American First Finance Card",
-            "subtitle": "Financing options regardless of credit",
-            "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 Day Payment Options</li></ul>",
-            "footer_text": "<p>*Already financed with American First Finance and need to make your payment? Please <a href=\"https://sv1.americanfirstfinance.com/locations/d/2415?utm_campaign=rem2mmffr_h24e2&utm_content=mor&utm_medium=re&utm_source=m2&utm_term=manage\" target=\"_blank\" title=\"https://sv1.americanfirstfinance.com/locations/d/2415?utm_campaign=rem2mmffr_h24e2&utm_content=mor&utm_medium=re&utm_source=m2&utm_term=manage\"><strong>Click here.</strong></a></p>",
-            "button_label": "Apply Now",
-            "button_url": ""
-          }
-        }
-      },
-      "block_order": [
-        "card_eaGeci",
-        "card_dXtQQr"
-      ],
-      "name": "Credit Cards Section",
-      "settings": {
-        "is_main_page_width": true,
-        "main_title": "Less than perfect credit? No worries.",
-        "main_title_size": 50,
-        "content_title_size": 28,
-        "content_title_color": "#0086b2",
-        "content_subtitle_size": 18,
-        "content_text_size": 17,
-        "button_font_size": 18,
-        "button_bg_color": "#35454e",
-        "button_text_color": "#ffffff"
-      }
-    },
     "finance_credit_cards_with_button_section_AGfNVN": {
       "type": "finance-credit-cards-with-button-section",
       "blocks": {
@@ -323,7 +277,7 @@
             "title": "Mor Furniture Fortiva Silver Card",
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony</li></ul>",
-            "footer_text": "<p>*Already financed and need to make your payment? Please Click Here.</p>",
+            "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/about-us\" title=\"About Us\">Here</a>.</p>",
             "button_label": "Apply Now",
             "button_url": ""
           }
@@ -335,7 +289,7 @@
             "title": "American First Finance Card",
             "subtitle": "Financing options regardless of credit",
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony</li></ul>",
-            "footer_text": "<p>*Already financed and need to make your payment? Please Click Here.</p>",
+            "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/contact\" title=\"Contact\">Here</a>.</p>",
             "button_label": "Apply Now",
             "button_url": ""
           }
@@ -401,7 +355,6 @@
     "finance_credit_cards_section_QWfLqk",
     "finance_widget_multicolumn_MAnrmY",
     "finance_tab_JdqdH6",
-    "finance_credit_cards_section_RRk94a",
     "finance_credit_cards_with_button_section_AGfNVN",
     "newsletter_YqMcm7"
   ]
