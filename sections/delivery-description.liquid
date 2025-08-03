@@ -4,10 +4,10 @@
     color: #2b2b2b;
     position: relative;
   }
-  .delivery-description-section.padding-top-{{ section.settings.padding_top }} {
+  #delivery-description-section-{{ section.id }}.delivery-description-section.padding-top-{{ section.settings.padding_top }} {
     padding-top: {{ section.settings.padding_top }}px;
   }
-  .delivery-description-section.padding-bottom-{{ section.settings.padding_bottom }} {
+  #delivery-description-section-{{ section.id }}.delivery-description-section.padding-bottom-{{ section.settings.padding_bottom }} {
     padding-bottom: {{ section.settings.padding_bottom }}px;
   }
   .delivery-description-heading {
@@ -44,10 +44,10 @@
     z-index: 2;
   }
   @media (max-width: 768px) {
-    .delivery-description-section.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
+    #delivery-description-section-{{ section.id }}.delivery-description-section.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
       padding-top: {{ section.settings.mobile_padding_top }}px;
     }
-    .delivery-description-section.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
+    #delivery-description-section-{{ section.id }}.delivery-description-section.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
       padding-bottom: {{ section.settings.mobile_padding_bottom }}px;
     }
     div.mobile-background-color {
@@ -82,7 +82,8 @@
   }
 {% endstyle %}
 <section
-  class="delivery-description-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} padding-top-{{ section.settings.padding_top }} padding-bottom-{{ section.settings.padding_bottom }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
+  id="delivery-description-section-{{ section.id }}"
+  class="delivery-description-section  {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} padding-top-{{ section.settings.padding_top }} padding-bottom-{{ section.settings.padding_bottom }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
   style="--theme-color: {{ section.settings.theme_color }};"
 >
   {% if section.settings.mobile_background_color %}
