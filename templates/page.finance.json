@@ -175,22 +175,11 @@
           "type": "tab_item",
           "name": "60 Months",
           "settings": {
-            "months": "60 Months",
+            "months": "6 Months",
             "date_range": "2023.3.16 - 2025.12.31",
             "title": "9.99% APR With Fixed Monthly Payments For 60 Months",
             "desc": "<p>On promo purchases of $499 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 60 Months. Minimum monthly payments required.</p>",
             "details": "<p>*Monthly interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
-          }
-        },
-        "tab_item_cbk3qU": {
-          "type": "tab_item",
-          "name": "72  Months",
-          "settings": {
-            "months": "72 Months",
-            "date_range": "2023.3.16 - 2025.12.31",
-            "title": " No Interest if paid in full within 72 months",
-            "desc": "<p>On purchases of $2000 or more made with your Mor Furniture Credit Card. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 72 Months. Minimum monthly payments required.</p>",
-            "details": "<p>*Qualifying purchase amount must be on one receipt. No interest will be charged on the promo balance if you pay it off, in full, within the promo period. If you do not, interest will be charged on the promo balance from the purchase date. The required minimum monthly payments may or may not pay off the promo balance before the end of the promo period, depending on purchase amount, promo length and payment allocation. Regular account terms apply to non-promo purchases and, after promo period ends, to the promo balance. New Accounts as of 7/31/2025: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.</p>"
           }
         },
         "tab_8YifCz": {
@@ -260,7 +249,6 @@
         "tab_item_eknR4J",
         "tab_item_gDmPGc",
         "tab_item_66pRwj",
-        "tab_item_cbk3qU",
         "tab_8YifCz",
         "tab_item_MRHm7e",
         "tab_item_gNcPwp",
