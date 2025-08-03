@@ -1,0 +1,175 @@
+{% style %}
+  .delivery-prepare-section {
+    padding: 32px 10px;
+    background: #efebe1;
+  }
+  .delivery-prepare-container {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  .delivery-prepare-title {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 14px;
+    font-weight: 600;
+    font-family: Aleo;
+  }
+  .delivery-prepare-subtitle {
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 21px;
+    color: #2b2b2b;
+    font-family: Figtree;
+    font-weight: 400;
+  }
+  .delivery-prepare-steps {
+    display: flex;
+    flex-direction: column;
+  }
+  .delivery-prepare-step {
+    background: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    height: 68px;
+  }
+  .delivery-prepare-step:nth-child(even) {
+    background: #f8f8f8;
+  }
+  .delivery-prepare-step:nth-child(odd) {
+    background: #e4e4e4;
+  }
+  .step-header {
+    font-size: 13px;
+    color: #2b2b2b;
+    flex: 0 0 37px;
+    font-family: Aleo;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+  .step-content {
+    font-size: 12px;
+    color: #2b2b2b;
+    line-height: 1.5;
+    font-family: Figtree;
+    font-weight: 400;
+  }
+  .delivery-prepare-footer {
+    margin-top: 19px;
+    text-align: left;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #2b2b2b;
+    font-family: Figtree;
+    font-weight: 400;
+  }
+  @media (min-width: 901px) {
+    .delivery-prepare-section {
+      display: none;
+    }
+  }
+{% endstyle %}
+
+<div class="delivery-prepare-section">
+  <div class="delivery-prepare-container">
+    <h2 class="delivery-prepare-title">{{ section.settings.title }}</h2>
+    <p class="delivery-prepare-subtitle">{{ section.settings.subtitle }}</p>
+
+    <div class="delivery-prepare-steps">
+      {% for block in section.blocks %}
+        <div class="delivery-prepare-step" {{ block.shopify_attributes }}>
+          <div class="step-header">{{ block.settings.step_title }}</div>
+          <div class="step-content">{{ block.settings.step_content }}</div>
+        </div>
+      {% endfor %}
+    </div>
+
+    <div class="delivery-prepare-footer">
+      {{ section.settings.footer_text }}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Delivery Prepare",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "How to Prepare for Delivery"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "There are 4 Simple Steps you need to work with us !"
+    },
+    {
+      "type": "textarea",
+      "id": "footer_text",
+      "label": "Footer Text",
+      "default": "We want you to love your new furniture. Please check it for any defects or damage. If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "text",
+          "id": "step_title",
+          "label": "Step Title",
+          "default": "Step 1"
+        },
+        {
+          "type": "textarea",
+          "id": "step_content",
+          "label": "Step Content",
+          "default": "Check our furniture delivery policies above."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Delivery Prepare",
+      "category": "Delivery",
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 1",
+            "step_content": "Check our furniture delivery policies above."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 2",
+            "step_content": "Confirm your delivery time and provide any necessary details (such as HOA rules, gate codes, and parking info)."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 3",
+            "step_content": "Our insurance prevents us from moving around any of the existing furniture and electronics in your home, so please clear the area before delivery."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 4",
+            "step_content": "Ensure your furniture fits by measuring the space in advance."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

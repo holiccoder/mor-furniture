@@ -1,54 +1,78 @@
 {% style %}
-.delivery-description-section {
-  background: #fff;
-  color: #2b2b2b;
-}
-.delivery-description-heading {
-  margin-bottom: 3.6rem;
-  line-height: 7rem;
-  color: #222;
-  font-family: var(--font-heading-family);
-  margin-top: 0;
-}
-.delivery-description-text {
-  color: #2b2b2b;
-  line-height: 4.5rem;
-}
-.delivery-description-title {
-  font-family: var(--font-heading-family);
-}
-.delivery-description-text p {
-  font-size: 30px;
-  margin: 2.2rem 0 4.4rem 0;
-}
-.delivery-message {
-  margin-top: 4.9rem;
-}
-.delivery-description-description p {
-  margin-top: 0;
-  margin-bottom: 4rem;
-  font-family: "Avenir Next LT Pro Medium";
-}
-@media (max-width: 768px) {
   .delivery-description-section {
-    padding-bottom: 0;
-    padding-top: 0;
+    background: #fff;
+    color: #2b2b2b;
   }
-}
-{% endstyle %} 
-<section 
-  class="delivery-description-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}" 
+  .delivery-description-heading {
+    margin-bottom: 3.6rem;
+    line-height: 7rem;
+    color: #222;
+    font-family: var(--font-heading-family);
+    margin-top: 0;
+  }
+  .delivery-description-text {
+    color: #2b2b2b;
+    line-height: 4.5rem;
+  }
+  .delivery-description-title {
+    font-family: var(--font-heading-family);
+  }
+  .delivery-description-text p {
+    font-size: 30px;
+    margin: 2.2rem 0 4.4rem 0;
+  }
+  .delivery-message {
+    margin-top: 4.9rem;
+  }
+  .delivery-description-description p {
+    margin-top: 0;
+    margin-bottom: 4rem;
+    font-family: 'Avenir Next LT Pro Medium';
+  }
+  @media (max-width: 768px) {
+    .delivery-description-heading {
+      font-family: Aleo;
+      font-weight: 600;
+      font-size: 20px !important;
+    }
+    .delivery-description-section {
+      padding-bottom: 0;
+      padding-top: 0;
+      margin-top: 24px !important;
+    }
+    .delivery-description-title {
+      font-family: Aleo;
+      font-weight: 600;
+      font-size: 20px !important;
+    }
+    .delivery-description-description p,
+    .delivery-description-description strong {
+      font-size: 12px !important;
+      font-family: Figtree;
+      font-weight: 400;
+      color: #2b2b2b;
+    }
+  }
+{% endstyle %}
+<section
+  class="delivery-description-section {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}"
   style="--theme-color: {{ section.settings.theme_color }};margin-top: {{ section.settings.margin_top | divided_by: 10}}rem;margin-bottom: {{ section.settings.margin_bottom | divided_by: 10}}rem;"
 >
   <div class="delivery-description-container delivery-page-width">
     {% for block in section.blocks %}
       {% case block.type %}
-        {% when "heading" %}
+        {% when 'heading' %}
           <h2 class="delivery-description-heading fs-{{ block.settings.heading_font_size }}">
             {{ block.settings.heading }}
           </h2>
-        {% when "title" %}
-          <div class="delivery-description-title fs-40" style="color: {{ block.settings.title_color }}">
+        {% when 'title' %}
+          <div class="delivery-description-title fs-40 small:hide" style="color: {{ block.settings.title_color }}">
+            {{ block.settings.title | newline_to_br }}
+          </div>
+          <div
+            class="delivery-description-title fs-40 medium:hide"
+            style="color: {{ block.settings.mobile_title_color }}"
+          >
             {{ block.settings.title | newline_to_br }}
           </div>
         {% when 'description' %}
@@ -100,7 +124,7 @@
           "min": 0,
           "max": 100,
           "default": 20
-        },
+        }
       ]
     },
     {
@@ -110,12 +134,17 @@
         {
           "type": "richtext",
           "id": "title",
-          "label": "Title",
+          "label": "Title"
         },
         {
           "type": "color",
           "id": "title_color",
           "label": "Title Color"
+        },
+        {
+          "type": "color",
+          "id": "mobile_title_color",
+          "label": "Mobile Title Color"
         }
       ]
     },
@@ -145,7 +174,7 @@
         {
           "type": "richtext",
           "id": "text",
-          "label": "Text",
+          "label": "Text"
         },
         {
           "type": "range",
@@ -154,9 +183,9 @@
           "min": 0,
           "max": 100,
           "default": 20
-        },
+        }
       ]
-    },
+    }
   ],
   "presets": [
     {

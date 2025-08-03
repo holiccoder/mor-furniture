@@ -78,6 +78,12 @@
   font-weight: bold;
   font-style: normal;
 }
+@font-face {
+  font-family: Aleo;
+  src: url(Aleo-Regular.ttf) format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
 product-list,
 footer-menu {
   display: block;
@@ -4235,6 +4241,10 @@ common-swiper {
   width: 68%;
 }
 @media screen and (max-width: 768px) {
+  .delivery-page-width {
+    margin: 0 auto;
+    width: 86%;
+  }
   .about-us-page-width {
     max-width: 90%;
     width: 90%;

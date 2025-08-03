@@ -1,6 +1,6 @@
 {% style %}
-  .delivery-divider {
-    display: block !important;
+  div.delivery-divider {
+    display: block;
     border-bottom: 1px solid {{ section.settings.color }};
   }
   @media (max-width: 768px) {
@@ -10,11 +10,33 @@
     }
   }
 {% endstyle %}
-<div class="delivery-divider delivery-page-width" style="margin-top:{{ section.settings.margin-top | divided_by: 10 }}rem;margin-bottom: {{ section.settings.margin-bottom  | divided_by: 10 }}px"></div>
+<div
+  class="delivery-divider delivery-page-width {% if section.settings.show_device == 'mobile' %}medium:hide{% endif %} {% if section.settings.show_device == 'desktop' %}small:hide{% endif %}"
+  style="margin-top:{{ section.settings.margin-top | divided_by: 10 }}rem;margin-bottom: {{ section.settings.margin-bottom  | divided_by: 10 }}px"
+></div>
 {% schema %}
 {
   "name": "Delivery Divider",
   "settings": [
+    {
+      "type": "select",
+      "id": "show_device",
+      "label": "Show Device",
+      "options": [
+        {
+          "value": "all",
+          "label": "All"
+        },
+        {
+          "value": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "value": "mobile",
+          "label": "Mobile"
+        }
+      ]
+    },
     {
       "id": "color",
       "type": "color",

@@ -1,9 +1,9 @@
 {{ 'component-image-with-text.css' | asset_url | stylesheet_tag }}
 
 {%- style -%}
-  #shopify-section-{{ section.id }} {
+  /* #shopify-section-{{ section.id }} {
     margin: 2.2rem 0;
-  }
+  } */
   #shopify-section-{{ section.id }},
   #shopify-section-{{ section.id }} h4{
     font-size: 16px;
@@ -19,6 +19,9 @@
       max-width: {{ section.settings.page_width }}px;
     }
   {% endif %}
+  .delivery-image-with-text.small:hide {
+    margin: 0 !important;
+  }
   .delivery-image-with-text .image-with-text__heading{
     color: var(--theme-color);
     font-family: var(--font-heading-family);
@@ -72,6 +75,11 @@
     display: block;
   }
   @media screen and (min-width: 769px) {
+    .delivery-image-with-text>div {
+      max-width: 1620px;
+      margin: 0 auto;
+      width: 84%;
+    }
     .section-{{ section.id }}-padding {
       padding-top: {{ section.settings.padding_top }}px;
       padding-bottom: {{ section.settings.padding_bottom }}px;
@@ -83,12 +91,12 @@
     #shopify-section-{{ section.id }} h4{
       font-size: 16px;
     }
-  
+
     #shopify-section-{{ section.id }} h4{
       margin: 12px 0;
     }
   }
-  
+
   @media screen and (min-width: 1440px) {
     #shopify-section-{{ section.id }},
     #shopify-section-{{ section.id }} h4{
@@ -103,6 +111,31 @@
     .delivery-image-with-text .button1:last-child {
       margin-top: 2rem;
     }
+    .delivery-image-with-text .image-with-text__text-item {
+      background: #F7F5F0 !important;
+    }
+    .delivery-image-with-text .image-with-text__heading  {
+      font-family: Aleo;
+      font-weight: 600;
+      font-size: 20px !important;
+      color: #5B6E72 !important;
+      margin-bottom: 19px;
+    }
+    .delivery-image-with-text .image-with-text__text {
+      font-family: Figtree;
+      font-weight: 500;
+      font-size: 12px !important;
+    }
+    .delivery-image-with-text .image-with-text__text li {
+      line-height: 2;
+    }
+    .delivery-image-with-text .image-with-text__content {
+      padding-top: 38px;
+      padding-left: 0;
+      padding-right: 0;
+      width: 86%;
+      margin: 0 auto;
+    }
   }
 {%- endstyle -%}
 
@@ -116,9 +149,8 @@
   endif
 -%}
 
-
-<div class="delivery-image-with-text section-{{ section.id }}-padding gradient color-{{ section.settings.section_color_scheme }}">
-  <div class="delivery-page-width{% if section.settings.inline_padding_m %} sm:px-0{% endif %}{% if section.settings.inline_padding %} px-0 max-full{% endif %}">
+<div class="delivery-image-with-text section-{{ section.id }}-padding gradient color-{{ section.settings.section_color_scheme }} {% if section.settings.show_device == 'desktop' %} small:hide{% elsif section.settings.show_device == 'mobile' %} medium:hide{% endif %}">
+  <div class="{% if section.settings.inline_padding_m %} sm:px-0{% endif %}{% if section.settings.inline_padding %} px-0 max-full{% endif %}">
     <div class="image-with-text image-with-text--{{ section.settings.content_layout }} isolate{% if settings.text_boxes_border_thickness > 0 and settings.text_boxes_border_opacity > 0 and settings.media_border_thickness > 0 and settings.media_border_opacity > 0 %} collapse-borders{% endif %}{% unless section.settings.color_scheme == section.settings.section_color_scheme and settings.media_border_thickness > 0 and settings.text_boxes_shadow_opacity == 0 and settings.text_boxes_border_thickness == 0 or settings.text_boxes_border_opacity == 0 %} collapse-corners{% endunless %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
       <div class="image-with-text__header">
         <div class="image-with-text__header">
@@ -171,10 +203,14 @@
           >
             {%- for block in section.blocks -%}
               {% case block.type %}
-              {%- when 'label' -%}
-                <div class="image-with-text__text image-with-text__text--caption image-with-text__label fs-26" style="--color: {{ block.settings.label_color }};" {{ block.shopify_attributes }}>
-                  {{ block.settings.label }}
-                </div>
+                {%- when 'label' -%}
+                  <div
+                    class="image-with-text__text image-with-text__text--caption image-with-text__label fs-26"
+                    style="--color: {{ block.settings.label_color }};"
+                    {{ block.shopify_attributes }}
+                  >
+                    {{ block.settings.label }}
+                  </div>
                 {%- when 'heading' -%}
                   <h2
                     class="image-with-text__heading inline-richtext fs-{{ block.settings.heading_size }}"
@@ -191,30 +227,37 @@
                     {{ block.settings.caption | escape }}
                   </p>
                 {%- when 'text' -%}
-                  <div 
-                    class="image-with-text__text rte fs-{{ block.settings.text_size }}" {{ block.shopify_attributes }} style="--strong-text-color: {{ block.settings.strong_text_color }};margin-top: {{ block.settings.text_margin_top | divided_by: 10 }}rem;">
+                  <div
+                    class="image-with-text__text rte fs-{{ block.settings.text_size }}"
+                    {{ block.shopify_attributes }}
+                    style="--strong-text-color: {{ block.settings.strong_text_color }};margin-top: {{ block.settings.text_margin_top | divided_by: 10 }}rem;"
+                  >
                     {{ block.settings.text }}
                   </div>
-                {% comment %} {%- when 'button' -%}
-                  {%- if block.settings.button_label != blank -%}
-                    <a
-                      {% if block.settings.button_link == blank %}
-                        role="link" aria-disabled="true"
-                      {% else %}
-                        href="{{ block.settings.button_link }}"
-                      {% endif %}
-                      class="button1 fs-20"
-                      {{ block.shopify_attributes }}
-                    >
-                      {{ block.settings.button_label | escape }}
-                    </a>
-                  {%- endif -%} {% endcomment %}
+                  {% comment %}
+                    {%- when 'button' -%}
+                    {%- if block.settings.button_label != blank -%}
+                      <a
+                        {% if block.settings.button_link == blank %}
+                          role="link" aria-disabled="true"
+                        {% else %}
+                          href="{{ block.settings.button_link }}"
+                        {% endif %}
+                        class="button1 fs-20"
+                        {{ block.shopify_attributes }}
+                      >
+                        {{ block.settings.button_label | escape }}
+                      </a>
+                    {%- endif -%}
+                  {% endcomment %}
               {%- endcase -%}
             {%- endfor -%}
             <div class="image-with-text__buttons">
               {% for block in section.blocks %}
                 {% if block.type == 'button' %}
-                  <a href="{{ block.settings.button_link }}" class="button1 fs-20">{{ block.settings.button_label | escape }}</a>
+                  <a href="{{ block.settings.button_link }}" class="button1 fs-20">
+                    {{- block.settings.button_label | escape -}}
+                  </a>
                 {% endif %}
               {% endfor %}
             </div>
@@ -225,7 +268,7 @@
     {%- assign tips_block = section.blocks | where: 'type', 'tips' | first -%}
     {% if tips_block %}
       <p class="image-width-text-tips">
-        {{ "icon-warning.svg" | inline_asset_content }}
+        {{ 'icon-warning.svg' | inline_asset_content }}
         <span>{{ tips_block.settings.content }}</span>
       </p>
     {% endif %}
@@ -240,6 +283,26 @@
     "groups": ["header", "footer"]
   },
   "settings": [
+    {
+      "type": "select",
+      "id": "show_device",
+      "label": "Show Device",
+      "options": [
+        {
+          "value": "all",
+          "label": "All"
+        },
+        {
+          "value": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "value": "mobile",
+          "label": "Mobile"
+        }
+      ],
+      "default": "all"
+    },
     {
       "type": "color",
       "id": "background_color",
@@ -338,7 +401,7 @@
     {
       "type": "header",
       "content": "t:sections.image-with-text.settings.header.content"
-    }, 
+    },
     {
       "type": "select",
       "id": "content_layout",
@@ -354,7 +417,7 @@
       ],
       "default": "no-overlap",
       "label": "t:sections.image-with-text.settings.content_layout.label"
-    },       
+    },
     {
       "type": "select",
       "id": "desktop_content_position",
@@ -374,7 +437,7 @@
       ],
       "default": "top",
       "label": "t:sections.image-with-text.settings.desktop_content_position.label"
-    },     
+    },
     {
       "type": "select",
       "id": "desktop_image_position",
@@ -458,7 +521,7 @@
     {
       "type": "header",
       "content": "t:sections.image-with-text.settings.header_colors.content"
-    },        
+    },
     {
       "type": "color_scheme",
       "id": "section_color_scheme",
@@ -687,7 +750,7 @@
           "default": 0,
           "min": 0,
           "max": 100
-        },
+        }
       ]
     }
   ],
