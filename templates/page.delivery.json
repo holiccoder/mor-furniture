@@ -386,7 +386,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "show_device": "all",
+        "show_device": "desktop",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/456686357_525657963440839_7304822068147718737_n_2x_890e3450-d0d9-4c29-922d-a4cc18aff205.png",
         "height": "adapt",
@@ -408,6 +408,51 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
+      }
+    },
+    "delivery_prepare_YC4Pih": {
+      "type": "delivery-prepare",
+      "blocks": {
+        "step_ybqdVf": {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 1",
+            "step_content": "Check our furniture delivery policies above."
+          }
+        },
+        "step_zcTNV9": {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 2",
+            "step_content": "Confirm your delivery time and provide any necessary details (such as HOA rules, gate codes, and parking info)."
+          }
+        },
+        "step_8VpB4m": {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 3",
+            "step_content": "Our insurance prevents us from moving around any of the existing furniture and electronics in your home, so please clear the area before delivery."
+          }
+        },
+        "step_ABUmyQ": {
+          "type": "step",
+          "settings": {
+            "step_title": "Step 4",
+            "step_content": "Ensure your furniture fits by measuring the space in advance."
+          }
+        }
+      },
+      "block_order": [
+        "step_ybqdVf",
+        "step_zcTNV9",
+        "step_8VpB4m",
+        "step_ABUmyQ"
+      ],
+      "name": "Delivery Prepare",
+      "settings": {
+        "title": "How to Prepare for Delivery",
+        "subtitle": "There are 4 Simple Steps you need to work with us !",
+        "footer_text": "We want you to love your new furniture. Please check it for any defects or damage. If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home."
       }
     },
     "delivery_description_w8kTYT": {
@@ -487,51 +532,6 @@
         "full_width": true,
         "padding_top": 40,
         "padding_bottom": 52
-      }
-    },
-    "delivery_prepare_YC4Pih": {
-      "type": "delivery-prepare",
-      "blocks": {
-        "step_ybqdVf": {
-          "type": "step",
-          "settings": {
-            "step_title": "Step 1",
-            "step_content": "Check our furniture delivery policies above."
-          }
-        },
-        "step_zcTNV9": {
-          "type": "step",
-          "settings": {
-            "step_title": "Step 2",
-            "step_content": "Confirm your delivery time and provide any necessary details (such as HOA rules, gate codes, and parking info)."
-          }
-        },
-        "step_8VpB4m": {
-          "type": "step",
-          "settings": {
-            "step_title": "Step 3",
-            "step_content": "Our insurance prevents us from moving around any of the existing furniture and electronics in your home, so please clear the area before delivery."
-          }
-        },
-        "step_ABUmyQ": {
-          "type": "step",
-          "settings": {
-            "step_title": "Step 4",
-            "step_content": "Ensure your furniture fits by measuring the space in advance."
-          }
-        }
-      },
-      "block_order": [
-        "step_ybqdVf",
-        "step_zcTNV9",
-        "step_8VpB4m",
-        "step_ABUmyQ"
-      ],
-      "name": "Delivery Prepare",
-      "settings": {
-        "title": "How to Prepare for Delivery",
-        "subtitle": "There are 4 Simple Steps you need to work with us !",
-        "footer_text": "We want you to love your new furniture. Please check it for any defects or damage. If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home."
       }
     }
   },
