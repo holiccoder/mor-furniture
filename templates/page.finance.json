@@ -271,7 +271,7 @@
           "type": "card",
           "settings": {
             "card_image": "shopify://shop_images/Mor_Furniture_stores_financing_silver_credit_card_2x_d38fed4a-5464-4faa-92e7-50d412409667.png",
-            "title": "Mor Furniture Silver Card",
+            "title": "Mor Furniture Fortiva Silver Card",
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony or the Mor Furniture for Less credit card</li></ul>",
             "footer_text": "<p>*Already financed with Fortiva Retail Credit and need to make your payment? Please <a href=\"https://www.myfortiva.com/my-account/login\" target=\"_blank\" title=\"https://www.myfortiva.com/my-account/login\"><strong>Click here.</strong></a></p>",
@@ -283,7 +283,7 @@
           "type": "card",
           "settings": {
             "card_image": "shopify://shop_images/Mor_Furniture_stores_financing_silver_credit_card_2x_d38fed4a-5464-4faa-92e7-50d412409667.png",
-            "title": "American First Finance",
+            "title": "American First Finance Card",
             "subtitle": "Financing options regardless of credit",
             "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 day payment options</li></ul>",
             "footer_text": "<p>*Already financed with American First Finance and need to make your payment? Please <a href=\"https://sv1.americanfirstfinance.com/locations/d/2415?utm_campaign=rem2mmffr_h24e2&utm_content=mor&utm_medium=re&utm_source=m2&utm_term=manage\" target=\"_blank\" title=\"https://sv1.americanfirstfinance.com/locations/d/2415?utm_campaign=rem2mmffr_h24e2&utm_content=mor&utm_medium=re&utm_source=m2&utm_term=manage\"><strong>Click here.</strong></a></p>",
@@ -302,7 +302,7 @@
         "main_title": "Less than perfect credit? No worries.",
         "main_title_size": 50,
         "content_title_size": 28,
-        "content_title_color": "#35454e",
+        "content_title_color": "#0086b2",
         "content_subtitle_size": 18,
         "content_text_size": 17,
         "button_font_size": 18,
