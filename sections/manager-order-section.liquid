@@ -1,11 +1,14 @@
 {% assign section_id = 'delivery-confirm-' | append: section.id %}
 
-<div class="delivery-confirm {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}" style="margin-top: {{ section.settings.margin_top | divided_by: 10 }}rem;">
-  <div class="delivery-confirm__container" style="background: {{ section.settings.background_color }};">
+<div
+  class="delivery-confirm {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+  id="delivery-confirm-{{ section.id }}"
+>
+  <div class="delivery-confirm__container">
     {% for block in section.blocks %}
       {% case block.type %}
         {% when 'heading' %}
-          <h2 class="delivery-confirm__heading fs-{{ block.settings.font_size }}" {{ block.shopify_attributes }} >
+          <h2 class="delivery-confirm__heading fs-{{ block.settings.font_size }}" {{ block.shopify_attributes }}>
             {{ block.settings.heading }}
           </h2>
         {% when 'subheading' %}
@@ -14,8 +17,8 @@
           </p>
         {% when 'input' %}
           <div class="delivery-confirm__input-wrapper" {{ block.shopify_attributes }}>
-            <input 
-              type="text" 
+            <input
+              type="text"
               class="delivery-confirm__input fs-{{ block.settings.font_size }}"
               placeholder="{{ block.settings.placeholder }}"
               aria-label="{{ block.settings.placeholder }}"
@@ -25,7 +28,7 @@
             {% assign buttons = section.blocks | where: 'type', 'button' %}
             {% for button in buttons %}
               {% if button.settings.url != blank %}
-                <a 
+                <a
                   href="{{ button.settings.url }}"
                   class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %} fs-{{ button.settings.font_size }}"
                   {{ button.shopify_attributes }}
@@ -33,8 +36,8 @@
                   {{ button.settings.text }}
                 </a>
               {% else %}
-                <button 
-                  type="button" 
+                <button
+                  type="button"
                   class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %} fs-{{ button.settings.font_size }}"
                   {{ button.shopify_attributes }}
                 >
@@ -73,9 +76,45 @@
       "default": "#f4f4f4"
     },
     {
+      "type": "color",
+      "id": "mobile_background_color",
+      "label": "Mobile Background Color",
+      "default": "#f4f4f4"
+    },
+    {
       "type": "range",
-      "id": "margin_top",
-      "label": "Margin Top",
+      "id": "padding_top",
+      "label": "Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "label": "Mobile Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "label": "Mobile Padding Bottom",
       "min": 0,
       "max": 100,
       "step": 1,
@@ -209,7 +248,7 @@
         {
           "type": "text",
           "id": "text1",
-          "label": "Text 1",
+          "label": "Text 1"
         },
         {
           "type": "text",
@@ -272,113 +311,145 @@
 {% endschema %}
 
 {% style %}
-.delivery-confirm {
-  padding: 4rem 0;
-}
+  #delivery-confirm-{{ section.id }} .delivery-confirm__container{
+    padding-top: {{ section.settings.padding_top}}px;
+    padding-bottom: {{ section.settings.padding_bottom}}px;
+    background: {{ section.settings.background_color }};
+  }
+  .delivery-confirm {
+    padding: 4rem 0;
+  }
 
-.delivery-confirm__container {
-  max-width: 1456px;
-  margin: 0 auto;
-  padding: 4rem;
-  text-align: center;
-  width: 75%;
-}
-
-.delivery-confirm__heading {
-  margin-bottom: 2rem;
-  color: #333;
-  font-family: var(--font-heading-family);
-  font-weight: 500;
-  line-height: 1.2;
-}
-
-.delivery-confirm__subheading {
-  margin-bottom: 3rem;
-  color: #333;
-  line-height: 1.5;
-  max-width: 972px;
-  margin-left: auto;
-  margin-right: auto;
-  font-family: "Avenir Next LT Pro Medium";
-}
-
-.delivery-confirm__input-wrapper {
-  margin-bottom: 2rem;
-}
-
-.delivery-confirm__input {
-  width: 100%;
-  max-width: 58rem;
-  padding: 1.2rem;
-  border: 1px solid #707070;
-  text-align: center;
-  border-radius: 0;
-}
-.delivery-confirm__button-wrapper {
-  max-width: 58rem;
-  display: flex;
-  justify-content: center;
-  gap: 2rem;
-  margin: 0 auto;
-  width: 100%;
-}
-
-.delivery-confirm__button {
-  padding: 1rem 2rem;
-  border: none;
-  background: #2b2b2b;
-  color: #fff;
-  cursor: pointer;
-  transition: background 0.3s ease;
-  border-radius: 0;
-  text-decoration: none;
-  display: inline-block;
-  flex: 1;
-}
-
-.delivery-confirm__button:hover {
-  background: #444;
-}
-
-.delivery-confirm__button.button--secondary {
-  background: #666;
-}
-
-.delivery-confirm__button.button--secondary:hover {
-  background: #888;
-}
-
-.delivery-confirm__text-wrapper {
-  margin-top: 2rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  font-family: "Avenir Next LT Pro Medium";
-}
-
-.delivery-confirm__text {
-  margin-right: 3rem;
-}
-
-.delivery-confirm__link {
-  color: #2b2b2b;
-  text-decoration: underline;
-}
-
-.delivery-confirm__link:hover {
-  color: #444;
-}
-
-@media screen and (max-width: 749px) {
   .delivery-confirm__container {
-    padding: 2rem;
-    width: 90%;
+    max-width: 1456px;
+    margin: 0 auto;
+    padding: 4rem;
+    text-align: center;
+    width: 75%;
+  }
+
+  .delivery-confirm__heading {
+    margin-bottom: 2rem;
+    color: #333;
+    font-family: var(--font-heading-family);
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  .delivery-confirm__subheading {
+    margin-bottom: 3rem;
+    color: #333;
+    line-height: 1.5;
+    max-width: 972px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Avenir Next LT Pro Medium';
+  }
+
+  .delivery-confirm__input-wrapper {
+    margin-bottom: 2rem;
+  }
+
+  .delivery-confirm__input {
+    width: 100%;
+    max-width: 58rem;
+    padding: 1.2rem;
+    border: 1px solid #707070;
+    text-align: center;
+    border-radius: 0;
+  }
+  .delivery-confirm__button-wrapper {
+    max-width: 58rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0 auto;
+    width: 100%;
   }
 
   .delivery-confirm__button {
-    width: 100%;
-    margin: 0.5rem 0;
+    padding: 1rem 2rem;
+    border: none;
+    background: #2b2b2b;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    border-radius: 0;
+    text-decoration: none;
+    display: inline-block;
+    flex: 1;
   }
-}
-{% endstyle %} 
+
+  .delivery-confirm__button:hover {
+    background: #444;
+  }
+
+  .delivery-confirm__button.button--secondary {
+    background: #666;
+  }
+
+  .delivery-confirm__button.button--secondary:hover {
+    background: #888;
+  }
+
+  .delivery-confirm__text-wrapper {
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-family: 'Avenir Next LT Pro Medium';
+  }
+
+  .delivery-confirm__text {
+    margin-right: 3rem;
+  }
+
+  .delivery-confirm__link {
+    color: #2b2b2b;
+    text-decoration: underline;
+  }
+
+  .delivery-confirm__link:hover {
+    color: #444;
+  }
+
+  @media screen and (max-width: 749px) {
+    .delivery-confirm__heading {
+      font-size: 20px !important;
+      font-family: Aleo;
+      font-weight: 600;
+    }
+    .delivery-confirm__subheading {
+      font-family: Figtree;
+      font-weight: 500;
+      font-size: 15px !important;
+    }
+    .delivery-confirm__button {
+      background: #35454E;
+      font-weight: 500;
+      font-family: Figtree;
+      font-size: 13px !important;
+    }
+    .delivery-confirm__text-wrapper {
+      justify-content: space-between;
+      font-weight: 500;
+      font-family: Figtree;
+      font-size: 12px !important;
+    }
+    #delivery-confirm-{{ section.id }} .delivery-confirm__container{
+      padding-top: {{ section.settings.mobile_padding_top}}px;
+      padding-bottom: {{ section.settings.mobile_padding_bottom}}px;
+      background: {{ section.settings.mobile_background_color }};
+    }
+    .delivery-confirm__container {
+      padding: 2rem;
+      width: 100%;
+    }
+
+    .delivery-confirm__button {
+      width: 100%;
+      margin: 0.5rem 0;
+    }
+  }
+{% endstyle %}
