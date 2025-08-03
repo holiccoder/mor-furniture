@@ -313,6 +313,39 @@
         "button_text_color": "#ffffff"
       }
     },
+    "finance_credit_cards_with_button_section_AGfNVN": {
+      "type": "finance-credit-cards-with-button-section",
+      "blocks": {
+        "card_LWeY8t": {
+          "type": "card",
+          "settings": {
+            "card_image": "shopify://shop_images/Mor_Furniture_stores_financing_silver_credit_card_2x_bf1bb817-9257-44b9-9cea-a38fa38f0af3.png",
+            "title": "Card Title",
+            "subtitle": "Card Subtitle",
+            "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony</li></ul>",
+            "footer_text": "<p>*Already financed and need to make your payment? Please Click Here.</p>",
+            "button_label": "Apply Now",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "card_LWeY8t"
+      ],
+      "name": "Credit Cards With Button",
+      "settings": {
+        "is_main_page_width": true,
+        "main_title": "Less than perfect credit? No worries.",
+        "main_title_size": 40,
+        "content_title_size": 28,
+        "content_title_color": "#1793c7",
+        "content_subtitle_size": 18,
+        "content_text_size": 16,
+        "button_font_size": 16,
+        "button_bg_color": "#222",
+        "button_text_color": "#fff"
+      }
+    },
     "newsletter_YqMcm7": {
       "type": "newsletter",
       "blocks": {
@@ -356,6 +389,7 @@
     "finance_widget_multicolumn_MAnrmY",
     "finance_tab_JdqdH6",
     "finance_credit_cards_section_RRk94a",
+    "finance_credit_cards_with_button_section_AGfNVN",
     "newsletter_YqMcm7"
   ]
 }
