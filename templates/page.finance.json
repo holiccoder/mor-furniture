@@ -56,9 +56,9 @@
           "type": "card",
           "settings": {
             "card_image": "shopify://shop_images/Special_furniture_financing_offers_with_Mor_Furniture_Credit_Card_by_S_2x_364a0e4d-ce65-4336-be2f-14f8ab0d2391.png",
-            "title": "Mor Furniture Credit Card",
+            "title": "Mor Furniture Synchrony Credit Card",
             "subtitle": "Appropriate for a wider range of credit scores",
-            "features": "<ul><li>Special financing offers</li><li>Early invitations to  events & sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
+            "features": "<ul><li>Special Financing Offers</li><li>Early invitations to special events & Sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
             "footer_text": "",
             "button_label": "",
             "button_url": ""
@@ -135,7 +135,9 @@
         "columns_mobile": "1",
         "swipe_on_mobile": false,
         "padding_top": 36,
-        "padding_bottom": 36
+        "padding_bottom": 36,
+        "mobile_padding_top": 36,
+        "mobile_padding_bottom": 36
       }
     },
     "finance_tab_JdqdH6": {
@@ -151,11 +153,11 @@
           "type": "tab_item",
           "name": "6 Months",
           "settings": {
-            "months": "6 Months",
-            "date_range": "",
-            "title": "No Interest if Paid in Full Within 6 Months",
-            "desc": "<p>On purchases of $300 or more made with your Mor Furniture Credit Card. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 6 Months. Minimum monthly payments required.</p>",
-            "details": "<p>*Qualifying purchase amount must be on one receipt. No interest will be charged on the promo balance if you pay it off, in full, within the promo period. If you do not, interest will be charged on the promo balance from the purchase date. The required minimum monthly payments may or may not pay off the promo balance before the end of the promo period, depending on purchase amount, promo length and payment allocation. Regular account terms apply to non- promo purchases and, after promo period ends, to the promo balance. New Accounts as of 7/31/25: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.</p>"
+            "months": "60 Months",
+            "date_range": "2023.3.16 - 2025.12.31",
+            "title": "9.99% APR With Fixed Monthly Payments For 60 Months",
+            "desc": "<p>On promo purchases of $499 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 60 Months. Minimum monthly payments required.</p>",
+            "details": "<p>*Monthly interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
           }
         },
         "tab_item_gDmPGc": {
@@ -268,7 +270,7 @@
       ],
       "name": "Finance Tab Section",
       "settings": {
-        "header_title": "Mor Furniture Credit Card Special Financing Offers",
+        "header_title": "Mor Furniture Credit CardSpecial Financing Offers",
         "header_title_size": 34,
         "header_subtitle": "Offered by Synchrony Bank",
         "header_subtitle_size": 24
