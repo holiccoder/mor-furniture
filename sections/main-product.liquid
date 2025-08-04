@@ -30,7 +30,12 @@
       padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
       padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
     }
-
+    .main-product-section .jdgm-preview-badge .jdgm-star:not(:last-child) {
+      margin-right: 8px !important;
+    }
+    .main-product-section .jdgm-preview-badge .jdgm-star:last-child {
+      margin-right: 18px !important;
+    }
     @media screen and (min-width: 769px) {
       .section-{{ section.id }}-padding {
         padding-top: {{ section.settings.padding_top }}px;
@@ -75,39 +80,41 @@
   {% assign variant_images = product.images | where: 'attached_to_variant?', true | map: 'src' %}
   <div class="delivery-page-width">
     <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
-      {% comment %} <div class="mobile-product-header">
-        <div class="page-width">
-          <div class="product__title" {{ block.shopify_attributes }}>
-            <h1>{{ product.title | escape }}</h1>
-            <a href="{{ product.url }}" class="product__title">
-              <h2 class="h1">
-                {{ product.title | escape }}
-              </h2>
-            </a>
-          </div>
-          <div class="info">
-            <div id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
-              {%- render 'price',
-                product: product,
-                use_variant: true,
-                show_badges: false,
-                show_saving: true,
-                price_class: 'price--large'
-              -%}
+      {% comment %}
+        <div class="mobile-product-header">
+          <div class="page-width">
+            <div class="product__title" {{ block.shopify_attributes }}>
+              <h1>{{ product.title | escape }}</h1>
+              <a href="{{ product.url }}" class="product__title">
+                <h2 class="h1">
+                  {{ product.title | escape }}
+                </h2>
+              </a>
             </div>
-            <div>
-              <div class='jdgm-widget jdgm-preview-badge' data-id="{{ product.id }}">
-                {{ product.metafields.judgeme.badge }}
+            <div class="info">
+              <div id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
+                {%- render 'price',
+                  product: product,
+                  use_variant: true,
+                  show_badges: false,
+                  show_saving: true,
+                  price_class: 'price--large'
+                -%}
+              </div>
+              <div>
+                <div class='jdgm-widget jdgm-preview-badge' data-id="{{ product.id }}">
+                  {{ product.metafields.judgeme.badge }}
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div> {% endcomment %}
+      {% endcomment %}
       <div class="grid__item product__media-wrapper thumbnail_layout_{{ section.settings.thumbnail_layout }}">
-        {% assign guarantee_block = section.blocks | where: "type", "guarantee" | first %}
+        {% assign guarantee_block = section.blocks | where: 'type', 'guarantee' | first %}
         {% render 'product-media-gallery', variant_images: variant_images, guarantee: guarantee_block %}
         <div class="product-breadcrmb medium-hide large-up-hide">
-          {%render 'breadcrumb' %}
+          {% render 'breadcrumb' %}
         </div>
       </div>
       <div class="product__info-wrapper grid__item{% if settings.page_width > 1400 and section.settings.media_size == "small" %} product__info-wrapper--extra-padding{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
@@ -134,10 +141,13 @@
                 <div class="product__stock">
                   {% if product.available %}
                     <div class="in_stock">
-                      {% comment %} <span class="svg-wrapper">
-                        {{- 'icon-inventory-status.svg' | inline_asset_content -}}
-                      </span> {% endcomment %}
-                      {{- 'products.product.inventory_in_stock' | t -}}!
+                      {% comment %}
+                        <span class="svg-wrapper">
+                          {{- 'icon-inventory-status.svg' | inline_asset_content -}}
+                        </span>
+                      {% endcomment %}
+                      {{- 'products.product.inventory_in_stock' | t -}}
+                      !
                     </div>
                   {% elsif product.selected_or_first_available_variant.inventory_policy == 'continue' -%}
                     <div class="in_stock">
@@ -159,7 +169,12 @@
                   </a>
                 </div>
               {%- when 'price' -%}
-                <div class="wyw-product-info_price" id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
+                <div
+                  class="wyw-product-info_price"
+                  id="price-{{ section.id }}"
+                  role="status"
+                  {{ block.shopify_attributes }}
+                >
                   {%- render 'price',
                     product: product,
                     use_variant: true,
@@ -168,7 +183,7 @@
                     price_class: 'price--large'
                   -%}
                   <div class="flex justify-between align-center gap-10">
-                    <div class='jdgm-widget jdgm-preview-badge' data-id="{{ product.id }}">
+                    <div class="jdgm-widget jdgm-preview-badge" data-id="{{ product.id }}">
                       {{ product.metafields.judgeme.badge }}
                     </div>
                     {% render 'pdp-share' %}
@@ -425,7 +440,10 @@
                                 </dt>
                                 <dd>
                                   <span class="price-per-item--current">
-                                    {{- 'products.product.volume_pricing.price_at_each_html' | t: price: variant_price -}}
+                                    {{-
+                                      'products.product.volume_pricing.price_at_each_html'
+                                      | t: price: variant_price
+                                    -}}
                                   </span>
                                 </dd>
                               </dl>
@@ -814,79 +832,96 @@
     {
       "type": "shipping_and_returns",
       "name": "Shipping and returns",
-      "settings": [{
-        "type": "image_picker",
-        "id": "image1",
-        "label": "image1"
-      }, {
-        "type": "text",
-        "id": "title1",
-        "label": "Title1",
-        "default": "White Glove Delivery"
-      }, {
-        "type": "url",
-        "id": "link1",
-        "label": "Link1"
-      }, {
-        "type": "inline_richtext",
-        "id": "content1",
-        "label": "Content1",
-        "default": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee."
-      }, {
-        "type": "image_picker",
-        "id": "image2",
-        "label": "image2"
-      }, {
-        "type": "text",
-        "id": "title2",
-        "label": "Title2",
-        "default": "Returns"
-      }, {
-        "type": "url",
-        "id": "link2",
-        "label": "Link2"
-      }, {
-        "type": "inline_richtext",
-        "id": "content2",
-        "label": "Content2",
-        "default": "We accept returns within 30 days of purchase. Please contact us for more information."
-      },  {
-        "type": "image_picker",
-        "id": "image3",
-        "label": "image3"
-      }, {
-        "type": "text",
-        "id": "title3",
-        "label": "Title3",
-        "default": "Returns"
-      }, {
-        "type": "url",
-        "id": "link3",
-        "label": "Link3"
-      }, {
-        "type": "inline_richtext",
-        "id": "content3",
-        "label": "Content3",
-        "default": "We accept returns within 30 days of purchase. Please contact us for more information."
-      }, {
-        "type": "image_picker",
-        "id": "image4",
-        "label": "Image4"
-      }, {
-        "type": "text",
-        "id": "title4",
-        "label": "Title4",
-        "default": "Shipping"
-      }, {
-        "type": "url",
-        "id": "link4",
-        "label": "Link4"
-      }, {
-        "type": "inline_richtext",
-        "id": "content4",
-        "label": "Content4",
-        "default": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee."
-      }]
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image1",
+          "label": "image1"
+        },
+        {
+          "type": "text",
+          "id": "title1",
+          "label": "Title1",
+          "default": "White Glove Delivery"
+        },
+        {
+          "type": "url",
+          "id": "link1",
+          "label": "Link1"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "content1",
+          "label": "Content1",
+          "default": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee."
+        },
+        {
+          "type": "image_picker",
+          "id": "image2",
+          "label": "image2"
+        },
+        {
+          "type": "text",
+          "id": "title2",
+          "label": "Title2",
+          "default": "Returns"
+        },
+        {
+          "type": "url",
+          "id": "link2",
+          "label": "Link2"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "content2",
+          "label": "Content2",
+          "default": "We accept returns within 30 days of purchase. Please contact us for more information."
+        },
+        {
+          "type": "image_picker",
+          "id": "image3",
+          "label": "image3"
+        },
+        {
+          "type": "text",
+          "id": "title3",
+          "label": "Title3",
+          "default": "Returns"
+        },
+        {
+          "type": "url",
+          "id": "link3",
+          "label": "Link3"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "content3",
+          "label": "Content3",
+          "default": "We accept returns within 30 days of purchase. Please contact us for more information."
+        },
+        {
+          "type": "image_picker",
+          "id": "image4",
+          "label": "Image4"
+        },
+        {
+          "type": "text",
+          "id": "title4",
+          "label": "Title4",
+          "default": "Shipping"
+        },
+        {
+          "type": "url",
+          "id": "link4",
+          "label": "Link4"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "content4",
+          "label": "Content4",
+          "default": "We offer free shipping on all orders over $100. We also offer white glove delivery for an additional fee."
+        }
+      ]
     },
     {
       "type": "text",
@@ -2020,7 +2055,7 @@
         {
           "type": "header",
           "content": "t:sections.main-product.blocks.icon_with_text.settings.pairing_2.label"
-        },        
+        },
         {
           "type": "select",
           "id": "icon_2",
@@ -2220,7 +2255,7 @@
         {
           "type": "header",
           "content": "t:sections.main-product.blocks.icon_with_text.settings.pairing_3.label"
-        },        
+        },
         {
           "type": "select",
           "id": "icon_3",
@@ -2517,7 +2552,7 @@
           "value": "left",
           "label": "Left"
         }
-      ],
+      ]
     },
     {
       "type": "select",
@@ -2538,7 +2573,7 @@
       ],
       "default": "hide",
       "label": "t:sections.main-product.settings.mobile_thumbnails.label"
-    },    
+    },
     {
       "type": "select",
       "id": "media_position",
