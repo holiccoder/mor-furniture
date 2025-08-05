@@ -31,7 +31,7 @@
     "buttons_shadow_blur": 5,
     "variant_pills_border_thickness": 1,
     "variant_pills_border_opacity": 55,
-    "variant_pills_radius": 2,
+    "variant_pills_radius": 4,
     "variant_pills_shadow_opacity": 0,
     "variant_pills_shadow_horizontal_offset": 0,
     "variant_pills_shadow_vertical_offset": 4,
@@ -241,6 +241,17 @@
       "scheme-6b006f23-f34e-4d46-b020-180be67140aa": {
         "settings": {
           "background": "#f3f3f3",
+          "background_gradient": "",
+          "text": "#2b2b2b",
+          "button": "#2b2b2b",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#2b2b2b",
+          "shadow": "#2b2b2b"
+        }
+      },
+      "scheme-d4c7cec6-270b-48e8-b356-5fd3d4e935f2": {
+        "settings": {
+          "background": "#ffffff",
           "background_gradient": "",
           "text": "#2b2b2b",
           "button": "#2b2b2b",

@@ -54,7 +54,7 @@
                     {% endfor %}
                   </div>
                   {% assign image = card_product.featured_image %}
-                  <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
+                  <div class="skeleton-image" style="--ratio: {{ 61 }}%;">
                     <img src="{{ image | image_url: width: 460 }}" alt="{{ image.alt | default: card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
                   </div>
                   <div class="item__product-content">

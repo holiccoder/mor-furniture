@@ -30,8 +30,8 @@
                     endif
                 endfor
             %}
-
-            {% if linked_product_count > 1 %}
+            
+            {% if linked_product_count >= 1 %}
                 <div class="custom-variants__title">
                     <span class="custom-variants__title--bold">{{ custom_attr_string }} : </span><span>{{ current_product_variant }}</span>
                 </div>
@@ -46,13 +46,30 @@
                             assign linked_product = all_products[linked_product_handle]
                             assign linked_product_attr_value = linked_product.metafields.custom[custom_attr_handle]
                         %}
+                        {% liquid
+                            assign ok_to_render = true
+                            for small_loop_variant in custom_attrs_array
+                                assign small_loop_variant_handle= small_loop_variant |  remove: '"' | strip | handle
+                                
+                                unless small_loop_variant_handle == custom_attr_handle
+                                    assign s_l_variant = product.metafields.custom[small_loop_variant_handle]
+                                    assign linked_product_attr_value_small_loop = linked_product.metafields.custom[small_loop_variant_handle]
+
+                                    unless s_l_variant == linked_product_attr_value_small_loop or linked_product_attr_value_small_loop == blank
+                                        assign ok_to_render = false
+                                    endunless
+                                endunless
+                            endfor 
+                        %}
                         {% unless current_product_variant == linked_product_attr_value or linked_product_attr_value == blank%}
-                            <a class="custom-variant-item {% unless linked_product.available %} custom-variant-item__disabled {% endunless %}" 
-                                href="{{ linked_product.url }}" 
-                                alt="{{ linked_product.title }}"
-                            >
-                                {{ linked_product_attr_value }}
-                            </a>
+                            {% if ok_to_render %}
+                                <a class="custom-variant-item {% unless linked_product.available %} custom-variant-item__disabled {% endunless %}" 
+                                    href="{{ linked_product.url }}" 
+                                    alt="{{ linked_product.title }}"
+                                >
+                                    {{ linked_product_attr_value }}
+                                </a>
+                            {% endif %}
                         {% endunless %}
                     {% endfor %}
                 </div>
