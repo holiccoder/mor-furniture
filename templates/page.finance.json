@@ -190,6 +190,7 @@
         },
         "tab_item_KrqRMy": {
           "type": "tab_item",
+          "name": "60 Months",
           "settings": {
             "title": "60 Months",
             "date_range": "2024.3.13 - 2025.5.14",
