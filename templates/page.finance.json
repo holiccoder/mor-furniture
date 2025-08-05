@@ -162,6 +162,7 @@
         },
         "tab_item_KqxyLV": {
           "type": "tab_item",
+          "name": "10 Months",
           "settings": {
             "title": "10 Months",
             "date_range": "2024.5.13 - 2025.4.16",
