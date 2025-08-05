@@ -1,0 +1,250 @@
+{% style %}
+  .product-medias-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.8);
+  }
+  .product-medias-modal.show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .product-medias-modal__content {
+    position: relative;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .product-medias-modal__close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #000;
+  }
+  .product-medias-modal__zoom {
+    background: #363534;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    cursor: pointer;
+    color: white;
+    width: 110px;
+    height: 51px;
+    font-size: 16px;
+    text-transform: capitalize;
+  }
+  .product-medias-modal__main {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .product-medias-modal__nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+  }
+  .product-medias-modal__prev {
+    transform: rotate(90deg);
+    margin-right: 10px;
+  }
+  .product-medias-modal__next {
+    transform: rotate(-90deg);
+  }
+  .product-medias-modal__prev,
+  .product-medias-modal__next {
+    background: #fff;
+    border: none;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #2b2b2b;
+  }
+  .product-medias-modal__swiper {
+    width: 100%;
+    height: 100%;
+  }
+  .product-medias-modal__swiper .swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    box-sizing: border-box;
+  }
+  .product-medias-modal-button {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 30px;
+    box-sizing: border-box;
+    align-items: center;
+  }
+  .product-medias-modal__swiper .swiper-slide img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s;
+  }
+  .product-medias-modal__swiper .swiper-slide.zoomed img {
+    transform: scale(1.5);
+    cursor: zoom-out;
+  }
+  .product-medias-modal__thumbs {
+    padding: 20px;
+    display: flex;
+  }
+  .product-medias-modal__thumbs-swiper {
+    max-width: 100%;
+    display: flex;
+  }
+  .product-medias-modal__thumbs-swiper .swiper-wrapper {
+    width: auto;
+  }
+  .product-medias-modal__thumbs-swiper .swiper-slide {
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+  }
+  .product-medias-modal__thumbs-swiper .swiper-slide.active {
+    border-bottom: 4px solid #2b2b2b;
+  }
+  .product-medias-modal__thumbs-swiper .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .product-media-modal__video {
+    width: 100%;
+  }
+  @media screen and (min-width: 1200px) {
+    .product-medias-modal__content {
+      flex: 0 0 60vw;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .product-medias-modal__content {
+      width: 100%;
+    }
+  }
+{% endstyle %}
+
+<product-medias-modal id="ProductMediasModal-{{ section.id }}" class="product-medias-modal">
+  <div class="product-medias-modal__content">
+    <button class="product-medias-modal__close" onclick="closeMediasModal()">×</button>
+    <div class="product-medias-modal__main">
+      <div class="product-medias-modal-button">
+        <button class="product-medias-modal__zoom" onclick="toggleZoom()">zoom in</button>
+        <div class="product-medias-modal__nav">
+          <button class="product-medias-modal__prev" onclick="prevSlide()">
+            <span class="svg-wrapper">
+              {{- 'icon-caret.svg' | inline_asset_content -}}
+            </span>
+          </button>
+          <button class="product-medias-modal__next" onclick="nextSlide()">
+            <span class="svg-wrapper">
+              {{- 'icon-caret.svg' | inline_asset_content -}}
+            </span>
+          </button>
+        </div>
+      </div>
+      <div class="product-medias-modal__swiper swiper">
+        <div class="swiper-wrapper">
+          {% for media in product.media %}
+            <div class="swiper-slide" data-media-type="{{ media.media_type }}">
+              {% case media.media_type %}
+                {% when 'image' %}
+                  <img
+                    src="{{ media.preview_image | img_url: 'master' }}"
+                    alt="{{ media.alt | escape }}"
+                    loading="lazy"
+                  >
+                {% when 'video', 'external_video' %}
+                  <div class="product-media-modal__video">
+                    {% render 'video',
+                      video: media,
+                      cover_image: media.preview_image,
+                      description: '',
+                      video_url: media.sources[0].url
+                    %}
+                  </div>
+                {% when 'model' %}
+                  <product-model>
+                    <button class="product-media-modal__toggle" aria-label="加载3D模型" data-shopify-xr>
+                      <span class="product-media-modal__badge">
+                        <svg
+                          aria-hidden="true"
+                          focusable="false"
+                          role="presentation"
+                          class="icon icon-3d-model"
+                          viewBox="0 0 18 21"
+                        >
+                          <path d="M7.67 20.48l-7.05-4.18v-9.97l7.05-4.18 7.05 4.18v9.97l-7.05 4.18zM2.67 15.32l5 2.96 5-2.96v-7.64l-5-2.96-5 2.96v7.64z" fill="currentColor"></path>
+                        </svg>
+                      </span>
+                    </button>
+                    <template>
+                      <model-viewer src="{{ media.sources[0].url }}" camera-controls ar></model-viewer>
+                    </template>
+                  </product-model>
+              {% endcase %}
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+    <div class="product-medias-modal__thumbs">
+      <div class="product-medias-modal__thumbs-swiper swiper">
+        <div class="swiper-wrapper">
+          {% for media in product.media %}
+            <div class="swiper-slide">
+              <img src="{{ media.preview_image | img_url: '150x' }}" alt="{{ media.alt | escape }}" loading="lazy">
+              {% if media.media_type != 'image' %}
+                <span class="thumbnail__badge">
+                  {% if media.media_type == 'video' or media.media_type == 'external_video' %}
+                    <svg
+                      aria-hidden="true"
+                      focusable="false"
+                      role="presentation"
+                      class="icon icon-play"
+                      viewBox="0 0 18 18"
+                    >
+                      <path d="M15.6 8.2l-11.8-7.3v14.6z" fill="currentColor"></path>
+                    </svg>
+                  {% elsif media.media_type == 'model' %}
+                    <svg
+                      aria-hidden="true"
+                      focusable="false"
+                      role="presentation"
+                      class="icon icon-3d-model"
+                      viewBox="0 0 18 21"
+                    >
+                      <path d="M7.67 20.48l-7.05-4.18v-9.97l7.05-4.18 7.05 4.18v9.97l-7.05 4.18zM2.67 15.32l5 2.96 5-2.96v-7.64l-5-2.96-5 2.96v7.64z" fill="currentColor"></path>
+                    </svg>
+                  {% endif %}
+                </span>
+              {% endif %}
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</product-medias-modal>

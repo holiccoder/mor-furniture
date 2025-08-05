@@ -1737,7 +1737,7 @@ customElements.define(
   }
 );
 
-/* 
+/*
   Demo:
   <common-swiper>
     <script type="application/json" data-swiper-config>
@@ -1759,7 +1759,7 @@ customElements.define(
         <div class="swiper-slide"></div>
       </div>
     </div>
-  </common-swiper> 
+  </common-swiper>
 */
 customElements.define(
   "common-swiper",
@@ -1957,7 +1957,7 @@ customElements.define(
           --card-width: 16px;
           --card-height: 22px;
           width: var(--card-width);
-          height: var(--card-height); 
+          height: var(--card-height);
           box-sizing: border-box;
           text-align: center;
           font-size: 16px;
@@ -1966,7 +1966,7 @@ customElements.define(
         }
         .flip-card-wrapper{
           position: relative;
-          height: calc(var(--card-height) / 2); 
+          height: calc(var(--card-height) / 2);
         }
         .top{
           position: relative;
@@ -1990,7 +1990,7 @@ customElements.define(
           width: 100%;
           height: 100%;
           transform-style: preserve-3d;
-          transform-origin: bottom; 
+          transform-origin: bottom;
           transition: all 0.5s;
         }
         .card-box:hover{
@@ -2598,3 +2598,111 @@ class Quickview extends HTMLElement {
   }
 }
 customElements.define('quick-view', Quickview);
+
+class ProductMediasModal extends HTMLElement {
+  constructor() {
+    super();
+    this.mainSwiper = null;
+    this.thumbsSwiper = null;
+    this.isZoomed = false;
+    this.init();
+  }
+
+  init() {
+    // 初始化事件监听
+    this.querySelector('.product-medias-modal__close').addEventListener('click', () => this.close());
+    this.querySelector('.product-medias-modal__zoom').addEventListener('click', () => this.toggleZoom());
+    this.querySelector('.product-medias-modal__prev').addEventListener('click', () => this.prevSlide());
+    this.querySelector('.product-medias-modal__next').addEventListener('click', () => this.nextSlide());
+
+    // 初始化Swiper
+    this.initSwipers();
+  }
+
+  initSwipers() {
+    this.updateThumbs(0);
+    // 初始化主图Swiper
+    this.mainSwiper = new Swiper(this.querySelector('.product-medias-modal__swiper'), {
+      slidesPerView: 1,
+      spaceBetween: 0,
+      observer: true,
+      observeParents: true,
+    });
+
+    // 初始化缩略图Swiper
+    this.thumbsSwiper = new Swiper(this.querySelector('.product-medias-modal__thumbs-swiper'), {
+      slidesPerView: 'auto',
+      spaceBetween: 10,
+      observer: true,
+      observeParents: true,
+    });
+
+    // 同步主图和缩略图
+    this.mainSwiper.on('slideChange', () => {
+      const activeIndex = this.mainSwiper.activeIndex;
+      this.updateThumbs(activeIndex);
+    });
+
+    // 点击缩略图切换主图
+    this.querySelectorAll('.product-medias-modal__thumbs-swiper .swiper-slide').forEach((slide, index) => {
+      slide.addEventListener('click', () => {
+        this.mainSwiper.slideTo(index);
+      });
+    });
+  }
+
+  open() {
+    this.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    // 更新Swiper以确保正确显示
+    if (this.mainSwiper) this.mainSwiper.update();
+    if (this.thumbsSwiper) this.thumbsSwiper.update();
+  }
+
+  close() {
+    this.classList.remove('show');
+    document.body.style.overflow = 'auto';
+    if (this.isZoomed) {
+      this.toggleZoom();
+    }
+  }
+
+  toggleZoom() {
+    const currentSlide = this.querySelector('.product-medias-modal__swiper .swiper-slide-active');
+    currentSlide.classList.toggle('zoomed');
+    this.isZoomed = !this.isZoomed;
+    const zoomButton = this.querySelector('.product-medias-modal__zoom');
+    zoomButton.textContent = this.isZoomed ? 'zoom out' : 'zoom in';
+  }
+
+  prevSlide() {
+    if (this.mainSwiper) this.mainSwiper.slidePrev();
+  }
+
+  nextSlide() {
+    if (this.mainSwiper) this.mainSwiper.slideNext();
+  }
+
+  updateThumbs(activeIndex) {
+    this.querySelectorAll('.product-medias-modal__thumbs-swiper .swiper-slide').forEach((thumb, i) => {
+      thumb.classList.toggle('active', i === activeIndex);
+    });
+  }
+}
+
+customElements.define('product-medias-modal', ProductMediasModal);
+
+class ProductModalOpener extends HTMLElement {
+  constructor() {
+    super();
+    this.button = this.querySelector('button');
+    this.button.addEventListener('click', this.onClick.bind(this));
+  }
+
+  onClick(event) {
+    event.preventDefault();
+    const modal = document.querySelector(this.getAttribute('data-modal'));
+    modal.show();
+  }
+}
+customElements.define('product-modal-opener', ProductModalOpener);

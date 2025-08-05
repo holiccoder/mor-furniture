@@ -115,7 +115,7 @@
       {% endcomment %}
       <div class="grid__item product__media-wrapper thumbnail_layout_{{ section.settings.thumbnail_layout }}">
         {% assign guarantee_block = section.blocks | where: 'type', 'guarantee' | first %}
-        {% render 'product-media-gallery', variant_images: variant_images, guarantee: guarantee_block %}
+        {% render 'product-media-gallery-main-product', variant_images: variant_images, guarantee: guarantee_block %}
         <div class="product-breadcrmb medium-hide large-up-hide">
           {% render 'breadcrumb' %}
         </div>
@@ -766,7 +766,8 @@
       </div>
     </div>
 
-    {% render 'product-media-modal', variant_images: variant_images %}
+    {% comment %} {% render 'product-media-modal', variant_images: variant_images %} {% endcomment %}
+    {% render 'product-medias-modal', variant_images: variant_images, guarantee: guarantee_block %}
 
     {% assign popups = section.blocks | where: 'type', 'popup' %}
     {%- for block in popups -%}
