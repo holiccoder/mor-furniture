@@ -173,6 +173,7 @@
         },
         "tab_item_fAKLrU": {
           "type": "tab_item",
+          "name": "6 Months",
           "settings": {
             "title": "6 Months",
             "date_range": "2023.3.16 - 2025.12.31",
