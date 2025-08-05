@@ -223,6 +223,7 @@
         },
         "tab_item_fHrtfa": {
           "type": "tab_item",
+          "name": "31 Months",
           "settings": {
             "title": "31 Months",
             "date_range": "2025.3.13 - 2025.5.14",
