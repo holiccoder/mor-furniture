@@ -201,6 +201,7 @@
         },
         "tab_item_EQEmX8": {
           "type": "tab_item",
+          "name": "51 Months",
           "settings": {
             "title": "51 Months",
             "date_range": "2025.3.13 - 2025.5.14",
@@ -211,6 +212,7 @@
         },
         "tab_item_yB9Fhe": {
           "type": "tab_item",
+          "name": "41 Months",
           "settings": {
             "title": "41 Months",
             "date_range": "2025.3.13 - 2025.5.14",
