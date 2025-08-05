@@ -30,8 +30,8 @@
                     endif
                 endfor
             %}
-
-            {% if linked_product_count > 1 %}
+            
+            {% if linked_product_count >= 1 %}
                 <div class="custom-variants__title">
                     <span class="custom-variants__title--bold">{{ custom_attr_string }} : </span><span>{{ current_product_variant }}</span>
                 </div>
