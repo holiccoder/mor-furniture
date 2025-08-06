@@ -157,7 +157,7 @@
     },
     "widget_collection_product_n7eV8L": {
       "type": "widget-collection-product",
-      "name": "Collection Products",
+      "name": "Beds",
       "settings": {
         "heading": "Beds",
         "collection": "bedroom-beds",
@@ -179,10 +179,10 @@
       "type": "widget-collection-product",
       "name": "Collection Products",
       "settings": {
-        "heading": "Sectional",
-        "collection": "sectional-couches-and-sofas",
+        "heading": "Bedroom Sets",
+        "collection": "bedroom-bedroom-sets",
         "button_label": "Shop All",
-        "button_url": "shopify://collections/living-room-sofas",
+        "button_url": "shopify://collections/bedroom-bedroom-sets",
         "desktop_slides": 4,
         "desktop_slide_gap": 24,
         "medium_slides": 4.2,
