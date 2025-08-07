@@ -83,15 +83,6 @@
             "url": "shopify://collections/bedroom-nightstands-bedside-tables"
           }
         },
-        "product_RJDUYi": {
-          "type": "product",
-          "settings": {
-            "image": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
-            "image_mobile": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
-            "title": "Sofa and End Tables",
-            "url": "shopify://collections/living-room-sofa-end-tables"
-          }
-        },
         "product_LJLW8w": {
           "type": "product",
           "settings": {
@@ -101,37 +92,19 @@
             "url": "shopify://collections/bedroom-armoires-chests"
           }
         },
-        "product_K7URwU": {
+        "product_RJDUYi": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Coffee_Tables.jpg",
-            "image_mobile": "shopify://shop_images/Coffee_Tables.jpg",
-            "title": "Coffee Tables",
-            "url": "shopify://collections/living-room-coffee-tables"
-          }
-        },
-        "product_YNBbde": {
-          "type": "product",
-          "settings": {
-            "image": "shopify://shop_images/Chairs_1.jpg",
-            "image_mobile": "shopify://shop_images/Chairs_1.jpg",
-            "title": "Chairs",
-            "url": "shopify://collections/living-room-accent-chairs"
-          }
-        },
-        "product_VVA6bb": {
-          "type": "product",
-          "settings": {
-            "image": "shopify://shop_images/Sofa_Batteries.jpg",
-            "image_mobile": "shopify://shop_images/Sofa_Batteries.jpg",
-            "title": "Sofa Batteries",
-            "url": "shopify://collections/living-room-sofa-batteries"
+            "image": "shopify://shop_images/Valentino_Silver_Vanity_Styled_b4f563c4-68f3-435c-8cd3-b66ff97e3900.jpg",
+            "image_mobile": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
+            "title": "Vanities & Mirrors",
+            "url": "shopify://collections/youth-bedroom-youth-vanities-mirrors"
           }
         },
         "product_EEqBkc": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/View_All_1.jpg",
+            "image": "shopify://shop_images/Country_Side_Canopy_Bed_Dresser_Mirror_2_Door_NS_in_Brown_EK_on_Rug_Canopy_Off_075455f7-734f-4bed-b05f-d0523da95e33.jpg",
             "image_mobile": "shopify://shop_images/View_All_1.jpg",
             "title": "View All",
             "url": "shopify://collections/living-room"
@@ -144,11 +117,8 @@
         "product_PwEznJ",
         "product_ep3mdK",
         "product_xm4LAU",
-        "product_RJDUYi",
         "product_LJLW8w",
-        "product_K7URwU",
-        "product_YNBbde",
-        "product_VVA6bb",
+        "product_RJDUYi",
         "product_EEqBkc"
       ],
       "name": "Card carousel",
