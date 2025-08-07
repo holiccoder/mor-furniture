@@ -1,6 +1,173 @@
+{% doc %}
+  @prompt
+    Create a custom CSS code block that targets an existing finance section by its ID or class name to adjust padding, with settings for top, bottom, left, and right padding that will override the existing section's padding
+
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-css-override-{{ ai_gen_id }} {
+    display: none;
+  }
+
+  {% if block.settings.target_selector != blank %}
+    {{ block.settings.target_selector }} {
+      padding-top: {{ block.settings.padding_top }}px !important;
+      padding-bottom: {{ block.settings.padding_bottom }}px !important;
+      padding-left: {{ block.settings.padding_left }}px !important;
+      padding-right: {{ block.settings.padding_right }}px !important;
+    }
+  {% endif %}
+
+  {% if block.settings.mobile_override %}
+    @media screen and (max-width: 749px) {
+      {% if block.settings.target_selector != blank %}
+        {{ block.settings.target_selector }} {
+          padding-top: {{ block.settings.mobile_padding_top }}px !important;
+          padding-bottom: {{ block.settings.mobile_padding_bottom }}px !important;
+          padding-left: {{ block.settings.mobile_padding_left }}px !important;
+          padding-right: {{ block.settings.mobile_padding_right }}px !important;
+        }
+      {% endif %}
+    }
+  {% endif %}
+{% endstyle %}
+
+<div class="ai-css-override-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  {% if block.settings.target_selector == blank %}
+    <div style="padding: 20px; background-color: #f9f9f9; border: 2px dashed #ccc; text-align: center; color: #666;">
+      <p><strong>CSS Override Block</strong></p>
+      <p>Please enter a target selector in the block settings to apply custom padding.</p>
+      <p>Example: <code>#finance-section</code> or <code>.finance-content</code></p>
+    </div>
+  {% else %}
+    <div style="padding: 10px; background-color: #e8f5e8; border: 1px solid #4caf50; border-radius: 4px; font-size: 12px; color: #2e7d32;">
+      <p><strong>CSS Override Active</strong></p>
+      <p>Targeting: <code>{{ block.settings.target_selector }}</code></p>
+      <p>Desktop padding: {{ block.settings.padding_top }}px {{ block.settings.padding_right }}px {{ block.settings.padding_bottom }}px {{ block.settings.padding_left }}px</p>
+      {% if block.settings.mobile_override %}
+        <p>Mobile padding: {{ block.settings.mobile_padding_top }}px {{ block.settings.mobile_padding_right }}px {{ block.settings.mobile_padding_bottom }}px {{ block.settings.mobile_padding_left }}px</p>
+      {% endif %}
+    </div>
+  {% endif %}
+</div>
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "CSS padding override",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Target element"
+    },
+    {
+      "type": "text",
+      "id": "target_selector",
+      "label": "CSS selector",
+      "placeholder": "#finance-section",
+      "info": "Enter the ID (with #) or class (with .) of the element you want to target. Example: #finance-section or .finance-content"
+    },
+    {
+      "type": "header",
+      "content": "Desktop padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_left",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Left padding",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_right",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Right padding",
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "Mobile settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "mobile_override",
+      "label": "Use different padding on mobile",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Mobile top padding",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Mobile bottom padding",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_left",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Mobile left padding",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_right",
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "label": "Mobile right padding",
+      "default": 15
+    }
+  ],
+  "presets": [
+    {
+      "name": "CSS padding override"
+    }
+  ],
+  "tag": null,
+  "class": "css-override-block"
+}
 {% endschema %}
