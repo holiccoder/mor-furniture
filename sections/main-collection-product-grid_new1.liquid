@@ -102,6 +102,39 @@
   .main-collection-product-grid-new1 .product-grid {
     margin-top: 5px;
   }
+  .main-collection-product-grid-new1 .card__inner {
+    border: 1px solid #1026371A;
+  }
+  .main-collection-product-grid-new1 .card__content {
+    padding-top: 2.2rem;
+    display: block;
+  }
+  .main-collection-product-grid-new1 .card__content .full-unstyled-link {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .main-collection-product-grid-new1 .card__heading {
+    margin-bottom: 0.8rem;
+    font-family: Figtree;
+    font-weight: 700;
+  }
+  .main-collection-product-grid-new1 .price {
+    text-align: left;
+  }
+  .main-collection-product-grid-new1 .wishlist-badge {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background: #d9d9d9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .main-collection-product-grid-new1 .price .price-item {
+    color: #23262F;
+  }
+  ..full-unstyled-link
   @media screen and (min-width: 769px) {
     .section-{{ section.id }}-padding {
       padding-top: {{ section.settings.padding_top }}px;
@@ -113,11 +146,11 @@
 <div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }} main-collection-product-grid-new1">
   {% assign customized_product = collection.metafields.custom.customized_product %}
   {% if customized_product != blank %}
-  <div class="page-width customized-product">
-    {{ customized_product }}
-  </div>
+    <div class="page-width customized-product">
+      {{ customized_product }}
+    </div>
   {% endif %}
-  
+
   {%- paginate collection.products by section.settings.products_per_page -%}
     {% comment %} Sort is the first tabbable element when filter type is vertical {% endcomment %}
     {%- if section.settings.enable_sorting and section.settings.filter_type == 'vertical' -%}
@@ -125,9 +158,11 @@
         {%- if section.settings.filter_type == 'vertical' -%}
           <div class="filter-header">
             <h2 class="facets__heading caption-large text-body" id="verticalTitle" tabindex="-1" visible>
-              {{ "icon-new-filter" | inline_asset_content }}
-              <span data-hide="Hide Filter"
-                data-show="Show Filter"></span>
+              {{ 'icon-new-filter' | inline_asset_content }}
+              <span
+                data-hide="Hide Filter"
+                data-show="Show Filter"
+              ></span>
             </h2>
             <facet-filter-availability class="filter__availability">
               <div class="filter__availability-item active" data-coor="all">View All</div>
@@ -159,9 +194,11 @@
 
           <div class="facet-filters sorting caption">
             <div class="facet-filters__field">
-              {% comment %} <h2 class="facet-filters__label caption-large text-body">
-                <label for="SortBy">{{ 'products.facets.sort_by_label' | t }}</label>
-              </h2> {% endcomment %}
+              {% comment %}
+                <h2 class="facet-filters__label caption-large text-body">
+                  <label for="SortBy">{{ 'products.facets.sort_by_label' | t }}</label>
+                </h2>
+              {% endcomment %}
               <div class="select">
                 {%- assign sort_by = collection.sort_by | default: collection.default_sort_by -%}
                 <select
@@ -196,20 +233,20 @@
       <script src="{{ 'facets.js' | asset_url }}" defer="defer"></script>
       {%- if section.settings.enable_filtering or section.settings.enable_sorting -%}
         <div class="filter-aside">
-        <aside
-          aria-labelledby="verticalTitle"
-          class="facets-wrapper{% unless section.settings.enable_filtering %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
-          id="main-collection-filters"
-          data-id="{{ section.id }}"
-        >
-          {% render 'facets',
-            results: collection,
-            enable_filtering: section.settings.enable_filtering,
-            enable_sorting: section.settings.enable_sorting,
-            filter_type: section.settings.filter_type,
-            paginate: paginate
-          %}
-        </aside>
+          <aside
+            aria-labelledby="verticalTitle"
+            class="facets-wrapper{% unless section.settings.enable_filtering %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
+            id="main-collection-filters"
+            data-id="{{ section.id }}"
+          >
+            {% render 'facets',
+              results: collection,
+              enable_filtering: section.settings.enable_filtering,
+              enable_sorting: section.settings.enable_sorting,
+              filter_type: section.settings.filter_type,
+              paginate: paginate
+            %}
+          </aside>
         </div>
       {%- endif -%}
 
@@ -220,11 +257,12 @@
           data-cascade
         {% endif %}
       >
-          <facet-filters-form class="facets small-hide">
-            {%- if section.settings.filter_type == 'vertical' -%}
-              <div class="active-facets active-facets-desktop">
-                <div class="active-facets-vertical-filter">
-                  {% comment %} {%- unless results.filters == empty -%}
+        <facet-filters-form class="facets small-hide">
+          {%- if section.settings.filter_type == 'vertical' -%}
+            <div class="active-facets active-facets-desktop">
+              <div class="active-facets-vertical-filter">
+                {% comment %}
+                  {%- unless results.filters == empty -%}
                     <h2
                       class="facets__heading facets__heading--vertical caption-large text-body"
                       id="verticalTitle"
@@ -232,50 +270,51 @@
                     >
                       {{ 'products.facets.filter_by_label' | t }}
                     </h2>
-                  {%- endunless -%} {% endcomment %}
-                  <facet-remove class="active-facets__button-wrapper">
-                    <a href="{{ collection.url }}" class="active-facets__button-remove underlined-link">
-                      <span>Clear All</span>
-                    </a>
-                  </facet-remove>
-                </div>
-                {%- for filter in collection.filters -%}
-                  {%- for value in filter.active_values -%}
-                    {% if filter.label != 'Availability' %}
-                      <facet-remove>
-                        <a href="{{ value.url_to_remove }}" class="active-facets__button active-facets__button--light">
-                          <span class="active-facets__button-inner button button--tertiary">
-                            {{ value.label | escape }}
-                            <span class="svg-wrapper">
-                              {{- 'icon-close-small.svg' | inline_asset_content -}}
-                            </span>
-                            <span class="visually-hidden">{{ 'products.facets.clear_filter' | t }}</span>
+                  {%- endunless -%}
+                {% endcomment %}
+                <facet-remove class="active-facets__button-wrapper">
+                  <a href="{{ collection.url }}" class="active-facets__button-remove underlined-link">
+                    <span>Clear All</span>
+                  </a>
+                </facet-remove>
+              </div>
+              {%- for filter in collection.filters -%}
+                {%- for value in filter.active_values -%}
+                  {% if filter.label != 'Availability' %}
+                    <facet-remove>
+                      <a href="{{ value.url_to_remove }}" class="active-facets__button active-facets__button--light">
+                        <span class="active-facets__button-inner button button--tertiary">
+                          {{ value.label | escape }}
+                          <span class="svg-wrapper">
+                            {{- 'icon-close-small.svg' | inline_asset_content -}}
                           </span>
-                        </a>
-                      </facet-remove>
-                    {% endif %}
-                  {%- endfor -%}
-                  {% if filter.type == 'price_range' %}
-                    {% assign min = filter.min_value.value %}
-                    {% assign max = filter.max_value.value %}
-                    {%- if min != null or max != null -%}
-                      <facet-remove>
-                        <a href="{{ filter.url_to_remove }}" class="active-facets__button active-facets__button--light">
-                          <span class="active-facets__button-inner button button--tertiary">
-                            {{ min | default: 0 | money }} - {{ max | default: filter.range_max | money }}
-                            <span class="svg-wrapper">
-                              {{- 'icon-close-small.svg' | inline_asset_content -}}
-                            </span>
-                            <span class="visually-hidden">{{ 'products.facets.clear_filter' | t }}</span>
-                          </span>
-                        </a>
-                      </facet-remove>
-                    {%- endif -%}
+                          <span class="visually-hidden">{{ 'products.facets.clear_filter' | t }}</span>
+                        </span>
+                      </a>
+                    </facet-remove>
                   {% endif %}
                 {%- endfor -%}
-              </div>
-            {%- endif -%}
-          </facet-filters-form>
+                {% if filter.type == 'price_range' %}
+                  {% assign min = filter.min_value.value %}
+                  {% assign max = filter.max_value.value %}
+                  {%- if min != null or max != null -%}
+                    <facet-remove>
+                      <a href="{{ filter.url_to_remove }}" class="active-facets__button active-facets__button--light">
+                        <span class="active-facets__button-inner button button--tertiary">
+                          {{ min | default: 0 | money }} - {{ max | default: filter.range_max | money }}
+                          <span class="svg-wrapper">
+                            {{- 'icon-close-small.svg' | inline_asset_content -}}
+                          </span>
+                          <span class="visually-hidden">{{ 'products.facets.clear_filter' | t }}</span>
+                        </span>
+                      </a>
+                    </facet-remove>
+                  {%- endif -%}
+                {% endif %}
+              {%- endfor -%}
+            </div>
+          {%- endif -%}
+        </facet-filters-form>
         {%- if collection.products.size == 0 -%}
           <div class="collection collection--empty page-width" id="product-grid" data-id="{{ section.id }}">
             <div class="loading-overlay gradient"></div>
@@ -317,7 +356,7 @@
                     style="--animation-order: {{ forloop.index }};"
                   {% endif %}
                 >
-                  {% render 'card-product',
+                  {% render 'card-product-defualt-collection',
                     card_product: product,
                     media_aspect_ratio: section.settings.image_ratio,
                     image_shape: section.settings.image_shape,
@@ -337,7 +376,13 @@
             {%- if paginate.pages > 1 -%}
               {% comment %} {% render 'pagination', paginate: paginate, anchor: '' %} {% endcomment %}
               <div class="product-list-footer">
-                <div class="load-more button button--primary" section-id="{{ section.id }}" per-page="{{ section.settings.products_per_page }}">View More</div>
+                <div
+                  class="load-more button button--primary"
+                  section-id="{{ section.id }}"
+                  per-page="{{ section.settings.products_per_page }}"
+                >
+                  View More
+                </div>
               </div>
             {%- endif -%}
           </product-list>
@@ -388,7 +433,7 @@
           "label": "t:sections.main-collection-product-grid.settings.columns_mobile.options__2.label"
         }
       ]
-    },    
+    },
     {
       "type": "color_scheme",
       "id": "color_scheme",

@@ -1,0 +1,13 @@
+{% style %}
+  .wishlist-wrapper-new svg {
+    fill: transparent;
+  }
+  .wishlist-wrapper-new[collect] svg {
+    fill: #000000;
+  }
+{% endstyle %}
+
+<product-collect class="wishlist-wrapper-new" product-id="{{ id }}">
+  <span>{{ 'icon-wishlist-new.svg' | inline_asset_content }}</span>
+  <span>{{ 'icon-wishlist-new.svg' | inline_asset_content }}</span>
+</product-collect>
