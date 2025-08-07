@@ -158,7 +158,7 @@
       "name": "Collection Products",
       "settings": {
         "heading": "Dining Tables",
-        "collection": "living-room-loveseats",
+        "collection": "dining-room-dining-tables",
         "button_label": "Shop All",
         "button_url": "shopify://collections/dining-room-dining-tables",
         "desktop_slides": 4,
@@ -177,10 +177,10 @@
       "type": "widget-collection-product",
       "name": "Collection Products",
       "settings": {
-        "heading": "Sectional",
-        "collection": "sectional-couches-and-sofas",
+        "heading": "Dining Sets",
+        "collection": "dining-room-dining-room-sets",
         "button_label": "Shop All",
-        "button_url": "shopify://collections/living-room-sofas",
+        "button_url": "shopify://collections/dining-room-dining-room-sets",
         "desktop_slides": 4,
         "desktop_slide_gap": 24,
         "medium_slides": 4.2,
