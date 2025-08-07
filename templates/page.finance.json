@@ -192,7 +192,7 @@
         "tab_dg37LB": {
           "type": "tab",
           "settings": {
-            "tab_button_text": "No Interest if Paid in Full Within Promotiomal Period"
+            "tab_button_text": "Offered by Synchrony Bank"
           }
         },
         "tab_item_fAKLrU": {
@@ -330,7 +330,7 @@
       "settings": {
         "header_title": "Mor Furniture Credit Card Special Financing Offers",
         "header_title_size": 34,
-        "header_subtitle": "Offered by Synchrony Bank",
+        "header_subtitle": "",
         "header_subtitle_size": 24
       }
     },
