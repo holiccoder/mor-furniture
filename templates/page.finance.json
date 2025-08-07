@@ -245,36 +245,14 @@
             "tab_button_text": ""
           }
         },
-        "tab_item_KrqRMy": {
+        "tab_item_bBJCw6": {
           "type": "tab_item",
-          "name": "61 Months",
+          "name": "21 Months",
           "settings": {
-            "title": "61 Months",
-            "date_range": "2024.3.13 - 2025.5.14",
-            "item_title": "",
-            "desc": "<p>On Promo purchases of  $6000 made with your Mor Furniture Credit Card between March 13, 2024 - May 14, 2025. Equal Monthly payments required for 61 Months.  Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
-            "details": ""
-          }
-        },
-        "tab_item_EQEmX8": {
-          "type": "tab_item",
-          "name": "51 Months",
-          "settings": {
-            "title": "51 Months",
+            "title": "21 Months",
             "date_range": "2025.3.13 - 2025.5.14",
             "item_title": "",
-            "desc": "<p>On Promo purchases of  $5000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 51 Months.  Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
-            "details": ""
-          }
-        },
-        "tab_item_yB9Fhe": {
-          "type": "tab_item",
-          "name": "41 Months",
-          "settings": {
-            "title": "41 Months",
-            "date_range": "2025.3.13 - 2025.5.14",
-            "item_title": "",
-            "desc": "<p>On Promo purchases of  $4000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 41 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "desc": "<p>On Promo purchases of  $2000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 21 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
             "details": ""
           }
         },
@@ -289,14 +267,36 @@
             "details": ""
           }
         },
-        "tab_item_bBJCw6": {
+        "tab_item_yB9Fhe": {
           "type": "tab_item",
-          "name": "21 Months",
+          "name": "41 Months",
           "settings": {
-            "title": "21 Months",
+            "title": "41 Months",
             "date_range": "2025.3.13 - 2025.5.14",
             "item_title": "",
-            "desc": "<p>On Promo purchases of  $2000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 21 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "desc": "<p>On Promo purchases of  $4000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 41 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "details": ""
+          }
+        },
+        "tab_item_EQEmX8": {
+          "type": "tab_item",
+          "name": "51 Months",
+          "settings": {
+            "title": "51 Months",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "item_title": "",
+            "desc": "<p>On Promo purchases of  $5000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 51 Months.  Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "details": ""
+          }
+        },
+        "tab_item_KrqRMy": {
+          "type": "tab_item",
+          "name": "61 Months",
+          "settings": {
+            "title": "61 Months",
+            "date_range": "2024.3.13 - 2025.5.14",
+            "item_title": "",
+            "desc": "<p>On Promo purchases of  $6000 made with your Mor Furniture Credit Card between March 13, 2024 - May 14, 2025. Equal Monthly payments required for 61 Months.  Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
             "details": ""
           }
         },
@@ -318,11 +318,11 @@
         "tab_item_B9yb7T",
         "tab_item_jkEf6L",
         "tab_8YifCz",
-        "tab_item_KrqRMy",
-        "tab_item_EQEmX8",
-        "tab_item_yB9Fhe",
-        "tab_item_fHrtfa",
         "tab_item_bBJCw6",
+        "tab_item_fHrtfa",
+        "tab_item_yB9Fhe",
+        "tab_item_EQEmX8",
+        "tab_item_KrqRMy",
         "tab_item_x4zGGP"
       ],
       "name": "Finance Tab Section",
