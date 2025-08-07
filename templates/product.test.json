@@ -84,6 +84,23 @@
             "button_label_3": "Learn More",
             "button_link_3": ""
           }
+        },
+        "service_nBgJdR": {
+          "type": "service",
+          "settings": {
+            "image": "shopify://shop_images/Dining_Room_1.svg",
+            "title": "White Glove Delivery",
+            "button_label": "Learn More",
+            "button_link": "",
+            "image_2": "shopify://shop_images/Warehouse_PU_1.svg",
+            "title_2": "White Glove Delivery",
+            "button_label_2": "Learn More",
+            "button_link_2": "",
+            "image_3": "shopify://shop_images/Questions.svg",
+            "title_3": "Product Questions?",
+            "button_label_3": "Learn More",
+            "button_link_3": ""
+          }
         }
       },
       "block_order": [
@@ -95,7 +112,8 @@
         "buy_buttons",
         "description",
         "guarantee_QHgd6w",
-        "service_cjcQEn"
+        "service_cjcQEn",
+        "service_nBgJdR"
       ],
       "settings": {
         "enable_sticky_info": true,
@@ -104,6 +122,7 @@
         "constrain_to_viewport": true,
         "media_fit": "contain",
         "gallery_layout": "thumbnail_slider",
+        "thumbnail_layout": "bottom",
         "mobile_thumbnails": "hide",
         "media_position": "left",
         "image_zoom": "lightbox",
@@ -302,6 +321,7 @@
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
         "link_to_sub_nav": "q_and_a",
+        "link_to_tab": "",
         "caption": "",
         "heading": "",
         "heading_size": "h1",
@@ -329,6 +349,7 @@
       ],
       "settings": {
         "link_to_sub_nav": "see_in_store",
+        "link_to_tab": "",
         "include_margins": true
       }
     },
@@ -469,6 +490,7 @@
       ],
       "settings": {
         "link_to_sub_nav": "",
+        "link_to_tab": "",
         "include_margins": true
       }
     }
