@@ -241,6 +241,7 @@
         },
         "tab_8YifCz": {
           "type": "tab",
+          "disabled": true,
           "settings": {
             "tab_button_text": "No Interest with Equal Monthly Payments"
           }
@@ -248,6 +249,7 @@
         "tab_item_bBJCw6": {
           "type": "tab_item",
           "name": "21 Months",
+          "disabled": true,
           "settings": {
             "title": "21 Months",
             "date_range": "",
@@ -259,6 +261,7 @@
         "tab_item_fHrtfa": {
           "type": "tab_item",
           "name": "31 Months",
+          "disabled": true,
           "settings": {
             "title": "31 Months",
             "date_range": "2025.3.13 - 2025.5.14",
@@ -270,6 +273,7 @@
         "tab_item_yB9Fhe": {
           "type": "tab_item",
           "name": "41 Months",
+          "disabled": true,
           "settings": {
             "title": "41 Months",
             "date_range": "2025.3.13 - 2025.5.14",
@@ -281,6 +285,7 @@
         "tab_item_EQEmX8": {
           "type": "tab_item",
           "name": "51 Months",
+          "disabled": true,
           "settings": {
             "title": "51 Months",
             "date_range": "2025.3.13 - 2025.5.14",
@@ -292,6 +297,7 @@
         "tab_item_KrqRMy": {
           "type": "tab_item",
           "name": "61 Months",
+          "disabled": true,
           "settings": {
             "title": "61 Months",
             "date_range": "2024.3.13 - 2025.5.14",
@@ -302,6 +308,7 @@
         },
         "tab_item_x4zGGP": {
           "type": "tab_item",
+          "disabled": true,
           "settings": {
             "title": "",
             "date_range": "",
@@ -330,6 +337,124 @@
         "header_title": "Mor Furniture Credit Card Special Financing Offers",
         "header_title_size": 34,
         "header_subtitle": "Offered by Synchrony Bank",
+        "header_subtitle_size": 24
+      }
+    },
+    "finance_tab_DL6XP6": {
+      "type": "finance-tab",
+      "blocks": {
+        "tab_Bwtgk6": {
+          "type": "tab",
+          "settings": {
+            "tab_button_text": ""
+          }
+        },
+        "tab_item_3CXnL4": {
+          "type": "tab_item",
+          "name": "6 Months",
+          "settings": {
+            "title": "No Interest with Equal Monthly Payments for 21, 31, 41, 51 or 61 Months",
+            "date_range": "",
+            "item_title": "",
+            "desc": "<p>21 MONTHS | On purchases of  $2000 - $2999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 21 Months.  </p><p>31 MONTHS | On purchases of  $3000 - $3999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 31 Months.  </p><p>41 MONTHS | On purchases of  $4000 - $4999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 41 Months.  </p><p>51 MONTHS | On purchases of  $5000 - $5999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 51 Months.  </p><p>61 MONTHS | On purchases of  $6000 or more made with your Mor Furniture Credit Card. Equal Monthly payments required for 61 Months.</p>",
+            "details": "<p>Qualifying purchase amount must be on one receipt. Discounts may result in the qualifying purchase amount not being satisfied. No interest and equal monthly payments are required on promo purchase until it is paid in full. The payments equal the amount financed divided by the number of months in the promo period, rounded up to the next whole dollar. These payments may be higher than the payments that would be required if this purchase was a non-promo purchase. During the last month(s) of the promo period the required monthly payment may be reduced due to the prior months’ rounding. Regular account terms apply to non-promo purchases. New Accounts as of 7/31/2025: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge is $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.</p>"
+          }
+        },
+        "tab_XHCiMP": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_button_text": "No Interest with Equal Monthly Payments"
+          }
+        },
+        "tab_item_B6Qy8D": {
+          "type": "tab_item",
+          "name": "21 Months",
+          "disabled": true,
+          "settings": {
+            "title": "21 Months",
+            "date_range": "",
+            "item_title": "",
+            "desc": "<p>On purchases of  $2000 - $2999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 21 Months.<strong> </strong></p>",
+            "details": ""
+          }
+        },
+        "tab_item_T869XH": {
+          "type": "tab_item",
+          "name": "31 Months",
+          "disabled": true,
+          "settings": {
+            "title": "31 Months",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "item_title": "",
+            "desc": "<p>On Promo purchases of  $3000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 31 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "details": ""
+          }
+        },
+        "tab_item_fwTPb3": {
+          "type": "tab_item",
+          "name": "41 Months",
+          "disabled": true,
+          "settings": {
+            "title": "41 Months",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "item_title": "",
+            "desc": "<p>On Promo purchases of  $4000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 41 Months. Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "details": ""
+          }
+        },
+        "tab_item_6NQJFQ": {
+          "type": "tab_item",
+          "name": "51 Months",
+          "disabled": true,
+          "settings": {
+            "title": "51 Months",
+            "date_range": "2025.3.13 - 2025.5.14",
+            "item_title": "",
+            "desc": "<p>On Promo purchases of  $5000 made with your Mor Furniture Credit Card between March 13,  2025 - May 14, 2025. Equal Monthly payments required for 51 Months.  Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "details": ""
+          }
+        },
+        "tab_item_yizA99": {
+          "type": "tab_item",
+          "name": "61 Months",
+          "disabled": true,
+          "settings": {
+            "title": "61 Months",
+            "date_range": "2024.3.13 - 2025.5.14",
+            "item_title": "",
+            "desc": "<p>On Promo purchases of  $6000 made with your Mor Furniture Credit Card between March 13, 2024 - May 14, 2025. Equal Monthly payments required for 61 Months.  Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
+            "details": ""
+          }
+        },
+        "tab_item_xt4p8M": {
+          "type": "tab_item",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "date_range": "",
+            "item_title": "",
+            "desc": "<p>*Qualifying purchase amount must be on one receipt. A promo fee, equal to 2% of the amount financed at time of purchase, will be shown as a separate transaction on your billing statement and included in the balance subject to this promo. Any taxes, delivery or other charges included in the amount financed will increase the related promo fee and the required monthly payments. For example, a $950 purchase with $50 in taxes and shipping costs will be charged a promo fee equal to $20, and $1,020 will be charged to your account. No interest will be charged on the amount financed (including related promo fee), and equal monthly payments are required on such balance until it is paid in full. The payments equal the amount financed (including related promo fee) divided by the number of months in the promo period, rounded up to the next cent. These payments may be higher than the payments that would be required if this purchase was a non-promo purchase. During the last month(s) of the promo period the required monthly payment may be reduced due to the prior months’ rounding. Regular account terms apply to non-promo purchases. For New Accounts: As of 7/16/2024, Purchase APR is 34.99%. Penalty APR is 39.99%. Minimum Interest Charge is $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval.</p>",
+            "details": ""
+          }
+        }
+      },
+      "block_order": [
+        "tab_Bwtgk6",
+        "tab_item_3CXnL4",
+        "tab_XHCiMP",
+        "tab_item_B6Qy8D",
+        "tab_item_T869XH",
+        "tab_item_fwTPb3",
+        "tab_item_6NQJFQ",
+        "tab_item_yizA99",
+        "tab_item_xt4p8M"
+      ],
+      "name": "Finance Tab Section",
+      "settings": {
+        "header_title": "",
+        "header_title_size": 34,
+        "header_subtitle": "",
         "header_subtitle_size": 24
       }
     },
@@ -376,6 +501,7 @@
     "finance_widget_multicolumn_MAnrmY",
     "finance_credit_cards_with_button_section_AGfNVN",
     "finance_tab_JdqdH6",
+    "finance_tab_DL6XP6",
     "newsletter_YqMcm7"
   ]
 }
