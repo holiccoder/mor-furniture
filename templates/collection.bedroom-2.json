@@ -23,7 +23,7 @@
       "name": "Collection Banner",
       "settings": {
         "image": "shopify://shop_images/P3700001_2x_ad84f69b-1f4a-41c5-a1b6-d1983339719e.jpg",
-        "image_mobile": "shopify://shop_images/category_top_banner_7ae0e758-49df-44bf-afc6-a385e24d2a0b.jpg",
+        "image_mobile": "shopify://shop_images/P3700001_2x_ad84f69b-1f4a-41c5-a1b6-d1983339719e.jpg",
         "title": "",
         "title_font_size": 40,
         "description": "",
@@ -96,7 +96,7 @@
           "type": "product",
           "settings": {
             "image": "shopify://shop_images/Valentino_Silver_Vanity_Styled_b4f563c4-68f3-435c-8cd3-b66ff97e3900.jpg",
-            "image_mobile": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
+            "image_mobile": "shopify://shop_images/Valentino_Silver_Vanity_Styled_c5ef0309-fdc3-4479-855c-fd85f86952ea.jpg",
             "title": "Vanities & Mirrors",
             "url": "shopify://collections/youth-bedroom-youth-vanities-mirrors"
           }
@@ -105,7 +105,7 @@
           "type": "product",
           "settings": {
             "image": "shopify://shop_images/Country_Side_Canopy_Bed_Dresser_Mirror_2_Door_NS_in_Brown_EK_on_Rug_Canopy_Off_075455f7-734f-4bed-b05f-d0523da95e33.jpg",
-            "image_mobile": "shopify://shop_images/View_All_1.jpg",
+            "image_mobile": "shopify://shop_images/Country_Side_Canopy_Bed_Dresser_Mirror_2_Door_NS_in_Brown_EK_on_Rug_Canopy_Off_a0d98794-c5a5-4288-91a7-34ffe678b376.jpg",
             "title": "View All",
             "url": "shopify://collections/living-room"
           }
