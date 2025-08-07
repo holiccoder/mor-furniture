@@ -19,6 +19,7 @@
     },
     "delivery_banner_b3YTbq": {
       "type": "delivery-banner",
+      "disabled": true,
       "name": "Delivery Banner",
       "settings": {
         "desktop_image": "shopify://shop_images/mor-furniture-financing-on-credit_2x_9fb5b22c-a1c7-4b17-ae8c-c9f6d773ea72.png",
@@ -40,6 +41,7 @@
       "block_order": [
         "description_T99RCr"
       ],
+      "disabled": true,
       "name": "Delivery Description",
       "settings": {
         "mobile_background_color": "#35454e",
@@ -58,7 +60,7 @@
             "card_image": "shopify://shop_images/Special_furniture_financing_offers_with_Mor_Furniture_Credit_Card_by_S_2x_364a0e4d-ce65-4336-be2f-14f8ab0d2391.png",
             "title": "Mor Furniture Synchrony Credit Card",
             "subtitle": "Appropriate for a wider range of credit scores",
-            "features": "<ul><li>Special Financing Offers</li><li>Early invitations to special events & Sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
+            "features": "<ul><li>Special financing offers</li><li>Early invitations to special events & sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
             "footer_text": "",
             "button_label": "",
             "button_url": ""
@@ -149,18 +151,20 @@
             "tab_button_text": "No Interest if Paid in Full Within Promotiomal Period"
           }
         },
-        "tab_item_B9yb7T": {
+        "tab_item_fAKLrU": {
           "type": "tab_item",
+          "name": "6 Months",
           "settings": {
-            "title": "60 Months",
-            "date_range": "2023.3.16 - 2025.12.31",
-            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
-            "desc": "<p>On promo purchases of $499 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 60 Months. Minimum monthly payments required.</p>",
+            "title": "6 Months",
+            "date_range": "",
+            "item_title": "No Interest if Paid in Full Within 6 Months",
+            "desc": "<p>On promo purchases of $300 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 6 Months. Minimum monthly payments required.</p>",
             "details": "<p>*Monthly interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
           }
         },
         "tab_item_KqxyLV": {
           "type": "tab_item",
+          "name": "10 Months",
           "settings": {
             "title": "10 Months",
             "date_range": "2024.5.13 - 2025.4.16",
@@ -169,13 +173,25 @@
             "details": "<p>*No interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
           }
         },
-        "tab_item_fAKLrU": {
+        "tab_item_B9yb7T": {
           "type": "tab_item",
+          "name": "60 Months",
           "settings": {
-            "title": "6 Months",
+            "title": "60 Months",
             "date_range": "2023.3.16 - 2025.12.31",
-            "item_title": "No Interest if Paid in Full Within 6 Months",
-            "desc": "<p>On promo purchases of $300 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 6 Months. Minimum monthly payments required.</p>",
+            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
+            "desc": "<p>On promo purchases of $499 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 60 Months. Minimum monthly payments required.</p>",
+            "details": "<p>*Monthly interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
+          }
+        },
+        "tab_item_jkEf6L": {
+          "type": "tab_item",
+          "name": "72 Months",
+          "settings": {
+            "title": "72 Months",
+            "date_range": "",
+            "item_title": "9.99% APR With Fixed Monthly Payments For 60 Months",
+            "desc": "<p>On promo purchases of $499 or more made with your Mor Furniture Credit Card between March 16, 2023 - December 31, 2025. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 60 Months. Minimum monthly payments required.</p>",
             "details": "<p>*Monthly interest will be assessed on your promotional purchase balance from the purchase date at the Promotional 9.99% Annual Percentage Rate until the balance is paid in full. Fixed monthly payments are required, and will be 2.1242% of initial promo purchase amount. The fixed monthly payment will be rounded up to the next highest whole dollar and may be higher than the minimum payment that would be required if this was a non-promotional purchase. Regular account terms apply to non-promotional purchases.</p>"
           }
         },
@@ -187,8 +203,9 @@
         },
         "tab_item_KrqRMy": {
           "type": "tab_item",
+          "name": "61 Months",
           "settings": {
-            "title": "60 Months",
+            "title": "61 Months",
             "date_range": "2024.3.13 - 2025.5.14",
             "item_title": "",
             "desc": "<p>On Promo purchases of  $6000 made with your Mor Furniture Credit Card between March 13, 2024 - May 14, 2025. Equal Monthly payments required for 61 Months.  Promo fee of 2% of mount financed will be included in required monthly payments.</p>",
@@ -197,6 +214,7 @@
         },
         "tab_item_EQEmX8": {
           "type": "tab_item",
+          "name": "51 Months",
           "settings": {
             "title": "51 Months",
             "date_range": "2025.3.13 - 2025.5.14",
@@ -207,6 +225,7 @@
         },
         "tab_item_yB9Fhe": {
           "type": "tab_item",
+          "name": "41 Months",
           "settings": {
             "title": "41 Months",
             "date_range": "2025.3.13 - 2025.5.14",
@@ -217,6 +236,7 @@
         },
         "tab_item_fHrtfa": {
           "type": "tab_item",
+          "name": "31 Months",
           "settings": {
             "title": "31 Months",
             "date_range": "2025.3.13 - 2025.5.14",
@@ -227,6 +247,7 @@
         },
         "tab_item_bBJCw6": {
           "type": "tab_item",
+          "name": "21 Months",
           "settings": {
             "title": "21 Months",
             "date_range": "2025.3.13 - 2025.5.14",
@@ -248,9 +269,10 @@
       },
       "block_order": [
         "tab_dg37LB",
-        "tab_item_B9yb7T",
-        "tab_item_KqxyLV",
         "tab_item_fAKLrU",
+        "tab_item_KqxyLV",
+        "tab_item_B9yb7T",
+        "tab_item_jkEf6L",
         "tab_8YifCz",
         "tab_item_KrqRMy",
         "tab_item_EQEmX8",
@@ -274,11 +296,11 @@
           "type": "card",
           "settings": {
             "card_image": "shopify://shop_images/Mor_Furniture_stores_financing_silver_credit_card_2x_bf1bb817-9257-44b9-9cea-a38fa38f0af3.png",
-            "title": "Mor Furniture Fortiva Silver Card",
+            "title": "Mor Furniture Silver Card",
             "subtitle": "Appropriate for a wider range of credit scores",
-            "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony</li></ul>",
+            "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony or the Mor Furniture for Less Credit Card</li></ul>",
             "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/about-us\" title=\"About Us\">Here</a>.</p>",
-            "button_label": "Apply Now",
+            "button_label": "",
             "button_url": ""
           }
         },
@@ -288,7 +310,7 @@
             "card_image": "shopify://shop_images/Mor_Furniture_stores_financing_silver_credit_card_2x_bf1bb817-9257-44b9-9cea-a38fa38f0af3.png",
             "title": "American First Finance Card",
             "subtitle": "Financing options regardless of credit",
-            "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony</li></ul>",
+            "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 day payment options</li></ul>",
             "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/contact\" title=\"Contact\">Here</a>.</p>",
             "button_label": "Apply Now",
             "button_url": ""
@@ -308,7 +330,7 @@
         "content_title_color": "#35454e",
         "content_subtitle_size": 18,
         "content_text_size": 16,
-        "button_font_size": 16,
+        "button_font_size": 18,
         "button_bg_color": "#222222",
         "button_text_color": "#ffffff"
       }
