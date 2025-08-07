@@ -98,33 +98,6 @@
             "url": "shopify://collections/living-room-ottomans"
           }
         },
-        "product_K7URwU": {
-          "type": "product",
-          "settings": {
-            "image": "shopify://shop_images/Coffee_Tables.jpg",
-            "image_mobile": "shopify://shop_images/Coffee_Tables.jpg",
-            "title": "Coffee Tables",
-            "url": "shopify://collections/living-room-coffee-tables"
-          }
-        },
-        "product_YNBbde": {
-          "type": "product",
-          "settings": {
-            "image": "shopify://shop_images/Chairs_1.jpg",
-            "image_mobile": "shopify://shop_images/Chairs_1.jpg",
-            "title": "Chairs",
-            "url": "shopify://collections/living-room-accent-chairs"
-          }
-        },
-        "product_VVA6bb": {
-          "type": "product",
-          "settings": {
-            "image": "shopify://shop_images/Sofa_Batteries.jpg",
-            "image_mobile": "shopify://shop_images/Sofa_Batteries.jpg",
-            "title": "Sofa Batteries",
-            "url": "shopify://collections/living-room-sofa-batteries"
-          }
-        },
         "product_EEqBkc": {
           "type": "product",
           "settings": {
@@ -143,9 +116,6 @@
         "product_xm4LAU",
         "product_RJDUYi",
         "product_LJLW8w",
-        "product_K7URwU",
-        "product_YNBbde",
-        "product_VVA6bb",
         "product_EEqBkc"
       ],
       "name": "Card carousel",
