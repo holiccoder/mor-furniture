@@ -40,7 +40,7 @@
           "settings": {
             "image": "shopify://shop_images/Sofas_and_Couches.jpg",
             "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
-            "title": "Sofa and Couches",
+            "title": "Dining Room Sets",
             "url": "shopify://collections/living-room-sofas"
           }
         },
@@ -49,7 +49,7 @@
           "settings": {
             "image": "shopify://shop_images/Sectionals.jpg",
             "image_mobile": "shopify://shop_images/Sectionals.jpg",
-            "title": "Sectionals",
+            "title": "Dining Tables",
             "url": "shopify://collections/sectional-couches-and-sofas"
           }
         },
@@ -58,7 +58,7 @@
           "settings": {
             "image": "shopify://shop_images/Loveseats_1.jpg",
             "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
-            "title": "Loveseats",
+            "title": "Dining Chairs & Stools",
             "url": "shopify://collections/living-room-loveseats"
           }
         },
@@ -67,7 +67,7 @@
           "settings": {
             "image": "shopify://shop_images/Recliner_1.jpg",
             "image_mobile": "shopify://shop_images/Recliner_1.jpg",
-            "title": "Recliners",
+            "title": "Adjustable Dining",
             "url": "shopify://collections/living-room-recliners"
           }
         },
@@ -76,7 +76,7 @@
           "settings": {
             "image": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
             "image_mobile": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
-            "title": "Sofa & Loveseat Sets",
+            "title": "Dining Benches",
             "url": "shopify://collections/living-room-sofa-loveseat-sets"
           }
         },
