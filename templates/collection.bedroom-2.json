@@ -67,10 +67,10 @@
         "product_ep3mdK": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Recliner_1.jpg",
+            "image": "shopify://shop_images/Easton_Dresser_Detailv2_472a12cb-5c78-46fc-a8a9-6384340f10b1.jpg",
             "image_mobile": "shopify://shop_images/Recliner_1.jpg",
-            "title": "Recliners",
-            "url": "shopify://collections/living-room-recliners"
+            "title": "Dressers & Mirrors",
+            "url": "shopify://collections/bedroom-dressers-mirrors"
           }
         },
         "product_xm4LAU": {
@@ -248,9 +248,9 @@
       ],
       "name": "Manual Products",
       "settings": {
-        "heading": "Lamps",
+        "heading": "Nightstands",
         "button_label": "Shop All",
-        "button_url": "",
+        "button_url": "shopify://collections/bedroom-nightstands-bedside-tables",
         "desktop_slides": 5,
         "desktop_slide_gap": 24,
         "medium_slides": 4,
