@@ -27,8 +27,8 @@
         "title": ".",
         "title_font_size": 20,
         "description": "",
-        "content_position": "bottom",
-        "text_color": "#fffffc",
+        "content_position": "top",
+        "text_color": "#f3f3f3",
         "show_title_wrapper": false
       }
     },
