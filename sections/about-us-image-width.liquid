@@ -117,6 +117,9 @@
     font-weight: 600;
     font-size: 20px;
   }
+  .about-us-image-with-text .media>*:not(.zoom):not(.deferred-media__poster-button) {
+    display: block !important;
+  }
   @media screen and (min-width: 1440px) and (max-width: 1799px) {
     .delivery-page-width .image-with-text__text h1 {
       font-size: 30px;
@@ -267,11 +270,22 @@
               {{
                 section.settings.image
                 | image_url: width: 1500
-                | image_tag: sizes: sizes, widths: widths, fetchpriority: fetch_priority
+                | image_tag: sizes: sizes, widths: widths, fetchpriority: fetch_priority, class: 'small:hide'
               }}
             {%- else -%}
               {{ 'detailed-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
             {%- endif -%}
+            {% if section.settings.mobile_image != blank %}
+              {{
+                section.settings.mobile_image
+                | image_url: width: 750
+                | image_tag:
+                  sizes: '(max-width: 768px) 100vw, 750px',
+                  widths: '165, 360, 535, 750',
+                  fetchpriority: fetch_priority,
+                  class: 'medium:hide'
+              }}
+            {% endif %}
           </div>
         </div>
         <div class="image-with-text__text-item grid__item">
@@ -373,6 +387,11 @@
       "type": "image_picker",
       "id": "image",
       "label": "t:sections.image-with-text.settings.image.label"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "Mobile Image"
     },
     {
       "type": "select",
