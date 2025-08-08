@@ -17,34 +17,39 @@
 
 {% stylesheet 'scss' %}
   .widget-content {
-
-    .content-wrapper{
-      padding: 0 7rem;
+    .content-wrapper {
     }
-
-    h2{
-      font-size: 30px;
+    .content-item {
+      margin-bottom: 1.4rem;
+    }
+    .content-title {
+      margin: 0;
+    }
+    h2 {
+      font-size: 14px;
       line-height: 1.3;
       margin: 1rem 0;
     }
 
     .content-body {
-      font-size: 18px;
+      font-size: 14px;
       line-height: 1.3;
+    }
+    .content-body p {
+      margin: 0;
     }
   }
 
-  @media screen and (max-width: 768px){
+  @media screen and (max-width: 768px) {
     .widget-content {
-
-      .content-wrapper{
+      .content-wrapper {
         padding: 0;
       }
-  
-      h2{
+
+      h2 {
         font-size: 16px;
       }
-  
+
       .content-body {
         font-size: 12px;
       }
@@ -53,32 +58,28 @@
 {% endstylesheet %}
 
 {% schema %}
-  {
-    "name": "Content",
-    "class": "section",
-    "settings": [
-      
-    ],
-    "blocks": [
-      { 
-        "type": "content", 
-        "name": "Content",
-        "settings": [
-          { 
-            "type": "textarea", 
-            "id": "title", 
-            "label": "Title" 
-          },
-          {
-            "type": "richtext",
-            "id": "body",
-            "label": "Body"
-          }
-        ]
-      }
-    ],
-    "presets": [
-      { "name": "Content" }
-    ]
-  }
+{
+  "name": "Content",
+  "class": "section",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "content",
+      "name": "Content",
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "body",
+          "label": "Body"
+        }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Content" }]
+}
 {% endschema %}
