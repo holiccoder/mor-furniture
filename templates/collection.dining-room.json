@@ -24,8 +24,8 @@
       "settings": {
         "image": "shopify://shop_images/Group_196_3e1e2a01-26b1-49b7-b050-32a856a62b57.jpg",
         "image_mobile": "shopify://shop_images/Group_207.jpg",
-        "title": "",
-        "title_font_size": 40,
+        "title": ".",
+        "title_font_size": 20,
         "description": "",
         "content_position": "bottom",
         "text_color": "#fffffc",
