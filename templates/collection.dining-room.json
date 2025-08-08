@@ -22,7 +22,7 @@
       "type": "widget-collection-banner",
       "name": "Collection Banner",
       "settings": {
-        "image": "shopify://shop_images/category_top_banner.jpg",
+        "image": "shopify://shop_images/Mariana_Tbl_8_Chrs_Vintage_Creme_Styled_Front.jpg",
         "image_mobile": "shopify://shop_images/category_top_banner_7ae0e758-49df-44bf-afc6-a385e24d2a0b.jpg",
         "title": "",
         "title_font_size": 40,
@@ -101,7 +101,7 @@
         "product_EEqBkc": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Lincoln_Square_Countr_Hght_Tbl_6Chrs_Styled2.jpg",
+            "image": "shopify://shop_images/Mariana_Tbl_4_Chrs_Vintage_Mocha_Styled.jpg",
             "image_mobile": "shopify://shop_images/View_All_1.jpg",
             "title": "View All",
             "url": "shopify://collections/living-room"
