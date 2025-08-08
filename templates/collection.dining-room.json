@@ -48,7 +48,7 @@
           "type": "product",
           "settings": {
             "image": "shopify://shop_images/P3370074.jpg",
-            "image_mobile": "shopify://shop_images/Sectionals.jpg",
+            "image_mobile": "shopify://shop_images/P3370074_1.jpg",
             "title": "Dining Tables",
             "url": "shopify://collections/sectional-couches-and-sofas"
           }
@@ -57,7 +57,7 @@
           "type": "product",
           "settings": {
             "image": "shopify://shop_images/Mariana_Tbl_4_Chrs_Vintage_Creme_Styled.jpg",
-            "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
+            "image_mobile": "shopify://shop_images/Mariana_Tbl_4_Chrs_Vintage_Creme_Styled_1.jpg",
             "title": "Dining Chairs & Stools",
             "url": "shopify://collections/living-room-loveseats"
           }
@@ -66,7 +66,7 @@
           "type": "product",
           "settings": {
             "image": "shopify://shop_images/P3750042.jpg",
-            "image_mobile": "shopify://shop_images/Recliner_1.jpg",
+            "image_mobile": "shopify://shop_images/P3750042_1.jpg",
             "title": "Adjustable Dining",
             "url": "shopify://collections/living-room-recliners"
           }
