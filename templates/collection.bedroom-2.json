@@ -22,13 +22,13 @@
       "type": "widget-collection-banner",
       "name": "Collection Banner",
       "settings": {
-        "image": "shopify://shop_images/P3700001_2x_ad84f69b-1f4a-41c5-a1b6-d1983339719e.jpg",
-        "image_mobile": "shopify://shop_images/P3700001_2x_ad84f69b-1f4a-41c5-a1b6-d1983339719e.jpg",
-        "title": "",
-        "title_font_size": 40,
+        "image": "shopify://shop_images/Group_208_64ad1cc4-121e-415e-aac4-34e6931fe961.jpg",
+        "image_mobile": "shopify://shop_images/Group_208.jpg",
+        "title": ".",
+        "title_font_size": 20,
         "description": "",
-        "content_position": "bottom",
-        "text_color": "#fffffc",
+        "content_position": "top",
+        "text_color": "#f1ece2",
         "show_title_wrapper": false
       }
     },
