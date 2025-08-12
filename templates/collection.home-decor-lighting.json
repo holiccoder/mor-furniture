@@ -49,8 +49,8 @@
           "settings": {
             "image": "shopify://shop_images/Sectionals.jpg",
             "image_mobile": "shopify://shop_images/Sectionals.jpg",
-            "title": "Sectionals",
-            "url": "shopify://collections/sectional-couches-and-sofas"
+            "title": "Rugs",
+            "url": "shopify://collections/accents-rugs"
           }
         },
         "product_PwEznJ": {
@@ -58,7 +58,7 @@
           "settings": {
             "image": "shopify://shop_images/Loveseats_1.jpg",
             "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
-            "title": "Loveseats",
+            "title": "Mirrors & Wall Art",
             "url": "shopify://collections/living-room-loveseats"
           }
         },
@@ -67,7 +67,7 @@
           "settings": {
             "image": "shopify://shop_images/Recliner_1.jpg",
             "image_mobile": "shopify://shop_images/Recliner_1.jpg",
-            "title": "Recliners",
+            "title": "Lamps & Lighting",
             "url": "shopify://collections/living-room-recliners"
           }
         },
