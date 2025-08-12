@@ -48,7 +48,7 @@
           "type": "product",
           "settings": {
             "image": "shopify://shop_images/P3750014.png",
-            "image_mobile": "shopify://shop_images/Sectionals.jpg",
+            "image_mobile": "shopify://shop_images/P3750014_a7918e99-70cf-48fe-a75d-54e2d798b546.png",
             "title": "Rugs",
             "url": "shopify://collections/accents-rugs"
           }
@@ -57,7 +57,7 @@
           "type": "product",
           "settings": {
             "image": "shopify://shop_images/wall_art.png",
-            "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
+            "image_mobile": "shopify://shop_images/P3640010_D.png",
             "title": "Wall Art",
             "url": "shopify://collections/accents-wall-art"
           }
