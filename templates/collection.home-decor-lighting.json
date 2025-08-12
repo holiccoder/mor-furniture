@@ -107,10 +107,10 @@
       "type": "widget-collection-product",
       "name": "Collection Products",
       "settings": {
-        "heading": "Loveseats",
-        "collection": "living-room-loveseats",
+        "heading": "Lamps & Lighting",
+        "collection": "accents-lamps-lighting",
         "button_label": "Shop All",
-        "button_url": "shopify://collections/living-room-loveseats",
+        "button_url": "shopify://collections/accents-lamps-lighting",
         "desktop_slides": 4,
         "desktop_slide_gap": 24,
         "medium_slides": 4.2,
