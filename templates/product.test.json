@@ -87,7 +87,6 @@
         },
         "service_nBgJdR": {
           "type": "service",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Dining_Room_1.svg",
             "title": "White Glove Delivery",
