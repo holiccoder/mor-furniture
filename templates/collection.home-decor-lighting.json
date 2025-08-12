@@ -47,7 +47,7 @@
         "product_4Efhg6": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sectionals.jpg",
+            "image": "shopify://shop_images/P3750014.png",
             "image_mobile": "shopify://shop_images/Sectionals.jpg",
             "title": "Rugs",
             "url": "shopify://collections/accents-rugs"
@@ -56,16 +56,16 @@
         "product_PwEznJ": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Loveseats_1.jpg",
+            "image": "shopify://shop_images/wall_art.png",
             "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
-            "title": "Mirrors & Wall Art",
-            "url": "shopify://collections/living-room-loveseats"
+            "title": "Wall Art",
+            "url": "shopify://collections/accents-wall-art"
           }
         },
         "product_ep3mdK": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Recliner_1.jpg",
+            "image": "shopify://shop_images/P2930126.png",
             "image_mobile": "shopify://shop_images/Recliner_1.jpg",
             "title": "Lamps & Lighting",
             "url": "shopify://collections/living-room-recliners"
@@ -74,7 +74,7 @@
         "product_xm4LAU": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
+            "image": "shopify://shop_images/Easton_DR_MR_Styled_1.png",
             "image_mobile": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
             "title": "Decorative Accents",
             "url": "shopify://collections/living-room-sofa-loveseat-sets"
