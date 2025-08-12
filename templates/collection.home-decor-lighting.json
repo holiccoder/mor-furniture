@@ -68,7 +68,7 @@
             "image": "shopify://shop_images/P2930126.png",
             "image_mobile": "shopify://shop_images/Recliner_1.jpg",
             "title": "Lamps & Lighting",
-            "url": "shopify://collections/living-room-recliners"
+            "url": "shopify://collections/accents-lamps-lighting"
           }
         },
         "product_xm4LAU": {
@@ -77,7 +77,7 @@
             "image": "shopify://shop_images/Easton_DR_MR_Styled_1.png",
             "image_mobile": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
             "title": "Decorative Accents",
-            "url": "shopify://collections/living-room-sofa-loveseat-sets"
+            "url": "shopify://collections/accents-decorative-accents"
           }
         },
         "product_RJDUYi": {
@@ -86,7 +86,7 @@
             "image": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
             "image_mobile": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
             "title": "View All",
-            "url": "shopify://collections/living-room-sofa-end-tables"
+            "url": "shopify://collections/accents"
           }
         }
       },
@@ -100,7 +100,7 @@
       ],
       "name": "Card carousel",
       "settings": {
-        "heading": "Discover Your Perfect Living Room"
+        "heading": "Discover the Perfect Accent"
       }
     },
     "widget_collection_product_n7eV8L": {
