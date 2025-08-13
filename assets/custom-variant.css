@@ -71,3 +71,71 @@
 .custom-variant .custom-variants__wrapper .custom-variant-item:hover {
     background:#E6F0F3;
 }
+variant-selects fieldset {
+    max-width: unset !important;
+    margin-bottom: 20px !important;
+}
+variant-selects .form__label {
+    text-transform: capitalize;
+    font-size: 18px;
+    color: #434341;
+    border-top: 1px solid #E4E4E4;
+    padding-top: 20px;
+    width: 100%;
+}
+variant-selects .form__label--title {
+    font-size: 22px;
+    font-weight: 700;
+}
+variant-selects [data-selected-value] {
+    font-size: 18px;
+    color: #434341;
+    font-weight: 400 !important;
+}
+
+variant-selects .product-form__input--pill input[type=radio]+label {
+    position: relative;
+    background: #f3f3f3;
+    padding: 8px 10px 8px 34px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    text-decoration: none;
+    color: #726c6c !important;
+    line-height: 1em;
+    transition: background-color 1s ease;
+    border: none;
+    min-width: unset;
+}
+
+variant-selects .product-form__input--pill input[type=radio]:checked+label {
+    background: #e6f0f3;
+}
+variant-selects .product-form__input--pill input[type=radio]+label:before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    z-index: 1;
+    transform: translateY(-50%);
+    left: 10px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 1px solid #726C6C;
+}
+variant-selects .product-form__input--pill input[type=radio]+label:hover:before,
+variant-selects .product-form__input--pill input[type=radio]:checked+label:before {
+    border-color: #5a6e72;
+}
+variant-selects .product-form__input--pill input[type=radio]+label:hover::after,
+variant-selects .product-form__input--pill input[type=radio]:checked+label::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 12px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #5a6e72;
+}
