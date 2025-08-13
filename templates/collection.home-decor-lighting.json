@@ -24,11 +24,11 @@
       "settings": {
         "image": "shopify://shop_images/category_top_banner.jpg",
         "image_mobile": "shopify://shop_images/category_top_banner_7ae0e758-49df-44bf-afc6-a385e24d2a0b.jpg",
-        "title": "",
+        "title": ".",
         "title_font_size": 40,
         "description": "",
         "content_position": "bottom",
-        "text_color": "#fffffc",
+        "text_color": "#ede9e9",
         "show_title_wrapper": false
       }
     },
@@ -127,10 +127,10 @@
       "type": "widget-collection-product",
       "name": "Collection Products",
       "settings": {
-        "heading": "Sectional",
-        "collection": "sectional-couches-and-sofas",
+        "heading": "Wall Art",
+        "collection": "accents-wall-art",
         "button_label": "Shop All",
-        "button_url": "shopify://collections/living-room-sofas",
+        "button_url": "shopify://collections/accents-wall-art",
         "desktop_slides": 4,
         "desktop_slide_gap": 24,
         "medium_slides": 4.2,
