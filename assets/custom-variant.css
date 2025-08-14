@@ -139,3 +139,13 @@ variant-selects .product-form__input--pill input[type=radio]:checked+label::afte
     border-radius: 50%;
     background: #5a6e72;
 }
+
+@media screen and (max-width: 768px) {
+    variant-selects  .product-form__input:not(.product-form__input--swatch) {
+        padding: 0;
+        justify-content: flex-start;
+    }
+    variant-selects .product-form__input .form__label {
+        marign-left: 0;
+    }
+}
