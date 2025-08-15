@@ -144,8 +144,9 @@ variant-selects .product-form__input--pill input[type=radio]:checked+label::afte
     variant-selects  .product-form__input:not(.product-form__input--swatch) {
         padding: 0;
         justify-content: flex-start;
+        gap: 11px;
     }
     variant-selects .product-form__input .form__label {
-        marign-left: 0;
+        margin-left: 0;
     }
 }
