@@ -11,13 +11,20 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "safeguard_page_r3wx7J": {
+      "type": "safeguard-page",
+      "name": "Safeguard Page",
+      "settings": {}
     }
   },
   "order": [
-    "main"
+    "main",
+    "safeguard_page_r3wx7J"
   ]
 }
