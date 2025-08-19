@@ -119,6 +119,10 @@ product-collect {
 
     span:nth-child(2) {
       display: block;
+
+      svg path {
+        fill: rgb(var(--color-button));
+      }
     }
   }
 }
