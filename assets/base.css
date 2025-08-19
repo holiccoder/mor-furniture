@@ -84,6 +84,10 @@
   font-weight: 400;
   font-style: normal;
 }
+
+button {
+  font-family: var(--font-body-family);
+}
 product-list,
 footer-menu {
   display: block;

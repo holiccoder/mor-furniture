@@ -21,6 +21,7 @@
 
 .newsletter-form__field-wrapper .field__input {
   padding-right: 5rem;
+  background: #fff;
 }
 
 .newsletter-form__field-wrapper .field {
@@ -46,9 +47,22 @@
   font-size: 14px;
   color: #fff;
   width: initial !important;
-  background-color: var(--main-color) !important;
+  font-weight: 500px;
+  background-color: #0086B3 !important;
 }
-
+.newsletter__wrapper h2 {
+  font-weight: 700;
+  color: #434341;
+  font-size: 34px;
+}
+.newsletter__wrapper p {
+  color: #434341;
+  font-size: 20px;
+}
+.newsletter__wrapper .field::before,
+.newsletter__wrapper .field::after {
+  content: none;
+}
 @media screen and (min-width: 769px) {
   .newsletter-form__message {
     justify-content: flex-start;
