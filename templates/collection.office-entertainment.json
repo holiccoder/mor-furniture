@@ -37,6 +37,7 @@
       "blocks": {
         "product_gXWNLf": {
           "type": "product",
+          "name": "Entertainment Centers",
           "settings": {
             "image": "shopify://shop_images/entertainmentcenter_desktop_2_5cda54c9-710a-42f1-8cf7-7ec38530cf7c.jpg",
             "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
@@ -46,6 +47,7 @@
         },
         "product_4Efhg6": {
           "type": "product",
+          "name": "Media Consoles & Hutches",
           "settings": {
             "image": "shopify://shop_images/mediaconsoles_desktop_2.jpg",
             "image_mobile": "shopify://shop_images/Sectionals.jpg",
@@ -55,6 +57,7 @@
         },
         "product_PwEznJ": {
           "type": "product",
+          "name": "Bookcases & Library Walls",
           "settings": {
             "image": "shopify://shop_images/bookcasesandlibrary_desktop.jpg",
             "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
@@ -64,6 +67,7 @@
         },
         "product_ep3mdK": {
           "type": "product",
+          "name": "Desks, Chairs, & Cabinets",
           "settings": {
             "image": "shopify://shop_images/deskschairsfilecabinets_desktop.jpg",
             "image_mobile": "shopify://shop_images/Recliner_1.jpg",
@@ -73,6 +77,7 @@
         },
         "product_xm4LAU": {
           "type": "product",
+          "name": "Fireplaces",
           "settings": {
             "image": "shopify://shop_images/fireplaces_desktop.jpg",
             "image_mobile": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
@@ -82,8 +87,9 @@
         },
         "product_RJDUYi": {
           "type": "product",
+          "name": "View All",
           "settings": {
-            "image": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
+            "image": "shopify://shop_images/officeandentertainment_desktop.jpg",
             "image_mobile": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
             "title": "View All",
             "url": "shopify://collections/living-room-sofa-end-tables"
