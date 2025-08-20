@@ -57,10 +57,11 @@
         },
         "product_ep3mdK": {
           "type": "product",
+          "name": "Firepits",
           "settings": {
             "image": "shopify://shop_images/Recliner_1.jpg",
             "image_mobile": "shopify://shop_images/Recliner_1.jpg",
-            "title": "Recliners",
+            "title": "Firepits",
             "url": "shopify://collections/living-room-recliners"
           }
         },
@@ -83,7 +84,7 @@
       ],
       "name": "Card carousel",
       "settings": {
-        "heading": "Discover Your Perfect Living Room"
+        "heading": "Discover Your Perfect Outdoor Space"
       }
     },
     "widget_collection_product_n7eV8L": {
