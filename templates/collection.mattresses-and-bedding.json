@@ -40,7 +40,7 @@
           "name": "Mattresses",
           "settings": {
             "image": "shopify://shop_images/mattress_desktop2.jpg",
-            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "image_mobile": "shopify://shop_images/mattress_mobile_33b71dd7-af8e-4c14-8f12-d1000f7867ad.jpg",
             "title": "Mattresses",
             "url": "shopify://collections/mattresses"
           }
@@ -50,8 +50,8 @@
           "settings": {
             "image": "shopify://shop_images/Sectionals.jpg",
             "image_mobile": "shopify://shop_images/Sectionals.jpg",
-            "title": "Sectionals",
-            "url": "shopify://collections/sectional-couches-and-sofas"
+            "title": "Foundations & Bunkie Boards",
+            "url": "shopify://collections/mattresses-foundations-bunkie-boards"
           }
         },
         "product_PwEznJ": {
