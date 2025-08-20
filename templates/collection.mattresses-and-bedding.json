@@ -60,7 +60,7 @@
           "name": "Pillows",
           "settings": {
             "image": "shopify://shop_images/pillows_desktop.jpg",
-            "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
+            "image_mobile": "shopify://shop_images/pillows_mobile.jpg",
             "title": "Pillows",
             "url": "shopify://collections/mattresses-pillows"
           }
