@@ -69,7 +69,7 @@
           "type": "product",
           "name": "Mattress & Pillow Protectors",
           "settings": {
-            "image": "shopify://shop_images/Recliner_1.jpg",
+            "image": "shopify://shop_images/protectors_desktop.jpg",
             "image_mobile": "shopify://shop_images/protectors_mobile.jpg",
             "title": "Mattress & Pillow Protectors",
             "url": "shopify://collections/mattresses-mattress-pillow-protectors"
@@ -79,7 +79,7 @@
           "type": "product",
           "name": "Sheets & Pillowcases",
           "settings": {
-            "image": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
+            "image": "shopify://shop_images/sheets_desktop.jpg",
             "image_mobile": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
             "title": "Sheets & Pillowcases",
             "url": "shopify://collections/mattresses-sheets-pillowcases"
