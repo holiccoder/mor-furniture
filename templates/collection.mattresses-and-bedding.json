@@ -48,8 +48,8 @@
         "product_4Efhg6": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sectionals.jpg",
-            "image_mobile": "shopify://shop_images/Sectionals.jpg",
+            "image": "shopify://shop_images/foundations_desktop.jpg",
+            "image_mobile": "shopify://shop_images/foundations_mobile.jpg",
             "title": "Foundations & Bunkie Boards",
             "url": "shopify://collections/mattresses-foundations-bunkie-boards"
           }
