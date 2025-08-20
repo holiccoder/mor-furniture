@@ -47,6 +47,7 @@
         },
         "product_4Efhg6": {
           "type": "product",
+          "name": "Foundations & Bunkie Boards",
           "settings": {
             "image": "shopify://shop_images/foundations_desktop.jpg",
             "image_mobile": "shopify://shop_images/foundations_mobile.jpg",
