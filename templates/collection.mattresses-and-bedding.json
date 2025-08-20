@@ -69,9 +69,9 @@
           "type": "product",
           "settings": {
             "image": "shopify://shop_images/Recliner_1.jpg",
-            "image_mobile": "shopify://shop_images/Recliner_1.jpg",
-            "title": "Recliners",
-            "url": "shopify://collections/living-room-recliners"
+            "image_mobile": "shopify://shop_images/protectors_mobile.jpg",
+            "title": "Mattress & Pillow Protectors",
+            "url": "shopify://collections/mattresses-mattress-pillow-protectors"
           }
         },
         "product_xm4LAU": {
