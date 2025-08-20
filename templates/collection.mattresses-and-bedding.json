@@ -98,7 +98,7 @@
           "type": "product",
           "name": "View All",
           "settings": {
-            "image": "shopify://shop_images/View_All_1.jpg",
+            "image": "shopify://shop_images/viewall_desktop.jpg",
             "image_mobile": "shopify://shop_images/viewall_mobile_2.jpg",
             "title": "View All",
             "url": "shopify://collections/living-room"
