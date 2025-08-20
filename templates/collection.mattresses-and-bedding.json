@@ -38,9 +38,9 @@
         "product_gXWNLf": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "image": "shopify://shop_images/mattresses_desktop.jpg",
             "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
-            "title": "Sofa and Couches",
+            "title": "Mattresses",
             "url": "shopify://collections/living-room-sofas"
           }
         },
@@ -150,7 +150,7 @@
       ],
       "name": "Card carousel",
       "settings": {
-        "heading": "Discover Your Perfect Living Room"
+        "heading": "Discover Your Perfect Mattress"
       }
     },
     "widget_collection_product_n7eV8L": {
