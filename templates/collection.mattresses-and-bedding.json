@@ -37,8 +37,9 @@
       "blocks": {
         "product_gXWNLf": {
           "type": "product",
+          "name": "Mattresses",
           "settings": {
-            "image": "shopify://shop_images/mattresses_desktop.jpg",
+            "image": "shopify://shop_images/mattress_desktop2.jpg",
             "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
             "title": "Mattresses",
             "url": "shopify://collections/mattresses"
