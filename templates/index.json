@@ -609,7 +609,7 @@
             "title": "PRICE GUARANTEE",
             "text": "<p>Get a 30-Day Price Guarantee & our<br/>Double the Difference Guarantee<br/></p>",
             "link_label": "LEARN MORE",
-            "link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen"
+            "link": "shopify://pages/double-the-difference"
           }
         },
         "column_P8LQKX": {
@@ -619,7 +619,7 @@
             "title": "FURNITURE PROTECTION",
             "text": "<p>Life happens. Protect your investment<br/>with SafeGuard<br/></p>",
             "link_label": "SEE WHAT'S COVERED",
-            "link": "shopify://pages/store-locator"
+            "link": "shopify://pages/safeguard"
           }
         },
         "column_QM3AdM": {
@@ -629,7 +629,7 @@
             "title": "CUSTOMER SERVICE",
             "text": "<p>In-house design professionals turn your<br/>house into your dream home</p>",
             "link_label": "CONTACT US",
-            "link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen"
+            "link": "shopify://pages/connect"
           }
         }
       },
