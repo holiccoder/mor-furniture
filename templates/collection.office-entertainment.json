@@ -80,7 +80,7 @@
           "name": "Fireplaces",
           "settings": {
             "image": "shopify://shop_images/fireplaces_desktop_2.jpg",
-            "image_mobile": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
+            "image_mobile": "shopify://shop_images/fireplaces_mobile.jpg",
             "title": "Fireplaces",
             "url": "shopify://collections/living-room-sofa-loveseat-sets"
           }
