@@ -3857,6 +3857,7 @@ details-disclosure > details {
 .layout-index .section-heading h2 {
   font-weight: 700;
   font-size: 34px;
+  color: #35454E;
 }
 
 @media screen and (max-width: 768px) {
