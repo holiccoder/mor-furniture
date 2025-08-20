@@ -57,11 +57,12 @@
         },
         "product_PwEznJ": {
           "type": "product",
+          "name": "Pillows",
           "settings": {
             "image": "shopify://shop_images/Loveseats_1.jpg",
             "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
-            "title": "Loveseats",
-            "url": "shopify://collections/living-room-loveseats"
+            "title": "Pillows",
+            "url": "shopify://collections/mattresses-pillows"
           }
         },
         "product_ep3mdK": {
