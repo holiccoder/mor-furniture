@@ -38,7 +38,7 @@
         "product_gXWNLf": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/American_4_Piece_Entertainment_Center_2.png",
+            "image": "shopify://shop_images/entertainmentcenter_desktop_2_5cda54c9-710a-42f1-8cf7-7ec38530cf7c.jpg",
             "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
             "title": "Entertainment Centers",
             "url": "shopify://collections/living-room-sofas"
@@ -47,7 +47,7 @@
         "product_4Efhg6": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sectionals.jpg",
+            "image": "shopify://shop_images/mediaconsoles_desktop_2.jpg",
             "image_mobile": "shopify://shop_images/Sectionals.jpg",
             "title": "Media Consoles & Hutches",
             "url": "shopify://collections/sectional-couches-and-sofas"
@@ -56,7 +56,7 @@
         "product_PwEznJ": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Loveseats_1.jpg",
+            "image": "shopify://shop_images/bookcasesandlibrary_desktop.jpg",
             "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
             "title": "Bookcases & Library Walls",
             "url": "shopify://collections/living-room-loveseats"
@@ -65,7 +65,7 @@
         "product_ep3mdK": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Recliner_1.jpg",
+            "image": "shopify://shop_images/deskschairsfilecabinets_desktop.jpg",
             "image_mobile": "shopify://shop_images/Recliner_1.jpg",
             "title": "Desks, Chairs, & Cabinets",
             "url": "shopify://collections/living-room-recliners"
@@ -74,7 +74,7 @@
         "product_xm4LAU": {
           "type": "product",
           "settings": {
-            "image": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
+            "image": "shopify://shop_images/fireplaces_desktop.jpg",
             "image_mobile": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
             "title": "Fireplaces",
             "url": "shopify://collections/living-room-sofa-loveseat-sets"
