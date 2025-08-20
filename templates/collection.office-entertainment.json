@@ -40,7 +40,7 @@
           "name": "Entertainment Centers",
           "settings": {
             "image": "shopify://shop_images/entertainmentcenter_desktop_2_5cda54c9-710a-42f1-8cf7-7ec38530cf7c.jpg",
-            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "image_mobile": "shopify://shop_images/entertainmentcenter_mobile.jpg",
             "title": "Entertainment Centers",
             "url": "shopify://collections/living-room-sofas"
           }
@@ -50,7 +50,7 @@
           "name": "Media Consoles & Hutches",
           "settings": {
             "image": "shopify://shop_images/mediaconsoles_desktop_2.jpg",
-            "image_mobile": "shopify://shop_images/Sectionals.jpg",
+            "image_mobile": "shopify://shop_images/mediaconsoles_mobile.jpg",
             "title": "Media Consoles & Hutches",
             "url": "shopify://collections/sectional-couches-and-sofas"
           }
@@ -60,7 +60,7 @@
           "name": "Bookcases & Library Walls",
           "settings": {
             "image": "shopify://shop_images/bookcasesandlibrary_desktop.jpg",
-            "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
+            "image_mobile": "shopify://shop_images/bookcaseandlibrary_mobile.jpg",
             "title": "Bookcases & Library Walls",
             "url": "shopify://collections/living-room-loveseats"
           }
