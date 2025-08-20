@@ -446,7 +446,7 @@
         "button_fpcyrF": {
           "type": "button",
           "settings": {
-            "button_label": "Shop Now",
+            "button_label": "Explore Designs",
             "button_link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen",
             "button_style_secondary": false
           }
