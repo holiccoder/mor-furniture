@@ -90,7 +90,7 @@
           "name": "View All",
           "settings": {
             "image": "shopify://shop_images/officeandentertainment_desktop.jpg",
-            "image_mobile": "shopify://shop_images/Sofa_and_End_Tables_1.jpg",
+            "image_mobile": "shopify://shop_images/viewall_mobile.jpg",
             "title": "View All",
             "url": "shopify://collections/living-room-sofa-end-tables"
           }
