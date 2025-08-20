@@ -77,11 +77,12 @@
         },
         "product_xm4LAU": {
           "type": "product",
+          "name": "Sheets & Pillowcases",
           "settings": {
             "image": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
             "image_mobile": "shopify://shop_images/Sofa_Loveseat_Sets.jpg",
-            "title": "Sofa & Loveseat Sets",
-            "url": "shopify://collections/living-room-sofa-loveseat-sets"
+            "title": "Sheets & Pillowcases",
+            "url": "shopify://collections/mattresses-sheets-pillowcases"
           }
         },
         "product_RJDUYi": {
