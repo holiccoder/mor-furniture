@@ -70,7 +70,7 @@
           "name": "Desks, Chairs, & Cabinets",
           "settings": {
             "image": "shopify://shop_images/deskschairsfilecabinets_desktop.jpg",
-            "image_mobile": "shopify://shop_images/Recliner_1.jpg",
+            "image_mobile": "shopify://shop_images/deskschairsandfilecabinets_mobile.jpg",
             "title": "Desks, Chairs, & Cabinets",
             "url": "shopify://collections/living-room-recliners"
           }
