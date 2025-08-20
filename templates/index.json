@@ -267,7 +267,7 @@
       ],
       "settings": {
         "heading": "SHOP THE BEST",
-        "heading_size": 45,
+        "heading_size": 34,
         "collection": "shop-the-best",
         "button_label": "View All",
         "button_url": ""
@@ -314,7 +314,7 @@
       ],
       "settings": {
         "heading": "NEW ARRIVALS",
-        "heading_size": 45,
+        "heading_size": 34,
         "button_label": "View All",
         "button_url": "shopify://collections/all"
       }
