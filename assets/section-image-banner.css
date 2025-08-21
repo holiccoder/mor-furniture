@@ -219,7 +219,7 @@
   height: auto;
 }
 
-@media screen and (max-width: 749px) {
+@media screen and (max-width: 768px) {
   .banner--mobile-bottom .banner__media,
   .banner--stacked:not(.banner--mobile-bottom) .banner__media {
     position: relative;
