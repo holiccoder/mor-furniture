@@ -698,7 +698,7 @@
       ],
       "settings": {
         "image": "shopify://shop_images/DesingerSeries.svg",
-        "image_mobile": "shopify://shop_images/designer_series_c586200c-1f12-4b96-9e19-86e3a9cc6a93.jpg",
+        "image_mobile": "shopify://shop_images/designerseries_mobile.svg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
