@@ -357,6 +357,17 @@
         "product_grid_PwjThG": {
           "type": "product_grid",
           "settings": {
+            "image": "shopify://shop_images/diningroomstartingat99.svg",
+            "title": "Dining Tables Starting at $99",
+            "description": "Accessorize your home to make it feel more you.",
+            "button_link": "shopify://collections/accents",
+            "button_text": "Shop Dining Tables"
+          }
+        },
+        "product_grid_TMk4gJ": {
+          "type": "product_grid",
+          "disabled": true,
+          "settings": {
             "image": "shopify://shop_images/Accents_starting_at_508c5865-fa70-4f30-9b12-33a6de1c6274.jpg",
             "title": "Accents starting at $19",
             "description": "Accessorize your home to make it feel more you.",
@@ -370,7 +381,8 @@
         "product_grid_TrBeNa",
         "product_grid_TWPAwP",
         "product_grid_erDYdc",
-        "product_grid_PwjThG"
+        "product_grid_PwjThG",
+        "product_grid_TMk4gJ"
       ],
       "settings": {
         "heading": "NEW ARRIVALS",
