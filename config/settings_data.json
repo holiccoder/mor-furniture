@@ -173,11 +173,11 @@
       },
       "scheme-2": {
         "settings": {
-          "background": "#f5f5f4",
+          "background": "#efebe1",
           "background_gradient": "",
-          "text": "#121212",
-          "button": "#121212",
-          "button_label": "#f3f3f3",
+          "text": "#434341",
+          "button": "#35454e",
+          "button_label": "#ffffff",
           "secondary_button_label": "#121212",
           "shadow": "#121212"
         }
