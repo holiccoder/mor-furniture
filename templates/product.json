@@ -92,7 +92,7 @@
       ],
       "settings": {
         "enable_sticky_info": true,
-        "color_scheme": "scheme-bd458ddc-4759-47ab-b501-01411c4233d0",
+        "color_scheme": "scheme-2",
         "media_size": "large",
         "constrain_to_viewport": true,
         "media_fit": "contain",
@@ -200,7 +200,7 @@
       "type": "more-in-collection",
       "name": "More in Collection",
       "settings": {
-        "color_scheme": "scheme-bd458ddc-4759-47ab-b501-01411c4233d0",
+        "color_scheme": "scheme-2",
         "title": "Shop the Collection",
         "padding_top": 48,
         "padding_bottom": 48,
@@ -212,7 +212,7 @@
       "type": "more-in-collection",
       "name": "More in Collection",
       "settings": {
-        "color_scheme": "scheme-bd458ddc-4759-47ab-b501-01411c4233d0",
+        "color_scheme": "scheme-2",
         "title": "You May Also Like",
         "padding_top": 52,
         "padding_bottom": 40,
@@ -224,7 +224,7 @@
       "type": "product-info-table",
       "name": "Product Info Table",
       "settings": {
-        "color_schema": "scheme-bd458ddc-4759-47ab-b501-01411c4233d0",
+        "color_schema": "scheme-2",
         "padding_top": 52,
         "padding_bottom": 52
       }
@@ -317,7 +317,7 @@
       ],
       "name": "Picture Wall",
       "settings": {
-        "color_scheme": "scheme-bd458ddc-4759-47ab-b501-01411c4233d0",
+        "color_scheme": "scheme-2",
         "title": "Picture Wall",
         "padding_top": 60,
         "padding_bottom": 40,
@@ -349,7 +349,7 @@
       ],
       "name": "tabs",
       "settings": {
-        "color_schema": "scheme-bd458ddc-4759-47ab-b501-01411c4233d0",
+        "color_schema": "scheme-2",
         "padding_top": 36,
         "padding_bottom": 36
       }
