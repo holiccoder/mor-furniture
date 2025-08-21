@@ -335,9 +335,20 @@
         },
         "product_grid_TWPAwP": {
           "type": "product_grid",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Bedrooms_starting_at_0aacaa81-0c9e-4c7b-b42e-390b0d61d951.jpg",
             "title": "Bedrooms Starting at $299",
+            "description": "Our Latest Trends In Stylish Bedrooms.",
+            "button_link": "shopify://collections/bedroom",
+            "button_text": "Shop Beds"
+          }
+        },
+        "product_grid_erDYdc": {
+          "type": "product_grid",
+          "settings": {
+            "image": "shopify://shop_images/bedroomstartingat175.svg",
+            "title": "Bedrooms Starting at $175",
             "description": "Our Latest Trends In Stylish Bedrooms.",
             "button_link": "shopify://collections/bedroom",
             "button_text": "Shop Beds"
@@ -358,6 +369,7 @@
         "product_grid_79mRiW",
         "product_grid_TrBeNa",
         "product_grid_TWPAwP",
+        "product_grid_erDYdc",
         "product_grid_PwjThG"
       ],
       "settings": {
