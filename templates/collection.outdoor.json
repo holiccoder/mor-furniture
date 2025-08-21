@@ -39,7 +39,7 @@
           "type": "product",
           "name": "Outdoor Lounge",
           "settings": {
-            "image": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "image": "shopify://shop_images/outdoorlounge_desktop.jpg",
             "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
             "title": "Outdoor Lounge",
             "url": "shopify://collections/living-room-sofas"
@@ -59,7 +59,7 @@
           "type": "product",
           "name": "Firepits",
           "settings": {
-            "image": "shopify://shop_images/Recliner_1.jpg",
+            "image": "shopify://shop_images/firepits_desktop.jpg",
             "image_mobile": "shopify://shop_images/Recliner_1.jpg",
             "title": "Firepits",
             "url": "shopify://collections/living-room-recliners"
