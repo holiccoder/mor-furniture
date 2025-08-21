@@ -60,7 +60,7 @@
           "name": "Firepits",
           "settings": {
             "image": "shopify://shop_images/firepits_desktop.jpg",
-            "image_mobile": "shopify://shop_images/Recliner_1.jpg",
+            "image_mobile": "shopify://shop_images/fireplace_mobile.jpg",
             "title": "Firepits",
             "url": "shopify://collections/firepits"
           }
@@ -70,7 +70,7 @@
           "name": "View All",
           "settings": {
             "image": "shopify://shop_images/viewall_desktop_2.jpg",
-            "image_mobile": "shopify://shop_images/View_All_1.jpg",
+            "image_mobile": "shopify://shop_images/viewall_mobile_3.jpg",
             "title": "View All",
             "url": "shopify://collections/outdoor-furniture"
           }
