@@ -124,12 +124,15 @@
           {%- if block.settings.image -%}
             {%- liquid
               assign height = block.settings.image.width | divided_by: block.settings.image.aspect_ratio | round
+              assign height_mobile = block.settings.image_mobile.width | divided_by: block.settings.image_mobile.aspect_ratio | round
+              
               if section.settings.image_behavior == 'ambient'
                 assign sizes = '120vw'
                 assign widths = '450, 660, 900, 1320, 1800, 2136, 2400, 3600, 7680'
               else
                 assign sizes = '100vw'
                 assign widths = '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840'
+                assign widths_mobile = '375, 550, 750, 768'
               endif
               assign fetch_priority = 'auto'
               if section.index == 1
@@ -137,17 +140,43 @@
               endif
             -%}
             {%- if forloop.first %}
-              {{
-                block.settings.image
-                | image_url: width: 3840
-                | image_tag: height: height, sizes: sizes, widths: widths, fetchpriority: fetch_priority
-              }}
+              {% if block.settings.image_mobile %}
+                {{
+                  block.settings.image
+                  | image_url: width: 3840
+                  | image_tag: class: 'banner-image-pc small-hide', height: height, sizes: sizes, widths: widths, fetchpriority: fetch_priority
+                }}
+                {{
+                  block.settings.image_mobile
+                  | image_url: width: 3840
+                  | image_tag: class: 'banner-image-mobile medium-hide large-up-hide', height: height_mobile, sizes: sizes, widths: widths_mobile, fetchpriority: fetch_priority
+                }}
+              {% else %}
+                {{
+                  block.settings.image
+                  | image_url: width: 3840
+                  | image_tag: class: 'banner-image-pc', height: height, sizes: sizes, widths: widths, fetchpriority: fetch_priority
+                }}
+              {% endif %}
             {%- else -%}
-              {{
-                block.settings.image
-                | image_url: width: 3840
-                | image_tag: loading: 'lazy', height: height, sizes: sizes, widths: widths
-              }}
+              {% if block.settings.image_mobile %}
+                {{
+                  block.settings.image
+                  | image_url: width: 3840
+                  | image_tag: class: 'banner-image-pc small-hide', loading: 'lazy', height: height, sizes: sizes, widths: widths
+                }}
+                {{
+                  block.settings.image_mobile
+                  | image_url: width: 3840
+                  | image_tag: class: 'banner-image-mobile medium-hide large-up-hide', loading: 'lazy', height: height_mobile, sizes: sizes, widths: widths_mobile
+                }}
+              {% else %}
+                {{
+                  block.settings.image
+                  | image_url: width: 3840
+                  | image_tag: class: 'banner-image-pc', loading: 'lazy', height: height, sizes: sizes, widths: widths
+                }}
+              {% endif %}
             {%- endif -%}
           {%- else -%}
             {%- assign placeholder_slide = forloop.index | modulo: 2 -%}
@@ -394,6 +423,11 @@
           "type": "image_picker",
           "id": "image",
           "label": "t:sections.slideshow.blocks.slide.settings.image.label"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_mobile",
+          "label": "Mobile Image"
         },
         {
           "type": "range",
