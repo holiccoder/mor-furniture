@@ -37,13 +37,19 @@
         <div class="swiper">
           <div class="swiper-wrapper">
             {% if section.settings.collection %}
-              {% assign collection = collections[section.settings.collection] %}
+              {% liquid
+                assign collection = collections[section.settings.collection] 
+                assign aspect_ratio = 0
+              %}
               {% for card_product in collection.products %}
                 <div class="swiper-slide">
                   <div class="shop_best-product">
                     <div>
                       {% assign image = card_product.featured_image %}
-                      <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
+                      {% if aspect_ratio == 0 %}
+                        {% assign aspect_ratio = image.aspect_ratio %}
+                      {% endif %}
+                      <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: aspect_ratio }}%;">
                         <img src="{{ image | image_url: width: 460 }}" alt="{{ card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
                       </div>
                       <h3 class="ellipsis2">{{ card_product.title }}</h3>
@@ -110,6 +116,9 @@
     align-items: flex-end;
     justify-content: space-between;
     margin-top: 7.1rem;
+  }
+  .widget-shop-best .skeleton-image img {
+    object-fit: contain;
   }
   .widget-shop-best .view-all {
     font-size: 1.5rem;
