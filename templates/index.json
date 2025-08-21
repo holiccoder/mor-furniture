@@ -74,17 +74,17 @@
             "image": "shopify://shop_images/HP_Desktop_CustApp.jpg",
             "image_mobile": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
             "image_overlay_opacity": 0,
-            "heading": "",
+            "heading": "Heading",
             "heading_size": "h1",
-            "subheading": "",
-            "button_label": "",
-            "link": "",
+            "subheading": "Subheading",
+            "button_label": "Button",
+            "link": "shopify://pages/faq",
             "button_style_secondary": false,
             "show_text_box": false,
             "box_align": "middle-center",
             "text_alignment": "center",
             "text_alignment_mobile": "center",
-            "color_scheme": ""
+            "color_scheme": "scheme-4"
           }
         }
       },
