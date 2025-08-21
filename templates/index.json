@@ -620,8 +620,60 @@
         "text_jFeiWK",
         "buttons_EnzFMX"
       ],
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/Designer_Series_67838826-72a8-426f-8ab6-4e932e094a85.jpg",
+        "image_mobile": "shopify://shop_images/designer_series_c586200c-1f12-4b96-9e19-86e3a9cc6a93.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 0.5,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "image_banner_FGgaNt": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_6CerDp": {
+          "type": "heading",
+          "settings": {
+            "heading": "Guest Designer Series",
+            "heading_size": "h1"
+          }
+        },
+        "text_z7CVnB": {
+          "type": "text",
+          "settings": {
+            "text": "Discover the latest trends and styles from our local design partners.",
+            "text_style": "body"
+          }
+        },
+        "buttons_PVQEAE": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Read The Blog",
+            "button_link_1": "shopify://pages/store-locator",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_6CerDp",
+        "text_z7CVnB",
+        "buttons_PVQEAE"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/P3820304.jpg",
         "image_mobile": "shopify://shop_images/designer_series_c586200c-1f12-4b96-9e19-86e3a9cc6a93.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
@@ -1089,6 +1141,7 @@
     "image_with_text_F3iCNL",
     "widget_more_options_Uww98C",
     "image_banner_CxHXe8",
+    "image_banner_FGgaNt",
     "widget_multicolumn_8MxtgN",
     "image_banner_gr6KN7",
     "widget_discover_top_7iJxp4",
