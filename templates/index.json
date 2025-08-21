@@ -65,6 +65,44 @@
       ],
       "settings": {}
     },
+    "slideshow_y9E48k": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_cGnrJh": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/HP_Desktop_CustApp.jpg",
+            "image_mobile": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_cGnrJh"
+      ],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": false,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
     "widget_banner_cYwmnf": {
       "type": "widget-banner",
       "blocks": {
@@ -108,9 +146,7 @@
         "item_BFCwTB"
       ],
       "settings": {
-        "image": "shopify://shop_images/HP_Desktop_CustApp.jpg",
-        "image_mobile": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
-        "title": "Our bestselling\nsofa for a reason"
+        "title": ""
       }
     },
     "widget_limited_sale_mGt7j4": {
@@ -1030,6 +1066,7 @@
   },
   "order": [
     "widget_header_collection_yh7jkE",
+    "slideshow_y9E48k",
     "widget_banner_cYwmnf",
     "widget_limited_sale_mGt7j4",
     "widget_shop_best_w3KDym",
