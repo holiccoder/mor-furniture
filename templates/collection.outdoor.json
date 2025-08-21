@@ -40,7 +40,7 @@
           "name": "Outdoor Lounge",
           "settings": {
             "image": "shopify://shop_images/outdoorlounge_desktop.jpg",
-            "image_mobile": "shopify://shop_images/Sofas_and_Couches.jpg",
+            "image_mobile": "shopify://shop_images/outdoorlounge_mobile.jpg",
             "title": "Outdoor Lounge",
             "url": "shopify://collections/outdoor-lounge-furniture"
           }
@@ -50,7 +50,7 @@
           "name": "Outdoor Dining",
           "settings": {
             "image": "shopify://shop_images/outdoordining_desktop.jpg",
-            "image_mobile": "shopify://shop_images/Sectionals.jpg",
+            "image_mobile": "shopify://shop_images/outdoordining_mobile.jpg",
             "title": "Outdoor Dining",
             "url": "shopify://collections/sectional-couches-and-sofas"
           }
