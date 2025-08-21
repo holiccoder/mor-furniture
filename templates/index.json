@@ -582,7 +582,7 @@
         "desktop_content_alignment": "center",
         "show_text_box": true,
         "background_opacity": 0.5,
-        "color_scheme": "",
+        "color_scheme": "scheme-2",
         "stack_images_on_mobile": true,
         "mobile_content_alignment": "center",
         "show_text_below": true,
