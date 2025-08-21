@@ -91,7 +91,7 @@
 
   .banner--medium:not(.banner--adapt) {
     /* min-height: 56rem; */
-    min-height: 640px;
+    height: 640px;
   }
 
   .banner--large:not(.banner--adapt) {
