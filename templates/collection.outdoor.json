@@ -92,7 +92,7 @@
       "name": "Collection Products",
       "settings": {
         "heading": "Outdoor Lounge",
-        "collection": "outdoor-lounge-furniture",
+        "collection": "outdoor-furniture",
         "button_label": "View All",
         "button_url": "shopify://collections/outdoor-lounge-furniture",
         "desktop_slides": 4,
