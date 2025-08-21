@@ -54,10 +54,8 @@
                       </div>
                       <h3 class="ellipsis2">{{ card_product.title }}</h3>
                       <div class="shop_best-product_footer">
-                        <div class="shop_best-product_star">
-                          <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
-                            {{ card_product.metafields.judgeme.badge }}
-                          </div>
+                        <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
+                          {{ card_product.metafields.judgeme.badge }}
                         </div>
                         <div class="">
                           <div class="shop_best-product_price">{{ card_product.price | money }}</div>
@@ -81,10 +79,8 @@
                       </div>
                       <h3 class="ellipsis2">{{ block.settings.title | default: card_product.title }}</h3>
                       <div class="shop_best-product_footer">
-                        <div class="shop_best-product_star">
-                          <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
-                            {{ card_product.metafields.judgeme.badge }}
-                          </div>
+                        <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
+                          {{ card_product.metafields.judgeme.badge }}
                         </div>
                         <div class="">
                           <div class="shop_best-product_price">{{ card_product.price | money }}</div>
@@ -154,43 +150,44 @@
     background-color: #3c3c3c;
   }
   .widget-shop-best h3 {
-    font-size: 12px;
-    font-weight: 500;
-    margin: 2.6rem 0 0;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 19px 0 10px;
+    line-height: 1.3em;
     height: 32px;
-    color: #2B2B2B;
+    color: #434341;
     font-family: 'Avenir Next LT Pro', sans-serif;
   }
   .widget-shop-best .shop_best-product_footer {
     display: flex;
     gap: 1rem;
-    margin-top: 2px;
     padding-right: 1.4rem;
     flex-direction: column;
   }
   .widget-shop-best .shop_best-product_price {
-    font-size: 20px;
-    color: var(--main-color);
+    font-size: 16px;
+    color: #5B6E72;
     font-weight: 500;
-    line-height: 1;
+    line-height: 1.65;
     font-family: Montserrat, Montserrat, sans-serif;
   }
   .widget-shop-best .shop_best-product_button {
     display: inline-block;
-    font-size: 9px;
-    padding: 0.3rem 1.1rem;
-    line-height: 1;
-    margin-top: 0.6rem;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 5px 8px;
+    line-height: 1.65;
+    margin-top: 18px;
     text-align: center;
     text-decoration: none;
-    border-radius: 2px 2px 2px 2px;
-    color: var(--color-background-hex);
-    background-color: var(--color-foreground-hex);
+    border-radius: 4px;
+    color: #fff;
+    background-color: #35454E;
   }
   .widget-shop-best .jdgm-prev-badge .jdgm-star{
     color: #2B2B2B;
   }
-  .widget-shop-best .shop_best-product_star {
+  .widget-shop-best .jdgm-widget.jdgm-preview-badge {
     font-size: 1.2rem;
   }
   .widget-shop-best .jdgm-prev-badge__stars {
