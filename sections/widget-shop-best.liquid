@@ -82,7 +82,7 @@
                       <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
                         <img src="{{ image | image_url: width: 460 }}" alt="{{ block.settings.title | default: card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
                       </div>
-                      <h3 class="ellipsis2">{{ block.settings.title | default: card_product.title }}</h3>
+                      <h3 class="ellipsis3">{{ block.settings.title | default: card_product.title }}</h3>
                       <div class="shop_best-product_footer">
                         <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
                           {{ card_product.metafields.judgeme.badge }}
