@@ -268,12 +268,34 @@
       "blocks": {
         "product_grid_79mRiW": {
           "type": "product_grid",
+          "name": "Sofas Starting at $399",
           "settings": {
             "image": "shopify://shop_images/Group_96.svg",
             "title": "Sofas Starting at $399",
             "description": "Freshen Up Your Living Room With Our Stand-out Sofas.",
             "button_link": "",
             "button_text": "Shop Sofas"
+          }
+        },
+        "product_grid_erDYdc": {
+          "type": "product_grid",
+          "name": "Bedroom Starting at $175",
+          "settings": {
+            "image": "shopify://shop_images/Bedstarting_at175.svg",
+            "title": "Bedrooms Starting at $175",
+            "description": "Our Latest Trends In Stylish Bedrooms.",
+            "button_link": "shopify://collections/bedroom",
+            "button_text": "Shop Beds"
+          }
+        },
+        "product_grid_PwjThG": {
+          "type": "product_grid",
+          "settings": {
+            "image": "shopify://shop_images/diningstartingat99_f4b525ed-6f70-4e32-a88d-2bf8a878fcbe.svg",
+            "title": "Dining Tables Starting at $99",
+            "description": "Fresh Looks for Modern Dining Spaces.",
+            "button_link": "shopify://collections/accents",
+            "button_text": "Shop Dining"
           }
         },
         "product_grid_TrBeNa": {
@@ -298,26 +320,6 @@
             "button_text": "Shop Beds"
           }
         },
-        "product_grid_erDYdc": {
-          "type": "product_grid",
-          "settings": {
-            "image": "shopify://shop_images/Bedstarting_at175.svg",
-            "title": "Bedrooms Starting at $175",
-            "description": "Our Latest Trends In Stylish Bedrooms.",
-            "button_link": "shopify://collections/bedroom",
-            "button_text": "Shop Beds"
-          }
-        },
-        "product_grid_PwjThG": {
-          "type": "product_grid",
-          "settings": {
-            "image": "shopify://shop_images/diningstartingat99_f4b525ed-6f70-4e32-a88d-2bf8a878fcbe.svg",
-            "title": "Dining Tables Starting at $99",
-            "description": "Fresh Looks for Modern Dining Spaces.",
-            "button_link": "shopify://collections/accents",
-            "button_text": "Shop Dining"
-          }
-        },
         "product_grid_TMk4gJ": {
           "type": "product_grid",
           "disabled": true,
@@ -332,10 +334,10 @@
       },
       "block_order": [
         "product_grid_79mRiW",
-        "product_grid_TrBeNa",
-        "product_grid_TWPAwP",
         "product_grid_erDYdc",
         "product_grid_PwjThG",
+        "product_grid_TrBeNa",
+        "product_grid_TWPAwP",
         "product_grid_TMk4gJ"
       ],
       "settings": {
