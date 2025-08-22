@@ -148,13 +148,6 @@
     "widget_limited_sale_mGt7j4": {
       "type": "widget-limited-sale",
       "blocks": {
-        "header_UYRYD6": {
-          "type": "header",
-          "settings": {
-            "image": "shopify://shop_images/LimTime_LimitedTimeSales.jpg",
-            "url": "shopify://collections"
-          }
-        },
         "item_Nb7fbV": {
           "type": "item",
           "settings": {
@@ -210,17 +203,24 @@
             "title": "Accents",
             "url": "shopify://collections/accents"
           }
+        },
+        "header_UYRYD6": {
+          "type": "header",
+          "settings": {
+            "image": "shopify://shop_images/LimTime_LimitedTimeSales.jpg",
+            "url": "shopify://collections"
+          }
         }
       },
       "block_order": [
-        "header_UYRYD6",
         "item_Nb7fbV",
         "item_EWhXbF",
         "item_GaJKUw",
         "item_QQpbfX",
         "item_q6BHWQ",
         "item_QDGGBK",
-        "item_itPg9m"
+        "item_itPg9m",
+        "header_UYRYD6"
       ],
       "settings": {
         "heading": "LIMITED TIME SALES",
@@ -557,7 +557,7 @@
           "settings": {
             "image": "shopify://shop_images/ModernFarmhouse_Desktop.jpg",
             "title": "Modern Farmhouse",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/modern-farmhouse"
           }
         },
         "item_ME4GMz": {
@@ -565,7 +565,7 @@
           "settings": {
             "image": "shopify://shop_images/Transitional_Desktop.jpg",
             "title": "Transitional",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/transitional"
           }
         },
         "item_k8fKxm": {
@@ -573,7 +573,7 @@
           "settings": {
             "image": "shopify://shop_images/Traditional_Desktop.jpg",
             "title": "Traditional",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/traditional"
           }
         },
         "item_hKbzXp": {
@@ -581,7 +581,7 @@
           "settings": {
             "image": "shopify://shop_images/Contmporary_Desktop.jpg",
             "title": "Contemporary",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/contemporary"
           }
         },
         "item_VyQY7H": {
@@ -589,7 +589,7 @@
           "settings": {
             "image": "shopify://shop_images/Casual_Desktop.jpg",
             "title": "Casual",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/casual"
           }
         }
       },
