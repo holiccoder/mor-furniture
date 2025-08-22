@@ -4042,6 +4042,7 @@ common-swiper {
   left: 0;
   bottom: -20px;
   height: 3px;
+  cursor: pointer;
 }
 .swiper-scrollbar-drag {
   background-color: #3c3c3c;
