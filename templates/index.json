@@ -110,7 +110,7 @@
           "type": "item",
           "name": "Living Room",
           "settings": {
-            "image": "shopify://shop_images/LimTime_LivingRoom.jpg",
+            "image": "shopify://shop_images/LimitedTImeLivingRoom.jpg",
             "title": "Living Room",
             "url": "shopify://collections/living-room"
           }
