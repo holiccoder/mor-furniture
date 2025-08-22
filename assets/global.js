@@ -2706,3 +2706,36 @@ class ProductModalOpener extends HTMLElement {
   }
 }
 customElements.define('product-modal-opener', ProductModalOpener);
+
+const headerMenuPc = document.querySelector('header .header__inline-menu')
+if(headerMenuPc) {
+  const menuItems = headerMenuPc.querySelectorAll('details')
+
+  menuItems.forEach(item => {
+    const summary = item.querySelector('summary')
+    if (summary) {
+      summary.addEventListener('click', e => {
+        e.preventDefault()
+        const link = summary.getAttribute('data-href')
+        if (link) window.location.href = link
+      })
+    }
+    item.addEventListener('mouseenter', () => {
+      item.setAttribute('open', '');
+      const itemRect = item.getBoundingClientRect();
+      const headerRect = document.querySelector('.header-wrapper').getBoundingClientRect();
+      console.log('itemRect', itemRect)
+      if (itemRect.left > 900) {
+        item.querySelector('.mega-menu__content').style.left = 'auto';
+        item.querySelector('.mega-menu__content').style.right = `calc(100vw - ${itemRect.right}px)`;
+      } else {
+        item.querySelector('.mega-menu__content').style.left = '0';
+        item.querySelector('.mega-menu__content').style.right = 'auto';
+      }
+      item.querySelector('.mega-menu__content').style.top = (itemRect.top - headerRect.top) + itemRect.height - 1   + 'px';
+    });
+    item.addEventListener('mouseleave', () => {
+      item.removeAttribute('open')
+    });
+  });
+}
