@@ -108,6 +108,7 @@
       "blocks": {
         "item_Nb7fbV": {
           "type": "item",
+          "name": "Living Room",
           "settings": {
             "image": "shopify://shop_images/LimTime_LivingRoom.jpg",
             "title": "Living Room",
