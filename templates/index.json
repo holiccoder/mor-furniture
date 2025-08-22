@@ -109,7 +109,6 @@
         "item_DgCL7U": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/1.png",
             "title": "Easy To Shop",
             "description": "Available Online & In-store"
           }
@@ -117,7 +116,6 @@
         "item_zVhCTe": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/1.png",
             "title": "Community-Focused",
             "description": "Empowering Community"
           }
@@ -125,7 +123,6 @@
         "item_iw6zLF": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/1.png",
             "title": "Delivery Guarantee",
             "description": "Packages Delivered Safely"
           }
@@ -133,7 +130,6 @@
         "item_BFCwTB": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/1.png",
             "title": "Secure Checkout",
             "description": "Secure Payment and Privacy"
           }
