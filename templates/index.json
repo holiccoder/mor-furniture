@@ -117,6 +117,7 @@
         },
         "item_GaJKUw": {
           "type": "item",
+          "name": "Bedroom",
           "settings": {
             "image": "shopify://shop_images/LimitedTimeBed.jpg",
             "title": "Bedroom",
@@ -125,6 +126,7 @@
         },
         "item_QQpbfX": {
           "type": "item",
+          "name": "Dining Room",
           "settings": {
             "image": "shopify://shop_images/LimitedTime_LivingRoom.jpg",
             "title": "Dining Room",
@@ -133,6 +135,7 @@
         },
         "item_q6BHWQ": {
           "type": "item",
+          "name": "Mattresses",
           "settings": {
             "image": "shopify://shop_images/LimTime_Mattresses.jpg",
             "title": "Mattresses",
