@@ -162,6 +162,7 @@
         },
         "item_EWhXbF": {
           "type": "item",
+          "name": "Outdoor",
           "settings": {
             "image": "shopify://shop_images/LimitedTimeSales_Outdoor_Dektop.jpg",
             "title": "Outdoor",
