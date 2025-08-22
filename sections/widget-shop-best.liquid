@@ -52,7 +52,7 @@
                       <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: aspect_ratio }}%;">
                         <img src="{{ image | image_url: width: 460 }}" alt="{{ card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
                       </div>
-                      <h3 class="ellipsis2">{{ card_product.title }}</h3>
+                      <h3 class="ellipsis3">{{ card_product.title }}</h3>
                       <div class="shop_best-product_footer">
                         <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
                           {{ card_product.metafields.judgeme.badge }}
@@ -171,7 +171,6 @@
     font-weight: 700;
     margin: 19px 0 10px;
     line-height: 1.3em;
-    height: 72px;
     color: #434341;
     font-family: 'Avenir Next LT Pro', sans-serif;
   }
