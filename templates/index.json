@@ -103,48 +103,6 @@
         "accessibility_info": "Slideshow about our brand"
       }
     },
-    "widget_banner_cYwmnf": {
-      "type": "widget-banner",
-      "blocks": {
-        "item_DgCL7U": {
-          "type": "item",
-          "settings": {
-            "title": "Easy To Shop",
-            "description": "Available Online & In-store"
-          }
-        },
-        "item_zVhCTe": {
-          "type": "item",
-          "settings": {
-            "title": "Community-Focused",
-            "description": "Empowering Community"
-          }
-        },
-        "item_iw6zLF": {
-          "type": "item",
-          "settings": {
-            "title": "Delivery Guarantee",
-            "description": "Packages Delivered Safely"
-          }
-        },
-        "item_BFCwTB": {
-          "type": "item",
-          "settings": {
-            "title": "Secure Checkout",
-            "description": "Secure Payment and Privacy"
-          }
-        }
-      },
-      "block_order": [
-        "item_DgCL7U",
-        "item_zVhCTe",
-        "item_iw6zLF",
-        "item_BFCwTB"
-      ],
-      "settings": {
-        "title": ""
-      }
-    },
     "widget_limited_sale_mGt7j4": {
       "type": "widget-limited-sale",
       "blocks": {
@@ -836,37 +794,43 @@
         "item_ykB8qg": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/MLILY.jpg"
+            "image": "shopify://shop_images/MLILY.jpg",
+            "url": ""
           }
         },
         "item_74dGpV": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Sealy.jpg"
+            "image": "shopify://shop_images/Sealy.jpg",
+            "url": ""
           }
         },
         "item_3P7pwE": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Stearns_Foster.jpg"
+            "image": "shopify://shop_images/Stearns_Foster.jpg",
+            "url": ""
           }
         },
         "item_rWbUQF": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Tempur_Pedic.jpg"
+            "image": "shopify://shop_images/Tempur_Pedic.jpg",
+            "url": ""
           }
         },
         "item_Ldkffw": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/sleepmor.jpg"
+            "image": "shopify://shop_images/sleepmor.jpg",
+            "url": ""
           }
         },
         "item_YmimxU": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Sherwood.jpg"
+            "image": "shopify://shop_images/Sherwood.jpg",
+            "url": ""
           }
         }
       },
@@ -1151,7 +1115,6 @@
   "order": [
     "widget_header_collection_yh7jkE",
     "slideshow_y9E48k",
-    "widget_banner_cYwmnf",
     "widget_limited_sale_mGt7j4",
     "widget_shop_best_w3KDym",
     "widget_arrivals_zKXiGb",
