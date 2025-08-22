@@ -373,17 +373,9 @@
       "blocks": {
         "item_qGne7M": {
           "type": "item",
+          "name": "Living Room",
           "settings": {
             "image": "shopify://shop_images/Casper_Sofa_Chs_LF_Pony_Cream_1.png",
-            "title": "Living Room",
-            "url": "shopify://collections/living-room"
-          }
-        },
-        "item_EfhHAg": {
-          "type": "item",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Explore_LivingRoom.jpg",
             "title": "Living Room",
             "url": "shopify://collections/living-room"
           }
@@ -443,18 +435,27 @@
             "title": "Limited Time Sales",
             "url": "shopify://collections"
           }
+        },
+        "item_EfhHAg": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Explore_LivingRoom.jpg",
+            "title": "Living Room",
+            "url": "shopify://collections/living-room"
+          }
         }
       },
       "block_order": [
         "item_qGne7M",
-        "item_EfhHAg",
         "item_NDUUw3",
         "item_R4MgGn",
         "item_X9jLnh",
         "item_VH8Nae",
         "item_6yjQUt",
         "item_3zgC8R",
-        "item_zNMwBH"
+        "item_zNMwBH",
+        "item_EfhHAg"
       ],
       "settings": {
         "heading": "EXPLORE MORE BY CATEGORY",
