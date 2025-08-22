@@ -2774,7 +2774,8 @@ a.header__icon {
 }
 
 .header__icon {
-  color: rgb(var(--color-foreground));
+  /* color: rgb(var(--color-foreground)); */
+  color: #35454E;
 }
 
 .header__icon span {
