@@ -144,6 +144,7 @@
         },
         "item_QDGGBK": {
           "type": "item",
+          "name": "Reclining",
           "settings": {
             "image": "shopify://shop_images/LimTime_Reclining.jpg",
             "title": "Reclining",
@@ -152,6 +153,7 @@
         },
         "item_itPg9m": {
           "type": "item",
+          "name": "Accents",
           "settings": {
             "image": "shopify://shop_images/LimitedTimeAccents.png",
             "title": "Accents",
