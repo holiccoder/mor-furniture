@@ -115,18 +115,10 @@
             "url": "shopify://collections/living-room"
           }
         },
-        "item_EWhXbF": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/LimitedTimeSales_Outdoor_Dektop.jpg",
-            "title": "Outdoor",
-            "url": "shopify://collections/outdoor-furniture"
-          }
-        },
         "item_GaJKUw": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/LimTime_Bedroom.jpg",
+            "image": "shopify://shop_images/LimitedTimeBed.jpg",
             "title": "Bedroom",
             "url": "shopify://collections/bedroom"
           }
@@ -163,6 +155,14 @@
             "url": "shopify://collections/accents"
           }
         },
+        "item_EWhXbF": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/LimitedTimeSales_Outdoor_Dektop.jpg",
+            "title": "Outdoor",
+            "url": "shopify://collections/outdoor-furniture"
+          }
+        },
         "header_UYRYD6": {
           "type": "header",
           "settings": {
@@ -173,12 +173,12 @@
       },
       "block_order": [
         "item_Nb7fbV",
-        "item_EWhXbF",
         "item_GaJKUw",
         "item_QQpbfX",
         "item_q6BHWQ",
         "item_QDGGBK",
         "item_itPg9m",
+        "item_EWhXbF",
         "header_UYRYD6"
       ],
       "name": "Limited Time Sales",
