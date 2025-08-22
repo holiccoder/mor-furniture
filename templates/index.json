@@ -290,6 +290,7 @@
         },
         "product_grid_PwjThG": {
           "type": "product_grid",
+          "name": "Dining Starting at $99",
           "settings": {
             "image": "shopify://shop_images/diningstartingat99_f4b525ed-6f70-4e32-a88d-2bf8a878fcbe.svg",
             "title": "Dining Tables Starting at $99",
