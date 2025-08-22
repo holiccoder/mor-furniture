@@ -148,13 +148,6 @@
     "widget_limited_sale_mGt7j4": {
       "type": "widget-limited-sale",
       "blocks": {
-        "header_UYRYD6": {
-          "type": "header",
-          "settings": {
-            "image": "shopify://shop_images/LimTime_LimitedTimeSales.jpg",
-            "url": "shopify://collections"
-          }
-        },
         "item_Nb7fbV": {
           "type": "item",
           "settings": {
@@ -210,17 +203,24 @@
             "title": "Accents",
             "url": "shopify://collections/accents"
           }
+        },
+        "header_UYRYD6": {
+          "type": "header",
+          "settings": {
+            "image": "shopify://shop_images/LimTime_LimitedTimeSales.jpg",
+            "url": "shopify://collections"
+          }
         }
       },
       "block_order": [
-        "header_UYRYD6",
         "item_Nb7fbV",
         "item_EWhXbF",
         "item_GaJKUw",
         "item_QQpbfX",
         "item_q6BHWQ",
         "item_QDGGBK",
-        "item_itPg9m"
+        "item_itPg9m",
+        "header_UYRYD6"
       ],
       "settings": {
         "heading": "LIMITED TIME SALES",
