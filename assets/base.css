@@ -3987,7 +3987,10 @@ common-swiper {
     gap: 0.8rem;
     align-items: center;
   }
-
+  a {
+    color: #fff;
+    text-decoration: none;
+  }
   .svg-wrapper .icon {
     width: 2.8rem;
     height: 2.8rem;
