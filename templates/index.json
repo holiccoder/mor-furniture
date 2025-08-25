@@ -146,7 +146,7 @@
           "type": "item",
           "name": "Reclining",
           "settings": {
-            "image": "shopify://shop_images/LimTime_Reclining.jpg",
+            "image": "shopify://shop_images/LimitedTimeReclining.jpg",
             "title": "Reclining",
             "url": "shopify://collections/living-room-recliners"
           }
