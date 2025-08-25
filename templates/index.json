@@ -137,7 +137,7 @@
           "type": "item",
           "name": "Mattresses",
           "settings": {
-            "image": "shopify://shop_images/LimitedTimeMattress.png",
+            "image": "shopify://shop_images/LimitedTime_Mattress.jpg",
             "title": "Mattresses",
             "url": "shopify://collections/mattresses"
           }
