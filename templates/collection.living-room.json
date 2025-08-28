@@ -267,12 +267,12 @@
       "settings": {
         "image": "shopify://shop_images/Banner_Example_AmericanMade.jpg",
         "image_mobile": "shopify://shop_images/category_2_top_banner_f56b0483-a014-40f2-b5a5-a584aef35a79.jpg",
-        "title": "",
-        "title_font_size": 35,
+        "title": ".",
+        "title_font_size": 20,
         "description": "",
-        "content_position": "top",
+        "content_position": "bottom",
         "text_color": "#fffffc",
-        "show_title_wrapper": true
+        "show_title_wrapper": false
       }
     },
     "widget_more_links_rj69gj": {
