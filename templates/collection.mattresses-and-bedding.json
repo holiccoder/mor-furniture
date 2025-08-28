@@ -22,8 +22,8 @@
       "type": "widget-collection-banner",
       "name": "Collection Banner",
       "settings": {
-        "image": "shopify://shop_images/category_top_banner.jpg",
-        "image_mobile": "shopify://shop_images/category_top_banner_7ae0e758-49df-44bf-afc6-a385e24d2a0b.jpg",
+        "image": "shopify://shop_images/Mattress_Desktop_Banner.svg",
+        "image_mobile": "shopify://shop_images/mattress_mobile_banner.jpg",
         "title": "",
         "title_font_size": 40,
         "description": "",
@@ -380,6 +380,7 @@
       "name": "More Options",
       "settings": {
         "heading": "More Options By Style",
+        "slides_per_view_pc": 4,
         "heading_size": 30,
         "alignment": "center"
       }
