@@ -24,7 +24,7 @@
               "spaceBetween": 22
             },
             "1440": {
-              "slidesPerView": 4,
+              "slidesPerView": {{ section.settings.slides_per_view_pc }},
               "spaceBetween": 28
             }
           }
@@ -110,6 +110,16 @@
         "id": "heading", 
         "label": "Heading",
         "default": "MORE OPTIONS BY STYLE"
+      },
+      {
+        "type": "range",
+        "id": "slides_per_view_pc",
+        "label": "Slides Per View on PC",
+        "default": 4,
+        "min": 2,
+        "max": 8,
+        "step": 1,
+        "info": "Number of slides to show on desktop view(>=1440px)."
       },
       {
         "type": "range",
