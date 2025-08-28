@@ -1,0 +1,65 @@
+<div class="your-privacy-choices-pages">
+  <div class="your-privacy-choices-container">
+    <p class="your-privacy-choices-title">Your Privacy Choices</p>
+    <p class="your-privacy-choices-description">
+      Please use this form to opt-out of the sale of your personal information, pursuant to the California Consumer
+      Privacy Act. Please note, we do not sell our customer's information but in order to comply with CCPA, we'd like to
+      provide you with the option to remove your data.
+    </p>
+    <div class="ot-form-wrapper">
+      <iframe
+        src="https://privacyportal.onetrust.com/webform/64f8c417-6f42-429d-a47d-c74e496f3a6e/c1b9d69f-c82b-4cd9-8338-b7023ed4ed6d"
+        frameborder="0"
+      ></iframe>
+    </div>
+    <p class="your-privacy-choices-description">
+      By submitting this form, you will also be unsubscribing from our promotional emails.
+    </p>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Your Privacy Choices",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Your Privacy Choices"
+    }
+  ]
+}
+{% endschema %}
+{% style %}
+  .your-privacy-choices-pages {
+    max-width: 1230px;
+    margin: 0 auto;
+    color: #3d3d3d;
+  }
+  .your-privacy-choices-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 38px;
+    line-height: 1.2;
+    font-family: Figtree;
+    color: #3d3d3d;
+    text-align: center;
+  }
+  .your-privacy-choices-description {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 38px;
+  }
+  .ot-form-wrapper {
+    max-width: 750px;
+    height: 800px;
+    border: 1px solid #c0c2c7;
+    margin: auto;
+    margin-bottom: 38px;
+  }
+  .ot-form-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+{% endstyle %}
