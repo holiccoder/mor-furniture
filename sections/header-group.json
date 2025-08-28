@@ -31,7 +31,7 @@
         "color_scheme": "scheme-4",
         "guide_help_link": "shopify://pages/faq",
         "guide_store_link": "shopify://pages/store-locator",
-        "guide_delivery_link": "shopify://pages/delivery-information",
+        "guide_delivery_link": "shopify://pages/manager-order",
         "show_line_separator": true,
         "show_social": false,
         "enable_country_selector": false,
