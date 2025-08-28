@@ -1,33 +1,56 @@
 <div class="widget-content">
   <div class="page-width">
     <div class="content-wrapper">
-      {% for block in section.blocks %}
-        <div class="content-item">
-          <details open>
-            <summary>
+      {% assign first_block = section.blocks[0] %}
+      <div class="content-item">
+        <h2 class="content-title">{{ first_block.settings.title }}</h2>
+        <div class="content-body">{{ first_block.settings.body }}</div>
+      </div>
+
+      <details>
+        <summary>
+          <span class="more-text">Show More</span>
+          <span class="less-text">Show Less</span>
+        </summary>
+        <div>
+          {% for block in section.blocks %}
+            {% if forloop.index > 1 %}
+            <div class="content-item">
               <h2 class="content-title">{{ block.settings.title }}</h2>
-            </summary>
-            <div class="content-body">{{ block.settings.body }}</div>
-          </details>
+              <div class="content-body">{{ block.settings.body }}</div>
+            </div>
+            {% endif %}
+          {% endfor %}
         </div>
-      {% endfor %}
+      </details>
     </div>
   </div>
 </div>
 
 {% stylesheet 'scss' %}
   .widget-content {
-    ul {
-      line-height: 1.5em;
+    .less-text {
+      display: none;
+    }
+    details[open] .more-text {
+      display: none;
+    }
+    details[open] .less-text {
+      display: inline;
     }
     summary {
-      margin-bottom: 16px;
+      color: #35454e;
+      text-decoration: underline;
+      font-size: 16px;
+    }
+    ul {
+      line-height: 1.5em;
     }
     .content-item {
       margin-bottom: 32px;
     }
     .content-title {
-      margin: 0;
+      margin-bottom: 16px;
     }
     h2 {
       font-size: 14px;
