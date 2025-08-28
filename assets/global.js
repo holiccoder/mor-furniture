@@ -2724,7 +2724,7 @@ if(headerMenuPc) {
       item.setAttribute('open', '');
       const itemRect = item.getBoundingClientRect();
       const headerRect = document.querySelector('.header-wrapper').getBoundingClientRect();
-      console.log('itemRect', itemRect)
+      // console.log('itemRect', itemRect)
       if (itemRect.left > 900) {
         item.querySelector('.mega-menu__content').style.left = 'auto';
         item.querySelector('.mega-menu__content').style.right = `calc(100vw - ${itemRect.right}px)`;
