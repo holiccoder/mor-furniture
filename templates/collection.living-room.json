@@ -265,11 +265,11 @@
       "type": "widget-collection-banner",
       "name": "Collection Banner",
       "settings": {
-        "image": "shopify://shop_images/category_2_top_banner.jpg",
+        "image": "shopify://shop_images/Banner_Example_AmericanMade.jpg",
         "image_mobile": "shopify://shop_images/category_2_top_banner_f56b0483-a014-40f2-b5a5-a584aef35a79.jpg",
-        "title": "Get Customer Series",
+        "title": "",
         "title_font_size": 35,
-        "description": "Discover the latest trends and styles from our local design",
+        "description": "",
         "content_position": "top",
         "text_color": "#fffffc",
         "show_title_wrapper": true
@@ -414,6 +414,7 @@
       "name": "More Options",
       "settings": {
         "heading": "More Options By Style",
+        "slides_per_view_pc": 4,
         "heading_size": 30,
         "alignment": "center"
       }
