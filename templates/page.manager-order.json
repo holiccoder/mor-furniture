@@ -32,7 +32,7 @@
         "heading_wzFq4U": {
           "type": "heading",
           "settings": {
-            "heading": "Confirm/Adjust Your Delivery Time",
+            "heading": "Confirm or Reschedule Your Delivery or Pickup",
             "font_size": 32
           }
         },
@@ -103,14 +103,14 @@
         "heading_b97YVF": {
           "type": "heading",
           "settings": {
-            "heading": "Track Your Delivery Progress & ETA",
+            "heading": "Track Your Delivery",
             "font_size": 32
           }
         },
         "subheading_qncypC": {
           "type": "subheading",
           "settings": {
-            "subheading": "On your furniture delivery day, input your details to track the real-timelocation of the delivery truck and its estimated arrival time.",
+            "subheading": "On the day of your furniture delivery, enter your information below to track the location of your delivery truck and estimated time of arrival.",
             "font_size": 16
           }
         },
@@ -133,8 +133,8 @@
         "text_tLrrgQ": {
           "type": "text",
           "settings": {
-            "text": "Can't find your customer code?",
-            "text1": "Text Support: 866-466-7435.",
+            "text": "",
+            "text1": "For more information, TEXT customer service at 866-466-7435.",
             "link_text": "",
             "link": "",
             "font_size": 14
