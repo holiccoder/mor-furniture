@@ -11,13 +11,20 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "your_privacy_choices_pages_MA889e": {
+      "type": "your-privacy-choices-pages",
+      "name": "Your Privacy Choices",
+      "settings": {}
     }
   },
   "order": [
-    "main"
+    "main",
+    "your_privacy_choices_pages_MA889e"
   ]
 }
