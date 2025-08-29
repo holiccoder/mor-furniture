@@ -583,6 +583,7 @@
       ],
       "settings": {
         "heading": "Shop by Style",
+        "slides_per_view_pc": 4,
         "heading_size": 34,
         "alignment": "center"
       }
@@ -764,6 +765,7 @@
       "blocks": {
         "heading_yyFthr": {
           "type": "heading",
+          "disabled": true,
           "settings": {
             "heading": "Guest Designer Series",
             "heading_size": "h1"
@@ -771,6 +773,7 @@
         },
         "text_LErUJy": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "Discover the latest trends and styles from our local design partners.",
             "text_style": "body"
@@ -780,7 +783,7 @@
           "type": "buttons",
           "settings": {
             "button_label_1": "Read The Blog",
-            "button_link_1": "shopify://pages/store-locator",
+            "button_link_1": "shopify://pages/sleepmor",
             "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
@@ -793,10 +796,9 @@
         "text_LErUJy",
         "buttons_76TG6B"
       ],
-      "disabled": true,
       "settings": {
-        "image": "shopify://shop_images/20241218173747_2x_73a9c80e-4534-47e7-9a3c-17c4e6f6be5e.png",
-        "image_mobile": "shopify://shop_images/20241218141700_2x_dd5ced61-97f3-4c45-8fdb-c69a39b7748c.png",
+        "image": "shopify://shop_images/sleepmor-banner_070b5d39-15b0-466a-8d70-c1ba5247e362.jpg",
+        "image_mobile": "shopify://shop_images/sleepmor-banner-mobile.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
