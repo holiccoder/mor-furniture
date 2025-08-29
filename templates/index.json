@@ -820,14 +820,14 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/MLILY.jpg",
-            "url": ""
+            "url": "shopify://pages/mlily-mattresses"
           }
         },
         "item_74dGpV": {
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/Sealy.jpg",
-            "url": ""
+            "url": "shopify://pages/sealy-mattresses"
           }
         },
         "item_3P7pwE": {
@@ -841,21 +841,21 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/Tempur_Pedic.jpg",
-            "url": ""
+            "url": "shopify://pages/tempur-pedic-mattresses"
           }
         },
         "item_Ldkffw": {
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/sleepmor.jpg",
-            "url": ""
+            "url": "shopify://pages/sleepmor"
           }
         },
         "item_YmimxU": {
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/Sherwood.jpg",
-            "url": ""
+            "url": "shopify://pages/sherwood-mattresses"
           }
         }
       },
