@@ -15,7 +15,7 @@
 
     <!-- 查看职位按钮 -->
     <div class="careers-button-container">
-      <a href="#" class="careers-button">See Job Postings</a>
+      <a href="{{ section.settings.url | default: '#' }}" class="careers-button"> See Job Postings </a>
     </div>
 
     <!-- 员工推荐计划信息框 -->
@@ -72,7 +72,7 @@
       </div>
 
       <div class="why-work-button-container">
-        <a href="#" class="why-work-button">See Job Postings</a>
+        <a href="{{ section.settings.url | default: '#' }}" class="why-work-button"> See Job Postings </a>
       </div>
     </div>
   </div>
@@ -80,7 +80,13 @@
 {% schema %}
 {
   "name": "Careers Page",
-  "settings": [],
+  "settings": [
+    {
+      "type": "text",
+      "id": "url",
+      "label": "URL"
+    }
+  ],
   "presets": [
     {
       "name": "Careers Page"
