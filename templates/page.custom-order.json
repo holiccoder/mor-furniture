@@ -16,9 +16,27 @@
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "custom_order_header_kAVz9d": {
+      "type": "custom-order-header",
+      "name": "Custom Order Header",
+      "settings": {
+        "title": "Custom Order",
+        "image": "shopify://shop_images/Desktop_LP_TB.jpg",
+        "description": "The ball is in your court! These collections are completely customizable with your choice of fabrics, seat composition, and orientation so that you can get furniture that works perfectly for your home. Choose a style and make it your own with a wide variety of looks and layouts."
+      }
+    },
+    "custom_order_shop_by_collection_4CHUKC": {
+      "type": "custom-order-shop-by-collection",
+      "name": "Custom Order Shop by Collection",
+      "settings": {
+        "title": "Shop by Collection"
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "custom_order_header_kAVz9d",
+    "custom_order_shop_by_collection_4CHUKC"
   ]
 }
