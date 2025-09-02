@@ -64,12 +64,38 @@
             "body_color": "Dexter Golden // Accent Color: Dexter Golden",
             "order": 5
           }
+        },
+        "collection_3zFjfi": {
+          "type": "collection",
+          "settings": {
+            "title": "Catamaran",
+            "anchor_image": "shopify://shop_images/catamaran-lg-bellvue-sand.png",
+            "description": "<p>Form and function define the Catamaran<br/>collection, but it's nothing short of beautiful.</p>",
+            "image": "shopify://shop_images/Desktop_LP_Catamaran.jpg",
+            "collection": "1058",
+            "body_color": "Pasha Wave // Accent Color: Navarre Oyster",
+            "order": 4
+          }
+        },
+        "collection_YnFRPJ": {
+          "type": "collection",
+          "settings": {
+            "title": "Oracle",
+            "anchor_image": "shopify://shop_images/oracle-lg-bellvue-sand.png",
+            "description": "<p>The Casper collection is perfect for</p><p>your modern living space. </p><p>Stylish designs with luxurious pieces<br/>that offer ample seating.<br/><br/></p>",
+            "image": "shopify://shop_images/Oracle_Custom_Header.jpg",
+            "collection": "1058",
+            "body_color": "Dexter Golden // Accent Color: Dexter Golden",
+            "order": 1
+          }
         }
       },
       "block_order": [
         "collection_h6ThR6",
         "collection_Rwditw",
-        "collection_Jw3t69"
+        "collection_Jw3t69",
+        "collection_3zFjfi",
+        "collection_YnFRPJ"
       ],
       "name": "Custom Order Shop by Collection",
       "settings": {
