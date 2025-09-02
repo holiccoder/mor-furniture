@@ -37,7 +37,7 @@
             "description": "<p>Overstuffed and full of comfort, the Bermuda<br/>collection is where you'll want to rest your head.</p>",
             "image": "shopify://shop_images/Desktop_LP_Bermuda.jpg",
             "collection": "1058",
-            "body_color": "Gravity Oyster // Accent Color: Breezie Marine",
+            "body_color": "Body Color: Gravity Oyster // Accent Color: Breezie Marine",
             "order": 2
           }
         },
@@ -49,7 +49,7 @@
             "description": "<p>A contemporary design and detailed piping<br/>enhance the natural beauty of the Brazil collection.</p>",
             "image": "shopify://shop_images/Desktop_LP_Brazil.jpg",
             "collection": "1058",
-            "body_color": "Current Charcoal // Accent Color: Potion Pepper",
+            "body_color": "Body Color: Current Charcoal // Accent Color: Potion Pepper",
             "order": 3
           }
         },
@@ -61,7 +61,7 @@
             "description": "<p>The Casper collection is perfect for</p><p>your modern living space. </p><p>Stylish designs with luxurious pieces<br/>that offer ample seating.<br/><br/></p>",
             "image": "shopify://shop_images/Desktop_LP_Casper.jpg",
             "collection": "1058",
-            "body_color": "Dexter Golden // Accent Color: Dexter Golden",
+            "body_color": "Body Color: Body Color: Dexter Golden // Accent Color: Dexter Golden",
             "order": 5
           }
         },
@@ -73,7 +73,7 @@
             "description": "<p>Form and function define the Catamaran<br/>collection, but it's nothing short of beautiful.</p>",
             "image": "shopify://shop_images/Desktop_LP_Catamaran.jpg",
             "collection": "1058",
-            "body_color": "Pasha Wave // Accent Color: Navarre Oyster",
+            "body_color": "Body Color: Pasha Wave // Accent Color: Navarre Oyster",
             "order": 4
           }
         },
@@ -85,7 +85,7 @@
             "description": "<p>With sleek and modern styling, this collection<br/>is perfect for contemporary homes.</p>",
             "image": "shopify://shop_images/Oracle_Custom_Header.jpg",
             "collection": "1058",
-            "body_color": "Curious Silver Pine // Accent Color: Bandito Cerulean",
+            "body_color": "Body Color: Curious Silver Pine // Accent Color: Bandito Cerulean",
             "order": 1
           }
         }
