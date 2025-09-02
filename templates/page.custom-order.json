@@ -82,10 +82,10 @@
           "settings": {
             "title": "Oracle",
             "anchor_image": "shopify://shop_images/oracle-lg-bellvue-sand.png",
-            "description": "<p>The Casper collection is perfect for</p><p>your modern living space. </p><p>Stylish designs with luxurious pieces<br/>that offer ample seating.<br/><br/></p>",
+            "description": "<p>With sleek and modern styling, this collection<br/>is perfect for contemporary homes.</p>",
             "image": "shopify://shop_images/Oracle_Custom_Header.jpg",
             "collection": "1058",
-            "body_color": "Dexter Golden // Accent Color: Dexter Golden",
+            "body_color": "Curious Silver Pine // Accent Color: Bandito Cerulean",
             "order": 1
           }
         }
