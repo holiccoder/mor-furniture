@@ -4292,7 +4292,12 @@ common-swiper {
   color: #344054;
   font-size: 34px;
 }
-
+.custom-page-width {
+  width: 1270px;
+  padding: 0 15px;
+  margin: 0 auto;
+  color: #3d3d3d;
+}
 @media screen and (min-width: 1440px) and (max-width: 1799px) {
   .section-title2 {
       font-size: 25px;
@@ -4302,6 +4307,12 @@ common-swiper {
 @media screen and (max-width: 1439px) {
   .section-title2 {
       font-size: 19px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .custom-page-width {
+    width: 100%;
+    padding: 0 15px;
   }
 }
 

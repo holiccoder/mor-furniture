@@ -1,0 +1,76 @@
+<div class="custom-order-header">
+  <div class="custom-order-header__inner custom-page-width">
+    <div class="custom-order-header__title">
+      <p>{{ section.settings.title }}</p>
+    </div>
+    <div class="custom-order-header__image">
+      {% if section.settings.image != blank %}
+        {{
+          section.settings.image
+          | image_url: width: 1920
+          | image_tag:
+            loading: 'lazy',
+            sizes: '(max-width: 768px) 100vw, 1920px',
+            widths: '375, 550, 750, 1100, 1500, 1920'
+        }}
+      {% endif %}
+    </div>
+    <div class="custom-order-header__description">
+      {{ section.settings.description }}
+    </div>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Custom Order Header",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "text",
+      "id": "description",
+      "label": "Description"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Order Header",
+      "category": "Custom Order"
+    }
+  ]
+}
+{% endschema %}
+{% stylesheet 'scss' %}
+  .custom-order-header {
+    .custom-order-header__title {
+      font-size: 36px;
+      margin-bottom: 15px;
+      margin-top: 30px;
+      font-family: Figtree;
+      font-weight: 700;
+      p {
+        margin: 0;
+      }
+    }
+    .custom-order-header__image {
+      margin-bottom: 30px;
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+    .custom-order-header__description {
+      text-align: center;
+      font-size: 18px;
+      color: #3d3d3d;
+    }
+  }
+{% endstylesheet %}

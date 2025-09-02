@@ -1,0 +1,254 @@
+<div class="custom-order-shop-by-collection">
+  <div class="custom-order-shop-by-collection__inner custom-page-width">
+    <div class="custom-order-shop-by-collection__title">
+      <p>{{ section.settings.title }}</p>
+    </div>
+    <div class="custom-order-shop-by-collection__anchors">
+      <div class="custom-order-shop-by-collection__anchor-title">
+        <p>{{ section.settings.anchor_title }}</p>
+      </div>
+      <div class="custom-order-shop-by-collection__anchors-wrapper">
+        {% for block in section.blocks %}
+          <div class="custom-order-shop-by-collection__anchor">
+            <div class="custom-order-shop-by-collection__anchor-image">
+              {% if block.settings.anchor_image != blank %}
+                {{
+                  block.settings.anchor_image
+                  | image_url: width: 750
+                  | image_tag: loading: 'lazy', sizes: '(max-width: 768px) 100vw, 500px', widths: '375, 550, 750'
+                }}
+              {% endif %}
+            </div>
+            <p class="item-title">{{ block.settings.title }}</p>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="custom-order-shop-by-collection__collections-wrapper">
+      {% for block in section.blocks %}
+        <div
+          class="custom-order-shop-by-collection__collection"
+          style="--order: {{ block.settings.order }};"
+          id="{{ block.settings.title }}"
+        >
+          <div
+            class="collection-header"
+            style="background-image: url('{{ block.settings.image | image_url: width: 1920 }}');"
+          >
+            <div class="collection-header__content">
+              <p class="collection-header__title">{{ block.settings.title }}</p>
+              <div class="collection-header__description">
+                {{ block.settings.description }}
+              </div>
+            </div>
+          </div>
+          {% if block.settings.body_color != blank %}
+            <p class="body-color">
+              <i>Body Color:{{ block.settings.body_color }}</i>
+            </p>
+          {% endif %}
+          <div class="collection-body">
+            <div class="collection-body__content">
+              {% assign products = block.settings.collection.products %}
+              {% for product in products %}
+                <div class="collection-body__product">
+                  <div class="collection-body__product-image">
+                    {% if product.metafields.custom.gif != blank %}
+                      {{ product.metafields.custom.gif | image_url: width: 496 | image_tag }}
+                    {% else %}
+                      {{ product.featured_image | image_url: width: 496 | image_tag }}
+                    {% endif %}
+                  </div>
+                  <p class="collection-body__product-title">{{ product.title }}-Custom Order</p>
+                  <p class="collection-body__product-price">
+                    <span class="price">{{ product.price | money }}</span>
+                    {% if product.compare_at_price > product.price %}
+                      <span class="compare-price">{{ product.compare_at_price | money }}</span>
+                    {% endif %}
+                  </p>
+                </div>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Shop by Collection",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Shop by Collection"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Collection",
+      "type": "collection",
+      "settings": [
+        {
+          "type": "header",
+          "content": "Collection Title"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "image_picker",
+          "id": "anchor_image",
+          "label": "Anchor Image"
+        },
+        {
+          "type": "header",
+          "content": "Collection Content"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        },
+        {
+          "type": "text",
+          "id": "body_color",
+          "label": "Body Color"
+        },
+        {
+          "type": "number",
+          "id": "order",
+          "label": "Order"
+        }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Custom Order Shop by Collection", "category": "Custom Order" }]
+}
+{% endschema %}
+{% stylesheet 'scss' %}
+  .custom-order-shop-by-collection {
+    color: #3d3d3d;
+    p {
+      margin: 0;
+    }
+    .custom-order-shop-by-collection__title {
+      font-size: 24px;
+      font-weight: 700;
+      font-family: Figtree;
+    }
+    .body-color {
+      text-align: right;
+      font-size: 12px;
+      margin-bottom: 15px;
+      linn-height: 25px;
+    }
+    .custom-order-shop-by-collection__anchors-wrapper {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 20px;
+      justify-items: stretch;
+      margin-bottom: 40px;
+      .custom-order-shop-by-collection__anchor {
+        border: 1px solid #ccc;
+        text-align: center;
+      }
+      .item-title {
+        font-size: 16px;
+        color: #333;
+        font-weight: 700;
+        font-family: Figtree;
+        margin-top: 0;
+      }
+      img {
+        height: auto;
+        width: 100%;
+      }
+    }
+    .custom-order-shop-by-collection__collections-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      .custom-order-shop-by-collection__collection {
+        order: var(--order);
+      }
+      .collection-header {
+        height: 450px;
+        position: relative;
+        background-size: cover;
+        .collection-header__content {
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          padding: 15px;
+          color: #687689;
+          font-size: 20px;
+          .collection-header__title {
+            font-size: 36px;
+            font-weight: 700;
+            font-family: Figtree;
+            color: #3d3d3d;
+          }
+          .collection-header__description {
+            line-height: 26px;
+          }
+        }
+      }
+    }
+    .collection-body {
+      margin-top: 30px;
+    }
+    .collection-body__content {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      .collection-body__product {
+        min-height: 210px;
+        max-width: 248px;
+        .collection-body__product-image {
+          height: 150px;
+          img {
+            height: 100%;
+            width: 100%;
+          }
+        }
+        .collection-body__product-title {
+          font-size: 14px;
+          color: #000;
+          font-weight: 700;
+          font-family: Figtree;
+          text-align: center;
+        }
+        .collection-body__product-price {
+          text-align: center;
+          color: #6e6e6e;
+          font-size: 18px;
+          font-weight: 400;
+          > span {
+            font-size: 18px;
+          }
+          .price {
+            color: #007ea8;
+          }
+          .compare-price {
+            text-decoration: line-through;
+          }
+        }
+      }
+    }
+  }
+{% endstylesheet %}
