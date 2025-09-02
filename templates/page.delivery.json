@@ -49,6 +49,7 @@
         "title_mNVqJM",
         "description_dgJaCz"
       ],
+      "disabled": true,
       "name": "Delivery Description",
       "settings": {
         "mobile_background_color": "",
@@ -130,6 +131,7 @@
         "heading_DqRirc",
         "text_9D8BPe"
       ],
+      "disabled": true,
       "custom_css": [],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
