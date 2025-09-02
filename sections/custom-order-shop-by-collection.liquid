@@ -79,13 +79,15 @@
                       {{ product.featured_image | image_url: width: 496 | image_tag }}
                     {% endif %}
                   </div>
-                  <p class="collection-body__product-title">{{ product.title }}-Custom Order</p>
-                  <p class="collection-body__product-price">
-                    <span class="price">{{ product.price | money }}</span>
-                    {% if product.compare_at_price > product.price %}
-                      <span class="compare-price">{{ product.compare_at_price | money }}</span>
-                    {% endif %}
-                  </p>
+                  <div class="collection-body__product-content">
+                    <p class="collection-body__product-title">{{ product.title }}-Custom Order</p>
+                    <p class="collection-body__product-price">
+                      <span class="price">{{ product.price | money }}</span>
+                      {% if product.compare_at_price > product.price %}
+                        <span class="compare-price">{{ product.compare_at_price | money }}</span>
+                      {% endif %}
+                    </p>
+                  </div>
                 </div>
               {% endfor %}
             </div>
@@ -256,12 +258,18 @@
       .collection-body__product {
         min-height: 210px;
         max-width: 248px;
+        display: flex;
+        flex-direction: column;
         .collection-body__product-image {
           height: 150px;
+          flex: 1;
           img {
             height: 100%;
             width: 100%;
           }
+        }
+        .collection-body__product-content {
+          margin-top: auto;
         }
         .collection-body__product-title {
           font-size: 14px;
