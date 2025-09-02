@@ -214,7 +214,7 @@
       "type": "delivery-rate-table",
       "name": "Delivery Rate Table",
       "settings": {
-        "first_table_title": "Standard Delivery Rates",
+        "first_table_title": "Standard White Glove Delivery Rates",
         "first_table_content": "Mattress $1499|Free,\nUnder $399.99|$59.99,\n$400.00 - $699.99|$59.99,\n$700.00 - $999.99|$59.99,\n$1000.00 - $1299.9|$59.99,\n$1300.00 - $1499.9|$59.99,\n$1500.00 - $1799.9|$59.99,\n$2000.00 - $2499.9|$59.99,\n$2500.00 - $2999.9|$59.99,\n$3000.00 +|$59.99",
         "second_table_title": "Distance from Warehouse",
         "third_table_title": "Distance from Showroom",
