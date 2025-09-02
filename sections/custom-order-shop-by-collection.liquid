@@ -263,6 +263,7 @@
         .collection-body__product-image {
           height: 150px;
           flex: 1;
+          flex: 0 0 150px;
           img {
             height: 100%;
             width: 100%;
@@ -277,6 +278,7 @@
           font-weight: 700;
           font-family: Figtree;
           text-align: center;
+          margin-bottom: 5px;
         }
         .collection-body__product-price {
           text-align: center;
@@ -288,6 +290,7 @@
           }
           .price {
             color: #007ea8;
+            font-weight: 400;
           }
           .compare-price {
             text-decoration: line-through;
@@ -329,6 +332,9 @@
       }
       .collection-body__content {
         grid-template-columns: repeat(2, 1fr);
+      }
+      .collection-body__product-price > span {
+        display: block;
       }
     }
   }
