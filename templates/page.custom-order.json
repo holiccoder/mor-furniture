@@ -23,6 +23,7 @@
       "settings": {
         "title": "Custom Order",
         "image": "shopify://shop_images/Desktop_LP_TB.jpg",
+        "image_mobile": "shopify://shop_images/Mobile_LP_TB.jpg",
         "description": "The ball is in your court! These collections are completely customizable with your choice of fabrics, seat composition, and orientation so that you can get furniture that works perfectly for your home. Choose a style and make it your own with a wide variety of looks and layouts."
       }
     },
@@ -36,6 +37,7 @@
             "anchor_image": "shopify://shop_images/bermuda-lg-bellvue-sand.png",
             "description": "<p>Overstuffed and full of comfort, the Bermuda<br/>collection is where you'll want to rest your head.</p>",
             "image": "shopify://shop_images/Desktop_LP_Bermuda.jpg",
+            "image_mobile": "shopify://shop_images/Mobile_LP_Bermuda.jpg",
             "collection": "1058",
             "body_color": "Body Color: Gravity Oyster // Accent Color: Breezie Marine",
             "order": 2
@@ -48,6 +50,7 @@
             "anchor_image": "shopify://shop_images/brazil-lg-bellvue-sand.png",
             "description": "<p>A contemporary design and detailed piping<br/>enhance the natural beauty of the Brazil collection.</p>",
             "image": "shopify://shop_images/Desktop_LP_Brazil.jpg",
+            "image_mobile": "shopify://shop_images/Mobile_LP_Brazil.jpg",
             "collection": "1058",
             "body_color": "Body Color: Current Charcoal // Accent Color: Potion Pepper",
             "order": 3
@@ -60,6 +63,7 @@
             "anchor_image": "shopify://shop_images/casper-lg-bellvue-sand.png",
             "description": "<p>The Casper collection is perfect for</p><p>your modern living space. </p><p>Stylish designs with luxurious pieces<br/>that offer ample seating.<br/><br/></p>",
             "image": "shopify://shop_images/Desktop_LP_Casper.jpg",
+            "image_mobile": "shopify://shop_images/Mobile_HP_Casper.jpghttps___morfurniture.canto.com_direct_image_rt98e021f92aj4s5j9kjc7e73u_oGGWQf44wtg1O4xd6HsmFx8SGVI_original_content-type_image_jpeg_Mobile_HP_Casper.jpg",
             "collection": "1058",
             "body_color": "Body Color: Dexter Golden // Accent Color: Dexter Golden",
             "order": 5
@@ -72,6 +76,7 @@
             "anchor_image": "shopify://shop_images/catamaran-lg-bellvue-sand.png",
             "description": "<p>Form and function define the Catamaran<br/>collection, but it's nothing short of beautiful.</p>",
             "image": "shopify://shop_images/Desktop_LP_Catamaran.jpg",
+            "image_mobile": "shopify://shop_images/Mobile_LP_Catamaran.jpg",
             "collection": "1058",
             "body_color": "Body Color: Pasha Wave // Accent Color: Navarre Oyster",
             "order": 4
@@ -84,6 +89,7 @@
             "anchor_image": "shopify://shop_images/oracle-lg-bellvue-sand.png",
             "description": "<p>With sleek and modern styling, this collection<br/>is perfect for contemporary homes.</p>",
             "image": "shopify://shop_images/Oracle_Custom_Header.jpg",
+            "image_mobile": "shopify://shop_images/Mobile_LP_Oracle.jpg",
             "collection": "1058",
             "body_color": "Body Color: Curious Silver Pine // Accent Color: Bandito Cerulean",
             "order": 1
