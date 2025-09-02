@@ -311,7 +311,7 @@
       "type": "delivery-banner",
       "name": "Delivery Banner",
       "settings": {
-        "desktop_image": "shopify://shop_images/deliverypage_desktop.jpg",
+        "desktop_image": "shopify://shop_images/deliverypage_desktop_a98d82fd-18ea-42b7-9db0-825aef14b790.jpg",
         "mobile_image": "shopify://shop_images/20241218173747_2x_9351c8d6-7386-41c9-82c9-2568d617e906.png"
       }
     },
