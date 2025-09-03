@@ -1,0 +1,34 @@
+<header-zipcode-locator class="header-zipcode-locator">
+    <div class="header-zipcode-locator__title">Your Closet Mor</div>
+    <div class="header-zipcode-locator__result">
+        <details>
+            <summary class="header-zipcode-locator__result--summary">
+                <span class="header-zipcode-locator__result--empty">Please Enter Zip Code</span>
+                <span class="header-zipcode-locator__result--icon">
+                    {{ 'icon-arrow-down.svg' | inline_asset_content }}
+                </span>
+            </summary>
+            <div class="header-zipcode-locator__result--dropdown">
+                <form method="get" action="/" class="header-zipcode-locator__form" role="search">
+                    <div class="header-zipcode-locator__form--title">Change Your Location</div>
+                    
+                    <div class="header-zipcode-locator__form--wrapper">
+                        <input
+                        type="search"
+                        name="q"
+                        class="header-zipcode-locator__input"
+                        placeholder="Enter Zip Code"
+                        aria-label="Search"
+                        autocomplete="off"
+                        />
+                        <button type="submit" class="button" aria-label="Submit Zip Code">GO</button>
+                    </div>
+                    <div>Outside of delivery area.</div>
+                    <a class="button" href="/pages/store-locator">FIND A STORE</a>
+                    {{ 'icon-close-small.svg' | inline_asset_content }}
+                </form>
+                <div class="overlay"> </div>
+            </div>
+        </details>
+    </div>
+</header-zipcode-locator>

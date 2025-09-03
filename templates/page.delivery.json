@@ -21,7 +21,7 @@
       "type": "delivery-banner",
       "name": "Delivery Banner",
       "settings": {
-        "desktop_image": "shopify://shop_images/furniture-delivery-service.jpg",
+        "desktop_image": "shopify://shop_images/Delivery_Hero_Desktop.jpg",
         "mobile_image": "shopify://shop_images/furniture-delivery-service_2x_d5f2a844-0525-4657-a3ad-6b97fa7cae42.png"
       }
     },
@@ -49,6 +49,7 @@
         "title_mNVqJM",
         "description_dgJaCz"
       ],
+      "disabled": true,
       "name": "Delivery Description",
       "settings": {
         "mobile_background_color": "",
@@ -130,6 +131,7 @@
         "heading_DqRirc",
         "text_9D8BPe"
       ],
+      "disabled": true,
       "custom_css": [],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
@@ -212,7 +214,7 @@
       "type": "delivery-rate-table",
       "name": "Delivery Rate Table",
       "settings": {
-        "first_table_title": "Standard Delivery Rates",
+        "first_table_title": "Standard White Glove Delivery Rates",
         "first_table_content": "Mattress $1499|Free,\nUnder $399.99|$59.99,\n$400.00 - $699.99|$59.99,\n$700.00 - $999.99|$59.99,\n$1000.00 - $1299.9|$59.99,\n$1300.00 - $1499.9|$59.99,\n$1500.00 - $1799.9|$59.99,\n$2000.00 - $2499.9|$59.99,\n$2500.00 - $2999.9|$59.99,\n$3000.00 +|$59.99",
         "second_table_title": "Distance from Warehouse",
         "third_table_title": "Distance from Showroom",
@@ -311,7 +313,7 @@
       "type": "delivery-banner",
       "name": "Delivery Banner",
       "settings": {
-        "desktop_image": "shopify://shop_images/20241218173747_2x_44c62f5c-e51e-4976-bd77-e88287a37234.png",
+        "desktop_image": "shopify://shop_images/deliverypage_desktop_a98d82fd-18ea-42b7-9db0-825aef14b790.jpg",
         "mobile_image": "shopify://shop_images/20241218173747_2x_9351c8d6-7386-41c9-82c9-2568d617e906.png"
       }
     },
@@ -402,7 +404,7 @@
       "settings": {
         "show_device": "desktop",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/456686357_525657963440839_7304822068147718737_n_2x_890e3450-d0d9-4c29-922d-a4cc18aff205.png",
+        "image": "shopify://shop_images/deliverypage2_desktop2.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -465,7 +467,7 @@
       "name": "Delivery Prepare",
       "settings": {
         "title": "How to Prepare for Delivery",
-        "subtitle": "There are 4 Simple Steps you need to work with us !",
+        "subtitle": "There are 4 Simple Steps you need to work with us",
         "footer_text": "We want you to love your new furniture. Please check it for any defects or damage. If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home."
       }
     },
