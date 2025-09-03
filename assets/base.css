@@ -2433,7 +2433,7 @@ countdown-timer + .announcement-bar__link {
   .announcement-bar__link {
     justify-content: center;
   }
-  countdown-timer + .announcement-bar__link {
+  countdown-timer:not([style="display: none;"]) + .announcement-bar__link {
     justify-content: flex-end;
   }
 }
