@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
@@ -146,7 +147,7 @@
         "card_LWeY8t": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/Mor_Furniture_stores_financing_silver_credit_card_2x_bf1bb817-9257-44b9-9cea-a38fa38f0af3.png",
+            "card_image": "shopify://shop_images/morfurniture_creditcard.jpg",
             "title": "Mor Furniture Silver Card",
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony or the Mor Furniture for Less Credit Card</li></ul>",
