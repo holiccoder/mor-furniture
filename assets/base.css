@@ -2557,7 +2557,7 @@ countdown-timer + .announcement-bar__link {
   font-size: 15px;
   color: #2B2B2B;
   line-height: 21px;
-  margin-bottom: 3px;
+  margin-bottom: 6px;
 }
 .header-zipcode-locator__result--summary {
   display: flex;

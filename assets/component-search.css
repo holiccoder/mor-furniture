@@ -1,10 +1,21 @@
 .search__input.field__input {
   padding-right: 9.8rem;
 }
+.header__search-wrapper.small\:hide .search__input.field__input {
+  height: 44px;
+}
+.header__search-wrapper.small\:hide .field__label {
+  font-size: 14px;
+  top: 12px;
+}
+.header__search-wrapper.small\:hide .field__input:focus~.field__label {
+  font-size: 1rem;
+  top: 2px;
+}
 
 .search__button {
   right: var(--inputs-border-width);
-  top: var(--inputs-border-width);
+  top: 4px;
 }
 
 .reset__button {
