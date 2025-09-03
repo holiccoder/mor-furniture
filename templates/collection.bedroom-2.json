@@ -24,10 +24,10 @@
       "settings": {
         "image": "shopify://shop_images/Bedroom_Banner_Desktop.png",
         "image_mobile": "shopify://shop_images/Group_208.jpg",
-        "title": ".",
-        "title_font_size": 20,
+        "title": "Bedroom",
+        "title_font_size": 40,
         "description": "",
-        "content_position": "top",
+        "content_position": "middle",
         "text_color": "#f1ece2",
         "show_title_wrapper": false
       }
