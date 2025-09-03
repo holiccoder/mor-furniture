@@ -254,6 +254,7 @@
             <span class="predictive-search-status visually-hidden" role="status" aria-hidden="true"></span>
           {%- endif -%}
         </form>
+        {% render 'header-zipcode-locator' %}
         {%- if settings.predictive_search_enabled -%}
           </predictive-search>
         {%- else -%}

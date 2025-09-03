@@ -2739,3 +2739,28 @@ if(headerMenuPc) {
     });
   });
 }
+
+class HeaderZipcodeLocator extends HTMLElement {
+  constructor() {
+    super();
+    this.details = this.querySelector('details');
+    this.summary = this.querySelector('summary')
+    this.overlay = this.querySelector('.overlay');
+    this.closeButton = this.querySelector('.icon-close-small');
+
+    this.overlay.addEventListener('click', this.close.bind(this));
+    this.closeButton.addEventListener('click', this.close.bind(this));
+    this.summary.addEventListener('click', this.summaryClick.bind(this));
+    
+  }
+
+  summaryClick() {
+    document.querySelector('body').classList.add('disabled-scroll')
+  }
+
+  close() {
+    this.details.removeAttribute('open');
+    document.querySelector('body').classList.remove('disabled-scroll')
+  }
+}
+customElements.define('header-zipcode-locator', HeaderZipcodeLocator);
