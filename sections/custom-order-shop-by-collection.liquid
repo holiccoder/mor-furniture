@@ -9,7 +9,7 @@
       </div>
       <div class="custom-order-shop-by-collection__anchors-wrapper">
         {% for block in section.blocks %}
-          <div class="custom-order-shop-by-collection__anchor">
+          <div class="custom-order-shop-by-collection__anchor" data-target="{{ block.settings.title }}">
             <div class="custom-order-shop-by-collection__anchor-image">
               {% if block.settings.anchor_image != blank %}
                 {{
@@ -194,6 +194,7 @@
       .custom-order-shop-by-collection__anchor {
         border: 1px solid #ccc;
         text-align: center;
+        cursor: pointer;
       }
       .item-title {
         font-size: 16px;
@@ -339,3 +340,28 @@
     }
   }
 {% endstylesheet %}
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // 获取所有锚点元素
+    const anchorElements = document.querySelectorAll('.custom-order-shop-by-collection__anchor[data-target]');
+
+    anchorElements.forEach((anchor) => {
+      anchor.addEventListener('click', function () {
+        const targetTitle = this.getAttribute('data-target');
+        const targetElement = document.getElementById(targetTitle);
+
+        if (targetElement) {
+          // 计算目标位置，预留100px的偏移量
+          const offsetTop = targetElement.offsetTop;
+
+          // 平滑滚动到目标位置
+          window.scrollTo({
+            top: offsetTop,
+            behavior: 'smooth',
+          });
+        }
+      });
+    });
+  });
+</script>
