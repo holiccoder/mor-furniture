@@ -2557,11 +2557,12 @@ countdown-timer + .announcement-bar__link {
   font-size: 15px;
   color: #2B2B2B;
   line-height: 21px;
-  margin-bottom: 6px;
+  margin-bottom: 3px;
 }
 .header-zipcode-locator__result--summary {
   display: flex;
   align-items: flex-start;
+  line-height: 1em;
 }
 .header-zipcode-locator__result--summary svg {
   width: 20px;
