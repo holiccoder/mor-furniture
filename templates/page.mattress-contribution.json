@@ -11,13 +11,24 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
+      }
+    },
+    "mattress_contribution_page_cJJ7cP": {
+      "type": "mattress-contribution-page",
+      "name": "Mattress Contribution",
+      "settings": {
+        "image": "shopify://shop_images/2023.05.31_Desktop_LP_CharityBanner_2200.jpg",
+        "image_mobile": "shopify://shop_images/2023.05.31_Mobile_LP_CharityBanner_2200.jpg"
       }
     }
   },
   "order": [
-    "main"
+    "main",
+    "mattress_contribution_page_cJJ7cP"
   ]
 }
