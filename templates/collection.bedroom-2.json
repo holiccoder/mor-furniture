@@ -22,7 +22,7 @@
       "type": "widget-collection-banner",
       "name": "Collection Banner",
       "settings": {
-        "image": "shopify://shop_images/Group_208_64ad1cc4-121e-415e-aac4-34e6931fe961.jpg",
+        "image": "shopify://shop_images/Bedroom_Banner_Desktop.png",
         "image_mobile": "shopify://shop_images/Group_208.jpg",
         "title": ".",
         "title_font_size": 20,
@@ -387,6 +387,7 @@
       "name": "More Options",
       "settings": {
         "heading": "More Options By Style",
+        "slides_per_view_pc": 4,
         "heading_size": 30,
         "alignment": "center"
       }
