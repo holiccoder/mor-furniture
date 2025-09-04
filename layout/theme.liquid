@@ -134,8 +134,7 @@
         --media-shadow-blur-radius: {{ settings.media_shadow_blur }}px;
         --media-shadow-visible: {% if settings.media_shadow_opacity > 0 %}1{% else %}0{% endif %};
 
-        /* --page-width: {{ settings.page_width }}px; */
-        --page-width: 1650px;
+        --page-width: {{ settings.page_width }}px;
         --page-width-margin: 20px;
 
         --product-card-image-padding: {{ settings.card_image_padding | divided_by: 10.0 }}rem;
