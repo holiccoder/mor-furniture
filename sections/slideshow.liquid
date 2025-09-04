@@ -112,7 +112,7 @@
         }
       </style>
       <div
-        class="slideshow__slide grid__item grid--1-col slider__slide"
+        class="slideshow__slide grid__item grid--1-col slider__slide text-box-blur-{{ block.settings.text_box_blur }}"
         id="Slide-{{ section.id }}-{{ forloop.index }}"
         {{ block.shopify_attributes }}
         role="group"
@@ -207,7 +207,7 @@
                   {% else %}
                     role="link" aria-disabled="true"
                   {% endif %}
-                  class="button {% if block.settings.button_style_secondary %}button--secondary{% else %}button--primary{% endif %}"
+                  class="button button-large {% if block.settings.button_style_secondary %}button--secondary{% else %}button--primary{% endif %}"
                 >
                   {{- block.settings.button_label | escape -}}
                 </a>
@@ -428,6 +428,12 @@
           "type": "image_picker",
           "id": "image_mobile",
           "label": "Mobile Image"
+        },
+        {
+          "type": "checkbox",
+          "id": "text_box_blur",
+          "label": "Text box blur",
+          "default": false
         },
         {
           "type": "range",
