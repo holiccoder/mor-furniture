@@ -2566,7 +2566,7 @@ countdown-timer + .announcement-bar__link {
 .header-zipcode-locator__title {
   font-size: 16px;
   font-weight: 600;
-  color: #2B2B2B;
+  color: #434341;
   line-height: 21px;
   margin-bottom: 6px;
 }
@@ -2875,6 +2875,10 @@ a.header__icon {
 .header__icon {
   /* color: rgb(var(--color-foreground)); */
   color: #35454E;
+}
+
+.header__icon .small\:hide{
+  color: #434341;
 }
 
 .header__icon span {
