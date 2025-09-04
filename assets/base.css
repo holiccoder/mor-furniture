@@ -2457,8 +2457,10 @@ countdown-timer + .announcement-bar__link {
 
 @media screen and (min-width: 769px) {
   .announcement-bar__message {
-    font-size: 1.6rem;
-    font-weight: bold;
+    font-size: 20px;
+    line-height: 20px;
+    padding-top: 14px;
+    padding-bottom: 14px;
   }
 }
 
