@@ -2647,6 +2647,7 @@ countdown-timer + .announcement-bar__link {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  margin-bottom: 8px;
 }
 
 .header__search-container {
@@ -3133,6 +3134,14 @@ details[open] > .header__submenu {
   margin-left: -1.2rem;
   grid-area: navigation;
   display: none;
+  margin-top: 8px;
+  padding: 12px 0;
+  line-height: 18px;
+}
+
+.list-menu__item {
+  padding: 12px 0;
+  line-height: 20px;
 }
 
 .header--top-center .header__inline-menu,
@@ -3161,9 +3170,8 @@ details[open] > .header__submenu {
 .header__menu {
   padding: 0 1rem;
 }
-
 .header__menu-item {
-  padding: 13px;
+  padding: 0;
   text-decoration: none;
   text-underline-offset: 0.8rem;
   color: rgba(var(--color-foreground), 0.75);
