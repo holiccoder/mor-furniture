@@ -2647,7 +2647,6 @@ countdown-timer + .announcement-bar__link {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 8px;
 }
 
 .header__search-container {
