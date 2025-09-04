@@ -2,11 +2,12 @@
   padding-right: 9.8rem;
 }
 .header__search-wrapper.small\:hide .search__input.field__input {
-  height: 44px;
+  height: 58px;
 }
 .header__search-wrapper.small\:hide .field__label {
-  font-size: 14px;
-  top: 12px;
+  font-size: 20px;
+  top: 15px;
+  color:  #434341;
 }
 .header__search-wrapper.small\:hide .field__input:focus~.field__label {
   font-size: 1rem;
@@ -14,8 +15,8 @@
 }
 
 .search__button {
-  right: var(--inputs-border-width);
-  top: 4px;
+  right: 10px;
+  top: 11px;
 }
 
 .reset__button {
@@ -63,10 +64,12 @@
 .reset__button:hover .icon {
   transform: scale(1.07);
 }
-
+.search__button .svg-wrapper,
 .search__button .icon {
-  height: 1.8rem;
-  width: 1.8rem;
+  --icon-size: 30px;
+  height: var(--icon-size);
+  width: var(--icon-size);
+  color: #35454E;
 }
 
 .reset__button .icon.icon-close {
