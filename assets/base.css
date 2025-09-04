@@ -3134,7 +3134,6 @@ details[open] > .header__submenu {
   grid-area: navigation;
   display: none;
   margin-top: 8px;
-  padding: 12px 0;
   line-height: 18px;
 }
 
@@ -3170,7 +3169,7 @@ details[open] > .header__submenu {
   padding: 0 1rem;
 }
 .header__menu-item {
-  padding: 0;
+  padding: 12px 0;
   text-decoration: none;
   text-underline-offset: 0.8rem;
   color: rgba(var(--color-foreground), 0.75);
