@@ -4091,8 +4091,9 @@ common-swiper {
 
   .guide-item {
     display: flex;
-    gap: 0.8rem;
+    gap: 10px;
     align-items: center;
+    font-size: 15px;
   }
   a {
     color: #fff;
