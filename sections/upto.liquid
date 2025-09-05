@@ -33,10 +33,14 @@
         line-height: 150%;
         letter-spacing: 2.08px;
         margin: 8px 0 10px;
-        padding: 0 48px;
     }
-    .up-to__title::before,
-    .up-to__title::after{
+    .up-to__title span {
+        position: relative;
+        padding: 0 48px;
+        display: inline-block;
+    }
+    .up-to__title span::before,
+    .up-to__title span::after{
         content: '';
         width: 18px;
         height: 18px;
@@ -47,12 +51,11 @@
         background: url({{ 'icon-start.png' | asset_url }}) no-repeat center;
         background-size: 18px;
     }
-
-    .up-to__title::before {
+    .up-to__title span::before {
         left: 0;
     }
 
-    .up-to__title::after {
+    .up-to__title span::after {
         right: 0;
     }
 {%- endstyle -%}
