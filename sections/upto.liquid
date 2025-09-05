@@ -39,25 +39,28 @@
         padding: 0 48px;
         display: inline-block;
     }
-    .up-to__title span::before,
-    .up-to__title span::after{
-        content: '';
-        width: 18px;
-        height: 18px;
-        display: inline-block;
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        background: url({{ 'icon-start.png' | asset_url }}) no-repeat center;
-        background-size: 18px;
-    }
-    .up-to__title span::before {
-        left: 0;
-    }
+    @media screen and (min-width: 768px) {
+        .up-to__title span::before,
+        .up-to__title span::after{
+            content: '';
+            width: 18px;
+            height: 18px;
+            display: inline-block;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: url({{ 'icon-start.png' | asset_url }}) no-repeat center;
+            background-size: 18px;
+        }
+        .up-to__title span::before {
+            left: 0;
+        }
 
-    .up-to__title span::after {
-        right: 0;
+        .up-to__title span::after {
+            right: 0;
+        }
     }
+    
 {%- endstyle -%}
 <div class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
     <div class="page-width">
@@ -65,6 +68,14 @@
         <h2 class="up-to__title">
             <span>{{ section.settings.title }}</span>
         </h2>
+        {% if section.settings.link and section.settings.link_text %}
+            <a href="{{ section.settings.link }}" class="btn btn--secondary btn--medium" aria-label="{{ section.settings.link_text }}">
+                {{ section.settings.link_text }}
+                <span class="up-to__action--icon small:hide">
+                    {{  'icon-arrow.svg' | inline_asset_content }}
+                </span>
+            </a>
+        {% endif %}
     </div>
 </div>
 {% schema %}
