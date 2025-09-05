@@ -1,0 +1,91 @@
+{%- style -%}
+    .up-to {
+        background: var(--4, #E6F2F2);
+        padding: 26px 0;
+        margin-bottom: 134px;
+    }
+    .up-to__subtitle {
+        color: var(--2, #35454E);
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 156.25%;
+        letter-spacing: 0.64px;
+        text-align: center;
+    }
+
+    .up-to__subtitle::before,
+    .up-to__subtitle::after {
+        content: "";
+        display: inline-block;
+        width: 225px;
+        height: 1px;
+        background-color: var(--2, #35454E);
+        margin: 0 20px;
+        vertical-align: middle;
+    }
+    .up-to__title {
+        position: relative;
+        color: var(--2, #35454E);
+        text-align: center;
+        font-family: var(--font-body-family);
+        font-size: 52px;
+        font-weight: 600;
+        line-height: 150%;
+        letter-spacing: 2.08px;
+        margin: 8px 0 10px;
+        padding: 0 48px;
+    }
+    .up-to__title::before,
+    .up-to__title::after{
+        content: '';
+        width: 18px;
+        height: 18px;
+        display: inline-block;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: url({{ 'icon-start.png' | asset_url }}) no-repeat center;
+        background-size: 18px;
+    }
+
+    .up-to__title::before {
+        left: 0;
+    }
+
+    .up-to__title::after {
+        right: 0;
+    }
+{%- endstyle -%}
+<div class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    <div class="page-width">
+        <div class="small:hide up-to__subtitle">UP TO</div>
+        <h2 class="up-to__title">
+            <span>{{ section.settings.title }}</span>
+        </h2>
+    </div>
+</div>
+{% schema %}
+ {
+  "name": "Up to",
+  "class": "up-to",
+  "settings": [
+    {
+        "type": "text",
+        "id": "title",
+        "label": "Title",
+        "default": "70% OFF CLOSEOUTS DEALS"
+    }, {
+        "type": "url",
+        "id": "link",
+        "label": "Link",
+    }, {
+        "type": "text",
+        "id": "link_text",
+        "label": "Link Text",
+        "default": "Shop Now"
+    }],
+  "presets": [
+      {"name": "Up to" }
+   ],
+ }
+{% endschema %}

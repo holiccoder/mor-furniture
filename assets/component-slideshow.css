@@ -44,8 +44,9 @@ slideshow-component .slideshow.banner {
   .slideshow__slide.text-box-blur-true .banner__box .h1 { 
     color: #444340;
   }
-  .slideshow__slide.text-box-blur-true  .banner__text {
+  .slideshow__slide.text-box-blur-true .banner__text {
     color: #616161;
+    font-size: 20px;
   }
 }
 
