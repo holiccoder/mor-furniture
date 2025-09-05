@@ -48,6 +48,7 @@ slideshow-component .slideshow.banner {
   .slideshow__slide.text-box-blur-true .banner__text {
     color: #616161;
     font-size: 20px;
+    margin-top: 16px;
   }
 }
 
