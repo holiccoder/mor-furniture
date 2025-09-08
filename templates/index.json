@@ -120,7 +120,7 @@
           "type": "item",
           "name": "Living Room",
           "settings": {
-            "image": "shopify://shop_images/LimitedTImeLivingRoom.jpg",
+            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
             "title": "Living Room",
             "url": "shopify://collections/living-room"
           }
@@ -200,7 +200,6 @@
       "name": "Limited Time Sales",
       "settings": {
         "heading": "LIMITED TIME SALES",
-        "heading_size": 34,
         "color_scheme": ""
       }
     },
