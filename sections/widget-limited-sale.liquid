@@ -9,7 +9,7 @@
       <script type="application/json" data-swiper-config>
         {
           "slidesPerView": 1.6,
-          "spaceBetween": 12,
+          "spaceBetween": 16,
           "ResizeObserverSize": true,
           "scrollbar": {
             "el": ".swiper-scrollbar",
@@ -18,7 +18,7 @@
           "breakpoints": {
             "768": {
               "slidesPerView": 4,
-              "spaceBetween": 14
+              "spaceBetween": 16
             },
             "1440": {
               "slidesPerView": 5.5,
@@ -53,45 +53,29 @@
 </div>
 
 <style>
-.widget-limited.{{ section.id }} {
-  --heading-size: {{ section.settings.heading_size }}px;
-}
-
-.widget-limited .section-heading h2 {
-  font-size: var(--heading-size);
-}
-</style>
-
-{% stylesheet 'scss' %}
-  @media screen and (min-width: 769px) {
-    .widget-limited .limited-container {
-      margin: 0 -4.4rem;
-    }
-  }
   .widget-limited {
-    .limited-container{
-      background: #EFEBE1;
-      padding: 4.4rem;
-    }
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background: #F1ECE2;
+  }
+  .widget-limited .item-title {
+    color: var(--3, #444340);
+    font-family: Figtree;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 140%;
+    padding: 22px;
+    text-decoration-line: underline;
+  }
+</style>
+{% stylesheet 'scss' %}
+  .widget-limited {
     .limited-wrapper {
       position: relative;
     }
-    .swiper-scrollbar-drag {
-      background: #ccc;
-    }
-    .swiper-scrollbar.swiper-scrollbar-horizontal {
-      top: unset;
-      bottom: -18px;
-      width: 100%;
-      left: 0;
-      overflow: hidden;
-      background: rgb(102, 102, 102);
-      height: 3px;
-      cursor: pointer;
-    }
 
     .limited-item{
-      background-color: #EFEBE1;
       text-align: center;
       font-weight: 700;
       font-size: 20px;
@@ -109,16 +93,6 @@
     .limited-item-header {
       width: 18.3rem;
       height: 16.8rem;
-    }
-    .item-title{
-      font-size: 20px;
-      font-weight: 700;
-      line-height: 58px;
-      text-decoration: underline;
-      text-underline-offset: 0.6rem;
-      text-decoration-color: currentColor;
-      transition: color .3s ease;
-      color: rgba(53, 69, 84, 0.9333);
     }
   }
 
@@ -147,16 +121,6 @@
         "id": "heading", 
         "label": "Heading",
         "default": "limited time sales"
-      },
-      {
-        "type": "range",
-        "id": "heading_size",
-        "label": "Heading Size on PC",
-        "default": 30,
-        "min": 20,
-        "max": 60,
-        "step": 1,
-        "unit": "px"
       },
       {
         "type": "color_scheme",

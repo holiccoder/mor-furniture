@@ -8,7 +8,9 @@
   --focused-base-box-shadow: 0 0 0 0.3rem rgb(var(--color-background)), 0 0 0.5rem 0.4rem rgba(var(--color-foreground), 0.3);
 
   --2: #35454E;
+  --3: #444340;
   --4: #E6F2F2;
+  --Color: #434341;
 }
 
 @font-face {
@@ -3958,19 +3960,15 @@ details-disclosure > details {
   }
 }
 .section-heading {
-  margin: 3rem 0 4rem;
+  margin-bottom: 44px;
 }
 .section-heading h2 {
-  font-size: 24px;
-  line-height: 1;
+  font-size: 42px;
+  line-height: 140%;
   margin: 0;
-  font-weight: normal;
-}
-
-.layout-index .section-heading h2 {
   font-weight: 700;
-  font-size: 34px;
-  color: #35454E;
+  font-family: var(--font-heading-family);
+  color: var(--Color, #434341);
 }
 
 @media screen and (max-width: 768px) {
@@ -4151,9 +4149,10 @@ common-swiper {
 .swiper-scrollbar.swiper-scrollbar-horizontal {
   width: 100%;
   left: 0;
-  bottom: -20px;
-  height: 3px;
+  position: relative;
+  height: 5px;
   cursor: pointer;
+  margin-top: 40px;
 }
 .swiper-scrollbar-drag {
   background-color: #3c3c3c;
@@ -4432,4 +4431,11 @@ common-swiper {
 }
 .gap-10 {
   gap: 10px;
+}
+
+.swiper-scrollbar {
+  background: #D9D9D9;
+}
+.swiper-scrollbar-drag {
+  background: var(--2, #35454E);
 }
