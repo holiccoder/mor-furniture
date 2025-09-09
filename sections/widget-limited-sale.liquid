@@ -93,6 +93,13 @@
   .widget-limited .limited-item {
     border-radius: var(--item-broder-radius);
   }
+  .widget-limited .swiper:not(.swiper-initialized) .swiper-wrapper {
+    display: flex;
+  }
+  .widget-limited .swiper:not(.swiper-initialized) .swiper-slide {
+    width: calc(25% - 16px);
+    margin-right: 16px;
+  }
 </style>
 {% stylesheet 'scss' %}
   .widget-limited {

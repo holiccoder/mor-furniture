@@ -4454,3 +4454,7 @@ common-swiper {
 .swiper-scrollbar-drag {
   background: var(--2, #35454E);
 }
+
+.section-padding {
+  padding: 100px 0;
+}
