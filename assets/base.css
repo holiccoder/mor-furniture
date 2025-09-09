@@ -7,10 +7,13 @@
   --focused-base-outline-offset: 0.3rem;
   --focused-base-box-shadow: 0 0 0 0.3rem rgb(var(--color-background)), 0 0 0.5rem 0.4rem rgba(var(--color-foreground), 0.3);
 
+  --1: #434341;
   --2: #35454E;
   --3: #444340;
   --4: #E6F2F2;
   --Color: #434341;
+
+  --item-broder-radius: 4px;
 }
 
 @font-face {
@@ -3995,14 +3998,26 @@ common-swiper {
     align-items: center;
     justify-content: center;
     --swiper-navigation-color: #fff;
+    --swiper-navigation-size: 50px;
     width: var(--swiper-navigation-size);
-    --swiper-navigation-size: 2.8rem;
     border-radius: 50%;
-    background-color: #707070;
+    background-color: #fff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+    background: #fff;
+    color: rgba(30, 30, 30, 1);
 
     &::after {
-      font-size: 1.4rem;
+      font-size: 20px;
+      color: rgba(30, 30, 30, 1);
     }
+  }
+  .swiper-button-prev {
+    left: 0;
+    transform: translate(-50%, -50%);
+  }
+  .swiper-button-next{
+    right: 0;
+    transform: translate(50%, -50%);
   }
 }
 

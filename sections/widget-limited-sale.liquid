@@ -15,13 +15,17 @@
             "el": ".swiper-scrollbar",
             "draggable": true
           },
+          "navigation": {
+            "nextEl": ".swiper-button-next",
+            "prevEl": ".swiper-button-prev"
+          },
           "breakpoints": {
             "768": {
-              "slidesPerView": 4,
+              "slidesPerView": 3,
               "spaceBetween": 16
             },
             "1440": {
-              "slidesPerView": 5.5,
+              "slidesPerView": 4,
               "spaceBetween": 16
             }
           }
@@ -41,6 +45,9 @@
                 {%- if block.type == "item" -%}
                   <div class="item-title">{{ block.settings.title }}</div>
                 {%- endif -%}
+                {%- if block.settings.label_text -%}
+                  <div class="widget-limited__label-text">{{ block.settings.label_text }}</div>
+                {%endif %}
               </div>
             </div>
           {% endfor %}
@@ -48,6 +55,8 @@
       </div>
 
       <div class="swiper-scrollbar"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
     </common-swiper>
   </div>
 </div>
@@ -67,6 +76,20 @@
     line-height: 140%;
     padding: 22px;
     text-decoration-line: underline;
+  }
+  .widget-limited__label-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: #FFF;
+    font-size: 12px;
+    line-height: 140%;
+    padding: 4px;
+    border-radius: var(--item-broder-radius);
+    background: var(--1, #434341);
+  }
+  .widget-limited .limited-item {
+    border-radius: var(--item-broder-radius);
   }
 </style>
 {% stylesheet 'scss' %}
@@ -165,6 +188,11 @@
             "type": "url",
             "id": "url",
             "label": "URL"
+          },
+          {
+            "type": "text",
+            "id": "label_text",
+            "label": "Label text"
           }
         ]
       }
