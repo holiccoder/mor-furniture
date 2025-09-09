@@ -166,16 +166,6 @@
             "label_text": ""
           }
         },
-        "item_itPg9m": {
-          "type": "item",
-          "name": "Accents",
-          "settings": {
-            "image": "shopify://shop_images/LimitedTime_Decor.jpg",
-            "title": "Accents",
-            "url": "shopify://collections/accents",
-            "label_text": ""
-          }
-        },
         "item_EWhXbF": {
           "type": "item",
           "name": "Outdoor",
@@ -193,7 +183,6 @@
         "item_QQpbfX",
         "item_q6BHWQ",
         "item_QDGGBK",
-        "item_itPg9m",
         "item_EWhXbF"
       ],
       "name": "Limited Time Sales",
