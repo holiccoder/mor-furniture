@@ -122,7 +122,8 @@
           "settings": {
             "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
             "title": "Living Room",
-            "url": "shopify://collections/living-room"
+            "url": "shopify://collections/living-room",
+            "label_text": "UP TO 30% OFF**"
           }
         },
         "item_GaJKUw": {
@@ -131,7 +132,8 @@
           "settings": {
             "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
             "title": "Bedroom",
-            "url": "shopify://collections/bedroom"
+            "url": "shopify://collections/bedroom",
+            "label_text": ""
           }
         },
         "item_QQpbfX": {
@@ -140,7 +142,8 @@
           "settings": {
             "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
             "title": "Dining Room",
-            "url": "shopify://collections/dining-room"
+            "url": "shopify://collections/dining-room",
+            "label_text": ""
           }
         },
         "item_q6BHWQ": {
@@ -149,7 +152,8 @@
           "settings": {
             "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
             "title": "Mattresses",
-            "url": "shopify://collections/mattresses"
+            "url": "shopify://collections/mattresses",
+            "label_text": ""
           }
         },
         "item_QDGGBK": {
@@ -158,7 +162,8 @@
           "settings": {
             "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
             "title": "Reclining",
-            "url": "shopify://collections/living-room-recliners"
+            "url": "shopify://collections/living-room-recliners",
+            "label_text": ""
           }
         },
         "item_itPg9m": {
@@ -167,7 +172,8 @@
           "settings": {
             "image": "shopify://shop_images/LimitedTime_Decor.jpg",
             "title": "Accents",
-            "url": "shopify://collections/accents"
+            "url": "shopify://collections/accents",
+            "label_text": ""
           }
         },
         "item_EWhXbF": {
@@ -176,7 +182,8 @@
           "settings": {
             "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
             "title": "Outdoor",
-            "url": "shopify://collections/outdoor-furniture"
+            "url": "shopify://collections/outdoor-furniture",
+            "label_text": ""
           }
         }
       },
