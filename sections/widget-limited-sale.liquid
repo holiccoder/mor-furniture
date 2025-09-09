@@ -1,63 +1,65 @@
-<div class="widget-limited page-width {{ section.id }}">
-  <div>
-    <div class="section-heading">
-      <h2>{{ section.settings.heading }}</h2>
+<div class="widget-limited {{ section.id }}">
+  <div class="page-width">
+    <div>
+      <div class="section-heading">
+        <h2>{{ section.settings.heading }}</h2>
+      </div>
     </div>
-  </div>
-  <div class="limited-container">
-    <common-swiper class="limited-wrapper">
-      <script type="application/json" data-swiper-config>
-        {
-          "slidesPerView": 1.6,
-          "spaceBetween": 16,
-          "ResizeObserverSize": true,
-          "scrollbar": {
-            "el": ".swiper-scrollbar",
-            "draggable": true
-          },
-          "navigation": {
-            "nextEl": ".swiper-button-next",
-            "prevEl": ".swiper-button-prev"
-          },
-          "breakpoints": {
-            "768": {
-              "slidesPerView": 3,
-              "spaceBetween": 16
+    <div class="limited-container">
+      <common-swiper class="limited-wrapper">
+        <script type="application/json" data-swiper-config>
+          {
+            "slidesPerView": 1.6,
+            "spaceBetween": 16,
+            "ResizeObserverSize": true,
+            "scrollbar": {
+              "el": ".swiper-scrollbar",
+              "draggable": true
             },
-            "1440": {
-              "slidesPerView": 4,
-              "spaceBetween": 16
+            "navigation": {
+              "nextEl": ".swiper-button-next",
+              "prevEl": ".swiper-button-prev"
+            },
+            "breakpoints": {
+              "768": {
+                "slidesPerView": 3,
+                "spaceBetween": 16
+              },
+              "1440": {
+                "slidesPerView": 4,
+                "spaceBetween": 16
+              }
             }
           }
-        }
-      </script>
-      <div class="swiper">
-        <div class="swiper-wrapper limited-list">
-          {% for block in section.blocks %}
-            <div class="swiper-slide limited-item-{{ block.type }}">
-              <div class="limited-item">
-                {% if block.settings.url != blank %}
-                <a href="{{ block.settings.url }}" class="full-link"></a>
-                {% endif %}
-                <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
-                  <img src="{{ block.settings.image | image_url: width: 428 }}" alt="{{ block.settings.title }}" width="214" height="{{ 214 | divided_by: block.settings.image.aspect_ratio }}">
+        </script>
+        <div class="swiper">
+          <div class="swiper-wrapper limited-list">
+            {% for block in section.blocks %}
+              <div class="swiper-slide limited-item-{{ block.type }}">
+                <div class="limited-item">
+                  {% if block.settings.url != blank %}
+                  <a href="{{ block.settings.url }}" class="full-link"></a>
+                  {% endif %}
+                  <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                    <img src="{{ block.settings.image | image_url: width: 428 }}" alt="{{ block.settings.title }}" width="214" height="{{ 214 | divided_by: block.settings.image.aspect_ratio }}">
+                  </div>
+                  {%- if block.type == "item" -%}
+                    <div class="item-title">{{ block.settings.title }}</div>
+                  {%- endif -%}
+                  {%- if block.settings.label_text -%}
+                    <div class="widget-limited__label-text">{{ block.settings.label_text }}</div>
+                  {%endif %}
                 </div>
-                {%- if block.type == "item" -%}
-                  <div class="item-title">{{ block.settings.title }}</div>
-                {%- endif -%}
-                {%- if block.settings.label_text -%}
-                  <div class="widget-limited__label-text">{{ block.settings.label_text }}</div>
-                {%endif %}
               </div>
-            </div>
-          {% endfor %}
+            {% endfor %}
+          </div>
         </div>
-      </div>
 
-      <div class="swiper-scrollbar"></div>
-      <div class="swiper-button-prev"></div>
-      <div class="swiper-button-next"></div>
-    </common-swiper>
+        <div class="swiper-scrollbar"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </common-swiper>
+    </div>
   </div>
 </div>
 
