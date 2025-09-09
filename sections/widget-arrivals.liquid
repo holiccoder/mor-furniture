@@ -78,6 +78,11 @@
   .widget-arrivals .swiper:not(.swiper-initialized) .swiper-wrapper {
     gap: 16px;
   }
+
+  .widget-arrivals .arrivals-button {
+    border-radius: 4px;
+    background: var(--2, #35454E);
+  }
 </style>
 
 {% stylesheet 'scss' %}
@@ -117,10 +122,10 @@
 
     .description{
       color: #FFF;
-      font-size: 14px;
+      font-size: 18px;
       font-weight: 400;
       line-height: 140%;
-      min-height: 40px;
+      min-height: 42px;
     }
 
     .arrivals-button{
@@ -131,10 +136,7 @@
       margin-top: 24px;
       text-align: center;
       text-decoration: none;
-      border-radius: 4px;
       color: #fff;
-      background-color: transparent;
-      border: 2px solid #FFF;
       font-size: 16px;
       font-style: normal;
       font-weight: 500;
