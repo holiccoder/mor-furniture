@@ -1,120 +1,104 @@
+{% liquid
+  assign has_collection = false
+  assign collection_num = 0
+
+  for block in section.blocks
+    if block.type == 'collection'
+      assign has_collection = true
+      assign collection_num = collection_num | plus: 1
+    endif
+  endfor
+%}
+
 <div class="widget-shop-best {{ section.id }}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
-      <a href="{{ section.settings.button_url }}" class="view-all">{{ section.settings.button_label }}</a>
     </div>
-    <div class="shop_best-container">
-      <common-swiper class="shop-best-wrapper swiper-father">
-        <script type="application/json" data-swiper-config>
-          {
-            "slidesPerView": 1.6,
-            "spaceBetween": 20,
-            "ResizeObserverSize": true,
-            "breakpoints": {
-              "768": {
-                "slidesPerView": 3,
-                "spaceBetween": 18
-              },
-              "1080": {
-                "slidesPerView": 4,
-                "spaceBetween": 22
-              },
-              "1440": {
-                "slidesPerView": 6,
-                "spaceBetween": 26
-              }
-            },
-            "navigation": {
-              "nextEl": ".swiper-button-next",
-              "prevEl": ".swiper-button-prev"
-            },
-            "scrollbar": {
-              "el": ".swiper-scrollbar"
-            }
-          }
-        </script>
-        <div class="swiper">
-          <div class="swiper-wrapper">
-            {% if section.settings.collection %}
-              {% liquid
-                assign collection = collections[section.settings.collection] 
-                assign aspect_ratio = 0
-              %}
-              {% for card_product in collection.products %}
-                <div class="swiper-slide">
-                  <div class="shop_best-product">
-                    <div>
-                      {% assign image = card_product.featured_image %}
-                      {% if aspect_ratio == 0 %}
-                        {% assign aspect_ratio = image.aspect_ratio %}
-                      {% endif %}
-                      <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: aspect_ratio }}%;">
-                        <img src="{{ image | image_url: width: 460 }}" alt="{{ card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
-                      </div>
-                      <h3 class="ellipsis3">{{ card_product.title }}</h3>
-                      <div class="shop_best-product_footer">
-                        <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
-                          {{ card_product.metafields.judgeme.badge }}
-                        </div>
-                        <div class="">
-                          <div class="shop_best-product_price">{{ card_product.price | money }}</div>
-                          <a class="shop_best-product_button" href="{{ card_product.url }}">Shop Now</a>
-                        </div>
-                        
-                      </div>
 
-                      <product-collect class="wishlist-wrapper" product-id="{{ card_product.id }}">
-                        <span>{{ 'icon-heart.svg' | inline_asset_content }}</span>
-                        <span>{{ 'icon-wishlist-active.svg' | inline_asset_content }}</span>
-                      </product-collect>
-                    </div>
-                  </div>
-                </div>
-              {% endfor %}
-            {% else %}
-              {% for block in section.blocks %}
-                <div class="swiper-slide">
-                  <div class="shop_best-product">
-                    <div>
-                      {% assign card_product = block.settings.product %}
-                      {% assign image = block.settings.image | default: card_product.featured_image %}
-                      <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
-                        <img src="{{ image | image_url: width: 460 }}" alt="{{ block.settings.title | default: card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
-                      </div>
-                      <h3 class="ellipsis3">{{ block.settings.title | default: card_product.title }}</h3>
-                      <div class="shop_best-product_footer">
-                        <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
-                          {{ card_product.metafields.judgeme.badge }}
-                        </div>
-                        <div class="">
-                          <div class="shop_best-product_price">{{ card_product.price | money }}</div>
-                          <a class="shop_best-product_button" href="{{ card_product.url }}">Shop Now</a>
-                        </div>
-                        
-                      </div>
-                      <product-collect class="wishlist-wrapper" product-id="{{ card_product.id }}">
-                        <span>{{ 'icon-heart.svg' | inline_asset_content }}</span>
-                        <span>{{ 'icon-wishlist-active.svg' | inline_asset_content }}</span>
-                      </product-collect>
-                    </div>
-                  </div>
-                </div>
-              {% endfor %}
+    {% if collection_num > 1 %}
+      <div class="widget-shop-best__tab">
+        <div class="widget-shop-best__tab--wrapper">
+          {% for block in section.blocks %}
+            {% if block.type == 'collection' %}
+              <div class="widget-shop-best__tab--item{% if forloop.first %} active{% endif %}"
+                data-tab-target="{{ block.id }}"
+              >
+                {{ block.settings.title }}
+              </div>
             {% endif %}
-          </div>
+          {% endfor %}
         </div>
-        <div class="swiper-button-prev small:hide"></div>
-        <div class="swiper-button-next small:hide"></div>
-        <div class="swiper-scrollbar"></div>
-      </common-swiper>
-    </div>
+      </div>
+    {% endif %}
+
+    {% if has_collection %}
+      {% assign collection_forloop = 0 %}
+      {% for block in section.blocks %}
+        {% if block.type == 'collection' %}
+          {% assign collection_forloop = collection_forloop | plus: 1 %}
+          <div class="widget-shop-best__collection{% if collection_forloop == 1 %} widget-shop-best__collection--active{% endif %}" data-tab-target="{{ block.id }}">
+            {% render 'widget-shop-best__collection', collection: block.settings.collection %}
+          </div>
+        {% endif %}
+      {% endfor %}
+    {% else %}
+      {% render 'widget-shop-best__product', section: section %}
+    {% endif %}
+
   </div>
 </div>
 
 <style>
   .widget-shop-best {
     background: #F1ECE2;
+    padding: 45px 0 70px;
+  }
+  .widget-shop-best h2 {
+    text-align: center;
+  }
+  .widget-shop-best__tab {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    color: var(--3, #444340);
+    font-size: 18px;
+    line-height: 185%;
+    margin-bottom: 78px;
+  }
+  .widget-shop-best__tab--wrapper {
+    display: flex;
+    gap: 38px;
+    background: #fff;
+    padding: 9.5px 38px;
+    border-radius: 100px;
+  }
+
+  .widget-shop-best__tab--item.active {
+    color: var(--2-2, #537075);
+    font-weight: 600;
+  }
+  .widget-shop-best__collection {
+    display: none;
+  }
+  .widget-shop-best__collection--active {
+    display: block;
+  }
+  .widget-shop-best .swiper:not(.swiper-initialized) .swiper-wrapper {
+    gap: 25px;
+  }
+  .widget-shop-best .swiper:not(.swiper-initialized) .swiper-slide {
+    width: calc(25% - 14px);
+  }
+  .widget-shop-best .shop_best-product {
+    border-radius: 8px;
+    background: #FFF;
+    overflow: hidden;
+    padding: 28px 25px;
+    gap: 38px;
+  }
+  .widget-shop-best__tab--item {
+    cursor: pointer;
   }
   .widget-shop-best product-collect {
     padding: 5px;
@@ -138,11 +122,6 @@
     color: var(--main-color);
     border-bottom-color: var(--main-color);
   }
-  .widget-shop-best .swiper-father {
-    padding: 0 5.5rem;
-  }
-  .widget-shop-best .swiper {
-  }
   .widget-shop-best .swiper-button-next {
     right: 0px;
   }
@@ -151,13 +130,14 @@
   }
   
   .widget-shop-best h3 {
-    font-size: 22px;
-    font-weight: 700;
-    margin: 19px 0 10px;
-    line-height: 1.3em;
-    height: 81px;
-    color: #434341;
-    font-family: 'Avenir Next LT Pro', sans-serif;
+    margin: 41px 0 15px;
+    height: 61px;
+    font-family: var(--font-body-family);
+    color: var(--3, #444340);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: normal;
+    text-transform: capitalize;
   }
   .widget-shop-best .shop_best-product_footer {
     display: flex;
@@ -166,24 +146,34 @@
     flex-direction: column;
   }
   .widget-shop-best .shop_best-product_price {
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    color: var(--2-2, #537075);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: normal;
+  }
+  .widget-shop-best .shop_best-product_price .currency {
+    display: inline-block;
     font-size: 16px;
-    color: #5B6E72;
-    font-weight: 500;
-    line-height: 1.65;
-    font-family: Montserrat, Montserrat, sans-serif;
+    vertical-align: super;
+    margin-right: 3px;
   }
   .widget-shop-best .shop_best-product_button {
+    width: 48px;
+    height: 48px;
     display: inline-block;
-    font-weight: 500;
-    font-size: 14px;
-    padding: 5px 8px;
-    line-height: 1.65;
-    margin-top: 18px;
-    text-align: center;
-    text-decoration: none;
-    border-radius: 4px;
+    border-radius: 31px;
+    background: var(--2-2, #537075);
     color: #fff;
-    background-color: #35454E;
+    padding: 12.19px;
+    box-sizing: border-box;
+  }
+
+  .widget-shop-best .shop_best-product_button svg {
+    width: 24px;
+    height: 24px;
   }
   .widget-shop-best .jdgm-prev-badge .jdgm-star{
     color: #2B2B2B;
@@ -203,6 +193,12 @@
   .widget-shop-best .jdgm-prev-badge__text {
     margin-left: 10px;
   }
+
+  .widget-shop-best .swiper-scrollbar.swiper-scrollbar-horizontal {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;  
+  }
   
   @media screen and (max-width: 768px) {
     .widget-shop-best .swiper-father {
@@ -213,10 +209,37 @@
     }
   }
 </style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const section = document.querySelector('.widget-shop-best.{{ section.id }}');
+    if (!section) return;
+
+    const tabs = section.querySelectorAll('.widget-shop-best__tab--item');
+    const collections = section.querySelectorAll('.widget-shop-best__collection');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const target = tab.getAttribute('data-tab-target');
+
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        collections.forEach(col => {
+          if (col.getAttribute('data-tab-target') === target) {
+            col.classList.add('widget-shop-best__collection--active');
+          } else {
+            col.classList.remove('widget-shop-best__collection--active');
+          }
+        });
+      });
+    });
+  });
+</script>
+
 {% schema %}
   {
     "name": "Shop the Best",
-    "class": "section",
     "settings": [
       { 
         "type": "text", 
@@ -232,11 +255,6 @@
         "max": 60,
         "step": 1,
         "unit": "px"
-      },
-      {
-        "type": "collection",
-        "id": "collection",
-        "label": "Collection"
       },
       {
         "type": "text",
@@ -273,6 +291,18 @@
             "info": "optional"
           }
         ]
+      }, {
+        "type": "collection",
+        "name": "Collection",
+        "settings": [{
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        }, {
+          "type": "collection",
+          "id": "collection",
+          "label": "Select one collection"
+        }]
       }
     ],
     "presets": [

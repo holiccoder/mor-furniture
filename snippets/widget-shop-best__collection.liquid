@@ -1,0 +1,75 @@
+
+<div class="shop_best-container">
+    <common-swiper class="shop-best-wrapper swiper-father">
+      <script type="application/json" data-swiper-config>
+        {
+          "slidesPerView": 1.6,
+          "spaceBetween": 28.36,
+          "ResizeObserverSize": true,
+          "breakpoints": {
+            "768": {
+              "slidesPerView": 3,
+              "spaceBetween": 18
+            },
+            "1080": {
+              "slidesPerView": 4,
+              "spaceBetween": 22
+            },
+            "1440": {
+              "slidesPerView": 4,
+              "spaceBetween": 26
+            }
+          },
+          "navigation": {
+            "nextEl": ".swiper-button-next",
+            "prevEl": ".swiper-button-prev"
+          },
+          "scrollbar": {
+            "el": ".swiper-scrollbar",
+            "draggable": true
+          }
+        }
+      </script>
+      <div class="swiper">
+        <div class="swiper-wrapper">
+            {% liquid
+              assign aspect_ratio = 0
+            %}
+            {% for card_product in collection.products %}
+              <div class="swiper-slide">
+                <div class="shop_best-product">
+                  <div>
+                    {% assign image = card_product.featured_image %}
+                    {% if aspect_ratio == 0 %}
+                      {% assign aspect_ratio = image.aspect_ratio %}
+                    {% endif %}
+                    <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: aspect_ratio }}%;">
+                      <img src="{{ image | image_url: width: 460 }}" alt="{{ card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
+                    </div>
+                    <h3 class="ellipsis3">{{ card_product.title }}</h3>
+                    <div class="shop_best-product_footer">
+                      <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
+                        {{ card_product.metafields.judgeme.badge }}
+                      </div>
+                      <div class="flex justify-between">
+                        <div class="shop_best-product_price">
+                          <span class="currency">$</span>{{ card_product.price | money | replace: '$', '' }}
+                        </div>
+                        <a class="shop_best-product_button" href="{{ card_product.url }}" title="shop now">
+                          {{ 'icon-plus.svg' | inline_asset_content }}
+                        </a>
+                      </div>
+                      
+                    </div>
+                  </div>
+                </div>
+              </div>
+            {% endfor %}
+         
+        </div>
+      </div>
+      <div class="swiper-button-prev small:hide"></div>
+      <div class="swiper-button-next small:hide"></div>
+      <div class="swiper-scrollbar"></div>
+    </common-swiper>
+  </div>
