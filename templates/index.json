@@ -261,7 +261,7 @@
         "product_xYnBKj"
       ],
       "settings": {
-        "heading": "SHOP THE BEST",
+        "heading": "Shop Bestsellers",
         "heading_size": 34,
         "collection": "shop-the-best",
         "button_label": "View All",
@@ -347,10 +347,7 @@
         "product_grid_TMk4gJ"
       ],
       "settings": {
-        "heading": "New Arrivals",
-        "heading_size": 34,
-        "button_label": "View All",
-        "button_url": "shopify://collections/all"
+        "heading": "New Arrivals"
       }
     },
     "widget_credit_wix33V": {
