@@ -47,6 +47,12 @@
         </div>
       {% endif %}
       
+    {% else %}
+      <div class="widget-credit__card-image">
+        <img src="https://cdn.shopify.com/s/files/1/0701/9079/2894/files/48abc3060fe00d8c77bee3944ef30216d9cf7652.png?v=1757997120" alt="Credit Card" width="100" height="auto">
+        <img src="https://cdn.shopify.com/s/files/1/0701/9079/2894/files/48abc3060fe00d8c77bee3944ef30216d9cf7652.png?v=1757997120" alt="Credit Card" width="100" height="auto">
+      </div>
+
     {% endif %}
   </div>
   <div class="credit-container page-width">
@@ -61,28 +67,41 @@
 </div>
 <style>
   .widget-credit a.button {
-    --color-button-text: 67,67,65;
     --color-button: 255,255,255;
+    color: var(--2, #35454E);
+    font-family: Figtree;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 140%;
+    padding: 12px 40px;
+  }
+  .widget-credit__card-image img {
+    position: absolute;
+    left: -31px;
+    z-index: 1;
+    top: 50%;
+    transform: translateY(-50%) rotate(-13.208deg);
+    transform-origin: left bottom;
+    width: 238.318px;
+  }
+
+  .widget-credit__card-image img:nth-child(1) {
+    transform: translateY(-50%) rotate(-20.547deg);
+    transform-origin: left bottom;
+    z-index: 4;
   }
 </style>
 {% stylesheet 'scss' %}
   .widget-credit{
+    background: #33464D;
     position: relative;
-
-    .credit-container{
-      position: absolute;
-      z-index: 2;
-      top: 50%;
-      left: 50%;
-      width: 100%;
-      transform: translate(-50%, -50%);
-    }
 
     .credit-wrapper{
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 5rem 0;
+      padding: 73px 156px;
       background: none;
     }
 
@@ -91,16 +110,18 @@
     }
 
     .title{
-      font-weight: 400;
-      font-size: 30px;
-      line-height: 1;
       margin: 0;
+      color: #FFF;
+      font-size: 42px;
+      font-weight: 700;
+      line-height: normal;
     }
     .description{
+      margin: 12px 0 0;
+      color: #FFF;
+      font-size: 20px;
       font-weight: 400;
-      font-size: 18px;
-      line-height: 1;
-      margin: 8px 0 0;
+      line-height: normal;
     }
   }
 
