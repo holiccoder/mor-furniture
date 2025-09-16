@@ -194,25 +194,25 @@
     "widget_shop_best_w3KDym": {
       "type": "widget-shop-best",
       "blocks": {
+        "collection_VMkgRj": {
+          "type": "collection",
+          "settings": {
+            "title": "Sofa",
+            "collection": "sectional-couches-and-sofas"
+          }
+        },
         "collection_CtpeJM": {
           "type": "collection",
           "settings": {
             "title": "Chair",
-            "collection": "aarilynn"
+            "collection": "living-room-recliners"
           }
         },
         "collection_88fXrp": {
           "type": "collection",
           "settings": {
             "title": "Mattress",
-            "collection": "aame-medina-collection"
-          }
-        },
-        "collection_VMkgRj": {
-          "type": "collection",
-          "settings": {
-            "title": "Sofa",
-            "collection": "power-sofa"
+            "collection": "mattresses-mattresses"
           }
         },
         "product_cXrbF9": {
@@ -273,9 +273,9 @@
         }
       },
       "block_order": [
+        "collection_VMkgRj",
         "collection_CtpeJM",
         "collection_88fXrp",
-        "collection_VMkgRj",
         "product_cXrbF9",
         "product_KQYxni",
         "product_HCFaKk",
