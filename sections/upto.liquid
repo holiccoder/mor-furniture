@@ -27,7 +27,7 @@
         color: var(--2, #35454E);
         text-align: center;
         font-family: var(--font-body-family);
-        font-size: 52px;
+        font-size: 18px;
         font-weight: 600;
         line-height: 150%;
         letter-spacing: 2.08px;
@@ -38,7 +38,16 @@
         padding: 0 48px;
         display: inline-block;
     }
+    @media screen and (max-width: 767px) {
+        .up-to__title {
+            padding: 0 9%;
+        }
+    }
     @media screen and (min-width: 768px) {
+
+        .up-to__title {
+            font-size: 52px;
+        }
         .up-to__title span::before,
         .up-to__title span::after{
             content: '';
