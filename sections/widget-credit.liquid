@@ -92,7 +92,18 @@
     transform-origin: left bottom;
     z-index: 4;
   }
-  @media screen and (max-width: 1200px) {
+  @media screen and (min-width: 1920px) {
+    .widget-credit .title {
+      font-size: 42px;
+    }
+  }
+  @media screen and (max-width: 1919px) {
+    .widget-credit .title {
+      font-size: 32px;
+    }
+    .widget-credit .description {
+      font-size: 16px;
+    }
     .widget-credit__card-image img {
       max-width: 200px;
     }
@@ -109,7 +120,7 @@
       padding: 34px 55px;
     }
 
-    .widget-credit .title { 
+    .widget-credit .title {
       font-size: 16px;
     }
     .widget-credit .description {
@@ -152,7 +163,6 @@
     .title{
       margin: 0;
       color: #FFF;
-      font-size: 42px;
       font-weight: 700;
       line-height: normal;
     }
