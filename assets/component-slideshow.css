@@ -261,10 +261,10 @@ slideshow-component:not(.page-width) .slider-buttons {
     padding: 10px 15%;
   }
   .slideshow .banner__box .h1 {
-    font-size: 28px;
+    font-size: 36px;
   }
   .slideshow .banner__box .banner__text {
-    font-size: 16px;
+    font-size: 18px;
   }
   .slideshow .banner__buttons .button {
     width: 136px;
@@ -274,9 +274,12 @@ slideshow-component:not(.page-width) .slider-buttons {
     color: var(--Color, #434341);
     border-radius: 4px;
   }
-  .slideshow .banner__box .banner__heading+*,
-  .slideshow .banner__box>*+.banner__buttons {
+  .slideshow .banner__box .banner__heading+*{
     margin-top: 15px;
+  }
+
+  .slideshow .banner__box>*+.banner__buttons {
+    margin-top: 25px;
   }
   .slideshow.banner--medium:not(.banner--mobile-bottom):not(.banner--adapt) .banner__content {
     min-height: 115vw;
