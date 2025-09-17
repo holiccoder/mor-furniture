@@ -72,10 +72,10 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/banner_1.png",
-            "image_mobile": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
+            "image_mobile": "shopify://shop_images/banner.jpg",
             "text_box_blur": true,
-            "image_overlay_opacity": 0,
-            "heading": "High-QualityFurniture JustFor You",
+            "image_overlay_opacity": 40,
+            "heading": "High-Quality Furniture JustFor You",
             "heading_size": "h1",
             "subheading": "Our furniture is made from selected and best quality materials that are suitable for your dream home",
             "button_label": "Shop Now",
