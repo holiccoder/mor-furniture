@@ -50,18 +50,15 @@ slideshow-component .slideshow.banner {
     font-size: 20px;
     margin-top: 16px;
   }
+  .slideshow--placeholder.banner--adapt_image {
+    height: 56rem;
+  }
 }
 
 @media screen and (max-width: 749px) {
   .slideshow--placeholder.banner--mobile-bottom.banner--adapt_image .slideshow__media,
   .slideshow--placeholder.banner--adapt_image:not(.banner--mobile-bottom) {
     height: 28rem;
-  }
-}
-
-@media screen and (min-width: 769px) {
-  .slideshow--placeholder.banner--adapt_image {
-    height: 56rem;
   }
 }
 
