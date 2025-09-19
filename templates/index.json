@@ -601,62 +601,6 @@
         "color_scheme": ""
       }
     },
-    "image_with_text_F3iCNL": {
-      "type": "image-with-text",
-      "blocks": {
-        "heading_R4apQU": {
-          "type": "heading",
-          "settings": {
-            "heading": "Custom Order Furniture",
-            "heading_size": "h1"
-          }
-        },
-        "text_r7KqwK": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Select your frame, fabric, seat configurations, and layouts to create pieces that perfectly fit your home and style.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_fpcyrF": {
-          "type": "button",
-          "settings": {
-            "button_label": "Explore Designs",
-            "button_link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_R4apQU",
-        "text_r7KqwK",
-        "button_fpcyrF"
-      ],
-      "name": "Custom Order",
-      "settings": {
-        "link_to_sub_nav": "",
-        "image": "shopify://shop_images/Custom_Order.jpg",
-        "height": "adapt",
-        "desktop_image_width": "large",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": true,
-        "page_width": 1840,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "center",
-        "section_color_scheme": "scheme-1",
-        "color_scheme": "scheme-2",
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
     "widget_more_options_Uww98C": {
       "type": "widget-more-options",
       "blocks": {
@@ -1276,7 +1220,6 @@
     "image_with_text_rkBQX8",
     "widget_more_explore_LMP7qJ",
     "widget_speak_d3NCaR",
-    "image_with_text_F3iCNL",
     "widget_more_options_Uww98C",
     "image_banner_CxHXe8",
     "image_banner_FGgaNt",
