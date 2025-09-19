@@ -1,4 +1,4 @@
-<div class="widget-explore {{ section.id }}">
+<div class="{{ section.id }}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
@@ -25,7 +25,11 @@
 {% stylesheet 'scss' %}
   .widget-explore {
     background: #FAF9F5;
-    padding: 50px 0;
+    padding: 60px 0;
+
+    & + .image-with-text-wyw {
+      padding-top: 0;
+    }
 
     .explore-inner {
       background-color: #fff;
@@ -40,7 +44,6 @@
       display: flex;
       flex-wrap: wrap;
       gap: 4rem 0;
-      justify-content: space-between;
       margin: 0 -2rem;
     }
 
@@ -72,6 +75,7 @@
     .widget-explore {
       .explore-item{
         flex: 1 1 33.333%;
+        max-width: 33.33333%;
       }
     }
   }
@@ -85,6 +89,7 @@
       .explore-item{
         flex: 1 1 50%;
         padding: 6.75px;
+        max-width: 50%;
       }
       .title{
         font-size: 1.4rem;
