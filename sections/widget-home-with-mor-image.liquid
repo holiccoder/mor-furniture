@@ -1,45 +1,90 @@
-{% liquid
-  assign has_collection = false
-  assign collection_num = 0
-
-  for block in section.blocks
-    if block.type == 'collection'
-      assign has_collection = true
-      assign collection_num = collection_num | plus: 1
-    endif
-  endfor
-%}
-
 <div class="widget-home-with-mor-image {{ section.id }}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
     </div>
 
-    {% if has_collection %}
-      {% assign collection_forloop = 0 %}
-      {% for block in section.blocks %}
-        {% if block.type == 'collection' %}
-          {% assign collection_forloop = collection_forloop | plus: 1 %}
-          <div class="widget-home-with-mor-image__collection{% if collection_forloop == 1 %} widget-home-with-mor-image__collection--active{% endif %}" data-tab-target="{{ block.id }}">
-            {% render 'widget-home-with-mor-image__collection', collection: block.settings.collection %}
+    <div class="home-width-mor-container">
+      <common-swiper class="shop-best-wrapper swiper-father">
+        <script type="application/json" data-swiper-config>
+          {
+            "slidesPerView": 2,
+            "spaceBetween": 8,
+            "ResizeObserverSize": true,
+            "breakpoints": {
+              "768": {
+                "slidesPerView": 2,
+                "spaceBetween": 8
+              },
+              "1080": {
+                "slidesPerView": 3,
+                "spaceBetween": 12
+              },
+              "1200": {
+                "slidesPerView": 3,
+                "spaceBetween": 14
+              },
+              "1440": {
+                "slidesPerView": 4,
+                "spaceBetween": 16
+              }
+            },
+            "navigation": {
+              "nextEl": ".swiper-button-next",
+              "prevEl": ".swiper-button-prev"
+            },
+            "scrollbar": {
+              "el": ".swiper-scrollbar",
+              "draggable": true
+            }
+          }
+        </script>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+              {% liquid
+                assign aspect_ratio = 0
+              %}
+              {% for block in section.blocks %}
+                <div class="swiper-slide">
+                  <div class="home-width-mor-product">
+                    <div>
+                      {% assign image = block.settings.image %}
+                      {% if aspect_ratio == 0 %}
+                        {% assign aspect_ratio = image.aspect_ratio %}
+                      {% endif %}
+                      <div class="skeleton-image" style="--ratio: 76%;">
+                        <img src="{{ image | image_url: width: 460 }}" alt="{{ block.settings.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
+                      </div>
+                      <div class="home-width-mor-product_footer">
+                        <h3 class="ellipsis3">{{ block.settings.title }}</h3>
+                        <div class="home-width-mor__description">
+                          {{ block.settings.description }}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              {% endfor %}
+          
           </div>
-        {% endif %}
-      {% endfor %}
-    {% else %}
-      {% render 'widget-home-with-mor-image__product', section: section %}
-    {% endif %}
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-scrollbar"></div>
+      </common-swiper>
+    </div>
 
   </div>
 </div>
 
 <style>
   .widget-home-with-mor-image {
-    background: #F1ECE2;
+    background: var(--2, #35454E);
     padding: 35px 0 45px;
   }
   .widget-home-with-mor-image h2 {
     text-align: center;
+    color: #fff;
   }
   .widget-home-with-mor-image__tab {
     display: flex;
@@ -74,12 +119,10 @@
   .widget-home-with-mor-image .swiper:not(.swiper-initialized) .swiper-slide {
     width: calc(25% - 14px);
   }
-  .widget-home-with-mor-image .shop_best-product {
-    border-radius: 8px;
+  .widget-home-with-mor-image .home-width-mor-product {
+    border-radius: 4px;
     background: #FFF;
     overflow: hidden;
-    padding: 20px;
-    gap: 38px;
   }
   .widget-home-with-mor-image__tab--item {
     cursor: pointer;
@@ -111,22 +154,31 @@
   }
   
   .widget-home-with-mor-image h3 {
-    margin: 41px 0 15px;
-    height: 61px;
+    margin: 0;
     font-family: var(--font-body-family);
-    color: var(--3, #444340);
-    font-size: 18px;
+    color: var(--1, #5B6E72);
+    font-size: 16px;
+    font-style: normal;
     font-weight: 600;
-    line-height: normal;
+    line-height: 150%;
     text-transform: capitalize;
   }
-  .widget-home-with-mor-image .shop_best-product_footer {
+  .widget-home-with-mor-image .home-width-mor-product_footer {
     display: flex;
     gap: 1rem;
-    padding-right: 1.4rem;
+    padding: 16px 16px 20px 16px;
     flex-direction: column;
   }
-  .widget-home-with-mor-image .shop_best-product_price {
+  .home-width-mor__description {
+    color: var(--3, #444340);
+    font-family: Figtree;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+    text-transform: capitalize;
+  }
+  .widget-home-with-mor-image .home-width-mor-product_price {
     display: flex;
     align-content: center;
     flex-wrap: wrap;
@@ -135,13 +187,13 @@
     font-weight: 600;
     line-height: normal;
   }
-  .widget-home-with-mor-image .shop_best-product_price .currency {
+  .widget-home-with-mor-image .home-width-mor-product_price .currency {
     display: inline-block;
     font-size: 16px;
     vertical-align: super;
     margin-right: 3px;
   }
-  .widget-home-with-mor-image .shop_best-product_button {
+  .widget-home-with-mor-image .home-width-mor-product_button {
     --icon-size: 48px;
     width: var(--icon-size);
     height: var(--icon-size);
@@ -154,7 +206,7 @@
     align-items: center;
   }
 
-  .widget-home-with-mor-image .shop_best-product_button svg {
+  .widget-home-with-mor-image .home-width-mor-product_button svg {
     --svg-size: 24px;
     width: var(--svg-size);
     height: var(--svg-size);
@@ -184,18 +236,23 @@
     margin-right: auto;  
   }
 
-
+  .widget-home-with-mor-image .swiper-scrollbar-drag {
+    background: #fff;
+  }
+  .widget-home-with-mor-image .swiper-scrollbar{
+    background: rgba(255, 255, 255, 0.40);
+  }
   @media screen and (min-width: 768px) {
     .widget-home-with-mor-image .page-width {
-      max-width: 75%;
+      max-width: 90%;
     }
   }
 
   @media screen and (min-width: 768px) and (max-width: 1919px) {
-    .widget-home-with-mor-image .shop_best-product_button {
+    .widget-home-with-mor-image .home-width-mor-product_button {
       --icon-size: 30px;
     }
-    .widget-home-with-mor-image .shop_best-product_button svg {
+    .widget-home-with-mor-image .home-width-mor-product_button svg {
       --svg-size: 18px;
     }
   }
@@ -212,14 +269,14 @@
       padding: 0 20px;
     }
 
-    .widget-home-with-mor-image .shop_best-product_price {
+    .widget-home-with-mor-image .home-width-mor-product_price {
       font-size: 18px;
     }
-    .widget-home-with-mor-image .shop_best-product_button {
+    .widget-home-with-mor-image .home-width-mor-product_button {
       width: 26px;
       height: 26px;
     }
-    .widget-home-with-mor-image .shop_best-product_button svg {
+    .widget-home-with-mor-image .home-width-mor-product_button svg {
       width: 13px;
       height: 13px;
     }
@@ -285,39 +342,23 @@
       }
     ],
     "blocks": [
-      { 
-        "type": "product", 
-        "name": "Product",
-        "settings": [
-          {
-            "type": "product",
-            "id": "product",
-            "label": "Product"
-          },
-          {
-            "type": "text",
-            "id": "title",
-            "label": "Title",
-            "info": "optional"
-          },
-          {
-            "type": "image_picker",
-            "id": "image",
-            "label": "Image",
-            "info": "optional"
-          }
-        ]
-      }, {
-        "type": "collection",
-        "name": "Collection",
+      {
+        "type": "image",
+        "name": "image",
         "settings": [{
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        }, {
           "type": "text",
           "id": "title",
-          "label": "Title"
+          "label": "Title",
+          "default": "Shopping Basics"
         }, {
-          "type": "collection",
-          "id": "collection",
-          "label": "Select one collection"
+          "type": "text",
+          "id": "description",
+          "label": "Description",
+          "default": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
         }]
       }
     ],
