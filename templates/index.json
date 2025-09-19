@@ -383,6 +383,61 @@
         "color_scheme": ""
       }
     },
+    "image_with_text_eQ4Lix": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_dfRdJF": {
+          "type": "heading",
+          "settings": {
+            "heading": "Image with text",
+            "heading_size": "h1"
+          }
+        },
+        "text_dTbbXU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_aekqPd": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_dfRdJF",
+        "text_dTbbXU",
+        "button_aekqPd"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
     "widget_more_explore_LMP7qJ": {
       "type": "widget-more-explore",
       "blocks": {
@@ -1160,6 +1215,7 @@
     "widget_shop_best_w3KDym",
     "widget_arrivals_zKXiGb",
     "widget_credit_wix33V",
+    "image_with_text_eQ4Lix",
     "widget_more_explore_LMP7qJ",
     "widget_speak_d3NCaR",
     "image_with_text_F3iCNL",
