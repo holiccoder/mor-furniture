@@ -588,6 +588,65 @@
         "heading": "More Expolore by Category"
       }
     },
+    "widget_home_with_mor_image_VBiBMj": {
+      "type": "widget-home-with-mor-image",
+      "blocks": {
+        "image_bketh8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "title": "Shopping Basics",
+            "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
+          }
+        },
+        "image_j3bbEn": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "title": "Shopping Basics",
+            "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
+          }
+        },
+        "image_eyryg6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "title": "Shopping Basics",
+            "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
+          }
+        },
+        "image_TkrNhX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "title": "Shopping Basics",
+            "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
+          }
+        },
+        "image_nng66G": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "title": "Shopping Basics",
+            "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
+          }
+        }
+      },
+      "block_order": [
+        "image_bketh8",
+        "image_j3bbEn",
+        "image_eyryg6",
+        "image_TkrNhX",
+        "image_nng66G"
+      ],
+      "name": "Home with Mor Image",
+      "settings": {
+        "heading": "",
+        "heading_size": 30,
+        "button_label": "View All",
+        "button_url": ""
+      }
+    },
     "widget_speak_d3NCaR": {
       "type": "widget-speak",
       "disabled": true,
@@ -1219,6 +1278,7 @@
     "image_with_text_eQ4Lix",
     "image_with_text_rkBQX8",
     "widget_more_explore_LMP7qJ",
+    "widget_home_with_mor_image_VBiBMj",
     "widget_speak_d3NCaR",
     "widget_more_options_Uww98C",
     "image_banner_CxHXe8",
