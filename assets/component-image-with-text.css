@@ -76,7 +76,8 @@
 }
 
 .image-with-text__media--medium {
-  height: 29.6rem;
+  /* height: 29.6rem; */
+  padding-bottom: 70%;
 }
 
 .image-with-text__media--large {
@@ -448,4 +449,14 @@
   .image-with-text__text-item .h1 {
     font-size: calc(var(--font-heading-scale) * 4rem);
   }
+}
+
+.image-with-text-wyw {
+  background: #FAF9F5;
+}
+
+@media screen and (min-width: 769px) {
+    .grid--3-col-tablet .grid__item {
+        width: 46%;
+    }
 }
