@@ -1,0 +1,328 @@
+{% liquid
+  assign has_collection = false
+  assign collection_num = 0
+
+  for block in section.blocks
+    if block.type == 'collection'
+      assign has_collection = true
+      assign collection_num = collection_num | plus: 1
+    endif
+  endfor
+%}
+
+<div class="widget-home-with-mor-image {{ section.id }}">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+
+    {% if has_collection %}
+      {% assign collection_forloop = 0 %}
+      {% for block in section.blocks %}
+        {% if block.type == 'collection' %}
+          {% assign collection_forloop = collection_forloop | plus: 1 %}
+          <div class="widget-home-with-mor-image__collection{% if collection_forloop == 1 %} widget-home-with-mor-image__collection--active{% endif %}" data-tab-target="{{ block.id }}">
+            {% render 'widget-home-with-mor-image__collection', collection: block.settings.collection %}
+          </div>
+        {% endif %}
+      {% endfor %}
+    {% else %}
+      {% render 'widget-home-with-mor-image__product', section: section %}
+    {% endif %}
+
+  </div>
+</div>
+
+<style>
+  .widget-home-with-mor-image {
+    background: #F1ECE2;
+    padding: 35px 0 45px;
+  }
+  .widget-home-with-mor-image h2 {
+    text-align: center;
+  }
+  .widget-home-with-mor-image__tab {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    color: var(--3, #444340);
+    font-size: 18px;
+    line-height: 185%;
+    margin-bottom: 48px;
+  }
+  .widget-home-with-mor-image__tab--wrapper {
+    display: flex;
+    gap: 38px;
+    background: #fff;
+    padding: 9.5px 38px;
+    border-radius: 100px;
+  }
+
+  .widget-home-with-mor-image__tab--item.active {
+    color: var(--2-2, #537075);
+    font-weight: 600;
+  }
+  .widget-home-with-mor-image__collection {
+    display: none;
+  }
+  .widget-home-with-mor-image__collection--active {
+    display: block;
+  }
+  .widget-home-with-mor-image .swiper:not(.swiper-initialized) .swiper-wrapper {
+    gap: 25px;
+  }
+  .widget-home-with-mor-image .swiper:not(.swiper-initialized) .swiper-slide {
+    width: calc(25% - 14px);
+  }
+  .widget-home-with-mor-image .shop_best-product {
+    border-radius: 8px;
+    background: #FFF;
+    overflow: hidden;
+    padding: 20px;
+    gap: 38px;
+  }
+  .widget-home-with-mor-image__tab--item {
+    cursor: pointer;
+  }
+  .widget-home-with-mor-image product-collect {
+    padding: 5px;
+    background: #D9D9D9;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+  .widget-home-with-mor-image .view-all {
+    font-size: 1.5rem;
+    line-height: 1;
+    color: var(--color-foreground-hex);
+    text-decoration: none;
+    border-bottom: 1px solid #2B2B2B;
+  }
+  .widget-home-with-mor-image .view-all:hover {
+    color: var(--main-color);
+    border-bottom-color: var(--main-color);
+  }
+  .widget-home-with-mor-image .swiper-button-next {
+    right: 0px;
+  }
+  .widget-home-with-mor-image .swiper-button-prev {
+    left: 0px;
+  }
+  
+  .widget-home-with-mor-image h3 {
+    margin: 41px 0 15px;
+    height: 61px;
+    font-family: var(--font-body-family);
+    color: var(--3, #444340);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: normal;
+    text-transform: capitalize;
+  }
+  .widget-home-with-mor-image .shop_best-product_footer {
+    display: flex;
+    gap: 1rem;
+    padding-right: 1.4rem;
+    flex-direction: column;
+  }
+  .widget-home-with-mor-image .shop_best-product_price {
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    color: var(--2-2, #537075);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: normal;
+  }
+  .widget-home-with-mor-image .shop_best-product_price .currency {
+    display: inline-block;
+    font-size: 16px;
+    vertical-align: super;
+    margin-right: 3px;
+  }
+  .widget-home-with-mor-image .shop_best-product_button {
+    --icon-size: 48px;
+    width: var(--icon-size);
+    height: var(--icon-size);
+    border-radius: 31px;
+    background: var(--2-2, #537075);
+    color: #fff;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .widget-home-with-mor-image .shop_best-product_button svg {
+    --svg-size: 24px;
+    width: var(--svg-size);
+    height: var(--svg-size);
+  }
+  .widget-home-with-mor-image .jdgm-prev-badge .jdgm-star{
+    color: #2B2B2B;
+  }
+  .widget-home-with-mor-image .jdgm-widget.jdgm-preview-badge {
+    font-size: 1.2rem;
+  }
+  .widget-home-with-mor-image .jdgm-prev-badge__stars {
+    display: block;
+  }
+  .widget-home-with-mor-image .jdgm-prev-badge {
+    display: flex !important;
+  }
+  .widget-home-with-mor-image .jdgm-star {
+    padding-right: 3px !important;
+  }
+  .widget-home-with-mor-image .jdgm-prev-badge__text {
+    margin-left: 10px;
+  }
+
+  .widget-home-with-mor-image .swiper-scrollbar.swiper-scrollbar-horizontal {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;  
+  }
+
+
+  @media screen and (min-width: 768px) {
+    .widget-home-with-mor-image .page-width {
+      max-width: 75%;
+    }
+  }
+
+  @media screen and (min-width: 768px) and (max-width: 1919px) {
+    .widget-home-with-mor-image .shop_best-product_button {
+      --icon-size: 30px;
+    }
+    .widget-home-with-mor-image .shop_best-product_button svg {
+      --svg-size: 18px;
+    }
+  }
+  
+  @media screen and (max-width: 767px) {
+    .widget-home-with-mor-image .swiper-father {
+      padding: 0;
+    }
+    .widget-home-with-mor-image__tab {
+      margin-bottom: 49px;
+      font-size: 15px;
+    }
+    .widget-home-with-mor-image__collection {
+      padding: 0 20px;
+    }
+
+    .widget-home-with-mor-image .shop_best-product_price {
+      font-size: 18px;
+    }
+    .widget-home-with-mor-image .shop_best-product_button {
+      width: 26px;
+      height: 26px;
+    }
+    .widget-home-with-mor-image .shop_best-product_button svg {
+      width: 13px;
+      height: 13px;
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const section = document.querySelector('.widget-home-with-mor-image.{{ section.id }}');
+    if (!section) return;
+
+    const tabs = section.querySelectorAll('.widget-home-with-mor-image__tab--item');
+    const collections = section.querySelectorAll('.widget-home-with-mor-image__collection');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const target = tab.getAttribute('data-tab-target');
+
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        collections.forEach(col => {
+          if (col.getAttribute('data-tab-target') === target) {
+            col.classList.add('widget-home-with-mor-image__collection--active');
+          } else {
+            col.classList.remove('widget-home-with-mor-image__collection--active');
+          }
+        });
+      });
+    });
+  });
+</script>
+
+{% schema %}
+  {
+    "name": "Home with Mor Image",
+    "settings": [
+      { 
+        "type": "text", 
+        "id": "heading", 
+        "label": "Heading" 
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
+      },
+      {
+        "type": "text",
+        "id": "button_label",
+        "label": "Button Label",
+        "default": "View All"
+      },
+      {
+        "type": "url",
+        "id": "button_url",
+        "label": "Button URL"
+      }
+    ],
+    "blocks": [
+      { 
+        "type": "product", 
+        "name": "Product",
+        "settings": [
+          {
+            "type": "product",
+            "id": "product",
+            "label": "Product"
+          },
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Title",
+            "info": "optional"
+          },
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image",
+            "info": "optional"
+          }
+        ]
+      }, {
+        "type": "collection",
+        "name": "Collection",
+        "settings": [{
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        }, {
+          "type": "collection",
+          "id": "collection",
+          "label": "Select one collection"
+        }]
+      }
+    ],
+    "presets": [
+      { "name": "Home with Mor Image" }
+    ]
+  }
+{% endschema %}
