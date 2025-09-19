@@ -403,8 +403,8 @@
         "button_aekqPd": {
           "type": "button",
           "settings": {
-            "button_label": "Button label",
-            "button_link": "",
+            "button_label": "Shop Now",
+            "button_link": "shopify://collections/1058",
             "button_style_secondary": false
           }
         }
@@ -459,8 +459,8 @@
         "button_cLejAz": {
           "type": "button",
           "settings": {
-            "button_label": "Button label",
-            "button_link": "",
+            "button_label": "Shop Now",
+            "button_link": "shopify://collections",
             "button_style_secondary": false
           }
         }
