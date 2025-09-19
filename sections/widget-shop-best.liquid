@@ -52,7 +52,7 @@
 <style>
   .widget-shop-best {
     background: #F1ECE2;
-    padding: 45px 0 70px;
+    padding: 35px 0 45px;
   }
   .widget-shop-best h2 {
     text-align: center;
@@ -64,7 +64,7 @@
     color: var(--3, #444340);
     font-size: 18px;
     line-height: 185%;
-    margin-bottom: 78px;
+    margin-bottom: 48px;
   }
   .widget-shop-best__tab--wrapper {
     display: flex;
@@ -158,19 +158,22 @@
     margin-right: 3px;
   }
   .widget-shop-best .shop_best-product_button {
-    width: 48px;
-    height: 48px;
-    display: inline-block;
+    --icon-size: 48px;
+    width: var(--icon-size);
+    height: var(--icon-size);
     border-radius: 31px;
     background: var(--2-2, #537075);
     color: #fff;
-    padding: 12.19px;
     box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
   }
 
   .widget-shop-best .shop_best-product_button svg {
-    width: 24px;
-    height: 24px;
+    --svg-size: 24px;
+    width: var(--svg-size);
+    height: var(--svg-size);
   }
   .widget-shop-best .jdgm-prev-badge .jdgm-star{
     color: #2B2B2B;
@@ -196,8 +199,24 @@
     margin-left: auto;
     margin-right: auto;  
   }
+
+
+  @media screen and (min-width: 768px) {
+    .widget-shop-best .page-width {
+      max-width: 75%;
+    }
+  }
+
+  @media screen and (min-width: 768px) and (max-width: 1919px) {
+    .widget-shop-best .shop_best-product_button {
+      --icon-size: 30px;
+    }
+    .widget-shop-best .shop_best-product_button svg {
+      --svg-size: 18px;
+    }
+  }
   
-  @media screen and (max-width: 768px) {
+  @media screen and (max-width: 767px) {
     .widget-shop-best .swiper-father {
       padding: 0;
     }
@@ -215,10 +234,6 @@
     .widget-shop-best .shop_best-product_button {
       width: 26px;
       height: 26px;
-      padding: 0;
-      display: flex;
-      justify-content: center;
-      align-items: center;
     }
     .widget-shop-best .shop_best-product_button svg {
       width: 13px;
