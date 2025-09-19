@@ -11,7 +11,9 @@
               <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
                 <img src="{{ block.settings.image | image_url: width: 748 }}" alt="{{ block.settings.title }}" width="374" height="{{ 374 | divided_by: block.settings.image.aspect_ratio }}">
               </div>
-              <a href="{{ block.settings.url }}" class="title full-link">{{ block.settings.title }}</a>
+              <div class="widget-explore__link--wrapper">
+                <a href="{{ block.settings.url }}" class="title full-link">{{ block.settings.title }}</a>
+              </div>
             </div>
           </div>
         {% endfor %}
@@ -20,13 +22,19 @@
   </div>
 </div>
 
-<style>
-  .widget-explore.{{section.id}} .section-heading h2 {
-    font-size: {{ section.settings.heading_size }}px;
-  }
-</style>
 {% stylesheet 'scss' %}
   .widget-explore {
+    background: #FAF9F5;
+    padding: 50px 0;
+
+    .explore-inner {
+      background-color: #fff;
+    }
+
+    .widget-explore__link--wrapper {
+      text-align: left;
+      padding: 20px 15px;
+    }
 
     .explore-wrapper{
       display: flex;
@@ -46,10 +54,9 @@
     .title{
       display: inline-block;
       font-size: 15px;
-      font-weight: 500;
-      margin: 1.4rem 0 0;
-      line-height: 1;
-      padding-bottom: 5px;
+      font-weight: 600;
+      margin: 0;
+      line-height: 1.4;
       text-decoration: none;
       color: var(--color-foreground-hex);
       border-bottom: 1px solid var(--color-foreground-hex);
@@ -87,32 +94,31 @@
     }
   }
 
-  @media screen and (min-width: 769px) {
+  @media screen and (min-width: 1920px) {
     .widget-explore {
+      padding: 100px 0;
+
+      .widget-explore__link--wrapper {
+        padding: 22px 18px;
+      }
+      .title {
+        font-size: 20px;
+      }
     }
   }
+
 {% endstylesheet %}
 
 {% schema %}
   {
     "name": "More Explore",
-    "class": "section",
+    "class": "widget-explore",
     "settings": [
       { 
         "type": "text", 
         "id": "heading", 
         "label": "Heading",
         "default": "MORE EXPLORE BY CATEGORY"
-      },
-      {
-        "type": "range",
-        "id": "heading_size",
-        "label": "Heading Size on PC",
-        "default": 30,
-        "min": 20,
-        "max": 60,
-        "step": 1,
-        "unit": "px"
       }
     ],
     "blocks": [
