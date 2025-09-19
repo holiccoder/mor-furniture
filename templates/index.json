@@ -585,12 +585,12 @@
         "item_EfhHAg"
       ],
       "settings": {
-        "heading": "More Expolore by Category",
-        "heading_size": 34
+        "heading": "More Expolore by Category"
       }
     },
     "widget_speak_d3NCaR": {
       "type": "widget-speak",
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/WechatIMG290.jpg",
         "image_mobile": "shopify://shop_images/WechatIMG290.jpg",
