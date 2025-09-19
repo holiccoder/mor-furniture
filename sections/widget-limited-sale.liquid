@@ -9,8 +9,8 @@
       <common-swiper class="limited-wrapper">
         <script type="application/json" data-swiper-config>
           {
-            "slidesPerView": 1.6,
-            "spaceBetween": 16,
+            "slidesPerView": 2.3,
+            "spaceBetween": 8,
             "ResizeObserverSize": true,
             "scrollbar": {
               "el": ".swiper-scrollbar",
@@ -25,7 +25,7 @@
                 "slidesPerView": 3,
                 "spaceBetween": 16
               },
-              "1440": {
+              "1200": {
                 "slidesPerView": 4,
                 "spaceBetween": 16
               }
@@ -100,6 +100,12 @@
   .widget-limited .swiper:not(.swiper-initialized) .swiper-slide {
     width: calc(25% - 16px);
     margin-right: 16px;
+  }
+  @media screen and (max-width: 767px) {
+    .widget-limited {
+      padding-top: 50px;
+      padding-bottom: 50px;
+    }
   }
 </style>
 {% stylesheet 'scss' %}

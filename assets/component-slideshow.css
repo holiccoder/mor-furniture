@@ -40,29 +40,47 @@ slideshow-component .slideshow.banner {
     transform: translateY(-50%) !important;
     left: max(10rem, 50vw - 800px);
   }
-
+  .slideshow__text.banner__box {
+    width: 300px !important;
+  }
   .slideshow__slide.text-box-blur-true .banner__box .h1 { 
     color: #444340;
-    font-size: 46px;
+    font-size: 36px;
+  }
+  .slideshow__slide .banner__buttons,
+  .slideshow__slide .banner__buttons a {
+    width: 100%;
   }
   .slideshow__slide.text-box-blur-true .banner__text {
     color: #616161;
-    font-size: 20px;
+    font-size: 16px;
     margin-top: 16px;
   }
-}
-
-@media screen and (max-width: 749px) {
-  .slideshow--placeholder.banner--mobile-bottom.banner--adapt_image .slideshow__media,
-  .slideshow--placeholder.banner--adapt_image:not(.banner--mobile-bottom) {
-    height: 28rem;
-  }
-}
-
-@media screen and (min-width: 769px) {
   .slideshow--placeholder.banner--adapt_image {
     height: 56rem;
   }
+  .slideshow.banner::after,
+  .slideshow .banner__media::after {
+    content: none !important;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1919px) {
+  .slideshow__slide .banner__buttons a {
+    width: 100%;
+    font-size: 18px;
+    height: 44px;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .slideshow__slide.text-box-blur-true .banner__box .h1 {
+    font-size: 46px;
+  }
+
+  .slideshow__slide.text-box-blur-true .banner__text {
+    font-size: 20px;
+  }
+
 }
 
 .slideshow__text.banner__box {
@@ -231,4 +249,39 @@ slideshow-component:not(.page-width) .slider-buttons {
   visibility: hidden;
   opacity: 0;
   transform: scale(0.8);
+}
+
+
+@media screen and (max-width: 767px) {
+  .slideshow--placeholder.banner--mobile-bottom.banner--adapt_image .slideshow__media,
+  .slideshow--placeholder.banner--adapt_image:not(.banner--mobile-bottom) {
+    height: 28rem;
+  }
+  .slideshow__text.banner__box {
+    padding: 10px 15%;
+  }
+  .slideshow .banner__box .h1 {
+    font-size: 34px;
+  }
+  .slideshow .banner__box .banner__text {
+    font-size: 16px;
+  }
+  .slideshow .banner__buttons .button {
+    width: 136px;
+    font-size: 14px;
+    height: 29px;
+    --color-button: 255, 255, 255;
+    color: var(--Color, #434341);
+    border-radius: 4px;
+  }
+  .slideshow .banner__box .banner__heading+*{
+    margin-top: 15px;
+  }
+
+  .slideshow .banner__box>*+.banner__buttons {
+    margin-top: 25px;
+  }
+  .slideshow.banner--medium:not(.banner--mobile-bottom):not(.banner--adapt) .banner__content {
+    min-height: 115vw;
+  }
 }

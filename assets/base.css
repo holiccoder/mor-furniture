@@ -3975,15 +3975,25 @@ details-disclosure > details {
   color: var(--Color, #434341);
 }
 
+@media screen and (min-width: 768px) and (max-width: 1919px) {
+  .section-heading {
+    margin-bottom: 35px;
+  }
+  .section-heading h2 {
+    font-size: 36px !important;
+  }
+}
+
 @media screen and (max-width: 768px) {
   .section-heading {
     margin: 1.5rem 0 2rem;
   }
   .section-heading h2 {
-    font-size: 26px !important;
+    font-size: 23px !important;
     letter-spacing: 0px;
   }
 }
+
 .link-color {
   color: rgb(var(--color-foreground));
 }
@@ -4020,6 +4030,15 @@ common-swiper {
     right: 0;
     transform: translate(50%, -50%);
   }
+}
+@media screen and (max-width: 767px) {
+  common-swiper {
+    .swiper-button-prev,
+    .swiper-button-next {
+      --swiper-navigation-size: 43px;
+    }
+  }
+  
 }
 
 .px-0,
@@ -4172,6 +4191,13 @@ common-swiper {
 }
 .swiper-scrollbar-drag {
   background-color: #3c3c3c;
+}
+@media screen and (max-width: 767px) {
+  .swiper-horizontal > .swiper-scrollbar,
+  .swiper-scrollbar.swiper-scrollbar-horizontal {
+    margin-top: 20px;
+    height: 3px;
+  }
 }
 
 .brand-page-width {
