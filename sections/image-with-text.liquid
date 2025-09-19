@@ -11,23 +11,12 @@
     line-height: 1;
   }
 
-  .section-{{ section.id }}-padding {
-    padding-top: {{ section.settings.padding_top_m }}px;
-    padding-bottom: {{ section.settings.padding_bottom_m }}px;
-  }
 
   {% if section.settings.custom_width %}
     #shopify-section-{{ section.id }} .page-width{
       max-width: {{ section.settings.page_width }}px;
     }
   {% endif %}
-
-  @media screen and (min-width: 769px) {
-    .section-{{ section.id }}-padding {
-      padding-top: {{ section.settings.padding_top }}px;
-      padding-bottom: {{ section.settings.padding_bottom }}px;
-    }
-  }
 
   @media screen and (min-width: 990px) {
     #shopify-section-{{ section.id }},
@@ -62,7 +51,7 @@
   endif
 -%}
 
-<div class="section-{{ section.id }}-padding gradient color-{{ section.settings.section_color_scheme }}
+<div class="section-{{ section.id }}-padding
     {% if section.settings.link_to_sub_nav != blank %}
       pdp-subnavigation-item 
     {% endif %}
@@ -163,7 +152,7 @@
 {% schema %}
 {
   "name": "t:sections.image-with-text.name",
-  "class": "section image-with-text-wyw",
+  "class": "image-with-text-wyw",
   "disabled_on": {
     "groups": ["header", "footer"]
   },
