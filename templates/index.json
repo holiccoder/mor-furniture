@@ -691,6 +691,16 @@
         "button_link": ""
       }
     },
+    "widget_discover_brands_fUiMXk": {
+      "type": "widget-discover-brands",
+      "name": "Discover Brand",
+      "settings": {
+        "heading": "Discover Brand BY STYLE",
+        "slides_per_view_pc": 4,
+        "heading_size": 30,
+        "alignment": "center"
+      }
+    },
     "widget_more_options_Uww98C": {
       "type": "widget-more-options",
       "blocks": {
@@ -1312,6 +1322,7 @@
     "widget_home_with_mor_image_VBiBMj",
     "widget_speak_d3NCaR",
     "widget_about_mor_GaqGpB",
+    "widget_discover_brands_fUiMXk",
     "widget_more_options_Uww98C",
     "image_banner_CxHXe8",
     "image_banner_FGgaNt",
