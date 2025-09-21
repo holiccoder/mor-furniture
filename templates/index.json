@@ -1061,6 +1061,7 @@
         "text_LErUJy",
         "buttons_76TG6B"
       ],
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/sleepmor-banner_070b5d39-15b0-466a-8d70-c1ba5247e362.jpg",
         "image_mobile": "shopify://shop_images/sleepmor-banner-mobile.jpg",
@@ -1134,6 +1135,7 @@
         "item_Ldkffw",
         "item_YmimxU"
       ],
+      "disabled": true,
       "settings": {
         "heading": "DISCOVER TOP MATTRESS BRANDS",
         "heading_size": 34,
@@ -1186,6 +1188,7 @@
         "item_AGGrCX",
         "item_MzfU6h"
       ],
+      "disabled": true,
       "settings": {
         "heading": "Why Love Us",
         "description": "Read our five-star reviews and see why customers love us!",
@@ -1227,6 +1230,7 @@
         "card_L4kkEx",
         "card_hNmRVz"
       ],
+      "disabled": true,
       "settings": {
         "header": "More collection cards",
         "heading_size": 34,
@@ -1266,6 +1270,7 @@
         "text_wrLLef",
         "button_bchgkC"
       ],
+      "disabled": true,
       "settings": {
         "link_to_sub_nav": "",
         "image": "shopify://shop_images/20241218174510_2x_c38924cf-833f-4a76-b5d8-0a83b7d230a6.png",
@@ -1396,6 +1401,7 @@
         "paragraph_bp9hD9",
         "email_form_feM4TB"
       ],
+      "disabled": true,
       "settings": {
         "color_scheme": "scheme-2",
         "full_width": true,
