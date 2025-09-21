@@ -916,6 +916,16 @@
         "mobile_container": true
       }
     },
+    "widget_blog_R7rLQY": {
+      "type": "widget-blog",
+      "name": "Recent Blog",
+      "settings": {
+        "heading": "Recent Blog BY STYLE",
+        "slides_per_view_pc": 4,
+        "heading_size": 30,
+        "alignment": "center"
+      }
+    },
     "image_banner_FGgaNt": {
       "type": "image-banner",
       "blocks": {
@@ -1361,6 +1371,7 @@
     "widget_multicolumn_8MxtgN",
     "widget_more_options_Uww98C",
     "image_banner_CxHXe8",
+    "widget_blog_R7rLQY",
     "image_banner_FGgaNt",
     "image_banner_gr6KN7",
     "widget_discover_top_7iJxp4",
