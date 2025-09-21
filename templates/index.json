@@ -698,7 +698,6 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "title": "Living Room",
             "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
@@ -707,7 +706,6 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "title": "Living Room",
             "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
@@ -716,7 +714,6 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "title": "Living Room",
             "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
@@ -725,7 +722,6 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "title": "Living Room",
             "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
@@ -734,7 +730,6 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "title": "Living Room",
             "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
@@ -753,6 +748,75 @@
         "slides_per_view_pc": 4,
         "heading_size": 30,
         "alignment": "center"
+      }
+    },
+    "widget_multicolumn_8MxtgN": {
+      "type": "widget-multicolumn",
+      "blocks": {
+        "column_6Jihej": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Grocery_shop_collection._Vector_set_of_line_thin_online_shopping_E-commerce_icons_with_payment_mobile_shop_wallet_sale_gift_box_and_tags_symbols._Icon_7a42111e-09b9-4c0d-ae4b-d70f7b1136f2.png",
+            "title": "MOR CREDIT",
+            "text": "<p>Get a decision in seconds with no impact </p><p>to your credit score.<br/></p>",
+            "link_label": "APPLY NOW",
+            "link": "shopify://pages/finance"
+          }
+        },
+        "column_XxPHpB": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/9_110x_1a2d0dd9-0fb8-41f2-aa8f-936b8b8f210e.png",
+            "title": "PRICE GUARANTEE",
+            "text": "<p>Get a 30-Day Price Guarantee & our<br/>Double the Difference Guarantee<br/></p>",
+            "link_label": "LEARN MORE",
+            "link": "shopify://pages/double-the-difference"
+          }
+        },
+        "column_P8LQKX": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Mor-Safeguard-logo.png",
+            "title": "FURNITURE PROTECTION",
+            "text": "<p>Life happens. Protect your investment<br/>with SafeGuard<br/></p>",
+            "link_label": "SEE WHAT'S COVERED",
+            "link": "shopify://pages/safeguard"
+          }
+        },
+        "column_QM3AdM": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/customer_service_icon_5b56e9c3-aebb-404b-896d-7e67950dc87f.png",
+            "title": "CUSTOMER SERVICE",
+            "text": "<p>In-house design professionals turn your<br/>house into your dream home</p>",
+            "link_label": "CONTACT US",
+            "link": "shopify://pages/connect"
+          }
+        }
+      },
+      "block_order": [
+        "column_6Jihej",
+        "column_XxPHpB",
+        "column_P8LQKX",
+        "column_QM3AdM"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "is_fix_height": true,
+        "image_height": 77,
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "widget_more_options_Uww98C": {
@@ -914,75 +978,6 @@
         "mobile_content_alignment": "center",
         "show_text_below": true,
         "mobile_container": true
-      }
-    },
-    "widget_multicolumn_8MxtgN": {
-      "type": "widget-multicolumn",
-      "blocks": {
-        "column_6Jihej": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/Grocery_shop_collection._Vector_set_of_line_thin_online_shopping_E-commerce_icons_with_payment_mobile_shop_wallet_sale_gift_box_and_tags_symbols._Icon_7a42111e-09b9-4c0d-ae4b-d70f7b1136f2.png",
-            "title": "MOR CREDIT",
-            "text": "<p>Get a decision in seconds with no impact </p><p>to your credit score.<br/></p>",
-            "link_label": "APPLY NOW",
-            "link": "shopify://pages/finance"
-          }
-        },
-        "column_XxPHpB": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/9_110x_1a2d0dd9-0fb8-41f2-aa8f-936b8b8f210e.png",
-            "title": "PRICE GUARANTEE",
-            "text": "<p>Get a 30-Day Price Guarantee & our<br/>Double the Difference Guarantee<br/></p>",
-            "link_label": "LEARN MORE",
-            "link": "shopify://pages/double-the-difference"
-          }
-        },
-        "column_P8LQKX": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/Mor-Safeguard-logo.png",
-            "title": "FURNITURE PROTECTION",
-            "text": "<p>Life happens. Protect your investment<br/>with SafeGuard<br/></p>",
-            "link_label": "SEE WHAT'S COVERED",
-            "link": "shopify://pages/safeguard"
-          }
-        },
-        "column_QM3AdM": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/customer_service_icon_5b56e9c3-aebb-404b-896d-7e67950dc87f.png",
-            "title": "CUSTOMER SERVICE",
-            "text": "<p>In-house design professionals turn your<br/>house into your dream home</p>",
-            "link_label": "CONTACT US",
-            "link": "shopify://pages/connect"
-          }
-        }
-      },
-      "block_order": [
-        "column_6Jihej",
-        "column_XxPHpB",
-        "column_P8LQKX",
-        "column_QM3AdM"
-      ],
-      "settings": {
-        "title": "",
-        "heading_size": "h1",
-        "image_width": "full",
-        "is_fix_height": true,
-        "image_height": 77,
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 4,
-        "column_alignment": "center",
-        "background_style": "none",
-        "color_scheme": "",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
       }
     },
     "image_banner_gr6KN7": {
@@ -1377,10 +1372,10 @@
     "widget_speak_d3NCaR",
     "widget_about_mor_GaqGpB",
     "widget_discover_brands_fUiMXk",
+    "widget_multicolumn_8MxtgN",
     "widget_more_options_Uww98C",
     "image_banner_CxHXe8",
     "image_banner_FGgaNt",
-    "widget_multicolumn_8MxtgN",
     "image_banner_gr6KN7",
     "widget_discover_top_7iJxp4",
     "widget_why_love_cgxjQM",
