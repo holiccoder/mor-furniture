@@ -21,12 +21,11 @@
         <div class="menu-drawer__navigation-container">
           <div class="menu-drawer__top--links">
             <a class="button button--primary guide-item" href="{{ section.settings.guide_help_link }}">
-              <span class="svg-wrapper">{{ 'icon-book.svg' | inline_asset_content }}</span><span>Help</span>
+              <span class="svg-wrapper">{{ 'icon-help.svg' | inline_asset_content }}</span><span>Help</span>
             </a>
             <a class="button button--primary guide-item" href="{{ section.settings.guide_store_link }}">
               <span class="svg-wrapper">{{ 'icon-location.svg' | inline_asset_content }}</span><span>Stores</span>
             </a>
-
             <a class="button button--primary guide-item" href="{{ section.settings.guide_store_link }}">
               <span class="svg-wrapper">{{ 'icon-like-heart.svg' | inline_asset_content }}</span><span>0</span>
             </a>
@@ -149,7 +148,7 @@
             </ul>
           </nav>
           <div class="menu-drawer__utility-links">
-            {%- if shop.customer_accounts_enabled -%}
+            {% comment %} {%- if shop.customer_accounts_enabled -%}
               <a
                 href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}"
                 class="menu-drawer__account link focus-inset h5 medium-hide large-up-hide"
@@ -299,7 +298,8 @@
                   </a>
                 </li>
               {%- endif -%}
-            </ul>
+            </ul> {% endcomment %}
+            
           </div>
         </div>
       </div>
