@@ -81,7 +81,7 @@ class FacetFiltersFormIntermediate extends HTMLElement {
   }
 
   initShowControlEvent(){
-    this.querySelectorAll("[id^='Details-filter']").forEach((filter) => {
+    this.querySelectorAll("[id^='Details-filter'],[id^='Details-Mobile-filter']").forEach((filter) => {
       console.log(filter.querySelector(".filter-size-control"));
       if(filter.querySelector(".filter-size-control")){
         filter.querySelector(".filter-size-control").addEventListener("click", () => {

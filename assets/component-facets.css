@@ -1413,7 +1413,12 @@ input.mobile-facets__checkbox {
 details[show] .filter-size-control::before {
   content: "Show Less";
 }
-
+details .list-menu__item.more {
+  display: none;
+}
+details[show] .list-menu__item.more {
+  display: flex !important;
+}
 details:not([show]) {
   .list-menu__item:nth-child(6),
   .list-menu__item:nth-child(7),

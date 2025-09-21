@@ -597,7 +597,7 @@
                                 </span>
                               {%- endcapture -%}
 
-                                <li class="mobile-facets__item list-menu__item">
+                                <li class="mobile-facets__item list-menu__item{% if forloop.index > 5 %} more{% endif %}">
                                   {% if presentation == 'swatch' %}
                                     <div class="{{ label_class }}">
                                       <div class="swatch-input-wrapper">
@@ -642,10 +642,10 @@
                                           {%- endif -%}
                                         </div>
                                       {% elsif filter.label == 'Color' %}
-                                        <div class="color-wrapper" style="background-color: {{ value.value }};">
+                                        <div class="color-wrapper {% if value.value == "White" %}white-color{% endif %}" style="background-color: {{ value.value }};">
                                           <div
                                             class="right-icon"
-                                            style="background-color: {{ value.value }};{% if value.active %} border: 1px solid white;{% endif %}"
+                                            style="background-color: {{ value.value }};{% if value.active %} border: 1px solid white;{% endif %}{% if value.value == "White" %}border: 1px solid gray{% endif %}"
                                           >
                                             {% if value.active %}
                                               {{ 'right.svg' | inline_asset_content }}
@@ -668,7 +668,10 @@
                                 </li>
                               {%- endfor -%}
                             </ul>
-
+                            {%- if sorted_values.size > 5 -%}
+                              {% assign size = sorted_values.size | minus: 5 %}
+                              <div class="filter-size-control">（{{ size }}）</div>
+                            {%- endif -%}
                             <div class="mobile-facets__footer gradient">
                               <facet-remove-intermediate class="mobile-facets__clear-wrapper">
                                 <a href="{{ filter.url_to_remove }}" class="mobile-facets__clear underlined-link">
