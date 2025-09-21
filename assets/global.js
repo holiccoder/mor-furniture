@@ -2751,7 +2751,7 @@ class HeaderZipcodeLocator extends HTMLElement {
     this.overlay.addEventListener('click', this.close.bind(this));
     this.closeButton.addEventListener('click', this.close.bind(this));
     this.summary.addEventListener('click', this.summaryClick.bind(this));
-    
+
   }
 
   summaryClick() {
@@ -2764,3 +2764,91 @@ class HeaderZipcodeLocator extends HTMLElement {
   }
 }
 customElements.define('header-zipcode-locator', HeaderZipcodeLocator);
+
+
+// 新的筛选器
+class CollectionFilter extends HTMLElement {
+  constructor() {
+    super();
+    //  show filter按钮
+    this.headerTriggerButton = this.querySelector('.collection-filter-trigger-header-button');
+    this.headerTriggerButton.addEventListener('click', this.headerTriggerButtonClick.bind(this));
+
+    // in stock按钮
+    this.inStockButton = this.querySelector('button[data-filter-params-name="filter.v.availability"]');
+    this.inStockButton.addEventListener('click', this.inStockButtonClick.bind(this));
+
+    // 排序
+    this.selects = this.querySelectorAll('select[data-filter-params]');
+    this.selects.forEach(select => {
+      select.addEventListener('change', this.selectChange.bind(this));
+    });
+
+    // 筛选
+    this.checkboxs = this.querySelectorAll('input[data-filter-params]');
+    this.checkboxs.forEach(checkbox => {
+      checkbox.addEventListener('change', this.selectChange.bind(this));
+    });
+    // show more按钮
+    this.showMoreButton = this.querySelectorAll('.show-more-button');
+    this.showMoreButton.forEach(button => {
+      button.addEventListener('click', this.showMoreButtonClick.bind(this));
+    });
+  }
+
+  showMoreButtonClick (event) {
+    const parentNode = event.target.parentNode;
+    const filterContentWrap = parentNode.querySelector(".filter-item-content");
+    filterContentWrap.querySelectorAll('.filter-item-content-item').forEach(item => {
+      if (item.classList.contains('more')) {
+        item.classList.toggle('hidden');
+      }
+    });
+    event.target.classList.toggle('less');
+  }
+
+  // 获取form下所有的筛选项的值
+  getFormData () {
+    let paramsData = {};
+    this.filterForms.forEach(form => {
+      const formData = new FormData(form);
+      const data = Object.fromEntries(formData.entries());
+      paramsData = { ...paramsData, ...data };
+      for(let key of Object.keys(paramsData)) {
+        if(paramsData[key] === '') {
+          delete paramsData[key];
+        }
+      }
+    });
+    return paramsData;
+  }
+
+  headerTriggerButtonClick() {
+    this.headerTriggerButton.classList.toggle('collapsed');
+    this.querySelector('.filter-aside').classList.toggle('show');
+  }
+
+  inStockButtonClick () {
+    this.inStockButton.classList.toggle('active');
+    this.inStockButton.querySelector("input").value = this.inStockButton.classList.contains('active') ? '1' : '0';
+    this.submitForm(this.inStockButton.querySelector("[data-filter-params]").name, this.inStockButton.querySelector("input").value);
+  }
+  selectChange(event) {
+    this.submitForm(event.target.name, event.target.value);
+  }
+  submitForm(paramsName, paramsValue) {
+    let searchStr = window.location.search;
+    const params = new URLSearchParams(searchStr);
+    if (searchStr === '') {
+      searchStr = '?' + paramsName + '=' + paramsValue;
+    } else if (params.get(paramsName)) {
+      params.set(paramsName, paramsValue);
+      searchStr = "?" + params.toString();
+    } else {
+      searchStr = searchStr + '&' + paramsName + '=' + paramsValue;
+    }
+    window.location.href = window.location.href.split('?')[0] + searchStr;
+  }
+}
+
+customElements.define("collection-filter", CollectionFilter);

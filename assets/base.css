@@ -13,6 +13,7 @@
   --3: #444340;
   --4: #E6F2F2;
   --Color: #434341;
+  --5: #5B6E72;
 
   --item-broder-radius: 4px;
 }
@@ -2532,7 +2533,7 @@ countdown-timer + .announcement-bar__link {
 
 /* section-header */
 .section-header.shopify-section-group-header-group {
-  z-index: 999;
+  z-index: 1000;
 }
 
 .shopify-section-header-sticky {
@@ -4038,7 +4039,7 @@ common-swiper {
       --swiper-navigation-size: 43px;
     }
   }
-  
+
 }
 
 .px-0,
@@ -4418,6 +4419,15 @@ common-swiper {
   margin: 0 auto;
   width: 68%;
 }
+.collection-page-width {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+@media screen and (max-width: 1601px) {
+  .collection-page-width {
+    margin: 0 10rem;
+  }
+}
 @media screen and (max-width: 768px) {
   .delivery-page-width {
     margin: 0 auto;
@@ -4426,6 +4436,9 @@ common-swiper {
   .about-us-page-width {
     max-width: 90%;
     width: 90%;
+  }
+  .collection-page-width {
+    margin: 0 16px;
   }
 }
 
