@@ -457,9 +457,11 @@
         display: flex;
         flex-direction: column;
         gap: 12px;
-        padding: 12px 20px;
+        padding: 12px 20px 0 20px;
     }
-
+    .main-collection-product-grid-new1 details[open].menu-opening>.mobile-facets__submenu {
+        padding-bottom:20px;
+    }
     .main-collection-product-grid-new1 .mobile-facets .mobile-facets__main {
         padding-top: 0;
     }
@@ -471,8 +473,11 @@
     .main-collection-product-grid-new1 .mobile-facets .mobile-facets__summary {
         font-size: 14px;
         height: 50px;
+        font-weight: 600;
     }
-
+    .main-collection-product-grid-new1 .mobile-facets .mobile-facets__arrow {
+        display: flex;
+    }
     .main-collection-product-grid-new1 .mobile-facets .mobile-facets__arrow svg {
         width: 15px;
         height: 15px;
@@ -519,4 +524,7 @@
         width: 60%;
         max-width: none;
     }
+    .main-collection-product-grid-new1 .filter-aside .facets__label .facet-checkbox__text-label {
+        font-size: 14px;
+    } 
 }
