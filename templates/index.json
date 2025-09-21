@@ -693,6 +693,60 @@
     },
     "widget_discover_brands_fUiMXk": {
       "type": "widget-discover-brands",
+      "blocks": {
+        "item_CwBXPQ": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "title": "Living Room",
+            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
+            "url": ""
+          }
+        },
+        "item_zBjKcX": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "title": "Living Room",
+            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
+            "url": ""
+          }
+        },
+        "item_8KxtDA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "title": "Living Room",
+            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
+            "url": ""
+          }
+        },
+        "item_w3nNmC": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "title": "Living Room",
+            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
+            "url": ""
+          }
+        },
+        "item_fm6RXh": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "title": "Living Room",
+            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_CwBXPQ",
+        "item_zBjKcX",
+        "item_8KxtDA",
+        "item_w3nNmC",
+        "item_fm6RXh"
+      ],
       "name": "Discover Brand",
       "settings": {
         "heading": "Discover Brand BY STYLE",
