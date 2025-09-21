@@ -75,7 +75,7 @@ details[open].menu-opening > .menu-drawer__submenu {
 
 .menu-drawer__navigation-container {
   display: grid;
-  grid-template-rows: 1fr auto;
+  grid-template-rows: auto 1fr auto;
   align-content: space-between;
   overflow-y: auto;
   height: 100%;
@@ -93,10 +93,11 @@ details[open].menu-opening > .menu-drawer__submenu {
 
 .js .menu-drawer__menu li {
   margin-bottom: 0.2rem;
+  padding: 0;
 }
 
 .menu-drawer__menu-item {
-  padding: 1.1rem 3rem;
+  padding: 16px 3rem;
   text-decoration: none;
   font-size: 1.8rem;
 }
@@ -253,6 +254,23 @@ details[open].menu-opening > .menu-drawer__submenu {
     height: 100vh;
     z-index: 1;
   }
+  header .menu-drawer__menu-item:hover,
+  header .menu-drawer__menu-item--active {
+    background-color: unset;
+  }
+  header .menu-drawer__navigation > .menu-drawer__menu > li {
+    border-bottom: 1px solid #D5D5D5;
+    padding: 0;
+  }
+  header .menu-drawer__navigation > .menu-drawer__menu > li > details > summary,
+  header .menu-drawer__navigation > .menu-drawer__menu > li > a {
+    padding: 16px 0 16px 25px;
+  }
+  header .menu-drawer__navigation > .menu-drawer__menu > li > details > summary .icon-caret {
+    position: static;
+    width: 15px;
+    height: 15px;
+  }
   header #menu-drawer .menu-drawer__submenu {
     position: static;
   }
@@ -262,6 +280,7 @@ details[open].menu-opening > .menu-drawer__submenu {
 
   header #menu-drawer details[open]>.menu-drawer__submenu {
     transition: unset;
+    padding: 0;
   }
   header #Details-menu-drawer-container[open] .icon.icon-close-small {
     display: block;

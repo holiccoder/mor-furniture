@@ -19,6 +19,18 @@
     <div id="menu-drawer" class="gradient menu-drawer motion-reduce color-{{ section.settings.menu_color_scheme }}">
       <div class="menu-drawer__inner-container">
         <div class="menu-drawer__navigation-container">
+          <div class="menu-drawer__top--links">
+            <a class="button button--primary guide-item" href="{{ section.settings.guide_help_link }}">
+              <span class="svg-wrapper">{{ 'icon-help.svg' | inline_asset_content }}</span><span>Help</span>
+            </a>
+            <a class="button button--primary guide-item" href="{{ section.settings.guide_store_link }}">
+              <span class="svg-wrapper">{{ 'icon-location.svg' | inline_asset_content }}</span><span>Stores</span>
+            </a>
+            <a class="button button--primary guide-item" href="{{ section.settings.guide_store_link }}">
+              <span class="svg-wrapper">{{ 'icon-like-heart.svg' | inline_asset_content }}</span><span>0</span>
+            </a>
+          </div>
+          
           <nav class="menu-drawer__navigation">
             <ul class="menu-drawer__menu has-submenu list-menu" role="list">
               {%- for link in section.settings.menu.links -%}
@@ -136,7 +148,7 @@
             </ul>
           </nav>
           <div class="menu-drawer__utility-links">
-            {%- if shop.customer_accounts_enabled -%}
+            {% comment %} {%- if shop.customer_accounts_enabled -%}
               <a
                 href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}"
                 class="menu-drawer__account link focus-inset h5 medium-hide large-up-hide"
@@ -286,7 +298,8 @@
                   </a>
                 </li>
               {%- endif -%}
-            </ul>
+            </ul> {% endcomment %}
+            
           </div>
         </div>
       </div>
