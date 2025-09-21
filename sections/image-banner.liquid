@@ -33,6 +33,28 @@
   #Banner-{{ section.id }}::after {
     opacity: {{ section.settings.image_overlay_opacity | divided_by: 100.0 }};
   }
+  @media screen and (max-width: 767px) {
+    #Banner-{{ section.id }} .banner__text {
+      font-size: 14px;
+    }
+
+    {% if section.settings.mobile_text_color != blank %}
+    #Banner-{{ section.id }} .banner__heading,
+    #Banner-{{ section.id }} .banner__text {
+      color: {{ section.settings.mobile_text_color }};
+    }
+    {% endif %}
+
+    #Banner-{{ section.id }} .banner__buttons {
+      margin-top: 16px;
+    }
+    {% if section.settings.mobile_text_container_color != blank %}
+    #Banner-{{ section.id }} .banner__content {
+      background: {{ section.settings.mobile_text_container_color }};
+    }
+    {% endif %}
+    
+  }
 {%- endstyle -%}
 
 {%- liquid
@@ -332,6 +354,16 @@
       "id": "color_scheme",
       "label": "t:sections.all.colors.label",
       "default": "scheme-1"
+    },
+    {
+      "type": "color",
+      "id": "mobile_text_color",
+      "label": "Mobile text color",
+    },
+    {
+      "type": "color",
+      "id": "mobile_text_container_color",
+      "label": "Mobile text container color",
     },
     {
       "type": "header",

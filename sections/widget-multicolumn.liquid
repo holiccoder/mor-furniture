@@ -22,6 +22,60 @@
     height: {{ section.settings.image_height }}px;
   }
   {% endif %}
+  .wyw-icon-section .multicolumn-card__image-wrapper {
+    min-height: unset;
+  }
+  .wyw-icon-section .multicolumn-list h3 {
+    font-size: 16px;
+    font-family: var(--font-family-body);
+    color: #2F2F2F;
+    line-height: 1.37;
+    font-weight: 600;
+  }
+  .wyw-icon-section .multicolumn-list .rte {
+    font-size: 16px !important;
+    color: var(--color-foreground, #616161);
+    line-height: 1.5;
+  }
+  .wyw-icon-section .multicolumn-card__info .link {
+    color: var(--2-2, #537075);
+    font-weight: 500;
+  }
+  .wyw-icon-section .icon-arrow {
+    margin-left: 9px;
+    width: 20px;
+    position: relative;
+    top: 3px;
+  }
+  @media screen and (max-width: 767px) {
+    .wyw-icon-section .multicolumn-list h3 {
+      font-size: 14px;
+      min-height: unset;
+      margin-top: 12px;
+      min-height: 28px;
+    }
+    .wyw-icon-section .multicolumn-list .rte {
+      font-size: 14px;
+    }
+    .wyw-icon-section  .multicolumn-list__item {
+      background: #fff;
+      padding: 8px;
+    }
+    .wyw-icon-section  .multicolumn-card__info {
+      padding-bottom: 0;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .wyw-icon-section .multicolumn-list:not(.slider) {
+      --grid-mobile-horizontal-spacing: 8px;
+    }
+    .wyw-icon-section .grid--1-col-tablet-down .grid__item {
+      width: calc(50% - 4px);
+    }
+  }
 {%- endstyle -%}
 
 {%- liquid
@@ -32,7 +86,7 @@
   endif
 -%}
 
-<div class="multicolumn color-{{ section.settings.color_scheme }} gradient{% unless section.settings.background_style == 'none' and settings.text_boxes_border_thickness > 0 or settings.text_boxes_shadow_opacity > 0 %} background-{{ section.settings.background_style }}{% endunless %}{% if section.settings.title == blank %} no-heading{% endif %}">
+<div class="multicolumn {% unless section.settings.background_style == 'none' and settings.text_boxes_border_thickness > 0 or settings.text_boxes_shadow_opacity > 0 %} background-{{ section.settings.background_style }}{% endunless %}{% if section.settings.title == blank %} no-heading{% endif %}">
   <div
     class="page-width section-{{ section.id }}-padding isolate{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
     {% if settings.animations_reveal_on_scroll %}
@@ -149,6 +203,7 @@
                     {% endif %}
                   >
                     {{- block.settings.link_label | escape -}}
+                    {{ 'icon-arrow.svg' | inline_asset_content }}
                   </a>
                 {%- endif -%}
               </div>
@@ -204,7 +259,7 @@
 {% schema %}
 {
   "name": "Icon multicolumn",
-  "class": "section",
+  "class": "section wyw-icon-section",
   "tag": "section",
   "disabled_on": {
     "groups": ["header", "footer"]

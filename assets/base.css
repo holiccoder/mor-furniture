@@ -94,7 +94,9 @@
   font-weight: 400;
   font-style: normal;
 }
-
+.layout-index {
+  background: #FAF9F5;
+}
 button {
   font-family: var(--font-body-family);
 }
@@ -4038,8 +4040,15 @@ common-swiper {
     .swiper-button-next {
       --swiper-navigation-size: 43px;
     }
+    .swiper-button-prev {
+      left: 10px !important;
+    }
+    .swiper-button-next {
+      right: 10px !important;
+    }
   }
 
+  
 }
 
 .px-0,

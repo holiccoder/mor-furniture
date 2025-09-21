@@ -641,23 +641,169 @@
       ],
       "name": "Home with Mor Image",
       "settings": {
-        "heading": "",
+        "heading": "At Home with MorFurniture",
         "heading_size": 30,
         "button_label": "View All",
         "button_url": ""
       }
     },
-    "widget_speak_d3NCaR": {
-      "type": "widget-speak",
-      "disabled": true,
+    "widget_about_mor_GaqGpB": {
+      "type": "widget-about-mor",
+      "blocks": {
+        "text_AMcA8Y": {
+          "type": "text",
+          "settings": {
+            "heading": "Who We Are",
+            "text": "Furnitre power is a software as services for multiperpose business management system, suitable for all kinds of business."
+          }
+        },
+        "text_4yhAjb": {
+          "type": "text",
+          "settings": {
+            "heading": "Who We Are",
+            "text": "Furnitre power is a software as services for multiperpose business management system, suitable for all kinds of business."
+          }
+        }
+      },
+      "block_order": [
+        "text_AMcA8Y",
+        "text_4yhAjb"
+      ],
+      "name": "About Mor Widget",
       "settings": {
-        "image": "shopify://shop_images/WechatIMG290.jpg",
-        "image_mobile": "shopify://shop_images/WechatIMG290.jpg",
-        "title": "Have questions about Mor furniture?",
-        "description": "Chat with a live agent.",
-        "button_label": "Live Chat",
+        "image": "shopify://shop_images/Rectangle_13.png",
+        "title": "About SleepMor",
+        "subtitle": "Furnitre power is a software as services for multiperpose business management system,",
+        "button_text": "About Us",
+        "button_link": ""
+      }
+    },
+    "widget_discover_brands_fUiMXk": {
+      "type": "widget-discover-brands",
+      "blocks": {
+        "item_CwBXPQ": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
+            "url": ""
+          }
+        },
+        "item_zBjKcX": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
+            "url": ""
+          }
+        },
+        "item_8KxtDA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
+            "url": ""
+          }
+        },
+        "item_w3nNmC": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
+            "url": ""
+          }
+        },
+        "item_fm6RXh": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_CwBXPQ",
+        "item_zBjKcX",
+        "item_8KxtDA",
+        "item_w3nNmC",
+        "item_fm6RXh"
+      ],
+      "name": "Discover Brand",
+      "settings": {
+        "heading": "Discover Top Mattress Brands",
+        "slides_per_view_pc": 4,
+        "heading_size": 30,
+        "alignment": "center"
+      }
+    },
+    "widget_multicolumn_8MxtgN": {
+      "type": "widget-multicolumn",
+      "blocks": {
+        "column_6Jihej": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Vector_Stroke.svg",
+            "title": "MOR CREDIT",
+            "text": "<p>Get a decision in seconds with no impact </p><p>to your credit score.<br/></p>",
+            "link_label": "Check All",
+            "link": "shopify://pages/finance"
+          }
+        },
+        "column_XxPHpB": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Vector_Stroke_1.svg",
+            "title": "PRICE GUARANTEE",
+            "text": "<p>Get a 30-Day Price Guarantee & our<br/>Double the Difference Guarantee<br/></p>",
+            "link_label": "Check All",
+            "link": "shopify://pages/double-the-difference"
+          }
+        },
+        "column_P8LQKX": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Vector_Stroke_2.svg",
+            "title": "FURNITURE PROTECTION",
+            "text": "<p>Life happens. Protect your investment<br/>with SafeGuard<br/></p>",
+            "link_label": "Check All",
+            "link": "shopify://pages/safeguard"
+          }
+        },
+        "column_QM3AdM": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Vector_Stroke_3.svg",
+            "title": "CUSTOMER SERVICE",
+            "text": "<p>In-house design professionals turn your<br/>house into your dream home</p>",
+            "link_label": "Check All",
+            "link": "shopify://pages/connect"
+          }
+        }
+      },
+      "block_order": [
+        "column_6Jihej",
+        "column_XxPHpB",
+        "column_P8LQKX",
+        "column_QM3AdM"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "is_fix_height": true,
+        "image_height": 29,
+        "image_ratio": "adapt",
+        "button_label": "",
         "button_link": "",
-        "color_scheme": ""
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "widget_more_options_Uww98C": {
@@ -712,7 +858,7 @@
         "item_VyQY7H"
       ],
       "settings": {
-        "heading": "Shop by Style",
+        "heading": "More Options By Style",
         "slides_per_view_pc": 4,
         "heading_size": 34,
         "alignment": "center"
@@ -764,10 +910,66 @@
         "show_text_box": true,
         "background_opacity": 0.5,
         "color_scheme": "scheme-2",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
         "stack_images_on_mobile": true,
         "mobile_content_alignment": "center",
         "show_text_below": true,
         "mobile_container": true
+      }
+    },
+    "widget_blog_R7rLQY": {
+      "type": "widget-blog",
+      "blocks": {
+        "item_kTH39R": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
+            "title": "Living Room",
+            "description": "14 0utdoor Living Trends to Try in 2025",
+            "url": ""
+          }
+        },
+        "item_UrAXDL": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
+            "title": "Living Room",
+            "description": "14 0utdoor Living Trends to Try in 2025",
+            "url": ""
+          }
+        },
+        "item_PRBQFL": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
+            "title": "Living Room",
+            "description": "14 0utdoor Living Trends to Try in 2025",
+            "url": ""
+          }
+        },
+        "item_pRmDUD": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
+            "title": "Living Room",
+            "description": "14 0utdoor Living Trends to Try in 2025",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_kTH39R",
+        "item_UrAXDL",
+        "item_PRBQFL",
+        "item_pRmDUD"
+      ],
+      "name": "Recent Blog",
+      "settings": {
+        "heading": "Recent Blog",
+        "slides_per_view_pc": 3,
+        "heading_size": 30,
+        "alignment": "center"
       }
     },
     "image_banner_FGgaNt": {
@@ -776,14 +978,14 @@
         "heading_6CerDp": {
           "type": "heading",
           "settings": {
-            "heading": "Guest Designer Series",
+            "heading": "Give Mor",
             "heading_size": "h1"
           }
         },
         "text_z7CVnB": {
           "type": "text",
           "settings": {
-            "text": "Discover the latest trends and styles from our local design partners.",
+            "text": "Mor Gives Back to the Community. Giving the opportunityto rise in our local communities through better sleep andcomfort for all.",
             "text_style": "body"
           }
         },
@@ -807,87 +1009,20 @@
       "settings": {
         "image": "shopify://shop_images/DesingerSeries.svg",
         "image_mobile": "shopify://shop_images/designerseries_mobile.svg",
-        "image_overlay_opacity": 0,
+        "image_overlay_opacity": 60,
         "image_height": "adapt",
         "image_behavior": "none",
-        "desktop_content_position": "middle-left",
+        "desktop_content_position": "middle-right",
         "desktop_content_alignment": "left",
         "show_text_box": true,
         "background_opacity": 0,
-        "color_scheme": "scheme-2",
+        "color_scheme": "scheme-fd5291c2-04c2-425d-96f0-3163fbbd6d90",
+        "mobile_text_color": "#444340",
+        "mobile_text_container_color": "#f1ece2",
         "stack_images_on_mobile": true,
         "mobile_content_alignment": "center",
         "show_text_below": true,
         "mobile_container": true
-      }
-    },
-    "widget_multicolumn_8MxtgN": {
-      "type": "widget-multicolumn",
-      "blocks": {
-        "column_6Jihej": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/Grocery_shop_collection._Vector_set_of_line_thin_online_shopping_E-commerce_icons_with_payment_mobile_shop_wallet_sale_gift_box_and_tags_symbols._Icon_7a42111e-09b9-4c0d-ae4b-d70f7b1136f2.png",
-            "title": "MOR CREDIT",
-            "text": "<p>Get a decision in seconds with no impact </p><p>to your credit score.<br/></p>",
-            "link_label": "APPLY NOW",
-            "link": "shopify://pages/finance"
-          }
-        },
-        "column_XxPHpB": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/9_110x_1a2d0dd9-0fb8-41f2-aa8f-936b8b8f210e.png",
-            "title": "PRICE GUARANTEE",
-            "text": "<p>Get a 30-Day Price Guarantee & our<br/>Double the Difference Guarantee<br/></p>",
-            "link_label": "LEARN MORE",
-            "link": "shopify://pages/double-the-difference"
-          }
-        },
-        "column_P8LQKX": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/Mor-Safeguard-logo.png",
-            "title": "FURNITURE PROTECTION",
-            "text": "<p>Life happens. Protect your investment<br/>with SafeGuard<br/></p>",
-            "link_label": "SEE WHAT'S COVERED",
-            "link": "shopify://pages/safeguard"
-          }
-        },
-        "column_QM3AdM": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/customer_service_icon_5b56e9c3-aebb-404b-896d-7e67950dc87f.png",
-            "title": "CUSTOMER SERVICE",
-            "text": "<p>In-house design professionals turn your<br/>house into your dream home</p>",
-            "link_label": "CONTACT US",
-            "link": "shopify://pages/connect"
-          }
-        }
-      },
-      "block_order": [
-        "column_6Jihej",
-        "column_XxPHpB",
-        "column_P8LQKX",
-        "column_QM3AdM"
-      ],
-      "settings": {
-        "title": "",
-        "heading_size": "h1",
-        "image_width": "full",
-        "is_fix_height": true,
-        "image_height": 77,
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 4,
-        "column_alignment": "center",
-        "background_style": "none",
-        "color_scheme": "",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
       }
     },
     "image_banner_gr6KN7": {
@@ -926,6 +1061,7 @@
         "text_LErUJy",
         "buttons_76TG6B"
       ],
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/sleepmor-banner_070b5d39-15b0-466a-8d70-c1ba5247e362.jpg",
         "image_mobile": "shopify://shop_images/sleepmor-banner-mobile.jpg",
@@ -937,6 +1073,8 @@
         "show_text_box": true,
         "background_opacity": 0.5,
         "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
         "stack_images_on_mobile": true,
         "mobile_content_alignment": "center",
         "show_text_below": true,
@@ -997,6 +1135,7 @@
         "item_Ldkffw",
         "item_YmimxU"
       ],
+      "disabled": true,
       "settings": {
         "heading": "DISCOVER TOP MATTRESS BRANDS",
         "heading_size": 34,
@@ -1049,6 +1188,7 @@
         "item_AGGrCX",
         "item_MzfU6h"
       ],
+      "disabled": true,
       "settings": {
         "heading": "Why Love Us",
         "description": "Read our five-star reviews and see why customers love us!",
@@ -1090,6 +1230,7 @@
         "card_L4kkEx",
         "card_hNmRVz"
       ],
+      "disabled": true,
       "settings": {
         "header": "More collection cards",
         "heading_size": 34,
@@ -1129,6 +1270,7 @@
         "text_wrLLef",
         "button_bchgkC"
       ],
+      "disabled": true,
       "settings": {
         "link_to_sub_nav": "",
         "image": "shopify://shop_images/20241218174510_2x_c38924cf-833f-4a76-b5d8-0a83b7d230a6.png",
@@ -1259,6 +1401,7 @@
         "paragraph_bp9hD9",
         "email_form_feM4TB"
       ],
+      "disabled": true,
       "settings": {
         "color_scheme": "scheme-2",
         "full_width": true,
@@ -1279,11 +1422,13 @@
     "image_with_text_rkBQX8",
     "widget_more_explore_LMP7qJ",
     "widget_home_with_mor_image_VBiBMj",
-    "widget_speak_d3NCaR",
+    "widget_about_mor_GaqGpB",
+    "widget_discover_brands_fUiMXk",
+    "widget_multicolumn_8MxtgN",
     "widget_more_options_Uww98C",
     "image_banner_CxHXe8",
+    "widget_blog_R7rLQY",
     "image_banner_FGgaNt",
-    "widget_multicolumn_8MxtgN",
     "image_banner_gr6KN7",
     "widget_discover_top_7iJxp4",
     "widget_why_love_cgxjQM",

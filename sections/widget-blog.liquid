@@ -1,0 +1,195 @@
+<div class="widget-blog {{ section.id }}">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+  </div>
+  <div class="page-width options-container">
+    <common-swiper class="options-wrapper swiper-father">
+      <script type="application/json" data-swiper-config>
+        {
+          "slidesPerView": 1.6,
+          "spaceBetween": 12,
+          "ResizeObserverSize": true,
+          "scrollbar": {
+            "el": ".swiper-scrollbar"
+          },
+          "navigation": {
+            "nextEl": ".swiper-button-next",
+            "prevEl": ".swiper-button-prev"
+          },
+          "breakpoints": {
+            "768": {
+              "slidesPerView": 2,
+              "spaceBetween": 16
+            },
+            "990": {
+              "slidesPerView": 3,
+              "spaceBetween": 22
+            },
+            "1440": {
+              "slidesPerView": {{ section.settings.slides_per_view_pc }},
+              "spaceBetween": 28
+            }
+          }
+        }
+      </script>
+      <div class="swiper">
+        <div class="swiper-wrapper options-list">
+          {% for block in section.blocks %}
+            <div class="swiper-slide options-item-{{ block.type }}">
+              <div class="options-item">
+                <div class="text-{{ section.settings.alignment }}">
+                  {% if block.settings.url != blank %}
+                  <a href="{{ block.settings.url }}" class="full-link"></a>
+                  {% endif %}
+                  <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                    <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
+                  </div>
+                  <div class="item-title">{{ block.settings.title }}</div>
+                  <div class="item-description">{{ block.settings.description }}</div>
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+      
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-scrollbar"></div>
+    </common-swiper>
+  </div>
+</div>
+
+<style>
+  {% if page.template_suffix == 'home' %}
+    .widget-blog .section-heading h2{
+      font-family: Bebas Neue, sans-serif;
+    }
+  {% endif %}
+  .widget-blog .section-heading h2 {
+    font-size: {{ section.settings.heading_size }}px;
+  }
+  .widget-blog .skeleton-image{
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .widget-blog .item-title {
+    color: var(--2-2, #537075);
+    font-size: 18px;
+    font-weight: 600;
+    text-align: left;
+    margin-top: 22px;
+  }
+  .widget-blog .item-description {
+    color: var(--, #616161);
+    font-size: 14px;
+    text-align: left;
+    margin-top: 5px;
+  }
+</style>
+{% stylesheet 'scss' %}
+  .widget-blog {
+
+    .options-item:hover .item-title{
+      color: var(--main-color); 
+    }
+
+    .swiper-pagination{
+      bottom: -8px;
+    }
+
+    .swiper-pagination-bullet{
+      width: 14px;
+      height: 6px; 
+      margin: 0 6px;
+      background: #FFFFFF;
+      border-radius: 3px;
+      border: 1px solid #707070;
+    }
+
+    .swiper-pagination-bullet-active{
+      background: var(--color-foreground-hex);
+    } 
+  }
+{% endstylesheet %}
+
+{% schema %}
+  {
+    "name": "Recent Blog",
+    "class": "section",
+    "settings": [
+      { 
+        "type": "text", 
+        "id": "heading", 
+        "label": "Heading",
+        "default": "Recent Blog BY STYLE"
+      },
+      {
+        "type": "range",
+        "id": "slides_per_view_pc",
+        "label": "Slides Per View on PC",
+        "default": 4,
+        "min": 2,
+        "max": 8,
+        "step": 1,
+        "info": "Number of slides to show on desktop view(>=1440px)."
+      },
+      {
+        "type": "range",
+        "id": "heading_size",
+        "label": "Heading Size on PC",
+        "default": 30,
+        "min": 20,
+        "max": 60,
+        "step": 1,
+        "unit": "px"
+      },
+      {
+        "type": "select", 
+        "id": "alignment",
+        "label": "Alignment",
+        "options": [
+          { "value": "left", "label": "Left" },
+          { "value": "center", "label": "Center" },
+          { "value": "right", "label": "Right" }
+        ],
+        "default": "center",
+      }
+    ],
+    "blocks": [
+      { 
+        "type": "item", 
+        "name": "Item",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "textarea",
+            "id": "title",
+            "label": "Title",
+            "default": "Living Room"
+          },
+          {
+            "type": "text",
+            "id": "description",
+            "label": "Description",
+            "default": "14 0utdoor Living Trends to Try in 2025"
+          },
+          {
+            "type": "url",
+            "id": "url",
+            "label": "URL"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      { "name": "Recent Blog" }
+    ]
+  }
+{% endschema %}
