@@ -4039,7 +4039,14 @@ common-swiper {
     .swiper-button-next {
       --swiper-navigation-size: 43px;
     }
+    .swiper-button-prev {
+      left: 10px !important;
+    }
+    .swiper-button-next {
+      right: 10px !important;
+    }
   }
+
   
 }
 

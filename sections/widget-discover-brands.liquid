@@ -14,6 +14,11 @@
           "scrollbar": {
             "el": ".swiper-scrollbar"
           },
+          
+          "navigation": {
+            "nextEl": ".swiper-button-next",
+            "prevEl": ".swiper-button-prev"
+          },
           "breakpoints": {
             "768": {
               "slidesPerView": 3,
@@ -42,14 +47,22 @@
                   <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
                     <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
                   </div>
-                  <div class="item-title">{{ block.settings.title }}</div>
+                  <div class="item-logo">
+                    {% if block.settings.brand_logo != blank %}
+                      <img src="{{ block.settings.brand_logo | image_url: width: 150 }}" alt="{{ block.settings.title }}" width="150" 
+                        height="{{ 150 | divided_by: block.settings.brand_logo.aspect_ratio }}" 
+                      />
+                    {% endif %}
+                  </div>
                 </div>
               </div>
             </div>
           {% endfor %}
         </div>
       </div>
-      {% comment %} <div class="swiper-pagination medium:hide"></div> {% endcomment %}
+
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
       <div class="swiper-scrollbar"></div>
     </common-swiper>
   </div>
@@ -64,7 +77,26 @@
   .widget-discover-brand .section-heading h2 {
     font-size: {{ section.settings.heading_size }}px;
   }
+  .widget-discover-brand .item-logo {
+    padding: 26px;
+    background: #fff;
+  }
+  .widget-discover-brand .item-logo img {
+    height: 24px;
+    width: auto;
+    vertical-align: top;
+  }
+  @media screen and (max-width: 767px) {
+    .widget-discover-brand .item-logo img {
+      height: 17px;
+    }
+    .widget-discover-brand .item-logo {
+      padding: 16px 0;
+    }
+    
+  }
 </style>
+
 {% stylesheet 'scss' %}
   .widget-discover-brand {
 
@@ -158,6 +190,11 @@
             "id": "title",
             "label": "Title",
             "default": "Living Room"
+          },
+          {
+            "type": "image_picker",
+            "id": "brand_logo",
+            "label": "Brand Logo"
           },
           {
             "type": "url",
