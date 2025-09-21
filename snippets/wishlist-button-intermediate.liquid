@@ -1,4 +1,11 @@
-<product-collect class="wishlist-wrapper" product-id="{{ id }}">
+{% style %}
+.wishlist-wrapper-intermediate svg {
+  fill: none;
+  width: 30px !important;
+  height: 30px !important;
+}
+{% endstyle %}
+<product-collect class="wishlist-wrapper-intermediate" product-id="{{ id }}">
   <span>{{ 'heart-default.svg' | inline_asset_content }}</span>
   <span>{{ 'heart-default.svg' | inline_asset_content }}</span>
 </product-collect>

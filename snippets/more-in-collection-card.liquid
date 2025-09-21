@@ -1,0 +1,205 @@
+{% style %}
+  .more-in-collection__card:hover {
+    transition: box-shadow 0.3s ease;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.15);
+    z-index: 6;
+  }
+
+  .more-in-collection__card {
+    position: relative;
+    scroll-snap-align: start;
+    padding: 2rem;
+    background: white;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .more-in-collection__image {
+    height: auto;
+    margin: 0 auto;
+    object-fit: cover;
+    max-height: 80%;
+    max-width: 100%;
+  }
+
+  .more-in-collection__image-wrapper {
+    height: 9.8vw;
+    max-height: 18.9rem;
+    display: flex;
+    background: #f8f8f8;
+    align-items: center;
+    position: relative;
+    min-height: 106px;
+  }
+
+  .more-in-collection__wishlist {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.6rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 3rem;
+    height: 3rem;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .more-in-collection__wishlist product-collect svg {
+    height: 1.6rem;
+    width: 1.6rem;
+  }
+  .more-in-collection__info {
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+  }
+
+  .more-in-collection__title-link {
+    display: block;
+    margin-bottom: 20px;
+    color: inherit;
+    text-decoration: none;
+    color: var(--Color, #434341);
+    font-family: Figtree;
+    font-weight: 400;
+    line-height: 1.3;
+  }
+
+  .more-in-collection__price {
+    font-family: Figtree;
+    font-weight: 700;
+    color: #5b6e72;
+    font-size: 20px;
+  }
+
+  .more-in-collection__rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    --font-size: 1.7;
+    --letter-spacing: 0;
+  }
+
+  .more-in-collection__quicklook {
+    display: block;
+    width: 100%;
+    margin-top: 30px;
+    text-align: center;
+    background: #f3f3f3;
+    border: none;
+    cursor: pointer;
+    height: 39px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: #434341;
+  }
+  .more-in-collection__quicklook:hover {
+    text-decoration: underline;
+  }
+  .more-in-collection .rating-star {
+    display: inline-block;
+  }
+  .more-in-collection__price-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .more-in-collection__info-inner a {
+    text-decoration: none;
+  }
+  .more-in-collection__info-inner a:hover {
+    text-decoration: underline;
+    text-decoration-color: #333;
+  }
+  .more-in-collection .more-in-collection__wishlist .wishlist-wrapper[collect] path {
+    fill: rgba(51, 69, 78, var(--alpha-button-background));
+  }
+  .more-in-collection__card .jdgm-widget.jdgm-widget,
+  .more-in-collection__card .jdgm-prev-badge[data-average-rating='0.00'] {
+    display: block !important;
+  }
+  .more-in-collection__card .jdgm-preview-badge .jdgm-star {
+    color: ;
+  }
+  .more-in-collection__discount {
+    display: inline-flex;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #537075;
+    color: white;
+    width: 100px;
+    font-size: 14px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+    height: 30px;
+  }
+  @media screen and (max-width: 751px) {
+    .more-in-collection__card {
+      padding: 10px;
+    }
+    .more-in-collection__card .more-in-collection__title-link {
+      margin-bottom: 0;
+      font-size: 14px;
+    }
+    .more-in-collection__price {
+      font-size: 16px;
+    }
+  }
+{% endstyle %}
+
+<div class="more-in-collection__card">
+  <div class="more-in-collection__image-wrapper">
+    {% if product.compare_at_price > product.price %}
+      <span class="more-in-collection__discount">{{ product.compare_at_price | minus: product.price | times: 100.0 | divided_by: product.compare_at_price | round }}% OFF</span>
+    {% endif %}
+    <img
+      src="{{ image | default: product.featured_image | image_url: width: 500 }}"
+      sizes="
+        (min-width: 1200px) 19vw,
+        (min-width: 750px) 33vw,
+        77vw
+      "
+      alt="{{ image.alt | default: product.featured_image.alt | escape }}"
+      class="more-in-collection__image"
+      width="{{ image.width | default: product.featured_image.width }}"
+      height="{{ image.height | default: product.featured_image.height }}"
+      loading="lazy"
+    >
+    <div class="wishlist-badge more-in-collection__wishlist">
+      {% render 'wishlist-button-intermediate', id: product.id %}
+    </div>
+  </div>
+
+  <div class="more-in-collection__info">
+    <a href="{{ product.url }}" class="more-in-collection__title-link">
+      {{ title | default: product.title }}
+    </a>
+    <div class="more-in-collection__info-inner">
+      <div class="more-in-collection__price-wrapper">
+        <div class="more-in-collection__price">
+          {{ product.price | money }}
+        </div>
+      </div>
+      {% if open_modal %}
+        <quick-view data-product-url="{{ product.url }}">
+          <button class="more-in-collection__quicklook">Quicklook</button>
+        </quick-view>
+      {% else %}
+        <a href="{{ product.url }}" class="more-in-collection__quicklook">Quicklook</a>
+      {% endif %}
+    </div>
+  </div>
+</div>

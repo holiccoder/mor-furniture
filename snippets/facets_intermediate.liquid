@@ -478,6 +478,34 @@
           <div class="mobile-facets__inner gradient">
             <div class="mobile-facets__header">
               <div class="mobile-facets__header-inner">
+                <summary class="mobile-facets__open-wrapper focus-offset header-hide-filter">
+                  <span class="mobile-facets__open{% if filter_type == 'drawer' and enable_filtering == false %} medium-hide large-up-hide{% endif %}">
+                    <span class="svg-wrapper">
+                      {{- 'icon-new-filter.svg' | inline_asset_content -}}
+                    </span>
+                    <span class="mobile-facets__open-label button-label medium-hide large-up-hide">
+                      {%- if enable_filtering and enable_sorting -%}
+                        {% comment %} {{ 'products.facets.filter_button' | t }}111 {% endcomment %}
+                        <span class="show-filter">Show Filters</span>
+                        <span class="hide-filter">Hide Filters</span>
+                      {%- elsif enable_filtering -%}
+                        {{ 'products.facets.filter_button' | t }}
+                      {%- elsif enable_sorting -%}
+                        {{ 'products.facets.sort_button' | t }}
+                      {%- endif -%}
+                    </span>
+                    <span class="mobile-facets__open-label button-label small-hide">
+                      {%- if enable_filtering -%}
+                        {{ 'products.facets.filter_button' | t }}
+                      {%- endif -%}
+                    </span>
+                  </span>
+                  <span tabindex="0" class="mobile-facets__close">
+                    <span class="svg-wrapper">
+                      {{- 'icon-close.svg' | inline_asset_content -}}
+                    </span>
+                  </span>
+                </summary>
                 <facet-filter-availability-intermediate class="filter__availability">
                   <div class="filter__availability-item" data-coor="in-stock">In Stock</div>
                   <div class="filter__availability-item active" data-coor="all">View All</div>

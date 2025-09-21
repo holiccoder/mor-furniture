@@ -477,7 +477,8 @@ class MenuDrawer extends HTMLElement {
     super();
 
     this.mainDetailsToggle = this.querySelector("details");
-
+    this.headerHideFilter = this.querySelector(".header-hide-filter");
+    this.headerHideFilter.addEventListener("click", this.closeMenuDrawer.bind(this));
     this.addEventListener("keyup", this.onKeyUp.bind(this));
     this.addEventListener("focusout", this.onFocusOut.bind(this));
     this.bindEvents();

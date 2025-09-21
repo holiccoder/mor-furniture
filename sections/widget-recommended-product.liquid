@@ -1,20 +1,21 @@
 <div class="widget-recommended-products">
-  <div class="page-width">
+  <div class="collection-page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
       <a class="link" href="{{ section.settings.button_link }}">{{ section.settings.button_text }}</a>
     </div>
-    <div class="container">
+    <div class="container slider">
       {%- assign slides = "" -%}
       {%- assign index = 0 -%}
       {% for block in section.blocks %}
         {%- if block.settings.product -%}
           {%- assign card_product = block.settings.product -%}
+          {% render 'more-in-collection-card', product: card_product, image: block.settings.image, title: block.settings.title, open_modal: false %}
           {% capture html %}  
-            <div class="swiper-slide">
+            {% comment %} <div class="swiper-slide">
               <div class="item">
                 <div class="sale-badge badge color-{{ settings.sale_badge_color_scheme }}">{{ block.settings.badge_text }}</div>
-                <div class="wishlist-badge">{% render "wishlist-button", id: card_product.id %}</div>
+                <div class="wishlist-badge">{% render "wishlist-button-intermediate", id: card_product.id %}</div>
                 {%- assign image = card_product.featured_image -%}
                 {%- if block.settings.image != blank -%}
                   {%- assign image = block.settings.image -%}
@@ -35,13 +36,15 @@
                   <a class="button button--primary" href="{{ card_product.settings.product.url }}">Shop Now</a>
                 </div>
               </div>
-            </div>
+            </div> {% endcomment %}
+            
+
           {% endcapture %}
           {% assign slides = slides | append: html %}
           {%- assign index = index | plus: 1 -%}
         {%- endif -%}
       {% endfor %}
-      <common-swiper class="swiper-father{% if index < 5 %} no-padding{% endif %}">
+      {% comment %} <common-swiper class="swiper-father{% if index < 5 %} no-padding{% endif %}">
         <script type="application/json" data-swiper-config>
           {
             "slidesPerView": 2.3,
@@ -57,14 +60,14 @@
                 "spaceBetween": 20
               },
               "1440": {
-                "slidesPerView": 4,
+                "slidesPerView": 5,
                 "spaceBetween": 24
               }
             },
-            "navigation": {
+            {% comment %} "navigation": {
               "nextEl": ".swiper-button-next",
               "prevEl": ".swiper-button-prev"
-            },
+            }, {% endcomment %}
             "pagination": {
               "el": ".swiper-pagination",
               "clickable": true
@@ -75,138 +78,164 @@
           <div class="swiper-wrapper">{{ slides }}</div>
           <div class="swiper-pagination medium:hide"></div>
         </div>
-        {%- if index > 4 -%}
+        {% comment %} {%- if index > 4 -%}
           <div class="swiper-button-prev small:hide"></div>
           <div class="swiper-button-next small:hide"></div>
-        {%- endif -%}
-      </common-swiper>
+        {%- endif -%} {% endcomment %}
+      </common-swiper> {% endcomment %}
     </div>
   </div>
 </div>
 
-{% stylesheet 'scss' %}
+{% stylesheet %}
+.widget-recommended-products .slider {
+    position: relative;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 20px) / 5);
+    gap: 5px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 3rem;
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-color: #35454E rgba(var(--color-foreground), 0);
+    -ms-overflow-style: none;
+    scrollbar-width: thin;
+  }
   .widget-recommended-products {
-    .section-heading {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
+    margin-top: 100px;
+  }
+  .widget-recommended-products .swiper {
+    overflow-y: visible;
+  }
+  .widget-recommended-products .section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
 
-      a{
-        font-size: 14px;
-      }
+  .widget-recommended-products .section-heading a {
+    font-size: 14px;
+  }
+
+  .widget-recommended-products .no-padding {
+    padding: 0;
+  }
+
+  .widget-recommended-products .item {
+    padding: 20px;
+    text-align: center;
+  }
+  .widget-recommended-products .item:hover {
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.1);
+  }
+  .widget-recommended-products .sale-badge {
+    position: absolute;
+    z-index: 1;
+    top: 2rem;
+    left: 3rem;
+    line-height: 1;
+  }
+
+  .widget-recommended-products .wishlist-badge {
+    top: 6px;
+    right: 6px;
+    line-height: 0;
+  }
+
+  .widget-recommended-products .item-title {
+    font-size: 18px;
+    margin-top: 14px;
+    text-align: left;
+  }
+
+  .widget-recommended-products .price {
+    font-size: 18px;
+    margin: 1rem 0 0.5rem;
+    color: #5b6e72;
+  }
+
+  .widget-recommended-products .button {
+    font-size: 16px;
+    min-width: 10rem;
+    min-height: 3.6rem;
+    padding: 0 1.5rem;
+  }
+
+  .widget-recommended-products .button,
+  .widget-recommended-products .button::before,
+  .widget-recommended-products .button::after {
+    border-radius: 4px;
+  }
+
+  @media screen and (max-width: 751px) {
+    .widget-recommended-products quick-view {
+      display: none;
+    }
+    .widget-recommended-products .slider {
+      grid-auto-columns: calc((100% - 15px) / 4);
+    }
+    .widget-recommended-products .section-heading a {
+      font-size: 16px;
     }
 
-    common-swiper{
-      padding: 0 5.6rem;
-    }
-
-    .no-padding{
+    .widget-recommended-products common-swiper {
       padding: 0;
     }
 
-    .item{
-      text-align: center;
+    .widget-recommended-products .item-content {
+      text-align: left;
+      padding: 0 1rem;
     }
 
-    .sale-badge{
-      position: absolute;
-      z-index: 1;
-      top: 2rem;
-      left: 3rem;
-      line-height: 1;
-    }
-
-    .wishlist-badge{
-      top: 2rem;
-      right: 3rem;
-      line-height: 0;
-    }
-
-    .item-title{
-      font-size: 18px;
-      margin-top: 1rem;
-      text-decoration: underline;
-    }
-
-    .price{
-      font-size: 18px;
-      margin: 1rem 0 0.5rem;
-      color: #5b6e72;
-    }
-
-    .button{
+    .widget-recommended-products .item-title {
       font-size: 16px;
-      min-width: 10rem;
-      min-height: 3.6rem;
-      padding: 0 1.5rem;
+      margin-top: 0.5rem;
+    }
 
-      &,
-      &::before,
-      &::after{
-        border-radius: 4px;
-      }
+    .widget-recommended-products .price {
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      margin: 0.5rem 0 0.4rem;
+    }
+
+    .widget-recommended-products .button {
+      font-size: 14px;
+      min-width: 8rem;
+      min-height: 3rem;
+      padding: 0 1rem;
+    }
+
+    .widget-recommended-products .swiper-pagination {
+      display: flex;
+      line-height: 1;
+      font-size: 0px;
+      position: static;
+      margin-top: 4rem;
+      border-radius: 1rem;
+      border: 1px solid #707070;
+    }
+
+    .widget-recommended-products .swiper-pagination-bullet {
+      flex: 1;
+      height: 1rem;
+      margin: 0 !important;
+      background-color: unset;
+    }
+
+    .widget-recommended-products .swiper-pagination-bullet-active {
+      background-color: #2b2b2b;
+      border-radius: 0.5rem;
     }
   }
-
-  @media screen and (max-width: 767px){
-    .widget-recommended-products{
-      .section-heading{
-        a{
-          font-size: 16px;
-        }
-      }
-
-      common-swiper{
-        padding: 0;
-      }
-
-      .item-content{
-        text-align: left;
-        padding: 0 1rem;
-      }
-
-      .item-title{
-        font-size: 16px;
-        margin-top: 0.5rem;
-      }
-
-      .price{
-        font-size: 18px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 0.5rem;
-        margin: 0.5rem 0 0.4rem;
-      }
-
-      .button{
-        font-size: 14px;
-        min-width: 8rem;
-        min-height: 3rem;
-        padding: 0 1rem;
-      }
-
-      .swiper-pagination{
-        display: flex;
-        line-height: 1;
-        font-size: 0px;
-        position: static;
-        margin-top: 4rem;
-        border-radius: 1rem;
-        border: 1px solid #707070;
-      }
-
-      .swiper-pagination-bullet{
-        flex: 1;
-        height: 1rem;
-        margin: 0 !important;
-        background-color: unset;
-      }
-
-      .swiper-pagination-bullet-active{
-        background-color: #2b2b2b;
-        border-radius: 0.5rem;
-      }
+  @media screen and (max-width: 375px) {
+    .widget-recommended-products .slider {
+      grid-auto-columns: calc((100% - 10px) / 3);
     }
   }
 {% endstylesheet %}

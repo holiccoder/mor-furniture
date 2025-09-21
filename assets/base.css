@@ -78,6 +78,12 @@
 }
 @font-face {
   font-family: Aleo;
+  src: url(Aleo-Bold.ttf) format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: Aleo;
   src: url(Aleo-SemiBold.ttf) format("opentype");
   font-weight: 600;
   font-style: normal;
@@ -3974,7 +3980,7 @@ details-disclosure > details {
   line-height: 140%;
   margin: 0;
   font-weight: 700;
-  font-family: var(--font-heading-family);
+  font-family: Aleo;
   color: var(--Color, #434341);
 }
 
@@ -4048,7 +4054,10 @@ common-swiper {
     }
   }
 
+<<<<<<< HEAD
+=======
   
+>>>>>>> 84efffb3b7e86724714a9dc26e9563851476adec
 }
 
 .px-0,
