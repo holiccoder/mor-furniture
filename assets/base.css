@@ -93,7 +93,9 @@
   font-weight: 400;
   font-style: normal;
 }
-
+.layout-index {
+  background: #FAF9F5;
+}
 button {
   font-family: var(--font-body-family);
 }
