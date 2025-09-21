@@ -647,19 +647,6 @@
         "button_url": ""
       }
     },
-    "widget_speak_d3NCaR": {
-      "type": "widget-speak",
-      "disabled": true,
-      "settings": {
-        "image": "shopify://shop_images/WechatIMG290.jpg",
-        "image_mobile": "shopify://shop_images/WechatIMG290.jpg",
-        "title": "Have questions about Mor furniture?",
-        "description": "Chat with a live agent.",
-        "button_label": "Live Chat",
-        "button_link": "",
-        "color_scheme": ""
-      }
-    },
     "widget_about_mor_GaqGpB": {
       "type": "widget-about-mor",
       "blocks": {
@@ -1369,7 +1356,6 @@
     "image_with_text_rkBQX8",
     "widget_more_explore_LMP7qJ",
     "widget_home_with_mor_image_VBiBMj",
-    "widget_speak_d3NCaR",
     "widget_about_mor_GaqGpB",
     "widget_discover_brands_fUiMXk",
     "widget_multicolumn_8MxtgN",
