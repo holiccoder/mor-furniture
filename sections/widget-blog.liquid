@@ -20,11 +20,11 @@
           },
           "breakpoints": {
             "768": {
-              "slidesPerView": 3,
+              "slidesPerView": 2,
               "spaceBetween": 16
             },
             "990": {
-              "slidesPerView": 4,
+              "slidesPerView": 3,
               "spaceBetween": 22
             },
             "1440": {
@@ -47,6 +47,7 @@
                     <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
                   </div>
                   <div class="item-title">{{ block.settings.title }}</div>
+                  <div class="item-description">{{ block.settings.description }}</div>
                 </div>
               </div>
             </div>
@@ -70,21 +71,29 @@
   .widget-blog .section-heading h2 {
     font-size: {{ section.settings.heading_size }}px;
   }
+  .widget-blog .skeleton-image{
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .widget-blog .item-title {
+    color: var(--2-2, #537075);
+    font-size: 18px;
+    font-weight: 600;
+    text-align: left;
+    margin-top: 22px;
+  }
+  .widget-blog .item-description {
+    color: var(--, #616161);
+    font-size: 14px;
+    text-align: left;
+    margin-top: 5px;
+  }
 </style>
 {% stylesheet 'scss' %}
   .widget-blog {
 
     .options-item:hover .item-title{
       color: var(--main-color); 
-    }
-
-    .item-title {
-      font-size: 15px;
-      font-weight: 500;
-      margin: 1.2rem 0 0;
-      display: inline-block;
-      padding-bottom: 2px;
-      border-bottom: 1px solid currentColor;
     }
 
     .swiper-pagination{
@@ -164,6 +173,12 @@
             "id": "title",
             "label": "Title",
             "default": "Living Room"
+          },
+          {
+            "type": "text",
+            "id": "description",
+            "label": "Description",
+            "default": "14 0utdoor Living Trends to Try in 2025"
           },
           {
             "type": "url",
