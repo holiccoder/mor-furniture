@@ -1007,7 +1007,7 @@
       "settings": {
         "image": "shopify://shop_images/DesingerSeries.svg",
         "image_mobile": "shopify://shop_images/designerseries_mobile.svg",
-        "image_overlay_opacity": 0,
+        "image_overlay_opacity": 60,
         "image_height": "adapt",
         "image_behavior": "none",
         "desktop_content_position": "middle-left",
