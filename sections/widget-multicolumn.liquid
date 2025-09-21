@@ -22,6 +22,25 @@
     height: {{ section.settings.image_height }}px;
   }
   {% endif %}
+  .wyw-icon-section .multicolumn-card__image-wrapper {
+    min-height: unset;
+  }
+  .wyw-icon-section .multicolumn-list h3 {
+    font-size: 16px;
+    font-family: var(--font-family-body);
+    color: #2F2F2F;
+    line-height: 1.37;
+    font-weight: 600;
+  }
+  .wyw-icon-section .multicolumn-list .rte {
+    font-size: 16px;
+    color: var(--color-foreground, #616161);
+    line-height: 1.5;
+  }
+  .wyw-icon-section .multicolumn-card__info .link {
+    color: var(--2-2, #537075);
+    font-weight: 500;
+  }
 {%- endstyle -%}
 
 {%- liquid
@@ -204,7 +223,7 @@
 {% schema %}
 {
   "name": "Icon multicolumn",
-  "class": "section",
+  "class": "section wyw-icon-section",
   "tag": "section",
   "disabled_on": {
     "groups": ["header", "footer"]
