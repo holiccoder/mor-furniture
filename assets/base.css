@@ -3109,6 +3109,22 @@ details[open] .modal-overlay::after {
 }
 
 /* Header menu drawer */
+.menu-drawer__top--links {
+  display: flex;
+  padding: 0 4px;
+  gap: 4px;
+}
+.menu-drawer__top--links .button {
+  flex: 1;
+  padding: 0;
+  min-width: unset;
+  height: 47px;
+  margin-top: 4px;
+}
+.menu-drawer__top--links .svg-wrapper svg {
+  fill: #fff;
+  margin-right: 2px;
+}
 .header__icon--menu .icon {
   display: block;
   position: absolute;
