@@ -660,6 +660,37 @@
         "color_scheme": ""
       }
     },
+    "widget_about_mor_GaqGpB": {
+      "type": "widget-about-mor",
+      "blocks": {
+        "text_AMcA8Y": {
+          "type": "text",
+          "settings": {
+            "heading": "Who We Are",
+            "text": "Furnitre power is a software as services for multiperpose business management system, suitable for all kinds of business."
+          }
+        },
+        "text_4yhAjb": {
+          "type": "text",
+          "settings": {
+            "heading": "Who We Are",
+            "text": "Furnitre power is a software as services for multiperpose business management system, suitable for all kinds of business."
+          }
+        }
+      },
+      "block_order": [
+        "text_AMcA8Y",
+        "text_4yhAjb"
+      ],
+      "name": "About Mor Widget",
+      "settings": {
+        "image": "shopify://shop_images/Rectangle_13.png",
+        "title": "About SleepMor",
+        "subtitle": "Furnitre power is a software as services for multiperpose business management system,",
+        "button_text": "About Us",
+        "button_link": ""
+      }
+    },
     "widget_more_options_Uww98C": {
       "type": "widget-more-options",
       "blocks": {
@@ -1280,6 +1311,7 @@
     "widget_more_explore_LMP7qJ",
     "widget_home_with_mor_image_VBiBMj",
     "widget_speak_d3NCaR",
+    "widget_about_mor_GaqGpB",
     "widget_more_options_Uww98C",
     "image_banner_CxHXe8",
     "image_banner_FGgaNt",
