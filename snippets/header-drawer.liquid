@@ -148,6 +148,24 @@
             </ul>
           </nav>
           <div class="menu-drawer__utility-links">
+            <div class="menu-drawer__utility-link">
+              <a href="/pages/manager-order">
+                <span class="svg-wrapper">{{ 'icon-track-order.svg' | inline_asset_content }}</span>
+                <span>Track Order</span>
+              </a>
+            </div>
+            <div class="menu-drawer__utility-link">
+              <a href="/pages/delivery-information">
+                <span class="svg-wrapper">{{ 'icon-delivery-van.svg' | inline_asset_content }}</span>
+                <span>Delivery Options</span>
+              </a>
+            </div>
+            <div class="menu-drawer__utility-link">
+              <a href="/pages/finance">
+                <span class="svg-wrapper">{{ 'icon-bank-card.svg' | inline_asset_content }}</span>
+                <span>Financing</span>
+              </a>
+            </div>
             {% comment %} {%- if shop.customer_accounts_enabled -%}
               <a
                 href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}"

@@ -79,6 +79,7 @@ details[open].menu-opening > .menu-drawer__submenu {
   align-content: space-between;
   overflow-y: auto;
   height: 100%;
+  padding-bottom: 180px;
 }
 
 .menu-drawer__navigation {
@@ -169,7 +170,7 @@ details[open].menu-opening > .menu-drawer__submenu {
 
 .menu-drawer__utility-links {
   padding: 0;
-  background-color: rgba(var(--color-foreground), 0.03);
+  background-color: #F8F8F8;
   position: relative;
 }
 
@@ -302,5 +303,29 @@ details[open].menu-opening > .menu-drawer__submenu {
   }
   header details[open] > summary .icon-caret {
     transform: rotate(180deg);
+  }
+
+  .menu-drawer__utility-links {
+    padding: 0 !important;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+  }
+  .menu-drawer__utility-link .svg-wrapper {
+    width: 18px;
+    margin-right: 9px;
+  }
+  .menu-drawer__utility-link .svg-wrapper > svg path {
+    fill: #35454E;
+  }
+  .menu-drawer__utility-link a {
+    display: flex;
+    color: var(--3, #444340);
+    font-size: 14px;
+    text-decoration: unset !important;
+  }
+  .menu-drawer__utility-link {
+    padding: 12px 13px;
+    border-top: 1px solid #D5D5D5;
   }
 }
