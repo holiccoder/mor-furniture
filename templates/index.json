@@ -924,17 +924,48 @@
           "settings": {
             "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
             "title": "Living Room",
+            "description": "14 0utdoor Living Trends to Try in 2025",
+            "url": ""
+          }
+        },
+        "item_UrAXDL": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
+            "title": "Living Room",
+            "description": "14 0utdoor Living Trends to Try in 2025",
+            "url": ""
+          }
+        },
+        "item_PRBQFL": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
+            "title": "Living Room",
+            "description": "14 0utdoor Living Trends to Try in 2025",
+            "url": ""
+          }
+        },
+        "item_pRmDUD": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
+            "title": "Living Room",
+            "description": "14 0utdoor Living Trends to Try in 2025",
             "url": ""
           }
         }
       },
       "block_order": [
-        "item_kTH39R"
+        "item_kTH39R",
+        "item_UrAXDL",
+        "item_PRBQFL",
+        "item_pRmDUD"
       ],
       "name": "Recent Blog",
       "settings": {
-        "heading": "Recent Blog BY STYLE",
-        "slides_per_view_pc": 4,
+        "heading": "Recent Blog",
+        "slides_per_view_pc": 3,
         "heading_size": 30,
         "alignment": "center"
       }
