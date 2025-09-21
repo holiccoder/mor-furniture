@@ -214,8 +214,8 @@
 }
 
 .main-collection-product-grid-new1 .filter-aside .color-wrapper {
-    height: 25px;
-    width: 25px;
+    height: 26px;
+    width: 26px;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -223,6 +223,13 @@
     margin-right: 10px;
 }
 
+.main-collection-product-grid-new1 .filter-aside .facets__item .active .white-color,
+.main-collection-product-grid-new1 .filter-aside .facets__item:hover .white-color {
+    border:  1px solid #537075;
+}
+.main-collection-product-grid-new1 .filter-aside .facets__item:hover .white-color .right-icon {
+    border: 1px solid gray !important;
+}
 .main-collection-product-grid-new1 .filter-aside .color-wrapper .right-icon {
     width: 22px;
     height: 22px;
