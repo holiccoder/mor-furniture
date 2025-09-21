@@ -14,6 +14,10 @@
           "scrollbar": {
             "el": ".swiper-scrollbar"
           },
+          "navigation": {
+            "nextEl": ".swiper-button-next",
+            "prevEl": ".swiper-button-prev"
+          },
           "breakpoints": {
             "768": {
               "slidesPerView": 3,
@@ -49,7 +53,9 @@
           {% endfor %}
         </div>
       </div>
-      {% comment %} <div class="swiper-pagination medium:hide"></div> {% endcomment %}
+      
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
       <div class="swiper-scrollbar"></div>
     </common-swiper>
   </div>
