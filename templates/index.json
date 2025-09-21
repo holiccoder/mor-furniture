@@ -759,7 +759,7 @@
             "image": "shopify://shop_images/Vector_Stroke.svg",
             "title": "MOR CREDIT",
             "text": "<p>Get a decision in seconds with no impact </p><p>to your credit score.<br/></p>",
-            "link_label": "APPLY NOW",
+            "link_label": "Check All",
             "link": "shopify://pages/finance"
           }
         },
@@ -769,7 +769,7 @@
             "image": "shopify://shop_images/Vector_Stroke_1.svg",
             "title": "PRICE GUARANTEE",
             "text": "<p>Get a 30-Day Price Guarantee & our<br/>Double the Difference Guarantee<br/></p>",
-            "link_label": "LEARN MORE",
+            "link_label": "Check All",
             "link": "shopify://pages/double-the-difference"
           }
         },
@@ -779,7 +779,7 @@
             "image": "shopify://shop_images/Vector_Stroke_2.svg",
             "title": "FURNITURE PROTECTION",
             "text": "<p>Life happens. Protect your investment<br/>with SafeGuard<br/></p>",
-            "link_label": "SEE WHAT'S COVERED",
+            "link_label": "Check All",
             "link": "shopify://pages/safeguard"
           }
         },
@@ -789,7 +789,7 @@
             "image": "shopify://shop_images/Vector_Stroke_3.svg",
             "title": "CUSTOMER SERVICE",
             "text": "<p>In-house design professionals turn your<br/>house into your dream home</p>",
-            "link_label": "CONTACT US",
+            "link_label": "Check All",
             "link": "shopify://pages/connect"
           }
         }
