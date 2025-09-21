@@ -33,7 +33,7 @@
     font-weight: 600;
   }
   .wyw-icon-section .multicolumn-list .rte {
-    font-size: 16px;
+    font-size: 16px !important;
     color: var(--color-foreground, #616161);
     line-height: 1.5;
   }
@@ -46,6 +46,35 @@
     width: 20px;
     position: relative;
     top: 3px;
+  }
+  @media screen and (max-width: 767px) {
+    .wyw-icon-section .multicolumn-list h3 {
+      font-size: 14px;
+      min-height: unset;
+      margin-top: 12px;
+      min-height: 28px;
+    }
+    .wyw-icon-section .multicolumn-list .rte {
+      font-size: 14px;
+    }
+    .wyw-icon-section  .multicolumn-list__item {
+      background: #fff;
+      padding: 8px;
+    }
+    .wyw-icon-section  .multicolumn-card__info {
+      padding-bottom: 0;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .wyw-icon-section .multicolumn-list:not(.slider) {
+      --grid-mobile-horizontal-spacing: 8px;
+    }
+    .wyw-icon-section .grid--1-col-tablet-down .grid__item {
+      width: calc(50% - 4px);
+    }
   }
 {%- endstyle -%}
 
