@@ -322,16 +322,10 @@
     justify-content: center;
 }
 
-@media screen and (min-width: 768px) and (max-width: 1101px) {
+@media screen and (max-width: 751px) {
     .main-collection-product-grid-new1 .product-grid {
-        grid-template-columns: repeat(2, calc((100% - 10px) / 2));
-    }
-}
-
-@media screen and (max-width: 767px) {
-    .main-collection-product-grid-new1 .product-grid {
-        grid-template-columns: repeat(1, 100%);
-        row-gap: 5px;
+        grid-template-columns: repeat(2, 50%);
+        gap: 18px;
     }
 
     .main-collection-product-grid-new1 .product-grid-container {
