@@ -71,9 +71,11 @@
         "slide_cGnrJh": {
           "type": "slide",
           "settings": {
+            "image": "shopify://shop_images/bedroom.jpg",
+            "image_mobile": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
             "text_box_blur": true,
             "image_overlay_opacity": 40,
-            "heading": "High-Quality Furniture JustFor You",
+            "heading": "High-Quality Furniture Just For You",
             "heading_size": "h1",
             "subheading": "Our furniture is made from selected and best quality materials that are suitable for your dream home",
             "button_label": "Shop Now",
