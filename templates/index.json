@@ -71,8 +71,6 @@
         "slide_cGnrJh": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/banner_1.png",
-            "image_mobile": "shopify://shop_images/banner.jpg",
             "text_box_blur": true,
             "image_overlay_opacity": 40,
             "heading": "High-Quality Furniture JustFor You",
@@ -120,7 +118,7 @@
           "type": "item",
           "name": "Living Room",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
             "title": "Living Room",
             "url": "shopify://collections/living-room",
             "label_text": "UP TO 30% OFF**"
@@ -130,7 +128,7 @@
           "type": "item",
           "name": "Bedroom",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
             "title": "Bedroom",
             "url": "shopify://collections/bedroom",
             "label_text": ""
@@ -140,7 +138,7 @@
           "type": "item",
           "name": "Dining Room",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
             "title": "Dining Room",
             "url": "shopify://collections/dining-room",
             "label_text": ""
@@ -150,7 +148,7 @@
           "type": "item",
           "name": "Mattresses",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
             "title": "Mattresses",
             "url": "shopify://collections/mattresses",
             "label_text": ""
@@ -160,7 +158,7 @@
           "type": "item",
           "name": "Reclining",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
             "title": "Reclining",
             "url": "shopify://collections/living-room-recliners",
             "label_text": ""
@@ -170,7 +168,7 @@
           "type": "item",
           "name": "Outdoor",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
             "title": "Outdoor",
             "url": "shopify://collections/outdoor-furniture",
             "label_text": ""
@@ -219,56 +217,49 @@
           "type": "product",
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Bloom Reversible Sofa Chaise in Gray",
-            "image": "shopify://shop_images/1_2x_09b540d5-7a7f-408b-8301-264f6bc28e60.png"
+            "title": "Bloom Reversible Sofa Chaise in Gray"
           }
         },
         "product_KQYxni": {
           "type": "product",
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Cora Recliners in Midnight, Set of 2",
-            "image": "shopify://shop_images/3_2x_4bdaf460-fa41-4461-a8d4-26518c11ccb8.png"
+            "title": "Cora Recliners in Midnight, Set of 2"
           }
         },
         "product_HCFaKk": {
           "type": "product",
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Stelsie Dresser in Dark Charcoal",
-            "image": "shopify://shop_images/4_2x_1.png"
+            "title": "Stelsie Dresser in Dark Charcoal"
           }
         },
         "product_6cmAap": {
           "type": "product",
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Gia Round Counter Height DiningTable & 4 Stools in Gray",
-            "image": "shopify://shop_images/5_2x_5d6e71b6-6a68-4df6-9e13-3d7352ccf4a3.png"
+            "title": "Gia Round Counter Height DiningTable & 4 Stools in Gray"
           }
         },
         "product_hJdXWx": {
           "type": "product",
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Naialyn Nightstand in Gray",
-            "image": "shopify://shop_images/6_2x_acde3b94-152b-4ca0-8a79-b664cfbafc53.png"
+            "title": "Naialyn Nightstand in Gray"
           }
         },
         "product_FKK4Wr": {
           "type": "product",
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Mlily 12 Inch Matrix Dream Mattress, Queen",
-            "image": "shopify://shop_images/20241218142322_2x_662f71aa-c2e4-4968-94ee-051570795762.png"
+            "title": "Mlily 12 Inch Matrix Dream Mattress, Queen"
           }
         },
         "product_xYnBKj": {
           "type": "product",
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Mlily 12 Inch Matrix Dream Mattress, Queen",
-            "image": "shopify://shop_images/20241218142322_2x_662f71aa-c2e4-4968-94ee-051570795762.png"
+            "title": "Mlily 12 Inch Matrix Dream Mattress, Queen"
           }
         }
       },
@@ -298,7 +289,6 @@
           "type": "product_grid",
           "name": "Sofas Starting at $399",
           "settings": {
-            "image": "shopify://shop_images/Group_96.svg",
             "title": "Sofas Starting at $399",
             "description": "Freshen Up Your Living Room With Our Stand-out Sofas.",
             "button_link": "",
@@ -309,7 +299,6 @@
           "type": "product_grid",
           "name": "Bedroom Starting at $175",
           "settings": {
-            "image": "shopify://shop_images/Bedstarting_at175.svg",
             "title": "Bedrooms Starting at $195",
             "description": "Our Latest Trends In Stylish Bedrooms.",
             "button_link": "shopify://collections/bedroom",
@@ -320,7 +309,6 @@
           "type": "product_grid",
           "name": "Dining Starting at $99",
           "settings": {
-            "image": "shopify://shop_images/diningstartingat99_f4b525ed-6f70-4e32-a88d-2bf8a878fcbe.svg",
             "title": "Dining Tables Starting at $99",
             "description": "Fresh Looks for Modern Dining Spaces.",
             "button_link": "shopify://collections/accents",
@@ -331,7 +319,6 @@
           "type": "product_grid",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Sofas_starting_at_475c610b-e94c-4b35-8029-0f6ac191b12b.jpg",
             "title": "Sofas Starting at $399",
             "description": "Freshen Up Your Living Room With Our Stand-out Sofas.",
             "button_link": "shopify://collections/living-room-sofas",
@@ -342,7 +329,6 @@
           "type": "product_grid",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Bedrooms_starting_at_0aacaa81-0c9e-4c7b-b42e-390b0d61d951.jpg",
             "title": "Bedrooms Starting at $299",
             "description": "Our Latest Trends In Stylish Bedrooms.",
             "button_link": "shopify://collections/bedroom",
@@ -353,7 +339,6 @@
           "type": "product_grid",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Accents_starting_at_508c5865-fa70-4f30-9b12-33a6de1c6274.jpg",
             "title": "Accents starting at $19",
             "description": "Accessorize your home to make it feel more you.",
             "button_link": "shopify://collections/accents",
@@ -417,7 +402,6 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/a0b69cc4a15d9ab03a94c000b2eba875524c3a88.jpg",
         "height": "medium",
         "desktop_image_width": "large",
         "layout": "image_first",
@@ -473,7 +457,6 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/a0b69cc4a15d9ab03a94c000b2eba875524c3a88.jpg",
         "height": "medium",
         "desktop_image_width": "large",
         "layout": "text_first",
@@ -502,7 +485,6 @@
           "type": "item",
           "name": "Living Room",
           "settings": {
-            "image": "shopify://shop_images/Casper_Sofa_Chs_LF_Pony_Cream_1.png",
             "title": "Living Room",
             "url": "shopify://collections/living-room"
           }
@@ -510,7 +492,6 @@
         "item_NDUUw3": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_Bedroom.jpg",
             "title": "Bedroom",
             "url": "shopify://collections/bedroom"
           }
@@ -518,7 +499,6 @@
         "item_R4MgGn": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_Dining.jpg",
             "title": "Dining Room",
             "url": "shopify://collections/dining-room"
           }
@@ -526,7 +506,6 @@
         "item_X9jLnh": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_Office.jpg",
             "title": "Office & Entertainment",
             "url": "shopify://collections/office-entertainment"
           }
@@ -534,7 +513,6 @@
         "item_VH8Nae": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_Accents.jpg",
             "title": "Accents",
             "url": "shopify://collections/accents"
           }
@@ -542,7 +520,6 @@
         "item_6yjQUt": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_Youth.jpg",
             "title": "Youth Room",
             "url": "shopify://collections/youth-bedroom"
           }
@@ -550,7 +527,6 @@
         "item_3zgC8R": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_Mattresse.jpg",
             "title": "Mattress",
             "url": "shopify://collections/mattresses"
           }
@@ -558,7 +534,6 @@
         "item_zNMwBH": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_LimitedTime.jpg",
             "title": "Limited Time Sales",
             "url": "shopify://collections"
           }
@@ -567,7 +542,6 @@
           "type": "item",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Explore_LivingRoom.jpg",
             "title": "Living Room",
             "url": "shopify://collections/living-room"
           }
@@ -594,7 +568,6 @@
         "image_bketh8": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
             "title": "Shopping Basics",
             "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
           }
@@ -602,7 +575,6 @@
         "image_j3bbEn": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
             "title": "Shopping Basics",
             "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
           }
@@ -610,7 +582,6 @@
         "image_eyryg6": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
             "title": "Shopping Basics",
             "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
           }
@@ -618,7 +589,6 @@
         "image_TkrNhX": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
             "title": "Shopping Basics",
             "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
           }
@@ -626,7 +596,6 @@
         "image_nng66G": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
             "title": "Shopping Basics",
             "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
           }
@@ -671,7 +640,6 @@
       ],
       "name": "About Mor Widget",
       "settings": {
-        "image": "shopify://shop_images/Rectangle_13.png",
         "title": "About SleepMor",
         "subtitle": "Furnitre power is a software as services for multiperpose business management system,",
         "button_text": "About Us",
@@ -684,40 +652,30 @@
         "item_CwBXPQ": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
         },
         "item_zBjKcX": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
         },
         "item_8KxtDA": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
         },
         "item_w3nNmC": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
         },
         "item_fm6RXh": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
         }
@@ -743,7 +701,6 @@
         "column_6Jihej": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Vector_Stroke.svg",
             "title": "MOR CREDIT",
             "text": "<p>Get a decision in seconds with no impact </p><p>to your credit score.<br/></p>",
             "link_label": "Check All",
@@ -753,7 +710,6 @@
         "column_XxPHpB": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Vector_Stroke_1.svg",
             "title": "PRICE GUARANTEE",
             "text": "<p>Get a 30-Day Price Guarantee & our<br/>Double the Difference Guarantee<br/></p>",
             "link_label": "Check All",
@@ -763,7 +719,6 @@
         "column_P8LQKX": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Vector_Stroke_2.svg",
             "title": "FURNITURE PROTECTION",
             "text": "<p>Life happens. Protect your investment<br/>with SafeGuard<br/></p>",
             "link_label": "Check All",
@@ -773,7 +728,6 @@
         "column_QM3AdM": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Vector_Stroke_3.svg",
             "title": "CUSTOMER SERVICE",
             "text": "<p>In-house design professionals turn your<br/>house into your dream home</p>",
             "link_label": "Check All",
@@ -812,7 +766,6 @@
         "item_RbxTb6": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/ModernFarmhouse_Desktop.jpg",
             "title": "Modern Farmhouse",
             "url": "shopify://collections/modern-farmhouse"
           }
@@ -820,7 +773,6 @@
         "item_ME4GMz": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Transitional_Desktop.jpg",
             "title": "Transitional",
             "url": "shopify://collections/transitional"
           }
@@ -828,7 +780,6 @@
         "item_k8fKxm": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Traditional_Desktop.jpg",
             "title": "Traditional",
             "url": "shopify://collections/traditional"
           }
@@ -836,7 +787,6 @@
         "item_hKbzXp": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Contmporary_Desktop.jpg",
             "title": "Contemporary",
             "url": "shopify://collections/contemporary"
           }
@@ -844,7 +794,6 @@
         "item_VyQY7H": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Casual_Desktop.jpg",
             "title": "Casual",
             "url": "shopify://collections/casual"
           }
@@ -900,8 +849,6 @@
       ],
       "disabled": true,
       "settings": {
-        "image": "shopify://shop_images/Designer_Series_67838826-72a8-426f-8ab6-4e932e094a85.jpg",
-        "image_mobile": "shopify://shop_images/designer_series_c586200c-1f12-4b96-9e19-86e3a9cc6a93.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -924,7 +871,6 @@
         "item_kTH39R": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
             "title": "Living Room",
             "description": "14 0utdoor Living Trends to Try in 2025",
             "url": ""
@@ -933,7 +879,6 @@
         "item_UrAXDL": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
             "title": "Living Room",
             "description": "14 0utdoor Living Trends to Try in 2025",
             "url": ""
@@ -942,7 +887,6 @@
         "item_PRBQFL": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
             "title": "Living Room",
             "description": "14 0utdoor Living Trends to Try in 2025",
             "url": ""
@@ -951,7 +895,6 @@
         "item_pRmDUD": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
             "title": "Living Room",
             "description": "14 0utdoor Living Trends to Try in 2025",
             "url": ""
@@ -1007,8 +950,6 @@
         "buttons_PVQEAE"
       ],
       "settings": {
-        "image": "shopify://shop_images/DesingerSeries.svg",
-        "image_mobile": "shopify://shop_images/designerseries_mobile.svg",
         "image_overlay_opacity": 60,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -1063,8 +1004,6 @@
       ],
       "disabled": true,
       "settings": {
-        "image": "shopify://shop_images/sleepmor-banner_070b5d39-15b0-466a-8d70-c1ba5247e362.jpg",
-        "image_mobile": "shopify://shop_images/sleepmor-banner-mobile.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -1087,42 +1026,36 @@
         "item_ykB8qg": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/MLILY.jpg",
             "url": "shopify://pages/mlily-mattresses"
           }
         },
         "item_74dGpV": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Sealy.jpg",
             "url": "shopify://pages/sealy-mattresses"
           }
         },
         "item_3P7pwE": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Stearns_Foster.jpg",
             "url": "shopify://pages/stearns-and-foster-mattresses"
           }
         },
         "item_rWbUQF": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Tempur_Pedic.jpg",
             "url": "shopify://pages/tempur-pedic-mattresses"
           }
         },
         "item_Ldkffw": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/sleepmor.jpg",
             "url": "shopify://pages/sleepmor"
           }
         },
         "item_YmimxU": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Sherwood.jpg",
             "url": "shopify://pages/sherwood-mattresses"
           }
         }
@@ -1148,7 +1081,6 @@
         "item_YTmQAU": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/M4QL1QWJ4GVV2_2x_260a748a-072a-4040-814d-2b5539e2e9fe.png",
             "title": "\"A rug that's as gorgeous as it is practical.\"",
             "button_label": "SHOP THE MELROSE",
             "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
@@ -1157,7 +1089,6 @@
         "item_TWEENM": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Lexington_Atwood_Chair_2x_dcc2fdee-def2-42f5-804b-b2a018120b81.png",
             "title": "\"A rug that's as gorgeous as it is practical.\"",
             "button_label": "SHOP THE MELROSE",
             "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
@@ -1166,7 +1097,6 @@
         "item_AGGrCX": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/West_Coast_Home_Furniture_Stores_Mor_Furniture_for_Less_2x_b2809d46-8c30-44d1-903e-8ddcc7598bb0.png",
             "title": "\"A rug that's as gorgeous as it is practical.\"",
             "button_label": "SHOP THE MELROSE",
             "button_url": "shopify://products/brazil-sofa"
@@ -1175,7 +1105,6 @@
         "item_MzfU6h": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/West_Coast_Home_Furniture_Stores_Mor_Furniture_for_Less_2x_b2809d46-8c30-44d1-903e-8ddcc7598bb0.png",
             "title": "\"A rug that's as gorgeous as it is practical.\"",
             "button_label": "SHOP THE MELROSE",
             "button_url": "shopify://products/brazil-sofa"
@@ -1203,7 +1132,6 @@
         "card_TExC3L": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/451545197_505217988618229_2564267096209359392_n_2x_2822a171-e41f-47a7-b59f-2352ebabdcae.png",
             "title": "Photo by @thewallcasdc",
             "link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
@@ -1211,7 +1139,6 @@
         "card_L4kkEx": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/453061455_404820202053863_6072242019271671217_n_2x_75e1fe4b-afe2-4ed6-9ed7-9a3d5df1600b.png",
             "title": "Photo by @thewallcasdc",
             "link": "shopify://products/mia-reclining-sofa"
           }
@@ -1219,7 +1146,6 @@
         "card_hNmRVz": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/454847697_1510749592876894_3524762423033332717_n_2x_de6992cf-8a9c-4200-b354-62ac96cd7a81.png",
             "title": "Photo by @thewallcasdc",
             "link": "shopify://pages/find-store"
           }
@@ -1273,7 +1199,6 @@
       "disabled": true,
       "settings": {
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/20241218174510_2x_c38924cf-833f-4a76-b5d8-0a83b7d230a6.png",
         "height": "adapt",
         "desktop_image_width": "large",
         "layout": "image_first",
