@@ -9,19 +9,65 @@
  */
 {
   "sections": {
+    "rich_text_FyRAde": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_39kBK9": {
+          "type": "heading",
+          "settings": {
+            "heading": "Crypton Fabric",
+            "heading_size": "h0"
+          }
+        },
+        "text_MpyKdx": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
+          }
+        },
+        "button_ePaxkC": {
+          "type": "button",
+          "settings": {
+            "button_label": "Crypton Sofas",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_39kBK9",
+        "text_MpyKdx",
+        "button_ePaxkC"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "main": {
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
     },
     "custom_order_header_kAVz9d": {
       "type": "custom-order-header",
+      "disabled": true,
       "name": "Custom Order Header",
       "settings": {
-        "title": "Custom Order",
+        "title": "Crypton Fabric",
         "image": "shopify://shop_images/Desktop_LP_TB.jpg",
         "image_mobile": "shopify://shop_images/Mobile_LP_TB.jpg",
         "description": "The ball is in your court! These collections are completely customizable with your choice of fabrics, seat composition, and orientation so that you can get furniture that works perfectly for your home. Choose a style and make it your own with a wide variety of looks and layouts."
@@ -43,19 +89,6 @@
             "order": 2
           }
         },
-        "collection_Rwditw": {
-          "type": "collection",
-          "settings": {
-            "title": "Brazil",
-            "anchor_image": "shopify://shop_images/brazil-lg-bellvue-sand.png",
-            "description": "<p>A contemporary design and detailed piping<br/>enhance the natural beauty of the Brazil collection.</p>",
-            "image": "shopify://shop_images/Desktop_LP_Brazil.jpg",
-            "image_mobile": "shopify://shop_images/Mobile_LP_Brazil.jpg",
-            "collection": "1058",
-            "body_color": "Body Color: Current Charcoal // Accent Color: Potion Pepper",
-            "order": 3
-          }
-        },
         "collection_Jw3t69": {
           "type": "collection",
           "settings": {
@@ -67,19 +100,6 @@
             "collection": "1058",
             "body_color": "Body Color: Dexter Golden // Accent Color: Dexter Golden",
             "order": 5
-          }
-        },
-        "collection_3zFjfi": {
-          "type": "collection",
-          "settings": {
-            "title": "Catamaran",
-            "anchor_image": "shopify://shop_images/catamaran-lg-bellvue-sand.png",
-            "description": "<p>Form and function define the Catamaran<br/>collection, but it's nothing short of beautiful.</p>",
-            "image": "shopify://shop_images/Desktop_LP_Catamaran.jpg",
-            "image_mobile": "shopify://shop_images/Mobile_LP_Catamaran.jpg",
-            "collection": "1058",
-            "body_color": "Body Color: Pasha Wave // Accent Color: Navarre Oyster",
-            "order": 4
           }
         },
         "collection_YnFRPJ": {
@@ -94,24 +114,144 @@
             "body_color": "Body Color: Curious Silver Pine // Accent Color: Bandito Cerulean",
             "order": 1
           }
+        },
+        "collection_Rwditw": {
+          "type": "collection",
+          "settings": {
+            "title": "Brazil",
+            "anchor_image": "shopify://shop_images/brazil-lg-bellvue-sand.png",
+            "description": "<p>A contemporary design and detailed piping<br/>enhance the natural beauty of the Brazil collection.</p>",
+            "image": "shopify://shop_images/Desktop_LP_Brazil.jpg",
+            "image_mobile": "shopify://shop_images/Mobile_LP_Brazil.jpg",
+            "collection": "1058",
+            "body_color": "Body Color: Current Charcoal // Accent Color: Potion Pepper",
+            "order": 3
+          }
+        },
+        "collection_3zFjfi": {
+          "type": "collection",
+          "settings": {
+            "title": "Catamaran",
+            "anchor_image": "shopify://shop_images/catamaran-lg-bellvue-sand.png",
+            "description": "<p>Form and function define the Catamaran<br/>collection, but it's nothing short of beautiful.</p>",
+            "image": "shopify://shop_images/Desktop_LP_Catamaran.jpg",
+            "image_mobile": "shopify://shop_images/Mobile_LP_Catamaran.jpg",
+            "collection": "1058",
+            "body_color": "Body Color: Pasha Wave // Accent Color: Navarre Oyster",
+            "order": 4
+          }
         }
       },
       "block_order": [
         "collection_h6ThR6",
-        "collection_Rwditw",
         "collection_Jw3t69",
-        "collection_3zFjfi",
-        "collection_YnFRPJ"
+        "collection_YnFRPJ",
+        "collection_Rwditw",
+        "collection_3zFjfi"
       ],
+      "disabled": true,
       "name": "Custom Order Shop by Collection",
       "settings": {
         "title": "Shop by Collection"
       }
+    },
+    "collection_customized_product_9C9eJW": {
+      "type": "collection-customized-product",
+      "blocks": {
+        "text_kMpaHD": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_P86aHi": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_XAFrB4": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_g4axkC": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_eMrUJr": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_6N4dBT": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_CbVCEj": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "text_kMpaHD",
+        "title_P86aHi",
+        "price_XAFrB4",
+        "variant_picker_g4axkC",
+        "quantity_selector_eMrUJr",
+        "buy_buttons_6N4dBT",
+        "share_CbVCEj"
+      ],
+      "name": "Customized product",
+      "settings": {
+        "product": "meadow-chest-in-brown",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "widget_collection_product_TLXypw": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "",
+        "collection": "meadow-collection",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 24,
+        "medium_slides": 4,
+        "medium_slide_gap": 24,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 24,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 24,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 24
+      }
     }
   },
   "order": [
+    "rich_text_FyRAde",
     "main",
     "custom_order_header_kAVz9d",
-    "custom_order_shop_by_collection_4CHUKC"
+    "custom_order_shop_by_collection_4CHUKC",
+    "collection_customized_product_9C9eJW",
+    "widget_collection_product_TLXypw"
   ]
 }
