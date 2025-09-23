@@ -112,8 +112,7 @@
 }
 
 .main-collection-product-grid-new1 .filter-aside .facets-wrapper {
-    overflow-y: auto;
-    overflow-x: visible;
+    overflow: hidden;
     padding-right: 0;
 }
 
@@ -322,7 +321,7 @@
     justify-content: center;
 }
 
-@media screen and (max-width: 751px) {
+@media screen and (max-width: 769px) {
     .main-collection-product-grid-new1 .product-grid {
         grid-template-columns: repeat(2, 50%);
         gap: 18px;
@@ -387,8 +386,11 @@
     .main-collection-product-grid-new1 .filter-aside {
         width: 100%;
         max-width: 100%;
+        overflow: visible;
     }
-
+    .main-collection-product-grid-new1 .filter-aside .facets-wrapper {
+        overflow: visible;
+    }
     .main-collection-product-grid-new1 .facets-container .facets {
         margin-bottom: 18px;
     }

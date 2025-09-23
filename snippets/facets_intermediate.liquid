@@ -394,26 +394,23 @@
                 </h2>
                 <div class="select">
                   {%- assign sort_by = results.sort_by | default: results.default_sort_by -%}
-                  <select
+                  <custom-select
                     name="sort_by"
-                    class="facet-filters__sort select__select caption-large"
                     id="SortBy"
+                    value="{{ sort_by }}"
+                    options='[
+                      {"value": "manual", "text": "Featured"},
+                      {"value": "best-selling", "text": "Best selling"},
+                      {"value": "title-ascending", "text": "Alphabetically, A-Z"},
+                      {"value": "title-descending", "text": "Alphabetically, Z-A"},
+                      {"value": "price-ascending", "text": "Price, low to high"},
+                      {"value": "price-descending", "text": "Price, high to low"},
+                      {"value": "created-ascending", "text": "Date, old to new"},
+                      {"value": "created-descending", "text": "Date, new to old"}
+                    ]'
                     aria-describedby="a11y-refresh-page-message"
                   >
-                    {%- for option in results.sort_options -%}
-                      <option
-                        value="{{ option.value | escape }}"
-                        {% if option.value == sort_by %}
-                          selected="selected"
-                        {% endif %}
-                      >
-                        {{ option.name | escape }}
-                      </option>
-                    {%- endfor -%}
-                  </select>
-                  <span class="svg-wrapper">
-                    {{- 'icon-plus.svg' | inline_asset_content -}}
-                  </span>
+                  </custom-select>
                 </div>
               </div>
             </div>
@@ -834,32 +831,29 @@
           </h2>
           <div class="select">
             {%- assign sort_by = results.sort_by | default: results.default_sort_by -%}
-            <select
+            <custom-select
               name="sort_by"
-              class="facet-filters__sort select__select caption-large"
               id="SortBy"
+              value="{{ sort_by }}"
+              options='[
+                {"value": "manual", "text": "Featured"},
+                {"value": "best-selling", "text": "Best selling"},
+                {"value": "title-ascending", "text": "Alphabetically, A-Z"},
+                {"value": "title-descending", "text": "Alphabetically, Z-A"},
+                {"value": "price-ascending", "text": "Price, low to high"},
+                {"value": "price-descending", "text": "Price, high to low"},
+                {"value": "created-ascending", "text": "Date, old to new"},
+                {"value": "created-descending", "text": "Date, new to old"}
+              ]'
               aria-describedby="a11y-refresh-page-message"
             >
-              {%- for option in results.sort_options -%}
-                <option
-                  value="{{ option.value | escape }}"
-                  {% if option.value == sort_by %}
-                    selected="selected"
-                  {% endif %}
-                >
-                  {{ option.name | escape }}
-                </option>
-              {%- endfor -%}
-            </select>
+            </custom-select>
             {% comment %}
               <span class="svg-wrapper">
                 {{- 'icon-plus.svg' | inline_asset_content -}}
               </span>
             {% endcomment %}
           </div>
-          <span class="svg-wrapper">
-            {{- 'icon-arrow-down.svg' | inline_asset_content -}}
-          </span>
         </div>
       </div>
 

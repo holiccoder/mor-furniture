@@ -159,6 +159,11 @@
         max-height: 100%;
       }
     }
+    @media screen and (max-width: 999px) {
+      .main-collection-product-grid-new1 .product-grid {
+        grid-template-columns: repeat(2, calc((100% - 10px) / 2));
+      }
+    }
 {%- endstyle -%}
 {{ 'custom-facets.css' | asset_url | stylesheet_tag }}
 
@@ -219,26 +224,23 @@
               <h2 class="facet-filters__label caption-large text-body">
                 <label for="SortBy">Sort by</label>
               </h2>
-              <div class="select">
-                {%- assign sort_by = collection.sort_by | default: collection.default_sort_by -%}
-                <select
-                  name="sort_by"
-                  class=""
-                  id="SortBy"
-                  aria-describedby="a11y-refresh-page-message"
-                >
-                  {%- for option in collection.sort_options -%}
-                    <option
-                      value="{{ option.value | escape }}"
-                      {% if option.value == sort_by %}
-                        selected="selected"
-                      {% endif %}
-                    >
-                      {{ option.name | escape }}
-                    </option>
-                  {%- endfor -%}
-                </select>
-              </div>
+              <custom-select
+                name="sort_by"
+                id="SortBy"
+                value="{{ collection.sort_by | default: collection.default_sort_by }}"
+                options='[
+                  {"value": "manual", "text": "Featured"},
+                  {"value": "best-selling", "text": "Best selling"},
+                  {"value": "title-ascending", "text": "Alphabetically, A-Z"},
+                  {"value": "title-descending", "text": "Alphabetically, Z-A"},
+                  {"value": "price-ascending", "text": "Price, low to high"},
+                  {"value": "price-descending", "text": "Price, high to low"},
+                  {"value": "created-ascending", "text": "Date, old to new"},
+                  {"value": "created-descending", "text": "Date, new to old"}
+                ]'
+                aria-describedby="a11y-refresh-page-message"
+              >
+              </custom-select>
             </div>
           </div>
         </form>
@@ -395,6 +397,7 @@
     {{ 'mask-arch.svg' | inline_asset_content }}
   {%- endif -%}
 </div>
+
 
 {% schema %}
 {

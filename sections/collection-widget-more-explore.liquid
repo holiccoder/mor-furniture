@@ -36,19 +36,17 @@
 
     .widget-explore__link--wrapper {
       text-align: center;
-      margin-top: 22px;
+      padding: 22px 0;
     }
 
     .explore-wrapper{
-      display: flex;
-      flex-wrap: nowrap;
-      gap: 4rem 0;
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 27.2px;
     }
 
     .explore-item{
       position: relative;
-      padding: 0 8px;
-      flex: 1 1 25%;
       text-align: center;
     }
     .skeleton-image {
@@ -72,35 +70,27 @@
   }
 
   @media screen and (max-width: 1280px) {
-    .widget-explore {
-      .explore-item{
-        flex: 1 1 33.333%;
-        max-width: 33.33333%;
-      }
+    .collection-widget-explore {
     }
   }
 
-  @media screen and (max-width: 768px) {
-    .widget-explore {
+  @media screen and (max-width: 751px) {
+    .collection-widget-explore {
       .explore-wrapper{
-        margin: 0 -6.75px;
-        gap: 0;
-      }
-      .explore-item{
-        flex: 1 1 50%;
-        padding: 5px;
-        max-width: 50%;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
       }
       .title{
-        font-size: 1.4rem;
-        margin: 1rem 0 0;
-        border: none;
+        font-size: 20px;
+      }
+      .widget-explore__link--wrapper {
+        text-align: left;
       }
     }
   }
 
   @media screen and (min-width: 1920px) {
-    .widget-explore {
+    .collection-widget-explore {
       padding: 100px 0;
 
       .widget-explore__link--wrapper {
@@ -130,6 +120,7 @@
       { 
         "type": "item", 
         "name": "Item",
+        "limit": 6,
         "settings": [
           {
             "type": "image_picker",

@@ -186,6 +186,9 @@ class FacetFiltersFormIntermediate extends HTMLElement {
   }
 
   static renderProductCount(html) {
+    if (!new DOMParser()
+      .parseFromString(html, "text/html")
+      .getElementById("ProductCount")) return;
     const count = new DOMParser()
       .parseFromString(html, "text/html")
       .getElementById("ProductCount").innerHTML;
@@ -415,12 +418,12 @@ class FacetFiltersFormIntermediate extends HTMLElement {
         if (!isMobile) {
           if (
             form.id === "FacetSortForm" ||
-            form.id === "FacetFiltersForm" ||
-            form.id === "FacetSortDrawerForm"
+            form.id === "FacetFiltersForm"
           ) {
             forms.push(this.createSearchParams(form));
           }
-        } else if (form.id === "FacetFiltersFormMobile") {
+        } else if (form.id === "FacetFiltersFormMobile" ||
+          form.id === "FacetSortDrawerForm") {
           forms.push(this.createSearchParams(form));
         }
       });
