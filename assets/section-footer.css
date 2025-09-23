@@ -31,6 +31,9 @@
   font-style: italic;
   line-height: 28px;
 }
+.footer-block__contact-info  .newsletter-form {
+  max-width: 100%;
+}
 .footer-block__contact-info .newsletter-form__button {
   background-color: transparent !important;
   background-color: transparent !important;
