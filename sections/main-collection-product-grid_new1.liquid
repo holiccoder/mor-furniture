@@ -121,11 +121,16 @@
       background: #FFF;
     }
     .main-collection-product-grid-new1 .pagination__item--current {
-      border-color: var(--2-2, #537075);
-      color: var(--2-2, #537075);
+      background-color: var(--2-2, #537075);
+      color: #FFF;
       text-decoration: none;
       font-size: 14px;
       font-weight: 600;
+      opacity: 1;
+    }
+    .main-collection-product-grid-new1 .pagination__item--current:hover {
+      background-color: var(--2-2, #537075);
+      color: #FFF !important;
     }
     .main-collection-product-grid-new1 .pagination__item::after {
       display: none !important;
@@ -138,8 +143,8 @@
       margin-right: 8px;
     }
     .main-collection-product-grid-new1 .pagination__item:hover {
-      background: var(--2-2, #537075);
-      color: white;
+      border-color: var(--2-2, #537075);
+      color: var(--2-2, #537075);
     }
     @media screen and (min-width: 769px) {
       .section-{{ section.id }}-padding {

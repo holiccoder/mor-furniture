@@ -2,113 +2,78 @@
   <div class="collection-page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
-      <a class="link" href="{{ section.settings.button_link }}">{{ section.settings.button_text }}</a>
+      {% comment %} <a class="link" href="{{ section.settings.button_link }}">{{ section.settings.button_text }}</a> {% endcomment %}
     </div>
-    <div class="container slider">
+    <div class="container">
       {%- assign slides = "" -%}
       {%- assign index = 0 -%}
       {% for block in section.blocks %}
         {%- if block.settings.product -%}
           {%- assign card_product = block.settings.product -%}
-          {% render 'more-in-collection-card', product: card_product, image: block.settings.image, title: block.settings.title, open_modal: false %}
-          {% capture html %}  
-            {% comment %} <div class="swiper-slide">
-              <div class="item">
-                <div class="sale-badge badge color-{{ settings.sale_badge_color_scheme }}">{{ block.settings.badge_text }}</div>
-                <div class="wishlist-badge">{% render "wishlist-button-intermediate", id: card_product.id %}</div>
-                {%- assign image = card_product.featured_image -%}
-                {%- if block.settings.image != blank -%}
-                  {%- assign image = block.settings.image -%}
-                {%- endif -%}
-                <div class="item-image">
-                  <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
-                    <img src="{{ image | image_url: width: 360 }}" alt="{{ image.alt }}" width="360" height="{{ 360 | divided_by: image.aspect_ratio }}" />
-                  </div>
-                </div>
-                <div class="item-content">
-                  <div class="item-title">{{ block.settings.title | default: card_product.settings.product.title }}</div>
-                  <div class="price">
-                    <span>{{ card_product.price | money }}</span>
-                    <div class='jdgm-widget jdgm-preview-badge medium:hide'>
-                      {{ card_product.metafields.judgeme.badge }}
-                    </div>
-                  </div>
-                  <a class="button button--primary" href="{{ card_product.settings.product.url }}">Shop Now</a>
-                </div>
-              </div>
-            </div> {% endcomment %}
-            
-
+          {% capture html %}
+            <div class="swiper-slide">
+              {% render 'more-in-collection-card', product: card_product, image: block.settings.image, title: block.settings.title, open_modal: false %}
+            </div>
           {% endcapture %}
           {% assign slides = slides | append: html %}
           {%- assign index = index | plus: 1 -%}
         {%- endif -%}
       {% endfor %}
-      {% comment %} <common-swiper class="swiper-father{% if index < 5 %} no-padding{% endif %}">
+       <common-swiper class="swiper-father">
         <script type="application/json" data-swiper-config>
           {
-            "slidesPerView": 2.3,
-            "spaceBetween": 6,
+            "slidesPerView": 5,
+            "spaceBetween": 5,
             "ResizeObserverSize": true,
             "breakpoints": {
               "768": {
-                "slidesPerView": 3.4,
-                "spaceBetween": 16
+                "slidesPerView": 3.5,
+                "spaceBetween": 5
               },
               "1080": {
-                "slidesPerView": 3.2,
-                "spaceBetween": 20
+                "slidesPerView": 4.5,
+                "spaceBetween": 5
               },
               "1440": {
                 "slidesPerView": 5,
-                "spaceBetween": 24
+                "spaceBetween": 5
               }
             },
-            {% comment %} "navigation": {
-              "nextEl": ".swiper-button-next",
-              "prevEl": ".swiper-button-prev"
-            }, {% endcomment %}
-            "pagination": {
-              "el": ".swiper-pagination",
-              "clickable": true
+            "scrollbar": {
+              "el": ".swiper-scrollbar",
+              "draggable": true
             }
           }
         </script>
         <div class="swiper">
-          <div class="swiper-wrapper">{{ slides }}</div>
+          <div class="swiper-wrapper">
+            {% for block in section.blocks %}
+              {%- if block.settings.product -%}
+                {%- assign card_product = block.settings.product -%}
+                <div class="swiper-slide">
+                  {% render 'more-in-collection-card', product: card_product, image: block.settings.image, title: block.settings.title, open_modal: false %}
+                </div>
+              {%- endif -%}
+            {% endfor %}
+          </div>
           <div class="swiper-pagination medium:hide"></div>
         </div>
-        {% comment %} {%- if index > 4 -%}
-          <div class="swiper-button-prev small:hide"></div>
-          <div class="swiper-button-next small:hide"></div>
-        {%- endif -%} {% endcomment %}
-      </common-swiper> {% endcomment %}
+        <div class="swiper-scrollbar"></div>
+      </common-swiper>
     </div>
   </div>
 </div>
 
 {% stylesheet %}
-.widget-recommended-products .slider {
-    position: relative;
-    display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: calc((100% - 20px) / 5);
-    gap: 5px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    padding-bottom: 3rem;
-    overflow-x: auto;
-    overflow-y: visible;
-    scrollbar-color: #35454E rgba(var(--color-foreground), 0);
-    -ms-overflow-style: none;
-    scrollbar-width: thin;
-  }
   .widget-recommended-products {
     margin-top: 100px;
   }
   .widget-recommended-products .swiper {
     overflow-y: visible;
+  }
+  .widget-recommended-products .swiper-slide {
+    box-sizing: border-box;
+    height: auto;
   }
   .widget-recommended-products .section-heading {
     display: flex;
