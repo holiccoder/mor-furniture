@@ -14,6 +14,36 @@
   color: #fff;
   font-family: var(--font-heading-family);
 }
+
+.footer-block__contact-info .sign-up__title {
+  font-size: 14px;
+  line-height: 1.78;
+  margin-bottom: 15px;
+}
+
+.footer-block__contact-info input.field__input[type="email"] {
+  height: 44px;
+  padding-top: 8px;
+}
+.footer-block__contact-info .field__label {
+  color: var(--2, #35454E);
+  font-size: 14px;
+  font-style: italic;
+  line-height: 28px;
+}
+.footer-block__contact-info .newsletter-form__button {
+  background-color: transparent !important;
+  background-color: transparent !important;
+  color: var(--2, #35454E);
+}
+.footer-block__contact-info .newsletter-form__button svg {
+  width: 18px;
+}
+ 
+.footer-block__contact-info .field__input:-webkit-autofill ~ .field__label {
+  display: none;
+}
+
 @media screen and (max-width: 768px) {
   .footer {
     padding-top: 0 !important;
@@ -632,12 +662,10 @@
   width: 200px;
   text-align: left;
 }
-
 @media screen and (min-width: 769px) {
   .footer-block__contact-info h2 {
     font-family: var(--font-body-family);
     font-weight: 400;
-    color: rgba(var(--color-foreground), 0.75);
   }
 }
 .footer-block__contact-info {

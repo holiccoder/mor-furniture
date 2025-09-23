@@ -149,22 +149,7 @@
                       {%- endif -%}
                     </div>
                   {%- when 'contact' -%}
-                    <div class="footer-block__contact-info">
-                      <h2>Contact Us</h2>
-                      <div class="footer-block__contact-content">
-                        <div class="contact-item">
-                          <span class="svg-wrapper">{{ 'icon-phone.svg' | inline_asset_content }}</span>
-                          <a href="tel: block.settings.phone">{{ block.settings.phone_text | replace: "[phone]", block.settings.phone }}</a>
-                        </div>
-                        <div class="contact-item">
-                          <span class="svg-wrapper">{{ 'icon-location.svg' | inline_asset_content }}</span>
-                          <div>{{ block.settings.store }}</div>
-                        </div>
-                      </div>
-                      {%- if block.settings.show_social and has_social_icons -%}
-                        {%- render 'social-icons', class: 'footer__list-social' -%}
-                      {%- endif -%}
-                    </div>
+                    {% render 'footer-contact', block: block %}
                   {%- when 'image' -%}
                     <div class="footer-block__details-content footer-block-image {{ block.settings.alignment }}">
                       {%- if block.settings.image != blank -%}
