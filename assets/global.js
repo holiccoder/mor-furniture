@@ -2711,7 +2711,7 @@ class ProductModalOpener extends HTMLElement {
 customElements.define('product-modal-opener', ProductModalOpener);
 
 const headerMenuPc = document.querySelector('header .header__inline-menu')
-if(headerMenuPc) {
+if (headerMenuPc) {
   const menuItems = headerMenuPc.querySelectorAll('details')
 
   menuItems.forEach(item => {
@@ -2735,7 +2735,7 @@ if(headerMenuPc) {
         item.querySelector('.mega-menu__content').style.left = '0';
         item.querySelector('.mega-menu__content').style.right = 'auto';
       }
-      item.querySelector('.mega-menu__content').style.top = (itemRect.top - headerRect.top) + itemRect.height - 1   + 'px';
+      item.querySelector('.mega-menu__content').style.top = (itemRect.top - headerRect.top) + itemRect.height - 1 + 'px';
     });
     item.addEventListener('mouseleave', () => {
       item.removeAttribute('open')
@@ -2769,89 +2769,321 @@ class HeaderZipcodeLocator extends HTMLElement {
 customElements.define('header-zipcode-locator', HeaderZipcodeLocator);
 
 
-// 新的筛选器
-class CollectionFilter extends HTMLElement {
+// 自定义下拉框组件
+class CustomSelect extends HTMLElement {
   constructor() {
     super();
-    //  show filter按钮
-    this.headerTriggerButton = this.querySelector('.collection-filter-trigger-header-button');
-    this.headerTriggerButton.addEventListener('click', this.headerTriggerButtonClick.bind(this));
-
-    // in stock按钮
-    this.inStockButton = this.querySelector('button[data-filter-params-name="filter.v.availability"]');
-    this.inStockButton.addEventListener('click', this.inStockButtonClick.bind(this));
-
-    // 排序
-    this.selects = this.querySelectorAll('select[data-filter-params]');
-    this.selects.forEach(select => {
-      select.addEventListener('change', this.selectChange.bind(this));
-    });
-
-    // 筛选
-    this.checkboxs = this.querySelectorAll('input[data-filter-params]');
-    this.checkboxs.forEach(checkbox => {
-      checkbox.addEventListener('change', this.selectChange.bind(this));
-    });
-    // show more按钮
-    this.showMoreButton = this.querySelectorAll('.show-more-button');
-    this.showMoreButton.forEach(button => {
-      button.addEventListener('click', this.showMoreButtonClick.bind(this));
-    });
+    this.options = [];
+    this.selectedValue = '';
+    this.selectedText = '';
   }
 
-  showMoreButtonClick (event) {
-    const parentNode = event.target.parentNode;
-    const filterContentWrap = parentNode.querySelector(".filter-item-content");
-    filterContentWrap.querySelectorAll('.filter-item-content-item').forEach(item => {
-      if (item.classList.contains('more')) {
-        item.classList.toggle('hidden');
-      }
-    });
-    event.target.classList.toggle('less');
+  static get observedAttributes() {
+    return ['value', 'options', 'placeholder'];
   }
 
-  // 获取form下所有的筛选项的值
-  getFormData () {
-    let paramsData = {};
-    this.filterForms.forEach(form => {
-      const formData = new FormData(form);
-      const data = Object.fromEntries(formData.entries());
-      paramsData = { ...paramsData, ...data };
-      for(let key of Object.keys(paramsData)) {
-        if(paramsData[key] === '') {
-          delete paramsData[key];
-        }
-      }
-    });
-    return paramsData;
+  connectedCallback() {
+    this.initializeFromAttributes();
+    this.createHiddenSelect();
+    this.render();
+    this.setupEventListeners();
   }
 
-  headerTriggerButtonClick() {
-    this.headerTriggerButton.classList.toggle('collapsed');
-    this.querySelector('.filter-aside').classList.toggle('show');
-  }
-
-  inStockButtonClick () {
-    this.inStockButton.classList.toggle('active');
-    this.inStockButton.querySelector("input").value = this.inStockButton.classList.contains('active') ? '1' : '0';
-    this.submitForm(this.inStockButton.querySelector("[data-filter-params]").name, this.inStockButton.querySelector("input").value);
-  }
-  selectChange(event) {
-    this.submitForm(event.target.name, event.target.value);
-  }
-  submitForm(paramsName, paramsValue) {
-    let searchStr = window.location.search;
-    const params = new URLSearchParams(searchStr);
-    if (searchStr === '') {
-      searchStr = '?' + paramsName + '=' + paramsValue;
-    } else if (params.get(paramsName)) {
-      params.set(paramsName, paramsValue);
-      searchStr = "?" + params.toString();
-    } else {
-      searchStr = searchStr + '&' + paramsName + '=' + paramsValue;
+  attributeChangedCallback(name, oldValue, newValue) {
+    if (oldValue !== newValue) {
+      this.render();
+      this.setupEventListeners();
     }
-    window.location.href = window.location.href.split('?')[0] + searchStr;
+  }
+
+  initializeFromAttributes() {
+    const optionsAttr = this.getAttribute('options');
+    if (optionsAttr) {
+      try {
+        this.options = JSON.parse(optionsAttr);
+      } catch (e) {
+        console.error('Invalid options JSON:', optionsAttr);
+      }
+    }
+
+    const valueAttr = this.getAttribute('value');
+    if (valueAttr) {
+      this.selectedValue = valueAttr;
+      const selectedOption = this.options.find(opt => opt.value === valueAttr);
+      if (selectedOption) {
+        this.selectedText = selectedOption.text;
+      }
+    }
+  }
+
+  createHiddenSelect() {
+    // 创建隐藏的select元素在外部DOM中
+    this.hiddenSelect = document.createElement('select');
+    this.hiddenSelect.style.display = 'none';
+    this.hiddenSelect.name = this.getAttribute('name') || '';
+    this.hiddenSelect.id = this.getAttribute('id') || '';
+    
+    // 复制所有属性到隐藏的select
+    Array.from(this.attributes).forEach(attr => {
+      if (attr.name !== 'options' && attr.name !== 'value') {
+        this.hiddenSelect.setAttribute(attr.name, attr.value);
+      }
+    });
+
+    // 添加选项到隐藏的select
+    this.options.forEach(option => {
+      const optionElement = document.createElement('option');
+      optionElement.value = option.value;
+      optionElement.textContent = option.text;
+      if (option.value === this.selectedValue) {
+        optionElement.selected = true;
+      }
+      this.hiddenSelect.appendChild(optionElement);
+    });
+
+    // 将隐藏的select插入到custom-select元素之后
+    this.parentNode.insertBefore(this.hiddenSelect, this.nextSibling);
+  }
+
+  render() {
+    this.ensureStyles();
+    this.innerHTML = `
+      <div class="custom-select-wrapper">
+        <div class="custom-select">
+          <div class="custom-select__trigger">
+            <span class="custom-select__value">${this.selectedText || this.getAttribute('placeholder') || '请选择'}</span>
+            <div class="custom-select__arrow">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none">
+                <path d="M13 1L7 7L1 0.999999" stroke="#616161" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="custom-select__options">
+            ${this.options.map(option => `
+              <div class="custom-select__option ${option.value === this.selectedValue ? 'active' : ''}" data-value="${option.value}">
+                <span>${option.text}</span>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  ensureStyles() {
+    // 检查样式是否已经添加
+    if (document.getElementById('custom-select-styles')) {
+      return;
+    }
+
+    const style = document.createElement('style');
+    style.id = 'custom-select-styles';
+    style.textContent = `
+      /* 自定义下拉框样式 */
+      .custom-select-wrapper {
+        position: relative;
+        width: 100%;
+      }
+      
+      .custom-select {
+        position: relative;
+        width: 100%;
+      }
+      
+      .custom-select__trigger {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 500;
+        color: #434341;
+        min-height: 44px;
+        margin-left: 8px;
+        text-decoration: underline;
+      }
+      
+      .custom-select__arrow {
+        margin-left: 11px;
+        transition: transform 0.3s ease;
+      }
+      
+      .custom-select.open .custom-select__arrow {
+        transform: rotate(180deg);
+      }
+      
+      .custom-select__options {
+        position: absolute;
+        top: 100%;
+        left: auto;
+        right: 0;
+        background: white;
+        border-radius: 4px;
+        box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.10);
+        z-index: 1000;
+        display: none;
+        overflow: hidden;
+        overflow-y: auto;
+        max-height: 500px;
+        min-width: 200px;
+        border: 1px solid #D5D5D5;
+        padding: 6px;
+        margin-top: 4px;
+      }
+      
+      .custom-select.open .custom-select__options {
+        display: block;
+      }
+      
+      .custom-select__option {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 9px;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 500;
+        color: #434341;
+        transition: background-color 0.2s ease;
+        border-radius: 4px;
+        margin-bottom: 9px;
+      }
+      
+      .custom-select__option:last-child {
+        border-bottom: none;
+      }
+      
+      .custom-select__option:hover {
+        background-color: #F8F8F8;
+      }
+      
+      .custom-select__option.active {
+        background-color: #E6F2F2;
+        color: #537075;
+      }
+      
+      .custom-select__option .check-icon {
+        width: 16px;
+        height: 16px;
+        color: #537075;
+        opacity: 0;
+        transition: opacity 0.2s ease;
+      }
+      
+      .custom-select__option.active .check-icon {
+        opacity: 1;
+      }
+    `;
+    
+    document.head.appendChild(style);
+  }
+
+  setupEventListeners() {
+    const customSelect = this.querySelector('.custom-select');
+    const trigger = this.querySelector('.custom-select__trigger');
+    const options = this.querySelectorAll('.custom-select__option');
+    const valueSpan = this.querySelector('.custom-select__value');
+
+    // 点击触发器打开/关闭下拉框
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      customSelect.classList.toggle('open');
+    });
+
+    // 点击选项
+    options.forEach(option => {
+      option.addEventListener('click', () => {
+        const value = option.getAttribute('data-value');
+        const text = option.querySelector('span').textContent;
+
+        // 更新显示的值
+        valueSpan.textContent = text;
+
+        // 更新active状态
+        options.forEach(opt => opt.classList.remove('active'));
+        option.classList.add('active');
+
+        // 更新外部DOM中的隐藏select
+        this.hiddenSelect.value = value;
+
+        // 更新内部状态
+        this.selectedValue = value;
+        this.selectedText = text;
+
+        // 关闭下拉框
+        customSelect.classList.remove('open');
+
+        // 触发外部DOM中隐藏select的原生change事件
+        const changeEvent = new Event('change', { bubbles: true });
+        this.hiddenSelect.dispatchEvent(changeEvent);
+        
+        // 触发input事件（用于form提交）
+        const inputEvent = new Event('input', { bubbles: true });
+        this.hiddenSelect.dispatchEvent(inputEvent);
+
+        // 触发自定义change事件
+        this.dispatchEvent(new CustomEvent('change', {
+          detail: { value, text },
+          bubbles: true
+        }));
+      });
+    });
+
+    // 点击外部关闭下拉框
+    document.addEventListener('click', () => {
+      customSelect.classList.remove('open');
+    });
+
+    // 防止下拉框内部点击事件冒泡
+    customSelect.addEventListener('click', (e) => {
+      e.stopPropagation();
+    });
+  }
+
+  // 公共方法
+  getValue() {
+    return this.selectedValue;
+  }
+
+  setValue(value) {
+    const option = this.options.find(opt => opt.value === value);
+    if (option) {
+      this.selectedValue = value;
+      this.selectedText = option.text;
+      this.setAttribute('value', value);
+      
+      // 更新外部DOM中的隐藏select
+      if (this.hiddenSelect) {
+        this.hiddenSelect.value = value;
+      }
+      
+      this.render();
+      this.setupEventListeners();
+    }
+  }
+
+  getOptions() {
+    return this.options;
+  }
+
+  setOptions(options) {
+    this.options = options;
+    this.setAttribute('options', JSON.stringify(options));
+    this.render();
+    this.setupEventListeners();
+  }
+
+  disconnectedCallback() {
+    // 清理外部DOM中的隐藏select
+    if (this.hiddenSelect && this.hiddenSelect.parentNode) {
+      this.hiddenSelect.parentNode.removeChild(this.hiddenSelect);
+    }
   }
 }
 
-customElements.define("collection-filter", CollectionFilter);
+customElements.define('custom-select', CustomSelect);
