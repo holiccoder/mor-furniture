@@ -450,6 +450,7 @@
 }
 .image-with-text-wyw + .image-with-text-wyw {
   padding-top: 0;
+  padding-bottom: 100px;
 }
 
 @media screen and (min-width: 769px) {
@@ -457,7 +458,7 @@
     row-gap: var(--grid-desktop-vertical-spacing);
   }
   .image-with-text-wyw {
-    padding: 100px 0;
+    padding: 140px 0;
   }
 }
 
