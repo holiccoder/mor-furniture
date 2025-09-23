@@ -678,7 +678,7 @@
   }
 
   .footer-block__contact-content {
-    margin-top: 6.4rem;
+    margin-top: 60px;
   }
 
   .contact-item {
@@ -706,7 +706,7 @@
   }
 
   .list-social {
-    margin-top: 3.8rem;
+    margin-top: 12px;
     margin-left: -1rem;
     justify-content: flex-start;
   }

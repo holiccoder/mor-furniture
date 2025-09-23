@@ -67,17 +67,20 @@
             {%- endif -%}
           {% endform %}
     </div>
+
+    {%- if block.settings.show_social -%}
+      {%- render 'social-icons', class: 'footer__list-social' -%}
+    {%- endif -%}
+
     <div class="footer-block__contact-content">
-      <div class="contact-item">
-        <span class="svg-wrapper">{{ 'icon-phone.svg' | inline_asset_content }}</span>
-        <a href="tel: block.settings.phone">{{ block.settings.phone_text | replace: "[phone]", block.settings.phone }}</a>
-      </div>
       <div class="contact-item">
         <span class="svg-wrapper">{{ 'icon-location.svg' | inline_asset_content }}</span>
         <div>{{ block.settings.store }}</div>
       </div>
+      <div class="contact-item">
+        <span class="svg-wrapper">{{ 'icon-phone.svg' | inline_asset_content }}</span>
+        <a href="tel: block.settings.phone">{{ block.settings.phone_text | replace: "[phone]", block.settings.phone }}</a>
+      </div>
     </div>
-    {%- if block.settings.show_social and has_social_icons -%}
-      {%- render 'social-icons', class: 'footer__list-social' -%}
-    {%- endif -%}
+
   </div>
