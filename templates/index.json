@@ -120,7 +120,7 @@
           "type": "item",
           "name": "Living Room",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
             "title": "Living Room",
             "url": "shopify://collections/living-room",
             "label_text": "UP TO 30% OFF**"
@@ -130,7 +130,7 @@
           "type": "item",
           "name": "Bedroom",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
             "title": "Bedroom",
             "url": "shopify://collections/bedroom",
             "label_text": ""
@@ -140,7 +140,7 @@
           "type": "item",
           "name": "Dining Room",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
             "title": "Dining Room",
             "url": "shopify://collections/dining-room",
             "label_text": ""
@@ -150,7 +150,7 @@
           "type": "item",
           "name": "Mattresses",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
             "title": "Mattresses",
             "url": "shopify://collections/mattresses",
             "label_text": ""
@@ -160,7 +160,7 @@
           "type": "item",
           "name": "Reclining",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
             "title": "Reclining",
             "url": "shopify://collections/living-room-recliners",
             "label_text": ""
@@ -170,7 +170,7 @@
           "type": "item",
           "name": "Outdoor",
           "settings": {
-            "image": "shopify://shop_images/40d69b1255aabd11140c8f978b7a45c08ebf692f.jpg",
+            "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
             "title": "Outdoor",
             "url": "shopify://collections/outdoor-furniture",
             "label_text": ""
