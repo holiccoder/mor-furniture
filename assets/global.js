@@ -2728,14 +2728,14 @@ if (headerMenuPc) {
       const itemRect = item.getBoundingClientRect();
       const headerRect = document.querySelector('.header-wrapper').getBoundingClientRect();
       // console.log('itemRect', itemRect)
-      if (itemRect.left > 900) {
-        item.querySelector('.mega-menu__content').style.left = 'auto';
-        item.querySelector('.mega-menu__content').style.right = `calc(100vw - ${itemRect.right}px)`;
-      } else {
-        item.querySelector('.mega-menu__content').style.left = '0';
-        item.querySelector('.mega-menu__content').style.right = 'auto';
-      }
-      item.querySelector('.mega-menu__content').style.top = (itemRect.top - headerRect.top) + itemRect.height - 1 + 'px';
+      // if (itemRect.left > 900) {
+      //   item.querySelector('.mega-menu__content').style.left = 'auto';
+      //   item.querySelector('.mega-menu__content').style.right = `calc(100vw - ${itemRect.right}px)`;
+      // } else {
+      //   item.querySelector('.mega-menu__content').style.left = '0';
+      //   item.querySelector('.mega-menu__content').style.right = 'auto';
+      // }
+      // item.querySelector('.mega-menu__content').style.top = (itemRect.top - headerRect.top) + itemRect.height - 1 + 'px';
     });
     item.addEventListener('mouseleave', () => {
       item.removeAttribute('open')
