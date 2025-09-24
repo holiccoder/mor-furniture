@@ -534,7 +534,7 @@
         "item_VH8Nae": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_Accents.jpg",
+            "image": "shopify://shop_images/Accents_Category_Desktop.jpg",
             "title": "Accents",
             "url": "shopify://collections/accents"
           }
@@ -542,7 +542,7 @@
         "item_6yjQUt": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_Youth.jpg",
+            "image": "shopify://shop_images/Youth_Category_Desktop.jpg",
             "title": "Youth Room",
             "url": "shopify://collections/youth-bedroom"
           }
@@ -550,7 +550,7 @@
         "item_3zgC8R": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_Mattresse.jpg",
+            "image": "shopify://shop_images/Mattresses_Category_Desktop.jpg",
             "title": "Mattress",
             "url": "shopify://collections/mattresses"
           }
