@@ -445,14 +445,14 @@
         "heading_WrMDbK": {
           "type": "heading",
           "settings": {
-            "heading": "Furniture Custom Order",
+            "heading": "Cozy Fall Favorites",
             "heading_size": "h1"
           }
         },
         "text_bnhCf6": {
           "type": "text",
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text": "<p>Spacious sofas for the whole family and tables made for unforgettable holiday gatherings.</p>",
             "text_style": "body"
           }
         },
@@ -684,7 +684,7 @@
         "item_CwBXPQ": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
             "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
@@ -692,7 +692,7 @@
         "item_zBjKcX": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "image": "shopify://shop_images/Mlily_Homepage_Desktop.jpg",
             "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
@@ -700,7 +700,7 @@
         "item_8KxtDA": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "image": "shopify://shop_images/Tempur_Homepage_Desktop.jpg",
             "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
@@ -708,7 +708,7 @@
         "item_w3nNmC": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "image": "shopify://shop_images/Sealy_Homepage_Desktop.jpg",
             "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
@@ -716,7 +716,7 @@
         "item_fm6RXh": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
+            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop.jpg",
             "brand_logo": "shopify://shop_images/1_110x_64ed0b17-ad5e-4d29-ab34-ca3af7720acb.png",
             "url": ""
           }
