@@ -746,7 +746,7 @@
             "image": "shopify://shop_images/Vector_Stroke.svg",
             "title": "MOR CREDIT",
             "text": "<p>Get a decision in seconds with no impact </p><p>to your credit score.<br/></p>",
-            "link_label": "Check All",
+            "link_label": "Apply Now",
             "link": "shopify://pages/finance"
           }
         },
@@ -756,27 +756,27 @@
             "image": "shopify://shop_images/Vector_Stroke_1.svg",
             "title": "PRICE GUARANTEE",
             "text": "<p>Get a 30-Day Price Guarantee & our<br/>Double the Difference Guarantee<br/></p>",
-            "link_label": "Check All",
+            "link_label": "Learn More",
             "link": "shopify://pages/double-the-difference"
           }
         },
         "column_P8LQKX": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Vector_Stroke_2.svg",
+            "image": "shopify://shop_images/Vector_Stroke_3.svg",
             "title": "FURNITURE PROTECTION",
             "text": "<p>Life happens. Protect your investment<br/>with SafeGuard<br/></p>",
-            "link_label": "Check All",
+            "link_label": "See What's Covered",
             "link": "shopify://pages/safeguard"
           }
         },
         "column_QM3AdM": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Vector_Stroke_3.svg",
+            "image": "shopify://shop_images/Vector_Stroke_2.svg",
             "title": "CUSTOMER SERVICE",
             "text": "<p>In-house design professionals turn your<br/>house into your dream home</p>",
-            "link_label": "Check All",
+            "link_label": "Contact Us",
             "link": "shopify://pages/connect"
           }
         }
