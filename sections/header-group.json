@@ -48,8 +48,8 @@
           "type": "menu_image",
           "settings": {
             "menu_name": "Living Room",
-            "image": "shopify://shop_images/Nav_LivingROom.jpg",
-            "title": "Hawk Accent Chair Starting At $150",
+            "image": "shopify://shop_images/de82558704587226ddea828d61984df463d50bc4.png",
+            "title": "",
             "link": "",
             "title2": "",
             "link2": "",
@@ -61,8 +61,8 @@
           "type": "menu_image",
           "settings": {
             "menu_name": "Mattresses",
-            "image": "shopify://shop_images/Nav_Mattresses.jpg",
-            "title": "Hawk Accent Chair Starting At $150",
+            "image": "shopify://shop_images/de82558704587226ddea828d61984df463d50bc4.png",
+            "title": "",
             "link": "",
             "title2": "",
             "link2": "",
@@ -74,8 +74,8 @@
           "type": "menu_image",
           "settings": {
             "menu_name": "Bedoom",
-            "image": "shopify://shop_images/Nav_Bedroom.jpg",
-            "title": "Hawk Accent Chair Starting At $150",
+            "image": "shopify://shop_images/de82558704587226ddea828d61984df463d50bc4.png",
+            "title": "",
             "link": "",
             "title2": "",
             "link2": "",
@@ -92,6 +92,7 @@
       "settings": {
         "mobile_logo_position": "center",
         "menu": "main-menu",
+        "mega_media_type": "list",
         "menu_type_desktop": "mega",
         "sticky_header_type": "none",
         "show_line_separator": true,
