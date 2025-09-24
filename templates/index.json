@@ -414,7 +414,7 @@
         "text_dTbbXU",
         "button_aekqPd"
       ],
-      "name": "t:sections.image-with-text.presets.name",
+      "name": "Custom Order Furniture",
       "settings": {
         "link_to_sub_nav": "",
         "image": "shopify://shop_images/Custom_Order_HomePage_Desktop.jpg",
@@ -470,7 +470,7 @@
         "text_bnhCf6",
         "button_cLejAz"
       ],
-      "name": "t:sections.image-with-text.presets.name",
+      "name": "Seasonal Section",
       "settings": {
         "link_to_sub_nav": "",
         "image": "shopify://shop_images/a0b69cc4a15d9ab03a94c000b2eba875524c3a88.jpg",
@@ -502,7 +502,7 @@
           "type": "item",
           "name": "Living Room",
           "settings": {
-            "image": "shopify://shop_images/Casper_Sofa_Chs_LF_Pony_Cream_1.png",
+            "image": "shopify://shop_images/LivingRoom_Category_Desktop.jpg",
             "title": "Living Room",
             "url": "shopify://collections/living-room"
           }
@@ -510,7 +510,7 @@
         "item_NDUUw3": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_Bedroom.jpg",
+            "image": "shopify://shop_images/Bedroom_Category_Desktop.jpg",
             "title": "Bedroom",
             "url": "shopify://collections/bedroom"
           }
@@ -518,7 +518,7 @@
         "item_R4MgGn": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_Dining.jpg",
+            "image": "shopify://shop_images/DiningRoom_Category_Desktop.jpg",
             "title": "Dining Room",
             "url": "shopify://collections/dining-room"
           }
