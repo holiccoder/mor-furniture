@@ -403,7 +403,7 @@
         "button_aekqPd": {
           "type": "button",
           "settings": {
-            "button_label": "Shop Now",
+            "button_label": "Shop Custom",
             "button_link": "shopify://collections/1058",
             "button_style_secondary": false
           }
