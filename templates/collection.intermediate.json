@@ -253,6 +253,15 @@
             "badge_text": "111",
             "title": "Barole Rale Kamp"
           }
+        },
+        "item_dwKznf": {
+          "type": "item",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen",
+            "image": "shopify://shop_images/Baronvale_Table_Lamp_in_Black_2x_2.png",
+            "badge_text": "111",
+            "title": "Barole Rale Kamp"
+          }
         }
       },
       "block_order": [
@@ -261,7 +270,8 @@
         "item_Hbn7GY",
         "item_gLaeiF",
         "item_na7GRh",
-        "item_finRGP"
+        "item_finRGP",
+        "item_dwKznf"
       ],
       "name": "Recommendation products",
       "settings": {
