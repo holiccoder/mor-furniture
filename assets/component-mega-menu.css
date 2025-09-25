@@ -57,6 +57,7 @@
 
 header-menu .mega-menu__link {
   padding: 18px;
+  color: var(--Color, #434341);
 }
 
 .mega-menu__link--level-2 {
