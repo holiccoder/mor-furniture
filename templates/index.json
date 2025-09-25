@@ -754,7 +754,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Vector_Stroke_1.svg",
-            "title": "PRICE GUARANTEE",
+            "title": "30 Day Price Guarantee",
             "text": "<p>Get a 30-Day Price Guarantee & our<br/>Double the Difference Guarantee<br/></p>",
             "link_label": "Learn More",
             "link": "shopify://pages/double-the-difference"
