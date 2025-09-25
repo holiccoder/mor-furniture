@@ -181,6 +181,7 @@
 
 .image-with-text .global-media-settings {
   overflow: hidden !important;
+  border-radius: 4px;
 }
 
 .image-with-text .image-with-text__text-item > * {
@@ -402,6 +403,7 @@
 .image-with-text__heading {
   margin-bottom: 0;
   font-size: 28px;
+  color: var(--Color, #434341);
 }
 
 .image-with-text__text p {
