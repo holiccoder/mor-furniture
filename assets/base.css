@@ -318,6 +318,12 @@ body:has(.section-header .drawer-menu) .announcement-bar-section .page-width {
   }
 }
 
+@media screen and (min-width: 1920px) {
+  .page-width {
+    padding: 0;
+  }
+}
+
 /* @media screen and (min-width: 769px) and (max-width: 1900px) {
   .page-width {
     padding: 0 7.5%;
