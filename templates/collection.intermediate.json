@@ -33,6 +33,8 @@
         "show_text_box": true,
         "background_opacity": 1,
         "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
         "stack_images_on_mobile": true,
         "mobile_content_alignment": "center",
         "show_text_below": true,
@@ -242,6 +244,15 @@
             "badge_text": "111",
             "title": "Barole Rale Kamp"
           }
+        },
+        "item_finRGP": {
+          "type": "item",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen",
+            "image": "shopify://shop_images/Baronvale_Table_Lamp_in_Black_2x_2.png",
+            "badge_text": "111",
+            "title": "Barole Rale Kamp"
+          }
         }
       },
       "block_order": [
@@ -249,7 +260,8 @@
         "item_knU4Cy",
         "item_Hbn7GY",
         "item_gLaeiF",
-        "item_na7GRh"
+        "item_na7GRh",
+        "item_finRGP"
       ],
       "name": "Recommendation products",
       "settings": {
@@ -365,6 +377,7 @@
         "paragraph_9PnDYQ",
         "email_form_rXhGQ7"
       ],
+      "disabled": true,
       "name": "t:sections.newsletter.presets.name",
       "settings": {
         "color_scheme": "scheme-2",
