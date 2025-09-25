@@ -91,6 +91,7 @@ header-menu .mega-menu__link {
   height: 100%;
   gap: 0;
   flex-wrap: wrap;
+  padding: 0;
 }
 
 .mega-menu .mega-menu__list--condensed li {
