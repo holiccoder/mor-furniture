@@ -80,7 +80,7 @@
     class="more-in-collection color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
     style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;"
   >
-    <div class="more-in-collection__inner delivery-page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+    <div class="more-in-collection__inner page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
       <h2 class="more-in-collection__title fs-34">{{ section.settings.title }}</h2>
       <div class="more-in-collection__grid slider">
         {% assign collection_handle = currentCollection | handleize %}
