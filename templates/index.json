@@ -555,21 +555,12 @@
             "url": "shopify://collections/mattresses"
           }
         },
-        "item_zNMwBH": {
+        "item_rnQRFa": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Explore_LimitedTime.jpg",
-            "title": "Limited Time Sales",
-            "url": "shopify://collections"
-          }
-        },
-        "item_EfhHAg": {
-          "type": "item",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Explore_LivingRoom.jpg",
-            "title": "Living Room",
-            "url": "shopify://collections/living-room"
+            "image": "shopify://shop_images/Mattresses_Category_Desktop.jpg",
+            "title": "Mattress",
+            "url": "shopify://collections/mattresses"
           }
         }
       },
@@ -581,8 +572,7 @@
         "item_VH8Nae",
         "item_6yjQUt",
         "item_3zgC8R",
-        "item_zNMwBH",
-        "item_EfhHAg"
+        "item_rnQRFa"
       ],
       "settings": {
         "heading": "More Expolore by Category"
