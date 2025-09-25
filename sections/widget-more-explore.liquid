@@ -22,6 +22,14 @@
   </div>
 </div>
 
+<style>
+
+  .widget-explore .explore-item{
+    position: relative;
+    flex: 1 1 calc(25% - 12px);
+    text-align: center;
+  }
+</style>
 {% stylesheet 'scss' %}
   .widget-explore {
     background: #FAF9F5;
@@ -43,16 +51,9 @@
     .explore-wrapper{
       display: flex;
       flex-wrap: wrap;
-      gap: 4rem 0;
-      margin: 0 -2rem;
+      gap: 16px;
     }
 
-    .explore-item{
-      position: relative;
-      padding: 0 8px;
-      flex: 1 1 25%;
-      text-align: center;
-    }
 
     .title{
       display: inline-block;
