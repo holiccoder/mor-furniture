@@ -69,7 +69,7 @@
 {% assign currentCollection = product.metafields.custom.collections.value %}
 {% if currentCollection != blank %}
   <div
-    class="more-in-collection color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
+    class="more-in-collection mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
   >
     <div class="more-in-collection__inner page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
       <div class="section-heading">
@@ -145,6 +145,7 @@
 {% schema %}
 {
   "name": "More in Collection",
+  "class": "section",
   "settings": [
     {
       "type": "color_scheme",
