@@ -51,17 +51,20 @@
   }
   .product-image-with-text .image-with-text__heading {
     margin: 0;
-    color: #434341;
+    color: var(--2-2, #537075);
     font-family: Figtree;
     margin-bottom: 2.5rem;
     font-weight: 700;
+    font-size: 34px;
+    margin-bottom: 25px;
   }
 
   .product-image-with-text .image-with-text__text {
     margin: 0;
-    color: #5A6E72;
-    font-family: Figtree;
+    color: var(--Color, #434341);
     font-weight: 400;
+    line-height: 150%;
+    font-size: 16px;
   }
   @media screen and (max-width: 990px) {
     .product-image-with-text {
@@ -101,9 +104,9 @@
   >
     <div class="page-width">
       {% if section.settings.title != blank %}
-        <h2 class="section-title fs-34">
-          {{ section.settings.title | escape }}
-        </h2>
+        <div class="section-heading">
+          <h2>{{ section.settings.title | escape }}</h2>
+        </div>
       {% endif %}
 
       <div class=" image-with-text">
@@ -135,8 +138,8 @@
               {% if feature != blank and description != blank %}
                 <div class="image-with-text__content">
                   <div class="image-with-text__content-inner">
-                    <h2 class="image-with-text__heading fs-34">{{ product.metafields.custom[feature] }}</h2>
-                    <div class="image-with-text__text fs-16">{{ product.metafields.custom[description] }}</div>
+                    <h2 class="image-with-text__heading">{{ product.metafields.custom[feature] }}</h2>
+                    <div class="image-with-text__text">{{ product.metafields.custom[description] }}</div>
                   </div>
                 </div>
               {% endif %}
