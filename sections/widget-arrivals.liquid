@@ -72,9 +72,6 @@
 </div>
 
 <style>
-  .widget-arrivals {
-    padding: {{ settings.spacing_sections }}px 0;
-  }
   .widget-arrivals .swiper:not(.swiper-initialized) .swiper-slide {
     width: calc(50% - 8px);
   }
@@ -224,6 +221,7 @@
 {% schema %}
   {
     "name": "New Arrivals",
+    "class": "section",
     "settings": [
       { 
         "type": "text", 

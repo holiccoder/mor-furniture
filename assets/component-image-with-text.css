@@ -448,8 +448,6 @@
 
 .image-with-text-wyw {
   background: #FAF9F5;
-  margin-top: var(--spacing-sections-mobile);
-  margin-bottom: var(--spacing-sections-mobile);
 }
 
 @media screen and (min-width: 769px) {
