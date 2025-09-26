@@ -49,7 +49,7 @@
     }
 } 
 {%- endstyle -%}
-<div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+<div class="section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
     <div class="delivery-page-width">
         <custom-tab class="section--tabs__content">
             {% for block in section.blocks %}
