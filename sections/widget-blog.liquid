@@ -63,6 +63,12 @@
 </div>
 
 <style>
+  .widget-blog .swiper:not(.swiper-initialized) .swiper-slide {
+    width: calc(25% - 12px);
+  }
+  .widget-blog .swiper:not(.swiper-initialized) .swiper-wrapper {
+    gap: 16px;
+  }
   .widget-blog .skeleton-image{
     border-radius: 4px;
     overflow: hidden;
@@ -79,6 +85,12 @@
     font-size: 14px;
     text-align: left;
     margin-top: 5px;
+  }
+  
+  @media screen and (max-width: 767px) {
+    .widget-blog .swiper:not(.swiper-initialized) .swiper-slide {
+      width: calc(50% - 8px);
+    }
   }
 </style>
 {% stylesheet 'scss' %}
