@@ -17,7 +17,7 @@
     assign actual_attr_number = 0
 %}
 {% if section.settings.image %}
-<div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}
+<div class="section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}
     {% if section.settings.link_to_sub_nav != blank %}
         pdp-subnavigation-item 
     {% endif %}
@@ -27,7 +27,9 @@
     {% endif %}
 >
     <div class="page-width">
-        <h2 class="section-title2">Product Dimensions</h2>
+        <div class="section-heading">
+            <h2>Product Dimensions</h2>
+        </div>
         <div class="info-top">
             <div class="info-top__left">
                 {% assign product_metafield = product.metafields.custom %}
@@ -125,7 +127,7 @@
  {
     "name": "PDP addtional info",
     "tag": "section",
-    "class": "section--pdp-additional-info",
+    "class": "section--pdp-additional-info section",
     "settings":[
         {
             "type": "text",
