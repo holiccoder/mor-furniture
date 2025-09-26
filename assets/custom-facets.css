@@ -134,6 +134,9 @@
     text-decoration: none !important;
     color: #434341;
     font-size: 18px;
+    font-weight: 400;
+}
+.main-collection-product-grid-new1 .filter-aside .facets__disclosure-vertical[open] .facets__summary-label {
     font-weight: 700;
 }
 
