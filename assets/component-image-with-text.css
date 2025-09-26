@@ -452,7 +452,7 @@
 }
 .image-with-text-wyw + .image-with-text-wyw {
   padding-top: 0;
-  padding-bottom: 100px;
+  padding-bottom: {{ settings.spacing_sections }}px;
 }
 
 @media screen and (min-width: 769px) {
@@ -460,7 +460,7 @@
     row-gap: var(--grid-desktop-vertical-spacing);
   }
   .image-with-text-wyw {
-    padding: 140px 0;
+    padding: {{ settings.spacing_sections }}px 0;
   }
 }
 
