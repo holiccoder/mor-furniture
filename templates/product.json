@@ -107,47 +107,6 @@
         "padding_bottom": 12
       }
     },
-    "scroll_to_bar_YGrNpA": {
-      "type": "scroll-to-bar",
-      "blocks": {
-        "item_iawEm8": {
-          "type": "item",
-          "settings": {
-            "title": "Additional Images"
-          }
-        },
-        "item_CeaACt": {
-          "type": "item",
-          "settings": {
-            "title": "Product Details"
-          }
-        },
-        "item_eejcqe": {
-          "type": "item",
-          "settings": {
-            "title": "Reviews"
-          }
-        },
-        "item_cTkgEg": {
-          "type": "item",
-          "settings": {
-            "title": "Q&A"
-          }
-        }
-      },
-      "block_order": [
-        "item_iawEm8",
-        "item_CeaACt",
-        "item_eejcqe",
-        "item_cTkgEg"
-      ],
-      "name": "scroll-to-bar",
-      "settings": {
-        "color_schema": "",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "pdp_addtional_info_Cq9Jjb": {
       "type": "pdp-addtional-info",
       "name": "PDP addtional info",
@@ -414,6 +373,47 @@
         "include_margins": true
       }
     },
+    "scroll_to_bar_YGrNpA": {
+      "type": "scroll-to-bar",
+      "blocks": {
+        "item_iawEm8": {
+          "type": "item",
+          "settings": {
+            "title": "Additional Images"
+          }
+        },
+        "item_CeaACt": {
+          "type": "item",
+          "settings": {
+            "title": "Product Details"
+          }
+        },
+        "item_eejcqe": {
+          "type": "item",
+          "settings": {
+            "title": "Reviews"
+          }
+        },
+        "item_cTkgEg": {
+          "type": "item",
+          "settings": {
+            "title": "Q&A"
+          }
+        }
+      },
+      "block_order": [
+        "item_iawEm8",
+        "item_CeaACt",
+        "item_eejcqe",
+        "item_cTkgEg"
+      ],
+      "name": "scroll-to-bar",
+      "settings": {
+        "color_schema": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "collapsible_content_xzMPx3": {
       "type": "collapsible-content",
       "blocks": {
@@ -482,7 +482,6 @@
   },
   "order": [
     "main",
-    "scroll_to_bar_YGrNpA",
     "pdp_addtional_info_Cq9Jjb",
     "product_image_with_text_QLiM63",
     "more_in_collection_48CJBq",
@@ -493,6 +492,7 @@
     "17528194369031857f",
     "1753324125ea42a863",
     "1753432045ea81044e",
+    "scroll_to_bar_YGrNpA",
     "collapsible_content_xzMPx3"
   ]
 }
