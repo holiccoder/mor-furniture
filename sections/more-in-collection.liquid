@@ -1,12 +1,4 @@
 {% style %}
-    .more-in-collection__title {
-      margin-bottom: 2rem;
-      font-family: Figtree;
-      color: #35454e;
-      margin-top: 0;
-      font-weight: 700;
-    }
-
     .more-in-collection__grid {
       position: relative;
       display: grid;
@@ -78,10 +70,11 @@
 {% if currentCollection != blank %}
   <div
     class="more-in-collection color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
-    style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;"
   >
     <div class="more-in-collection__inner page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
-      <h2 class="more-in-collection__title fs-34">{{ section.settings.title }}</h2>
+      <div class="section-heading">
+        <h2>{{ section.settings.title | escape }}</h2>
+      </div>
       <div class="more-in-collection__grid slider">
         {% assign collection_handle = currentCollection | handleize %}
         {% assign products = collections[collection_handle].products %}
