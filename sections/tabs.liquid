@@ -10,8 +10,6 @@
   }
 }
 .section--tabs {
-    font-weight: 700;
-    font-size: 34px;
     line-height: 1.6em;
     text-align: center;
 }
@@ -21,11 +19,12 @@
     flex-wrap: wrap;
     justify-content: center;
 }
-
+.section--tabs .section-heading h2 {
+  color: var(--2, rgba(53, 69, 78, 1));
+}
 .section--tabs .tab-item {
     position: relative;
     width: 50%;
-    color: #344054;
     cursor: pointer;
     padding-bottom: 18px;
 }
@@ -56,10 +55,12 @@
             {% for block in section.blocks %}
                 {% if block.settings.tab_title %}
                     <div 
-                        class="tab-item {% if forloop.index == 1 %}active{% endif %}"
+                        class="tab-item section-heading {% if forloop.index == 1 %}active{% endif %}"
                         data-tab-id="{{ block.settings.tab_id | handle }}"
                     >
+                      <h2>
                         {{ block.settings.tab_title }}
+                      </h2>
                     </div>
                 {% endif %}
             {% endfor %}
@@ -112,7 +113,7 @@ customElements.define("custom-tab", class extends HTMLElement {
 {% schema %}
  {
   "name": "tabs",
-  "class": "section--tabs",
+  "class": "section--tabs section",
   "settings": [
       {
         "type": "color_scheme",
