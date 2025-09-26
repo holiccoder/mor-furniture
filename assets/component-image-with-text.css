@@ -448,11 +448,8 @@
 
 .image-with-text-wyw {
   background: #FAF9F5;
-  padding: 50px 0;
-}
-.image-with-text-wyw + .image-with-text-wyw {
-  padding-top: 0;
-  padding-bottom: {{ settings.spacing_sections }}px;
+  margin-top: var(--spacing-sections-mobile);
+  margin-bottom: var(--spacing-sections-mobile);
 }
 
 @media screen and (min-width: 769px) {
@@ -460,7 +457,8 @@
     row-gap: var(--grid-desktop-vertical-spacing);
   }
   .image-with-text-wyw {
-    padding: {{ settings.spacing_sections }}px 0;
+    margin-top: var(--spacing-sections-desktop);
+    margin-bottom: var(--spacing-sections-desktop);
   }
 }
 
