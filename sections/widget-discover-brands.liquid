@@ -86,7 +86,16 @@
     width: auto;
     vertical-align: top;
   }
+  .widget-discover-brand .swiper:not(.swiper-initialized) .swiper-slide {
+    width: calc(25% - 12px);
+  }
+  .widget-discover-brand .swiper:not(.swiper-initialized) .swiper-wrapper {
+    gap: 16px;
+  }
   @media screen and (max-width: 767px) {
+    .widget-discover-brand .swiper:not(.swiper-initialized) .swiper-slide {
+      width: calc(50% - 8px);
+    }
     .widget-discover-brand .item-logo img {
       height: 17px;
     }
