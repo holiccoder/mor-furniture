@@ -19,18 +19,20 @@
       display: flex;
       flex-wrap: wrap;
       font-size: 14px;
-      border-top: 1px solid #EFEBE180;
-      border-left: 1px solid #EFEBE180;
-      border-right: 1px solid #EFEBE180;
+      border-top: 1px solid rgba(228, 228, 228, 1);
+      border-left: 1px solid rgba(228, 228, 228, 1);
+      border-right: 1px solid rgba(228, 228, 228, 1);
   }
 
   .section--product-info-table .info-bottom__title {
-      background: #EFEBE180;
+      background: rgba(83, 112, 117, 1);
       padding: 12px 26px;
-      font-size: 20px;
       font-weight: 700;
       line-height: 1em;
-      border: .5px solid #E4E4E4;
+      font-style: Bold;
+      font-size: 20px;
+      vertical-align: middle;
+      color: #fff;
   }
 
   .section--product-info-table .info-bottom__item {
@@ -56,9 +58,11 @@
   assign attrs_array = attrs | split: ','
   assign actual_attr_number = 0
 %}
-<div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+<div class="section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
   <div class="page-width">
-    <h2 class="section-title2">Product Details</h2>
+    <div class="section-heading">
+        <h2>Product Details</h2>
+    </div>
     <div class="section-content">
       <div class="info-bottom__title">Other Info</div>
       <div class="info-bottom">
@@ -90,7 +94,7 @@
 {% schema %}
 {
   "name": "Product Info Table",
-  "class": "section--product-info-table",
+  "class": "section--product-info-table section",
   "settings": [
     {
       "type": "color_scheme",

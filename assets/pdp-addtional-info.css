@@ -27,9 +27,6 @@
         width: 100% !important;
     }
 }
-.info-top__left-item {
-    margin-top: 14px;
-}
 .info-top__right {
     display: flex;
     align-items: center;
