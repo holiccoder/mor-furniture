@@ -193,7 +193,7 @@
         "padding_top": 0,
         "padding_bottom": 0,
         "mobile_padding_top": 0,
-        "mobile_padding_bottom": 40
+        "mobile_padding_bottom": 0
       }
     },
     "more_in_collection_48CJBq": {
@@ -225,8 +225,8 @@
       "name": "Product Info Table",
       "settings": {
         "color_schema": "scheme-2",
-        "padding_top": 52,
-        "padding_bottom": 52
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "product_picture_wall_m9tCAE": {
