@@ -4531,3 +4531,22 @@ common-swiper {
 .section-padding {
   padding: 100px 0;
 }
+
+.wyw-breadcrumbs {
+  display: flex;
+}
+.wyw-breadcrumbs a { 
+  display: flex;
+  align-items: center;
+}
+.wyw-breadcrumbs .icon-house {
+  width: 16px;
+  height: 16px;
+  margin-right: 4px;
+}
+
+.wyw-breadcrumbs .breadcrumb__divider svg {
+  width: 11px;
+  transform: rotate(-90deg);
+  margin: 0px 4px;
+}

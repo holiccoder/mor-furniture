@@ -478,11 +478,11 @@ a.product__text {
   color: #35454E;
 }
 .product-breadcrmb {
-  padding: 8px 30px;
-  color: #666666;
+  padding: 15px var(--page-gap);
+  color: var(--Color, #434341);
 }
 .product-breadcrmb a {
-  color: #666666;
+  color: var(--Color, #434341);
 }
 .product .price dl {
   margin-top: 0.5rem;
