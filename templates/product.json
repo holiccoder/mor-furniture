@@ -9,6 +9,31 @@
  */
 {
   "sections": {
+    "widget_header_collection_6CeTaM": {
+      "type": "widget-header-collection",
+      "blocks": {
+        "collection_aTNeKB": {
+          "type": "collection",
+          "settings": {
+            "collection": "2607-living-room",
+            "collection_name": "New！"
+          }
+        },
+        "collection_rWrzqV": {
+          "type": "collection",
+          "settings": {
+            "collection": "2607-living-room",
+            "collection_name": "Living Room"
+          }
+        }
+      },
+      "block_order": [
+        "collection_aTNeKB",
+        "collection_rWrzqV"
+      ],
+      "name": "Header Collection",
+      "settings": {}
+    },
     "main": {
       "type": "main-product",
       "blocks": {
@@ -481,6 +506,7 @@
     }
   },
   "order": [
+    "widget_header_collection_6CeTaM",
     "main",
     "pdp_addtional_info_Cq9Jjb",
     "product_image_with_text_QLiM63",
