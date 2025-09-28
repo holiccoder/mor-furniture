@@ -160,13 +160,6 @@ product-collect {
   background: #FAF9F5;
 }
 
-
-@media screen and (max-width: 768px) {
-  .layout-product {
-    background: #fff;
-  }
-}
-
 .skeleton-image:empty {
   display: block;
 }

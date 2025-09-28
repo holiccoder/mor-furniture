@@ -194,8 +194,11 @@
         aria-label="{{ 'general.slider.previous_slide' | t }}"
         aria-controls="GalleryThumbnails-{{ section.id }}"
       >
-        <span class="svg-wrapper">
+        <span class="svg-wrapper small:hide">
           {{- 'icon-caret.svg' | inline_asset_content -}}
+        </span>
+        <span class="svg-wrapper medium:hide">
+          {{- 'icon-arrow-right.svg' | inline_asset_content -}}
         </span>
       </button>
       <ul
@@ -324,8 +327,11 @@
         aria-label="{{ 'general.slider.next_slide' | t }}"
         aria-controls="GalleryThumbnails-{{ section.id }}"
       >
-        <span class="svg-wrapper">
+        <span class="svg-wrapper small:hide">
           {{- 'icon-caret.svg' | inline_asset_content -}}
+        </span>
+        <span class="svg-wrapper medium:hide">
+          {{- 'icon-arrow-right.svg' | inline_asset_content -}}
         </span>
       </button>
     </slider-component>
