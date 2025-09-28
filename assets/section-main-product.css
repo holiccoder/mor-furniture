@@ -130,6 +130,19 @@ product-info {
   }
 }
 
+@media screen and (max-width: 768px) {
+  .product__media-wrapper .slider.slider--mobile .slider__slide:not(.thumbnail-slider) {
+    padding-top: 0;
+  }
+  .product__media-wrapper .slider.slider--mobile .slider__slide:not(.thumbnail-slider) .product-media-container {
+    --ratio: 1.3333333333333333 !important;
+    --preview-ratio: 1.3333333333333333 !important;
+  }
+  .layout-product .widget-header-collection {
+    margin: 8px 0;
+  }
+}
+
 /* product-below-media-info */
 .product-below-media-info {
   width: 100%;
@@ -232,11 +245,6 @@ product-info {
   background-color: rgb(245, 245, 244);
 }
 
-@media(max-768px) {
-  product-info {
-    background-color: rgb(var(--color-background));
-  }
-}
 /* product-below-media-info end */
 
 /* Dynamic checkout */
