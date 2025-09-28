@@ -280,6 +280,25 @@
         "button_url": ""
       }
     },
+    "collection_widget_more_explore_PMmB8C": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_PqhHab": {
+          "type": "item",
+          "settings": {
+            "title": "Living Room",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_PqhHab"
+      ],
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "Discover Your Perfect Living Room"
+      }
+    },
     "widget_content_N8zNCV": {
       "type": "widget-content",
       "blocks": {
@@ -406,6 +425,7 @@
     "widget_more_links_rj69gj",
     "widget_collection_product_n7eV8L",
     "widget_recommended_product_fBGaJL",
+    "collection_widget_more_explore_PMmB8C",
     "widget_content_N8zNCV",
     "newsletter_kmjmYY"
   ]
