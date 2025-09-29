@@ -1,0 +1,113 @@
+{% style %}
+.collection-banner {
+    height: 56.5rem;
+    position: relative;
+}
+.collection-banner__image {
+  width: 100%;
+  height: auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.collection-banner__content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 2;
+}
+.collection-banner__content > p {
+    color: white;
+    margin: 0;
+}
+.collection-banner__title {
+    font-size: 5.8rem;
+    font-family: Aleo;
+    font-weight: 700;
+    margin-bottom: 2.2rem;
+}
+.collection-banner__subtitle {
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1.4;
+}
+.collection-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+    display: block !important;
+}
+@media screen and (max-width: 768px) {
+    .collection-banner {
+        height: 72vw;
+    }
+    .collection-banner__title {
+        font-size: 4.6rem;
+    }
+    .collection-banner__subtitle {
+        font-size: 1.6rem;
+    }
+}
+{% endstyle %}
+<div class="collection-banner">
+    <div class="collection-banner__content">
+        {% if section.settings.title != blank %}
+            <p class="collection-banner__title">{{ section.settings.title }}</p>
+        {% endif %}
+        {% if section.settings.subtitle != blank %}
+            <p class="collection-banner__subtitle">{{ section.settings.subtitle }}</p>
+        {% endif %}
+
+    </div>
+    <div class="collection-overlay"></div>
+    {% if section.settings.image != blank %}
+        {{ section.settings.image | image_url: width: 1920 | image_tag: class: "collection-banner__image small:hide", sizes: "100vw" , widths: "375, 550, 750, 1100, 1500, 1920"}}
+    {% endif %}
+    {% if section.settings.image_mobile != blank %}
+        {{ section.settings.image_mobile | image_url: width: 750 | image_tag: class: "collection-banner__image medium:hide", sizes: "100vw" , widths: "375, 550, 750"}}
+    {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "New Collection Banner",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile",
+      "label": "Mobile Image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "New Collection Banner"
+    }
+  ]
+}
+{% endschema %}
