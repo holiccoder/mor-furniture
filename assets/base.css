@@ -4562,7 +4562,14 @@ common-swiper {
 }
 
 .footer-scroll-top-top {
+  visibility: hidden;
+  opacity: 0;
+  transition: visibility 0s, opacity 0.5s linear;
   position: fixed;
   bottom: 100px;
   right: 20px;
+}
+.footer-scroll-top-top.visible {
+  visibility: visible;
+  opacity: 1;
 }

@@ -27,6 +27,14 @@
   }
 {%- endstyle -%}
 
+<scroll-to-top class="footer-scroll-top-top">
+  <div aria-label="back to top">
+    <img src="{{ 'icon-back-to-top.svg' | asset_url }}" alt="" aria-hidden="true" loading="lazy"
+      width="60"
+      height="60"
+    />
+  </div>
+</scroll-to-top>
 <footer class="footer color-{{ section.settings.color_scheme }} gradient section-{{ section.id }}-padding">
   {%- liquid
     assign has_social_icons = true
@@ -334,6 +342,7 @@
         {%- endif -%}
       </div>
     </div>
+
   </div>
 </footer>
 

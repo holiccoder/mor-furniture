@@ -3087,3 +3087,25 @@ class CustomSelect extends HTMLElement {
 }
 
 customElements.define('custom-select', CustomSelect);
+
+class ScrollToTop extends HTMLElement {
+  constructor() {
+    super();
+    this.addEventListener('click', this.scrollToTop.bind(this));
+    window.addEventListener('scroll', this.toggleVisibility.bind(this));
+  }
+  
+  scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  toggleVisibility() {
+    if (window.scrollY > 300) {
+      this.classList.add('visible');
+    }else {
+      this.classList.remove('visible');
+    }
+  }
+}
+
+customElements.define('scroll-to-top', ScrollToTop);
