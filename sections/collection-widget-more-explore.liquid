@@ -9,7 +9,9 @@
           <div class="explore-item">
             <div class="explore-inner">
               <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
-                <img src="{{ block.settings.image | image_url: width: 748 }}" alt="{{ block.settings.title }}" width="374" height="{{ 374 | divided_by: block.settings.image.aspect_ratio }}">
+                {% if block.settings.image != blank %}
+                  <img src="{{ block.settings.image | image_url: width: 748 }}" alt="{{ block.settings.title }}" width="374" height="{{ 374 | divided_by: block.settings.image.aspect_ratio }}">
+                {% endif %}
               </div>
               <div class="widget-explore__link--wrapper">
                 <a href="{{ block.settings.url }}" class="title full-link">{{ block.settings.title }}</a>
@@ -24,7 +26,6 @@
 
 {% stylesheet 'scss' %}
   .collection-widget-explore {
-    padding: 123px 0 100px 0;
 
     & + .image-with-text-wyw {
       padding-top: 0;
@@ -92,7 +93,6 @@
 
   @media screen and (min-width: 1920px) {
     .collection-widget-explore {
-      padding: 100px 0;
 
       .widget-explore__link--wrapper {
         padding: 22px 18px;
@@ -108,7 +108,7 @@
 {% schema %}
   {
     "name": "CollectionMore Explore",
-    "class": "collection-widget-explore",
+    "class": "collection-widget-explore section",
     "settings": [
       { 
         "type": "text", 
