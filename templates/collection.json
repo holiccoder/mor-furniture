@@ -121,6 +121,7 @@
     },
     "main_collection_product_grid_new1_yhAcpX": {
       "type": "main-collection-product-grid_new1",
+      "disabled": true,
       "name": "Intermediate Collection",
       "settings": {
         "products_per_page": 16,
@@ -166,6 +167,7 @@
         "paragraph_FVb3GX",
         "email_form_cCQQUC"
       ],
+      "disabled": true,
       "name": "t:sections.newsletter.presets.name",
       "settings": {
         "color_scheme": "scheme-2",
