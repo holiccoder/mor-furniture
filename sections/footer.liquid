@@ -103,7 +103,10 @@
                               <a href="{{ link.url }}" class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}">
                                 {{ link.title | escape }}
                               </a>
-                              <span class="svg-icon medium:hide">{{- "icon-plus.svg" | inline_asset_content -}}</span>
+                              <span class="svg-icon medium:hide">
+                                {{- "icon-plus.svg" | inline_asset_content -}}
+                                {{- "icon-minus.svg" | inline_asset_content -}}
+                              </span>
                             </div>
                             {%- if link.links != blank -%}
                               <div class="footer-block__details-submenu">
@@ -124,6 +127,25 @@
                           </li>
                         {%- endfor -%}
                       </ul>
+                      
+                      {%- render 'social-icons', class: 'footer__list-social medium:hide large:hide' -%}
+                      <div class="mobile-link medium:hide large:hide">
+                        <a href="/pages/sotre-loctor" class="locator-link">
+                          {{ 'icon-location.svg' | inline_asset_content }}
+                          <span>Find a Store</span>
+                        </a>
+
+                        <div class="phone-link">
+                          <img src="{{ 'icon-phone-footer.svg' | asset_url }}"
+                            width="20px"
+                            height="auto"
+                            alt="phone icon"
+                          >
+                          <span>Call Us at 
+                            <a href="sms:+18777025250">{{ shop.phone }}</a>
+                          </span>
+                        </div>
+                      </div>
                     {%- endif -%}
                   {%- when 'brand_information' -%}
                     <div class="footer-block__brand-info">

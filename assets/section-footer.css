@@ -111,15 +111,62 @@
     & + .footer-block__details-submenu {
       height: 0px;
     }
+    .icon-plus {
+      display: inline-block;
+    }
+    .icon-minus {
+      display: none;
+    }
 
     &[open] {
       .svg-icon {
         transform: rotate(180deg);
       }
+      .icon-plus {
+        display: none;
+      }
+      .icon-minus {
+        display: inline-block;
+      }
 
       & + .footer-block__details-submenu {
         height: auto;
+        box-shadow: 0 -15px 15px -10px rgba(0, 0, 0, 0.29) inset, 0 15px 15px -10px rgba(0, 0, 0, 0.29) inset;
+        margin-left: -16px;
+        margin-right: -16px; 
+        padding-left: 40px;
+
+        li {
+          border-bottom: 1px solid #839199;
+        }
       }
+    }
+    
+  }
+
+  footer .mobile-link {
+      font-weight: 600;
+      font-size: 14px;
+      margin-top: 20px;
+      width: 180px;
+      margin: 20px auto;
+    
+    a {
+      color: #fff;
+    }
+    a.locator-link {
+      text-decoration: none;
+    }
+    .phone-link {
+      margin-top: 16px;
+    }
+    svg {
+      width: 20px;
+      height: 20px;
+      vertical-align: middle;
+    }
+    img {
+      vertical-align: bottom;
     }
   }
 
@@ -128,7 +175,6 @@
   }
 
   .footer-block__details-submenu-list {
-    padding-bottom: 1rem;
 
     li {
       width: 100%;
@@ -162,6 +208,30 @@
       width: 3.2rem;
       height: 3.2rem;
     }
+  }
+  .newsletter-form__field-wrapper {
+    max-width: 100% !important;
+  }
+  .footer-block__contact-info .sign-up__title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .footer-block__contact-info .sign-up__title img {
+    width: 15px;
+    height: auto;
+    vertical-align: middle;
+    margin-right: 9px;
+  }
+  .footer-block__contact-info .newsletter-form__button {
+    position: relative;
+    color: #fff;
+    line-height: 44px;
+    padding: 0 20px;
+    font-weight: 500;
+  }
+  .footer-block__contact-info input.field__input[type=email] {
+    border-radius: 4px 0 0 4px;
   }
 }
 
@@ -728,7 +798,7 @@
     flex-direction: column;
 
     .list-menu__item--link {
-      padding: 4px 0;
+      padding: 12px 0;
     }
   }
   .footer-block__details-submenu-list {

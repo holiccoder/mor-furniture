@@ -1,7 +1,12 @@
-<div class="footer-block__contact-info">
-    <h2>Contact Us</h2>
+<div class="footer-block__contact-info {{ class }}">
+    <h2 class="small:hide">Contact Us</h2>
     <div>
-        <div class="sign-up__title">Sign up and get $50 off Af your first purchase!</div>
+        <div class="sign-up__title">
+          <img src="{{ 'icon-fly.svg' | asset_url }}" alt="fly icon" 
+            class="sign-up__icon medium:hide large:hide" width="24" height="24"
+          />
+          <span>Sign up and get $50 off Af your first purchase!</span>
+        </div>
         {% form 'customer', class: 'newsletter-form' %}
             <input type="hidden" name="contact[tags]" value="newsletter">
             <div class="newsletter-form__field-wrapper">
@@ -37,8 +42,11 @@
                   id="Subscribe"
                   aria-label="{{ 'newsletter.button_label' | t }}"
                 >
-                  <span class="svg-wrapper">
+                  <span class="svg-wrapper small:hide">
                     {{- 'icon-arrow.svg' | inline_asset_content -}}
+                  </span>
+                  <span class="newsletter-form__button-text medium:hide large:hide">
+                    {{ 'newsletter.button_label' | t }}
                   </span>
                 </button>
               </div>
@@ -69,10 +77,10 @@
     </div>
 
     {%- if block.settings.show_social -%}
-      {%- render 'social-icons', class: 'footer__list-social' -%}
+      {%- render 'social-icons', class: 'footer__list-social small:hide' -%}
     {%- endif -%}
 
-    <div class="footer-block__contact-content">
+    <div class="footer-block__contact-content small:hide">
       <div class="contact-item">
         <span class="svg-wrapper">{{ 'icon-location.svg' | inline_asset_content }}</span>
         <div>{{ block.settings.store }}</div>

@@ -2299,11 +2299,14 @@ customElements.define(
       const menuHeaders = this.querySelectorAll(".footer-block__menu-header");
       menuHeaders.forEach((item) => {
         item.addEventListener("click", (e) => {
-          e.preventDefault();
-          if (e.target.hasAttribute("open")) {
-            e.target.removeAttribute("open");
+          let openItem = e.target
+          if (e.target.tagName !== "DIV") {
+            openItem = e.target.closest("div");
+          }
+          if (openItem.hasAttribute("open")) {
+            openItem.removeAttribute("open");
           } else {
-            e.target.setAttribute("open", "");
+            openItem.setAttribute("open", "");
           }
         });
       });
