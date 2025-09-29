@@ -4567,7 +4567,7 @@ common-swiper {
   transition: visibility 0s, opacity 0.5s linear;
   position: fixed;
   bottom: 100px;
-  right: 20px;
+  right: 18px;
   cursor: pointer;
   z-index: 100;
 }
