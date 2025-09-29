@@ -143,6 +143,20 @@
   }
 }
 
+@media screen and (min-width: 1919px) {
+  .wyw-product-info_price {
+    position: relative;
+  }
+  .price-saving .price-saving-info {
+    font-size: 16px;
+  }
+  .price-saving {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+  }
+}
+
 @media screen and (max-width: 768px) {
   .price--large {
     .price-item--regular {
