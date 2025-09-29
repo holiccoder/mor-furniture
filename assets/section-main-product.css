@@ -426,7 +426,9 @@ product-info {
 .product__info-container .icon-with-text {
   margin: 2.5rem 0;
 }
-
+.product__info-container .product-form {
+  margin-top: 30px;
+}
 .product__text {
   margin-bottom: 0;
 }
