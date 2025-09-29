@@ -53,6 +53,25 @@
   .section--product-info-table .info-bottom__item-value{
       width: 50%;
   }
+  @media screen and (max-width: 768px) {
+    .section--product-info-table .info-bottom__title {
+      background: transparent;
+      color: #434341;
+      padding-left: 11px;
+      font-size: 14px;
+    }
+    .section--product-info-table .info-bottom,
+    .section--product-info-table .info-bottom__item {
+      border: none;
+      font-size: 12px;
+    }
+    .section--product-info-table .info-bottom__item > * {
+      padding: 6px 11px;
+    }
+    .section--product-info-table .info-bottom__item:nth-child(2n+1) {
+      background: #F7F5F0;
+    }
+  }
 {%- endstyle -%}
 
 {% liquid

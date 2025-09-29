@@ -88,6 +88,15 @@
       padding-bottom: {{ section.settings.mobile_padding_bottom }}px !important;
     }
   }
+  @media screen and (max-width: 768px) {
+    .product-image-with-text .image-with-text__heading {
+      font-size: 23px;
+    }
+    .product-image-with-text .image-with-text__content-inner {
+      width: 100%;
+      padding: 0 23px;
+    }
+  }
 </style>
 {% assign pics = product.metafields.custom.pic1
   | append: ','
