@@ -319,85 +319,20 @@
         "color_scheme": ""
       }
     },
-    "collection_widget_more_explore_BNKreW": {
-      "type": "collection-widget-more-explore",
-      "blocks": {
-        "item_W3cpMA": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Rectangle_4.png",
-            "title": "",
-            "url": ""
-          }
-        },
-        "item_rNPNQW": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
-            "title": "",
-            "url": ""
-          }
-        },
-        "item_mxitLj": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
-            "title": "",
-            "url": ""
-          }
-        },
-        "item_nCcYkp": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
-            "title": "",
-            "url": ""
-          }
-        },
-        "item_PUJjMe": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
-            "title": "",
-            "url": ""
-          }
-        },
-        "item_gt87hB": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
-            "title": "",
-            "url": ""
-          }
-        }
-      },
-      "block_order": [
-        "item_W3cpMA",
-        "item_rNPNQW",
-        "item_mxitLj",
-        "item_nCcYkp",
-        "item_PUJjMe",
-        "item_gt87hB"
-      ],
-      "name": "CollectionMore Explore",
-      "settings": {
-        "heading": "More Options By Style"
-      }
-    },
     "widget_more_links_NpcQxt": {
       "type": "widget-more-links",
       "blocks": {
         "item_Wfeith": {
           "type": "item",
           "settings": {
-            "text": "Beds",
+            "text": "New！",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_VLjyKi": {
           "type": "item",
           "settings": {
-            "text": "Sofas",
+            "text": "Living Room",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
@@ -467,6 +402,71 @@
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
         "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+      }
+    },
+    "collection_widget_more_explore_BNKreW": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_W3cpMA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_4.png",
+            "title": "",
+            "url": ""
+          }
+        },
+        "item_rNPNQW": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
+            "title": "",
+            "url": ""
+          }
+        },
+        "item_mxitLj": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
+            "title": "",
+            "url": ""
+          }
+        },
+        "item_nCcYkp": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
+            "title": "",
+            "url": ""
+          }
+        },
+        "item_PUJjMe": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
+            "title": "",
+            "url": ""
+          }
+        },
+        "item_gt87hB": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
+            "title": "",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_W3cpMA",
+        "item_rNPNQW",
+        "item_mxitLj",
+        "item_nCcYkp",
+        "item_PUJjMe",
+        "item_gt87hB"
+      ],
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "More Options By Style"
       }
     }
   },
