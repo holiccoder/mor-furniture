@@ -4568,6 +4568,8 @@ common-swiper {
   position: fixed;
   bottom: 100px;
   right: 20px;
+  cursor: pointer;
+  z-index: 100;
 }
 .footer-scroll-top-top.visible {
   visibility: visible;
