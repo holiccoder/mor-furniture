@@ -2,7 +2,7 @@ product-info {
   display: block;
 }
 .layout-product {
-  --page-gap: 8px;
+  --page-gap: 16px;
 }
 
 .product {
