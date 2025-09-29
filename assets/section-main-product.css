@@ -450,6 +450,7 @@ a.product__text {
     font-size: 29px;
     font-weight: 600;
     line-height: 1.3;
+    color: var(--Color, #434341);
   }
 }
 
@@ -533,6 +534,7 @@ a.product__text {
 } 
 .wyw-product-info_price .jdgm-prev-badge__text {
   font-size: 16px;
+  color:  #616161;
 }
 .jdgm-preview-badge .jdgm-star {
   color: #35454E !important;
