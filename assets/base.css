@@ -4550,3 +4550,8 @@ common-swiper {
   transform: rotate(-90deg);
   margin: 0px 4px;
 }
+
+#storeify-sl-btn-trigger-popup {
+  width: 60px !important;
+  height: 60px !important;
+}
