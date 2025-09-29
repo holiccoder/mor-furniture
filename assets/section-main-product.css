@@ -520,7 +520,6 @@ a.product__text {
 } 
 .wyw-product-info_price .jdgm-prev-badge__text {
   font-size: 16px;
-  font-size: #333333;
 }
 .jdgm-preview-badge .jdgm-star {
   color: #35454E !important;
@@ -2248,13 +2247,56 @@ product-form .product-form__submit::before {
   .product__info-container {
     box-shadow: none;
     margin: 0 var(--page-gap);
+    padding: 15px;
+  }
+  .product__stock {
+    font-size: 11px;
+  }
+  .product__info-container .product__title {
+    margin: 7px 0 12px;
+  }
+  .product__info-container h1{
+    font-size: 19px;
+    color: var(--Color, #434341);
+    font-weight: 600;
   }
   .product-media-container {
     border: none;
   }
-  /* .product__title h1 {
-    font-size: 15px;
-  } */
+  .product__info-wrapper .price__container .price-item--last{
+    color: var(--2, #35454E);
+    font-size: 17px;
+  }
+  .wyw-product-info_price {
+    position: relative;
+  }
+  .wyw-product-info_price .price-saving {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+  }
+  .wyw-product-info_price > .flex.justify-between.align-center{
+    align-items: flex-start;
+  }
+  .wyw-product-info_price .jdgm-prev-badge__text {
+    color:  #616161;
+    font-size: 14px;
+  }
+  .main-product-section .share-button__button img {
+    width: 25px;
+  }
+  .main-product-section .product .price__container {
+    margin-bottom: 9px;
+  }
+  .main-product-section .jdgm-widget.jdgm-preview-badge .jdgm-star:last-child {
+    margin-right: 8px !important;
+  }
+  .main-product-section .jdgm-widget.jdgm-preview-badge .jdgm-star:not(:last-child) {
+    margin-right: 0px !important;
+  }
+  .wyw-product-info_price .jdgm-star.jdgm--off:before {
+    font-size: 13px;
+  }
   .form__label {
     font-size: 18px;
   }
