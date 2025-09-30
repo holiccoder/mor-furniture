@@ -373,6 +373,96 @@
         "background_color": "#35454e"
       }
     },
+    "collection_card_cwaPUA": {
+      "type": "collection-card",
+      "blocks": {
+        "card_ecYEax": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/a9cf8785ec8849ed749fb7f6065c883f7de0c0f1.png",
+            "title": "MOVABLE",
+            "description": "Lightweight pieces make switchingup your space easier than everNo tools required"
+          }
+        },
+        "card_9KTnD8": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/a9cf8785ec8849ed749fb7f6065c883f7de0c0f1.png",
+            "title": "MOVABLE",
+            "description": "Lightweight pieces make switchingup your space easier than everNo tools required"
+          }
+        },
+        "card_dCmMCe": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/a9cf8785ec8849ed749fb7f6065c883f7de0c0f1.png",
+            "title": "MOVABLE",
+            "description": "Lightweight pieces make switchingup your space easier than everNo tools required"
+          }
+        }
+      },
+      "block_order": [
+        "card_ecYEax",
+        "card_9KTnD8",
+        "card_dCmMCe"
+      ],
+      "name": "Collection Card",
+      "settings": {}
+    },
+    "collection_column_MqcnBq": {
+      "type": "collection-column",
+      "blocks": {
+        "column_BMaCPd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Chaises",
+            "url": ""
+          }
+        },
+        "column_b9ymbF": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Sofas",
+            "url": ""
+          }
+        },
+        "column_tRxUpW": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Sectionals",
+            "url": ""
+          }
+        },
+        "column_UrAwXx": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Sectionals",
+            "url": ""
+          }
+        },
+        "column_mcarTq": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Shop All Modulars",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_BMaCPd",
+        "column_b9ymbF",
+        "column_tRxUpW",
+        "column_UrAwXx",
+        "column_mcarTq"
+      ],
+      "name": "Collection Column",
+      "settings": {}
+    },
     "collection_widget_more_explore_VAHak6": {
       "type": "collection-widget-more-explore",
       "blocks": {
@@ -758,6 +848,8 @@
     "collection_category_4EwbFt",
     "collection_image_with_text_FzXTbK",
     "collection_banner_bBhmFC",
+    "collection_card_cwaPUA",
+    "collection_column_MqcnBq",
     "collection_widget_more_explore_VAHak6",
     "widget_limited_sale_4qg3Pd",
     "widget_more_links_NpcQxt",
