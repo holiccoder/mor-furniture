@@ -519,6 +519,68 @@
         "inline_padding_m": false
       }
     },
+    "collection_limited_sale_B8X3Kk": {
+      "type": "collection-limited-sale",
+      "blocks": {
+        "item_WNkf6n": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/4f594e7c77b54e7632fd85edc844bc69ef0366fa.png",
+            "title": "Farmhouse",
+            "url": "",
+            "label_text": ""
+          }
+        },
+        "item_HaPmJW": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/90ecd2b3303ee1fa7db420aab26dd505f6e3cbc6.png",
+            "title": "Glam",
+            "url": "",
+            "label_text": ""
+          }
+        },
+        "item_GdN8rV": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/9dfbe89d10552b9b2131f1c3864609caa96aec63.png",
+            "title": "Modern",
+            "url": "",
+            "label_text": ""
+          }
+        },
+        "item_zG8zgU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/b634381aa6ec27b518f4c96cf7c121aa519e1f5b.png",
+            "title": "Traditional",
+            "url": "",
+            "label_text": ""
+          }
+        },
+        "item_MhRJYQ": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/b634381aa6ec27b518f4c96cf7c121aa519e1f5b.png",
+            "title": "Traditional",
+            "url": "",
+            "label_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_WNkf6n",
+        "item_HaPmJW",
+        "item_GdN8rV",
+        "item_zG8zgU",
+        "item_MhRJYQ"
+      ],
+      "name": "Limited Time Sales New",
+      "settings": {
+        "heading": "More Options By Style",
+        "color_scheme": ""
+      }
+    },
     "collection_widget_more_explore_VAHak6": {
       "type": "collection-widget-more-explore",
       "blocks": {
@@ -907,6 +969,7 @@
     "collection_card_cwaPUA",
     "collection_column_MqcnBq",
     "collection_image_with_text_RgLyUQ",
+    "collection_limited_sale_B8X3Kk",
     "collection_widget_more_explore_VAHak6",
     "widget_limited_sale_4qg3Pd",
     "widget_more_links_NpcQxt",
