@@ -581,6 +581,52 @@
         "color_scheme": ""
       }
     },
+    "collection_banner_UbJzyW": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_d9jx3T": {
+          "type": "heading",
+          "settings": {
+            "heading": "Small Space Solutions",
+            "heading_size": 42,
+            "mobile_heading_size": 28
+          }
+        },
+        "subtitle_xgNaRH": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "Elevate the coziness of your sanctuary with piecesthat complement your style and enhance your space.",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 18,
+            "max_width": 450,
+            "mobile_max_width": 550,
+            "text_color": "#e5e5e5"
+          }
+        },
+        "button_KqgXwB": {
+          "type": "button",
+          "settings": {
+            "button_text": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_d9jx3T",
+        "subtitle_xgNaRH",
+        "button_KqgXwB"
+      ],
+      "name": "New Collection Banner",
+      "settings": {
+        "full_width": false,
+        "image": "shopify://shop_images/f3288dd62b626b3f8b594539141d88db1dc19a20_1.png",
+        "image_mobile": "shopify://shop_images/f3288dd62b626b3f8b594539141d88db1dc19a20_1.png",
+        "pc_height": 320,
+        "mobile_height": 540,
+        "show_overlay": true,
+        "background_color": "#35454e"
+      }
+    },
     "collection_widget_more_explore_VAHak6": {
       "type": "collection-widget-more-explore",
       "blocks": {
@@ -970,6 +1016,7 @@
     "collection_column_MqcnBq",
     "collection_image_with_text_RgLyUQ",
     "collection_limited_sale_B8X3Kk",
+    "collection_banner_UbJzyW",
     "collection_widget_more_explore_VAHak6",
     "widget_limited_sale_4qg3Pd",
     "widget_more_links_NpcQxt",
