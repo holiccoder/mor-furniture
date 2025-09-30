@@ -41,7 +41,7 @@
           "type": "shipping_and_returns",
           "settings": {
             "image1": "shopify://shop_images/delivery.svg",
-            "title1": "White Glove Delivery - Most Popular!",
+            "title1": "White Glove Delivery",
             "link1": "",
             "content1": "Our white glove delivery service includes in-home setup, packaging removal, and complimentary mattress haul-away.",
             "image2": "shopify://shop_images/pick_up.svg",
