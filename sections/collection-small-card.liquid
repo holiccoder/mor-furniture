@@ -1,0 +1,102 @@
+{% style %}
+  .collection-small-card {
+    margin-top: 16px;
+    margin-bottom: 100px;
+  }
+  .collection-small-card__grid {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 1.6rem;
+  }
+  .collection-small-card__item {
+    position: relative;
+  }
+  .collection-small-card__image {
+    padding-top: calc(min(var(--ratio), 350px));
+    position: relative;
+  }
+  .collection-small-card__image img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+  }
+  .collection-small-card__content {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .collection-small-card__title {
+    font-size: 28px;
+    font-weight: 700;
+    font-family: Aleo;
+    color: white;
+    margin: 0;
+    text-decoration: underline;
+  }
+  @media screen and (max-width: 768px) {
+    .collection-small-card__grid {
+        grid-template-columns: repeat(1, auto);
+    }
+  }
+{% endstyle %}
+<div class="collection-small-card">
+  <div class="collection-page-width collection-small-card__grid">
+    {% for block in section.blocks %}
+      <div class="collection-small-card__item">
+        {% liquid
+          assign ratio = block.settings.image.aspect_ratio
+          assign height = block.settings.image.height
+        %}
+        {% if block.settings.image != blank %}
+          <div class="collection-small-card__image" style="--ratio: {{ 1 | divided_by: ratio | times: 100 }}%;">
+            {{ block.settings.image | image_url: height: height | image_tag: sizes: '100vw', widths: '375, 550, 750' }}
+          </div>
+        {% endif %}
+        <div class="collection-small-card__content">
+          {% if block.settings.url != blank %}
+            <a href="{{ block.settings.url }}" class="collection-small-card__title">{{ block.settings.title }}</a>
+          {% else %}
+            <p class="collection-small-card__title">{{ block.settings.title }}</p>
+          {% endif %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Collection Small Card",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "small-card",
+      "name": "Small Card",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "url",
+          "id": "url",
+          "label": "URL"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection Small Card"
+    }
+  ]
+}
+{% endschema %}

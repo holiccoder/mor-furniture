@@ -13,9 +13,11 @@
                   <img src="{{ block.settings.image | image_url: width: 748 }}" alt="{{ block.settings.title }}" width="374" height="{{ 374 | divided_by: block.settings.image.aspect_ratio }}">
                 {% endif %}
               </div>
-              <div class="widget-explore__link--wrapper">
-                <a href="{{ block.settings.url }}" class="title full-link">{{ block.settings.title }}</a>
-              </div>
+              {% if block.settings.title != blank %}
+                <div class="widget-explore__link--wrapper">
+                  <a href="{{ block.settings.url }}" class="title full-link">{{ block.settings.title }}</a>
+                </div>
+              {% endif %}
             </div>
           </div>
         {% endfor %}
@@ -79,7 +81,7 @@
   @media screen and (max-width: 751px) {
     .collection-widget-explore {
       .explore-wrapper{
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(2, 1fr);
         gap: 16px;
       }
       .title{

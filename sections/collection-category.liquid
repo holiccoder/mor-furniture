@@ -1,0 +1,111 @@
+{% style %}
+.collection-category {
+    margin-top: 7.8rem;
+}
+.collection-category__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.7rem;
+}
+.collection-category__item {
+    flex: 1;
+    max-width: 24.4rem;
+}
+.collection-category__item-image {
+    height: 24.4rem;
+    width: 24.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E5E5E5;
+    border-radius: 50%;
+    margin-bottom: 2.2rem;
+}
+.collection-category__item-image img {
+    width: 78%;
+    height: auto;
+}
+.collection-category__item-title {
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--Color, #434341);
+}
+@media screen and (max-width: 768px) {
+    .collection-category__grid {
+        gap: 4.5rem;
+        justify-content: center;
+    }
+    .collection-category__item {
+        max-width: 38.4vw;
+    }
+    .collection-category__item-image {
+        height: 38.4vw;
+        width: 38.4vw;
+    }
+}
+{% endstyle %}
+<div class="collection-category">
+    <div class="collection-page-width">
+        <div class="section-heading">
+            <h2>{{ section.settings.title }}</h2>
+        </div>
+        <div class="collection-category__grid">
+            {% for block in section.blocks %}
+                <div class="collection-category__item">
+                    {% if block.settings.url != blank %}
+                        <a href="{{ block.settings.url }}">
+                    {% endif %}
+                        {% if block.settings.image != blank %}
+                            <div class="collection-category__item-image">{{ block.settings.image | image_url: width: 1000 | image_tag }}</div>
+                        {% endif %}
+                    <div class="collection-category__item-title">{{ block.settings.title }}</div>
+                    {% if block.settings.url != blank %}
+                        </a>
+                    {% endif %}
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+{% schema %}
+{
+    "name": "Collection Category",
+    "class": "section",
+    "settings": [
+        {
+            "type": "text",
+            "id": "title",
+            "label": "Title"
+        }
+    ],
+    "blocks": [
+        {
+            "type": "category",
+            "name": "Category",
+            "settings": [
+                {
+                    "type": "text",
+                    "id": "title",
+                    "label": "Title"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "image",
+                    "label": "Image"
+                },
+                {
+                    "type": "url",
+                    "id": "url",
+                    "label": "URL"
+                }
+                
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "Collection Category"
+        }
+    ]
+}
+{% endschema %}

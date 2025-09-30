@@ -100,7 +100,8 @@
   font-weight: 400;
   font-style: normal;
 }
-.layout-index {
+.layout-index,
+.layout-collection {
   background: #FAF9F5;
 }
 button {
@@ -4069,10 +4070,7 @@ common-swiper {
     }
   }
 
-<<<<<<< HEAD
-=======
   
->>>>>>> 84efffb3b7e86724714a9dc26e9563851476adec
 }
 
 .px-0,
@@ -4554,4 +4552,9 @@ common-swiper {
 #storeify-sl-btn-trigger-popup {
   width: 60px !important;
   height: 60px !important;
+}
+
+.collection-section {
+  margin-bottom: 3.2rem;
+  margin-top: 3.2rem;
 }

@@ -1,0 +1,84 @@
+{{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+{{ 'custom-pagination.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+.collection-product-gallery {
+    margin-top: 166px;
+}
+  .collection-product-gallery__grid {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 1.6rem;
+  }
+  .collection-product-gallery .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .collection-product-gallery .section-heading a {
+    text-decoration: underline;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--2-2, #537075);
+  }
+  @media screen and (max-width: 1280px) {
+    .collection-product-gallery__grid {
+        grid-template-columns: repeat(3, auto);
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .collection-product-gallery {
+      margin-top: 13.33vw;
+    }
+    .collection-product-gallery__grid {
+        grid-template-columns: repeat(2, calc((100% - 16px) / 2));
+    }
+  }
+{% endstyle %}
+<div class="collection-product-gallery">
+  <div class="collection-page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.title }}</h2>
+      {% if section.settings.show_shop_all %}
+        <a href="{{ section.settings.shop_all_url }}" class="collection-product-gallery__shop-all">Shop All</a>
+      {% endif %}
+    </div>
+    {% paginate collection.products by 12 %}
+      <div class="collection-product-gallery__grid">
+        {% for product in collection.products %}
+          {% render 'more-in-collection-card', product: product, open_modal: false %}
+        {% endfor %}
+      </div>
+      {% render 'pagination', paginate: paginate, anchor: '', class: 'custom-pagination' %}
+    {% endpaginate %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Product Gallery",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_shop_all",
+      "label": "Show Shop All",
+      "default": false
+    },
+    {
+      "type": "url",
+      "id": "shop_all_url",
+      "label": "Shop All URL"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Gallery"
+    }
+  ]
+}
+{% endschema %}
