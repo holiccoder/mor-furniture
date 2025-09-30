@@ -672,6 +672,15 @@
       "name": "Collection Column",
       "settings": {}
     },
+    "collection_product_gallery_Ji79GT": {
+      "type": "collection-product-gallery",
+      "name": "Product Gallery",
+      "settings": {
+        "title": "Shop Best Sellers",
+        "show_shop_all": true,
+        "shop_all_url": "shopify://collections/2607-living-room"
+      }
+    },
     "collection_widget_more_explore_VAHak6": {
       "type": "collection-widget-more-explore",
       "blocks": {
@@ -1063,6 +1072,7 @@
     "collection_limited_sale_B8X3Kk",
     "collection_banner_UbJzyW",
     "collection_column_CdDNQ3",
+    "collection_product_gallery_Ji79GT",
     "collection_widget_more_explore_VAHak6",
     "widget_limited_sale_4qg3Pd",
     "widget_more_links_NpcQxt",
