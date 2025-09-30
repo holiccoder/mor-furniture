@@ -39,6 +39,7 @@
       "blocks": {
         "shipping_and_returns_nWF8Fk": {
           "type": "shipping_and_returns",
+          "name": "Delivery & Returns",
           "settings": {
             "image1": "shopify://shop_images/Shopify_Icons_60x60-01.svg",
             "title1": "White Glove Delivery",
