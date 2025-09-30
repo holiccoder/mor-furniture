@@ -513,10 +513,6 @@
   font-weight: 500px;
 }
 
-/* .banner__buttons .button{
-  font-size: 1.2rem;
-} */
-
 @media screen and (min-width: 769px) {
   .banner__box .h1 {
     /* font-size: calc(var(--font-heading-scale) * 5rem); */
@@ -526,16 +522,16 @@
   .banner__text {
     font-size: 3rem;
   }
-
-  /* .banner__buttons .button{
-    font-size: 2.2rem;
-  } */
 }
 
 @media screen and (max-width: 768px) {
+  .banner .banner__media img {
+    position: relative !important;
+  }
   .banner__buttons .button {
     min-height: 3.6rem;
     padding: 0 1.5rem;
+    --color-button: 53, 69, 78;
   }
 }
 
