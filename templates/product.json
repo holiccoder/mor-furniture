@@ -40,19 +40,19 @@
         "shipping_and_returns_nWF8Fk": {
           "type": "shipping_and_returns",
           "settings": {
-            "image1": "shopify://shop_images/delivery.svg",
+            "image1": "shopify://shop_images/Shopify_Icons_60x60-01.svg",
             "title1": "White Glove Delivery",
             "link1": "",
             "content1": "Our white glove delivery service includes in-home setup, packaging removal, and complimentary mattress haul-away.",
-            "image2": "shopify://shop_images/pick_up.svg",
+            "image2": "shopify://shop_images/Shopify_Icons_60x60-02.svg",
             "title2": "Drop Off Delivery",
             "link2": "",
             "content2": "Our outdoor delivery service includes dropping off your items outside your front door only, no assembly provided.",
-            "image3": "shopify://shop_images/threshold.svg",
+            "image3": "shopify://shop_images/Shopify_Icons_60x60-03.svg",
             "title3": "Free Warehouse Pickup",
             "link3": "",
             "content3": "Customers can pick up orders at our warehouse free of charge.",
-            "image4": "shopify://shop_images/shipping.svg",
+            "image4": "shopify://shop_images/Shopify_Icons_60x60-04.svg",
             "title4": "Returns",
             "link4": "",
             "content4": "Notify us within 48 hours to begin a one-time exchange, reselection, return, or refund."
