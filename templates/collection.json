@@ -548,6 +548,44 @@
         "content_4kgTrf"
       ],
       "settings": {}
+    },
+    "collection_banner_gTdtHy": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_CdHcjk": {
+          "type": "heading",
+          "settings": {
+            "heading": "Living Room",
+            "heading_size": 58,
+            "mobile_heading_size": 46
+          }
+        },
+        "subtitle_QezajN": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "Step into your living room, where comfort meets style",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 16,
+            "max_width": 1000,
+            "mobile_max_width": 1000,
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "heading_CdHcjk",
+        "subtitle_QezajN"
+      ],
+      "name": "New Collection Banner",
+      "settings": {
+        "full_width": true,
+        "image": "shopify://shop_images/87b6a192dfe133829246f38fd6e93d1c0ec70ee3.png",
+        "image_mobile": "shopify://shop_images/33c21aafbc1ddbb015c6760b140c0d506d75b415.jpg",
+        "pc_height": 565,
+        "mobile_height": 540,
+        "show_overlay": true,
+        "background_color": ""
+      }
     }
   },
   "order": [
@@ -557,6 +595,7 @@
     "collection_customized_product_pUC8r6",
     "main_collection_product_grid_new1_yhAcpX",
     "newsletter_YY9XPQ",
+    "collection_banner_gTdtHy",
     "collection_widget_more_explore_VAHak6",
     "widget_limited_sale_4qg3Pd",
     "widget_more_links_NpcQxt",
