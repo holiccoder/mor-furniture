@@ -627,6 +627,51 @@
         "background_color": "#35454e"
       }
     },
+    "collection_column_CdDNQ3": {
+      "type": "collection-column",
+      "blocks": {
+        "column_w3CWec": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/e373f919a964d7c488ae187eae859cac74fcf0aa.png",
+            "title": "Manual Reclining",
+            "url": ""
+          }
+        },
+        "column_JTbiGt": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/66f9192161a87607622edec8e88ba3a216418042.png",
+            "title": "Power Reclining",
+            "url": ""
+          }
+        },
+        "column_F67p7f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/db88089b46628ef11d7bc7554b872de3b65dca1d.png",
+            "title": "Lift Reclining",
+            "url": ""
+          }
+        },
+        "column_8BEPKj": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/95cf7d7de8f1753e254b751e2c55ced9c4ec34e4.png",
+            "title": "All Reclining Furniture",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_w3CWec",
+        "column_JTbiGt",
+        "column_F67p7f",
+        "column_8BEPKj"
+      ],
+      "name": "Collection Column",
+      "settings": {}
+    },
     "collection_widget_more_explore_VAHak6": {
       "type": "collection-widget-more-explore",
       "blocks": {
@@ -1017,6 +1062,7 @@
     "collection_image_with_text_RgLyUQ",
     "collection_limited_sale_B8X3Kk",
     "collection_banner_UbJzyW",
+    "collection_column_CdDNQ3",
     "collection_widget_more_explore_VAHak6",
     "widget_limited_sale_4qg3Pd",
     "widget_more_links_NpcQxt",
