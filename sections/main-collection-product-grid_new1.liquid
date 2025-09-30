@@ -1,6 +1,8 @@
 {{ 'template-collection.css' | asset_url | stylesheet_tag }}
 {{ 'component-card.css' | asset_url | stylesheet_tag }}
 {{ 'component-price.css' | asset_url | stylesheet_tag }}
+{{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+{{ 'custom-pagination.css' | asset_url | stylesheet_tag }}
 
 {% if section.settings.image_shape == 'blob' %}
   {{ 'mask-blobs.css' | asset_url | stylesheet_tag }}
@@ -109,42 +111,6 @@
     .main-collection-product-grid-new1 product-collect[collect] span:nth-child(2) svg path {
       stroke: none;
       fill: var(--2-2, #537075);
-    }
-    .main-collection-product-grid-new1 .pagination__item {
-      display: flex;
-      width: 32px;
-      height: 32px;
-      justify-content: center;
-      align-items: center;
-      border-radius: 4px;
-      border: 1px solid #D5D5D5;
-      background: #FFF;
-    }
-    .main-collection-product-grid-new1 .pagination__item--current {
-      background-color: var(--2-2, #537075);
-      color: #FFF;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
-      opacity: 1;
-    }
-    .main-collection-product-grid-new1 .pagination__item--current:hover {
-      background-color: var(--2-2, #537075);
-      color: #FFF !important;
-    }
-    .main-collection-product-grid-new1 .pagination__item::after {
-      display: none !important;
-    }
-    .main-collection-product-grid-new1 .pagination__list>li {
-      flex: 0 0 32px;
-      max-width: 32px;
-    }
-    .main-collection-product-grid-new1 .pagination__list>li:not(:last-child) {
-      margin-right: 8px;
-    }
-    .main-collection-product-grid-new1 .pagination__item:hover {
-      border-color: var(--2-2, #537075);
-      color: var(--2-2, #537075);
     }
     @media screen and (min-width: 769px) {
       .section-{{ section.id }}-padding {
@@ -375,7 +341,7 @@
             </ul>
 
             {%- if paginate.pages > 1 -%}
-              {% render 'pagination', paginate: paginate, anchor: '' %}
+              {% render 'pagination', paginate: paginate, anchor: '', class: 'custom-pagination' %}
               {% comment %}
                 <div class="product-list-footer">
                   <div

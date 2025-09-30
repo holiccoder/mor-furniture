@@ -68,6 +68,7 @@
     }
 {% endstyle %}
 {{ 'component-rating.css' | asset_url | stylesheet_tag }}
+{{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
 {% assign currentCollection = product.metafields.custom.collections.value %}
 {% if currentCollection != blank %}
   <div
