@@ -259,6 +259,7 @@
         },
         "category_xdPzpG": {
           "type": "category",
+          "disabled": true,
           "settings": {
             "title": "Chair and Accent Chairs",
             "image": "shopify://shop_images/c9d558d6aedfd843c0701a7431b75980d73f55bc_1.png",
@@ -598,8 +599,8 @@
         "item_WNkf6n": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/4f594e7c77b54e7632fd85edc844bc69ef0366fa.png",
-            "title": "Farmhouse",
+            "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
+            "title": "Traditional",
             "url": "",
             "label_text": ""
           }
@@ -924,7 +925,7 @@
       ],
       "name": "Limited Time Sales",
       "settings": {
-        "heading": "More Options By Style",
+        "heading": "More Options By Collection",
         "color_scheme": ""
       }
     },
@@ -1073,6 +1074,7 @@
         "item_PUJjMe",
         "item_gt87hB"
       ],
+      "disabled": true,
       "name": "CollectionMore Explore",
       "settings": {
         "heading": "More Options By Style"
