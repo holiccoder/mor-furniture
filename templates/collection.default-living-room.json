@@ -214,6 +214,71 @@
         "background_color": ""
       }
     },
+    "collection_widget_more_explore1_btDyFU": {
+      "type": "collection-widget-more-explore1",
+      "blocks": {
+        "item_4ezdWn": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/collection_sofa.jpg",
+            "title": "Sofas",
+            "url": "shopify://collections/living-room-sofas"
+          }
+        },
+        "item_VfHKGX": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/collection_table.jpg",
+            "title": "Table",
+            "url": ""
+          }
+        },
+        "item_aiBD3Y": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/collection_lamp.jpg",
+            "title": "Lamps",
+            "url": ""
+          }
+        },
+        "item_azganb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/collection_sleeper.jpg",
+            "title": "Sleeper",
+            "url": ""
+          }
+        },
+        "item_ExCkiU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/collection_sectionals.jpg",
+            "title": "Sectionals",
+            "url": ""
+          }
+        },
+        "item_LkcwMb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/collection_sofa_loveseat.jpg",
+            "title": "Sofa & Loveseat Sets",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_4ezdWn",
+        "item_VfHKGX",
+        "item_aiBD3Y",
+        "item_azganb",
+        "item_ExCkiU",
+        "item_LkcwMb"
+      ],
+      "name": "Shop Your Perfect Living Room",
+      "settings": {
+        "heading": "Shop Your Perfect Living Room"
+      }
+    },
     "collection_category_4EwbFt": {
       "type": "collection-category",
       "blocks": {
@@ -276,6 +341,7 @@
         "category_XhMLUJ",
         "category_xdPzpG"
       ],
+      "disabled": true,
       "name": "Collection Category",
       "settings": {
         "title": "Shop by Category",
@@ -339,71 +405,6 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
-      }
-    },
-    "collection_widget_more_explore1_btDyFU": {
-      "type": "collection-widget-more-explore1",
-      "blocks": {
-        "item_4ezdWn": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/collection_sofa.jpg",
-            "title": "Sofas",
-            "url": "shopify://collections/living-room-sofas"
-          }
-        },
-        "item_VfHKGX": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/collection_table.jpg",
-            "title": "Table",
-            "url": ""
-          }
-        },
-        "item_aiBD3Y": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/collection_lamp.jpg",
-            "title": "Lamps",
-            "url": ""
-          }
-        },
-        "item_azganb": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/collection_sleeper.jpg",
-            "title": "Sleeper",
-            "url": ""
-          }
-        },
-        "item_ExCkiU": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/collection_sectionals.jpg",
-            "title": "Sectionals",
-            "url": ""
-          }
-        },
-        "item_LkcwMb": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/collection_sofa_loveseat.jpg",
-            "title": "Sofa & Loveseat Sets",
-            "url": ""
-          }
-        }
-      },
-      "block_order": [
-        "item_4ezdWn",
-        "item_VfHKGX",
-        "item_aiBD3Y",
-        "item_azganb",
-        "item_ExCkiU",
-        "item_LkcwMb"
-      ],
-      "name": "New More Explore",
-      "settings": {
-        "heading": "Shop By Collection"
       }
     },
     "collection_banner_bBhmFC": {
@@ -761,7 +762,7 @@
     },
     "collection_product_gallery_Ji79GT": {
       "type": "collection-product-gallery",
-      "name": "Product Gallery",
+      "name": "Shop Best Sellers",
       "settings": {
         "title": "Shop Best Sellers",
         "show_shop_all": true,
@@ -1180,9 +1181,10 @@
     "main_collection_product_grid_new1_yhAcpX",
     "newsletter_YY9XPQ",
     "collection_banner_gTdtHy",
+    "collection_widget_more_explore1_btDyFU",
     "collection_category_4EwbFt",
     "collection_image_with_text_FzXTbK",
-    "collection_widget_more_explore1_btDyFU",
+    "collection_product_gallery_Ji79GT",
     "collection_banner_bBhmFC",
     "collection_card_cwaPUA",
     "collection_column_MqcnBq",
@@ -1190,7 +1192,6 @@
     "collection_limited_sale_B8X3Kk",
     "collection_banner_UbJzyW",
     "collection_column_CdDNQ3",
-    "collection_product_gallery_Ji79GT",
     "collection_image_with_text_MrpWEz",
     "collection_small_card_AhTPBK",
     "widget_limited_sale_4qg3Pd",
