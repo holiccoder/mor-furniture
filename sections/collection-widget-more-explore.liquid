@@ -74,7 +74,10 @@
   }
 
   @media screen and (max-width: 1280px) {
-    .collection-widget-explore {
+    .collection-widget-explore .explore-wrapper{
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 27.2px;
     }
   }
 
@@ -89,6 +92,7 @@
       }
       .widget-explore__link--wrapper {
         text-align: left;
+        padding-left: 18px;
       }
     }
   }
