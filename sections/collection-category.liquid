@@ -6,6 +6,8 @@
     display: flex;
     flex-wrap: wrap;
     gap: 2.7rem;
+  }
+  .collection-category__grid.justify-center {
     justify-content: center;
   }
   .collection-category__item {
@@ -95,7 +97,7 @@
     <div class="section-heading">
       <h2>{{ section.settings.title }}</h2>
     </div>
-    <div class="collection-category__grid small:hide">
+    <div class="collection-category__grid {% if section.settings.content_align == 'center' %} justify-center {% endif %} small:hide">
       {% for block in section.blocks %}
         <div class="collection-category__item">
           {% if block.settings.url != blank %}
@@ -113,7 +115,7 @@
         </div>
       {% endfor %}
     </div>
-    <div class="collection-category__grid mobile medium:hide">
+    <div class="collection-category__grid {% if section.settings.content_align == 'center' %} justify-center {% endif %} mobile medium:hide">
       <common-swiper class="swiper-father">
         <script type="application/json" data-swiper-config>
           {
@@ -184,6 +186,22 @@
       "type": "text",
       "id": "title",
       "label": "Title"
+    },
+    {
+      "type": "select",
+      "id": "content_align",
+      "label": "Content Align",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+      ],
+      "default": "left"
     }
   ],
   "blocks": [
