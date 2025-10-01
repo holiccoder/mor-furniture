@@ -128,7 +128,7 @@
         <div class="swiper">
           <div class="swiper-wrapper">
             {% liquid
-              assign per_page = 12
+              assign per_page = section.settings.mobile_per_slide
               assign total_blocks = section.blocks.size
               assign total_slides = total_blocks | divided_by: per_page
               assign remainder = total_blocks | modulo: per_page
@@ -202,6 +202,15 @@
         },
       ],
       "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "mobile_per_slide",
+      "label": "Mobile Per Slide",
+      "min": 1,
+      "max": 20,
+      "step": 1,
+      "default": 4
     }
   ],
   "blocks": [
