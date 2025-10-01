@@ -596,11 +596,11 @@
     "collection_limited_sale_B8X3Kk": {
       "type": "collection-limited-sale",
       "blocks": {
-        "item_WNkf6n": {
+        "item_GdN8rV": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
-            "title": "Traditional",
+            "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
+            "title": "Transitional",
             "url": "",
             "label_text": ""
           }
@@ -614,11 +614,20 @@
             "label_text": ""
           }
         },
-        "item_GdN8rV": {
+        "item_WNkf6n": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
-            "title": "Transitional",
+            "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
+            "title": "Traditional",
+            "url": "",
+            "label_text": ""
+          }
+        },
+        "item_bTJLNq": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Casual.jpg",
+            "title": "Casual",
             "url": "",
             "label_text": ""
           }
@@ -626,8 +635,8 @@
         "item_zG8zgU": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Casual.jpg",
-            "title": "Casual",
+            "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
+            "title": "Glam",
             "url": "",
             "label_text": ""
           }
@@ -643,9 +652,10 @@
         }
       },
       "block_order": [
-        "item_WNkf6n",
-        "item_HaPmJW",
         "item_GdN8rV",
+        "item_HaPmJW",
+        "item_WNkf6n",
+        "item_bTJLNq",
         "item_zG8zgU",
         "item_MhRJYQ"
       ],
