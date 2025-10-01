@@ -374,19 +374,19 @@
             "url": ""
           }
         },
-        "item_LkcwMb": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
-            "title": "Sofa & Loveseat Sets",
-            "url": ""
-          }
-        },
         "item_ExCkiU": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
-            "title": "Sofa and Couches",
+            "image": "shopify://shop_images/collection_sectionals.jpg",
+            "title": "Sectionals",
+            "url": ""
+          }
+        },
+        "item_LkcwMb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/collection_sofa_loveseat.jpg",
+            "title": "Sofa & Loveseat Sets",
             "url": ""
           }
         }
@@ -396,8 +396,8 @@
         "item_VfHKGX",
         "item_aiBD3Y",
         "item_azganb",
-        "item_LkcwMb",
-        "item_ExCkiU"
+        "item_ExCkiU",
+        "item_LkcwMb"
       ],
       "name": "New More Explore",
       "settings": {
