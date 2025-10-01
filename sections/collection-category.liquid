@@ -1,111 +1,217 @@
 {% style %}
-.collection-category {
+  .collection-category {
     margin-top: 7.8rem;
-}
-.collection-category__grid {
+  }
+  .collection-category__grid {
     display: flex;
     flex-wrap: wrap;
     gap: 2.7rem;
-}
-.collection-category__item {
+  }
+  .collection-category__item {
     flex: 1;
     max-width: 24.4rem;
-}
-.collection-category__item-image {
+  }
+  .collection-category__item-image {
     height: 24.4rem;
     width: 24.4rem;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #E5E5E5;
+    background: #e5e5e5;
     border-radius: 50%;
     margin-bottom: 2.2rem;
-}
-.collection-category__item-image img {
+  }
+  .collection-category__item-image img {
     width: 78%;
     height: auto;
-}
-.collection-category__item-title {
+  }
+  .collection-category__item-title {
     text-align: center;
     font-size: 1.8rem;
     color: var(--Color, #434341);
-}
-@media screen and (max-width: 768px) {
+  }
+  .collection-category .swiper-father {
+    width: 100%;
+  }
+  @media screen and (max-width: 768px) {
+    .collection-category {
+      margin-bottom: 120px;
+    }
     .collection-category__grid {
-        gap: 4.5rem;
-        justify-content: center;
+      gap: 4.5rem;
+      justify-content: center;
     }
     .collection-category__item {
-        max-width: 38.4vw;
+      max-width: 38.4vw;
     }
     .collection-category__item-image {
-        height: 38.4vw;
-        width: 38.4vw;
+      height: 38.4vw;
+      width: 38.4vw;
     }
-}
+    .collection-category__grid .swiper-slide {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4.5rem;
+      justify-content: center;
+      padding: 0 48px;
+      box-sizing: border-box;
+    }
+    .collection-category__grid .swiper-navigation {
+      margin-top: 60px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .collection-category__grid .swiper-navigation > div {
+      position: static;
+      transform: none;
+      width: 50px;
+      height: 50px;
+    }
+    .collection-category__grid .swiper-navigation > div:after {
+      display: none;
+    }
+    .collection-category__grid .swiper-navigation svg {
+      width: 24px;
+      height: 24px;
+    }
+    .collection-category__grid .swiper-button-prev svg {
+      transform: rotate(180deg);
+    }
+    .collection-category__grid .swiper-navigation svg path {
+      stroke: #23262f;
+    }
+    .collection-category__grid .swiper-navigation .swiper-button-next svg path {
+      stroke: #fff;
+    }
+    .collection-category__grid .swiper-navigation .swiper-button-next {
+      background: var(--2-2, #537075);
+    }
+  }
 {% endstyle %}
 <div class="collection-category">
-    <div class="collection-page-width">
-        <div class="section-heading">
-            <h2>{{ section.settings.title }}</h2>
-        </div>
-        <div class="collection-category__grid">
-            {% for block in section.blocks %}
-                <div class="collection-category__item">
-                    {% if block.settings.url != blank %}
-                        <a href="{{ block.settings.url }}">
-                    {% endif %}
-                        {% if block.settings.image != blank %}
-                            <div class="collection-category__item-image">{{ block.settings.image | image_url: width: 1000 | image_tag }}</div>
-                        {% endif %}
-                    <div class="collection-category__item-title">{{ block.settings.title }}</div>
-                    {% if block.settings.url != blank %}
-                        </a>
-                    {% endif %}
-                </div>
-            {% endfor %}
-        </div>
+  <div class="collection-page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.title }}</h2>
     </div>
+    <div class="collection-category__grid small:hide">
+      {% for block in section.blocks %}
+        <div class="collection-category__item">
+          {% if block.settings.url != blank %}
+            <a href="{{ block.settings.url }}">
+          {% endif %}
+          {% if block.settings.image != blank %}
+            <div class="collection-category__item-image">
+              {{ block.settings.image | image_url: width: 1000 | image_tag }}
+            </div>
+          {% endif %}
+          <div class="collection-category__item-title">{{ block.settings.title }}</div>
+          {% if block.settings.url != blank %}
+            </a>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+    <div class="collection-category__grid mobile medium:hide">
+      <common-swiper class="swiper-father">
+        <script type="application/json" data-swiper-config>
+          {
+            "navigation": {
+              "nextEl": ".swiper-button-next",
+              "prevEl": ".swiper-button-prev"
+            }
+          }
+        </script>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            {% liquid
+              assign per_page = 12
+              assign total_blocks = section.blocks.size
+              assign total_slides = total_blocks | divided_by: per_page
+              assign remainder = total_blocks | modulo: per_page
+              if remainder > 0
+                assign total_slides = total_slides | plus: 1
+              endif
+            %}
+            {% for i in (1..total_slides) %}
+              {% assign start_index = i | minus: 1 | times: per_page %}
+              {% assign end_index = start_index | plus: per_page | minus: 1 %}
+              <div class="swiper-slide">
+                {% for block in section.blocks %}
+                  {% assign current_index = forloop.index0 %}
+                  {% if current_index >= start_index and current_index <= end_index %}
+                    <div class="collection-category__item">
+                      {% if block.settings.url != blank %}
+                        <a href="{{ block.settings.url }}">
+                      {% endif %}
+                      {% if block.settings.image != blank %}
+                        <div class="collection-category__item-image">
+                          {{ block.settings.image | image_url: width: 1000 | image_tag }}
+                        </div>
+                      {% endif %}
+                      <div class="collection-category__item-title">{{ block.settings.title }}</div>
+                      {% if block.settings.url != blank %}
+                        </a>
+                      {% endif %}
+                    </div>
+                  {% endif %}
+                {% endfor %}
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+        {% if total_blocks > per_page %}
+          <div class="swiper-navigation">
+            <div class="swiper-button-prev">
+              {{ 'arrow-right.svg' | inline_asset_content }}
+            </div>
+            <div class="swiper-button-next">
+              {{ 'arrow-right.svg' | inline_asset_content }}
+            </div>
+          </div>
+        {% endif %}
+      </common-swiper>
+    </div>
+  </div>
 </div>
 {% schema %}
 {
-    "name": "Collection Category",
-    "class": "section",
-    "settings": [
+  "name": "Collection Category",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Category",
+      "settings": [
         {
-            "type": "text",
-            "id": "title",
-            "label": "Title"
-        }
-    ],
-    "blocks": [
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
         {
-            "type": "category",
-            "name": "Category",
-            "settings": [
-                {
-                    "type": "text",
-                    "id": "title",
-                    "label": "Title"
-                },
-                {
-                    "type": "image_picker",
-                    "id": "image",
-                    "label": "Image"
-                },
-                {
-                    "type": "url",
-                    "id": "url",
-                    "label": "URL"
-                }
-                
-            ]
-        }
-    ],
-    "presets": [
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
         {
-            "name": "Collection Category"
+          "type": "url",
+          "id": "url",
+          "label": "URL"
         }
-    ]
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection Category"
+    }
+  ]
 }
 {% endschema %}

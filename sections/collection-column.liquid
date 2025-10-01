@@ -1,7 +1,7 @@
 {% style %}
     .collection-column__grid {
         display: grid;
-        grid-template-columns: repeat(5, auto);
+        grid-template-columns: repeat(5, 1fr);
         gap: 1.6rem;
     }
     .collection-column__item {
@@ -27,17 +27,17 @@
     }
     @media screen and (max-width: 1280px) {
         .collection-column__grid {
-            grid-template-columns: repeat(3, auto);
+            grid-template-columns: repeat(3, 1fr) !important;
         }
     }
     @media screen and (max-width: 768px) {
         .collection-column__grid {
-            grid-template-columns: repeat(2, auto);
+            grid-template-columns: repeat(2, 1fr) !important;
         }
     }
 {% endstyle %}
 <div class="collection-column">
-    <div class="collection-page-width collection-column__grid">
+    <div class="collection-page-width collection-column__grid" style="grid-template-columns: repeat({{ section.settings.column_per_row }}, 1fr);">
         {% for block in section.blocks %}
             <div class="collection-column__item">
                 {% if block.settings.image != blank %}
@@ -60,7 +60,17 @@
 {
     "name": "Collection Column",
     "class": "collection-section",
-    "settings": [],
+    "settings": [
+        {
+            "type": "range",
+            "id": "column_per_row",
+            "label": "Column Per Row",
+            "min": 3,
+            "max": 5,
+            "step": 1,
+            "default": 5
+        }
+    ],
     "blocks": [
         {
             "type": "column",
