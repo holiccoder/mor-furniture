@@ -230,7 +230,8 @@
       "name": "Collection Category",
       "settings": {
         "title": "Shop by Category",
-        "content_align": "center"
+        "content_align": "center",
+        "mobile_per_slide": 4
       }
     },
     "collection_image_with_text_mpLLD8": {
