@@ -403,6 +403,59 @@
     },
     "collection_widget_more_explore1_btDyFU": {
       "type": "collection-widget-more-explore1",
+      "blocks": {
+        "item_4ezdWn": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_4.png",
+            "title": "Sofas",
+            "url": ""
+          }
+        },
+        "item_VfHKGX": {
+          "type": "item",
+          "settings": {
+            "title": "Living Room",
+            "url": ""
+          }
+        },
+        "item_aiBD3Y": {
+          "type": "item",
+          "settings": {
+            "title": "Living Room",
+            "url": ""
+          }
+        },
+        "item_azganb": {
+          "type": "item",
+          "settings": {
+            "title": "Living Room",
+            "url": ""
+          }
+        },
+        "item_LkcwMb": {
+          "type": "item",
+          "settings": {
+            "title": "Living Room",
+            "url": ""
+          }
+        },
+        "item_ExCkiU": {
+          "type": "item",
+          "settings": {
+            "title": "Living Room",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_4ezdWn",
+        "item_VfHKGX",
+        "item_aiBD3Y",
+        "item_azganb",
+        "item_LkcwMb",
+        "item_ExCkiU"
+      ],
       "name": "New More Explore",
       "settings": {
         "heading": "Shop By Collection"
