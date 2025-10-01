@@ -409,6 +409,7 @@
     },
     "collection_product_gallery_Ji79GT": {
       "type": "collection-product-gallery",
+      "disabled": true,
       "name": "Shop Best Sellers",
       "settings": {
         "title": "Shop Our Best Selling Sofas",
