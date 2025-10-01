@@ -401,6 +401,13 @@
         "heading": "Shop By Collection"
       }
     },
+    "collection_widget_more_explore1_btDyFU": {
+      "type": "collection-widget-more-explore1",
+      "name": "New More Explore",
+      "settings": {
+        "heading": "Shop By Collection"
+      }
+    },
     "collection_banner_bBhmFC": {
       "type": "collection-banner",
       "blocks": {
@@ -1165,6 +1172,7 @@
     "collection_category_4EwbFt",
     "collection_image_with_text_FzXTbK",
     "collection_widget_more_explore_VAHak6",
+    "collection_widget_more_explore1_btDyFU",
     "collection_banner_bBhmFC",
     "collection_card_cwaPUA",
     "collection_column_MqcnBq",
