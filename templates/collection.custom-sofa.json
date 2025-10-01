@@ -229,7 +229,8 @@
       ],
       "name": "Collection Category",
       "settings": {
-        "title": "Shop by Category"
+        "title": "Shop by Category",
+        "content_align": "center"
       }
     },
     "collection_image_with_text_mpLLD8": {
@@ -466,26 +467,6 @@
         "mobile_slide_gap": 16
       }
     },
-    "widget_collection_product_m8HyKk": {
-      "type": "widget-collection-product",
-      "name": "Collection Products",
-      "settings": {
-        "heading": "",
-        "collection": "living-room-sofa-loveseat-sets",
-        "button_label": "View All",
-        "button_url": "",
-        "desktop_slides": 4,
-        "desktop_slide_gap": 16,
-        "medium_slides": 4,
-        "medium_slide_gap": 16,
-        "notebook_slides": 4,
-        "notebook_slide_gap": 16,
-        "tablet_slides": 4,
-        "tablet_slide_gap": 16,
-        "mobile_slides": 1.5,
-        "mobile_slide_gap": 16
-      }
-    },
     "collection_image_with_text_ct9g4J": {
       "type": "collection-image-with-text",
       "blocks": {
@@ -542,6 +523,26 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
+      }
+    },
+    "widget_collection_product_m8HyKk": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "",
+        "collection": "living-room-sofa-loveseat-sets",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 16,
+        "medium_slides": 4,
+        "medium_slide_gap": 16,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 16,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 16,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 16
       }
     }
   },
