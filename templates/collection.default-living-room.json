@@ -251,6 +251,7 @@
         },
         "category_XhMLUJ": {
           "type": "category",
+          "disabled": true,
           "settings": {
             "title": "Chair and Accent Chairs",
             "image": "shopify://shop_images/c9d558d6aedfd843c0701a7431b75980d73f55bc_1.png",
