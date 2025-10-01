@@ -347,7 +347,7 @@
           "settings": {
             "image": "shopify://shop_images/collection_sofa.jpg",
             "title": "Sofas",
-            "url": ""
+            "url": "shopify://collections/living-room-sofas"
           }
         },
         "item_VfHKGX": {
