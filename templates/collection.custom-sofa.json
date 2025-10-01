@@ -348,7 +348,7 @@
         "image": "shopify://shop_images/1528_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
-        "layout": "image_first",
+        "layout": "text_first",
         "layout_mobile": "image_top",
         "image_behavior": "none",
         "content_layout": "no-overlap",
@@ -446,6 +446,26 @@
         "inline_padding_m": false
       }
     },
+    "widget_collection_product_bDJYYX": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "",
+        "collection": "living-room-sofa-loveseat-sets",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 16,
+        "medium_slides": 4,
+        "medium_slide_gap": 16,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 16,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 16,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 16
+      }
+    },
     "collection_image_with_text_ct9g4J": {
       "type": "collection-image-with-text",
       "blocks": {
@@ -484,7 +504,7 @@
         "image": "shopify://shop_images/1528_1.png",
         "height": "adapt",
         "desktop_image_width": "medium",
-        "layout": "image_first",
+        "layout": "text_first",
         "layout_mobile": "image_top",
         "image_behavior": "none",
         "content_layout": "no-overlap",
@@ -502,26 +522,6 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
-      }
-    },
-    "widget_collection_product_bDJYYX": {
-      "type": "widget-collection-product",
-      "name": "Collection Products",
-      "settings": {
-        "heading": "",
-        "collection": "living-room-sofa-loveseat-sets",
-        "button_label": "View All",
-        "button_url": "",
-        "desktop_slides": 4,
-        "desktop_slide_gap": 16,
-        "medium_slides": 4,
-        "medium_slide_gap": 16,
-        "notebook_slides": 4,
-        "notebook_slide_gap": 16,
-        "tablet_slides": 4,
-        "tablet_slide_gap": 16,
-        "mobile_slides": 1.5,
-        "mobile_slide_gap": 16
       }
     }
   },
