@@ -1,31 +1,39 @@
 {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
 <div class="widget-collection-product">
   <div class="collection-page-width">
-    <div class="section-heading">
-      <h2>{{ section.settings.heading | default: section.settings.collection.title }}</h2>
-      {% if section.settings.collection %}
-        {% comment %} <a href="{{ section.settings.collection.url }}" class="view-all">{{ section.settings.button_label }}</a> {% endcomment %}
-      {% endif %}
-    </div>
+    {% if section.settings.heading != blank %}
+      <div class="section-heading">
+        <h2>{{ section.settings.heading }}</h2>
+        {% if section.settings.collection %}
+          {% comment %} <a href="{{ section.settings.collection.url }}" class="view-all">{{ section.settings.button_label }}</a> {% endcomment %}
+        {% endif %}
+      </div>
+    {% endif %}
     {% if section.settings.collection != blank and section.settings.collection.products.size > 0 %}
       <common-swiper class="swiper-father">
         <script type="application/json" data-swiper-config>
           {
-            "slidesPerView": 5.5,
-            "spaceBetween": 5,
             "ResizeObserverSize": true,
             "breakpoints": {
+              "375": {
+                "slidesPerView": {{ section.settings.mobile_slides }},
+                "spaceBetween": {{ section.settings.mobile_slide_gap }}
+              },
               "768": {
-                "slidesPerView": 3.5,
-                "spaceBetween": 5
+                "slidesPerView": {{ section.settings.tablet_slides }},
+                "spaceBetween": {{ section.settings.tablet_slide_gap }}
               },
               "1080": {
-                "slidesPerView": 4.5,
-                "spaceBetween": 5
+                "slidesPerView": {{ section.settings.notebook_slides }},
+                "spaceBetween": {{ section.settings.notebook_slide_gap }}
               },
               "1440": {
-                "slidesPerView": 5.5,
-                "spaceBetween": 5
+                "slidesPerView": {{ section.settings.medium_slides }},
+                "spaceBetween": {{ section.settings.medium_slide_gap }}
+              },
+              "1680": {
+                "slidesPerView": {{ section.settings.desktop_slides }},
+                "spaceBetween": {{ section.settings.desktop_slide_gap }}
               }
             },
             "scrollbar": {
@@ -62,7 +70,7 @@
     padding-bottom: 3rem;
     overflow-x: auto;
     overflow-y: visible;
-    scrollbar-color: #35454E #D9D9D9;
+    scrollbar-color: #35454e #d9d9d9;
     -ms-overflow-style: none;
     scrollbar-width: thin;
   }
@@ -153,7 +161,7 @@
   .widget-collection-product .swiper {
     overflow-y: visible;
   }
-  @media screen  and (max-width: 751px) {
+  @media screen and (max-width: 751px) {
     .widget-collection-product quick-view {
       display: none;
     }
