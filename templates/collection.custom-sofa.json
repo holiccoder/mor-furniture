@@ -232,6 +232,64 @@
         "title": "Shop by Category"
       }
     },
+    "collection_image_with_text_mpLLD8": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_CGHrpB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Oracle",
+            "heading_size": "h1"
+          }
+        },
+        "text_q4GK9b": {
+          "type": "text",
+          "settings": {
+            "text": "<p>With sleek and modern styling, this collectionis perfect for contemporary homes.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_DUGjic": {
+          "type": "button",
+          "settings": {
+            "button_label": "Learn More",
+            "button_link": "shopify://collections/2607-living-room",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_CGHrpB",
+        "text_q4GK9b",
+        "button_DUGjic"
+      ],
+      "name": "CollectionImageWithText",
+      "settings": {
+        "full_width": true,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/1528_1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "layout_mobile": "image_top",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
     "widget_collection_product_nfKqye": {
       "type": "widget-collection-product",
       "name": "Collection Products",
@@ -261,6 +319,7 @@
     "main_collection_product_grid_new1_yhAcpX",
     "newsletter_YY9XPQ",
     "collection_category_4EwbFt",
+    "collection_image_with_text_mpLLD8",
     "widget_collection_product_nfKqye"
   ]
 }
