@@ -58,6 +58,9 @@
 </div>
 
 {% stylesheet %}
+  .collection-product:last-child {
+    margin-bottom: 140px;
+  }
   .widget-collection-product .slider {
     position: relative;
     display: grid;
@@ -179,7 +182,7 @@
 {% schema %}
 {
   "name": "Collection Products",
-  "class": "section",
+  "class": "section collection-product",
   "settings": [
     {
       "type": "text",
