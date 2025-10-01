@@ -361,7 +361,7 @@
         "item_aiBD3Y": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
+            "image": "shopify://shop_images/collection_lamp.jpg",
             "title": "Lamps",
             "url": ""
           }
@@ -369,7 +369,7 @@
         "item_azganb": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
+            "image": "shopify://shop_images/collection_sleeper.jpg",
             "title": "Sleeper",
             "url": ""
           }
