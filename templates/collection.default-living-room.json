@@ -407,6 +407,15 @@
         "inline_padding_m": false
       }
     },
+    "collection_product_gallery_Ji79GT": {
+      "type": "collection-product-gallery",
+      "name": "Shop Best Sellers",
+      "settings": {
+        "title": "Shop Our Best Selling Sofas",
+        "show_shop_all": true,
+        "shop_all_url": "shopify://collections/2607-living-room"
+      }
+    },
     "collection_banner_bBhmFC": {
       "type": "collection-banner",
       "blocks": {
@@ -758,15 +767,6 @@
       "name": "Collection Column",
       "settings": {
         "column_per_row": 4
-      }
-    },
-    "collection_product_gallery_Ji79GT": {
-      "type": "collection-product-gallery",
-      "name": "Shop Best Sellers",
-      "settings": {
-        "title": "Shop Best Sellers",
-        "show_shop_all": true,
-        "shop_all_url": "shopify://collections/2607-living-room"
       }
     },
     "collection_image_with_text_MrpWEz": {
