@@ -193,7 +193,7 @@
         "notebook_slide_gap": 6,
         "tablet_slides": 3.5,
         "tablet_slide_gap": 6,
-        "mobile_slides": 1.5,
+        "mobile_slides": 2.5,
         "mobile_slide_gap": 6
       }
     },
