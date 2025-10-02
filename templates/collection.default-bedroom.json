@@ -221,7 +221,7 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/collection_sofa.jpg",
-            "title": "Sofas",
+            "title": "Beds",
             "url": "shopify://collections/living-room-sofas"
           }
         },
@@ -229,7 +229,7 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/collection_table.jpg",
-            "title": "Table",
+            "title": "Nightstands & Bedside Tables",
             "url": ""
           }
         },
@@ -237,7 +237,7 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/collection_lamp.jpg",
-            "title": "Lamps",
+            "title": "Dressers & Mirrors",
             "url": ""
           }
         },
@@ -245,7 +245,7 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/collection_sleeper.jpg",
-            "title": "Sleeper",
+            "title": "Armoires & Chests",
             "url": ""
           }
         },
@@ -253,7 +253,7 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/collection_sectionals.jpg",
-            "title": "Sectionals",
+            "title": "Beds Sets",
             "url": ""
           }
         },
@@ -261,7 +261,7 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/collection_sofa_loveseat.jpg",
-            "title": "Sofa & Loveseat Sets",
+            "title": "Kids Bedroom",
             "url": ""
           }
         }
@@ -274,7 +274,7 @@
         "item_ExCkiU",
         "item_LkcwMb"
       ],
-      "name": "Shop Your Perfect Living Room",
+      "name": "Shop Your Perfect Bedroom",
       "settings": {
         "heading": "Shop Your Perfect Bedroom"
       }
