@@ -244,7 +244,7 @@
         "item_azganb": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/collection_sleeper.jpg",
+            "image": "shopify://shop_images/chests.jpg",
             "title": "Armoires & Chests",
             "url": ""
           }
@@ -252,7 +252,7 @@
         "item_ExCkiU": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/collection_sectionals.jpg",
+            "image": "shopify://shop_images/bedsets.jpg",
             "title": "Beds Sets",
             "url": ""
           }
@@ -260,7 +260,7 @@
         "item_LkcwMb": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/collection_sofa_loveseat.jpg",
+            "image": "shopify://shop_images/kidsbedroom.jpg",
             "title": "Kids Bedroom",
             "url": ""
           }
