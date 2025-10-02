@@ -682,7 +682,7 @@
         "heading_d9jx3T": {
           "type": "heading",
           "settings": {
-            "heading": "Small Space Solutions",
+            "heading": "Recliners Made for Relaxation",
             "heading_size": 42,
             "mobile_heading_size": 28
           }
@@ -690,7 +690,7 @@
         "subtitle_xgNaRH": {
           "type": "subtitle",
           "settings": {
-            "subtitle": "Elevate the coziness of your sanctuary with piecesthat complement your style and enhance your space.",
+            "subtitle": "Discover the perfect balance of comfort, support, and style for every living space.",
             "subtitle_size": 20,
             "mobile_subtitle_size": 18,
             "max_width": 450,
@@ -701,8 +701,8 @@
         "button_KqgXwB": {
           "type": "button",
           "settings": {
-            "button_text": "Shop Now",
-            "button_link": ""
+            "button_text": "Shop Recliners",
+            "button_link": "shopify://collections/living-room-recliners"
           }
         }
       },
