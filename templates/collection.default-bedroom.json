@@ -220,7 +220,7 @@
         "item_4ezdWn": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/collection_sofa.jpg",
+            "image": "shopify://shop_images/beds.jpg",
             "title": "Beds",
             "url": "shopify://collections/living-room-sofas"
           }
@@ -228,7 +228,7 @@
         "item_VfHKGX": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/collection_table.jpg",
+            "image": "shopify://shop_images/nightstands.jpg",
             "title": "Nightstands & Bedside Tables",
             "url": ""
           }
@@ -236,7 +236,7 @@
         "item_aiBD3Y": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/collection_lamp.jpg",
+            "image": "shopify://shop_images/dress_mirrors.jpg",
             "title": "Dressers & Mirrors",
             "url": ""
           }
