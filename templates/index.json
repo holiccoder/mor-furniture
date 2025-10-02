@@ -523,12 +523,12 @@
             "url": "shopify://collections/dining-room"
           }
         },
-        "item_X9jLnh": {
+        "item_3zgC8R": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/OfficeandEntertainment_Category_Desktop.jpg",
-            "title": "Office & Entertainment",
-            "url": "shopify://collections/office-entertainment"
+            "image": "shopify://shop_images/Mattresses_Category_Desktop.jpg",
+            "title": "Mattress",
+            "url": "shopify://collections/mattresses"
           }
         },
         "item_VH8Nae": {
@@ -539,6 +539,14 @@
             "url": "shopify://collections/accents"
           }
         },
+        "item_X9jLnh": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/OfficeandEntertainment_Category_Desktop.jpg",
+            "title": "Office & Entertainment",
+            "url": "shopify://collections/office-entertainment"
+          }
+        },
         "item_6yjQUt": {
           "type": "item",
           "settings": {
@@ -547,20 +555,12 @@
             "url": "shopify://collections/youth-bedroom"
           }
         },
-        "item_3zgC8R": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Mattresses_Category_Desktop.jpg",
-            "title": "Mattress",
-            "url": "shopify://collections/mattresses"
-          }
-        },
         "item_rnQRFa": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Mattresses_Category_Desktop.jpg",
-            "title": "Mattress",
-            "url": "shopify://collections/mattresses"
+            "image": "shopify://shop_images/Outdoor_Desktop.jpg",
+            "title": "Outdoor",
+            "url": "shopify://collections/outdoor-furniture"
           }
         }
       },
@@ -568,10 +568,10 @@
         "item_qGne7M",
         "item_NDUUw3",
         "item_R4MgGn",
-        "item_X9jLnh",
-        "item_VH8Nae",
-        "item_6yjQUt",
         "item_3zgC8R",
+        "item_VH8Nae",
+        "item_X9jLnh",
+        "item_6yjQUt",
         "item_rnQRFa"
       ],
       "settings": {
