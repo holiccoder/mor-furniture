@@ -285,7 +285,7 @@
         "heading_3qPpYK": {
           "type": "heading",
           "settings": {
-            "heading": "Shop Our Crypton Performance Fabric Sofas",
+            "heading": "Shop Our Best Selling Sofas",
             "heading_size": "h1"
           }
         },
@@ -299,7 +299,7 @@
         "button_nJGNiK": {
           "type": "button",
           "settings": {
-            "button_label": "Shop Now",
+            "button_label": "Shop the Best",
             "button_link": "shopify://collections/2607-living-room",
             "button_style_secondary": false
           }
@@ -314,7 +314,7 @@
       "settings": {
         "full_width": false,
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/eb9377d44c1f82c6f9f68482a4d43efa9d514edf_2.png",
+        "image": "shopify://shop_images/Bloom_Rev_Sofa_Chaise_in_Gray_Styled_597975e1-8525-428f-be8b-c92128fcb903.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -441,6 +441,7 @@
         "heading_KxQ6U6",
         "subtitle_Vcmex4"
       ],
+      "disabled": true,
       "name": "New Collection Banner",
       "settings": {
         "full_width": false,
