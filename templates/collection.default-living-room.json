@@ -341,7 +341,6 @@
         "category_XhMLUJ",
         "category_xdPzpG"
       ],
-      "disabled": true,
       "name": "Collection Category",
       "settings": {
         "title": "Shop by Category",
@@ -494,14 +493,6 @@
     "collection_column_MqcnBq": {
       "type": "collection-column",
       "blocks": {
-        "column_BMaCPd": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
-            "title": "Chaises",
-            "url": ""
-          }
-        },
         "column_b9ymbF": {
           "type": "column",
           "settings": {
@@ -514,7 +505,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
-            "title": "Sectionals",
+            "title": "Recliners",
             "url": ""
           }
         },
@@ -526,20 +517,28 @@
             "url": ""
           }
         },
+        "column_BMaCPd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Loveseats",
+            "url": ""
+          }
+        },
         "column_mcarTq": {
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
             "title": "Shop All Modulars",
-            "url": ""
+            "url": "shopify://collections/2607-living-room"
           }
         }
       },
       "block_order": [
-        "column_BMaCPd",
         "column_b9ymbF",
         "column_tRxUpW",
         "column_UrAwXx",
+        "column_BMaCPd",
         "column_mcarTq"
       ],
       "name": "Collection Column",
@@ -729,7 +728,7 @@
         "column_w3CWec": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/e373f919a964d7c488ae187eae859cac74fcf0aa.png",
+            "image": "shopify://shop_images/Diamond_Recliner_in_Gray_Angled_LivingRoom.png",
             "title": "Manual Reclining",
             "url": ""
           }
@@ -765,7 +764,7 @@
         "column_F67p7f",
         "column_8BEPKj"
       ],
-      "name": "Collection Column",
+      "name": "Recliners",
       "settings": {
         "column_per_row": 4
       }
