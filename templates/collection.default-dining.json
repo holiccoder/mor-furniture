@@ -182,7 +182,7 @@
         "heading_CdHcjk": {
           "type": "heading",
           "settings": {
-            "heading": "Living Room",
+            "heading": "Dining Room",
             "heading_size": 58,
             "mobile_heading_size": 46
           }
@@ -190,7 +190,7 @@
         "subtitle_QezajN": {
           "type": "subtitle",
           "settings": {
-            "subtitle": "Step into your living room, where comfort meets style",
+            "subtitle": "Family-Friendly Tables and Chairs for Every Occasion",
             "subtitle_size": 20,
             "mobile_subtitle_size": 16,
             "max_width": 1000,
@@ -206,7 +206,7 @@
       "name": "New Collection Banner",
       "settings": {
         "full_width": true,
-        "image": "shopify://shop_images/87b6a192dfe133829246f38fd6e93d1c0ec70ee3.png",
+        "image": "shopify://shop_images/DiningBanner_Desktop.jpg",
         "image_mobile": "shopify://shop_images/33c21aafbc1ddbb015c6760b140c0d506d75b415.jpg",
         "pc_height": 565,
         "mobile_height": 540,
