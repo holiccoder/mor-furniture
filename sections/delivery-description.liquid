@@ -1,6 +1,5 @@
 {% style %}
   .delivery-description-section {
-    background: #fff;
     color: #2b2b2b;
     position: relative;
   }
@@ -100,11 +99,11 @@
     {% for block in section.blocks %}
       {% case block.type %}
         {% when 'heading' %}
-          <h2 class="delivery-description-heading fs-{{ block.settings.heading_font_size }}">
+          <h2 class="delivery-description-heading">
             {{ block.settings.heading }}
           </h2>
         {% when 'title' %}
-          <div class="delivery-description-title fs-40 small:hide" style="color: {{ block.settings.title_color }}">
+          <div class="delivery-description-title fs-40 small:hide">
             {{ block.settings.title | newline_to_br }}
           </div>
           <div
@@ -114,17 +113,16 @@
             {{ block.settings.title | newline_to_br }}
           </div>
         {% when 'description' %}
-          <div class="delivery-description-description fs-{{ block.settings.size }} small:hide">
+          <div class="delivery-description-description small:hide">
             {{ block.settings.title | newline_to_br }}
           </div>
           <div
-            class="delivery-description-description fs-{{ block.settings.size }} medium:hide"
-            style="color: {{ block.settings.mobile_text_color }}"
+            class="delivery-description-description  medium:hide"
           >
             {{ block.settings.title | newline_to_br }}
           </div>
         {% when 'message' %}
-          <div class="delivery-message fs-{{ block.settings.message_font_size }}">{{ block.settings.text }}</div>
+          <div class="delivery-message">{{ block.settings.text }}</div>
       {% endcase %}
     {% endfor %}
   </div>
