@@ -158,6 +158,14 @@
         "mobile_padding_bottom": 36
       }
     },
+    "finance_table_PbHXGg": {
+      "type": "finance-table",
+      "name": "Finance Table",
+      "settings": {
+        "title": "Mor Furniture Credit Card Special Financing Offers",
+        "subtitle": "Offered by Synchrony Bank"
+      }
+    },
     "finance_credit_cards_with_button_section_AGfNVN": {
       "type": "finance-credit-cards-with-button-section",
       "blocks": {
@@ -458,6 +466,7 @@
     "delivery_description_VtnpR3",
     "finance_credit_cards_section_QWfLqk",
     "finance_widget_multicolumn_MAnrmY",
+    "finance_table_PbHXGg",
     "finance_credit_cards_with_button_section_AGfNVN",
     "finance_tab_JdqdH6",
     "finance_tab_DL6XP6",
