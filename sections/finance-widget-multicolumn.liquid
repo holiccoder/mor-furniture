@@ -23,14 +23,16 @@
   }
   {% endif %}
   .finance-multicolumn {
-    max-width: 1323px;
+    max-width: 1400px;
     margin: 0 auto;
-    width: 68%;
+    width: 72.91%;
   }
   .finance-multicolumn .multicolumn-card__info {
     display: flex;
     align-items: center;
     justify-content: center;
+    height: 100%;
+    padding: 45px 21px;
   }
 
   .finance-multicolumn .multicolumn-card__info .multicolumn-card__info-text {
@@ -39,19 +41,31 @@
   .finance-multicolumn .multicolumn-card__info .link{
     text-decoration: none;
     transform: translateY(-50%);
-    background: #2b2b2b;
+    background: var(--2, #35454E);
     color: white;
     text-align: center;
-    width: 10rem;
-    height: 2.4rem;
-    line-height: 2.4rem;
-    font-family: "Avenir Next LT Pro Medium"
+    width: 142px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 4px;
   }
   .finance-multicolumn .multicolumn-list  {
     gap: 3rem;
   }
   .finance-multicolumn .multicolumn-list .rte {
+    font-size: 16px;
     min-height: auto;
+    color: var(--Color, #434341);
+  }
+  .finance-multicolumn  .multicolumn-card {
+    background: #F1ECE2 !important;
+  }
+  .finance-multicolumn .multicolumn-list h3 {
+    font-size: 24px;
+    font-family: 'Figtree';
+    margin-bottom: 16px;
+    font-weight: 600;
+    color: var(--Color, #434341);
   }
   @media (max-width: 1600px) {
     .finance-multicolumn .multicolumn-card__info {
@@ -111,7 +125,7 @@
 -%}
 
 <div
-  class="finance-multicolumn multicolumn color-{{ section.settings.color_scheme }} gradient{% unless section.settings.background_style == 'none' and settings.text_boxes_border_thickness > 0 or settings.text_boxes_shadow_opacity > 0 %} background-{{ section.settings.background_style }}{% endunless %}{% if section.settings.title == blank %} no-heading{% endif %}"
+  class="finance-multicolumn multicolumn  {% unless section.settings.background_style == 'none' and settings.text_boxes_border_thickness > 0 or settings.text_boxes_shadow_opacity > 0 %} background-{{ section.settings.background_style }}{% endunless %}{% if section.settings.title == blank %} no-heading{% endif %}"
 >
   <div
     class="section-{{ section.id }}-padding isolate{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
@@ -216,16 +230,16 @@
               <div class="multicolumn-card__info">
                 <div class="multicolumn-card__info-text">
                   {%- if block.settings.title != blank -%}
-                    <h3 class="inline-richtext ellipsis2 fs-25">{{ block.settings.title }}</h3>
+                    <h3 class="inline-richtext ellipsis2">{{ block.settings.title }}</h3>
                   {%- endif -%}
                   {%- if block.settings.text != blank -%}
-                    <div class="rte fs-15">{{ block.settings.text }}</div>
+                    <div class="rte">{{ block.settings.text }}</div>
                   {%- endif -%}
                 </div>
                 <div class="multicolumn-card__info-link">
                   {%- if block.settings.link_label != blank -%}
                     <a
-                      class="link animate-arrow fs-15"
+                      class="link animate-arrow"
                       {% if block.settings.link == blank %}
                         role="link" aria-disabled="true"
                       {% else %}

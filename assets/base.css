@@ -101,7 +101,8 @@
   font-style: normal;
 }
 .layout-index,
-.layout-collection {
+.layout-collection,
+.gradient.finance {
   background: #FAF9F5;
 }
 button {
