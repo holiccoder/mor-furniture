@@ -160,6 +160,18 @@
     },
     "finance_table_PbHXGg": {
       "type": "finance-table",
+      "blocks": {
+        "table_gztre9": {
+          "type": "table",
+          "settings": {
+            "table_head": "Plan|Minimum Purchase|Term|Interest|additional details",
+            "table_content": "6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired.,6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired.,6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired.,6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired.,6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired.,6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired.,6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired."
+          }
+        }
+      },
+      "block_order": [
+        "table_gztre9"
+      ],
       "name": "Finance Table",
       "settings": {
         "title": "Mor Furniture Credit Card Special Financing Offers",
