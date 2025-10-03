@@ -252,16 +252,8 @@
         "category_XhMLUJ": {
           "type": "category",
           "settings": {
-            "title": "Dining Stools",
-            "image": "shopify://shop_images/Meadow_Sideboard_In_Gray_Angled_Dining.png",
-            "url": ""
-          }
-        },
-        "category_xdPzpG": {
-          "type": "category",
-          "settings": {
             "title": "Buffets, Hutches & Sideboards",
-            "image": "shopify://shop_images/c9d558d6aedfd843c0701a7431b75980d73f55bc_1.png",
+            "image": "shopify://shop_images/Meadow_Sideboard_In_Gray_Angled_Dining.png",
             "url": ""
           }
         }
@@ -271,8 +263,7 @@
         "category_GrFyKx",
         "category_FQVLab",
         "category_9L3YDY",
-        "category_XhMLUJ",
-        "category_xdPzpG"
+        "category_XhMLUJ"
       ],
       "name": "Collection Category",
       "settings": {
