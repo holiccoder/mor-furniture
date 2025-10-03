@@ -169,11 +169,11 @@
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony or the Mor Furniture for Less Credit Card</li></ul>",
             "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/about-us\" title=\"About Us\">Here</a>.</p>",
-            "button_label1": "Apply Now",
+            "button_label1": "Manage Account",
             "button_url1": "",
             "button_bg_color1": "#35454e",
             "button_text_color1": "#ffffff",
-            "button_label2": "Apply Now",
+            "button_label2": "",
             "button_url2": "",
             "button_bg_color2": "#35454e",
             "button_text_color2": "#ffffff"
@@ -187,11 +187,11 @@
             "subtitle": "Financing options regardless of credit",
             "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 day payment options</li></ul>",
             "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/contact\" title=\"Contact\">Here</a>.</p>",
-            "button_label1": "Apply Now",
+            "button_label1": "Manage Account",
             "button_url1": "",
-            "button_bg_color1": "#35454e",
-            "button_text_color1": "#ffffff",
-            "button_label2": "Apply Now",
+            "button_bg_color1": "rgba(0,0,0,0)",
+            "button_text_color1": "#434341",
+            "button_label2": "Apply",
             "button_url2": "",
             "button_bg_color2": "#35454e",
             "button_text_color2": "#ffffff"
@@ -362,6 +362,7 @@
         "tab_item_KrqRMy",
         "tab_item_x4zGGP"
       ],
+      "disabled": true,
       "name": "Finance Tab Section",
       "settings": {
         "header_title": "Mor Furniture Credit Card Special Financing Offers",
@@ -406,6 +407,7 @@
         "tab_item_3CXnL4",
         "tab_item_xt4p8M"
       ],
+      "disabled": true,
       "name": "Finance Tab Section",
       "settings": {
         "header_title": "",
@@ -440,6 +442,7 @@
         "paragraph_gjme3c",
         "email_form_XReKqx"
       ],
+      "disabled": true,
       "name": "t:sections.newsletter.presets.name",
       "settings": {
         "color_scheme": "scheme-2",
