@@ -20,10 +20,28 @@
     },
     "delivery_banner_b3YTbq": {
       "type": "delivery-banner",
+      "blocks": {
+        "heading_Pxe6g9": {
+          "type": "heading",
+          "settings": {
+            "title": "White Glove Delivery"
+          }
+        },
+        "subtitle_AyyeY8": {
+          "type": "subtitle",
+          "settings": {
+            "title": "Relax, get comfortable and let yourself go. Once you try one of these sofas and armchairs you won't want any others. May the style be with you!"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Pxe6g9",
+        "subtitle_AyyeY8"
+      ],
       "name": "Delivery Banner",
       "settings": {
-        "desktop_image": "shopify://shop_images/mor-furniture-financing-on-credit_2x_9fb5b22c-a1c7-4b17-ae8c-c9f6d773ea72.png",
-        "mobile_image": "shopify://shop_images/finance_mobile.jpg"
+        "desktop_image": "shopify://shop_images/30b13063bbda184f4e5657174af5868ac4eb7adc.jpg",
+        "mobile_image": "shopify://shop_images/83aed8fd9f2c59bac1407ceef8e2e16555b17d27.jpg"
       }
     },
     "delivery_description_VtnpR3": {
@@ -43,7 +61,6 @@
       ],
       "name": "Delivery Description",
       "settings": {
-        "mobile_background_color": "#35454e",
         "padding_top": 40,
         "padding_bottom": 0,
         "mobile_padding_top": 18,
@@ -152,8 +169,14 @@
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony or the Mor Furniture for Less Credit Card</li></ul>",
             "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/about-us\" title=\"About Us\">Here</a>.</p>",
-            "button_label": "",
-            "button_url": ""
+            "button_label1": "Apply Now",
+            "button_url1": "",
+            "button_bg_color1": "#35454e",
+            "button_text_color1": "#ffffff",
+            "button_label2": "Apply Now",
+            "button_url2": "",
+            "button_bg_color2": "#35454e",
+            "button_text_color2": "#ffffff"
           }
         },
         "card_jeQXYQ": {
@@ -164,8 +187,14 @@
             "subtitle": "Financing options regardless of credit",
             "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 day payment options</li></ul>",
             "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/contact\" title=\"Contact\">Here</a>.</p>",
-            "button_label": "Apply Now",
-            "button_url": ""
+            "button_label1": "Apply Now",
+            "button_url1": "",
+            "button_bg_color1": "#35454e",
+            "button_text_color1": "#ffffff",
+            "button_label2": "Apply Now",
+            "button_url2": "",
+            "button_bg_color2": "#35454e",
+            "button_text_color2": "#ffffff"
           }
         }
       },
