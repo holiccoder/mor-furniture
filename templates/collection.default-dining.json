@@ -401,7 +401,7 @@
       ],
       "name": "New More Explore",
       "settings": {
-        "heading": "Shop By Collection"
+        "heading": "Shop Your Perfect Dining Room"
       }
     },
     "collection_banner_bBhmFC": {
@@ -410,7 +410,7 @@
         "heading_KxQ6U6": {
           "type": "heading",
           "settings": {
-            "heading": "Living Room",
+            "heading": "Dining Room",
             "heading_size": 58,
             "mobile_heading_size": 46
           }
