@@ -249,6 +249,14 @@
             "url": ""
           }
         },
+        "category_CmdekK": {
+          "type": "category",
+          "settings": {
+            "title": "Dining Stools",
+            "image": "shopify://shop_images/New_Haven_Barstool_in_Gray_Front_dining.png",
+            "url": ""
+          }
+        },
         "category_XhMLUJ": {
           "type": "category",
           "settings": {
@@ -263,6 +271,7 @@
         "category_GrFyKx",
         "category_FQVLab",
         "category_9L3YDY",
+        "category_CmdekK",
         "category_XhMLUJ"
       ],
       "name": "Collection Category",
