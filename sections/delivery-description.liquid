@@ -34,7 +34,9 @@
   .delivery-description-description p {
     margin-top: 0;
     margin-bottom: 4rem;
-    font-family: 'Avenir Next LT Pro Medium';
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 400;
   }
   .delivery-description-description:last-child p {
     margin-bottom: 0;
@@ -94,10 +96,7 @@
   class="delivery-description-section  {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} padding-top-{{ section.settings.padding_top }} padding-bottom-{{ section.settings.padding_bottom }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
   style="--theme-color: {{ section.settings.theme_color }};"
 >
-  {% if section.settings.mobile_background_color %}
-    <div class="mobile-background-color" style="background-color: {{ section.settings.mobile_background_color }}"></div>
-  {% endif %}
-  <div class="delivery-description-container delivery-page-width">
+  <div class="delivery-description-container collection-page-width">
     {% for block in section.blocks %}
       {% case block.type %}
         {% when 'heading' %}
@@ -134,11 +133,6 @@
 {
   "name": "Delivery Description",
   "settings": [
-    {
-      "type": "color",
-      "id": "mobile_background_color",
-      "label": "Mobile Background Color"
-    },
     {
       "type": "range",
       "id": "padding_top",

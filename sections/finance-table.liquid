@@ -1,0 +1,221 @@
+{% style %}
+  .finance-table-section {
+    padding-top: 100px;
+  }
+  .finance-table-title {
+    color: var(--Color, #434341);
+    font-family: Aleo;
+    font-size: 42px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin-bottom: 32px;
+    margin-top: 0;
+  }
+  .finance-table-subtitle {
+    color: var(--Color, #434341);
+    font-family: Figtree;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-bottom: 50px;
+  }
+  .finance-table {
+    width: 100%;
+    border-collapse: collapse;
+
+  }
+  .finance-table-container {
+    border-radius: 5px;
+  }
+  .finance-table th,
+  .finance-table td {
+    text-align: left;
+    height: 62px;
+    padding-left: 3.02vw;
+    padding-right: 1.04vw;
+  }
+  .finance-table th:first-child {
+    border-radius: 5px 0 0 0;
+  }
+  .finance-table th:last-child {
+    border-radius: 0 5px 0 0;
+  }
+
+  .finance-table td:last-child {
+    border-radius: 0 0 5px 0;
+  }
+  .finance-table th {
+    background: var(--2-2, #537075);
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .finance-table td {
+    background: white;
+    color: var(--Color, #434341);
+    font-size: 15px;
+  }
+  .finance-table td {
+    border-right: 1px solid #D5D5D5;
+  }
+  .finance-table td:first-child {
+    border-left: 1px solid #D5D5D5;
+    border-radius: 0 0 0 5px;
+
+  }
+  .finance-table tr:last-child td {
+    border-bottom: 1px solid #D5D5D5;
+  }
+  .finance-table tbody tr:not(:last-child) {
+    border-bottom: 1px solid #D5D5D5;
+  }
+  .finance-table-more-btn {
+    margin: 0;
+    cursor: pointer;
+    ccolor: var(--Color, #434341);
+    font-weight: 700;
+    text-decoration: underline;
+    font-size: 13px;
+  }
+  .finance-table-more-btn:hover {
+    color: #3a4f52;
+  }
+  .finance-table-hidden {
+    display: none;
+  }
+  .finance-table-more-btn.hidden {
+    display: none;
+  }
+  @media screen and (max-width: 768px) {
+    .finance-table-title {
+        font-size: 28px;
+        margin-bottom: 24px;
+    }
+    .finance-table-subtitle {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+    .finance-table th,
+    .finance-table td {
+        font-size: 14px;
+    }
+  }
+{% endstyle %}
+<div class="finance-table-section">
+  <div class="collection-page-width">
+    {% if section.settings.title != blank %}
+      <h2 class="finance-table-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.subtitle != blank %}
+      <h3 class="finance-table-subtitle">{{ section.settings.subtitle }}</h3>
+    {% endif %}
+    <div class="finance-table-container">
+      {% for block in section.blocks %}
+        {% if block.type == 'table' %}
+          <table class="left-table-container finance-table">
+            <thead>
+              <tr>
+                {% assign table_head = block.settings.table_head | split: '|' %}
+                {% for head in table_head %}
+                  <th>{{ head }}</th>
+                {% endfor %}
+              </tr>
+            </thead>
+            <tbody>
+            {% assign default_show = 5 %}
+              {% assign rows = block.settings.table_content | split: ',' %}
+              {% assign show_rows = rows | slice: 0, default_show %}
+              {% for row in show_rows %}
+                {% assign row_index = forloop.index %}
+                {% assign cols = row | split: '|' %}
+                <tr>
+                  {% for col in cols %}
+                    {% assign col_index = forloop.index %}
+                    <td>
+                        {{ col }}
+                        {% if row_index == show_rows.size and col_index == 1 and rows.size > default_show %}
+                          <p class="finance-table-more-btn" onclick="toggleFinanceTable(this)">See More Details</p>
+                        {% endif %}
+                    </td>
+                  {% endfor %}
+                </tr>
+              {% endfor %}
+              {% comment %} 隐藏的额外行 {% endcomment %}
+              {% if rows.size > default_show %}
+                {% assign hidden_rows = rows | slice: default_show, rows.size %}
+                {% for row in hidden_rows %}
+                  {% assign cols = row | split: '|' %}
+                  <tr class="finance-table-hidden">
+                    {% for col in cols %}
+                      <td>{{ col }}</td>
+                    {% endfor %}
+                  </tr>
+                {% endfor %}
+              {% endif %}
+            </tbody>
+          </table>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<script>
+function toggleFinanceTable(button) {
+  const table = button.closest('table');
+  const hiddenRows = table.querySelectorAll('.finance-table-hidden');
+  
+  // 展开：显示所有行并隐藏按钮
+  hiddenRows.forEach(row => {
+    row.classList.remove('finance-table-hidden');
+  });
+  button.classList.add('hidden');
+}
+</script>
+
+{% schema %}
+{
+  "name": "Finance Table",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Finance Table"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Finance Table"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "name": "Table",
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "table_head",
+          "label": "Table Head",
+          "default": "Plan|Minimum Purchase|Term|Interest|additional details"
+        },
+        {
+          "type": "textarea",
+          "id": "table_content",
+          "label": "Table Content",
+          "default": "6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired.,"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Finance Table"
+    }
+  ]
+}
+{% endschema %}
