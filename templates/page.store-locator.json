@@ -16,9 +16,17 @@
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "store_locater_XkrNPH": {
+      "type": "store-locater",
+      "name": "Store Locator",
+      "settings": {
+        "store_locator_description": "Grand Opening Alert! Join our Friends and Family Event at our new store in Lone Tree, CO. RSVP Now )"
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "store_locater_XkrNPH"
   ]
 }
