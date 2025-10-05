@@ -1,5 +1,5 @@
 {% style %}
-  .collection-banner.collection-page-width {
+  .collection-banner.page-width {
     border-radius: 4px;
   }
   .collection-banner.pc-height-{{ section.settings.pc_height }} {
@@ -76,7 +76,7 @@
           width: 100%;
           margin: 0;
       }
-      .collection-banner.collection-page-width {
+      .collection-banner.page-width {
         border-radius: 0px;
       }
       .collection-banner.mobile-height-{{ section.settings.mobile_height }} {
@@ -92,7 +92,7 @@
   }
 {% endstyle %}
 <div
-  class="collection-banner {% if section.settings.full_width == false %} collection-page-width{% endif %} pc-height-{{ section.settings.pc_height}} mobile-height-{{ section.settings.mobile_height}}"
+  class="collection-banner {% if section.settings.full_width == false %} page-width{% endif %} pc-height-{{ section.settings.pc_height}} mobile-height-{{ section.settings.mobile_height}}"
   style="background-color: {{ section.settings.background_color }}"
 >
   <div class="collection-banner__content">

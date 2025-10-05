@@ -174,7 +174,7 @@
 }
 {% endschema %}
 
-<section class="credit-cards-with-button-section {%  if section.settings.is_main_page_width %}collection-page-width{% else %}max-content{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+<section class="credit-cards-with-button-section {%  if section.settings.is_main_page_width %}page-width{% else %}max-content{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
   <h2 class="credit-cards-main-title">{{ section.settings.main_title }}</h2>
   <div class="credit-cards-list">
     {% for block in section.blocks %}

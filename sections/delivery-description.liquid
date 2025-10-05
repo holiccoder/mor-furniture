@@ -95,7 +95,7 @@
   class="delivery-description-section  {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} padding-top-{{ section.settings.padding_top }} padding-bottom-{{ section.settings.padding_bottom }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
   style="--theme-color: {{ section.settings.theme_color }};"
 >
-  <div class="delivery-description-container collection-page-width">
+  <div class="delivery-description-container page-width">
     {% for block in section.blocks %}
       {% case block.type %}
         {% when 'heading' %}

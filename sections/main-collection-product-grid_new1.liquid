@@ -134,17 +134,17 @@
 {{ 'custom-facets.css' | asset_url | stylesheet_tag }}
 
 <div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }} main-collection-product-grid-new1">
-  <div class="collection-page-width collection-name">{{ collection.title }}</div>
+  <div class="page-width collection-name">{{ collection.title }}</div>
   {% assign customized_product = collection.metafields.custom.customized_product %}
   {% if customized_product != blank %}
-    <div class="collection-page-width customized-product">
+    <div class="page-width customized-product">
       {{ customized_product }}
     </div>
   {% endif %}
   {%- paginate collection.products by section.settings.products_per_page -%}
     {% comment %} Sort is the first tabbable element when filter type is vertical {% endcomment %}
     {%- if section.settings.enable_sorting and section.settings.filter_type == 'vertical' -%}
-      <facet-filters-form-intermediate class="facets facets-vertical-sort collection-page-width small-hide">
+      <facet-filters-form-intermediate class="facets facets-vertical-sort page-width small-hide">
         {%- if section.settings.filter_type == 'vertical' -%}
           <div class="filter-header">
             <h2 class="facets__heading caption-large text-body" id="verticalTitle" tabindex="-1" visible>
@@ -213,14 +213,14 @@
       </facet-filters-form-intermediate>
     {%- endif -%}
     {% assign active_filter_count = 0 %}
-    <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical collection-page-width{% endif %}">
+    <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical page-width{% endif %}">
       {{ 'component-facets.css' | asset_url | stylesheet_tag }}
       <script src="{{ 'facets_intermediate.js' | asset_url }}" defer="defer"></script>
       {%- if section.settings.enable_filtering or section.settings.enable_sorting -%}
         <div class="filter-aside">
           <aside
             aria-labelledby="verticalTitle"
-            class="facets-wrapper{% unless section.settings.enable_filtering %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} collection-page-width{% endif %}"
+            class="facets-wrapper{% unless section.settings.enable_filtering %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
             id="main-collection-filters"
             data-id="{{ section.id }}"
           >
@@ -293,7 +293,7 @@
           {%- endif -%}
         </facet-filters-form-intermediate>
         {%- if collection.products.size == 0 -%}
-          <div class="collection collection--empty collection-page-width" id="product-grid" data-id="{{ section.id }}">
+          <div class="collection collection--empty page-width" id="product-grid" data-id="{{ section.id }}">
             <div class="loading-overlay gradient"></div>
             <div class="title-wrapper center">
               <h2 class="title title--primary">
@@ -308,7 +308,7 @@
           </div>
         {%- else -%}
           <product-list
-            class="collection{% if section.settings.filter_type != 'vertical' %} collection-page-width{% endif %}"
+            class="collection{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
           >
             <div class="loading-overlay gradient"></div>
             <ul
