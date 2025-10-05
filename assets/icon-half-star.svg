@@ -1,0 +1,10 @@
+<svg width="16" height="16" viewBox="0 0 24 24">
+    <defs>
+    <linearGradient id="half">
+        <stop offset="50%" stop-color="#434341"/>
+        <stop offset="50%" stop-color="#E0E0E0"/>
+    </linearGradient>
+    </defs>
+    <polygon points="12,2 15,8.5 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 9,8.5"
+    fill="url(#half)" />
+</svg>

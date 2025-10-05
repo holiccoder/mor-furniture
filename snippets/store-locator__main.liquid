@@ -1,0 +1,31 @@
+<div class="store-locator-main">
+    {% for index in (1..10) %}
+    <div class="store-locator-main__item">
+        <div class="store-locator-main__item--header flex justify-between align-center">
+            <h2 class="store-name">Store Name</h2>
+            <div class="store-distance">5 miles</div>
+        </div>
+        <div class="flex justify-between store-locator-main__item--body">
+            <div class="store-info">
+                <div class="store-address">1234 Street Name, City, State, ZIP</div>
+                <a href="#" class="store-directions">Directions</a>
+                <div class="store-hours">Open Today | 10am - 9pm</div>
+                <div class="store-phone">877-266-7300</div>
+            </div>
+            <div class="store-rating">
+                {% for star in (1..4) %}
+                    <span class="star">&#9733;</span>
+                {% endfor %}
+                <span class="half-star">
+                    {{ 'icon-half-star.svg' | inline_asset_content }}
+                </span>
+                <span class="review-count">(201)</span>
+            </div>
+        </div>
+        <div class="store-locator-main__actions">
+            <button class="button" type="button">Store Info</button>
+            <a href="#" class="">Set as My Store</a>
+        </div>
+    </div>
+    {% endfor %}
+</div>

@@ -1,64 +1,25 @@
-<style>
-.store-locator-description {
-    color: var(--Color, #434341);
-    text-align: center;
-    font-size: 20px;
-    font-style: normal;
-    font-weight: 600;
-    line-height: 140%;
-    margin-top: 38px;
-    margin-bottom: 80px;
-}
-.store-locater-section h1 {
-    color: var(--Color, #434341);
-    font-size: 42px;
-    font-weight: 700;
-    margin: 0 18px 0 0;
-    line-height: .8;
-}
-.selected-store,
-.selected-zipcode {
-    color: var(--Color, #434341);
-    font-size: 20px;
-    font-weight: 600;
-    line-height: normal;
-}
-.selected-store span,
-.selected-zipcode span {
-    color: var(--2-2, #537075);
-    text-decoration-line: underline;
-}
-@media screen and (max-width: 768px) {
-    .store-locator-title__wrapper {
-        margin: 16px 0 26px;
-        align-items: flex-end;
-    }
-    .store-locator-title {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-    .store-locater-section h1 {
-        font-size: 24px;
-        line-height: normal;
-        margin-bottom: 8px;
-    }
-    .selected-store,
-    .selected-zipcode {
-        font-size: 14px;
-    }
-}
-</style>
+{{ 'store-locator.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'store-locator.js' | asset_url }}" async></script>
+
 <div class="section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
     <div class="page-width">
         <div class="store-locator-description small:hide">{{ section.settings.store_locator_description }}</div>
-        <div class="store-locator-title__wrapper flex justify-between items-end">
-            <div class="store-locator-title flex items-end">
+        <div class="store-locator-title__wrapper flex justify-between">
+            <div class="store-locator-title ">
                 <h1>Store Locations</h1>
+            </div>
+            <div class="store-locator__my-store-info flex items-end flex-1 justify-between">
                 <div class="selected-zipcode">ZIP Code: <span>95134</span></div>
+                <div class="selected-store">
+                    My store: <span>San Jose,CA</span>
+                </div>
+
             </div>
-            <div class="selected-store">
-                My store: <span>San Jose,CA</span>
-            </div>
+        </div>
+
+        <div class="store-locator__content">
+            {% render 'store-locator__side' %}
+            {% render 'store-locator__main' %}
         </div>
 
     </div>
