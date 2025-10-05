@@ -1,0 +1,18 @@
+<div class="section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    <div></div>
+</div>
+{% schema %}
+ {
+  "name": "Store Locator",
+  "class": "store-locater",
+  "settings": [{
+    "type": "text",
+    "id": "store_locator_description",
+    "label": "Store Locator Description",
+    "default": "Grand Opening Alert! Join our Friends and Family Event at our new store in Lone Tree, CO. RSVP Now )"
+  }],
+  "presets": [
+      {"name": "Store Locator"}
+   ],
+ }
+{% endschema %}
