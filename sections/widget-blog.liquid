@@ -1,7 +1,12 @@
-<div class="widget-blog {{ section.id }}">
+<div class="widget-blog section-{{ section.id }}  {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
+      {% if section.settings.view_all_url != blank %}
+        <a href="{{ section.settings.view_all_url }}" class="view-all-link small:hide">
+          View All
+        </a>
+      {% endif %}
     </div>
   </div>
   <div class="page-width options-container">
@@ -63,6 +68,19 @@
 </div>
 
 <style>
+  .section-{{ section.id }} {
+    background-color: {{ section.settings.background_color }};
+  }
+  .section-{{ section.id }} {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  @media screen and (min-width: 768px) {
+    .section-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
   .widget-blog .swiper:not(.swiper-initialized) .swiper-slide {
     width: calc(25% - 12px);
   }
@@ -86,11 +104,38 @@
     text-align: left;
     margin-top: 5px;
   }
+  .widget-blog .view-all-link {
+    font-size: 14px;
+    color: var(--2-2, #537075);
+    text-decoration: underline;
+  }
+  .widget-blog .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
   
   @media screen and (max-width: 767px) {
     .widget-blog .swiper:not(.swiper-initialized) .swiper-slide {
       width: calc(50% - 8px);
     }
+    .widget-blog.mobile-no-swipe .swiper .swiper-wrapper {
+      flex-wrap: wrap !important;
+    }
+    .widget-blog.mobile-no-swipe .swiper .swiper-slide {
+      width: 100% !important;
+      margin-bottom: 16px;
+    }
+    .widget-blog.mobile-no-swipe .swiper-button-prev,
+    .widget-blog.mobile-no-swipe .swiper-scrollbar,
+    .widget-blog.mobile-no-swipe .swiper-button-next {
+      display: none;
+    }
+    {% if section.settings.image_ratio_mobile == 'customize' %}
+    .widget-blog .skeleton-image{
+      --ratio: {{ 100 | divided_by: section.settings.custom_ratio }}% !important;
+    }
+    {% endif %}
   }
 </style>
 {% stylesheet 'scss' %}
@@ -124,11 +169,17 @@
     "name": "Recent Blog",
     "class": "section",
     "settings": [
-      { 
+      {
         "type": "text", 
         "id": "heading", 
         "label": "Heading",
         "default": "Recent Blog BY STYLE"
+      },
+      {
+        "type": "color",
+        "id": "background_color",
+        "label": "Background Color",
+        "default": "transparent"
       },
       {
         "type": "range",
@@ -160,6 +211,62 @@
           { "value": "right", "label": "Right" }
         ],
         "default": "center",
+      },
+      {
+        "type": "url",
+        "id": "view_all_url",
+        "label": "View All URL"
+      },
+      {
+        "type": "select",
+        "id": "is_mobile_swipe",
+        "label": "Enable Mobile Swipe",
+        "options": [
+          { "value": "true", "label": "Yes" },
+          { "value": "false", "label": "No" }
+        ],
+        "default": "true"
+      },
+      {
+        "type": "select",
+        "label": "Image Ratio on Mobile",
+        "id": "image_ratio_mobile",
+        "options": [
+          { "value": "original", "label": "Original" },
+          { "value": "customize", "label": "Customize" }
+        ],
+        "default": "original",
+        "info": "Set the image ratio on mobile."
+      },
+      {
+        "type": "range",
+        "id": "custom_ratio",
+        "label": "Custom Ratio (W:H)",
+        "default": 1.5,
+        "min": 0.1,
+        "max": 5,
+        "step": 0.1,
+        "info": "Set the image ratio on mobile when you select 'Customize' above."
+      },
+      {
+        "type": "range",
+        "id": "padding_top",
+        "label": "Padding Top",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "default": 0
+      },
+      {
+        "type": "range",
+        "id": "padding_bottom",
+        "label": "Padding Bottom",
+        "min": 0,
+        "max": 100,
+        "step": 4,
+        "unit": "px",
+        "default": 0
       }
     ],
     "blocks": [

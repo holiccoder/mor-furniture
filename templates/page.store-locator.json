@@ -24,10 +24,108 @@
       "settings": {
         "store_locator_description": "Grand Opening Alert! Join our Friends and Family Event at our new store in Lone Tree, CO. RSVP Now )"
       }
+    },
+    "widget_blog_x4KwLc": {
+      "type": "widget-blog",
+      "blocks": {
+        "item_dxaYiV": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/post-1_1.png",
+            "title": "Getting Social",
+            "description": "l11 Things to Do in Lenexa, KS",
+            "url": ""
+          }
+        },
+        "item_GRmhEB": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/post-1_1.png",
+            "title": "Getting Social",
+            "description": "l11 Things to Do in Lenexa, KS",
+            "url": ""
+          }
+        },
+        "item_9T49Dz": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/post-1_1.png",
+            "title": "Getting Social",
+            "description": "l11 Things to Do in Lenexa, KS",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_dxaYiV",
+        "item_GRmhEB",
+        "item_9T49Dz"
+      ],
+      "name": "Recent Blog",
+      "settings": {
+        "heading": "Get Shopping Help",
+        "background_color": "#ffffff",
+        "slides_per_view_pc": 3,
+        "heading_size": 30,
+        "alignment": "center",
+        "view_all_url": "",
+        "is_mobile_swipe": "false",
+        "image_ratio_mobile": "customize",
+        "custom_ratio": 2.3,
+        "padding_top": 56,
+        "padding_bottom": 0
+      }
+    },
+    "widget_more_links_MpR3dn": {
+      "type": "widget-more-links",
+      "blocks": {
+        "item_GCYwhA": {
+          "type": "item",
+          "settings": {
+            "text": "Living Room",
+            "url": ""
+          }
+        },
+        "item_xGatVY": {
+          "type": "item",
+          "settings": {
+            "text": "Living Room",
+            "url": ""
+          }
+        },
+        "item_ppBLQ3": {
+          "type": "item",
+          "settings": {
+            "text": "Living Room",
+            "url": ""
+          }
+        },
+        "item_tHL39P": {
+          "type": "item",
+          "settings": {
+            "text": "Living Room",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_GCYwhA",
+        "item_xGatVY",
+        "item_ppBLQ3",
+        "item_tHL39P"
+      ],
+      "name": "More Links",
+      "settings": {
+        "heading": "MORE OPTIONS BY STYLE",
+        "button_text": "View More Furniture",
+        "button_url": ""
+      }
     }
   },
   "order": [
     "main",
-    "store_locator_ERAe6B"
+    "store_locator_ERAe6B",
+    "widget_blog_x4KwLc",
+    "widget_more_links_MpR3dn"
   ]
 }
