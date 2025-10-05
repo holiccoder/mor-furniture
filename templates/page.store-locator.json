@@ -24,10 +24,56 @@
       "settings": {
         "store_locator_description": "Grand Opening Alert! Join our Friends and Family Event at our new store in Lone Tree, CO. RSVP Now )"
       }
+    },
+    "widget_more_links_MpR3dn": {
+      "type": "widget-more-links",
+      "blocks": {
+        "item_GCYwhA": {
+          "type": "item",
+          "settings": {
+            "text": "Living Room",
+            "url": ""
+          }
+        },
+        "item_xGatVY": {
+          "type": "item",
+          "settings": {
+            "text": "Living Room",
+            "url": ""
+          }
+        },
+        "item_ppBLQ3": {
+          "type": "item",
+          "settings": {
+            "text": "Living Room",
+            "url": ""
+          }
+        },
+        "item_tHL39P": {
+          "type": "item",
+          "settings": {
+            "text": "Living Room",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_GCYwhA",
+        "item_xGatVY",
+        "item_ppBLQ3",
+        "item_tHL39P"
+      ],
+      "name": "More Links",
+      "settings": {
+        "heading": "MORE OPTIONS BY STYLE",
+        "button_text": "View More Furniture",
+        "button_url": ""
+      }
     }
   },
   "order": [
     "main",
-    "store_locator_ERAe6B"
+    "store_locator_ERAe6B",
+    "widget_more_links_MpR3dn"
   ]
 }
