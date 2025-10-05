@@ -112,7 +112,7 @@
         "collection_zdcWby": {
           "type": "collection",
           "settings": {
-            "collection": "accents",
+            "collection": "frontpage",
             "collection_name": "New !"
           }
         },
