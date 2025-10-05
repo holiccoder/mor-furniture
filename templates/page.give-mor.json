@@ -152,13 +152,13 @@
         "item_iW9gdr": {
           "type": "item",
           "settings": {
-            "main_image": "shopify://shop_images/AlphaProject_Logo.png",
-            "area": "California",
-            "title": "Alpha Project - Where Miracles Happen!",
-            "description": "The mission of the Alpha Project is to empower individuals, families, and communities by providing work, recovery and support services to people who are motivated to change their lives and achieve self-sufficiency. The agency’s many programs are available to all persons in need regardless of race, creed, color, ethnicity, national origin, religion, gender, or sexual orientation.",
-            "button_text": "Visit alphaproject.org",
-            "button_link": "https://alphaproject.org/",
-            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Alpha_Project_01_430x.jpg?v=1758249557#,https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Alpha_Project_03_430x.jpg?v=1758249608#,https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Alpha_Project_02_430x.jpg?v=1758249617,https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Alpha_Project_04_430x.jpg?v=1758249601"
+            "main_image": "shopify://shop_images/DGM_full_yellow_on_blue.png",
+            "area": "Oregon",
+            "title": "Do Good Multnomah",
+            "description": "Do Good Multnomah is a non-profit organization that partners with the community to provide permanent supportive housing and low-barrier emergency shelter to houseless Veterans in Portland, Oregon. We emphasize relationship-building, one-on-one engagement, supportive services, and direct community participation, changing the way we serve houseless Veterans. While we are committed to providing Veterans with a safe, warm place to stay for the night, we are equally interested in forging meaningful relationships with them. These bonds allow for our staff to serve as mediators and connectors between Veterans and the variety of Veteran service organizations in Portland.",
+            "button_text": "Visit dogoodmultnomah.org",
+            "button_link": "https://dogoodmultnomah.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Alpha_Project_01_430x.jpg?v=1758249557#,https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Alpha_Project_03_430x.jpg?v=1758249608#"
           }
         },
         "item_GrUi8a": {
