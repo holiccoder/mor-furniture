@@ -64,9 +64,16 @@
       "name": "Recent Blog",
       "settings": {
         "heading": "Recent Blog BY STYLE",
+        "background_color": "#ffffff",
         "slides_per_view_pc": 3,
         "heading_size": 30,
-        "alignment": "center"
+        "alignment": "center",
+        "view_all_url": "",
+        "is_mobile_swipe": "true",
+        "image_ratio_mobile": "customize",
+        "custom_ratio": 2.3,
+        "padding_top": 56,
+        "padding_bottom": 0
       }
     },
     "widget_more_links_MpR3dn": {
