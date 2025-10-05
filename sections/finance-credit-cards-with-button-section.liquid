@@ -229,246 +229,249 @@
 </section>
 
 {% style %}
-  .credit-cards-with-button-section {
-    margin-top: 100px !important;
-    margin-bottom: 100px !important;
-  }
-    .credit-cards-with-button-section.max-content {
-      max-width: 1323px;
-      margin: 0 auto;
-      width: 68%;
+    .credit-cards-with-button-section {
+      margin-top: 100px !important;
+      margin-bottom: 100px !important;
     }
-    .credit-cards-with-button-section.max-content .credit-card-block-content {
-      gap: 7.13vw;
-    }
-    .credit-cards-with-button-section.max-content .credit-cards-list {
-      margin: 0 -4.3rem;
-    }
-    .credit-cards-with-button-section .credit-cards-list>div {
-      flex: 1;
-      position: relative;
-    }
-    .credit-cards-with-button-section .credit-cards-list .credit-card-image {
-      width: 17.8125vw;
-      max-width: 342px;
-      transform: rotate(-6.547deg);
-      margin: 0 auto;
-    }
-    .credit-cards-with-button-section .credit-cards-main-title {
-      text-align: left;
-      margin-bottom: 8rem;
-      font-family: Aleo;
-      font-size: 42px;
-      font-weight: 700;
-      margin-top: 0;
-      margin-bottom: 100px;
-    }
-    .credit-cards-with-button-section .credit-cards-list {
-      display: flex;
-      flex-direction: row;
-    }
-    .credit-cards-with-button-section .credit-cards-list .credit-card-block:first-child::after {
-      content: "";
-      display: inline-block;
-      height: 100%;
-      width: 1px;
-      background: #D5D5D5;
-      position: absolute;
-      top: 0;
-      right: 0;
-    }
-    .credit-cards-with-button-section .credit-card-block-content {
-      display: flex;
-      gap: 60px;
-      border-radius: 8px;
-      padding: 24px 0 0 0;
-      flex-direction: column;
-      width: 72%;
-      margin: 0 auto;
-    }
-    .credit-cards-with-button-section .credit-card-image {
-      flex: 1;
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .credit-cards-with-button-section .card-img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-    .credit-cards-with-button-section .credit-card-content {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      justify-content: center;
-      min-width: 0;
-    }
-    .credit-cards-with-button-section .credit-card-title {
-      margin-bottom: 16px;
-      font-size: 28px;
-      font-weight: 700;
-      font-family: Aleo;
-      line-height: normal;
-      color: var(--2-2, #537075);
-    }
-    .credit-cards-with-button-section .credit-card-subtitle {
-      margin-bottom: 8px;
-      color: var(--Color, #434341);
-      line-height: normal;
-      font-weight: 400;
-    }
-    .credit-cards-with-button-section .credit-card-features ul {
-      list-style: none;
-      padding-left: 0;
-    }
-    .credit-cards-with-button-section .credit-card-features li {
-      color: var(--Color, #434341);
-      font-weight: 400;
-      line-height: 2.2;
-      display: flex;
-      align-items: baseline;
-    }
-    .credit-cards-with-button-section .credit-card-features li::before {
-      content: "";
-      background-image: url("{{ 'icon-right.svg' | asset_url }}");
-      background-repeat: no-repeat;
-      height: 15px;
-      width: 21px;
-      margin-right: 2rem;
-      display: inline-block;
-      flex: 0 0 21px;
-    }
-    .credit-cards-with-button-section .credit-card-btn-wrap {
-      margin-top: 8px;
-    }
-    .credit-cards-with-button-section .credit-card-btn {
-      display: inline-block;
-      text-decoration: none;
-      border-radius: 4px;
-      transition: background 0.2s;
-      cursor: pointer;
-      width: 14.32vw;
-      height: 3.4375vw;
-      padding: 0;
-      font-size: 18px;
-      text-align: center;
-      line-height: 3.4375vw;
-
-      border: 1px solid rgba(78, 78, 78, 0.84);
-      font-weight: 600;
-    }
-    .credit-cards-with-button-section .credit-card-btn:first-child {
-      margin-right: 8px;
-    }
-    .credit-cards-with-button-section .credit-card-footer:not(empty) {
-      margin: 8px 0 32px 0;
-      color: #222;
-    }
-    .credit-cards-with-button-section .credit-card-footer a {
-      color: #0086b2;
-    }
-    @media screen and (max-width: 990px) {
-      .credit-cards-with-button-section .credit-cards-list {
-        flex-direction: column;
-      }
-      .credit-cards-with-button-section .credit-cards-list .credit-card-block:first-child::after {
-        height: 1px;
-        width: 100%;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        top: auto;
-      }
-      .credit-cards-with-button-section .credit-card-block-content {
-        flex-direction: row;
-      }
-      .credit-cards-with-button-section .credit-cards-list>div:first-child {
-        padding-bottom: 100px;
-       }
-       .credit-cards-with-button-section .credit-cards-list>div:last-child {
-        padding-top: 100px;
-       }
-    }
-    @media (max-width: 768px) {
-      .credit-cards-with-button-section {
-        padding-top: 30px;
-      }
-      .credit-cards-with-button-section .credit-cards-main-title {
-        margin-bottom: 46px;
-        font-size: 28px !important;
-      }
-      .credit-cards-with-button-section .credit-card-block-header {
-        text-align: center;
-      }
-      .credit-cards-with-button-section .credit-card-block-header .credit-card-title {
-        font-size: 15px !important;
-        color: #2b2b2b;
-        text-align: left;
-        font-family: Figtree;
-        font-weight: 600;
-      }
-      .credit-cards-with-button-section .credit-card-block-header .credit-card-subtitle {
-        font-size: 12px !important;
-        text-align: left;
-        font-family: Figtree;
-        font-weight: 500;
-      }
-      .credit-cards-with-button-section .credit-card-features li {
-        font-size: 16px;
-        display: flex;
+      .credit-cards-with-button-section.max-content {
+        max-width: 1323px;
+        margin: 0 auto;
+        width: 68%;
       }
       .credit-cards-with-button-section.max-content .credit-card-block-content {
-        flex-direction: row;
-        align-items: stretch;
-        gap: 10px;
-        padding-top: 0;
-      }
-      .credit-cards-with-button-section.max-content {
-        width: 90%;
-        padding-top: 30px;
-        padding-bottom: 30px;
+        gap: 7.13vw;
       }
       .credit-cards-with-button-section.max-content .credit-cards-list {
-        margin: 0;
+        margin: 0 -4.3rem;
       }
-      .credit-cards-with-button-section .credit-card-block-content {
-        width: 100%;
-        gap: 37px;
+      .credit-cards-with-button-section .credit-cards-list>div {
+        flex: 1;
+        position: relative;
       }
       .credit-cards-with-button-section .credit-cards-list .credit-card-image {
-        flex: 1;
-        max-width: 38.8%;
+        width: 17.8125vw;
+        max-width: 342px;
+        transform: rotate(-6.547deg);
+        margin: 0 auto;
       }
-      .credit-cards-with-button-section .credit-card-btn {
-        font-size: 14px;
-        font-weight:6500;
-        border-radius: 4px;
-        width: 24.4vw;
-        height: 5.867vw; 
-        line-height: 5.867vw;
+      .credit-cards-with-button-section .credit-cards-main-title {
+        text-align: left;
+        margin-bottom: 8rem;
+        font-family: Aleo;
+        font-size: 42px;
+        font-weight: 700;
+        margin-top: 0;
+        margin-bottom: 100px;
+      }
+      .credit-cards-with-button-section .credit-cards-list {
+        display: flex;
+        flex-direction: row;
+      }
+      .credit-cards-with-button-section .credit-cards-list .credit-card-block:first-child::after {
+        content: "";
+        display: inline-block;
+        height: 100%;
+        width: 1px;
+        background: #D5D5D5;
+        position: absolute;
+        top: 0;
+        right: 0;
+      }
+      .credit-cards-with-button-section .credit-card-block-content {
+        display: flex;
+        gap: 60px;
+        border-radius: 8px;
+        padding: 24px 0 0 0;
+        flex-direction: column;
+        width: 72%;
+        margin: 0 auto;
+      }
+      .credit-cards-with-button-section .credit-card-image {
+        flex: 1;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .credit-cards-with-button-section .card-img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .credit-cards-with-button-section .credit-card-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        min-width: 0;
       }
       .credit-cards-with-button-section .credit-card-title {
-        font-size: 22px;
-        margin-bottom: 8px;
+        margin-bottom: 16px;
+        font-size: 28px;
+        font-weight: 700;
+        font-family: Aleo;
+        line-height: normal;
+        color: var(--2-2, #537075);
       }
       .credit-cards-with-button-section .credit-card-subtitle {
-        font-size: 16px;
+        margin-bottom: 8px;
+        color: var(--Color, #434341);
+        line-height: normal;
+        font-weight: 400;
       }
-    }
-    @media screen and (max-width: 550px) {
-      .credit-cards-with-button-section .credit-cards-list .credit-card-image {
-        max-width: 100%;
-        width: 50%;
+      .credit-cards-with-button-section .credit-card-features ul {
+        list-style: none;
+        padding-left: 0;
       }
-      .credit-cards-with-button-section .credit-card-block-content {
-        flex-direction: column;
+      .credit-cards-with-button-section .credit-card-features li {
+        color: var(--Color, #434341);
+        font-weight: 400;
+        line-height: 2.2;
+        display: flex;
+        align-items: baseline;
+      }
+      .credit-cards-with-button-section .credit-card-features li::before {
+        content: "";
+        background-image: url("{{ 'icon-right.svg' | asset_url }}");
+        background-repeat: no-repeat;
+        height: 15px;
+        width: 21px;
+        margin-right: 2rem;
+        display: inline-block;
+        flex: 0 0 21px;
       }
       .credit-cards-with-button-section .credit-card-btn-wrap {
-        width: 100%;
-        text-align: center;
+        margin-top: 8px;
       }
-    }
+      .credit-cards-with-button-section .credit-card-btn {
+        display: inline-block;
+        text-decoration: none;
+        border-radius: 4px;
+        transition: background 0.2s;
+        cursor: pointer;
+        width: 14.32vw;
+        height: 3.4375vw;
+        padding: 0;
+        font-size: 18px;
+        text-align: center;
+        border: 1px solid rgba(78, 78, 78, 0.84);
+        font-weight: 600;
+        max-width: 275px;
+        max-height: 66px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .credit-cards-with-button-section .credit-card-btn:first-child {
+        margin-right: 8px;
+      }
+      .credit-cards-with-button-section .credit-card-footer:not(empty) {
+        margin: 8px 0 32px 0;
+        color: #222;
+      }
+      .credit-cards-with-button-section .credit-card-footer a {
+        color: #0086b2;
+      }
+      @media screen and (max-width: 990px) {
+        .credit-cards-with-button-section .credit-cards-list {
+          flex-direction: column;
+        }
+        .credit-cards-with-button-section .credit-cards-list .credit-card-block:first-child::after {
+          height: 1px;
+          width: 100%;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          top: auto;
+        }
+        .credit-cards-with-button-section .credit-card-block-content {
+          flex-direction: row;
+        }
+        .credit-cards-with-button-section .credit-cards-list>div:first-child {
+          padding-bottom: 100px;
+         }
+         .credit-cards-with-button-section .credit-cards-list>div:last-child {
+          padding-top: 100px;
+         }
+      }
+      @media (max-width: 768px) {
+        .credit-cards-with-button-section {
+          padding-top: 30px;
+        }
+        .credit-cards-with-button-section .credit-cards-main-title {
+          margin-bottom: 46px;
+          font-size: 28px !important;
+        }
+        .credit-cards-with-button-section .credit-card-block-header {
+          text-align: center;
+        }
+        .credit-cards-with-button-section .credit-card-block-header .credit-card-title {
+          font-size: 15px !important;
+          color: #2b2b2b;
+          text-align: left;
+          font-family: Figtree;
+          font-weight: 600;
+        }
+        .credit-cards-with-button-section .credit-card-block-header .credit-card-subtitle {
+          font-size: 12px !important;
+          text-align: left;
+          font-family: Figtree;
+          font-weight: 500;
+        }
+        .credit-cards-with-button-section .credit-card-features li {
+          font-size: 16px;
+          display: flex;
+        }
+        .credit-cards-with-button-section.max-content .credit-card-block-content {
+          flex-direction: row;
+          align-items: stretch;
+          gap: 10px;
+          padding-top: 0;
+        }
+        .credit-cards-with-button-section.max-content {
+          width: 90%;
+          padding-top: 30px;
+          padding-bottom: 30px;
+        }
+        .credit-cards-with-button-section.max-content .credit-cards-list {
+          margin: 0;
+        }
+        .credit-cards-with-button-section .credit-card-block-content {
+          width: 100%;
+          gap: 37px;
+        }
+        .credit-cards-with-button-section .credit-cards-list .credit-card-image {
+          flex: 1;
+          max-width: 38.8%;
+        }
+        .credit-cards-with-button-section .credit-card-btn {
+          font-size: 14px;
+          font-weight:6500;
+          border-radius: 4px;
+          width: 24.4vw;
+          height: 5.867vw;
+          line-height: 5.867vw;
+        }
+        .credit-cards-with-button-section .credit-card-title {
+          font-size: 22px;
+          margin-bottom: 8px;
+        }
+        .credit-cards-with-button-section .credit-card-subtitle {
+          font-size: 16px;
+        }
+      }
+      @media screen and (max-width: 550px) {
+        .credit-cards-with-button-section .credit-cards-list .credit-card-image {
+          max-width: 100%;
+          width: 50%;
+        }
+        .credit-cards-with-button-section .credit-card-block-content {
+          flex-direction: column;
+        }
+        .credit-cards-with-button-section .credit-card-btn-wrap {
+          width: 100%;
+          text-align: center;
+        }
+      }
 {% endstyle %}
