@@ -36,10 +36,30 @@
             "description": "l11 Things to Do in Lenexa, KS",
             "url": ""
           }
+        },
+        "item_GRmhEB": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/post-1_1.png",
+            "title": "Getting Social",
+            "description": "l11 Things to Do in Lenexa, KS",
+            "url": ""
+          }
+        },
+        "item_9T49Dz": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/post-1_1.png",
+            "title": "Getting Social",
+            "description": "l11 Things to Do in Lenexa, KS",
+            "url": ""
+          }
         }
       },
       "block_order": [
-        "item_dxaYiV"
+        "item_dxaYiV",
+        "item_GRmhEB",
+        "item_9T49Dz"
       ],
       "name": "Recent Blog",
       "settings": {
