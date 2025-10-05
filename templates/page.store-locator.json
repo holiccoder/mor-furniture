@@ -25,6 +25,30 @@
         "store_locator_description": "Grand Opening Alert! Join our Friends and Family Event at our new store in Lone Tree, CO. RSVP Now )"
       }
     },
+    "widget_blog_x4KwLc": {
+      "type": "widget-blog",
+      "blocks": {
+        "item_dxaYiV": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/post-1_1.png",
+            "title": "Getting Social",
+            "description": "l11 Things to Do in Lenexa, KS",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_dxaYiV"
+      ],
+      "name": "Recent Blog",
+      "settings": {
+        "heading": "Recent Blog BY STYLE",
+        "slides_per_view_pc": 4,
+        "heading_size": 30,
+        "alignment": "center"
+      }
+    },
     "widget_more_links_MpR3dn": {
       "type": "widget-more-links",
       "blocks": {
@@ -74,6 +98,7 @@
   "order": [
     "main",
     "store_locator_ERAe6B",
+    "widget_blog_x4KwLc",
     "widget_more_links_MpR3dn"
   ]
 }
