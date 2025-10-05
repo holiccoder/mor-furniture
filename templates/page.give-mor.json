@@ -20,6 +20,24 @@
     },
     "delivery_banner_8VRimA": {
       "type": "delivery-banner",
+      "blocks": {
+        "heading_JFYbFc": {
+          "type": "heading",
+          "settings": {
+            "title": "Mor Gives Back to the Community"
+          }
+        },
+        "subtitle_pAMwfK": {
+          "type": "subtitle",
+          "settings": {
+            "title": "Relax, get comfortable and let yourself go. Once you try one of these sofas and armchairs you won't want any others. May the style be with you!"
+          }
+        }
+      },
+      "block_order": [
+        "heading_JFYbFc",
+        "subtitle_pAMwfK"
+      ],
       "name": "Delivery Banner",
       "settings": {
         "desktop_image": "shopify://shop_images/29278d029ac6a025f3b6a90b0c9aeb4be8b13d0f.jpg",
