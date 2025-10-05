@@ -76,6 +76,23 @@
     },
     "page_givemor_p3FF3r": {
       "type": "page-givemor",
+      "blocks": {
+        "item_UteHrB": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Afghan_Society_of_NM_Logo.png",
+            "area": "New Mexico",
+            "title": "Afghan Society of New Mexico",
+            "description": "Afghan Society of New Mexico is a non-profit organization serving Afghans who fled Afghanistan from the Taliban extremists leaving behind their homes, belongings and families.Thousands of families got settled in New Mexico.",
+            "button_text": "Visit fb.com/ASNM",
+            "button_link": "Visit fb.com/ASNM",
+            "images": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_UteHrB"
+      ],
       "name": "Page GiveMor",
       "settings": {}
     }
