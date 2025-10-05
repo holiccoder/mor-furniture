@@ -105,10 +105,36 @@
         "padding_top": 12,
         "padding_bottom": 0
       }
+    },
+    "widget_header_collection_mn9a3R": {
+      "type": "widget-header-collection",
+      "blocks": {
+        "collection_zdcWby": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "collection_name": "New !"
+          }
+        },
+        "collection_AxqTQ7": {
+          "type": "collection",
+          "settings": {
+            "collection": "2607-living-room",
+            "collection_name": "Living Room"
+          }
+        }
+      },
+      "block_order": [
+        "collection_zdcWby",
+        "collection_AxqTQ7"
+      ],
+      "name": "Header Collection",
+      "settings": {}
     }
   },
   "order": [
     "announcement-bar",
-    "header"
+    "header",
+    "widget_header_collection_mn9a3R"
   ]
 }
