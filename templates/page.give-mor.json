@@ -208,12 +208,36 @@
       ],
       "name": "Page GiveMor",
       "settings": {}
+    },
+    "page_givemor_footer_nLxEn8": {
+      "type": "page-givemor-footer",
+      "blocks": {
+        "title_TBN9hz": {
+          "type": "title",
+          "settings": {
+            "title": "Know an organization that could benefit?"
+          }
+        },
+        "description_VLFtpp": {
+          "type": "description",
+          "settings": {
+            "description": "<p>We love to make an impact in the community. If you know of an organization that would benefit from a mattress donation, please visit your <a href=\"#\">local store</a> to speak with a Sales Associate.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "title_TBN9hz",
+        "description_VLFtpp"
+      ],
+      "name": "GiveMor Footer",
+      "settings": {}
     }
   },
   "order": [
     "main",
     "delivery_banner_8VRimA",
     "delivery_description_kY9J9J",
-    "page_givemor_p3FF3r"
+    "page_givemor_p3FF3r",
+    "page_givemor_footer_nLxEn8"
   ]
 }
