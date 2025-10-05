@@ -69,7 +69,7 @@
         "heading_size": 30,
         "alignment": "center",
         "view_all_url": "",
-        "is_mobile_swipe": "true",
+        "is_mobile_swipe": "false",
         "image_ratio_mobile": "customize",
         "custom_ratio": 2.3,
         "padding_top": 56,
