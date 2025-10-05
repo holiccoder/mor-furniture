@@ -81,6 +81,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/bd7a8455395980c769da966084ab804157d21af8.png",
+            "img_background": "#ffffff",
             "area": "New Mexico",
             "title": "Afghan Society of New Mexico",
             "description": "Afghan Society of New Mexico is a non-profit organization serving Afghans who fled Afghanistan from the Taliban extremists leaving behind their homes, belongings and families.Thousands of families got settled in New Mexico.",
@@ -93,6 +94,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/logo.jpg",
+            "img_background": "#ffffff",
             "area": "California",
             "title": "Albuquerque Public Schools (APS) - Title I Homeless Project",
             "description": "The Albuquerque Public Schools (APS) Title I Homeless Project shall provide the means, motivation, and encouragement needed for homeless students to reach their potentials as productive members of society in an educational environment that treats all students with dignity and respect.",
@@ -105,6 +107,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/AlphaProject_Logo.png",
+            "img_background": "#ffffff",
             "area": "California",
             "title": "Alpha Project - Where Miracles Happen!",
             "description": "The mission of the Alpha Project is to empower individuals, families, and communities by providing work, recovery and support services to people who are motivated to change their lives and achieve self-sufficiency. The agency’s many programs are available to all persons in need regardless of race, creed, color, ethnicity, national origin, religion, gender, or sexual orientation.",
@@ -117,6 +120,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/EVItAkMVt.png",
+            "img_background": "#ffffff",
             "area": "Nevada",
             "title": "Awaken Justice",
             "description": "Awaken Justice is a local faith-based non-profit organization whose mission is to increase awareness and education surrounding the issue of commercial exploitation and provide housing and restoration for its victims. Awaken provides services to Adult survivors through housing, education, therapy, mentoring and employment. Awakens youth services support victimized youth in the form of therapy, case management, education, mentorship and housing.",
@@ -129,6 +133,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Logo_1.jpg",
+            "img_background": "#ffffff",
             "area": "New Mexico",
             "title": "Beds4Kidz",
             "description": "We give free beds to those who need them.Many in New Mexico sleep on the floor, a couch, or a chair.We've helped nearly 1,000, but our waiting list is long!We can recycle your mattresses & foundations, while you receive a tax deduction for your donation.Before you order new beds, please give us a call.",
@@ -141,6 +146,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/logo2.png",
+            "img_background": "#ffffff",
             "area": "Washington",
             "title": "Bridge Disability Ministries",
             "description": "We believe that true accessibility is first and foremost an inside job.\n<br>\n<p></p>\nRamps and lifts are wonderful tools, but they can only allow a person to enter the building. Allowing a person with a disability to enter the community requires the community itself to become accessible, member-by-member. That’s why Bridge works to create communities where every individual has their gifts acknowledged alongside their challenges and provided with, not just the ability to be present, but the opportunity to contribute to community life.",
@@ -153,6 +159,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/DGM_full_yellow_on_blue.png",
+            "img_background": "#0c2340",
             "area": "Oregon",
             "title": "Do Good Multnomah",
             "description": "Do Good Multnomah is a non-profit organization that partners with the community to provide permanent supportive housing and low-barrier emergency shelter to houseless Veterans in Portland, Oregon. We emphasize relationship-building, one-on-one engagement, supportive services, and direct community participation, changing the way we serve houseless Veterans. While we are committed to providing Veterans with a safe, warm place to stay for the night, we are equally interested in forging meaningful relationships with them. These bonds allow for our staff to serve as mediators and connectors between Veterans and the variety of Veteran service organizations in Portland.",
@@ -165,6 +172,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Furnishing_Dignity.jpg",
+            "img_background": "#ffffff",
             "area": "New Mexico",
             "title": "Enlace Comunitario",
             "description": "The mission of the Alpha Project is to empower individuals, families, and communities by providing work, recovery and support services to people who are motivated to change their lives and achieve self-sufficiency. The agency’s many programs are available to all persons in need regardless of race, creed, color, ethnicity, national origin, religion, gender, or sexual orientation.",
@@ -177,6 +185,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Larkspur_Church_logo.jpg",
+            "img_background": "#ffffff",
             "area": "Arizona",
             "title": "Gilbert Dominguez (via Larkspur Christian Church)",
             "description": "Through the Larkspur Christian Church ministry, a community member Gilbert Dominguez was seeking help on mattress donations. Currently in the middle of a divorce in which he is leaving the house and furniture to his wife to accommodate her needs and that of his children. As he prepares his new life in getting a home in order for this children and sick mother, he turns to the parish for spiritual guidance and help from the community.\n<p></p>\nDominguez works hard to provide for his children and hopes to provide for them a good life. He wishes to, “Show my kids that sometimes hard work and integrity provides a good return. That being good to those around you helps good things come your way.”",
