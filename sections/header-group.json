@@ -122,11 +122,27 @@
             "collection": "2607-living-room",
             "collection_name": "Living Room"
           }
+        },
+        "collection_GC9HKb": {
+          "type": "collection",
+          "settings": {
+            "collection": "bedroom",
+            "collection_name": "Bedroom"
+          }
+        },
+        "collection_g6YCWP": {
+          "type": "collection",
+          "settings": {
+            "collection": "dining-room",
+            "collection_name": "Dining Room"
+          }
         }
       },
       "block_order": [
         "collection_zdcWby",
-        "collection_AxqTQ7"
+        "collection_AxqTQ7",
+        "collection_GC9HKb",
+        "collection_g6YCWP"
       ],
       "name": "Header Collection",
       "settings": {}
