@@ -589,7 +589,7 @@
 
 .footer-block__details-content .list-menu__item--active {
   transition: text-decoration-thickness var(--duration-short) ease;
-  color: var(--main-color);
+  /* color: var(--main-color); */
   text-decoration: none;
 }
 
