@@ -1,94 +1,94 @@
 {% style %}
-  .delivery-description-section {
-    color: #2b2b2b;
-    position: relative;
-  }
-  #delivery-description-section-{{ section.id }}.delivery-description-section.padding-top-{{ section.settings.padding_top }} {
-    padding-top: {{ section.settings.padding_top }}px;
-  }
-  #delivery-description-section-{{ section.id }}.delivery-description-section.padding-bottom-{{ section.settings.padding_bottom }} {
-    padding-bottom: {{ section.settings.padding_bottom }}px;
-  }
-  .delivery-description-heading {
-    margin-bottom: 3.6rem;
-    line-height: 7rem;
-    color: #222;
-    font-family: var(--font-heading-family);
-    margin-top: 0;
-  }
-  .delivery-description-text {
-    color: #2b2b2b;
-    line-height: 4.5rem;
-  }
-  .delivery-description-title {
-    font-family: var(--font-heading-family);
-  }
-  .delivery-description-text p {
-    font-size: 30px;
-    margin: 2.2rem 0 4.4rem 0;
-  }
-  .delivery-message {
-    margin-top: 4.9rem;
-  }
-  .delivery-description-description p {
-    margin-top: 0;
-    margin-bottom: 4rem;
-    font-size: 16px;
-    line-height: 1.4;
-    font-weight: 400;
-  }
-  .delivery-description-description:last-child p {
-    margin-bottom: 0;
-  }
-  .delivery-description-container {
-    position: relative;
-    z-index: 2;
-  }
-  @media (max-width: 768px) {
-    #delivery-description-section-{{ section.id }}.delivery-description-section.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
-      padding-top: {{ section.settings.mobile_padding_top }}px;
+    .delivery-description-section {
+      color: #2b2b2b;
+      position: relative;
     }
-    #delivery-description-section-{{ section.id }}.delivery-description-section.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
-      padding-bottom: {{ section.settings.mobile_padding_bottom }}px;
+    #delivery-description-section-{{ section.id }}.delivery-description-section.padding-top-{{ section.settings.padding_top }} {
+      padding-top: {{ section.settings.padding_top }}px;
     }
-    div.mobile-background-color {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 1;
-      display: block;
+    #delivery-description-section-{{ section.id }}.delivery-description-section.padding-bottom-{{ section.settings.padding_bottom }} {
+      padding-bottom: {{ section.settings.padding_bottom }}px;
     }
     .delivery-description-heading {
+      color: var(--Color, #434341);
       font-family: Aleo;
-      font-weight: 600;
-      font-size: 28px !important;
-      margin-bottom: 0;
+      font-size: 42px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      margin-bottom: 32px;
     }
-    .delivery-description-section {
-      padding-bottom: 0;
-      padding-top: 0;
+    .delivery-description-text {
+      color: #2b2b2b;
+      line-height: 4.5rem;
     }
     .delivery-description-title {
-      font-family: Aleo;
-      font-weight: 600;
-      font-size: 20px !important;
+      font-family: var(--font-heading-family);
     }
-    .delivery-description-title p {
-      margin-bottom: 8px;
-      margin-top: 10px;
+    .delivery-description-text p {
+      font-size: 30px;
+      margin: 2.2rem 0 4.4rem 0;
+    }
+    .delivery-message {
+      margin-top: 4.9rem;
     }
     .delivery-description-description p {
-      margin-bottom: 3rem;
-    }
-    .delivery-description-description p,
-    .delivery-description-description strong {
-      font-size: 12px !important;
-      font-family: Figtree;
+      margin-top: 0;
+      margin-bottom: 4rem;
+      font-size: 16px;
+      line-height: 1.4;
       font-weight: 400;
     }
-  }
+    .delivery-description-description:last-child p {
+      margin-bottom: 0;
+    }
+    .delivery-description-container {
+      position: relative;
+      z-index: 2;
+    }
+    @media (max-width: 768px) {
+      #delivery-description-section-{{ section.id }}.delivery-description-section.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
+        padding-top: {{ section.settings.mobile_padding_top }}px;
+      }
+      #delivery-description-section-{{ section.id }}.delivery-description-section.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
+        padding-bottom: {{ section.settings.mobile_padding_bottom }}px;
+      }
+      div.mobile-background-color {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        display: block;
+      }
+      .delivery-description-heading {
+        font-family: Figtree;
+        font-size: 22px;
+        margin-bottom: 16px;
+      }
+      .delivery-description-section {
+        padding-bottom: 0;
+        padding-top: 0;
+      }
+      .delivery-description-title {
+        font-family: Aleo;
+        font-weight: 600;
+        font-size: 20px !important;
+      }
+      .delivery-description-title p {
+        margin-bottom: 8px;
+        margin-top: 10px;
+      }
+      .delivery-description-description p {
+        margin-bottom: 3rem;
+      }
+      .delivery-description-description p,
+      .delivery-description-description strong {
+        font-size: 16px;
+        font-weight: 400;
+      }
+    }
 {% endstyle %}
 <section
   id="delivery-description-section-{{ section.id }}"
@@ -108,7 +108,6 @@
           </div>
           <div
             class="delivery-description-title fs-40 medium:hide"
-            style="color: {{ block.settings.mobile_title_color }}"
           >
             {{ block.settings.title | newline_to_br }}
           </div>
@@ -136,7 +135,8 @@
       "id": "padding_top",
       "label": "Padding Top",
       "min": 0,
-      "max": 100,
+      "step": 10,
+      "max": 150,
       "default": 0
     },
     {
@@ -144,7 +144,8 @@
       "id": "padding_bottom",
       "label": "Padding Bottom",
       "min": 0,
-      "max": 100,
+      "max": 150,
+      "step": 10,
       "default": 0
     },
     {
@@ -152,7 +153,8 @@
       "id": "mobile_padding_top",
       "label": "Mobile Padding Top",
       "min": 0,
-      "max": 100,
+      "max": 150,
+      "step": 10,
       "default": 0
     },
     {
@@ -160,7 +162,8 @@
       "id": "mobile_padding_bottom",
       "label": "Mobile Padding Bottom",
       "min": 0,
-      "max": 100,
+      "max": 150,
+      "step": 10,
       "default": 0
     }
   ],
@@ -174,14 +177,6 @@
           "id": "heading",
           "label": "Heading",
           "default": "White Glove Furniture Delivery Service"
-        },
-        {
-          "type": "range",
-          "id": "heading_font_size",
-          "label": "Heading Font Size",
-          "min": 0,
-          "max": 100,
-          "default": 20
         }
       ]
     },
@@ -193,16 +188,6 @@
           "type": "richtext",
           "id": "title",
           "label": "Title"
-        },
-        {
-          "type": "color",
-          "id": "title_color",
-          "label": "Title Color"
-        },
-        {
-          "type": "color",
-          "id": "mobile_title_color",
-          "label": "Mobile Title Color"
         }
       ]
     },
@@ -214,20 +199,6 @@
           "type": "richtext",
           "id": "title",
           "label": "Title"
-        },
-        {
-          "type": "range",
-          "id": "size",
-          "label": "Font Size",
-          "default": 30,
-          "min": 0,
-          "max": 50
-        },
-        {
-          "type": "color",
-          "id": "mobile_text_color",
-          "label": "Mobile Text Color",
-          "default": "#2b2b2b"
         }
       ]
     },
@@ -239,14 +210,6 @@
           "type": "richtext",
           "id": "text",
           "label": "Text"
-        },
-        {
-          "type": "range",
-          "id": "message_font_size",
-          "label": "Message Font Size",
-          "min": 0,
-          "max": 100,
-          "default": 20
         }
       ]
     }

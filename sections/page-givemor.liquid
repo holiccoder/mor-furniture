@@ -1,0 +1,187 @@
+{% style %}
+  .page-givemor__item {
+    display: flex;
+    justify-content: center;
+    gap: 5.16vw;
+    padding: 50px 0;
+  }
+  .page-givemor__item:not(:last-child) {
+    border-bottom: 1px solid #d5d5d5;
+  }
+  .page-givemor__item-image {
+    flex: 0 0 31.25%;
+    max-width: 31.25%;
+  }
+  .page-givemor__item-image img {
+    width: 100%;
+    height: auto;
+  }
+  .page-givemor__item-content {
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+  }
+  .page-givemor__item-area {
+    padding: 2px 30px;
+    background: #e6f2f2;
+    border-radius: 4px;
+    color: var(--2-2, #537075);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 150% */
+    letter-spacing: 0.2px;
+    display: inline-block;
+    margin-bottom: 22px;
+  }
+  .page-givemor__item-title {
+    color: var(--1, #434341);
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: Aleo;
+    margin-bottom: 22px;
+  }
+  .page-givemor__item-description {
+    color: #616161;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0.2px;
+    margin-bottom: 30px;
+  }
+  .page-givemor__item-button {
+    padding: 16px 30px;
+    border-radius: 4px;
+    background: var(--2, #35454e);
+    color: #f0f4f8;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 18px;
+    text-decoration: none;
+    margin-bottom: 30px;
+  }
+  .page-givemor__item-images {
+    display: flex;
+    gap: 8px;
+  }
+  .page-givemor__item-images img {
+    width: 128px;
+    height: 128px;
+    object-fit: cover;
+  }
+  @media screen and (max-width: 768px) {
+    .page-givemor__item {
+      flex-direction: column;
+      gap: 50px;
+    }
+    .page-givemor__item-image {
+      flex: 0 0 100%;
+      max-width: 100%;
+    }
+    .page-givemor__item-title {
+      font-size: 28px;
+      margin-bottom: 16px;
+    }
+  }
+{% endstyle %}
+
+<div class="page-givemor">
+  <div class="page-givemor__content collection-page-width">
+    {% for block in section.blocks %}
+      <div class="page-givemor__item">
+        <div class="page-givemor__item-image">
+          {% if block.settings.main_image != blank %}
+            {{
+              block.settings.main_image
+              | image_url: width: 750
+              | image_tag: width: 750, loading: 'lazy', sizes: '100vw', widths: '375, 550, 750'
+            }}
+          {% endif %}
+        </div>
+        <div class="page-givemor__item-content">
+          {% if block.settings.area != blank %}
+            <div class="page-givemor__item-area">{{ block.settings.area }}</div>
+          {% endif %}
+          {% if block.settings.title != blank %}
+            <div class="page-givemor__item-title">{{ block.settings.title }}</div>
+          {% endif %}
+          {% if block.settings.description != blank %}
+            <div class="page-givemor__item-description">{{ block.settings.description }}</div>
+          {% endif %}
+          {% if block.settings.button_link != blank %}
+            <a href="{{ block.settings.button_link }}" class="page-givemor__item-button">
+              {{- block.settings.button_text -}}
+            </a>
+          {% endif %}
+          {% if block.settings.images != blank %}
+            {% assign images = block.settings.images | split: ',' %}
+            <div class="page-givemor__item-images">
+              {% for image in images %}
+                <img src="{{ image }}" alt="{{ block.settings.title }}" loading="lazy">
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Page GiveMor",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Item",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "main_image",
+          "label": "Image"
+        },
+        {
+          "type": "textarea",
+          "id": "area",
+          "label": "Area"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description"
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text"
+        },
+        {
+          "type": "text",
+          "id": "button_link",
+          "label": "Button Link"
+        },
+        {
+          "type": "textarea",
+          "id": "images",
+          "label": "Images"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Page GiveMor",
+      "category": "Page"
+    }
+  ]
+}
+{% endschema %}

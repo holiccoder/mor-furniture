@@ -15,6 +15,7 @@
     bottom: 44px;
     left: 8.28%;
     width: 34.8%;
+    z-index: 2;
   }
   .delivery-banner__content p {
     margin: 0;
@@ -34,6 +35,16 @@
     line-height: 1.4;
     margin-bottom: 20px;
   }
+  .delivery-banner__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+    display: block !important;
+  }
   @media screen and (max-width: 768px) {
     .delivery-banner__content {
       left: 50%;
@@ -48,15 +59,20 @@
     }
     .delivery-banner__content .delivery-banner__title {
       font-size: 46px;
+      max-width: 70.267vw;
+      margin: 0 auto 24px;
     }
     .delivery-banner__content .delivery-banner__subtitle {
       font-size: 16px;
-      max-width: 56.8vw;
+      max-width: 60.67vw;
       margin: 0 auto;
     }
   }
 {% endstyle %}
 <div class="delivery-banner {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+  {% if section.settings.show_overlay or section.settings.show_mobile_overlay %}
+    <div class="delivery-banner__overlay {% if section.settings.show_mobile_overlay %}medium:hide{% else %}small:hide{% endif %}"></div>
+  {% endif %}
   <div class="delivery-banner__desktop-image {% if section.settings.mobile_image != blank %}small:hide{% endif %}">
     {% if section.settings.desktop_image != blank %}
       {{
@@ -108,6 +124,18 @@
       "type": "image_picker",
       "id": "mobile_image",
       "label": "Mobile Banner Image"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_overlay",
+      "label": "Show Overlay",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_mobile_overlay",
+      "label": "Show Mobile Overlay",
+      "default": false
     }
   ],
   "blocks": [
