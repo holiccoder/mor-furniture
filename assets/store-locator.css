@@ -239,6 +239,10 @@
     width: 100%;
 }
 @media screen and (min-width: 769px) {
+
+    .store-locator__content {
+        margin-bottom: 230px;
+    }
     .store-locator-side {
         width: 21%;
         min-width: 280px;
