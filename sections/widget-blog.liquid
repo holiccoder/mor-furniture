@@ -1,7 +1,12 @@
-<div class="widget-blog {{ section.id }}">
+<div class="widget-blog {{ section.id }}  {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}">
   <div class="page-width">
     <div class="section-heading">
       <h2>{{ section.settings.heading }}</h2>
+      {% if section.settings.view_all_url != blank %}
+        <a href="{{ section.settings.view_all_url }}" class="view-all-link small:hide">
+          View All
+        </a>
+      {% endif %}
     </div>
   </div>
   <div class="page-width options-container">
@@ -86,10 +91,31 @@
     text-align: left;
     margin-top: 5px;
   }
+  .widget-blog .view-all-link {
+    font-size: 14px;
+    color: var(--2-2, #537075);
+    text-decoration: underline;
+  }
+  .widget-blog .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
   
   @media screen and (max-width: 767px) {
     .widget-blog .swiper:not(.swiper-initialized) .swiper-slide {
       width: calc(50% - 8px);
+    }
+    .widget-blog.mobile-no-swipe .swiper .swiper-wrapper {
+      flex-wrap: wrap !important;
+    }
+    .widget-blog.mobile-no-swipe .swiper .swiper-slide {
+      width: 100% !important;
+    }
+    .widget-blog.mobile-no-swipe .swiper-button-prev,
+    .widget-blog.mobile-no-swipe .swiper-scrollbar,
+    .widget-blog.mobile-no-swipe .swiper-button-next {
+      display: none;
     }
   }
 </style>
@@ -160,6 +186,21 @@
           { "value": "right", "label": "Right" }
         ],
         "default": "center",
+      },
+      {
+        "type": "url",
+        "id": "view_all_url",
+        "label": "View All URL"
+      },
+      {
+        "type": "select",
+        "id": "is_mobile_swipe",
+        "label": "Enable Mobile Swipe",
+        "options": [
+          { "value": "true", "label": "Yes" },
+          { "value": "false", "label": "No" }
+        ],
+        "default": "true"
       }
     ],
     "blocks": [
