@@ -88,10 +88,23 @@
             "button_link": "Visit fb.com/ASNM",
             "images": ""
           }
+        },
+        "item_FiGfTt": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/logo.jpg",
+            "area": "California",
+            "title": "Alpha Project - Where Miracles Happen!",
+            "description": "The mission of the Alpha Project is to empower individuals, families, and communities by providing work, recovery and support services to people who are motivated to change their lives and achieve self-sufficiency. The agency’s many programs are available to all persons in need regardless of race, creed, color, ethnicity, national origin, religion, gender, or sexual orientation.",
+            "button_text": "Visit alphaproject.org",
+            "button_link": "https://alphaproject.org/",
+            "images": ""
+          }
         }
       },
       "block_order": [
-        "item_UteHrB"
+        "item_UteHrB",
+        "item_FiGfTt"
       ],
       "name": "Page GiveMor",
       "settings": {}
