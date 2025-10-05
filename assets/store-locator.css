@@ -1,4 +1,7 @@
 
+.store-locater-section {
+  background: #FAF9F5;
+}
 .store-locator-description {
     color: var(--Color, #434341);
     text-align: center;
@@ -6,11 +9,11 @@
     font-style: normal;
     font-weight: 600;
     line-height: 140%;
-    margin-top: 38px;
+    padding-top: 38px;
     margin-bottom: 80px;
 }
 .store-locator-title__wrapper {
-    margin-bottom: 30px;
+    padding-bottom: 30px;
 }
 .store-locater-section h1 {
     color: var(--Color, #434341);
@@ -37,10 +40,11 @@
     gap: 18px;
     justify-content: center;
     align-items: flex-start;
-    margin-bottom: 80px;
+    padding-bottom: 80px;
 }
 .store-locator-main {
     flex: 1;
+    gap: 16px;
 }
 .store-locator-side__item {
     background: #FFF;
@@ -241,7 +245,7 @@
 @media screen and (min-width: 769px) {
 
     .store-locator__content {
-        margin-bottom: 230px;
+        padding-bottom: 230px;
     }
     .store-locator-side {
         width: 21%;
@@ -263,7 +267,7 @@
 
 @media screen and (max-width: 768px) {
     .store-locator-title__wrapper {
-        margin: 16px 0 26px;
+        padding: 16px 0 26px;
         flex-direction: column
     }
     .store-locator-title {
