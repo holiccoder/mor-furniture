@@ -119,7 +119,7 @@
         "collection_AxqTQ7": {
           "type": "collection",
           "settings": {
-            "collection": "2607-living-room",
+            "collection": "living-room",
             "collection_name": "Living Room"
           }
         },
@@ -136,13 +136,29 @@
             "collection": "dining-room",
             "collection_name": "Dining Room"
           }
+        },
+        "collection_ambi7Y": {
+          "type": "collection",
+          "settings": {
+            "collection": "office-entertainment",
+            "collection_name": "Office&Entertainment"
+          }
+        },
+        "collection_mBwiWT": {
+          "type": "collection",
+          "settings": {
+            "collection": "mattresses",
+            "collection_name": "Mattresses"
+          }
         }
       },
       "block_order": [
         "collection_zdcWby",
         "collection_AxqTQ7",
         "collection_GC9HKb",
-        "collection_g6YCWP"
+        "collection_g6YCWP",
+        "collection_ambi7Y",
+        "collection_mBwiWT"
       ],
       "name": "Header Collection",
       "settings": {}
