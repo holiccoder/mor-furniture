@@ -27,10 +27,34 @@
             "collection": "1058",
             "collection_name": "aaa"
           }
+        },
+        "collection_wqhDk4": {
+          "type": "collection",
+          "settings": {
+            "collection": "1058",
+            "collection_name": "aaa"
+          }
+        },
+        "collection_DhjRqg": {
+          "type": "collection",
+          "settings": {
+            "collection": "1058",
+            "collection_name": "aaa"
+          }
+        },
+        "collection_at9B9U": {
+          "type": "collection",
+          "settings": {
+            "collection": "1058",
+            "collection_name": "aaa"
+          }
         }
       },
       "block_order": [
-        "collection_hCxLxJ"
+        "collection_hCxLxJ",
+        "collection_wqhDk4",
+        "collection_DhjRqg",
+        "collection_at9B9U"
       ],
       "name": "Header Collection",
       "settings": {}
