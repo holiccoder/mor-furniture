@@ -146,9 +146,7 @@ product-collect {
     }
   }
 }
-main#MainContent {
-  background: #FAF9F5;
-}
+
 @media screen and (max-width: 1440px) {
   product-collect svg {
     width: 16px;
@@ -271,6 +269,12 @@ main#MainContent {
   max-width: var(--page-width);
   margin: 0 auto;
   padding: 0 1.5rem;
+}
+
+@media screen and (min-width: 1920px) {
+  .page-width {
+    padding: 0 !important;
+  }
 }
 @media screen and (max-width: 768px) {
   .page-width {
