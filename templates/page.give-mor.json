@@ -45,10 +45,45 @@
         "show_overlay": false,
         "show_mobile_overlay": true
       }
+    },
+    "delivery_description_kY9J9J": {
+      "type": "delivery-description",
+      "blocks": {
+        "heading_E88rER": {
+          "type": "heading",
+          "settings": {
+            "heading": "Giving the opportunity to rise in our local communities through better sleep and comfort for all."
+          }
+        },
+        "description_7KJpfD": {
+          "type": "description",
+          "settings": {
+            "title": "<p>Mor Furniture for Less knows the power of sleep. That's why we're committed to giving everyone the opportunity to rise together in our local communities. We're donating mattresses each year in an effort to help those in need of comfort and a fresh start. Through community organizations such as shelters, summer camps for under privileged children, women's homes, and beyond, we make a difference in the lives of people as they prepare to take on the challenges of the day ahead.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_E88rER",
+        "description_7KJpfD"
+      ],
+      "name": "Delivery Description",
+      "settings": {
+        "padding_top": 100,
+        "padding_bottom": 80,
+        "mobile_padding_top": 60,
+        "mobile_padding_bottom": 20
+      }
+    },
+    "page_givemor_p3FF3r": {
+      "type": "page-givemor",
+      "name": "Page GiveMor",
+      "settings": {}
     }
   },
   "order": [
     "main",
-    "delivery_banner_8VRimA"
+    "delivery_banner_8VRimA",
+    "delivery_description_kY9J9J",
+    "page_givemor_p3FF3r"
   ]
 }
