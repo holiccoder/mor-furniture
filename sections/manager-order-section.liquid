@@ -6,21 +6,24 @@
     {% for block in section.blocks %}
       {% case block.type %}
         {% when 'heading' %}
-          <h2 class="delivery-confirm__heading fs-{{ block.settings.font_size }}" {{ block.shopify_attributes }}>
+          <h2 class="delivery-confirm__heading" {{ block.shopify_attributes }}>
             {{ block.settings.heading }}
           </h2>
         {% when 'subheading' %}
-          <p class="delivery-confirm__subheading fs-{{ block.settings.font_size }}" {{ block.shopify_attributes }}>
+          <p class="delivery-confirm__subheading" {{ block.shopify_attributes }}>
             {{ block.settings.subheading }}
           </p>
         {% when 'input' %}
           <div class="delivery-confirm__input-wrapper" {{ block.shopify_attributes }}>
             <input
+              id="customer-code"
               type="text"
               class="delivery-confirm__input fs-{{ block.settings.font_size }}"
-              placeholder="{{ block.settings.placeholder }}"
               aria-label="{{ block.settings.placeholder }}"
             >
+            <label for="customer-code">
+              {{ block.settings.placeholder }}
+            </label>
           </div>
           <div class="delivery-confirm__button-wrapper">
             {% assign buttons = section.blocks | where: 'type', 'button' %}
@@ -51,9 +54,9 @@
               <span class="delivery-confirm__text fs-{{ block.settings.font_size }}">{{ block.settings.text1 }}</span>
             {% endif %}
             {% if block.settings.link_text != blank %}
-              <a href="{{ block.settings.link }}" class="delivery-confirm__link fs-{{ block.settings.font_size }}">
+              <div href="{{ block.settings.link }}" class="delivery-confirm__link fs-{{ block.settings.font_size }}">
                 {{ block.settings.link_text }}
-              </a>
+              </div>
             {% endif %}
           </div>
       {% endcase %}
@@ -132,16 +135,6 @@
           "label": "Heading",
           "default": "Confirm/Adjust Your Delivery Time"
         },
-        {
-          "type": "range",
-          "id": "font_size",
-          "min": 12,
-          "max": 60,
-          "step": 1,
-          "unit": "px",
-          "label": "Font Size",
-          "default": 32
-        }
       ]
     },
     {
@@ -154,16 +147,6 @@
           "id": "subheading",
           "label": "Subheading",
           "default": "24 hours after your order is placed, enter your customer code below to confirm or reschedule your delivery or pickup."
-        },
-        {
-          "type": "range",
-          "id": "font_size",
-          "min": 12,
-          "max": 40,
-          "step": 1,
-          "unit": "px",
-          "label": "Font Size",
-          "default": 16
         }
       ]
     },
@@ -312,60 +295,65 @@
   .widget-breadcrumbs {
     background: #FAF9F5;
   }
-</style>
-{% style %}
-  #delivery-confirm-{{ section.id }} .delivery-confirm__container{
-    padding-top: {{ section.settings.padding_top}}px;
-    padding-bottom: {{ section.settings.padding_bottom}}px;
-    background: {{ section.settings.background_color }};
-  }
-  .delivery-confirm {
-    padding: 4rem 0;
-  }
-
-  .delivery-confirm__container {
-    max-width: 1456px;
-    margin: 0 auto;
-    padding: 4rem;
+  .delivery-confirm__heading {
+    font-size: 42px;
     text-align: center;
-    width: 75%;
   }
 
   .delivery-confirm__subheading {
     margin-bottom: 3rem;
-    color: #333;
+    color: var(--Color, #434341);
     line-height: 1.5;
-    max-width: 972px;
+    max-width: 555px;
     margin-left: auto;
     margin-right: auto;
-    font-family: 'Avenir Next LT Pro Medium';
-  }
-
-  .delivery-confirm__input-wrapper {
-    margin-bottom: 2rem;
-  }
-
-  .delivery-confirm__input {
-    width: 100%;
-    max-width: 58rem;
-    padding: 1.2rem;
-    border: 1px solid #707070;
+    font-family: var(--font-body-family);
+    font-size: 16px;
     text-align: center;
-    border-radius: 0;
   }
-  .delivery-confirm__button-wrapper {
-    max-width: 58rem;
-    display: flex;
-    justify-content: center;
-    gap: 2rem;
-    margin: 0 auto;
+  .delivery-confirm {
+    padding: 100px 0;
+    position: relative;
+  }
+  .delivery-confirm__container {
+    position: relative;
+  }
+  .delivery-confirm__container:after {
+    content: "";
+    position: absolute;
+    bottom: -100px;
+    left: 0;
     width: 100%;
+    height: 1px;
+    background: #D5D5D5;
+    z-index: 1;
   }
+  .delivery-confirm__input-wrapper {
+    position: relative;
+    max-width: 555px;
+    margin: 0 auto 2rem;
+  }
+  .delivery-confirm__container label {
+    font-size: 16px;
+    font-style: italic;
+    color: var(--Color, #434341);
+    text-align: left;
+    display: block;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 10px;
+  }
+  .delivery-confirm__input:focus + label {
+    display: none;
+  }
+
 
   .delivery-confirm__button {
     padding: 1rem 2rem;
     border: none;
-    background: #2b2b2b;
+    border-radius: 4px;
+    background: var(--2, #35454E);
     color: #fff;
     cursor: pointer;
     transition: background 0.3s ease;
@@ -373,6 +361,55 @@
     text-decoration: none;
     display: inline-block;
     flex: 1;
+  }
+
+  .delivery-confirm__text-wrapper {
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: var(--Color, #434341);
+    font-size: 16px;
+  }
+  .delivery-confirm__text {
+    margin-right: 27px;
+    color: var(--Color, #434341);
+  }
+
+
+  .delivery-confirm__link {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+</style>
+
+{% style %}
+  #delivery-confirm-{{ section.id }} .delivery-confirm__container{
+    padding-top: {{ section.settings.padding_top}}px;
+    padding-bottom: {{ section.settings.padding_bottom}}px;
+    background: {{ section.settings.background_color }};
+  }
+
+  .delivery-confirm__container {
+    max-width: 1456px;
+    margin: 0 auto;
+    padding: 4rem;
+    width: 75%;
+  }
+
+  .delivery-confirm__input {
+    width: 100%;
+    padding: 1.2rem;
+    border: 1px solid #707070;
+    border-radius: 0;
+  }
+  .delivery-confirm__button-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0 auto;
+    width: 100%;
   }
 
   .delivery-confirm__button:hover {
@@ -387,24 +424,6 @@
     background: #888;
   }
 
-  .delivery-confirm__text-wrapper {
-    margin-top: 2rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    font-family: 'Avenir Next LT Pro Medium';
-  }
-
-  .delivery-confirm__text {
-    margin-right: 3rem;
-  }
-
-  .delivery-confirm__link {
-    color: #2b2b2b;
-    text-decoration: underline;
-  }
-
   .delivery-confirm__link:hover {
     color: #444;
   }
@@ -415,7 +434,6 @@
     }
     .delivery-confirm__heading {
       font-size: 20px !important;
-      font-family: Aleo;
       font-weight: 600;
     }
     .delivery-confirm__subheading {
