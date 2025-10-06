@@ -33,14 +33,14 @@
         "heading_wzFq4U": {
           "type": "heading",
           "settings": {
-            "heading": "Confirm or Reschedule Your Delivery or Pickup",
+            "heading": "Confirm/Adjust Your Delivery Time",
             "font_size": 32
           }
         },
         "subheading_QWVgWe": {
           "type": "subheading",
           "settings": {
-            "subheading": "24 hours after your order is placed, enter your customer code below to confirm or reschedule your delivery or pickup.",
+            "subheading": "24 hours after your order is placed, enter your customer code below toconfirm or reschedule your delivery or pickup.",
             "font_size": 16
           }
         },
