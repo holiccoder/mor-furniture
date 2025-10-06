@@ -118,7 +118,8 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": ""
+        "button_url": "",
+        "link_position": "bottom"
       }
     },
     "widget_collection_product_3tKtHh": {
@@ -140,6 +141,23 @@
         "mobile_slides": 1.5,
         "mobile_slide_gap": 5
       }
+    },
+    "widget_content_G4Vcwr": {
+      "type": "widget-content",
+      "blocks": {
+        "content_hPhYkR": {
+          "type": "content",
+          "settings": {
+            "title": "Get Mor from Your Home Furniture Store",
+            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_hPhYkR"
+      ],
+      "name": "Content",
+      "settings": {}
     }
   },
   "order": [
@@ -147,6 +165,7 @@
     "store_locator_ERAe6B",
     "widget_blog_x4KwLc",
     "widget_more_links_MpR3dn",
-    "widget_collection_product_3tKtHh"
+    "widget_collection_product_3tKtHh",
+    "widget_content_G4Vcwr"
   ]
 }
