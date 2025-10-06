@@ -53,7 +53,7 @@
       "name": "About Us Banner",
       "settings": {
         "show_device": "all",
-        "bg_image": "shopify://shop_images/Picture2_2x_e1f1b16c-0e25-4f5b-b787-2638ae92bc6f.png",
+        "bg_image": "shopify://shop_images/Vector.png",
         "bg_mobile_image": "shopify://shop_images/Picture2_2x_e1f1b16c-0e25-4f5b-b787-2638ae92bc6f.png",
         "banner_url": "",
         "text_color": "#000000",
