@@ -118,8 +118,8 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "",
-        "link_position": "bottom"
+        "button_url": "shopify://pages/california-sb-657",
+        "link_position": "top"
       }
     },
     "widget_collection_product_3tKtHh": {
