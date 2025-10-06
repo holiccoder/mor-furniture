@@ -1,24 +1,36 @@
-<div class="widget-more-links">
+<div class="widget-more-links link-position-{{ section.settings.link_position }}">
   <div class="page-width">
-    <div class="section-heading">
-      <h2>{{ section.settings.heading }}</h2>
+    <div class="relative">
+      <div class="section-heading">
+        <h2>{{ section.settings.heading }}</h2>
+      </div>
+      <div class="links-container">
+        <div class="links-wrapper">
+          {% for block in section.blocks %}
+            <a href="{{ block.settings.url }}" class="links-item">{{ block.settings.text }}</a>
+          {% endfor %}
+        </div>
+        <a href="{{ section.settings.button_url }}" class="links-total small:hide">{{ section.settings.button_text }}</a>
+      </div>
     </div>
-  </div>
-  <div class="page-width links-container">
-    <div class="links-wrapper">
-      {% for block in section.blocks %}
-        <a href="{{ block.settings.url }}" class="links-item">{{ block.settings.text }}</a>
-      {% endfor %}
-    </div>
-    <a href="{{ section.settings.button_url }}" class="links-total small:hide">{{ section.settings.button_text }}</a>
   </div>
 </div>
 
 <style>
+  .widget-more-links {
+    position: relative;
+  }
   .widget-more-links .links-item {
     font-size: 14px;
     line-height: 1;
     padding: 8px 16px 6px;
+  }
+  .link-position-top .links-total {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 9px;
+    color: var(--2-2, #537075);
   }
   @media (max-width: 990px) {
     .widget-more-links .links-item {
@@ -107,6 +119,22 @@
       "type": "url",
       "id": "button_url",
       "label": "Button URL"
+    },
+    {
+      "type":"select",
+      "label": "Link position",
+      "id": "link_position",
+      "default": "bottom",
+      "options": [
+        {
+          "value": "bottom",
+          "label": "Bottom"
+        },
+        {
+          "value": "top",
+          "label": "Top"
+        }
+      ]
     }
   ],
   "blocks": [
