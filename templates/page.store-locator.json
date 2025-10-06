@@ -116,9 +116,29 @@
       ],
       "name": "More Links",
       "settings": {
-        "heading": "MORE OPTIONS BY STYLE",
+        "heading": "More Furniture Links",
         "button_text": "View More Furniture",
         "button_url": ""
+      }
+    },
+    "widget_collection_product_3tKtHh": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "Get Shopping Help",
+        "collection": "2607-living-room",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
       }
     }
   },
@@ -126,6 +146,7 @@
     "main",
     "store_locator_ERAe6B",
     "widget_blog_x4KwLc",
-    "widget_more_links_MpR3dn"
+    "widget_more_links_MpR3dn",
+    "widget_collection_product_3tKtHh"
   ]
 }
