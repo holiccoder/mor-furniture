@@ -151,8 +151,8 @@
       ],
       "name": "Delivery Confirm",
       "settings": {
-        "background_color": "#ffffff",
-        "mobile_background_color": "#ffffff",
+        "background_color": "#f1ece2",
+        "mobile_background_color": "#f1ece2",
         "padding_top": 80,
         "padding_bottom": 80,
         "mobile_padding_top": 0,
