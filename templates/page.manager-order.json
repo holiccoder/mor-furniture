@@ -158,47 +158,12 @@
         "mobile_padding_top": 0,
         "mobile_padding_bottom": 51
       }
-    },
-    "newsletter_gkDrfn": {
-      "type": "newsletter",
-      "blocks": {
-        "heading_4pdqCy": {
-          "type": "heading",
-          "settings": {
-            "heading": "SAVE $20",
-            "heading_size": "h1"
-          }
-        },
-        "paragraph_BGP6c9": {
-          "type": "paragraph",
-          "settings": {
-            "text": "<p>Subscribe to our newsletter and get $20 off your first purchase</p>"
-          }
-        },
-        "email_form_gaAnLa": {
-          "type": "email_form",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "heading_4pdqCy",
-        "paragraph_BGP6c9",
-        "email_form_gaAnLa"
-      ],
-      "name": "t:sections.newsletter.presets.name",
-      "settings": {
-        "color_scheme": "scheme-2",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
     }
   },
   "order": [
     "main",
     "widget_breadcrumb_Q3kHjx",
     "manager_order_section_LyCNtG",
-    "manager_order_section_hXjwYN",
-    "newsletter_gkDrfn"
+    "manager_order_section_hXjwYN"
   ]
 }
