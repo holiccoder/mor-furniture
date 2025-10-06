@@ -33,15 +33,13 @@
         "heading_wzFq4U": {
           "type": "heading",
           "settings": {
-            "heading": "Confirm/Adjust Your Delivery Time",
-            "font_size": 32
+            "heading": "Confirm/Adjust Your Delivery Time"
           }
         },
         "subheading_QWVgWe": {
           "type": "subheading",
           "settings": {
-            "subheading": "24 hours after your order is placed, enter your customer code below toconfirm or reschedule your delivery or pickup.",
-            "font_size": 16
+            "subheading": "24 hours after your order is placed, enter your customer code below toconfirm or reschedule your delivery or pickup."
           }
         },
         "input_xtCkQc": {
@@ -75,7 +73,6 @@
             "text": "Can't find your customer code?",
             "text1": "",
             "link_text": "View Example",
-            "link": "",
             "font_size": 14
           }
         }
@@ -95,7 +92,7 @@
         "padding_top": 80,
         "padding_bottom": 80,
         "mobile_padding_top": 68,
-        "mobile_padding_bottom": 57
+        "mobile_padding_bottom": 68
       }
     },
     "manager_order_section_hXjwYN": {
@@ -104,15 +101,13 @@
         "heading_b97YVF": {
           "type": "heading",
           "settings": {
-            "heading": "Track Your Delivery",
-            "font_size": 32
+            "heading": "Track Your Delivery"
           }
         },
         "subheading_qncypC": {
           "type": "subheading",
           "settings": {
-            "subheading": "On the day of your furniture delivery, enter your information below to track the location of your delivery truck and estimated time of arrival.",
-            "font_size": 16
+            "subheading": "On the day of your furniture delivery, enter your information below to track the location of your delivery truck and estimated time of arrival."
           }
         },
         "input_MR4dy6": {
@@ -137,7 +132,6 @@
             "text": "",
             "text1": "For more information, TEXT customer service at 866-466-7435.",
             "link_text": "",
-            "link": "",
             "font_size": 14
           }
         }
@@ -155,8 +149,8 @@
         "mobile_background_color": "#f1ece2",
         "padding_top": 80,
         "padding_bottom": 80,
-        "mobile_padding_top": 0,
-        "mobile_padding_bottom": 51
+        "mobile_padding_top": 68,
+        "mobile_padding_bottom": 68
       }
     }
   },
