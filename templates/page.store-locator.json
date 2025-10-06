@@ -127,8 +127,8 @@
       "settings": {
         "heading": "Get Shopping Help",
         "collection": "2607-living-room",
-        "button_label": "View All",
-        "button_url": "",
+        "button_label": "",
+        "button_url": "shopify://pages/about-us",
         "desktop_slides": 4,
         "desktop_slide_gap": 5,
         "medium_slides": 4,
