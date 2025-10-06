@@ -85,7 +85,6 @@
     color: var(--Color, #434341);
   }
 
-
   .delivery-confirm__link {
     text-decoration: underline;
     cursor: pointer;
@@ -133,8 +132,19 @@
 
 
   @media screen and (max-width: 749px) {
+
+    .delivery-confirm__text {
+        margin-right: 5px;
+    }
     .delivery-confirm {
-      padding: 0;
+      padding: 60px 0;
+    }
+
+    .delivery-confirm__container:after {
+            bottom: -60px;
+    }
+    .delivery-confirm__container label {
+        font-size: 14px;
     }
     .delivery-confirm__heading {
       font-size: 20px !important;
@@ -152,7 +162,6 @@
       font-size: 13px !important;
     }
     .delivery-confirm__text-wrapper {
-      justify-content: space-between;
       font-weight: 500;
       font-family: Figtree;
       font-size: 12px !important;

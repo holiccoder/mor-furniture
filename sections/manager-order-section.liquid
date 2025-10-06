@@ -68,18 +68,18 @@
                 <div class="wyw-modal-content">
                     {% if block.settings.popup_image_desktop != blank %}
                       <img
-                        src="{{ block.settings.popup_image_desktop | img_url: '600x600' }}"
+                        src="{{ block.settings.popup_image_desktop | image_url: original }}"
                         alt="Popup Image Desktop"
-                        class="wyw-popup__image--desktop"
+                        class="wyw-popup__image--desktop small:hide"
                         width="100%"
                         height="auto"
                       >
                     {% endif %}
                     {% if block.settings.popup_image_mobile != blank %}
                       <img
-                        src="{{ block.settings.popup_image_mobile | img_url: '300x300' }}"
+                        src="{{ block.settings.popup_image_mobile | image_url: original }}"
                         alt="Popup Image Mobile"
-                        class="wyw-popup__image--mobile"
+                        class="wyw-popup__image--mobile medium:hide"
                         width="100%"
                         height="auto"
                       >
