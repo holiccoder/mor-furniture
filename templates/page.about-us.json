@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
@@ -29,12 +30,6 @@
     "about_us_banner_qxctWf": {
       "type": "about-us-banner",
       "blocks": {
-        "logo_pqrAFa": {
-          "type": "logo",
-          "settings": {
-            "logo": "shopify://shop_images/logo_2x_5b4a1224-a1cd-40ee-9d47-7d4aae3e8bab.png"
-          }
-        },
         "title_aKLhaE": {
           "type": "title",
           "settings": {
@@ -52,7 +47,6 @@
         }
       },
       "block_order": [
-        "logo_pqrAFa",
         "title_aKLhaE",
         "subtitle_RLqBcQ"
       ],
