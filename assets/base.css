@@ -4595,3 +4595,59 @@ common-swiper {
   margin-bottom: 3.2rem;
   margin-top: 3.2rem;
 }
+
+
+
+wyw-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+  padding: 20px;
+}
+wyw-modal.open{
+    display: flex;
+}
+
+wyw-modal .wyw-modal__content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+    overflow-y: auto;
+}
+
+wyw-modal .wyw-modal__close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #fff;
+}
+
+wyw-modal .wyw-modal__content img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.wyw-modal-content {
+  display: none;
+}
+wyw-modal.open .wyw-modal-content {
+  display: block;
+}

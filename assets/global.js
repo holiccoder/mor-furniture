@@ -3112,3 +3112,74 @@ class ScrollToTop extends HTMLElement {
 }
 
 customElements.define('scroll-to-top', ScrollToTop);
+
+class WywModal extends HTMLElement {
+  constructor() {
+    super();
+    this.init();
+  }
+
+  init() {
+    this.closeButton = this.querySelector('.wyw-modal__close');
+    this.overlay = this.querySelector('.wyw-modal__overlay');
+    this.closeButton ? this.closeButton.addEventListener('click', this.close.bind(this)) : null;
+    this.overlay ? this.overlay.addEventListener('click', this.close.bind(this)) : null;
+  }
+
+  open() {
+    this.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  close() {
+    this.classList.remove('open');
+    document.body.style.overflow = 'auto';
+  }
+
+  connectedCallback() {
+    this.init()
+    
+  }
+}
+
+customElements.define('wyw-modal', WywModal);
+
+class WywModalOpener extends HTMLElement {
+  constructor() {
+    super();
+    this.button = this.querySelector('[data-modal-open]');
+    this.button.addEventListener('click', this.onClick.bind(this));
+    this.modalContent = this.querySelector('.wyw-modal-content');
+  }
+
+  onClick(event) {
+    event.preventDefault();
+    const modal = document.querySelector(this.button.getAttribute('data-modal'));
+    console.log('modal', modal, this);
+    if (modal) {
+      modal.open();
+    } else {
+      // create modal
+      const modalId = this.button.getAttribute('data-modal').replace('#', '');
+      let modal = document.createElement('wyw-modal');
+      modal.id = modalId;
+      modal.classList.add('wyw-modal');
+      modal.innerHTML = `
+        <div class="wyw-modal__overlay"></div>
+        <button class="wyw-modal__close" aria-label="Close modal">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M1 1L15 15M15 1L1 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="wyw-modal__content">
+          <div class="wyw-modal__body"></div>
+        `;
+      document.body.appendChild(modal);
+      modal.querySelector('.wyw-modal__body').innerHTML = this.modalContent.innerHTML;
+      setTimeout(() => {
+        modal.open();
+      }, 200);
+    }
+  }
+}
+customElements.define('wyw-modal-opener', WywModalOpener);

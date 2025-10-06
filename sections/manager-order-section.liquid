@@ -1,3 +1,4 @@
+{{ 'manage-order-section.css' | asset_url | stylesheet_tag }}
 <div
   class="delivery-confirm {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
   id="delivery-confirm-{{ section.id }}"
@@ -54,9 +55,37 @@
               <span class="delivery-confirm__text fs-{{ block.settings.font_size }}">{{ block.settings.text1 }}</span>
             {% endif %}
             {% if block.settings.link_text != blank %}
-              <div href="{{ block.settings.link }}" class="delivery-confirm__link fs-{{ block.settings.font_size }}">
-                {{ block.settings.link_text }}
-              </div>
+              <style>
+                #delivery-confirm-{{ section.id }}  {
+                  position: relative;
+                  z-index: 2;
+                }
+              </style>
+              <wyw-modal-opener>
+                <div class="delivery-confirm__link" data-modal-open data-modal="#popup-{{ section.id }}" >
+                  {{ block.settings.link_text }}
+                </div>
+                <div class="wyw-modal-content">
+                    {% if block.settings.popup_image_desktop != blank %}
+                      <img
+                        src="{{ block.settings.popup_image_desktop | img_url: '600x600' }}"
+                        alt="Popup Image Desktop"
+                        class="wyw-popup__image--desktop"
+                        width="100%"
+                        height="auto"
+                      >
+                    {% endif %}
+                    {% if block.settings.popup_image_mobile != blank %}
+                      <img
+                        src="{{ block.settings.popup_image_mobile | img_url: '300x300' }}"
+                        alt="Popup Image Mobile"
+                        class="wyw-popup__image--mobile"
+                        width="100%"
+                        height="auto"
+                      >
+                    {% endif %}
+                </div>
+              </wyw-modal-opener>
             {% endif %}
           </div>
       {% endcase %}
@@ -68,7 +97,6 @@
 {
   "name": "Delivery Confirm",
   "tag": "section",
-  "class": "section",
   "settings": [
     {
       "type": "color",
@@ -238,9 +266,14 @@
           "default": "View Example"
         },
         {
-          "type": "url",
-          "id": "link",
-          "label": "Link URL"
+          "type": "image_picker",
+          "id": "popup_image_desktop",
+          "label": "Popup Image Desktop"
+        },
+        {
+          "type": "image_picker",
+          "id": "popup_image_mobile",
+          "label": "Popup Image Mobile"
         },
         {
           "type": "range",
@@ -290,182 +323,20 @@
   ]
 }
 {% endschema %}
+
+
 <style>
-  #MainContent,
-  .widget-breadcrumbs {
-    background: #FAF9F5;
-  }
-  .delivery-confirm__heading {
-    font-size: 42px;
-    text-align: center;
-  }
-
-  .delivery-confirm__subheading {
-    margin-bottom: 3rem;
-    color: var(--Color, #434341);
-    line-height: 1.5;
-    max-width: 555px;
-    margin-left: auto;
-    margin-right: auto;
-    font-family: var(--font-body-family);
-    font-size: 16px;
-    text-align: center;
-  }
-  .delivery-confirm {
-    padding: 100px 0;
-    position: relative;
-  }
-  .delivery-confirm__container {
-    position: relative;
-  }
-  .delivery-confirm__container:after {
-    content: "";
-    position: absolute;
-    bottom: -100px;
-    left: 0;
-    width: 100%;
-    height: 1px;
-    background: #D5D5D5;
-    z-index: 1;
-  }
-  .delivery-confirm__input-wrapper {
-    position: relative;
-    max-width: 555px;
-    margin: 0 auto 2rem;
-  }
-  .delivery-confirm__container label {
-    font-size: 16px;
-    font-style: italic;
-    color: var(--Color, #434341);
-    text-align: left;
-    display: block;
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    left: 10px;
-  }
-  .delivery-confirm__input:focus + label {
-    display: none;
-  }
-
-
-  .delivery-confirm__button {
-    padding: 1rem 2rem;
-    border: none;
-    border-radius: 4px;
-    background: var(--2, #35454E);
-    color: #fff;
-    cursor: pointer;
-    transition: background 0.3s ease;
-    border-radius: 0;
-    text-decoration: none;
-    display: inline-block;
-    flex: 1;
-  }
-
-  .delivery-confirm__text-wrapper {
-    margin-top: 2rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    color: var(--Color, #434341);
-    font-size: 16px;
-  }
-  .delivery-confirm__text {
-    margin-right: 27px;
-    color: var(--Color, #434341);
-  }
-
-
-  .delivery-confirm__link {
-    text-decoration: underline;
-    cursor: pointer;
-  }
-</style>
-
-{% style %}
   #delivery-confirm-{{ section.id }} .delivery-confirm__container{
     padding-top: {{ section.settings.padding_top}}px;
     padding-bottom: {{ section.settings.padding_bottom}}px;
     background: {{ section.settings.background_color }};
   }
 
-  .delivery-confirm__container {
-    max-width: 1456px;
-    margin: 0 auto;
-    padding: 4rem;
-    width: 75%;
-  }
-
-  .delivery-confirm__input {
-    width: 100%;
-    padding: 1.2rem;
-    border: 1px solid #707070;
-    border-radius: 0;
-  }
-  .delivery-confirm__button-wrapper {
-    display: flex;
-    justify-content: center;
-    gap: 2rem;
-    margin: 0 auto;
-    width: 100%;
-  }
-
-  .delivery-confirm__button:hover {
-    background: #444;
-  }
-
-  .delivery-confirm__button.button--secondary {
-    background: #666;
-  }
-
-  .delivery-confirm__button.button--secondary:hover {
-    background: #888;
-  }
-
-  .delivery-confirm__link:hover {
-    color: #444;
-  }
-
   @media screen and (max-width: 749px) {
-    .delivery-confirm {
-      padding: 0;
-    }
-    .delivery-confirm__heading {
-      font-size: 20px !important;
-      font-weight: 600;
-    }
-    .delivery-confirm__subheading {
-      font-family: Figtree;
-      font-weight: 500;
-      font-size: 15px !important;
-    }
-    .delivery-confirm__button {
-      background: #35454E;
-      font-weight: 500;
-      font-family: Figtree;
-      font-size: 13px !important;
-    }
-    .delivery-confirm__text-wrapper {
-      justify-content: space-between;
-      font-weight: 500;
-      font-family: Figtree;
-      font-size: 12px !important;
-    }
     #delivery-confirm-{{ section.id }} .delivery-confirm__container{
       padding-top: {{ section.settings.mobile_padding_top}}px;
       padding-bottom: {{ section.settings.mobile_padding_bottom}}px;
       background: {{ section.settings.mobile_background_color }};
     }
-    .delivery-confirm__container {
-      padding: 2rem;
-      width: 100%;
-    }
-
-    .delivery-confirm__button {
-      width: 100%;
-      margin: 0.5rem 0;
-    }
   }
-{% endstyle %}
+</style>
