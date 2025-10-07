@@ -84,7 +84,7 @@
         "description_DFxjqM",
         "description_F8VJFr"
       ],
-      "name": "Delivery Image With Text",
+      "name": "White Glove Delivery",
       "settings": {
         "image": "shopify://shop_images/97647e6d80a189c0e5f9e4f780faedc366b9632a.jpg",
         "image_position": "left",
@@ -100,13 +100,13 @@
         "heading_44GHym": {
           "type": "heading",
           "settings": {
-            "title": "Free Shipping"
+            "title": "Drop off Delivery"
           }
         },
         "subtitle_WjD9N7": {
           "type": "subtitle",
           "settings": {
-            "title": "ASSEMBLY INCLUDED"
+            "title": "ASSEMBLY NOT INCLUDED"
           }
         },
         "description_NiY3EC": {
@@ -146,7 +146,7 @@
         "description_YyHE3b",
         "description_hm4RAT"
       ],
-      "name": "Delivery Image With Text",
+      "name": "Dropoff Delivery",
       "settings": {
         "image": "shopify://shop_images/4ba747ca1dd86b7fc678002a0c74db75b6ccdc68.jpg",
         "image_position": "right",
@@ -162,13 +162,13 @@
         "heading_C9m9BD": {
           "type": "heading",
           "settings": {
-            "title": "Free Shipping"
+            "title": "Free Customer Pickup"
           }
         },
         "subtitle_8Y9nEx": {
           "type": "subtitle",
           "settings": {
-            "title": "ASSEMBLY INCLUDED"
+            "title": ""
           }
         },
         "description_TK8CR8": {
