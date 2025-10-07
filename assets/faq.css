@@ -206,6 +206,7 @@
 .faq-nav img {
     height: 48px;
     width: 48px;
+    object-fit: contain;
     margin-bottom: 24px;
     vertical-align: top;
 }
