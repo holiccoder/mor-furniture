@@ -45,11 +45,43 @@
             "nav_title": "Track Order",
             "nav_icon": "shopify://shop_images/Frame_1321317240.png"
           }
+        },
+        "nav_tww4ti": {
+          "type": "nav",
+          "settings": {
+            "nav_id": "",
+            "nav_title": "Payment Options"
+          }
+        },
+        "nav_DFdJ8n": {
+          "type": "nav",
+          "settings": {
+            "nav_id": "",
+            "nav_title": "Shipping& Delivery"
+          }
+        },
+        "nav_JgJizA": {
+          "type": "nav",
+          "settings": {
+            "nav_id": "",
+            "nav_title": "Return Policy"
+          }
+        },
+        "nav_fATEL8": {
+          "type": "nav",
+          "settings": {
+            "nav_id": "",
+            "nav_title": "Find a Store"
+          }
         }
       },
       "block_order": [
         "nav_tVVMft",
-        "nav_kMMddP"
+        "nav_kMMddP",
+        "nav_tww4ti",
+        "nav_DFdJ8n",
+        "nav_JgJizA",
+        "nav_fATEL8"
       ],
       "name": "Faq Nav",
       "settings": {
