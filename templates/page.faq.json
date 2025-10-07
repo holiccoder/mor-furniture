@@ -27,30 +27,6 @@
         "faq_banner_subtitle": "Let us help! Choose a topic below to get started."
       }
     },
-    "rich_text_TEzBQ3": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_FdtQdE": {
-          "type": "heading",
-          "settings": {
-            "heading": "FAQ",
-            "heading_size": "h0"
-          }
-        }
-      },
-      "block_order": [
-        "heading_FdtQdE"
-      ],
-      "name": "t:sections.rich-text.presets.name",
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 24,
-        "padding_bottom": 24
-      }
-    },
     "collapsible_content_QemyFj": {
       "type": "collapsible-content",
       "blocks": {
@@ -481,7 +457,6 @@
   "order": [
     "main",
     "faq_banner_3FrRJK",
-    "rich_text_TEzBQ3",
     "collapsible_content_QemyFj",
     "collapsible_content_7HXiaQ",
     "collapsible_content_AepY6z",
