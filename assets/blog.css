@@ -150,3 +150,7 @@
         padding-top: 60%;
     }
 }
+
+.article-card__image--medium .ratio:before {
+    padding-bottom: var(--ratio-percent) !important;
+}
