@@ -33,11 +33,11 @@ document.addEventListener("DOMContentLoaded", function() {
     faqSearchInput.addEventListener('input', function() {
         searchedQuestionsData = [];
         const query = this.value.toLowerCase();
-        const faqItems = document.querySelectorAll('.collapsible-content .accordion__title');
+        const faqItems = document.querySelectorAll('.collapsible-content .accordion__title span');
 
         faqItems.forEach(item => {
             const question = item.textContent.toLowerCase();
-            const answer = item.nextElementSibling.textContent.toLowerCase();
+            const answer = item.closest('details').querySelector('.accordion__content').textContent.toLowerCase();
 
             if (question.includes(query) || answer.includes(query)) {
                 searchedQuestionsData.push(item);
@@ -64,12 +64,13 @@ document.addEventListener("DOMContentLoaded", function() {
         searchResultsDom.addEventListener('click', function(event) {
             // hide search results
             document.querySelector('.faq-search-bar').classList.remove('input-focused');
+            
             if (event.target.tagName.toLowerCase() === 'li') {
                 const questionText = event.target.textContent;
                 const faqItems = document.querySelectorAll('.collapsible-content .accordion__title');
 
                 faqItems.forEach(item => {
-                    if (item.textContent === questionText) {
+                    if (item.querySelector('span').textContent === questionText) {
                         // open the accordion if it's not already open
                         const accordionContent = item.closest('details');
                         if (accordionContent && !accordionContent.hasAttribute('open')) {
