@@ -252,13 +252,23 @@
             "brand_logo": "shopify://shop_images/MLILY.png",
             "url": ""
           }
+        },
+        "item_fNtzGg": {
+          "type": "item",
+          "name": "Sealy",
+          "settings": {
+            "image": "shopify://shop_images/Sealy_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/Sealy_dd9f9ad5-0eda-491c-9ff3-7692d5604d09.png",
+            "url": ""
+          }
         }
       },
       "block_order": [
         "item_9w6HFN",
         "item_gYUmMD",
         "item_HaQqQG",
-        "item_H9Rgnh"
+        "item_H9Rgnh",
+        "item_fNtzGg"
       ],
       "name": "Discover Brand",
       "settings": {
