@@ -214,6 +214,39 @@
         "background_color": ""
       }
     },
+    "widget_discover_brands_xzQzxy": {
+      "type": "widget-discover-brands",
+      "blocks": {
+        "item_9w6HFN": {
+          "type": "item",
+          "name": "Sleep Mor",
+          "settings": {
+            "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/SleepMor_1_f2d25597-5ae9-4e4d-9159-029619d2ca2b.png",
+            "url": ""
+          }
+        },
+        "item_HaQqQG": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/SleepMor_1_f2d25597-5ae9-4e4d-9159-029619d2ca2b.png",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_9w6HFN",
+        "item_HaQqQG"
+      ],
+      "name": "Discover Brand",
+      "settings": {
+        "heading": "Discover Brand BY STYLE",
+        "slides_per_view_pc": 4,
+        "heading_size": 30,
+        "alignment": "center"
+      }
+    },
     "collection_widget_more_explore1_btDyFU": {
       "type": "collection-widget-more-explore1",
       "blocks": {
@@ -1182,6 +1215,7 @@
     "main_collection_product_grid_new1_yhAcpX",
     "newsletter_YY9XPQ",
     "collection_banner_gTdtHy",
+    "widget_discover_brands_xzQzxy",
     "collection_widget_more_explore1_btDyFU",
     "collection_image_with_text_FzXTbK",
     "collection_category_4EwbFt",
