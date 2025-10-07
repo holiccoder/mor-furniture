@@ -224,9 +224,29 @@
       "name": "Delivery Description",
       "settings": {
         "padding_top": 110,
-        "padding_bottom": 90,
+        "padding_bottom": 0,
         "mobile_padding_top": 100,
         "mobile_padding_bottom": 60
+      }
+    },
+    "delivery_table_kJfFke": {
+      "type": "delivery-table",
+      "blocks": {
+        "table_x9c3W6": {
+          "type": "table",
+          "settings": {
+            "table_head": "Plan|Minimum Purchase",
+            "table_content": "6 Months Fixed APR|$300+"
+          }
+        }
+      },
+      "block_order": [
+        "table_x9c3W6"
+      ],
+      "name": "Delivery Table",
+      "settings": {
+        "title": "Delivery Table",
+        "subtitle": "Delivery Table"
       }
     },
     "delivery_divider_YcNCCw": {
@@ -248,6 +268,7 @@
     "delivery_image_with_text_YLHHHM",
     "delivery_small_banner_MQjFYT",
     "delivery_description_RnhtNH",
+    "delivery_table_kJfFke",
     "delivery_divider_YcNCCw"
   ]
 }
