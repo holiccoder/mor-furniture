@@ -283,19 +283,6 @@
         "heading": "Shop Your Perfect Mattress"
       }
     },
-    "image_banner_easy_XiqRtR": {
-      "type": "image-banner-easy",
-      "disabled": true,
-      "name": "Stearns Fall Banner",
-      "settings": {
-        "link_to_sub_nav": "",
-        "image": "shopify://shop_images/42895-01-SF_MOR_Furniture_FSE_HP_Banners_Aug25_1800x750_A_01.jpg",
-        "full_width": true,
-        "desktop_content_position": "middle-center",
-        "desktop_content_alignment": "center",
-        "color_scheme": ""
-      }
-    },
     "collection_image_with_text_FzXTbK": {
       "type": "collection-image-with-text",
       "blocks": {
@@ -438,7 +425,7 @@
         "heading_KxQ6U6": {
           "type": "heading",
           "settings": {
-            "heading": "Living Room",
+            "heading": "",
             "heading_size": 58,
             "mobile_heading_size": 46
           }
@@ -1131,7 +1118,6 @@
     "collection_banner_gTdtHy",
     "widget_discover_brands_xzQzxy",
     "collection_widget_more_explore1_btDyFU",
-    "image_banner_easy_XiqRtR",
     "collection_image_with_text_FzXTbK",
     "collection_category_4EwbFt",
     "collection_product_gallery_Ji79GT",
