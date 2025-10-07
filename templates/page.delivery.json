@@ -235,7 +235,7 @@
         "table_x9c3W6": {
           "type": "table",
           "settings": {
-            "table_head": "Distance from Warehouse|Surcharges",
+            "table_head": "Order Subtotal|Delivery Fee",
             "table_content": "61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,"
           }
         }
