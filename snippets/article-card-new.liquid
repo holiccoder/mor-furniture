@@ -75,15 +75,15 @@
         {%- endif -%}
         <div class="card__content">
           <div class="card__information">
+            {%- if show_date -%}
+              <div class="circle-divider">{{ article.published_at | time_tag: format: 'date' }}</div>
+            {%- endif -%}
             <h3 class="card__heading{% if show_excerpt %} h2{% endif %}">
               <a href="{{ article.url }}" class="full-unstyled-link">
                 {{ article.title | truncate: 50 | escape }}
               </a>
             </h3>
             <div class="article-card__info caption-with-letter-spacing h5">
-              {%- if show_date -%}
-                <span class="circle-divider">{{ article.published_at | time_tag: format: 'date' }}</span>
-              {%- endif -%}
               {%- if show_author -%}
                 <span>{{ article.author }}</span>
               {%- endif -%}
@@ -114,15 +114,15 @@
       </div>
       <div class="card__content">
         <div class="card__information">
+          {%- if show_date -%}
+            <div class="article-date">{{ article.published_at | time_tag: format: 'date' }}</div>
+          {%- endif -%}
           <h3 class="card__heading{% if show_excerpt %} h2{% endif %}">
             <a href="{{ article.url }}" class="full-unstyled-link">
               {{ article.title | truncate: 50 | escape }}
             </a>
           </h3>
           <div class="article-card__info caption-with-letter-spacing h5">
-            {%- if show_date -%}
-              <span class="circle-divider">{{ article.published_at | time_tag: format: 'date' }}</span>
-            {%- endif -%}
             {%- if show_author -%}
               <span>{{ article.author }}</span>
             {%- endif -%}

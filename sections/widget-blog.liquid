@@ -80,6 +80,10 @@
       padding-top: {{ section.settings.padding_top }}px;
       padding-bottom: {{ section.settings.padding_bottom }}px;
     }
+
+    {% if section.settings.hide_on_desktop %}
+      .section-{{ section.id }} { display: none; }
+    {% endif %}
   }
   .widget-blog .swiper:not(.swiper-initialized) .swiper-slide {
     width: calc(25% - 12px);
@@ -174,6 +178,12 @@
         "id": "heading", 
         "label": "Heading",
         "default": "Recent Blog BY STYLE"
+      },
+      {
+        "type": "checkbox",
+        "id": "hide_on_desktop",
+        "label": "Hide on desktop",
+        "default": false
       },
       {
         "type": "color",
