@@ -402,7 +402,7 @@
           "type": "category",
           "settings": {
             "title": "Sheets & Pillowcases",
-            "image": "shopify://shop_images/Naareman_Tbl_Lamp.png",
+            "image": "shopify://shop_images/SleepMor_Sheets_mattress.png",
             "url": ""
           }
         }
@@ -721,7 +721,7 @@
         "button_KqgXwB": {
           "type": "button",
           "settings": {
-            "button_text": "Shop Recliners",
+            "button_text": "",
             "button_link": "shopify://collections/living-room-recliners"
           }
         }
@@ -734,7 +734,7 @@
       "name": "New Collection Banner",
       "settings": {
         "full_width": false,
-        "image": "shopify://shop_images/Boyington_2_Power_Sofa_in_Black_Styled_Angled_1.jpg",
+        "image": "shopify://shop_images/MattressBanner_Desktop.jpg",
         "image_mobile": "shopify://shop_images/Boyington_2_Power_Sofa_in_Black_Styled_Angled_1.jpg",
         "pc_height": 320,
         "mobile_height": 540,
