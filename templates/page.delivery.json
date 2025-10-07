@@ -174,22 +174,19 @@
         "description_TK8CR8": {
           "type": "description",
           "settings": {
-            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
-            "discription_icon": "shopify://shop_images/Group_1321317347.png"
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>"
           }
         },
         "description_U93MPk": {
           "type": "description",
           "settings": {
-            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
-            "discription_icon": "shopify://shop_images/Group.png"
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>"
           }
         },
         "description_bygKeQ": {
           "type": "description",
           "settings": {
-            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
-            "discription_icon": "shopify://shop_images/Group_1321317349.png"
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>"
           }
         }
       },
