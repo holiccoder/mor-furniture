@@ -18,6 +18,47 @@
         "blog_banner_subtitle": "From design to buying tips, Mor Furniture help you design, decorate, clean,and maximize functionality in every room."
       }
     },
+    "lasted_blogs_NtM4dn": {
+      "type": "lasted-blogs",
+      "blocks": {
+        "blog_WHwbpY": {
+          "type": "blog",
+          "settings": {
+            "article": "news/bbb",
+            "article_image": "shopify://shop_images/29278d029ac6a025f3b6a90b0c9aeb4be8b13d0f.jpg",
+            "subtitle": "Progressively incentivize cooperative systems through technically sound functionalities. The credibly productivate seamless data.",
+            "tag": ""
+          }
+        },
+        "blog_UWNKJU": {
+          "type": "blog",
+          "settings": {
+            "article": "news/bbb",
+            "article_image": "shopify://shop_images/29278d029ac6a025f3b6a90b0c9aeb4be8b13d0f.jpg",
+            "subtitle": "Progressively incentivize cooperative systems through technically sound functionalities. The credibly productivate seamless data.",
+            "tag": ""
+          }
+        },
+        "blog_c6byq3": {
+          "type": "blog",
+          "settings": {
+            "article": "news/bbb",
+            "article_image": "shopify://shop_images/29278d029ac6a025f3b6a90b0c9aeb4be8b13d0f.jpg",
+            "subtitle": "Progressively incentivize cooperative systems through technically sound functionalities. The credibly productivate seamless data.",
+            "tag": ""
+          }
+        }
+      },
+      "block_order": [
+        "blog_WHwbpY",
+        "blog_UWNKJU",
+        "blog_c6byq3"
+      ],
+      "name": "Latest Blogs",
+      "settings": {
+        "title": "Our Lasted Blogs"
+      }
+    },
     "main": {
       "type": "main-blog",
       "settings": {
@@ -33,6 +74,7 @@
   },
   "order": [
     "blog_banner_k79aUM",
+    "lasted_blogs_NtM4dn",
     "main"
   ]
 }
