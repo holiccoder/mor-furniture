@@ -265,8 +265,28 @@
       ],
       "name": "Delivery Table",
       "settings": {
-        "title": "White Glove Delivery Fees",
-        "subtitle": "For addresses within 60 miles of our warehouse or showroom"
+        "title": "Extended Delivery Area Surcharges",
+        "subtitle": "If you live beyond 60 miles from our warehouse, a mileage-based surcharge will be added to your standard delivery fee."
+      }
+    },
+    "delivery_table_C8dPDT": {
+      "type": "delivery-table",
+      "blocks": {
+        "table_JPidEY": {
+          "type": "table",
+          "settings": {
+            "table_head": "Distance from Warehouse|Surcharges",
+            "table_content": "61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,"
+          }
+        }
+      },
+      "block_order": [
+        "table_JPidEY"
+      ],
+      "name": "Delivery Table",
+      "settings": {
+        "title": "Extended Delivery Area Surcharges",
+        "subtitle": "If you live beyond 60 miles from our warehouse, a mileage-based surcharge will be added to your standard delivery fee."
       }
     },
     "delivery_divider_YcNCCw": {
@@ -290,6 +310,7 @@
     "delivery_description_RnhtNH",
     "delivery_table_kJfFke",
     "delivery_table_ERPLzf",
+    "delivery_table_C8dPDT",
     "delivery_divider_YcNCCw"
   ]
 }
