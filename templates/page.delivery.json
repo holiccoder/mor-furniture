@@ -275,7 +275,7 @@
         "table_JPidEY": {
           "type": "table",
           "settings": {
-            "table_head": "Distance from Warehouse|Surcharges",
+            "table_head": "Distance from Showroom|Surcharge",
             "table_content": "61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,"
           }
         }
