@@ -378,7 +378,7 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
-            "title": "Buffet, Hutches & Sideboards",
+            "title": "Dining Decor",
             "url": ""
           }
         },
@@ -706,23 +706,25 @@
         "column_w3CWec": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/e373f919a964d7c488ae187eae859cac74fcf0aa.png",
+            "image": "shopify://shop_images/GIA_ROUND_DINING_TABLE_2_STOOLS_NEW_CLASSIC_DARK_BROWN_5_DiningRoom.png",
             "title": "2 Seats Dining Sets",
             "url": ""
           }
         },
         "column_JTbiGt": {
           "type": "column",
+          "name": "4 Seats",
           "settings": {
-            "image": "shopify://shop_images/66f9192161a87607622edec8e88ba3a216418042.png",
+            "image": "shopify://shop_images/BAY_CREEK_DINING_TABLE_4_CHAIRS_MAGNUSSEN_TOASTED_NUTMEG_V-BACK_9_diningroom.png",
             "title": "4 Seat Dining Sets",
             "url": ""
           }
         },
         "column_F67p7f": {
           "type": "column",
+          "name": "6 seats",
           "settings": {
-            "image": "shopify://shop_images/db88089b46628ef11d7bc7554b872de3b65dca1d.png",
+            "image": "shopify://shop_images/Meadow_Dining_Table_4_Chairs_Bench_In_Brown_dining.png",
             "title": "6 Seat Dining Sets",
             "url": ""
           }
