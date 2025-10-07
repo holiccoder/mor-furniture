@@ -249,6 +249,26 @@
         "subtitle": "For addresses within 60 miles of our warehouse or showroom"
       }
     },
+    "delivery_table_ERPLzf": {
+      "type": "delivery-table",
+      "blocks": {
+        "table_xcchMi": {
+          "type": "table",
+          "settings": {
+            "table_head": "Distance from Warehouse|Surcharges",
+            "table_content": "61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,"
+          }
+        }
+      },
+      "block_order": [
+        "table_xcchMi"
+      ],
+      "name": "Delivery Table",
+      "settings": {
+        "title": "White Glove Delivery Fees",
+        "subtitle": "For addresses within 60 miles of our warehouse or showroom"
+      }
+    },
     "delivery_divider_YcNCCw": {
       "type": "delivery-divider",
       "name": "Delivery Divider",
@@ -269,6 +289,7 @@
     "delivery_small_banner_MQjFYT",
     "delivery_description_RnhtNH",
     "delivery_table_kJfFke",
+    "delivery_table_ERPLzf",
     "delivery_divider_YcNCCw"
   ]
 }
