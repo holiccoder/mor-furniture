@@ -129,6 +129,13 @@
             "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
             "discription_icon": "shopify://shop_images/Group_1321317349.png"
           }
+        },
+        "description_hm4RAT": {
+          "type": "description",
+          "settings": {
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317349.png"
+          }
         }
       },
       "block_order": [
@@ -136,7 +143,8 @@
         "subtitle_WjD9N7",
         "description_NiY3EC",
         "description_JfGVYw",
-        "description_YyHE3b"
+        "description_YyHE3b",
+        "description_hm4RAT"
       ],
       "name": "Delivery Image With Text",
       "settings": {
