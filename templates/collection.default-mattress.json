@@ -226,22 +226,43 @@
             "url": ""
           }
         },
+        "item_gYUmMD": {
+          "type": "item",
+          "name": "Tempur-Pedic",
+          "settings": {
+            "image": "shopify://shop_images/Tempur_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/Tempur-Pedic.png",
+            "url": ""
+          }
+        },
         "item_HaQqQG": {
           "type": "item",
+          "name": "Mlily",
           "settings": {
-            "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/SleepMor_1_f2d25597-5ae9-4e4d-9159-029619d2ca2b.png",
+            "image": "shopify://shop_images/Mlily_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/MLILY.png",
+            "url": ""
+          }
+        },
+        "item_H9Rgnh": {
+          "type": "item",
+          "name": "StearnsFoster",
+          "settings": {
+            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/MLILY.png",
             "url": ""
           }
         }
       },
       "block_order": [
         "item_9w6HFN",
-        "item_HaQqQG"
+        "item_gYUmMD",
+        "item_HaQqQG",
+        "item_H9Rgnh"
       ],
       "name": "Discover Brand",
       "settings": {
-        "heading": "Discover Brand BY STYLE",
+        "heading": "Shop Your Perfect Mattress",
         "slides_per_view_pc": 4,
         "heading_size": 30,
         "alignment": "center"
@@ -307,6 +328,7 @@
         "item_ExCkiU",
         "item_LkcwMb"
       ],
+      "disabled": true,
       "name": "Shop Your Perfect Bedroom",
       "settings": {
         "heading": "Shop Your Perfect Mattress"
