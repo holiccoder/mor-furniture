@@ -1,0 +1,98 @@
+{% style %}
+  .delivery-small-banner {
+    height: 440px;
+    background: #35454e;
+    position: relative;
+  }
+  .delivery-small-banner__title {
+    color: #fff;
+    font-family: Aleo;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 140%; /* 56px */
+    margin-top: 0;
+    margin-bottom: 24px;
+  }
+  .delivery-small-banner__subtitle {
+    color: #fff;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 140%; /* 22.4px */
+    margin: 0;
+  }
+  .delivery-small-banner__image {
+    height: 384px;
+    position: absolute;
+    right: 0;
+    top: 38px;
+  }
+  .delivery-small-banner__content {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 2;
+  }
+  @media screen and (max-width: 768px) {
+    .delivery-small-banner {
+      height: 273px;
+    }
+    .delivery-small-banner__image {
+      height: 217px;
+    }
+    .delivery-small-banner__title {
+      font-size: 28px;
+      width: 70vw;
+    }
+    .delivery-small-banner__content {
+      left: 52px;
+      top: 50%;
+      transform: translate(0, -50%);
+      text-align: left;
+      width: auto;
+    }
+    .delivery-small-banner__subtitle {
+      font-size: 18px;
+      width: 47.067vw;
+      font-weight: 400;
+    }
+  }
+{% endstyle %}
+<div class="delivery-small-banner">
+  <img
+    src="https://cdn.shopify.com/s/files/1/0701/9079/2894/files/noun-address-6016705_1_2x_e568c3e2-fafa-4fc2-990d-024c386fc464_430x.png?v=1759732652#"
+    class="delivery-small-banner__image"
+    width="auto"
+    height="auto"
+  >
+  <div class="delivery-small-banner__content">
+    <h2 class="delivery-small-banner__title">{{ section.settings.title }}</h2>
+    <p class="delivery-small-banner__subtitle">{{ section.settings.subtitle }}</p>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Delivery Small Banner",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Delivery Small Banner"
+    }
+  ]
+}
+{% endschema %}

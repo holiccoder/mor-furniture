@@ -1,0 +1,248 @@
+{% style %}
+      .delivery-card {
+        margin-bottom: 100px;
+      }
+
+      .delivery-card__container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .delivery-card__item {
+        background: #FFFFFF;
+        border-radius: 10px;
+        padding: 50px 0 64px 0;
+        text-align: center;
+        box-shadow: 2px 2px 6.2px 0 rgba(0, 0, 0, 0.08);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .delivery-card__item:hover {
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+      }
+
+      .delivery-card__icon {
+        width: 68px;
+        height: 68px;
+        margin-bottom: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .delivery-card__icon svg {
+        width: 100%;
+        height: 100%;
+        fill: #537075;
+      }
+
+      .delivery-card__icon img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+
+      .delivery-card__title {
+        color: var(--Color, #434341);
+          text-align: center;
+          font-family: Figtree;
+          font-size: 20px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: 30px; /* 150% */
+          max-width: 253px;
+          margin: 0 auto 17px auto;
+      }
+
+      .delivery-card__subtitle {
+        color: var(--Color, #434341);
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 30px;
+        margin: 0 0 16px 0;
+      }
+
+      .delivery-card__link {
+          color: var(--Color, #434341);
+            font-family: Rubik;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 30px; /* 187.5% */
+            text-decoration-line: underline;
+            text-decoration-style: solid;
+            text-decoration-skip-ink: none;
+            text-decoration-thickness: auto;
+            text-underline-offset: auto;
+            text-underline-position: from-font;
+      }
+
+      .delivery-card__link:hover {
+        color: #35454E;
+      }
+
+      .delivery-card__link::after {
+        content: '>';
+        font-size: 18px;
+      }
+
+      @media screen and (max-width: 768px) {
+        .delivery-card__container {
+          gap: 16px;
+        }
+        .delivery-card__item {
+          padding: 40px 30px;
+        }
+
+        .delivery-card__icon {
+          width: 60px;
+          height: 60px;
+          margin-bottom: 24px;
+        }
+
+        .delivery-card__title {
+          font-size: 18px;
+          min-height: auto;
+        }
+
+        .delivery-card__subtitle {
+          font-size: 14px;
+        }
+
+        .delivery-card__link {
+          font-size: 14px;
+        }
+      }
+{% endstyle %}
+
+<div class="delivery-card">
+  <div class="page-width">
+    <div class="delivery-card__container">
+      {% for block in section.blocks %}
+        <div class="delivery-card__item" {{ block.shopify_attributes }}>
+          {% if block.settings.icon != blank %}
+            <div class="delivery-card__icon">
+              {{
+                block.settings.icon
+                | image_url: width: 160
+                | image_tag: loading: 'lazy', sizes: '80px', widths: '160'
+              }}
+            </div>
+          {% elsif block.settings.icon_svg != blank %}
+            <div class="delivery-card__icon">
+              {{ block.settings.icon_svg }}
+            </div>
+          {% else %}
+            <div class="delivery-card__icon">
+              {% case forloop.index %}
+                {% when 1 %}
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M12 6v3l4-4-4-4v3c-4.42 0-8 3.58-8 8 0 1.57.46 3.03 1.24 4.26L6.7 14.8c-.45-.83-.7-1.79-.7-2.8 0-3.31 2.69-6 6-6zm6.76 1.74L17.3 9.2c.44.84.7 1.79.7 2.8 0 3.31-2.69 6-6 6v-3l-4 4 4 4v-3c4.42 0 8-3.58 8-8 0-1.57-.46-3.03-1.24-4.26z"/>
+                  </svg>
+                {% when 2 %}
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                  </svg>
+              {% endcase %}
+            </div>
+          {% endif %}
+
+          {% if block.settings.title != blank %}
+            <h3 class="delivery-card__title">{{ block.settings.title }}</h3>
+          {% endif %}
+
+          {% if block.settings.subtitle != blank %}
+            <p class="delivery-card__subtitle">{{ block.settings.subtitle }}</p>
+          {% endif %}
+
+          {% if block.settings.link_text != blank and block.settings.link_url != blank %}
+            <a href="{{ block.settings.link_url }}" class="delivery-card__link">
+              {{ block.settings.link_text }}
+            </a>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Delivery Card",
+  "settings": [
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Card",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon Image"
+        },
+        {
+          "type": "html",
+          "id": "icon_svg",
+          "label": "Icon SVG",
+          "info": "Optional: Use custom SVG code if no image is provided"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Card Title"
+        },
+        {
+          "type": "textarea",
+          "id": "subtitle",
+          "label": "Subtitle",
+          "default": "Card subtitle text"
+        },
+        {
+          "type": "text",
+          "id": "link_text",
+          "label": "Link Text",
+          "default": "Learn More"
+        },
+        {
+          "type": "url",
+          "id": "link_url",
+          "label": "Link URL"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Delivery Card",
+      "blocks": [
+        {
+          "type": "card",
+          "settings": {
+            "title": "Do you have open orders you want to update?",
+            "subtitle": "Schedule/Change Delivery Window",
+            "link_text": "Update",
+            "link_url": "/account"
+          }
+        },
+        {
+          "type": "card",
+          "settings": {
+            "title": "Want to shop in-person first?",
+            "subtitle": "Find A Store Near You",
+            "link_text": "Store Locations",
+            "link_url": "/pages/stores"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

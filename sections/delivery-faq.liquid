@@ -1,0 +1,229 @@
+{% style %}
+  .delivery-faq {
+    margin-bottom: 140px;
+  }
+
+  .delivery-faq__title {
+    color: var(--2, #35454e);
+    text-align: center;
+    font-family: Aleo;
+    font-size: 42px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin: 0 0 44px 0;
+  }
+
+  .delivery-faq__item {
+    background: #ffffff;
+    margin-bottom: 6px;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .delivery-faq__item details {
+    border: none;
+  }
+
+  .delivery-faq__item summary {
+    padding: 18px 38px;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.5;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 4px 4px 0 0;
+    color: #434341;
+  }
+
+  .delivery-faq__item summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .delivery-faq__item summary::after {
+    content: '+';
+    font-size: 24px;
+    font-weight: 400;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+  }
+  .delivery-faq__item:has(details[open]) {
+    margin-bottom: 16px;
+  }
+  .delivery-faq__item details[open] summary {
+    background: var(--2-2, #537075);
+    color: white;
+  }
+
+  .delivery-faq__item details[open] summary::after {
+    content: '−';
+    transform: rotate(0deg);
+  }
+
+  .delivery-faq__content {
+    background: white;
+    padding: 18px 38px;
+    color: var(--Color, #434341);
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  }
+
+  .delivery-faq__content p {
+    margin: 0 0 16px 0;
+  }
+
+  .delivery-faq__content p:last-child {
+    margin-bottom: 0;
+  }
+
+  .delivery-faq__content ol,
+  .delivery-faq__content ul {
+    margin: 16px 0;
+    padding-left: 24px;
+  }
+
+  .delivery-faq__content li {
+    margin-bottom: 12px;
+  }
+
+  .delivery-faq__content li:last-child {
+    margin-bottom: 0;
+  }
+
+  .delivery-faq__content strong {
+    font-weight: 600;
+  }
+
+  @media screen and (max-width: 768px) {
+    .delivery-faq__title {
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .delivery-faq__item summary {
+      padding: 16px 20px;
+      font-size: 14px;
+    }
+
+    .delivery-faq__item summary::after {
+      font-size: 20px;
+    }
+
+    .delivery-faq__content {
+      padding: 24px 20px;
+      font-size: 13px;
+      line-height: 22px;
+    }
+  }
+{% endstyle %}
+
+<div class="delivery-faq">
+  <div class="page-width">
+    {% if section.settings.title != blank %}
+      <h2 class="delivery-faq__title">{{ section.settings.title }}</h2>
+    {% endif %}
+
+    <div class="delivery-faq__container">
+      {% for block in section.blocks %}
+        <div class="delivery-faq__item" {{ block.shopify_attributes }}>
+          <details
+            {% if block.settings.open_by_default %}
+              open
+            {% endif %}
+          >
+            <summary>
+              {{ block.settings.question }}
+            </summary>
+            <div class="delivery-faq__content">
+              {{ block.settings.answer }}
+            </div>
+          </details>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Delivery FAQ",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Policies And Services"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "faq_item",
+      "name": "FAQ Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question",
+          "default": "Question title"
+        },
+        {
+          "type": "richtext",
+          "id": "answer",
+          "label": "Answer",
+          "default": "<p>Answer content goes here.</p>"
+        },
+        {
+          "type": "checkbox",
+          "id": "open_by_default",
+          "label": "Open by default",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Delivery FAQ",
+      "blocks": [
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "1. What Is Your Return Policy?",
+            "answer": "<p>If the item(s) you chose from Mor do not meet your needs or you simply change your mind, Mor has you covered! Reselecting, returning, or refunding your items is as easy as 1-2-3:</p><p>1. Notify Mor within 48 hours of receiving your item(s) to begin the process. Beyond the initial 48 hours Mor will not be able to accommodate a reselection, return and refund.</p><p>2. A Mor associate will help you with your reselection or return request. The product being returned must be returned to Mor within a brief and reasonable time frame (7 days or as) and be in comparable condition as you received it; in the event the items you reselect are not readily available you may end up with an \"empty room\" until the new items arrive.</p><p>3. After we review the products' condition (if no items appear to be used or damaged) Mor will be unable to provide a credit or refund and receiving the item(s) back into our inventory. Mor will process any refunds due back to your original form of payment less any delivery fees paid to the contract delivery service.)</p><p><strong>Now there are a few rules we need to follow:</strong></p><p>1. Items must be returned to the location from which they were picked up or delivered out of.</p><p>2. If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p><p>3. The item(s) being exchanged must be returned to Mor in the same condition in which they were picked up or delivered. No exchanges or refunds can be given for items that have been damaged or soiled while in your possession.</p><p>4. This offer does not apply to floor samples, custom order items, mattresses or bases.</p><p>Refunds or exchanges are only allowed during the initial 48 hours after delivery. For longer term manufacture warranties, Mor will continue to assist you for the duration of the warranty.</p><p>2. If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p><p>3. The item(s) being exchanged must be returned to Mor in the same condition in which they were picked up or delivered. No exchanges or refunds can be given for items that have been damaged or soiled while in your possession.</p>",
+            "open_by_default": true
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "2. When Can I Expect A Refund For A Cancelled Item?",
+            "answer": "<p>Refund information will be provided here.</p>",
+            "open_by_default": false
+          }
+        },
+        {
+          "type": "faq_item",
+          "settings": {
+            "question": "3. Does My Furniture Come With A Warranty?",
+            "answer": "<p>Warranty information will be provided here.</p>",
+            "open_by_default": false
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
