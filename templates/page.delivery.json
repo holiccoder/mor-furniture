@@ -362,6 +362,39 @@
         "margin-top": 80,
         "margin-bottom": 0
       }
+    },
+    "delivery_card_4UEfiB": {
+      "type": "delivery-card",
+      "blocks": {
+        "card_8Ycqh3": {
+          "type": "card",
+          "settings": {
+            "icon": "shopify://shop_images/Vector_Stroke_1.png",
+            "icon_svg": "",
+            "title": "Do you have open orders you want to update?",
+            "subtitle": "Schedule/Change Delivery Window",
+            "link_text": "Update",
+            "link_url": "/account"
+          }
+        },
+        "card_6UDAbx": {
+          "type": "card",
+          "settings": {
+            "icon": "shopify://shop_images/Frame_1321317237.png",
+            "icon_svg": "",
+            "title": "Want to shop in-person first?",
+            "subtitle": "Find A Store Near You",
+            "link_text": "Store Locations",
+            "link_url": "/pages/stores"
+          }
+        }
+      },
+      "block_order": [
+        "card_8Ycqh3",
+        "card_6UDAbx"
+      ],
+      "name": "Delivery Card",
+      "settings": {}
     }
   },
   "order": [
@@ -377,6 +410,7 @@
     "delivery_table_C8dPDT",
     "delivery_image_with_text_QFejjD",
     "delivery_prepare_step_dEeifb",
-    "delivery_divider_YcNCCw"
+    "delivery_divider_YcNCCw",
+    "delivery_card_4UEfiB"
   ]
 }
