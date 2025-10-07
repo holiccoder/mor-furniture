@@ -460,7 +460,7 @@
           "type": "card",
           "settings": {
             "image": "shopify://shop_images/a9cf8785ec8849ed749fb7f6065c883f7de0c0f1.png",
-            "title": "MOVABLE",
+            "title": "Immersive Sound",
             "description": "Lightweight pieces make switchingup your space easier than everNo tools required"
           }
         },
@@ -468,7 +468,7 @@
           "type": "card",
           "settings": {
             "image": "shopify://shop_images/35933815c9e145a5266dfb16929e75bb7f8577b7.png",
-            "title": "MOVABLE",
+            "title": "Sleeper Sofas",
             "description": "Lightweight pieces make switchingup your space easier than everNo tools required"
           }
         },
@@ -1023,7 +1023,8 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
+        "link_position": "bottom"
       }
     },
     "collection_widget_more_explore_BNKreW": {
