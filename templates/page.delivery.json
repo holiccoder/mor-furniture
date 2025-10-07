@@ -112,7 +112,7 @@
         "description_NiY3EC": {
           "type": "description",
           "settings": {
-            "text": "<p>Your item(s) will be delivered to your doorstep on the scheduled day<em><strong>.</strong></em><em>Not recommended for larger items.</em></p>",
+            "text": "<p>Your item(s) will be delivered to your doorstep on the scheduled day<em><strong>. </strong></em><em>Not recommended for larger items.</em></p>",
             "discription_icon": "shopify://shop_images/Group_1321317347.png"
           }
         },
@@ -127,7 +127,7 @@
           "type": "description",
           "disabled": true,
           "settings": {
-            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "text": "<p>ltems will be delivered into your home on the scheduled day and time. A signature is required.</p>",
             "discription_icon": "shopify://shop_images/Group_1321317349.png"
           }
         },
