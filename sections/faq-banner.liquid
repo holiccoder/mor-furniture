@@ -1,0 +1,56 @@
+{{ 'faq.css' | asset_url | stylesheet_tag }}
+
+<div class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    <img src="{{ section.settings.faq_banner_image | img_url: 'master' }}" 
+        alt="FAQ Banner" 
+        class="faq-banner-image"
+        loading="lazy"
+        width="100%"
+        height="auto"
+    >
+        <div class="faq-banner-content">
+            <h1 class="faq-banner-title">{{ section.settings.faq_banner_title }}</h1>
+            <div class="faq-banner-subtitle medium:hide">{{ section.settings.faq_banner_subtitle }}</div>
+            <div class="faq-search-bar">
+                <div class="faq-input-wrapper">
+                    <input type="text" class="faq-search-input">
+                    <label for="faq-search-input" class="faq-search-icon">
+                        {{ 'icon-search.svg' | inline_asset_content }}
+                        <span>Search for anything…</span>
+                    </label>
+                    <div class="search-results">
+                        <ul class="results-list">
+                            <li class="result-item">How do I track my order?</li>
+                            <li class="result-item">Can I change or cancel my order?</li>
+                            <li class="result-item">What is your return policy?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+</div>
+{% schema %}
+ {
+    "name": "FAQ Banner",
+    "class": "faq-banner",
+    "settings": [{
+        "type": "image_picker",
+        "id": "faq_banner_image",
+        "label": "FAQ Banner Image",
+    }, {
+        "type": "text",
+        "id": "faq_banner_title",
+        "label": "FAQ Banner Title",
+        "default": "Frequently asked questions"
+    },{
+        "type": "inline_richtext",
+        "id": "faq_banner_subtitle",
+        "label": "FAQ Banner Subtitle",
+        "default": "Let us help! Choose a topic below to get started."
+    }],
+    "blocks": [ ],
+    "presets": [
+        {"name": "FAQ Banner", "category": "Banner"}
+    ],
+ }
+{% endschema %}
