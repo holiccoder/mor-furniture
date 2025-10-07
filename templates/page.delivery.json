@@ -312,6 +312,47 @@
         "margin_bottom_m": 100
       }
     },
+    "delivery_prepare_step_dEeifb": {
+      "type": "delivery-prepare-step",
+      "blocks": {
+        "step_wRCwKH": {
+          "type": "step",
+          "settings": {
+            "icon": "shopify://shop_images/Frame.png",
+            "title": "Confirm Delivery",
+            "description": "Schedule your delivery and provide access info (HOA rules, gate codes, parking)."
+          }
+        },
+        "step_ae9zjk": {
+          "type": "step",
+          "settings": {
+            "icon": "shopify://shop_images/Frame_1.png",
+            "title": "Clear Space",
+            "description": "Remove furniture/electronics from delivery area. Measure to ensure a perfect fit."
+          }
+        },
+        "step_dKaEFV": {
+          "type": "step",
+          "settings": {
+            "title": "Inspect Furniture",
+            "description": "Check for defects or damage before the team leaves. Report any issues within 48 hours."
+          }
+        }
+      },
+      "block_order": [
+        "step_wRCwKH",
+        "step_ae9zjk",
+        "step_dKaEFV"
+      ],
+      "name": "Delivery Prepare Step",
+      "settings": {
+        "title": "Prepare For White Glove Delivery",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_m": 60,
+        "padding_bottom_m": 60
+      }
+    },
     "delivery_divider_YcNCCw": {
       "type": "delivery-divider",
       "name": "Delivery Divider",
@@ -335,6 +376,7 @@
     "delivery_table_ERPLzf",
     "delivery_table_C8dPDT",
     "delivery_image_with_text_QFejjD",
+    "delivery_prepare_step_dEeifb",
     "delivery_divider_YcNCCw"
   ]
 }
