@@ -50,28 +50,32 @@
           "type": "nav",
           "settings": {
             "nav_id": "",
-            "nav_title": "Payment Options"
+            "nav_title": "Payment Options",
+            "nav_icon": "shopify://shop_images/Frame_1321317241.png"
           }
         },
         "nav_DFdJ8n": {
           "type": "nav",
           "settings": {
             "nav_id": "",
-            "nav_title": "Shipping& Delivery"
+            "nav_title": "Shipping& Delivery",
+            "nav_icon": "shopify://shop_images/Vector_Stroke_a23fee48-0176-4782-b0a9-a5c1e66bc62b.png"
           }
         },
         "nav_JgJizA": {
           "type": "nav",
           "settings": {
             "nav_id": "",
-            "nav_title": "Return Policy"
+            "nav_title": "Return Policy",
+            "nav_icon": "shopify://shop_images/Vector_Stroke_1.png"
           }
         },
         "nav_fATEL8": {
           "type": "nav",
           "settings": {
             "nav_id": "",
-            "nav_title": "Find a Store"
+            "nav_title": "Find a Store",
+            "nav_icon": "shopify://shop_images/Vector_Stroke_2.png"
           }
         }
       },
