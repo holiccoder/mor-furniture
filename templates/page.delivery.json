@@ -193,14 +193,12 @@
         "margin_bottom_m": 100
       }
     },
-    "delivery_divider_YcNCCw": {
-      "type": "delivery-divider",
-      "name": "Delivery Divider",
+    "delivery_small_banner_MQjFYT": {
+      "type": "delivery-small-banner",
+      "name": "Delivery Small Banner",
       "settings": {
-        "show_device": "desktop",
-        "color": "",
-        "margin-top": 80,
-        "margin-bottom": 0
+        "title": "CHECK TO SEE IF WE DELIVER TO YOUR LOCATION",
+        "subtitle": "Enter your City, State, or Zip Code to find out if we deliver to you."
       }
     },
     "delivery_description_RnhtNH": {
@@ -230,6 +228,16 @@
         "mobile_padding_top": 30,
         "mobile_padding_bottom": 20
       }
+    },
+    "delivery_divider_YcNCCw": {
+      "type": "delivery-divider",
+      "name": "Delivery Divider",
+      "settings": {
+        "show_device": "desktop",
+        "color": "",
+        "margin-top": 80,
+        "margin-bottom": 0
+      }
     }
   },
   "order": [
@@ -238,7 +246,8 @@
     "delivery_image_with_text_caFUkj",
     "delivery_image_with_text_PLXpGE",
     "delivery_image_with_text_YLHHHM",
-    "delivery_divider_YcNCCw",
-    "delivery_description_RnhtNH"
+    "delivery_small_banner_MQjFYT",
+    "delivery_description_RnhtNH",
+    "delivery_divider_YcNCCw"
   ]
 }
