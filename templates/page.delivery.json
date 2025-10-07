@@ -306,7 +306,7 @@
       "settings": {
         "image": "shopify://shop_images/1aeed6b5ae0d01e94ce63e09cb4c290ee5b62224.jpg",
         "image_position": "left",
-        "margin_top": 100,
+        "margin_top": 0,
         "margin_bottom": 79,
         "margin_top_m": 100,
         "margin_bottom_m": 100
