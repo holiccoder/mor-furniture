@@ -156,6 +156,60 @@
         "margin_bottom_m": 100
       }
     },
+    "delivery_image_with_text_YLHHHM": {
+      "type": "delivery-image-with-text",
+      "blocks": {
+        "heading_C9m9BD": {
+          "type": "heading",
+          "settings": {
+            "title": "Free Shipping"
+          }
+        },
+        "subtitle_8Y9nEx": {
+          "type": "subtitle",
+          "settings": {
+            "title": "ASSEMBLY INCLUDED"
+          }
+        },
+        "description_TK8CR8": {
+          "type": "description",
+          "settings": {
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317347.png"
+          }
+        },
+        "description_U93MPk": {
+          "type": "description",
+          "settings": {
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "discription_icon": "shopify://shop_images/Group.png"
+          }
+        },
+        "description_bygKeQ": {
+          "type": "description",
+          "settings": {
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317349.png"
+          }
+        }
+      },
+      "block_order": [
+        "heading_C9m9BD",
+        "subtitle_8Y9nEx",
+        "description_TK8CR8",
+        "description_U93MPk",
+        "description_bygKeQ"
+      ],
+      "name": "Delivery Image With Text",
+      "settings": {
+        "image": "shopify://shop_images/2fbc016eaa5d751b546ae81d501ef97ea0c0432e.png",
+        "image_position": "left",
+        "margin_top": 100,
+        "margin_bottom": 79,
+        "margin_top_m": 100,
+        "margin_bottom_m": 100
+      }
+    },
     "delivery_divider_YcNCCw": {
       "type": "delivery-divider",
       "name": "Delivery Divider",
@@ -200,6 +254,7 @@
     "new_delivery_banner_ptUQch",
     "delivery_image_with_text_caFUkj",
     "delivery_image_with_text_PLXpGE",
+    "delivery_image_with_text_YLHHHM",
     "delivery_divider_YcNCCw",
     "delivery_description_RnhtNH"
   ]
