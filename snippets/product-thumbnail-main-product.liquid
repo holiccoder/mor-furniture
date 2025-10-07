@@ -53,31 +53,114 @@
   class="product-media-container media-type-{{ media.media_type }} media-fit-{{ media_fit }} global-media-settings gradient{% if constrain_to_viewport %} constrain-height{% endif %}"
   style="--ratio: {{ media.aspect_ratio | default: 1.0 }}; --preview-ratio: {{ media.preview_image.aspect_ratio | default: 1.0 }};"
 >
+  {%- assign extra_data = product.selected_or_first_available_variant.metafields.custom.extra_data.value -%}
+
+{%- if extra_data and extra_data.IMAGE360 == "Y" -%}
+
+{%- capture cylindo_config -%}
+    {%- if extra_data.COLOR -%}color:{{ extra_data.CYLINDO_MATERIAL_CD }}{%- endif -%}
+  {%- endcapture -%}
+  {%- assign cylindo_config = cylindo_config | strip | replace: ' ,', ',' | replace: ', ', ',' -%}
+
+  <!-- Cylindo Viewer -->
+  <cylindo-viewer 
+    id="cylindo-viewer"
+    customer-id="5057"
+    code="{{ extra_data.WEB_PRODUCT_GROUP_STACKED }}" 
+    configuration="{{ cylindo_config }}"
+  >
+    <cylindo-360></cylindo-360>
+    <cylindo-360-frame frame="8"></cylindo-360-frame>
+    <cylindo-model></cylindo-model>
+  </cylindo-viewer>
+
+  <script>
+
+     window.variantExtraData = {
+    {% for v in product.variants %}
+      "{{ v.id }}": {{ v.metafields.custom.extra_data.value | json }}{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  };
+
+
+    const initVariantObserver = () => {
+      const variantInput = document.querySelector('.product-variant-id');
+      if (!variantInput) return;
+      
+      const updateCylindo = () => {
+        const variantId = variantInput.value;
+        // Grab your product data (depends how Shopify exposes it)
+        const variantData = {{ product.variants | json }}.find(v => v.id == variantId);
+        console.log(variantData)
+        const extraData = window.variantExtraData?.[variantId];
+
+        console.log(extraData)
+
+        const viewer = document.getElementById("cylindo-viewer");
+        const cylindoKeyMap = {
+          COLOR: "color",
+          FACING: "facing",
+          ARM_STYLE: "arm_style"
+        };
+
+        let configParts = [];
+
+        for (let i = 1; i <= 3; i++) {
+          const optionValue = variantData[`option${i}`];
+          if (!optionValue) continue;
+
+          // Find which key in extraData matches this option value
+          const matchedKey = Object.keys(extraData).find(
+            key => typeof extraData[key] === "string" && extraData[key].toUpperCase() === optionValue.toUpperCase()
+          );
+
+          if (matchedKey) {
+            const cylindoKey = cylindoKeyMap[matchedKey] || matchedKey.toLowerCase();
+            let value;
+
+            // Special handling: COLOR uses CYLINDO_MATERIAL_CD as its real value
+            if (matchedKey === "COLOR" && extraData.CYLINDO_MATERIAL_CD) {
+              value = extraData.CYLINDO_MATERIAL_CD;
+            } else {
+              value = extraData[matchedKey];
+            }
+
+            configParts.push(`${cylindoKey}:${value}`);
+          }
+        }
+
+        const configString = configParts.join(",");
+        console.log("Cylindo config:", configString);
+        viewer.setAttribute("configuration", configString);
+      };
+
+  // Run once
+  updateCylindo();
+
+  // Watch for changes
+  const observer = new MutationObserver(updateCylindo);
+  observer.observe(variantInput, { attributes: true, attributeFilter: ['value'] });
+};
+
+// Re-attach whenever DOM is replaced
+const bodyObserver = new MutationObserver(() => {
+  if (document.querySelector('.product-variant-id')) {
+    initVariantObserver();
+  }
+});
+bodyObserver.observe(document.body, { childList: true, subtree: true });
+
+initVariantObserver();
+
+  </script>
+{%- else -%}
+  <!-- Default Shopify product media -->
   <product-modal-opener
     class="product__modal-opener product__modal-opener--{{ media.media_type }}"
     data-modal="#ProductMediasModal-{{ modal_id }}"
     onclick="document.querySelector('#ProductMediasModal-{{ modal_id }}').open()"
   >
-    <span
-      class="product__media-icon motion-reduce quick-add-hidden{% if media.media_type == 'image' %} product__media-icon--{{ section.settings.image_zoom }}{% endif %}"
-      aria-hidden="true"
-    >
-      {% case media.media_type %}
-        {% when 'video', 'external_video' %}
-          <span class="svg-wrapper">
-            {{- 'icon-play.svg' | inline_asset_content -}}
-          </span>
-        {% when 'model' %}
-          <span class="svg-wrapper">
-            {{- 'icon-3d-model.svg' | inline_asset_content -}}
-          </span>
-        {% else %}
-          <span class="svg-wrapper">
-            {{- 'icon-zoom.svg' | inline_asset_content -}}
-          </span>
-      {% endcase %}
-    </span>
-    {%- render 'loading-spinner' -%}
+    <!-- existing image rendering -->
     <div class="product__media media media--transparent">
       {{
         media.preview_image
@@ -89,17 +172,8 @@
           widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946'
       }}
     </div>
-    <button
-      class="product__media-toggle quick-add-hidden product__media-zoom-{{ section.settings.image_zoom }}"
-      type="button"
-      aria-haspopup="dialog"
-      data-media-id="{{ media.id }}"
-    >
-      <span class="visually-hidden">
-        {{ 'products.product.media.open_media' | t: index: position }}
-      </span>
-    </button>
   </product-modal-opener>
+{%- endif -%}
 
   {%- if media.media_type != 'image' -%}
     {%- if media.media_type == 'model' -%}
