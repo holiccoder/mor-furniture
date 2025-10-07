@@ -36,7 +36,7 @@
       ],
       "name": "New Delivery Banner",
       "settings": {
-        "image": "shopify://shop_images/8d6d989e996271fae3f8026acfd2ae10f4103f68.png",
+        "image": "shopify://shop_images/Delivery_Banner.png",
         "image_mobile": "shopify://shop_images/8d6d989e996271fae3f8026acfd2ae10f4103f68.png"
       }
     },
