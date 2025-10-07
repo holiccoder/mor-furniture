@@ -40,6 +40,44 @@
         "image_mobile": "shopify://shop_images/8d6d989e996271fae3f8026acfd2ae10f4103f68.png"
       }
     },
+    "delivery_image_with_text_caFUkj": {
+      "type": "delivery-image-with-text",
+      "blocks": {
+        "heading_rppGnG": {
+          "type": "heading",
+          "settings": {
+            "title": "Free Shipping"
+          }
+        },
+        "subtitle_6wQb8T": {
+          "type": "subtitle",
+          "settings": {
+            "title": "ASSEMBLY INCLUDED"
+          }
+        },
+        "description_PrP8fH": {
+          "type": "description",
+          "settings": {
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317347.png"
+          }
+        }
+      },
+      "block_order": [
+        "heading_rppGnG",
+        "subtitle_6wQb8T",
+        "description_PrP8fH"
+      ],
+      "name": "Delivery Image With Text",
+      "settings": {
+        "image": "shopify://shop_images/97647e6d80a189c0e5f9e4f780faedc366b9632a.jpg",
+        "image_position": "left",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_top_m": 0,
+        "margin_bottom_m": 0
+      }
+    },
     "delivery_divider_YcNCCw": {
       "type": "delivery-divider",
       "name": "Delivery Divider",
@@ -82,6 +120,7 @@
   "order": [
     "main",
     "new_delivery_banner_ptUQch",
+    "delivery_image_with_text_caFUkj",
     "delivery_divider_YcNCCw",
     "delivery_description_RnhtNH"
   ]
