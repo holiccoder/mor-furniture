@@ -80,7 +80,8 @@
     box-shadow: none;
     border-radius: 4px 4px 0 0;
 }
-.faq-banner-content input:focus + label {
+.faq-banner-content input:focus + label,
+.faq-banner-content input:not(:placeholder-shown) + label {
     display: none;
 }
 .search-results {
@@ -98,6 +99,7 @@
     z-index: 10;
 }
 
+.faq-search-bar.input-focused .search-results,
 .faq-banner-content input:focus + label + .search-results {
     display: block;
 }
