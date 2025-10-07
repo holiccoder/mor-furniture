@@ -61,12 +61,36 @@
             "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
             "discription_icon": "shopify://shop_images/Group_1321317347.png"
           }
+        },
+        "description_DFxjqM": {
+          "type": "description",
+          "settings": {
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317347.png"
+          }
+        },
+        "description_F8VJFr": {
+          "type": "description",
+          "settings": {
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317347.png"
+          }
+        },
+        "description_bpq9k8": {
+          "type": "description",
+          "settings": {
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317347.png"
+          }
         }
       },
       "block_order": [
         "heading_rppGnG",
         "subtitle_6wQb8T",
-        "description_PrP8fH"
+        "description_PrP8fH",
+        "description_DFxjqM",
+        "description_F8VJFr",
+        "description_bpq9k8"
       ],
       "name": "Delivery Image With Text",
       "settings": {
