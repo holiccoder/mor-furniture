@@ -308,7 +308,7 @@
         "image_position": "left",
         "margin_top": 0,
         "margin_bottom": 100,
-        "margin_top_m": 100,
+        "margin_top_m": 50,
         "margin_bottom_m": 100
       }
     },
