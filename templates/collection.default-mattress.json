@@ -559,6 +559,7 @@
         "column_BMaCPd",
         "column_mcarTq"
       ],
+      "disabled": true,
       "name": "Collection Column",
       "settings": {
         "column_per_row": 4
@@ -621,79 +622,6 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
-      }
-    },
-    "collection_limited_sale_B8X3Kk": {
-      "type": "collection-limited-sale",
-      "blocks": {
-        "item_GdN8rV": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
-            "title": "Transitional",
-            "url": "",
-            "label_text": ""
-          }
-        },
-        "item_HaPmJW": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
-            "title": "Modern Farmhouse",
-            "url": "",
-            "label_text": ""
-          }
-        },
-        "item_WNkf6n": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
-            "title": "Traditional",
-            "url": "",
-            "label_text": ""
-          }
-        },
-        "item_bTJLNq": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Casual.jpg",
-            "title": "Casual",
-            "url": "",
-            "label_text": ""
-          }
-        },
-        "item_zG8zgU": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
-            "title": "Glam",
-            "url": "",
-            "label_text": ""
-          }
-        },
-        "item_MhRJYQ": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Comtemp_Homepage_Desktop.jpg",
-            "title": "Contemporary",
-            "url": "",
-            "label_text": ""
-          }
-        }
-      },
-      "block_order": [
-        "item_GdN8rV",
-        "item_HaPmJW",
-        "item_WNkf6n",
-        "item_bTJLNq",
-        "item_zG8zgU",
-        "item_MhRJYQ"
-      ],
-      "disabled": true,
-      "name": "Limited Time Sales New",
-      "settings": {
-        "heading": "More Options By Style",
-        "color_scheme": ""
       }
     },
     "collection_banner_UbJzyW": {
@@ -1211,7 +1139,6 @@
     "collection_card_cwaPUA",
     "collection_column_MqcnBq",
     "collection_image_with_text_RgLyUQ",
-    "collection_limited_sale_B8X3Kk",
     "collection_banner_UbJzyW",
     "collection_column_CdDNQ3",
     "collection_image_with_text_MrpWEz",
