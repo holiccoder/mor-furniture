@@ -62,6 +62,8 @@ document.addEventListener("DOMContentLoaded", function() {
     function bindSearchedQuestionsClick() {
         const searchResultsDom = document.querySelector('.search-results .results-list');
         searchResultsDom.addEventListener('click', function(event) {
+            // hide search results
+            document.querySelector('.faq-search-bar').classList.remove('input-focused');
             if (event.target.tagName.toLowerCase() === 'li') {
                 const questionText = event.target.textContent;
                 const faqItems = document.querySelectorAll('.collapsible-content .accordion__title');
