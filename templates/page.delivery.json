@@ -357,7 +357,7 @@
       "type": "delivery-divider",
       "name": "Delivery Divider",
       "settings": {
-        "show_device": "desktop",
+        "show_device": "all",
         "color": "",
         "margin-top": 100,
         "margin-bottom": 100
