@@ -395,6 +395,44 @@
       ],
       "name": "Delivery Card",
       "settings": {}
+    },
+    "delivery_faq_p8gcCd": {
+      "type": "delivery-faq",
+      "blocks": {
+        "faq_item_cJrLBN": {
+          "type": "faq_item",
+          "settings": {
+            "question": "1. What Is Your Return Policy?",
+            "answer": "<p>If the item(s) you chose from Mor do not meet your needs or you simply change your mind, Mor has you covered! Reselecting, returning, or refunding your items is as easy as 1-2-3:</p><p>1. Notify Mor within 48 hours of receiving your item(s) to begin the process. Beyond the initial 48 hours Mor will not be able to accommodate a reselection, return and refund.</p><p>2. A Mor associate will help you with your reselection or return request. The product being returned must be returned to Mor within a brief and reasonable time frame (7 days or as) and be in comparable condition as you received it; in the event the items you reselect are not readily available you may end up with an \"empty room\" until the new items arrive.</p><p>3. After we review the products' condition (if no items appear to be used or damaged) Mor will be unable to provide a credit or refund and receiving the item(s) back into our inventory. Mor will process any refunds due back to your original form of payment less any delivery fees paid to the contract delivery service.)</p><p><strong>Now there are a few rules we need to follow:</strong></p><p>1. Items must be returned to the location from which they were picked up or delivered out of.</p><p>2. If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p><p>3. The item(s) being exchanged must be returned to Mor in the same condition in which they were picked up or delivered. No exchanges or refunds can be given for items that have been damaged or soiled while in your possession.</p><p>4. This offer does not apply to floor samples, custom order items, mattresses or bases.</p><p>Refunds or exchanges are only allowed during the initial 48 hours after delivery. For longer term manufacture warranties, Mor will continue to assist you for the duration of the warranty.</p><p>2. If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p><p>3. The item(s) being exchanged must be returned to Mor in the same condition in which they were picked up or delivered. No exchanges or refunds can be given for items that have been damaged or soiled while in your possession.</p>",
+            "open_by_default": true
+          }
+        },
+        "faq_item_LrTh6N": {
+          "type": "faq_item",
+          "settings": {
+            "question": "2. When Can I Expect A Refund For A Cancelled Item?",
+            "answer": "<p>Refund information will be provided here.</p>",
+            "open_by_default": false
+          }
+        },
+        "faq_item_n9Twjn": {
+          "type": "faq_item",
+          "settings": {
+            "question": "3. Does My Furniture Come With A Warranty?",
+            "answer": "<p>Warranty information will be provided here.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "faq_item_cJrLBN",
+        "faq_item_LrTh6N",
+        "faq_item_n9Twjn"
+      ],
+      "name": "Delivery FAQ",
+      "settings": {
+        "title": "Policies And Services"
+      }
     }
   },
   "order": [
@@ -411,6 +449,7 @@
     "delivery_image_with_text_QFejjD",
     "delivery_prepare_step_dEeifb",
     "delivery_divider_YcNCCw",
-    "delivery_card_4UEfiB"
+    "delivery_card_4UEfiB",
+    "delivery_faq_p8gcCd"
   ]
 }
