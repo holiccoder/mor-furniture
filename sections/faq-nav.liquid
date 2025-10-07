@@ -5,7 +5,7 @@
         </div>
         <ul>
             {% for block in section.blocks %}
-                <li>
+                <li class="faq-nav-item" data-nav-id="{{ block.settings.nav_id }}">
                     <span class="nav-icon-wrapper">
                         <img src="{{ block.settings.nav_icon | img_url: 'master' }}" 
                             alt="{{ block.settings.nav_title }}" 
@@ -14,7 +14,7 @@
                             width="24"
                             height="24"
                         >
-                        <a href="#{{ block.settings.nav_id }}">{{ block.settings.nav_title }}</a>
+                        <span>{{ block.settings.nav_title }}</span>
                     </span>
                 </li>
             {% endfor %}
