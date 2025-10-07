@@ -65,7 +65,7 @@
         "description_DFxjqM": {
           "type": "description",
           "settings": {
-            "text": "<p>Our expert team delivers your items right to your room of choice and handles all the assembly for you.</p>",
+            "text": "<p>Our expert team delivers your item(s) right to your room of choice and handles all the assembly for you.</p>",
             "discription_icon": "shopify://shop_images/Group.png"
           }
         },
@@ -112,19 +112,20 @@
         "description_NiY3EC": {
           "type": "description",
           "settings": {
-            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "text": "<p>Your items will arrive outside your door on the scheduled delivery day.</p>",
             "discription_icon": "shopify://shop_images/Group_1321317347.png"
           }
         },
         "description_JfGVYw": {
           "type": "description",
           "settings": {
-            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "text": "<p>No signature is required.</p>",
             "discription_icon": "shopify://shop_images/Group.png"
           }
         },
         "description_YyHE3b": {
           "type": "description",
+          "disabled": true,
           "settings": {
             "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
             "discription_icon": "shopify://shop_images/Group_1321317349.png"
@@ -132,6 +133,7 @@
         },
         "description_hm4RAT": {
           "type": "description",
+          "disabled": true,
           "settings": {
             "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
             "discription_icon": "shopify://shop_images/Group_1321317349.png"
