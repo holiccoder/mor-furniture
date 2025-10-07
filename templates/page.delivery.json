@@ -140,9 +140,9 @@
       ],
       "name": "Delivery Image With Text",
       "settings": {
-        "image": "shopify://shop_images/97647e6d80a189c0e5f9e4f780faedc366b9632a.jpg",
+        "image": "shopify://shop_images/4ba747ca1dd86b7fc678002a0c74db75b6ccdc68.jpg",
         "image_position": "right",
-        "margin_top": 100,
+        "margin_top": 0,
         "margin_bottom": 79,
         "margin_top_m": 100,
         "margin_bottom_m": 100
