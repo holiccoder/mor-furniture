@@ -48,77 +48,6 @@
         "padding_bottom": 36
       }
     },
-    "collection_customized_product_pUC8r6": {
-      "type": "collection-customized-product",
-      "blocks": {
-        "text_wqTCFA": {
-          "type": "text",
-          "settings": {
-            "text": "{{ section.settings.product.vendor }}",
-            "text_style": "uppercase"
-          }
-        },
-        "title_6pUMcT": {
-          "type": "title",
-          "settings": {
-            "heading_size": "h1"
-          }
-        },
-        "price_ygqzYy": {
-          "type": "price",
-          "settings": {}
-        },
-        "variant_picker_E4yMmN": {
-          "type": "variant_picker",
-          "settings": {
-            "picker_type": "button",
-            "swatch_shape": "circle"
-          }
-        },
-        "quantity_selector_CJ9rDW": {
-          "type": "quantity_selector",
-          "settings": {}
-        },
-        "buy_buttons_GCY9Lg": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": true,
-            "show_gift_card_recipient": true
-          }
-        },
-        "share_CUwcKd": {
-          "type": "share",
-          "settings": {
-            "share_label": "Share"
-          }
-        }
-      },
-      "block_order": [
-        "text_wqTCFA",
-        "title_6pUMcT",
-        "price_ygqzYy",
-        "variant_picker_E4yMmN",
-        "quantity_selector_CJ9rDW",
-        "buy_buttons_GCY9Lg",
-        "share_CUwcKd"
-      ],
-      "disabled": true,
-      "name": "Customized product",
-      "settings": {
-        "product": "",
-        "color_scheme": "",
-        "secondary_background": false,
-        "media_size": "medium",
-        "constrain_to_viewport": true,
-        "media_fit": "contain",
-        "media_position": "left",
-        "image_zoom": "lightbox",
-        "hide_variants": false,
-        "enable_video_looping": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "main_collection_product_grid_new1_yhAcpX": {
       "type": "main-collection-product-grid_new1",
       "disabled": true,
@@ -354,6 +283,18 @@
         "heading": "Shop Your Perfect Mattress"
       }
     },
+    "image_banner_easy_XiqRtR": {
+      "type": "image-banner-easy",
+      "name": "Stearns Fall Banner",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/42895-01-SF_MOR_Furniture_FSE_HP_Banners_Aug25_1800x750_A_01.jpg",
+        "full_width": true,
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": ""
+      }
+    },
     "collection_image_with_text_FzXTbK": {
       "type": "collection-image-with-text",
       "blocks": {
@@ -385,6 +326,7 @@
         "text_reJA3m",
         "button_nJGNiK"
       ],
+      "disabled": true,
       "name": "CollectionImageWithText",
       "settings": {
         "full_width": false,
@@ -1254,12 +1196,12 @@
     "widget_breadcrumb_hLDm3K",
     "banner",
     "product-grid",
-    "collection_customized_product_pUC8r6",
     "main_collection_product_grid_new1_yhAcpX",
     "newsletter_YY9XPQ",
     "collection_banner_gTdtHy",
     "widget_discover_brands_xzQzxy",
     "collection_widget_more_explore1_btDyFU",
+    "image_banner_easy_XiqRtR",
     "collection_image_with_text_FzXTbK",
     "collection_category_4EwbFt",
     "collection_product_gallery_Ji79GT",
