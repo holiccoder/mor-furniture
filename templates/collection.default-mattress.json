@@ -182,7 +182,7 @@
         "heading_CdHcjk": {
           "type": "heading",
           "settings": {
-            "heading": "Bedroom",
+            "heading": "Mattresses",
             "heading_size": 58,
             "mobile_heading_size": 46
           }
@@ -276,7 +276,7 @@
       ],
       "name": "Shop Your Perfect Bedroom",
       "settings": {
-        "heading": "Shop Your Perfect Bedroom"
+        "heading": "Shop Your Perfect Mattress"
       }
     },
     "collection_image_with_text_FzXTbK": {
@@ -1023,7 +1023,8 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
+        "link_position": "bottom"
       }
     },
     "collection_widget_more_explore_BNKreW": {
