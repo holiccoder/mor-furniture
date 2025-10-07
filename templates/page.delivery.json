@@ -18,6 +18,28 @@
         "padding_bottom": 28
       }
     },
+    "new_delivery_banner_ptUQch": {
+      "type": "new-delivery-banner",
+      "blocks": {
+        "banner_content_MeWG83": {
+          "type": "banner_content",
+          "settings": {
+            "title": "Delivery Times & Fees",
+            "zip_code": "90301",
+            "button_text": "View Your Options",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "banner_content_MeWG83"
+      ],
+      "name": "New Delivery Banner",
+      "settings": {
+        "image": "shopify://shop_images/8d6d989e996271fae3f8026acfd2ae10f4103f68.png",
+        "image_mobile": "shopify://shop_images/8d6d989e996271fae3f8026acfd2ae10f4103f68.png"
+      }
+    },
     "delivery_divider_YcNCCw": {
       "type": "delivery-divider",
       "name": "Delivery Divider",
@@ -59,6 +81,7 @@
   },
   "order": [
     "main",
+    "new_delivery_banner_ptUQch",
     "delivery_divider_YcNCCw",
     "delivery_description_RnhtNH"
   ]
