@@ -35,3 +35,118 @@
     max-width: 641px;
     font-size: 20px;
 }
+
+@media screen and (max-width: 1440px) {
+    .blog-banner-content h1 {
+        font-size: 48px;
+        margin-bottom: 32px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .blog-banner-content h1 {
+        font-size: 32px;
+        margin-bottom: 14px;
+    }
+    .blog-banner-subtitle {
+        margin-bottom: 18px;
+        font-size: 14px;
+        line-height: 150%;
+        max-width: 70%;
+    }
+    .blog-banner-image {
+        min-height: 440px;
+    }
+}
+
+.latest-blogs-wrapper {
+    --item-gap: 16px;
+    --item-number: 3;
+    display: flex;
+    gap: var(--item-gap);
+    flex-wrap: wrap;
+}
+.latest-blog-item {
+    position: relative;
+    width: calc((100% - (var(--item-number) - 1) * var(--item-gap)) / var(--item-number));
+    padding-top:  calc(((100% - (var(--item-number) - 1) * var(--item-gap)) / var(--item-number)) * 0.71);
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.latest-blog-link {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    display: flex;
+    align-items: flex-start;
+    padding: 50px;
+    color: #fff;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-decoration: none;
+    background: rgba(0, 0, 0, 0.30);
+}
+
+.latest-blog-item img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 4px;
+}
+.latest-blogs-wrapper .article-date {
+    color: #E5E5E5;
+    font-size: 12px;
+}
+.latest-blogs-wrapper .latest-blog-title {
+    color: #FFF;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 138.889%;
+    margin: 16px 0;
+}
+.latest-blogs-wrapper .latest-blog-excerpt {
+    color: #E5E5E5;
+    font-size: 12px;
+    line-height: 166.667%;
+}
+.latest-blog-tag {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 1;
+    border-radius: 8px;
+    background: #ffffff26;
+    padding: 5px 10px;
+    font-size: 10px;
+    color: #fff;
+}
+
+@media screen and (max-width: 1440px) {
+    .latest-blog-link {
+        padding: 20px;
+    }
+}
+@media screen and (max-width: 1100px) {
+    .latest-blogs-wrapper {
+        --item-number: 2;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .latest-blogs-wrapper {
+        --item-number: 1;
+        --item-gap: 16px;
+    }
+    .latest-blog-item {
+        padding-top: 60%;
+    }
+}

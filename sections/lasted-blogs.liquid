@@ -1,0 +1,76 @@
+<div class="section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    <div class="page-width">
+        <div class="section-heading">
+            <h2>{{ section.settings.title }}</h2>
+        </div>
+        <div class="latest-blogs-wrapper">
+            {% for block in section.blocks %}
+                <div class="latest-blog-item">
+                    <a href="{{ block.settings.article.url }}" class="latest-blog-link">
+                        <div class="article-date">{{ block.settings.article.updated_at | date: "%B %d, %Y" }}</div>
+                        <h3 class="latest-blog-title">{{ block.settings.article.title }}</h3>
+                        <div class="latest-blog-excerpt">{{ block.settings.subtitle }}</div>
+                    </a>
+                    
+                    {% if block.settings.article_image %}
+                        <img src="{{ block.settings.article_image | img_url: 'master' }}" 
+                            alt="{{ block.settings.article.title }}" 
+                            class="latest-blog-image"
+                            loading="lazy"
+                            width="100%"
+                            height="auto"
+                        >
+                    {% else %}
+                        <img src="{{ block.settings.blog | blog_image: 'master' }}" 
+                            alt="{{ block.settings.blog.title }}" 
+                            class="latest-blog-image"
+                            loading="lazy"
+                            width="100%"
+                            height="auto"
+                        >
+                    {% endif %}
+                    <div class="latest-blog-tag">{{ block.settings.tag }}</div>
+                </div>
+            {% endfor %}
+        </div>
+    </div> 
+        
+</div>
+
+{% schema %}
+ {
+    "name": "Latest Blogs",
+    "class": "lasted-blogs section",
+    "settings": [{
+        "type": "text",
+        "id": "title",
+        "label": "Title",
+        "default": "Our Lasted Blogs"
+    }],
+    "blocks": [{
+        "type": "blog",
+        "name": "Blog",
+        "settings": [{
+                "type": "article",
+                "id": "article",
+                "label": "Article",
+            }, {
+                "type": "image_picker",
+                "id": "article_image",
+                "label": "Article Image",
+            }, {
+                "type": "textarea",
+                "id": "subtitle",
+                "label": "Subtitle",
+            }, {
+                "type": "text",
+                "id": "tag",
+                "label": "Tag",
+            }
+        ]
+    }],
+    "presets": [
+        {"name": "Latest Blogs", "category": "Blog"}
+    ],
+ }
+{% endschema %}
