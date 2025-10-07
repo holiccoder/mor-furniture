@@ -1,0 +1,40 @@
+{{ 'blog.css' | asset_url | stylesheet_tag }}
+<div class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    <img src="{{ section.settings.blog_banner_image | img_url: 'master' }}" 
+        alt="Blog Banner" 
+        class="blog-banner-image"
+        loading="lazy"
+        width="100%"
+        height="auto"
+    >
+        <div class="blog-banner-content">
+            <h1 class="blog-banner-title">{{ section.settings.blog_banner_title }}</h1>
+            <div class="blog-banner-subtitle">{{ section.settings.blog_banner_subtitle }}</div>
+        </div>
+</div>
+
+{% schema %}
+ {
+    "name": "Blog Banner",
+    "class": "blog-banner section",
+    "settings": [{
+        "type": "image_picker",
+        "id": "blog_banner_image",
+        "label": "Blog Banner Image",
+    }, {
+        "type": "text",
+        "id": "blog_banner_title",
+        "label": "Blog Banner Title",
+        "default": "Frequently asked questions"
+    },{
+        "type": "inline_richtext",
+        "id": "blog_banner_subtitle",
+        "label": "Blog Banner Subtitle",
+        "default": "Let us help! Choose a topic below to get started."
+    }],
+    "blocks": [ ],
+    "presets": [
+        {"name": "Blog Banner", "category": "Banner"}
+    ],
+ }
+{% endschema %}
