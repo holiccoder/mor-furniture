@@ -705,6 +705,7 @@
       "blocks": {
         "column_w3CWec": {
           "type": "column",
+          "name": "2 seats",
           "settings": {
             "image": "shopify://shop_images/GIA_ROUND_DINING_TABLE_2_STOOLS_NEW_CLASSIC_DARK_BROWN_5_DiningRoom.png",
             "title": "2 Seats Dining Sets",
@@ -713,7 +714,7 @@
         },
         "column_JTbiGt": {
           "type": "column",
-          "name": "4 Seats",
+          "name": "4 seats",
           "settings": {
             "image": "shopify://shop_images/BAY_CREEK_DINING_TABLE_4_CHAIRS_MAGNUSSEN_TOASTED_NUTMEG_V-BACK_9_diningroom.png",
             "title": "4 Seat Dining Sets",
@@ -731,6 +732,7 @@
         },
         "column_8BEPKj": {
           "type": "column",
+          "name": "8 seats",
           "settings": {
             "image": "shopify://shop_images/95cf7d7de8f1753e254b751e2c55ced9c4ec34e4.png",
             "title": "8 Seat Dining Sets",
