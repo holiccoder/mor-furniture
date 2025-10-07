@@ -1,5 +1,23 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
+    "blog_banner_k79aUM": {
+      "type": "blog-banner",
+      "name": "Blog Banner",
+      "settings": {
+        "blog_banner_image": "shopify://shop_images/Vector.png",
+        "blog_banner_title": "Mor Furniture Blog",
+        "blog_banner_subtitle": "From design to buying tips, Mor Furniture help you design, decorate, clean,and maximize functionality in every room."
+      }
+    },
     "main": {
       "type": "main-blog",
       "settings": {
@@ -14,6 +32,7 @@
     }
   },
   "order": [
+    "blog_banner_k79aUM",
     "main"
   ]
 }
