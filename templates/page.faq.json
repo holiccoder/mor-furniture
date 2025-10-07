@@ -41,7 +41,7 @@
         "nav_kMMddP": {
           "type": "nav",
           "settings": {
-            "nav_id": "",
+            "nav_id": "track-order",
             "nav_title": "Track Order",
             "nav_icon": "shopify://shop_images/Frame_1321317240.png"
           }
@@ -77,13 +77,6 @@
             "nav_title": "Find a Store",
             "nav_icon": "shopify://shop_images/Vector_Stroke_2.png"
           }
-        },
-        "nav_CCYmjT": {
-          "type": "nav",
-          "settings": {
-            "nav_id": "",
-            "nav_title": "Popular Topics"
-          }
         }
       },
       "block_order": [
@@ -92,8 +85,7 @@
         "nav_tww4ti",
         "nav_DFdJ8n",
         "nav_JgJizA",
-        "nav_fATEL8",
-        "nav_CCYmjT"
+        "nav_fATEL8"
       ],
       "name": "Faq Nav",
       "settings": {
@@ -315,7 +307,7 @@
       "settings": {
         "link_to_sub_nav": "",
         "link_to_tab": "",
-        "faq_nav_id": "",
+        "faq_nav_id": "track-order",
         "caption": "",
         "heading": "Order Help",
         "heading_size": "h1",
