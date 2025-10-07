@@ -4,23 +4,36 @@
       flex-direction: row;
       align-items: center;
       justify-content: center;
-      gap: 100px;
-      margin-top: {{ section.settings.margin_top }}px;
-      margin-bottom: {{ section.settings.margin_bottom }}px;
+  }
+  .delivery-image-with-text.margin-top-{{ section.settings.margin_top }} {
+    margin-top: {{ section.settings.margin_top }}px;
+  }
+  .delivery-image-with-text.margin-bottom-{{ section.settings.margin_bottom }} {
+    margin-bottom: {{ section.settings.margin_bottom }}px;
   }
   .delivery-image-with-text.flex-row-reverse {
       flex-direction: row-reverse;
   }
   .delivery-image-with-text__image {
       flex: 1;
+      aspect-ratio: 810 / 602;
   }
   .delivery-image-with-text__image img {
     width: 100%;
-    height: auto;
+    height: 100%;
     object-fit: cover;
   }
+
   .delivery-image-with-text__content {
       flex: 1;
+      padding-left: 102px;
+      padding-right: 0;
+      box-sizing: border-box;
+      max-width: 50%;
+  }
+  .flex-row-reverse .delivery-image-with-text__content {
+    padding-left: 0;
+    padding-right: 102px;
   }
   .delivery-image-with-text__title {
       margin-top: 0;
@@ -62,16 +75,27 @@
   }
   @media screen and (max-width: 768px) {
       .delivery-image-with-text {
-          margin-top: {{ section.settings.margin_top_m }}px;
-          margin-bottom: {{ section.settings.margin_bottom_m }}px;
-          flex-direction: column;
+          flex-direction: column !important;
           gap: 60px;
+      }
+      .delivery-image-with-text.margin-top-{{ section.settings.margin_top_m }} {
+        margin-top: {{ section.settings.margin_top_m }}px;
+      }
+      .delivery-image-with-text.margin-bottom-{{ section.settings.margin_bottom_m }} {
+        margin-bottom: {{ section.settings.margin_bottom_m }}px;
       }
       .delivery-image-with-text__image {
         width: 100%;
       }
       .delivery-image-with-text__content {
         text-align: center;
+        padding: 0;
+        width: 100%;
+        max-width: 100%;
+      }
+      .flex-row-reverse .delivery-image-with-text__content {
+        padding-left: 0;
+        padding-right: 0;
       }
       .delivery-image-with-text__title {
         font-size: 28px;

@@ -114,7 +114,7 @@
       font-size: 14px;
     }
     .new-delivery-banner__zip_code {
-        flex: 0 0 136px;
+      flex: 0 0 136px;
     }
   }
 {% endstyle %}
@@ -139,22 +139,28 @@
       }}
     {% endif %}
   </div>
-  <div class="new-delivery-banner__content">
-    {% for block in section.blocks %}
-      {% if block.type == 'banner_content' %}
+  {% for block in section.blocks %}
+    {% if block.type == 'banner_content' %}
+      <div class="new-delivery-banner__content">
         <h2 class="new-delivery-banner__title">{{ block.settings.title }}</h2>
         <div class="new-delivery-banner__content-inner">
           <div class="new-delivery-banner__zip_code">
-            <img src="{{ "border.png" | asset_url }}" alt="Border" class="new-delivery-banner__zip_code-border" width="auto" height="auto">
+            <img
+              src="{{ "border.png" | asset_url }}"
+              alt="Border"
+              class="new-delivery-banner__zip_code-border"
+              width="auto"
+              height="auto"
+            >
             {{ block.settings.zip_code }}
           </div>
           <a href="{{ block.settings.button_link }}" class="new-delivery-banner__button">
             {{- block.settings.button_text -}}
           </a>
         </div>
-      {% endif %}
-    {% endfor %}
-  </div>
+      </div>
+    {% endif %}
+  {% endfor %}
 </div>
 {% schema %}
 {
@@ -175,6 +181,7 @@
     {
       "type": "banner_content",
       "name": "Banner Content",
+      "limit": 1,
       "settings": [
         {
           "type": "text",
