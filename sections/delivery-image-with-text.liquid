@@ -1,0 +1,231 @@
+{% style %}
+  .delivery-image-with-text {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 100px;
+      margin-top: {{ section.settings.margin_top }}px;
+      margin-bottom: {{ section.settings.margin_bottom }}px;
+  }
+  .delivery-image-with-text.flex-row-reverse {
+      flex-direction: row-reverse;
+  }
+  .delivery-image-with-text__image {
+      flex: 1;
+  }
+  .delivery-image-with-text__image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+  .delivery-image-with-text__content {
+      flex: 1;
+  }
+  .delivery-image-with-text__title {
+      margin-top: 0;
+      margin-bottom: 8px;
+      font-size: 42px;
+      font-weight: 700;
+      line-height: normal;
+      font-family: Aleo;
+      text-transform: capitalize;
+  }
+  .delivery-image-with-text__subtitle {
+      margin-top: 0;
+      margin-bottom: 32px;
+      color: var(--2-2, #537075);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+  }
+  .delivery-image-with-text__description {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .delivery-image-with-text__description:not(:last-child) {
+    margin-bottom: 40px;
+  }
+  .delivery-image-with-text__description p {
+    margin: 0;
+    color: var(--Color, #434341);
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 140%;
+  }
+  .delivery-image-with-text__description img {
+      width: 46px;
+      height: 45px;
+  }
+  @media screen and (max-width: 768px) {
+      .delivery-image-with-text {
+          margin-top: {{ section.settings.margin_top_m }}px;
+          margin-bottom: {{ section.settings.margin_bottom_m }}px;
+          flex-direction: column;
+          gap: 60px;
+      }
+      .delivery-image-with-text__image {
+        width: 100%;
+      }
+      .delivery-image-with-text__content {
+        text-align: center;
+      }
+      .delivery-image-with-text__title {
+        font-size: 28px;
+      }
+      .delivery-image-with-text__subtitle {
+        font-size: 14px;
+        margin-bottom: 40px;
+      }
+      .delivery-image-with-text__description {
+        text-align: left;
+        max-width: 552px;
+        margin: 0 auto;
+        width: 100%;
+      }
+  }
+{% endstyle %}
+<div class="delivery-image-with-text page-width {% if section.settings.image_position == 'right' %} flex-row-reverse {% endif %} margin-top-{{ section.settings.margin_top }} margin-bottom-{{ section.settings.margin_bottom }} margin-top-m-{{ section.settings.margin_top_m }} margin-bottom-m-{{ section.settings.margin_bottom_m }}">
+  <div class="delivery-image-with-text__image">
+    {% if section.settings.image != blank %}
+      {{
+        section.settings.image
+        | image_url: width: 1000
+        | image_tag: class: 'delivery-image-with-text__image-image', sizes: '100vw', widths: '1000'
+      }}
+    {% endif %}
+  </div>
+  <div class="delivery-image-with-text__content">
+    {% for block in section.blocks %}
+      {% case block.type %}
+        {% when 'heading' %}
+          <h2 class="delivery-image-with-text__title">{{ block.settings.title }}</h2>
+        {% when 'subtitle' %}
+          <div class="delivery-image-with-text__subtitle">{{ block.settings.title }}</div>
+        {% when 'description' %}
+          <div class="delivery-image-with-text__description">
+            {% if block.settings.discription_icon != blank %}
+              {{
+                block.settings.discription_icon
+                | image_url: width: 100
+                | image_tag: class: 'delivery-image-with-text__description-image', sizes: '100vw', widths: '100'
+              }}
+            {% endif %}
+            {{ block.settings.text }}
+          </div>
+      {% endcase %}
+    {% endfor %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Delivery Image With Text",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Image Position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "label": "Margin Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "label": "Margin Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_top_m",
+      "label": "Margin Top Mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_m",
+      "label": "Margin Bottom Mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 0
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "name": "Heading",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        }
+      ]
+    },
+    {
+      "type": "subtitle",
+      "name": "Subtitle",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        }
+      ]
+    },
+    {
+      "type": "description",
+      "name": "Description",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text"
+        },
+        {
+          "type": "image_picker",
+          "id": "discription_icon",
+          "label": "Discription Icon"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Delivery Image With Text"
+    }
+  ]
+}
+{% endschema %}

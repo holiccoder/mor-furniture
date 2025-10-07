@@ -2,17 +2,17 @@
   div.delivery-divider {
     display: block;
     border-bottom: 1px solid {{ section.settings.color }};
+    width: calc(100% - 20rem);
   }
   @media (max-width: 768px) {
-    .delivery-divider {
-      margin-top: 0 !important;
-      margin-bottom: 4rem !important;
+    div.delivery-divider {
+      width: calc(100% - 32px);
     }
   }
 {% endstyle %}
 <div
-  class="delivery-divider delivery-page-width {% if section.settings.show_device == 'mobile' %}medium:hide{% endif %} {% if section.settings.show_device == 'desktop' %}small:hide{% endif %}"
-  style="margin-top:{{ section.settings.margin-top | divided_by: 10 }}rem;margin-bottom: {{ section.settings.margin-bottom  | divided_by: 10 }}px"
+  class="delivery-divider page-width {% if section.settings.show_device == 'mobile' %}medium:hide{% endif %} {% if section.settings.show_device == 'desktop' %}small:hide{% endif %}"
+  style="margin-top:{{ section.settings.margin-top }}px;margin-bottom: {{ section.settings.margin-bottom }}px"
 ></div>
 {% schema %}
 {
