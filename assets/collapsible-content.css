@@ -55,17 +55,6 @@
   word-break: break-word;
 }
 
-.collapsible-content__heading {
-  margin-bottom: 2rem;
-  margin-top: 0;
-}
-
-@media screen and (min-width: 769px) {
-  .collapsible-content__heading {
-    margin-bottom: 3rem;
-  }
-}
-
 .collapsible-none-layout .accordion + .accordion {
   border-top: 0;
 }

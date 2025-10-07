@@ -1,0 +1,58 @@
+<div class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    <div class="page-width">
+        <div class="section-heading">
+            <h2>{{ section.settings.title }}</h2>
+        </div>
+        <ul>
+            {% for block in section.blocks %}
+                <li>
+                    <span class="nav-icon-wrapper">
+                        <img src="{{ block.settings.nav_icon | img_url: 'master' }}" 
+                            alt="{{ block.settings.nav_title }}" 
+                            class="nav-icon"
+                            loading="lazy"
+                            width="24"
+                            height="24"
+                        >
+                        <a href="#{{ block.settings.nav_id }}">{{ block.settings.nav_title }}</a>
+                    </span>
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+</div>
+{% schema %}
+ {
+    "name": "Faq Nav",
+    "class": "faq-nav section",
+    "settings": [{
+        "type": "text",
+        "id": "title",
+        "label": "Title",
+        "default": "Mor Furniture Help Center"
+    }],
+    "blocks": [{
+        "type": "nav",
+        "name": "Nav",
+        "settings": [{
+                "type": "text",
+                "id": "nav_id",
+                "label": "Nav Id",
+            },{
+                "type": "text",
+                "id": "nav_title",
+                "label": "Nav Title",
+                "default": "Popular Topics"
+            },{
+                "type": "image_picker",
+                "id": "nav_icon",
+                "label": "Nav Icon",
+
+            }
+        ]
+    }],
+    "presets": [
+        {"name": "Faq Nav"}
+    ],
+}
+{% endschema %}
