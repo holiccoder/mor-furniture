@@ -193,6 +193,43 @@
         "margin_bottom_m": 100
       }
     },
+    "delivery_image_with_text_QFejjD": {
+      "type": "delivery-image-with-text",
+      "blocks": {
+        "heading_3EDDcg": {
+          "type": "heading",
+          "settings": {
+            "title": "Free Shipping"
+          }
+        },
+        "subtitle_zEG6zg": {
+          "type": "subtitle",
+          "settings": {
+            "title": "ASSEMBLY INCLUDED"
+          }
+        },
+        "description_Xy8tTi": {
+          "type": "description",
+          "settings": {
+            "text": "<p>When the time comes, call Customer Service to confirm that your furniture is ready for pickup. This will save you energy and ensure our team is able to assist you more readily. Before you leave, make sure you have the necessary documents – you'll need a copy of your invoice and a photo ID. Make sure you or your designated pickup person is listed on the invoice. If you need to update it, don't worry! Just call ahead with the corrected pickup information. You'll also want to make sure you bring a vehicle with enough space to safely transport your furniture. Don't forget the rope, tiedowns, and blankets to properly secure and protect your furniture. Once your furniture has been picked up, it cannot be returned. Upon arrival, inspect the furniture for any damage that may have occurred during the shipping process. If you find anything that doesn't meet your approval, simply inform the Mor employee assisting you. Due to regulations, our staff is unable to assist you in securing your furniture.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_3EDDcg",
+        "subtitle_zEG6zg",
+        "description_Xy8tTi"
+      ],
+      "name": "Delivery Image With Text",
+      "settings": {
+        "image": "shopify://shop_images/2fbc016eaa5d751b546ae81d501ef97ea0c0432e.png",
+        "image_position": "left",
+        "margin_top": 100,
+        "margin_bottom": 79,
+        "margin_top_m": 100,
+        "margin_bottom_m": 100
+      }
+    },
     "delivery_small_banner_MQjFYT": {
       "type": "delivery-small-banner",
       "name": "Delivery Small Banner",
@@ -311,6 +348,7 @@
     "delivery_table_kJfFke",
     "delivery_table_ERPLzf",
     "delivery_table_C8dPDT",
+    "delivery_image_with_text_QFejjD",
     "delivery_divider_YcNCCw"
   ]
 }
