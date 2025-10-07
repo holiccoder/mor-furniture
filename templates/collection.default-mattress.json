@@ -226,15 +226,6 @@
             "url": ""
           }
         },
-        "item_gYUmMD": {
-          "type": "item",
-          "name": "Tempur-Pedic",
-          "settings": {
-            "image": "shopify://shop_images/Tempur_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/Tempur-Pedic.png",
-            "url": ""
-          }
-        },
         "item_HaQqQG": {
           "type": "item",
           "name": "Mlily",
@@ -244,12 +235,12 @@
             "url": ""
           }
         },
-        "item_H9Rgnh": {
+        "item_gYUmMD": {
           "type": "item",
-          "name": "StearnsFoster",
+          "name": "Tempur-Pedic",
           "settings": {
-            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/MLILY.png",
+            "image": "shopify://shop_images/Tempur_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/Tempur-Pedic.png",
             "url": ""
           }
         },
@@ -261,14 +252,33 @@
             "brand_logo": "shopify://shop_images/Sealy_dd9f9ad5-0eda-491c-9ff3-7692d5604d09.png",
             "url": ""
           }
+        },
+        "item_PkqJNW": {
+          "type": "item",
+          "name": "Sealy",
+          "settings": {
+            "image": "shopify://shop_images/Sherwood.jpg",
+            "brand_logo": "shopify://shop_images/Sealy_dd9f9ad5-0eda-491c-9ff3-7692d5604d09.png",
+            "url": ""
+          }
+        },
+        "item_H9Rgnh": {
+          "type": "item",
+          "name": "StearnsFoster",
+          "settings": {
+            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/MLILY.png",
+            "url": ""
+          }
         }
       },
       "block_order": [
         "item_9w6HFN",
-        "item_gYUmMD",
         "item_HaQqQG",
-        "item_H9Rgnh",
-        "item_fNtzGg"
+        "item_gYUmMD",
+        "item_fNtzGg",
+        "item_PkqJNW",
+        "item_H9Rgnh"
       ],
       "name": "Discover Brand",
       "settings": {
