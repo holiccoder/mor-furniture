@@ -193,43 +193,6 @@
         "margin_bottom_m": 100
       }
     },
-    "delivery_image_with_text_QFejjD": {
-      "type": "delivery-image-with-text",
-      "blocks": {
-        "heading_3EDDcg": {
-          "type": "heading",
-          "settings": {
-            "title": "Free Shipping"
-          }
-        },
-        "subtitle_zEG6zg": {
-          "type": "subtitle",
-          "settings": {
-            "title": "ASSEMBLY INCLUDED"
-          }
-        },
-        "description_Xy8tTi": {
-          "type": "description",
-          "settings": {
-            "text": "<p>When the time comes, call Customer Service to confirm that your furniture is ready for pickup. This will save you energy and ensure our team is able to assist you more readily. Before you leave, make sure you have the necessary documents – you'll need a copy of your invoice and a photo ID. Make sure you or your designated pickup person is listed on the invoice. If you need to update it, don't worry! Just call ahead with the corrected pickup information. You'll also want to make sure you bring a vehicle with enough space to safely transport your furniture. Don't forget the rope, tiedowns, and blankets to properly secure and protect your furniture. Once your furniture has been picked up, it cannot be returned. Upon arrival, inspect the furniture for any damage that may have occurred during the shipping process. If you find anything that doesn't meet your approval, simply inform the Mor employee assisting you. Due to regulations, our staff is unable to assist you in securing your furniture.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "heading_3EDDcg",
-        "subtitle_zEG6zg",
-        "description_Xy8tTi"
-      ],
-      "name": "Delivery Image With Text",
-      "settings": {
-        "image": "shopify://shop_images/2fbc016eaa5d751b546ae81d501ef97ea0c0432e.png",
-        "image_position": "left",
-        "margin_top": 100,
-        "margin_bottom": 79,
-        "margin_top_m": 100,
-        "margin_bottom_m": 100
-      }
-    },
     "delivery_small_banner_MQjFYT": {
       "type": "delivery-small-banner",
       "name": "Delivery Small Banner",
@@ -324,6 +287,29 @@
       "settings": {
         "title": "Showroom Neighborhood Discount",
         "subtitle": "If you live within **100 miles of one of our showrooms, you may qualify for lower surcharges than the warehouse rates above:"
+      }
+    },
+    "delivery_image_with_text_QFejjD": {
+      "type": "delivery-image-with-text",
+      "blocks": {
+        "description_Xy8tTi": {
+          "type": "description",
+          "settings": {
+            "text": "<p>*A person 18+ must be present to receive delivery for Full-Service Delivery and Indoor Drop Off.<br/><br/>For Full-Service Delivery, if no authorized adult is present during your scheduled delivery window, you will be charged an additional delivery fee to reschedule.<br/><br/>For Indoor Drop Off, if no authorized adult is present during your scheduled delivery window, your delivery may automatically be changed to Outdoor Drop Off by Living Spaces (or if Living Spaces does not change your delivery to Outdoor Drop Off, you will be charged a delivery fee to reschedule). If your Indoor Drop Off is converted to Outdoor Drop Off you will not be refunded your delivery fee.<br/><br/>** Delivery availability and fees are determined by ZIP code and delivery date. Additional charges may apply.<br/><br/>*** 4-hour window provided before delivery for out of market deliveries.<br/>**** Our delivery service does not include removal of old furniture.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "description_Xy8tTi"
+      ],
+      "name": "Delivery Image With Text",
+      "settings": {
+        "image": "shopify://shop_images/1aeed6b5ae0d01e94ce63e09cb4c290ee5b62224.jpg",
+        "image_position": "left",
+        "margin_top": 100,
+        "margin_bottom": 79,
+        "margin_top_m": 100,
+        "margin_bottom_m": 100
       }
     },
     "delivery_divider_YcNCCw": {
