@@ -224,7 +224,7 @@
       "name": "Delivery Description",
       "settings": {
         "padding_top": 110,
-        "padding_bottom": 0,
+        "padding_bottom": 90,
         "mobile_padding_top": 100,
         "mobile_padding_bottom": 60
       }
@@ -307,7 +307,7 @@
         "image": "shopify://shop_images/1aeed6b5ae0d01e94ce63e09cb4c290ee5b62224.jpg",
         "image_position": "left",
         "margin_top": 0,
-        "margin_bottom": 79,
+        "margin_bottom": 100,
         "margin_top_m": 100,
         "margin_bottom_m": 100
       }
@@ -347,8 +347,8 @@
       "name": "Delivery Prepare Step",
       "settings": {
         "title": "Prepare For White Glove Delivery",
-        "padding_top": 80,
-        "padding_bottom": 80,
+        "padding_top": 50,
+        "padding_bottom": 20,
         "padding_top_m": 60,
         "padding_bottom_m": 60
       }
@@ -359,7 +359,7 @@
       "settings": {
         "show_device": "desktop",
         "color": "",
-        "margin-top": 80,
+        "margin-top": 100,
         "margin-bottom": 100
       }
     },
