@@ -223,7 +223,7 @@
       ],
       "name": "Delivery Description",
       "settings": {
-        "padding_top": 30,
+        "padding_top": 110,
         "padding_bottom": 0,
         "mobile_padding_top": 30,
         "mobile_padding_bottom": 20
