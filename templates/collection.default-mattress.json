@@ -795,7 +795,7 @@
         "heading_93DmJr": {
           "type": "heading",
           "settings": {
-            "heading": "Small Space Solutions",
+            "heading": "Shop Best Selling Mattresses",
             "heading_size": "h1"
           }
         },
@@ -854,7 +854,7 @@
           "type": "small-card",
           "settings": {
             "image": "shopify://shop_images/8bed12eb96e3f60bfd6ef7019665c70b8ff77500.png",
-            "title": "TV Stands",
+            "title": "Under $300",
             "url": ""
           }
         },
@@ -862,7 +862,7 @@
           "type": "small-card",
           "settings": {
             "image": "shopify://shop_images/56542435cc6a08acef37cc055db15cf1b4535716.png",
-            "title": "Chairs",
+            "title": "Under $500",
             "url": ""
           }
         },
@@ -870,7 +870,7 @@
           "type": "small-card",
           "settings": {
             "image": "shopify://shop_images/41a0a7bbeb1a24ab85f21556b6c8e48429d498bc.png",
-            "title": "Tables",
+            "title": "Under $1000",
             "url": ""
           }
         }
