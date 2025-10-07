@@ -187,7 +187,7 @@
       "settings": {
         "image": "shopify://shop_images/2fbc016eaa5d751b546ae81d501ef97ea0c0432e.png",
         "image_position": "left",
-        "margin_top": 100,
+        "margin_top": 0,
         "margin_bottom": 79,
         "margin_top_m": 100,
         "margin_bottom_m": 100
