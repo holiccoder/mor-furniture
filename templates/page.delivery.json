@@ -18,128 +18,6 @@
         "padding_bottom": 28
       }
     },
-    "delivery_description_hqPQ7w": {
-      "type": "delivery-description",
-      "blocks": {
-        "description_dgJaCz": {
-          "type": "description",
-          "settings": {
-            "title": "<p>Your search for \"furniture stores near me that deliver\" ends here. Finding the right piece of furniture at the right price is challenging enough. Still, if you cannot find an affordable furniture delivery service for the item, it can be a dealbreaker. At Mor Furniture, we know you want stylish furniture with convenient, timely, and well-priced delivery options. When you shop with us, you know that all our pieces of furniture can be delivered to you at affordable prices. We even have free delivery for many items in our stores. We are committed to offering our customers the lowest possible price on every item. We are also committed to providing furniture transport that is good value. <br/><br/></p>"
-          }
-        }
-      },
-      "block_order": [
-        "description_dgJaCz"
-      ],
-      "disabled": true,
-      "name": "Delivery Description",
-      "settings": {
-        "padding_top": 30,
-        "padding_bottom": 0,
-        "mobile_padding_top": 0,
-        "mobile_padding_bottom": 0
-      }
-    },
-    "delivery_image_width_text_wny3Ay": {
-      "type": "delivery-image-width-text",
-      "blocks": {
-        "heading_V9PiPw": {
-          "type": "heading",
-          "settings": {
-            "heading": "White Glove Delivery Includes",
-            "heading_size": 30,
-            "margin_heading_top": 0,
-            "margin_heading_bottom": 16,
-            "heading_color": "#0086b2"
-          }
-        },
-        "text_UGdyJw": {
-          "type": "text",
-          "settings": {
-            "text": "<ul><li>Delivery, assembly, and setup of furniture.</li><li>Removal of all packaging materials.</li><li>Free removal of old mattresses with new orders.</li><li>Confirm or reschedule your delivery or pickup.</li><li>Real-time delivery tracking.</li></ul>",
-            "text_style": "body",
-            "text_size": 20,
-            "strong_text_color": "",
-            "text_margin_top": 0
-          }
-        },
-        "heading_GTcQ4B": {
-          "type": "heading",
-          "settings": {
-            "heading": "Free Shipping Includes",
-            "heading_size": 30,
-            "margin_heading_top": 59,
-            "margin_heading_bottom": 16,
-            "heading_color": "#0086b2"
-          }
-        },
-        "text_Hc4VQG": {
-          "type": "text",
-          "settings": {
-            "text": "<ul><li> Free delivery to your driveway or front door ready for you to unwrap and install. </li><li>Free shipping is included on all accents (pillows, bedding, boxes, candleholders, clocks, decorative accents, lighting, mirrors, rugs, trays, vases, and wall art).</li><li>Free shipping is included on all mattresses priced at $1499+, based on our local delivery area.</li></ul>",
-            "text_style": "body",
-            "text_size": 20,
-            "strong_text_color": "",
-            "text_margin_top": 0
-          }
-        },
-        "heading_DqRirc": {
-          "type": "heading",
-          "settings": {
-            "heading": "Free Warehouse Pickup",
-            "heading_size": 30,
-            "margin_heading_top": 59,
-            "margin_heading_bottom": 16,
-            "heading_color": "#0086b2"
-          }
-        },
-        "text_9D8BPe": {
-          "type": "text",
-          "settings": {
-            "text": "<ul><li>Customers can pick up orders at our warehouse free of charge.<br/><br/></li></ul>",
-            "text_style": "body",
-            "text_size": 20,
-            "strong_text_color": "",
-            "text_margin_top": 0
-          }
-        }
-      },
-      "block_order": [
-        "heading_V9PiPw",
-        "text_UGdyJw",
-        "heading_GTcQ4B",
-        "text_Hc4VQG",
-        "heading_DqRirc",
-        "text_9D8BPe"
-      ],
-      "disabled": true,
-      "custom_css": [],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "show_device": "all",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/457503976_1186800505873746_1668334439523144976_n_2x_33517a83-08f6-46eb-8c27-cce544869473.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
     "delivery_divider_YcNCCw": {
       "type": "delivery-divider",
       "name": "Delivery Divider",
@@ -181,8 +59,6 @@
   },
   "order": [
     "main",
-    "delivery_description_hqPQ7w",
-    "delivery_image_width_text_wny3Ay",
     "delivery_divider_YcNCCw",
     "delivery_description_RnhtNH"
   ]
