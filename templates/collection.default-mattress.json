@@ -702,7 +702,7 @@
         "heading_d9jx3T": {
           "type": "heading",
           "settings": {
-            "heading": "Recliners Made for Relaxation",
+            "heading": "Shop by Mattress Size",
             "heading_size": 42,
             "mobile_heading_size": 28
           }
@@ -749,7 +749,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Diamond_Recliner_in_Gray_Angled_LivingRoom.png",
-            "title": "Manual Reclining",
+            "title": "Twin",
             "url": ""
           }
         },
@@ -757,7 +757,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Cortez_Power_Recliner_in_Dark_Brown_Angle_LivingRoom.png",
-            "title": "Power Reclining",
+            "title": "Full",
             "url": ""
           }
         },
@@ -765,7 +765,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Hermes_Lift_Chair_in_Brown_Lift_LivingRoom.png",
-            "title": "Lift Reclining",
+            "title": "Queen",
             "url": ""
           }
         },
@@ -773,7 +773,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
-            "title": "All Reclining Furniture",
+            "title": "King",
             "url": ""
           }
         }
