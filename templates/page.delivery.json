@@ -91,7 +91,7 @@
         "margin_top": 100,
         "margin_bottom": 79,
         "margin_top_m": 100,
-        "margin_bottom_m": 100
+        "margin_bottom_m": 60
       }
     },
     "delivery_image_with_text_PLXpGE": {
@@ -152,8 +152,8 @@
         "image_position": "right",
         "margin_top": 0,
         "margin_bottom": 79,
-        "margin_top_m": 100,
-        "margin_bottom_m": 100
+        "margin_top_m": 0,
+        "margin_bottom_m": 60
       }
     },
     "delivery_image_with_text_YLHHHM": {
@@ -187,46 +187,9 @@
       "settings": {
         "image": "shopify://shop_images/2fbc016eaa5d751b546ae81d501ef97ea0c0432e.png",
         "image_position": "left",
-        "margin_top": 100,
-        "margin_bottom": 79,
-        "margin_top_m": 100,
-        "margin_bottom_m": 100
-      }
-    },
-    "delivery_image_with_text_QFejjD": {
-      "type": "delivery-image-with-text",
-      "blocks": {
-        "heading_3EDDcg": {
-          "type": "heading",
-          "settings": {
-            "title": "Free Shipping"
-          }
-        },
-        "subtitle_zEG6zg": {
-          "type": "subtitle",
-          "settings": {
-            "title": "ASSEMBLY INCLUDED"
-          }
-        },
-        "description_Xy8tTi": {
-          "type": "description",
-          "settings": {
-            "text": "<p>When the time comes, call Customer Service to confirm that your furniture is ready for pickup. This will save you energy and ensure our team is able to assist you more readily. Before you leave, make sure you have the necessary documents – you'll need a copy of your invoice and a photo ID. Make sure you or your designated pickup person is listed on the invoice. If you need to update it, don't worry! Just call ahead with the corrected pickup information. You'll also want to make sure you bring a vehicle with enough space to safely transport your furniture. Don't forget the rope, tiedowns, and blankets to properly secure and protect your furniture. Once your furniture has been picked up, it cannot be returned. Upon arrival, inspect the furniture for any damage that may have occurred during the shipping process. If you find anything that doesn't meet your approval, simply inform the Mor employee assisting you. Due to regulations, our staff is unable to assist you in securing your furniture.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "heading_3EDDcg",
-        "subtitle_zEG6zg",
-        "description_Xy8tTi"
-      ],
-      "name": "Delivery Image With Text",
-      "settings": {
-        "image": "shopify://shop_images/2fbc016eaa5d751b546ae81d501ef97ea0c0432e.png",
-        "image_position": "left",
-        "margin_top": 100,
-        "margin_bottom": 79,
-        "margin_top_m": 100,
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "margin_top_m": 0,
         "margin_bottom_m": 100
       }
     },
@@ -261,7 +224,7 @@
       "name": "Delivery Description",
       "settings": {
         "padding_top": 110,
-        "padding_bottom": 0,
+        "padding_bottom": 90,
         "mobile_padding_top": 100,
         "mobile_padding_bottom": 60
       }
@@ -326,14 +289,149 @@
         "subtitle": "If you live within **100 miles of one of our showrooms, you may qualify for lower surcharges than the warehouse rates above:"
       }
     },
+    "delivery_image_with_text_QFejjD": {
+      "type": "delivery-image-with-text",
+      "blocks": {
+        "description_Xy8tTi": {
+          "type": "description",
+          "settings": {
+            "text": "<p>*A person 18+ must be present to receive delivery for Full-Service Delivery and Indoor Drop Off.<br/><br/>For Full-Service Delivery, if no authorized adult is present during your scheduled delivery window, you will be charged an additional delivery fee to reschedule.<br/><br/>For Indoor Drop Off, if no authorized adult is present during your scheduled delivery window, your delivery may automatically be changed to Outdoor Drop Off by Living Spaces (or if Living Spaces does not change your delivery to Outdoor Drop Off, you will be charged a delivery fee to reschedule). If your Indoor Drop Off is converted to Outdoor Drop Off you will not be refunded your delivery fee.<br/><br/>** Delivery availability and fees are determined by ZIP code and delivery date. Additional charges may apply.<br/><br/>*** 4-hour window provided before delivery for out of market deliveries.<br/>**** Our delivery service does not include removal of old furniture.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "description_Xy8tTi"
+      ],
+      "name": "Delivery Image With Text",
+      "settings": {
+        "image": "shopify://shop_images/1aeed6b5ae0d01e94ce63e09cb4c290ee5b62224.jpg",
+        "image_position": "left",
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "margin_top_m": 50,
+        "margin_bottom_m": 100
+      }
+    },
+    "delivery_prepare_step_dEeifb": {
+      "type": "delivery-prepare-step",
+      "blocks": {
+        "step_wRCwKH": {
+          "type": "step",
+          "settings": {
+            "icon": "shopify://shop_images/Frame.png",
+            "title": "Confirm Delivery",
+            "description": "Schedule your delivery and provide access info (HOA rules, gate codes, parking)."
+          }
+        },
+        "step_ae9zjk": {
+          "type": "step",
+          "settings": {
+            "icon": "shopify://shop_images/Frame_1.png",
+            "title": "Clear Space",
+            "description": "Remove furniture/electronics from delivery area. Measure to ensure a perfect fit."
+          }
+        },
+        "step_dKaEFV": {
+          "type": "step",
+          "settings": {
+            "title": "Inspect Furniture",
+            "description": "Check for defects or damage before the team leaves. Report any issues within 48 hours."
+          }
+        }
+      },
+      "block_order": [
+        "step_wRCwKH",
+        "step_ae9zjk",
+        "step_dKaEFV"
+      ],
+      "name": "Delivery Prepare Step",
+      "settings": {
+        "title": "Prepare For White Glove Delivery",
+        "padding_top": 50,
+        "padding_bottom": 20,
+        "padding_top_m": 20,
+        "padding_bottom_m": 0
+      }
+    },
     "delivery_divider_YcNCCw": {
       "type": "delivery-divider",
       "name": "Delivery Divider",
       "settings": {
-        "show_device": "desktop",
+        "show_device": "all",
         "color": "",
-        "margin-top": 80,
-        "margin-bottom": 0
+        "margin-top": 100,
+        "margin-bottom": 100
+      }
+    },
+    "delivery_card_4UEfiB": {
+      "type": "delivery-card",
+      "blocks": {
+        "card_8Ycqh3": {
+          "type": "card",
+          "settings": {
+            "icon": "shopify://shop_images/Vector_Stroke_1.png",
+            "icon_svg": "",
+            "title": "Do you have open orders you want to update?",
+            "subtitle": "Schedule/Change Delivery Window",
+            "link_text": "Update",
+            "link_url": "/account"
+          }
+        },
+        "card_6UDAbx": {
+          "type": "card",
+          "settings": {
+            "icon": "shopify://shop_images/Frame_1321317237.png",
+            "icon_svg": "",
+            "title": "Want to shop in-person first?",
+            "subtitle": "Find A Store Near You",
+            "link_text": "Store Locations",
+            "link_url": "/pages/stores"
+          }
+        }
+      },
+      "block_order": [
+        "card_8Ycqh3",
+        "card_6UDAbx"
+      ],
+      "name": "Delivery Card",
+      "settings": {}
+    },
+    "delivery_faq_p8gcCd": {
+      "type": "delivery-faq",
+      "blocks": {
+        "faq_item_cJrLBN": {
+          "type": "faq_item",
+          "settings": {
+            "question": "1. What Is Your Return Policy?",
+            "answer": "<p>If the item(s) you chose from Mor do not meet your needs or you simply change your mind, Mor has you covered! Reselecting, returning, or refunding your items is as easy as 1-2-3:</p><p>1. Notify Mor within 48 hours of receiving your item(s) to begin the process. Beyond the initial 48 hours Mor will not be able to accommodate a reselection, return and refund.</p><p>2. A Mor associate will help you with your reselection or return request. The product being returned must be returned to Mor within a brief and reasonable time frame (7 days or as) and be in comparable condition as you received it; in the event the items you reselect are not readily available you may end up with an \"empty room\" until the new items arrive.</p><p>3. After we review the products' condition (if no items appear to be used or damaged) Mor will be unable to provide a credit or refund and receiving the item(s) back into our inventory. Mor will process any refunds due back to your original form of payment less any delivery fees paid to the contract delivery service.)</p><p><strong>Now there are a few rules we need to follow:</strong></p><p>1. Items must be returned to the location from which they were picked up or delivered out of.</p><p>2. If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p><p>3. The item(s) being exchanged must be returned to Mor in the same condition in which they were picked up or delivered. No exchanges or refunds can be given for items that have been damaged or soiled while in your possession.</p><p>4. This offer does not apply to floor samples, custom order items, mattresses or bases.</p><p>Refunds or exchanges are only allowed during the initial 48 hours after delivery. For longer term manufacture warranties, Mor will continue to assist you for the duration of the warranty.</p><p>2. If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p><p>3. The item(s) being exchanged must be returned to Mor in the same condition in which they were picked up or delivered. No exchanges or refunds can be given for items that have been damaged or soiled while in your possession.</p>",
+            "open_by_default": true
+          }
+        },
+        "faq_item_LrTh6N": {
+          "type": "faq_item",
+          "settings": {
+            "question": "2. When Can I Expect A Refund For A Cancelled Item?",
+            "answer": "<p>Refund information will be provided here.</p>",
+            "open_by_default": false
+          }
+        },
+        "faq_item_n9Twjn": {
+          "type": "faq_item",
+          "settings": {
+            "question": "3. Does My Furniture Come With A Warranty?",
+            "answer": "<p>Warranty information will be provided here.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "faq_item_cJrLBN",
+        "faq_item_LrTh6N",
+        "faq_item_n9Twjn"
+      ],
+      "name": "Delivery FAQ",
+      "settings": {
+        "title": "Policies And Services"
       }
     }
   },
@@ -349,6 +447,9 @@
     "delivery_table_ERPLzf",
     "delivery_table_C8dPDT",
     "delivery_image_with_text_QFejjD",
-    "delivery_divider_YcNCCw"
+    "delivery_prepare_step_dEeifb",
+    "delivery_divider_YcNCCw",
+    "delivery_card_4UEfiB",
+    "delivery_faq_p8gcCd"
   ]
 }
