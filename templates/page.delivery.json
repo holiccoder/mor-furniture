@@ -276,7 +276,7 @@
           "type": "table",
           "settings": {
             "table_head": "Distance from Warehouse|Surcharges",
-            "table_content": "61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,"
+            "table_content": "61 – 75 miles|$50.00,\n61 – 75 miles|$50.00,"
           }
         }
       },
@@ -285,8 +285,8 @@
       ],
       "name": "Delivery Table",
       "settings": {
-        "title": "Extended Delivery Area Surcharges",
-        "subtitle": "If you live beyond 60 miles from our warehouse, a mileage-based surcharge will be added to your standard delivery fee."
+        "title": "Showroom Neighborhood Discount",
+        "subtitle": "If you live within **100 miles of one of our showrooms, you may qualify for lower surcharges than the warehouse rates above:"
       }
     },
     "delivery_divider_YcNCCw": {
