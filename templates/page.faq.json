@@ -13,8 +13,18 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
+      }
+    },
+    "faq_banner_3FrRJK": {
+      "type": "faq-banner",
+      "name": "FAQ Banner",
+      "settings": {
+        "faq_banner_image": "shopify://shop_images/Vector.png",
+        "faq_banner_title": "Frequently asked questions",
+        "faq_banner_subtitle": "Let us help! Choose a topic below to get started."
       }
     },
     "rich_text_TEzBQ3": {
@@ -470,6 +480,7 @@
   },
   "order": [
     "main",
+    "faq_banner_3FrRJK",
     "rich_text_TEzBQ3",
     "collapsible_content_QemyFj",
     "collapsible_content_7HXiaQ",
