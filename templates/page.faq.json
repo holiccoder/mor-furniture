@@ -27,6 +27,35 @@
         "faq_banner_subtitle": "Let us help! Choose a topic below to get started."
       }
     },
+    "faq_nav_kPf8LL": {
+      "type": "faq-nav",
+      "blocks": {
+        "nav_tVVMft": {
+          "type": "nav",
+          "settings": {
+            "nav_id": "",
+            "nav_title": "Customer service",
+            "nav_icon": "shopify://shop_images/Frame_1321317237.png"
+          }
+        },
+        "nav_kMMddP": {
+          "type": "nav",
+          "settings": {
+            "nav_id": "",
+            "nav_title": "Track Order",
+            "nav_icon": "shopify://shop_images/Frame_1321317240.png"
+          }
+        }
+      },
+      "block_order": [
+        "nav_tVVMft",
+        "nav_kMMddP"
+      ],
+      "name": "Faq Nav",
+      "settings": {
+        "title": "Mor Furniture Help Center"
+      }
+    },
     "collapsible_content_QemyFj": {
       "type": "collapsible-content",
       "blocks": {
@@ -457,6 +486,7 @@
   "order": [
     "main",
     "faq_banner_3FrRJK",
+    "faq_nav_kPf8LL",
     "collapsible_content_QemyFj",
     "collapsible_content_7HXiaQ",
     "collapsible_content_AepY6z",
