@@ -25,6 +25,7 @@
   .delivery-table {
     width: 100%;
     border-collapse: collapse;
+    table-layout: fixed;
   }
   .delivery-table-container {
     border-radius: 5px;
@@ -78,6 +79,9 @@
     display: none;
   }
   @media screen and (max-width: 768px) {
+    .delivery-table-section {
+      padding-bottom: 50px;
+    }
     .delivery-table-title {
       font-size: 28px;
       margin-bottom: 24px;
