@@ -382,6 +382,16 @@ article p img + img {
   margin-right: 8px;
 }
 
+.collection-product {
+  margin-top: 0 !important;
+}
+
+.widget-collection-product {
+  padding: 60px 0;
+  margin-top: 0 !important;
+}
+
+
 @media screen and (max-width: 990px) {
   .article-2-column {
     flex-direction: column;
