@@ -49,11 +49,11 @@
       "name": "Collection Products",
       "settings": {
         "heading": "Shop our Newest Arrivals",
-        "collection": "",
+        "collection": "{{ article.metafields.custom.collection.value }}",
         "is_mobile_swipe": "true",
         "product_card_style": "style2",
         "hide_on_desktop": true,
-        "background_color": "transparent",
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "",
         "desktop_slides": 4,
