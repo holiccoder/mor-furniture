@@ -158,3 +158,15 @@
       font-size: 16px;
     }
   }
+
+  .product-card-style2 .more-in-collection__price-wrapper {
+    justify-content: flex-start;
+  }
+  .product-card-style2 svg.icon.icon-cart-small {
+    border-radius: 133.333px;
+    background: var(--2-2, #537075);
+    padding: 4px;
+    width: 22px;
+    height: 22px;
+    margin-right: 8px;
+  }

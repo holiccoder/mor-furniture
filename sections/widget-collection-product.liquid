@@ -1,5 +1,10 @@
 {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
-<div class="widget-collection-product {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}" style="background-color: {{ section.settings.background_color }}">
+<div class="section-{{ section.id }} widget-collection-product 
+  {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}
+  {% if section.settings.hide_on_desktop %}hide_on_desktop{% endif %}
+  "
+  style="background-color: {{ section.settings.background_color }}"
+>
   <div class="page-width">
     {% if section.settings.heading != blank %}
       <div class="section-heading">
@@ -46,7 +51,11 @@
           <div class="swiper-wrapper">
             {% for card_product in section.settings.collection.products %}
               <div class="swiper-slide">
-                {% render 'more-in-collection-card', product: card_product, open_modal: false %}
+                {% if section.settings.product_card_style == 'style1' %}
+                  {% render 'more-in-collection-card', product: card_product, open_modal: false %}
+                {% else %}
+                  {% render 'product-card-style2', product: card_product, open_modal: false %}
+                {% endif %}
               </div>
             {% endfor %}
           </div>
@@ -188,6 +197,14 @@
   }
 {% endstylesheet %}
 
+<style>
+  @media screen and (min-width: 991px) {
+    .section-{{ section.id }}.hide_on_desktop {
+      display: none;
+    }
+  }
+</style>
+
 {% schema %}
 {
   "name": "Collection Products",
@@ -212,6 +229,22 @@
         { "value": "false", "label": "No" }
       ],
       "default": "true"
+    },
+    {
+      "type": "select",
+      "id": "product_card_style",
+      "label": "Product Card Style",
+      "options": [
+        { "value": "style1", "label": "Style 1" },
+        { "value": "style2", "label": "Style 2" }
+      ],
+      "default": "style1"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_on_desktop",
+      "label": "Hide on Desktop",
+      "default": false
     },
     {
       "type": "color",

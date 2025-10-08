@@ -1,0 +1,37 @@
+<div class="more-in-collection__card product-card-style2">
+  <div class="more-in-collection__image-wrapper">
+    {% if product.compare_at_price > product.price %}
+      <span class="more-in-collection__discount">{{ product.compare_at_price | minus: product.price | times: 100.0 | divided_by: product.compare_at_price | round }}% OFF</span>
+    {% endif %}
+    <img
+      src="{{ image | default: product.featured_image | image_url: width: 500 }}"
+      sizes="
+        (min-width: 1200px) 19vw,
+        (min-width: 750px) 33vw,
+        77vw
+      "
+      alt="{{ image.alt | default: product.featured_image.alt | escape }}"
+      class="more-in-collection__image"
+      width="{{ image.width | default: product.featured_image.width }}"
+      height="{{ image.height | default: product.featured_image.height }}"
+      loading="lazy"
+    >
+    <div class="wishlist-badge more-in-collection__wishlist">
+      {% render 'wishlist-button-intermediate', id: product.id %}
+    </div>
+  </div>
+
+  <div class="more-in-collection__info">
+    <a href="{{ product.url }}" class="more-in-collection__title-link">
+      {{ title | default: product.title }}
+    </a>
+    <div class="more-in-collection__info-inner">
+      <div class="more-in-collection__price-wrapper">
+        {{ 'icon-cart-small.svg' | inline_asset_content }}
+        <div class="more-in-collection__price">
+          {{ product.price | money }}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
