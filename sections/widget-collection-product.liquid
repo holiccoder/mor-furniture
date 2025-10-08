@@ -1,5 +1,5 @@
 {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
-<div class="widget-collection-product">
+<div class="widget-collection-product" style="background-color: {{ section.settings.background_color }}">
   <div class="page-width">
     {% if section.settings.heading != blank %}
       <div class="section-heading">
@@ -193,6 +193,12 @@
       "type": "collection",
       "id": "collection",
       "label": "Collection"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "transparent"
     },
     {
       "type": "text",
