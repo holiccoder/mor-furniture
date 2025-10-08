@@ -567,14 +567,14 @@
         "text_eJBbUT": {
           "type": "text",
           "settings": {
-            "text": "<p>Discover the unmistakable styeand superior durability of leather</p>",
+            "text": "<p>Discover the unmistakable stye and superior durability of leather</p>",
             "text_style": "body"
           }
         },
         "button_K6LFkQ": {
           "type": "button",
           "settings": {
-            "button_label": "Shop Now",
+            "button_label": "Shop Leather",
             "button_link": "shopify://collections/2607-living-room",
             "button_style_secondary": false
           }
@@ -589,7 +589,7 @@
       "settings": {
         "full_width": false,
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/85e6a97752ec3939c81ba06587a186cf261611e8.png",
+        "image": "shopify://shop_images/Lantana_2pwr_Sofa_Cnsl_Love_Brown_Styled_706ab9bd-2708-4077-a832-0c989dcf4418.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
