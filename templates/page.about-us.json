@@ -232,6 +232,71 @@
         "margin_top": 0,
         "margin_bottom": 30
       }
+    },
+    "collection_widget_more_explore_RBk6Tf": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_EhMHpn": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_4.png",
+            "title": "",
+            "url": ""
+          }
+        },
+        "item_d4yrf4": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
+            "title": "",
+            "url": ""
+          }
+        },
+        "item_fNC9fA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
+            "title": "",
+            "url": ""
+          }
+        },
+        "item_CLFQnA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
+            "title": "",
+            "url": ""
+          }
+        },
+        "item_ytkP98": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
+            "title": "",
+            "url": ""
+          }
+        },
+        "item_eV3Y8Y": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
+            "title": "",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_EhMHpn",
+        "item_d4yrf4",
+        "item_fNC9fA",
+        "item_CLFQnA",
+        "item_ytkP98",
+        "item_eV3Y8Y"
+      ],
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "More Options By Style"
+      }
     }
   },
   "order": [
@@ -242,6 +307,7 @@
     "about_us_image_with_text_KQLkxr",
     "about_us_image_with_text_VrDV7m",
     "about_us_card_column_UGmqQj",
-    "about_us_banner_e3E63e"
+    "about_us_banner_e3E63e",
+    "collection_widget_more_explore_RBk6Tf"
   ]
 }
