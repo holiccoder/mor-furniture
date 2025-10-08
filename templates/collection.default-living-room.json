@@ -585,6 +585,7 @@
         "text_eJBbUT",
         "button_K6LFkQ"
       ],
+      "disabled": true,
       "name": "CollectionImageWithText",
       "settings": {
         "full_width": false,
