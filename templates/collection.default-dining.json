@@ -431,6 +431,7 @@
         "heading_KxQ6U6",
         "subtitle_Vcmex4"
       ],
+      "disabled": true,
       "name": "New Collection Banner",
       "settings": {
         "full_width": false,
@@ -475,6 +476,7 @@
         "card_9KTnD8",
         "card_dCmMCe"
       ],
+      "disabled": true,
       "name": "Collection Card",
       "settings": {}
     },
@@ -529,6 +531,7 @@
         "column_UrAwXx",
         "column_mcarTq"
       ],
+      "disabled": true,
       "name": "Collection Column",
       "settings": {
         "column_per_row": 5
@@ -648,7 +651,7 @@
         "item_zG8zgU",
         "item_MhRJYQ"
       ],
-      "name": "Limited Time Sales New",
+      "name": "Mor Options by Style",
       "settings": {
         "heading": "More Options By Style",
         "color_scheme": ""
