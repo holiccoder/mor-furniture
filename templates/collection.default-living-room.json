@@ -460,7 +460,7 @@
           "type": "card",
           "settings": {
             "image": "shopify://shop_images/immersivesound_livingroom_1.jpg",
-            "title": "Immersive Sound Sofas",
+            "title": "Immersive Sound",
             "description": "Feel the sound all around you with integrated audio that transforms how you relax and listen."
           }
         },
@@ -496,7 +496,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
-            "title": "Sofas",
+            "title": "Shop Immersive Sound Sofas",
             "url": ""
           }
         },
@@ -504,7 +504,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
-            "title": "Recliners",
+            "title": "Shop Sleeper Sofas",
             "url": ""
           }
         },
@@ -512,12 +512,13 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
-            "title": "Sectionals",
+            "title": "Shop Leather Sofas",
             "url": ""
           }
         },
         "column_BMaCPd": {
           "type": "column",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
             "title": "Loveseats",
