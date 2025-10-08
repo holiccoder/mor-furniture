@@ -809,6 +809,7 @@
         "text_zcCQdA",
         "button_T6WyA4"
       ],
+      "disabled": true,
       "name": "CollectionImageWithText",
       "settings": {
         "full_width": false,
@@ -869,6 +870,7 @@
         "small_card_BzLXpc",
         "small_card_UYRVRy"
       ],
+      "disabled": true,
       "name": "Collection Small Card",
       "settings": {}
     },
