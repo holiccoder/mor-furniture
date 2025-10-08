@@ -13,9 +13,11 @@
     <div class="sidebar-item blog-sidebar__recommend-products">
         <div class="sidebar-title">Recommended Products</div>
         <ul class="popular-posts-list">
-            {%- assign recommended_products = article.metafields.custom.product.value -%}
+            {%- assign recommended_collection = article.metafields.custom.collection.value -%}
+            {{ recommended_collection }}
+            {%- assign recommended_products = recommended_collection.products -%}
 
-            {%- for recommended_product in recommended_products -%}
+            {%- for recommended_product in recommended_products limit: 5 -%}
                 {%- if recommended_product -%}
                     <li class="popular-posts-list__item">
                         <a href="{{ recommended_product.url }}" class="popular-posts-list__item-link">
