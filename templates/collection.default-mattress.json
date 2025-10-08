@@ -411,7 +411,6 @@
     },
     "collection_product_gallery_Ji79GT": {
       "type": "collection-product-gallery",
-      "disabled": true,
       "name": "Shop Best Sellers",
       "settings": {
         "title": "Shop Our Best Selling Sofas",
@@ -735,6 +734,7 @@
         "text_zcCQdA",
         "button_T6WyA4"
       ],
+      "disabled": true,
       "name": "CollectionImageWithText",
       "settings": {
         "full_width": false,
@@ -769,7 +769,7 @@
           "type": "small-card",
           "settings": {
             "image": "shopify://shop_images/8bed12eb96e3f60bfd6ef7019665c70b8ff77500.png",
-            "title": "Under $300",
+            "title": "Mattresses Under $300",
             "url": ""
           }
         },
@@ -777,7 +777,7 @@
           "type": "small-card",
           "settings": {
             "image": "shopify://shop_images/56542435cc6a08acef37cc055db15cf1b4535716.png",
-            "title": "Under $500",
+            "title": "Mattresses Under $500",
             "url": ""
           }
         },
@@ -785,7 +785,7 @@
           "type": "small-card",
           "settings": {
             "image": "shopify://shop_images/41a0a7bbeb1a24ab85f21556b6c8e48429d498bc.png",
-            "title": "Under $1000",
+            "title": "Mattresses Under $100",
             "url": ""
           }
         }
