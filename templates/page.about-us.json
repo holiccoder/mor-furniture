@@ -27,42 +27,32 @@
         "margin_inline": 70
       }
     },
-    "about_us_banner_qxctWf": {
-      "type": "about-us-banner",
+    "delivery_banner_9eMM9x": {
+      "type": "delivery-banner",
       "blocks": {
-        "title_aKLhaE": {
-          "type": "title",
+        "heading_paYP6i": {
+          "type": "heading",
           "settings": {
-            "title": "Mor Furniture For Less",
-            "title_size": 30,
-            "margin_bottom": 16
+            "title": "Mor Furniture For Less"
           }
         },
-        "subtitle_RLqBcQ": {
+        "subtitle_LKjFAi": {
           "type": "subtitle",
           "settings": {
-            "title": "<p>From design to buying tips, Mor Furniture help you design, decorate, clean, and maximize functionality in every room.</p>",
-            "subtitle_size": 20
+            "title": "From design to buying tips, Mor Furniture help you design, decorate, clean, and maximize functionality in every room."
           }
         }
       },
       "block_order": [
-        "title_aKLhaE",
-        "subtitle_RLqBcQ"
+        "heading_paYP6i",
+        "subtitle_LKjFAi"
       ],
-      "name": "About Us Banner",
+      "name": "Delivery Banner",
       "settings": {
-        "show_device": "all",
-        "bg_image": "shopify://shop_images/Vector.png",
-        "bg_mobile_image": "shopify://shop_images/Picture2_2x_e1f1b16c-0e25-4f5b-b787-2638ae92bc6f.png",
-        "banner_url": "",
-        "text_color": "#000000",
-        "mobile_text_color": "#434341",
-        "is_full_width": true,
-        "full_width_on_mobile": false,
-        "content_position": "center",
-        "margin_top": 0,
-        "margin_bottom": 0
+        "desktop_image": "shopify://shop_images/30f025949ff2f0eb330e156d1d214e4045a6a2db.png",
+        "mobile_image": "shopify://shop_images/30f025949ff2f0eb330e156d1d214e4045a6a2db.png",
+        "show_overlay": false,
+        "show_mobile_overlay": true
       }
     },
     "about_us_image_width_E3C4Gg": {
@@ -509,7 +499,7 @@
   "order": [
     "main",
     "widget_breadcrumb_QXYdMK",
-    "about_us_banner_qxctWf",
+    "delivery_banner_9eMM9x",
     "about_us_image_width_E3C4Gg",
     "about_us_image_width_FhyynW",
     "about_us_value_equation_banner_UnaPKQ",
