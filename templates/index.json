@@ -644,9 +644,10 @@
         },
         "item_w3nNmC": {
           "type": "item",
+          "name": "Sealy",
           "settings": {
             "image": "shopify://shop_images/Sealy_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/SleepMor_1_f2d25597-5ae9-4e4d-9159-029619d2ca2b.png",
+            "brand_logo": "shopify://shop_images/Sealy_dd9f9ad5-0eda-491c-9ff3-7692d5604d09.png",
             "url": ""
           }
         },
