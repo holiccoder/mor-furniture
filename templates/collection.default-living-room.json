@@ -214,6 +214,73 @@
         "background_color": ""
       }
     },
+    "collection_category_4EwbFt": {
+      "type": "collection-category",
+      "blocks": {
+        "category_9HzhPT": {
+          "type": "category",
+          "settings": {
+            "title": "Sofas & Couches",
+            "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
+            "url": ""
+          }
+        },
+        "category_GrFyKx": {
+          "type": "category",
+          "settings": {
+            "title": "Recliner Chairs",
+            "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
+            "url": ""
+          }
+        },
+        "category_FQVLab": {
+          "type": "category",
+          "settings": {
+            "title": "Sectional Couches and Sofas",
+            "image": "shopify://shop_images/Ashfield_Tux_Sofa_Chaise_Sectional_in_Ashfield_Granite_Right_Facing_Front_LivingRoom.png",
+            "url": ""
+          }
+        },
+        "category_9L3YDY": {
+          "type": "category",
+          "settings": {
+            "title": "Loveseats",
+            "image": "shopify://shop_images/Martina_2_Power_Loveseat_in_Dark_Brown_Angled_LivingRoom.png",
+            "url": ""
+          }
+        },
+        "category_XhMLUJ": {
+          "type": "category",
+          "settings": {
+            "title": "Chair and Accent Chairs",
+            "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
+            "url": ""
+          }
+        },
+        "category_xdPzpG": {
+          "type": "category",
+          "settings": {
+            "title": "Ottomans",
+            "image": "shopify://shop_images/York_Ottoman_in_York_Chestnut_Angle_LivingRoom.png",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_9HzhPT",
+        "category_GrFyKx",
+        "category_FQVLab",
+        "category_9L3YDY",
+        "category_XhMLUJ",
+        "category_xdPzpG"
+      ],
+      "name": "Collection Category",
+      "settings": {
+        "title": "Shop by Category",
+        "content_align": "left",
+        "mobile_per_slide": 2
+      }
+    },
     "collection_image_with_text_FzXTbK": {
       "type": "collection-image-with-text",
       "blocks": {
@@ -335,73 +402,6 @@
       "name": "Shop Your Perfect Living Room",
       "settings": {
         "heading": "Shop Your Perfect Living Room"
-      }
-    },
-    "collection_category_4EwbFt": {
-      "type": "collection-category",
-      "blocks": {
-        "category_9HzhPT": {
-          "type": "category",
-          "settings": {
-            "title": "Sofas & Couches",
-            "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
-            "url": ""
-          }
-        },
-        "category_GrFyKx": {
-          "type": "category",
-          "settings": {
-            "title": "Recliner Chairs",
-            "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
-            "url": ""
-          }
-        },
-        "category_FQVLab": {
-          "type": "category",
-          "settings": {
-            "title": "Sectional Couches and Sofas",
-            "image": "shopify://shop_images/Ashfield_Tux_Sofa_Chaise_Sectional_in_Ashfield_Granite_Right_Facing_Front_LivingRoom.png",
-            "url": ""
-          }
-        },
-        "category_9L3YDY": {
-          "type": "category",
-          "settings": {
-            "title": "Loveseats",
-            "image": "shopify://shop_images/Martina_2_Power_Loveseat_in_Dark_Brown_Angled_LivingRoom.png",
-            "url": ""
-          }
-        },
-        "category_XhMLUJ": {
-          "type": "category",
-          "settings": {
-            "title": "Chair and Accent Chairs",
-            "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
-            "url": ""
-          }
-        },
-        "category_xdPzpG": {
-          "type": "category",
-          "settings": {
-            "title": "Ottomans",
-            "image": "shopify://shop_images/York_Ottoman_in_York_Chestnut_Angle_LivingRoom.png",
-            "url": ""
-          }
-        }
-      },
-      "block_order": [
-        "category_9HzhPT",
-        "category_GrFyKx",
-        "category_FQVLab",
-        "category_9L3YDY",
-        "category_XhMLUJ",
-        "category_xdPzpG"
-      ],
-      "name": "Collection Category",
-      "settings": {
-        "title": "Shop by Category",
-        "content_align": "left",
-        "mobile_per_slide": 2
       }
     },
     "collection_product_gallery_Ji79GT": {
@@ -1197,9 +1197,9 @@
     "main_collection_product_grid_new1_yhAcpX",
     "newsletter_YY9XPQ",
     "collection_banner_gTdtHy",
+    "collection_category_4EwbFt",
     "collection_image_with_text_FzXTbK",
     "collection_widget_more_explore1_btDyFU",
-    "collection_category_4EwbFt",
     "collection_product_gallery_Ji79GT",
     "collection_banner_bBhmFC",
     "collection_card_cwaPUA",
