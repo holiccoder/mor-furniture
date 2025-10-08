@@ -518,7 +518,6 @@
         },
         "column_BMaCPd": {
           "type": "column",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
             "title": "Loveseats",
