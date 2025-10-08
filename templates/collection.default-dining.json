@@ -1082,6 +1082,7 @@
         "item_PUJjMe",
         "item_gt87hB"
       ],
+      "disabled": true,
       "name": "CollectionMore Explore",
       "settings": {
         "heading": "More Options By Style",
