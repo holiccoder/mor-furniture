@@ -29,6 +29,24 @@
     },
     "delivery_banner_9eMM9x": {
       "type": "delivery-banner",
+      "blocks": {
+        "heading_paYP6i": {
+          "type": "heading",
+          "settings": {
+            "title": "Mor Furniture For Less"
+          }
+        },
+        "subtitle_LKjFAi": {
+          "type": "subtitle",
+          "settings": {
+            "title": "From design to buying tips, Mor Furniture help you design, decorate, clean, and maximize functionality in every room."
+          }
+        }
+      },
+      "block_order": [
+        "heading_paYP6i",
+        "subtitle_LKjFAi"
+      ],
       "name": "Delivery Banner",
       "settings": {
         "desktop_image": "shopify://shop_images/30f025949ff2f0eb330e156d1d214e4045a6a2db.png",
