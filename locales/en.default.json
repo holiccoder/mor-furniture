@@ -94,8 +94,11 @@
       "blog": "Blog",
       "read_more_title": "Read more: {{ title }}",
       "comments": {
-        "one": "{{ count }} comment",
-        "other": "{{ count }} comments"
+        // "one": "{{ count }} comment",
+        // "other": "{{ count }} comments"
+
+        "one": "Comment",
+        "other": "Comments"
       },
       "moderated": "Please note, comments need to be approved before they are published.",
       "comment_form_title": "Leave a comment",

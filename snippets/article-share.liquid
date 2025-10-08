@@ -1,0 +1,18 @@
+{% comment %} <div class="article-template__social-sharing">
+    <a href="https://www.facebook.com/sharer/sharer.php?u={{ request.origin | append: article.url }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ 'icon-facebook.svg' | asset_url }}" width="24" height="24" alt="Share on Facebook" />
+    </a>
+    <a href="https://twitter.com/intent/tweet?url={{ request.origin | append: article.url }}&text={{ article.title | url_encode }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ 'icon-twitter.svg' | asset_url }}" width="24" height="24" alt="Share on Twitter" />
+    </a>
+    <a class="pinterest" href="https://pinterest.com/pin/create/button/?url={{ request.origin | append: article.url }}&media={{ article.image | img_url: 'master' }}&description={{ article.title | url_encode }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ 'icon-pinterest.svg' | asset_url }}" width="24" height="24" alt="Share on Pinterest" />
+    </a>
+    <a class="ins" href="https://www.instagram.com/?url={{ request.origin | append: article.url }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ 'icon-instagram.svg' | asset_url }}" width="24" height="24" alt="Share on Instagram" />
+    </a>
+    <span class="copy-link" data-clipboard-text="{{ request.origin | append: article.url }}">
+        <img src="{{ 'icon-link.svg' | asset_url }}" width="24" height="24" alt="Copy link" />
+    </span>
+
+</div> {% endcomment %}
