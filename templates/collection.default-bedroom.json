@@ -406,10 +406,9 @@
     },
     "collection_product_gallery_Ji79GT": {
       "type": "collection-product-gallery",
-      "disabled": true,
       "name": "Shop Best Sellers",
       "settings": {
-        "title": "Shop Our Best Selling Sofas",
+        "title": "Shop Our Best Selling Bedroom",
         "show_shop_all": true,
         "shop_all_url": "shopify://collections/best-selling-sofas"
       }
