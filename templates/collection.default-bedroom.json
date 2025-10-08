@@ -285,14 +285,14 @@
         "heading_3qPpYK": {
           "type": "heading",
           "settings": {
-            "heading": "Shop Our Best Selling Sofas",
+            "heading": "Our Best-Selling Bedroom Sets",
             "heading_size": "h1"
           }
         },
         "text_reJA3m": {
           "type": "text",
           "settings": {
-            "text": "<p>The easy-to-clean, ultra-durable fabric designed for long-lasting use. Perfect for family gatherings and effortless clean-up.</p>",
+            "text": "<p>Find out why these sets are our most loved, crafted to bring comfort, beauty, and balance to your space.</p>",
             "text_style": "body"
           }
         },
@@ -1023,7 +1023,8 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
+        "link_position": "bottom"
       }
     },
     "collection_widget_more_explore_BNKreW": {
@@ -1089,7 +1090,11 @@
       "disabled": true,
       "name": "CollectionMore Explore",
       "settings": {
-        "heading": "More Options By Style"
+        "heading": "More Options By Style",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
       }
     },
     "widget_content_7RtdFF": {
