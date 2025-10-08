@@ -214,6 +214,64 @@
         "background_color": ""
       }
     },
+    "collection_image_with_text_FzXTbK": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_3qPpYK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Style That Can Handle Anything",
+            "heading_size": "h1"
+          }
+        },
+        "text_reJA3m": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From pets to parties Crypton fabric keeps your furniture looking fresh and flawless with stain resistant, odor resistant and easy to clean surfaces. </p>",
+            "text_style": "body"
+          }
+        },
+        "button_nJGNiK": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Crypton",
+            "button_link": "shopify://collections/2607-living-room",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_3qPpYK",
+        "text_reJA3m",
+        "button_nJGNiK"
+      ],
+      "name": "CollectionImageWithText",
+      "settings": {
+        "full_width": false,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/P3520153_d.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_bottom",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
     "collection_widget_more_explore1_btDyFU": {
       "type": "collection-widget-more-explore1",
       "blocks": {
@@ -277,64 +335,6 @@
       "name": "Shop Your Perfect Living Room",
       "settings": {
         "heading": "Shop Your Perfect Living Room"
-      }
-    },
-    "collection_image_with_text_FzXTbK": {
-      "type": "collection-image-with-text",
-      "blocks": {
-        "heading_3qPpYK": {
-          "type": "heading",
-          "settings": {
-            "heading": "Style That Can Handle Anything",
-            "heading_size": "h1"
-          }
-        },
-        "text_reJA3m": {
-          "type": "text",
-          "settings": {
-            "text": "<p>From pets to parties Crypton fabric keeps your furniture looking fresh and flawless with stain resistant, odor resistant and easy to clean surfaces. </p>",
-            "text_style": "body"
-          }
-        },
-        "button_nJGNiK": {
-          "type": "button",
-          "settings": {
-            "button_label": "Shop Crypton",
-            "button_link": "shopify://collections/2607-living-room",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_3qPpYK",
-        "text_reJA3m",
-        "button_nJGNiK"
-      ],
-      "name": "CollectionImageWithText",
-      "settings": {
-        "full_width": false,
-        "link_to_sub_nav": "",
-        "image": "shopify://shop_images/P3520153_d.jpg",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "layout_mobile": "image_bottom",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
       }
     },
     "collection_category_4EwbFt": {
@@ -1197,8 +1197,8 @@
     "main_collection_product_grid_new1_yhAcpX",
     "newsletter_YY9XPQ",
     "collection_banner_gTdtHy",
-    "collection_widget_more_explore1_btDyFU",
     "collection_image_with_text_FzXTbK",
+    "collection_widget_more_explore1_btDyFU",
     "collection_category_4EwbFt",
     "collection_product_gallery_Ji79GT",
     "collection_banner_bBhmFC",
