@@ -578,6 +578,7 @@
         "text_eJBbUT",
         "button_K6LFkQ"
       ],
+      "disabled": true,
       "name": "CollectionImageWithText",
       "settings": {
         "full_width": false,
@@ -683,7 +684,7 @@
         "heading_d9jx3T": {
           "type": "heading",
           "settings": {
-            "heading": "Recliners Made for Relaxation",
+            "heading": "Shop Beds by Size",
             "heading_size": 42,
             "mobile_heading_size": 28
           }
@@ -691,7 +692,7 @@
         "subtitle_xgNaRH": {
           "type": "subtitle",
           "settings": {
-            "subtitle": "Discover the perfect balance of comfort, support, and style for every living space.",
+            "subtitle": "Explore our full range of sizes from Twin to King to find your ideal fit.",
             "subtitle_size": 20,
             "mobile_subtitle_size": 18,
             "max_width": 450,
@@ -701,6 +702,7 @@
         },
         "button_KqgXwB": {
           "type": "button",
+          "disabled": true,
           "settings": {
             "button_text": "Shop Recliners",
             "button_link": "shopify://collections/living-room-recliners"
