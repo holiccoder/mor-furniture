@@ -384,6 +384,7 @@ article p img + img {
 
 .collection-product {
   margin-top: 0 !important;
+  margin-bottom: 0 !important;
 }
 
 .widget-collection-product {
