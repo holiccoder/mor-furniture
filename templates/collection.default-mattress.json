@@ -795,6 +795,7 @@
         "small_card_BzLXpc",
         "small_card_UYRVRy"
       ],
+      "disabled": true,
       "name": "Collection Small Card",
       "settings": {}
     },
@@ -872,7 +873,7 @@
       ],
       "name": "Limited Time Sales",
       "settings": {
-        "heading": "More Options By Collection",
+        "heading": "More Options By Room",
         "color_scheme": ""
       }
     },
