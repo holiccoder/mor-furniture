@@ -2,9 +2,11 @@
   .about-us-banner-section {
     position: relative;
     width: 100%;
+    height: 520px;
   }
   .about-us-banner__image {
     position: relative;
+    height: 100%;
   }
   .about-us-banner__image img {
     position: absolute;
@@ -43,10 +45,16 @@
     margin-bottom: 2.4rem;
   }
   .about-us-banner-title {
-    margin-bottom: 1.6rem;
-    line-height: 1.1;
-    font-family: var(--font-heading-family);
-    color: var(--text_color);
+    color: #fff;
+    text-align: center;
+    font-family: Aleo;
+    font-size: 42px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 140%; /* 58.8px */
+    max-width: 707px;
+    margin-bottom: 68px;
+    margin-top: 0;
   }
   .about-us-banner-subtitle {
     margin-bottom: 18px;
@@ -57,25 +65,23 @@
     margin: 0;
   }
   .about-us-banner__button {
-    color: black;
+    color: var(--Color, #434341);
     background: white;
     text-decoration: none;
-    width: 22rem;
-    height: 5.2rem;
     text-align: center;
-    line-height: 5.2rem;
+    line-height: 150%;
     display: inline-block;
-    margin-top: 10.6rem;
+    padding: 16px 80px;
+    border-radius: 4px;
+    font-size: 20px;
   }
   @media (max-width: 768px) {
-    .about-us-banner__image {
-      padding-bottom: 262px !important;
+    .about-us-banner-section {
+      height: 582px;
     }
     .about-us-banner__button {
-      margin-top: 42px;
-      width: 100px;
-      height: 24px;
-      line-height: 24px;
+      padding: 1.6vw 5.33vw;
+      font-size: 20px;
     }
     .about-us-banner-content {
       width: 90%;
@@ -84,20 +90,9 @@
       display: none;
     }
     .about-us-banner-title {
-      font-family: Aleo;
-      font-weight: 600;
-      font-size: 22px !important;
-      margin-bottom: 1.7rem !important;
-    }
-    .about-us-banner-subtitle {
-      font-size: 12px !important;
-      font-family: Figtree;
-      font-weight: 500;
-    }
-    .full-width-mobile {
-      width: 100%;
-      margin: 0 !important;
-      max-width: 100%;
+      font-size: 28px;
+      max-width: 460px;
+      margin: 0 auto 38px auto;
     }
   }
 {% endstyle %}
@@ -111,7 +106,6 @@
   {% if section.settings.bg_image != blank %}
     <div
       class="about-us-banner__image {% if section.settings.bg_mobile_image != blank%}small:hide{% endif %}"
-      style="padding-bottom: {{ 1 | divided_by: section.settings.bg_image.aspect_ratio |times: 100 }}%;"
     >
       {{
         section.settings.bg_image
@@ -126,7 +120,6 @@
   {% if section.settings.bg_mobile_image != blank %}
     <div
       class="about-us-banner__image medium:hide"
-      style="padding-bottom: {{ 1 | divided_by: section.settings.bg_mobile_image.aspect_ratio |times: 100 }}%;"
     >
       {{
         section.settings.bg_mobile_image
@@ -150,26 +143,22 @@
         {% when 'title' %}
           <h1
             class="about-us-banner-title fs-{{ block.settings.title_size }} small:hide"
-            style="margin-bottom: {{ block.settings.margin_bottom | divided_by: 10 }}rem;color: {{ section.settings.text_color }};"
           >
             {{ block.settings.title }}
           </h1>
           <h1
             class="about-us-banner-title fs-{{ block.settings.title_size }} medium:hide"
-            style="margin-bottom: {{ block.settings.margin_bottom | divided_by: 10 }}rem;color: {{ section.settings.mobile_text_color }};"
           >
             {{ block.settings.title }}
           </h1>
         {% when 'subtitle' %}
           <div
             class="about-us-banner-subtitle fs-{{ block.settings.subtitle_size }} small:hide"
-            style="color: {{ section.settings.text_color }};"
           >
             {{ block.settings.title }}
           </div>
           <div
             class="about-us-banner-subtitle fs-{{ block.settings.subtitle_size }} medium:hide"
-            style="color: {{ section.settings.mobile_text_color }};"
           >
             {{ block.settings.title }}
           </div>

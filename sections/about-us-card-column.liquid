@@ -1,0 +1,268 @@
+{% style %}
+    .about-us-card-column.margin-top-{{ section.settings.margin_top }} {
+      margin-top: {{ section.settings.margin_top }}px;
+    }
+    .about-us-card-column.margin-bottom-{{ section.settings.margin_bottom }} {
+      margin-bottom: {{ section.settings.margin_bottom }}px;
+    }
+    .about-us-card-column__header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .about-us-card-column__title {
+      color: var(--Color, #434341);
+        text-align: center;
+        font-family: Aleo;
+        font-size: 42px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 56px; 
+        margin-top: 0;
+        margin-bottom: 24px;
+    }
+    .about-us-card-column__subtitle {
+        color: #616161;
+        text-align: center;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 28px;
+    }
+    .about-us-card-column__cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+    .about-us-card-column__card {
+      background: #fff;
+      padding: 60px 40px;
+      border-radius: 12px;
+      position: relative;
+    }
+    .about-us-card-column__card-number {
+      color: #434341;
+      font-size: 40px;
+      font-weight: 700;
+      line-height: 40px;
+      margin-bottom: 37px;
+      position: relative;
+    }
+    .about-us-card-column__card-number span {
+        position: relative;
+        z-index: 2;
+    }
+    .about-us-card-column__card-number::after {
+        content: "";
+        display: inline-block;
+        width: 62px;
+        height: 62px;
+        background: #E6F2F2;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        left: 26px;
+        transform: translateY(-50%);
+        z-index: 1;
+    }
+    .about-us-card-column__card-title {
+        color: #444341;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 31px; /* 129.167% */
+        letter-spacing: -0.24px;
+        font-family: Figtree;
+        margin-top: 0;
+    }
+    .about-us-card-column__card-description {
+      color: #434341;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 140%;
+      margin: 0;
+    }
+    .about-us-card-column__card-description p {
+      margin: 0;
+    }
+
+    @media screen and (max-width: 989px) {
+      .about-us-card-column.margin-top-m-{{ section.settings.margin_top_m }} {
+        margin-top: {{ section.settings.margin_top_m }}px;
+      }
+      .about-us-card-column.margin-bottom-m-{{ section.settings.margin_bottom_m }} {
+        margin-bottom: {{ section.settings.margin_bottom_m }}px;
+      }
+      .about-us-card-column__header {
+        margin-bottom: 40px;
+      }
+      .about-us-card-column__title {
+        font-size: 32px;
+        margin-bottom: 12px;
+      }
+      .about-us-card-column__subtitle {
+        font-size: 16px;
+      }
+      .about-us-card-column__cards {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      .about-us-card-column__card {
+        padding: 40px 30px;
+      }
+      .about-us-card-column__card-number {
+        width: 60px;
+        height: 60px;
+        font-size: 28px;
+        margin-bottom: 24px;
+      }
+      .about-us-card-column__card-title {
+        font-size: 20px;
+        margin-bottom: 16px;
+      }
+      .about-us-card-column__card-description {
+        font-size: 14px;
+      }
+    }
+{% endstyle %}
+
+<div class="about-us-card-column page-width margin-top-{{ section.settings.margin_top }} margin-bottom-{{ section.settings.margin_bottom }} margin-top-m-{{ section.settings.margin_top_m }} margin-bottom-m-{{ section.settings.margin_bottom_m }}">
+  {% if section.settings.title != blank or section.settings.subtitle != blank %}
+    <div class="about-us-card-column__header">
+      {% if section.settings.title != blank %}
+        <h2 class="about-us-card-column__title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.subtitle != blank %}
+        <div class="about-us-card-column__subtitle">{{ section.settings.subtitle }}</div>
+      {% endif %}
+    </div>
+  {% endif %}
+
+  <div class="about-us-card-column__cards">
+    {% for block in section.blocks %}
+      <div class="about-us-card-column__card" {{ block.shopify_attributes }}>
+        <div class="about-us-card-column__card-number"><span>{{ block.settings.number }}</span></div>
+        {% if block.settings.card_title != blank %}
+          <h3 class="about-us-card-column__card-title">{{ block.settings.card_title }}</h3>
+        {% endif %}
+        {% if block.settings.card_description != blank %}
+          <div class="about-us-card-column__card-description">
+            {{ block.settings.card_description }}
+          </div>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "AboutUs Card Column",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Our Value Equation"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "quality + everyday low prices + wow customer service"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "label": "Margin Top",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "label": "Margin Bottom",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_top_m",
+      "label": "Margin Top Mobile",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_m",
+      "label": "Margin Bottom Mobile",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "default": 0
+    }
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Card",
+      "settings": [
+        {
+          "type": "text",
+          "id": "number",
+          "label": "Number",
+          "default": "01"
+        },
+        {
+          "type": "text",
+          "id": "card_title",
+          "label": "Card Title",
+          "default": "Always the Best Value"
+        },
+        {
+          "type": "richtext",
+          "id": "card_description",
+          "label": "Card Description",
+          "default": "<p>We take pride in providing the highest possible quality at each price point. Our customers can depend on us for beautiful crafts manship and detail, durability and style no matter their budget.</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "AboutUs Card Column",
+      "blocks": [
+        {
+          "type": "card",
+          "settings": {
+            "number": "01",
+            "card_title": "Always the Best Value",
+            "card_description": "<p>We take pride in providing the highest possible quality at each price point. Our customers can depend on us for beautiful crafts manship and detail, durability and style no matter their budget.</p>"
+          }
+        },
+        {
+          "type": "card",
+          "settings": {
+            "number": "02",
+            "card_title": "Everyday Low Prices",
+            "card_description": "<p>We have strong relationships with more furniture makers, allowing us to offer lower prices than anyone else. Customers can enjoy a high-value shopping experience every day, without waiting for holiday sales.</p>"
+          }
+        },
+        {
+          "type": "card",
+          "settings": {
+            "number": "03",
+            "card_title": "Wow Customer Service",
+            "card_description": "<p>We deliver exceptional customer service that exceeds expectations. We listen to our customers' needs and treat them with honesty and integrity. Notably, we have no return policy because our aim is to ensure customer happiness.</p>"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
