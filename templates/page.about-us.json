@@ -152,6 +152,49 @@
         "margin_bottom_m": 100
       }
     },
+    "about_us_card_column_UGmqQj": {
+      "type": "about-us-card-column",
+      "blocks": {
+        "card_cUzNqR": {
+          "type": "card",
+          "settings": {
+            "number": "01",
+            "card_title": "Always the Best Value",
+            "card_description": "<p>We take pride in providing the highest possible quality at each price point. Our customers can depend on us for beautiful crafts manship and detail, durability and style no matter their budget.</p>"
+          }
+        },
+        "card_aVeqTg": {
+          "type": "card",
+          "settings": {
+            "number": "02",
+            "card_title": "Everyday Low Prices",
+            "card_description": "<p>We have strong relationships with more furniture makers, allowing us to offer lower prices than anyone else. Customers can enjoy a high-value shopping experience every day, without waiting for holiday sales.</p>"
+          }
+        },
+        "card_a446jw": {
+          "type": "card",
+          "settings": {
+            "number": "03",
+            "card_title": "Wow Customer Service",
+            "card_description": "<p>We deliver exceptional customer service that exceeds expectations. We listen to our customers' needs and treat them with honesty and integrity. Notably, we have no return policy because our aim is to ensure customer happiness.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card_cUzNqR",
+        "card_aVeqTg",
+        "card_a446jw"
+      ],
+      "name": "AboutUs Card Column",
+      "settings": {
+        "title": "Our Value Equation",
+        "subtitle": "quality + everyday low prices + wow customer service",
+        "margin_top": 0,
+        "margin_bottom": 140,
+        "margin_top_m": 0,
+        "margin_bottom_m": 0
+      }
+    },
     "about_us_banner_e3E63e": {
       "type": "about-us-banner",
       "blocks": {
@@ -198,6 +241,7 @@
     "about_us_image_with_text_GTzkNq",
     "about_us_image_with_text_KQLkxr",
     "about_us_image_with_text_VrDV7m",
+    "about_us_card_column_UGmqQj",
     "about_us_banner_e3E63e"
   ]
 }
