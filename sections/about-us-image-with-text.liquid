@@ -1,0 +1,254 @@
+{% style %}
+  .about-us-image-with-text {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+  }
+  .about-us-image-with-text.margin-top-{{ section.settings.margin_top }} {
+    margin-top: {{ section.settings.margin_top }}px;
+  }
+  .about-us-image-with-text.margin-bottom-{{ section.settings.margin_bottom }} {
+    margin-bottom: {{ section.settings.margin_bottom }}px;
+  }
+  .about-us-image-with-text.flex-row-reverse {
+      flex-direction: row-reverse;
+  }
+  .about-us-image-with-text__image {
+      flex: 1;
+      aspect-ratio: 800 / 520;
+  }
+  .about-us-image-with-text__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .about-us-image-with-text__content {
+      flex: 1;
+      padding-left: 175px;
+      padding-right: 0;
+      box-sizing: border-box;
+      max-width: 50%;
+  }
+  .flex-row-reverse .about-us-image-with-text__content {
+    padding-left: 0;
+    padding-right: 175px;
+  }
+  .about-us-image-with-text__title {
+    color: var(--2-2, #537075);
+      margin-top: 0;
+      margin-bottom: 24px;
+      font-size: 42px;
+      font-weight: 700;
+      line-height: normal;
+      font-family: Aleo;
+      text-transform: capitalize;
+  }
+  .about-us-image-with-text__subtitle {
+      margin-top: 0;
+      margin-bottom: 32px;
+      color: var(--2-2, #537075);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+  }
+  .about-us-image-with-text__description {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .about-us-image-with-text__description:not(:last-child) {
+    margin-bottom: 26px;
+  }
+  .about-us-image-with-text__description p {
+    margin: 0;
+    color: var(--Color, #434341);
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 140%;
+  }
+  .about-us-image-with-text__description img {
+      width: 46px;
+      height: 45px;
+  }
+  @media screen and (max-width: 768px) {
+      .about-us-image-with-text {
+          flex-direction: column !important;
+          gap: 60px;
+      }
+      .about-us-image-with-text.margin-top-m-{{ section.settings.margin_top_m }} {
+        margin-top: {{ section.settings.margin_top_m }}px;
+      }
+      .about-us-image-with-text.margin-bottom-m-{{ section.settings.margin_bottom_m }} {
+        margin-bottom: {{ section.settings.margin_bottom_m }}px;
+      }
+      .about-us-image-with-text__image {
+        width: 100%;
+      }
+      .about-us-image-with-text__content {
+        text-align: center;
+        padding: 0;
+        width: 100%;
+        max-width: 100%;
+      }
+      .flex-row-reverse .about-us-image-with-text__content {
+        padding-left: 0;
+        padding-right: 0;
+      }
+      .about-us-image-with-text__title {
+        font-size: 28px;
+      }
+      .about-us-image-with-text__subtitle {
+        font-size: 14px;
+        margin-bottom: 40px;
+      }
+      .about-us-image-with-text__description {
+        text-align: left;
+        max-width: 552px;
+        margin: 0 auto;
+        width: 100%;
+      }
+      .about-us-image-with-text__description p  {
+        text-align: center;
+      }
+  }
+{% endstyle %}
+<div class="about-us-image-with-text page-width {% if section.settings.image_position == 'right' %} flex-row-reverse {% endif %} margin-top-{{ section.settings.margin_top }} margin-bottom-{{ section.settings.margin_bottom }} margin-top-m-{{ section.settings.margin_top_m }} margin-bottom-m-{{ section.settings.margin_bottom_m }}">
+  <div class="about-us-image-with-text__image">
+    {% if section.settings.image != blank %}
+      {{
+        section.settings.image
+        | image_url: width: 1000
+        | image_tag: class: 'about-us-image-with-text__image-image', sizes: '100vw', widths: '1000'
+      }}
+    {% endif %}
+  </div>
+  <div class="about-us-image-with-text__content">
+    {% for block in section.blocks %}
+      {% case block.type %}
+        {% when 'heading' %}
+          <h2 class="about-us-image-with-text__title">{{ block.settings.title }}</h2>
+        {% when 'subtitle' %}
+          <div class="about-us-image-with-text__subtitle">{{ block.settings.title }}</div>
+        {% when 'description' %}
+          <div class="about-us-image-with-text__description">
+            {% if block.settings.discription_icon != blank %}
+              {{
+                block.settings.discription_icon
+                | image_url: width: 100
+                | image_tag: class: 'about-us-image-with-text__description-image', sizes: '100vw', widths: '100'
+              }}
+            {% endif %}
+            {{ block.settings.text }}
+          </div>
+      {% endcase %}
+    {% endfor %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "AboutUs Image With Text",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Image Position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "label": "Margin Top",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "label": "Margin Bottom",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_top_m",
+      "label": "Margin Top Mobile",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_m",
+      "label": "Margin Bottom Mobile",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "default": 0
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "name": "Heading",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        }
+      ]
+    },
+    {
+      "type": "subtitle",
+      "name": "Subtitle",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        }
+      ]
+    },
+    {
+      "type": "description",
+      "name": "Description",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "AboutUs Image With Text"
+    }
+  ]
+}
+{% endschema %}

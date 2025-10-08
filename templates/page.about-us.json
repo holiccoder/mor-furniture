@@ -55,259 +55,144 @@
         "show_mobile_overlay": true
       }
     },
-    "about_us_image_width_E3C4Gg": {
-      "type": "about-us-image-width",
+    "about_us_image_with_text_GTzkNq": {
+      "type": "about-us-image-with-text",
       "blocks": {
-        "heading_MmqYAG": {
+        "heading_zrRegj": {
           "type": "heading",
           "settings": {
-            "heading": "Our Story",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1",
-            "mobile_heading_position": "image_top"
+            "title": "Our Story"
           }
         },
-        "text_nMpBxE": {
-          "type": "text",
+        "description_aLmwNj": {
+          "type": "description",
           "settings": {
-            "text": "<p>Mor Furniture for Less started in 1977 in San Diego, California as a single waterbed store and quickly grew to multiple locations.<br/>In 1983, the company opened a location in Spokane, Washington, followed by Portland, Oregon in 1984. By 1987, there were stores located throughout San Diego, Portland, Spokane, and Seattle, Washington.<br/>During the 1990’s, Mor Furniture for Less grew along the West Coast, under the name Bedroom Superstore, with locations throughout Washington, Oregon, and California, including Bakersfield and Fresno. In the 2000s, the first Mor Furniture for Less locations opened in Reno, Boise and Phoenix and we have been growing ever since! </p>",
-            "text_style": "body"
+            "text": "<p>Mor Furniture for Less started in 1977 in San Diego, California as asingle waterbed store and quickly grew to multiple locations.In 1983, the company opened a location in Spokane, Washington,followed by Portland, Oregon in 1984.By 1987, there were storeslocated throughout San Diego, Portland, Spokane, and Seattle.Washington.</p>"
+          }
+        },
+        "description_7pHtt4": {
+          "type": "description",
+          "settings": {
+            "text": "<p>During the 1990's, Mor Furniture for Less grew along the West Coast,under the name Bedroom Superstore, with locations throughoutWashington, Oregon, and California, including Bakersfield and Fresno.In the 2000s, the first Mor Furniture for Less locations opened in Reno,Boise and Phoenix and we have been growing ever since!</p>"
           }
         }
       },
       "block_order": [
-        "heading_MmqYAG",
-        "text_nMpBxE"
+        "heading_zrRegj",
+        "description_aLmwNj",
+        "description_7pHtt4"
       ],
-      "name": "About Us Image With Text",
+      "name": "AboutUs Image With Text",
       "settings": {
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/Photo_of_Miramar_Showroom_2x_2a9bf5c8-6a7b-433a-8cba-204ecfff7374.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "full_width_on_mobile": false,
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 0,
-        "inline_padding_m": false,
-        "only_show_on_mobile": false
+        "image": "shopify://shop_images/454038998_527523629600134_6803821018450237794_n.png",
+        "image_position": "left",
+        "margin_top": 180,
+        "margin_bottom": 90,
+        "margin_top_m": 100,
+        "margin_bottom_m": 100
       }
     },
-    "about_us_image_width_FhyynW": {
-      "type": "about-us-image-width",
+    "about_us_image_with_text_KQLkxr": {
+      "type": "about-us-image-with-text",
       "blocks": {
-        "heading_Yet7Ra": {
+        "heading_R7JQwN": {
           "type": "heading",
           "settings": {
-            "heading": "In the 2000s",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1",
-            "mobile_heading_position": "image_top"
+            "title": "Committed to Community."
           }
         },
-        "text_CezqB8": {
-          "type": "text",
+        "description_XqBLki": {
+          "type": "description",
           "settings": {
-            "text": "<p>The first Mor Furniture for Less locations opened in Reno, Boise and Phoenix and we have been growing ever since!</p>",
-            "text_style": "body"
+            "text": "<p>We’re committed to the communities we serve. We<br/>actively invest our time, resources, and expertise in<br/>the local and national causes our customers care<br/>most about! </p>"
           }
         }
       },
       "block_order": [
-        "heading_Yet7Ra",
-        "text_CezqB8"
+        "heading_R7JQwN",
+        "description_XqBLki"
       ],
-      "name": "About Us Image With Text",
+      "name": "AboutUs Image With Text",
       "settings": {
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/454038998_527523629600134_6803821018450237794_n_2x_625e9869-cf3f-404e-8319-b1d5617e1c6e.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "full_width_on_mobile": false,
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 0,
-        "padding_bottom_m": 0,
-        "inline_padding_m": false,
-        "only_show_on_mobile": false
+        "image": "shopify://shop_images/e3acbac5b84e5a74c8e09d2df9025827704b3532.png",
+        "image_position": "right",
+        "margin_top": 0,
+        "margin_bottom": 90,
+        "margin_top_m": 100,
+        "margin_bottom_m": 100
       }
     },
-    "about_us_value_equation_banner_UnaPKQ": {
-      "type": "about-us-value-equation-banner",
+    "about_us_image_with_text_VrDV7m": {
+      "type": "about-us-image-with-text",
       "blocks": {
-        "value_block_wAUr9m": {
-          "type": "value_block",
+        "heading_qmy4L7": {
+          "type": "heading",
           "settings": {
-            "block_title": "Always the Best Value",
-            "block_text": "We take pride in providing the highest possible quality at each price point. Our customers can depend on us for beautiful craftsmanship and detail, durability and style no matter their budget."
+            "title": "In the 2000s"
           }
         },
-        "value_block_XFWJTB": {
-          "type": "value_block",
+        "description_JBngKk": {
+          "type": "description",
           "settings": {
-            "block_title": "Everyday Low Prices",
-            "block_text": "We have strong relationships with more furniture makers, allowing us to offer lower prices than anyone else. Customers can enjoy a high-value shopping experience every day, without waiting for holiday sales."
-          }
-        },
-        "value_block_FfKGB9": {
-          "type": "value_block",
-          "settings": {
-            "block_title": "Wow Customer Service",
-            "block_text": "We deliver exceptional customer service that exceeds expectations. We listen to our customers' needs and treat them with honesty and integrity. Notably, we have no return policy because our aim is to ensure customer happiness."
+            "text": "<p>The first Mor Furniture for Less locations opened in Reno, Boise and Phoenix and we have been growing ever since! </p>"
           }
         }
       },
       "block_order": [
-        "value_block_wAUr9m",
-        "value_block_XFWJTB",
-        "value_block_FfKGB9"
+        "heading_qmy4L7",
+        "description_JBngKk"
       ],
-      "name": "Value Equation Banner",
+      "name": "AboutUs Image With Text",
       "settings": {
-        "bg_image": "shopify://shop_images/153_2x_ea0f67bc-40aa-4a9d-93c2-a457d7e22675.png",
-        "bg_mobile_image": "shopify://shop_images/3_2x_40080333-94b4-4f3f-a3a2-b01d146ee054.png",
-        "main_title": "Our Value Equation",
+        "image": "shopify://shop_images/e3acbac5b84e5a74c8e09d2df9025827704b3532.png",
+        "image_position": "left",
+        "margin_top": 0,
+        "margin_bottom": 160,
+        "margin_top_m": 110,
+        "margin_bottom_m": 100
+      }
+    },
+    "about_us_card_column_UGmqQj": {
+      "type": "about-us-card-column",
+      "blocks": {
+        "card_cUzNqR": {
+          "type": "card",
+          "settings": {
+            "number": "01",
+            "card_title": "Always the Best Value",
+            "card_description": "<p>We take pride in providing the highest possible quality at each price point. Our customers can depend on us for beautiful crafts manship and detail, durability and style no matter their budget.</p>"
+          }
+        },
+        "card_aVeqTg": {
+          "type": "card",
+          "settings": {
+            "number": "02",
+            "card_title": "Everyday Low Prices",
+            "card_description": "<p>We have strong relationships with more furniture makers, allowing us to offer lower prices than anyone else. Customers can enjoy a high-value shopping experience every day, without waiting for holiday sales.</p>"
+          }
+        },
+        "card_a446jw": {
+          "type": "card",
+          "settings": {
+            "number": "03",
+            "card_title": "Wow Customer Service",
+            "card_description": "<p>We deliver exceptional customer service that exceeds expectations. We listen to our customers' needs and treat them with honesty and integrity. Notably, we have no return policy because our aim is to ensure customer happiness.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card_cUzNqR",
+        "card_aVeqTg",
+        "card_a446jw"
+      ],
+      "name": "AboutUs Card Column",
+      "settings": {
+        "title": "Our Value Equation",
         "subtitle": "quality + everyday low prices + wow customer service",
-        "main_title_color": "#ffffff",
-        "subtitle_color": "#ffffff",
-        "block_title_color": "#ffffff",
-        "block_text_color": "#ffffff"
-      }
-    },
-    "about_us_image_width_qUndFt": {
-      "type": "about-us-image-width",
-      "blocks": {
-        "heading_tm4r7b": {
-          "type": "heading",
-          "settings": {
-            "heading": "Our Employees AreOur Most Valuable Asset.",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1",
-            "mobile_heading_position": "image_bottom"
-          }
-        },
-        "text_7ebQQk": {
-          "type": "text",
-          "settings": {
-            "text": "<p>The first Mor Furniture for Less locations opened in Reno, Boise and Phoenix and we have been growing ever since!</p>",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "heading_tm4r7b",
-        "text_7ebQQk"
-      ],
-      "name": "About Us Image With Text",
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/20241218174510_2x_176225e5-6a3a-40d2-9a5f-e021cc2b7928.png",
-        "height": "adapt",
-        "desktop_image_width": "large",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "full_width_on_mobile": true,
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 48,
-        "padding_bottom_m": 0,
-        "inline_padding_m": false,
-        "only_show_on_mobile": false
-      }
-    },
-    "about_us_image_width_AMEJQC": {
-      "type": "about-us-image-width",
-      "blocks": {
-        "heading_tNNPh6": {
-          "type": "heading",
-          "settings": {
-            "heading": "Our Employees AreOur Most Valuable Asset.",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1",
-            "mobile_heading_position": "image_bottom"
-          }
-        },
-        "text_XV7tFa": {
-          "type": "text",
-          "settings": {
-            "text": "<p>We’re committed to the communities we serve. We actively invest our time, resources, and expertise in the local and national causes our customers care most about! </p>",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "heading_tNNPh6",
-        "text_XV7tFa"
-      ],
-      "name": "About Us Image With Text",
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
-        "mobile_image": "shopify://shop_images/182_2x_7b5e1dcf-28ca-4ced-a069-1c48c70415ca.png",
-        "height": "medium",
-        "desktop_image_width": "small-medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "full_width_on_mobile": true,
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 0,
-        "padding_bottom_m": 0,
-        "inline_padding_m": false,
-        "only_show_on_mobile": true
+        "margin_top": 0,
+        "margin_bottom": 140,
+        "margin_top_m": 0,
+        "margin_bottom_m": 100
       }
     },
     "about_us_banner_e3E63e": {
@@ -321,17 +206,17 @@
             "margin_bottom": 29
           }
         },
-        "subtitle_kFUtFh": {
-          "type": "subtitle",
+        "button_TXDrMV": {
+          "type": "button",
           "settings": {
-            "title": "<p>As such, we’re dedicated to their long-term growth and success.<br/>We trust and empower our team, recognize their accomplishments, and seek to understand and fulfill their needs as partners in our shared success.</p>",
-            "subtitle_size": 25
+            "button_text": "Learn More About Open Roles",
+            "button_link": "https://mor-furniture.myshopify.com/pages/about-us"
           }
         }
       },
       "block_order": [
         "title_7jL39G",
-        "subtitle_kFUtFh"
+        "button_TXDrMV"
       ],
       "name": "About Us Banner",
       "settings": {
@@ -345,154 +230,76 @@
         "full_width_on_mobile": false,
         "content_position": "top",
         "margin_top": 0,
-        "margin_bottom": 30
+        "margin_bottom": 100
       }
     },
-    "about_us_banner_GJydWd": {
-      "type": "about-us-banner",
+    "collection_widget_more_explore_RBk6Tf": {
+      "type": "collection-widget-more-explore",
       "blocks": {
-        "title_C7CUGk": {
-          "type": "title",
-          "settings": {
-            "title": "Now Hiring",
-            "title_size": 50,
-            "margin_bottom": 29
-          }
-        },
-        "subtitle_TkD9b6": {
-          "type": "subtitle",
-          "settings": {
-            "title": "<p>We're growing - come join us on the journey !</p>",
-            "subtitle_size": 25
-          }
-        },
-        "button_j6q63j": {
-          "type": "button",
-          "settings": {
-            "button_text": "Learn More",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "title_C7CUGk",
-        "subtitle_TkD9b6",
-        "button_j6q63j"
-      ],
-      "name": "About Us Banner",
-      "settings": {
-        "show_device": "all",
-        "bg_image": "shopify://shop_images/154_2x_c85b819d-0556-4ab9-b2af-342230f581bc.png",
-        "bg_mobile_image": "shopify://shop_images/1_2x_938a8c50-698e-4131-9cd6-a4a930e556be.png",
-        "banner_url": "",
-        "text_color": "#ffffff",
-        "mobile_text_color": "#ffffff",
-        "is_full_width": false,
-        "full_width_on_mobile": true,
-        "content_position": "left",
-        "margin_top": 0,
-        "margin_bottom": 30
-      }
-    },
-    "about_us_widget_limited_sale_tJMC8f": {
-      "type": "about-us-widget-limited-sale",
-      "blocks": {
-        "item_NDXHfk": {
+        "item_EhMHpn": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/234740216_laurentia_champagne_table_lamp-styled_2x_5c4a54bb-a45b-48a0-81b9-5dccaa382a06.png",
-            "title": "Sofas",
+            "image": "shopify://shop_images/Rectangle_4.png",
+            "title": "sofas",
             "url": ""
           }
         },
-        "item_VKA9BT": {
+        "item_d4yrf4": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Picture2_2x_1.png",
-            "title": "Tables",
+            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
+            "title": "Table",
             "url": ""
           }
         },
-        "item_qe6xgt": {
+        "item_fNC9fA": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Bellini_Coffee_Table_Gray_Styled_2x_23264720-a3fc-484b-a444-a82da58dd8b2.png",
+            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
             "title": "Lamps",
             "url": ""
           }
         },
-        "item_CfUjGz": {
+        "item_CLFQnA": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/M4S94V4RV2XNM_2x_456b5513-c93b-4d4f-8cf6-5e5538799da0.png",
+            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
             "title": "Sleeper",
             "url": ""
           }
         },
-        "item_tDYP4F": {
+        "item_ytkP98": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Picture3_2x_b050b1a4-5176-48b6-b6bf-1364c298b60d.png",
+            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
             "title": "Sofa & Loveseat Sets",
             "url": ""
           }
         },
-        "item_8bqNGj": {
+        "item_eV3Y8Y": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Picture3_2x_b050b1a4-5176-48b6-b6bf-1364c298b60d.png",
+            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
             "title": "Sofa and Couches",
             "url": ""
           }
         }
       },
       "block_order": [
-        "item_NDXHfk",
-        "item_VKA9BT",
-        "item_qe6xgt",
-        "item_CfUjGz",
-        "item_tDYP4F",
-        "item_8bqNGj"
+        "item_EhMHpn",
+        "item_d4yrf4",
+        "item_fNC9fA",
+        "item_CLFQnA",
+        "item_ytkP98",
+        "item_eV3Y8Y"
       ],
-      "name": "Limited time sales",
+      "name": "CollectionMore Explore",
       "settings": {
         "heading": "Discover Your Perfect Living Room",
-        "heading_size": 50,
-        "color_scheme": ""
-      }
-    },
-    "newsletter_MURa83": {
-      "type": "newsletter",
-      "blocks": {
-        "heading_9REXtK": {
-          "type": "heading",
-          "settings": {
-            "heading": "SAVE 20%",
-            "heading_size": "h1"
-          }
-        },
-        "paragraph_h3W3ja": {
-          "type": "paragraph",
-          "settings": {
-            "text": "<p>Subscribe to our newsletter and get $20 off your first purchase</p>"
-          }
-        },
-        "email_form_dktcEa": {
-          "type": "email_form",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "heading_9REXtK",
-        "paragraph_h3W3ja",
-        "email_form_dktcEa"
-      ],
-      "name": "t:sections.newsletter.presets.name",
-      "settings": {
-        "color_scheme": "scheme-2",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
+        "padding_top": 0,
+        "padding_bottom": 140,
+        "padding_top_m": 0,
+        "padding_bottom_m": 160
       }
     }
   },
@@ -500,14 +307,11 @@
     "main",
     "widget_breadcrumb_QXYdMK",
     "delivery_banner_9eMM9x",
-    "about_us_image_width_E3C4Gg",
-    "about_us_image_width_FhyynW",
-    "about_us_value_equation_banner_UnaPKQ",
-    "about_us_image_width_qUndFt",
-    "about_us_image_width_AMEJQC",
+    "about_us_image_with_text_GTzkNq",
+    "about_us_image_with_text_KQLkxr",
+    "about_us_image_with_text_VrDV7m",
+    "about_us_card_column_UGmqQj",
     "about_us_banner_e3E63e",
-    "about_us_banner_GJydWd",
-    "about_us_widget_limited_sale_tJMC8f",
-    "newsletter_MURa83"
+    "collection_widget_more_explore_RBk6Tf"
   ]
 }
