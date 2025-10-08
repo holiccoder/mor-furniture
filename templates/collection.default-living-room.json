@@ -467,15 +467,15 @@
         "card_9KTnD8": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/additionalfeatures_livingroom.jpg",
-            "title": "Sleeper Sofas",
+            "image": "shopify://shop_images/additionalfeatures_livingroom_1.jpg",
+            "title": "Cup Holders",
             "description": "Lightweight pieces make switchingup your space easier than everNo tools required"
           }
         },
         "card_dCmMCe": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/features_livingroom.jpg",
+            "image": "shopify://shop_images/features_livingroom_1.jpg",
             "title": "Wireless Charging",
             "description": "Lightweight pieces make switchingup your space easier than everNo tools required"
           }
