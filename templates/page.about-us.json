@@ -295,7 +295,11 @@
       ],
       "name": "CollectionMore Explore",
       "settings": {
-        "heading": "Discover Your Perfect Living Room"
+        "heading": "Discover Your Perfect Living Room",
+        "padding_top": 0,
+        "padding_bottom": 140,
+        "padding_top_m": 0,
+        "padding_bottom_m": 160
       }
     }
   },
