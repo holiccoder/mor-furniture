@@ -420,7 +420,7 @@
         "heading_KxQ6U6": {
           "type": "heading",
           "settings": {
-            "heading": "Living Room",
+            "heading": "More Than Just a Sofa",
             "heading_size": 58,
             "mobile_heading_size": 46
           }
@@ -428,20 +428,27 @@
         "subtitle_Vcmex4": {
           "type": "subtitle",
           "settings": {
-            "subtitle": "Step into your living room, where comfort meets style",
+            "subtitle": "From built-in fridges to wireless charging and immersive sound, everything you need is right at your fingertips.",
             "subtitle_size": 20,
             "mobile_subtitle_size": 16,
             "max_width": 1000,
             "mobile_max_width": 1000,
             "text_color": "#ffffff"
           }
+        },
+        "button_GBKHBA": {
+          "type": "button",
+          "settings": {
+            "button_text": "Shop Sofas",
+            "button_link": ""
+          }
         }
       },
       "block_order": [
         "heading_KxQ6U6",
-        "subtitle_Vcmex4"
+        "subtitle_Vcmex4",
+        "button_GBKHBA"
       ],
-      "disabled": true,
       "name": "New Collection Banner",
       "settings": {
         "full_width": false,
@@ -496,7 +503,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
-            "title": "Shop Immersive Sound Sofas",
+            "title": "Shop Immersive Sound",
             "url": ""
           }
         },
@@ -504,7 +511,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
-            "title": "Shop Sleeper Sofas",
+            "title": "Shop Cup Holders",
             "url": ""
           }
         },
@@ -512,7 +519,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
-            "title": "Shop Leather Sofas",
+            "title": "Shop Wireless Charging",
             "url": ""
           }
         },
@@ -520,7 +527,7 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
-            "title": "Loveseats",
+            "title": "Shop All Features",
             "url": ""
           }
         },
@@ -541,6 +548,7 @@
         "column_BMaCPd",
         "column_mcarTq"
       ],
+      "disabled": true,
       "name": "Collection Column",
       "settings": {
         "column_per_row": 4
