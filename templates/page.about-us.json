@@ -57,6 +57,31 @@
     },
     "about_us_image_with_text_GTzkNq": {
       "type": "about-us-image-with-text",
+      "blocks": {
+        "heading_zrRegj": {
+          "type": "heading",
+          "settings": {
+            "title": "Our Story"
+          }
+        },
+        "description_aLmwNj": {
+          "type": "description",
+          "settings": {
+            "text": "<p>Mor Furniture for Less started in 1977 in San Diego, California as asingle waterbed store and quickly grew to multiple locations.In 1983, the company opened a location in Spokane, Washington,followed by Portland, Oregon in 1984.By 1987, there were storeslocated throughout San Diego, Portland, Spokane, and Seattle.Washington.</p>"
+          }
+        },
+        "description_7pHtt4": {
+          "type": "description",
+          "settings": {
+            "text": "<p>During the 1990's, Mor Furniture for Less grew along the West Coast,under the name Bedroom Superstore, with locations throughoutWashington, Oregon, and California, including Bakersfield and Fresno.In the 2000s, the first Mor Furniture for Less locations opened in Reno,Boise and Phoenix and we have been growing ever since!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zrRegj",
+        "description_aLmwNj",
+        "description_7pHtt4"
+      ],
       "name": "AboutUs Image With Text",
       "settings": {
         "image": "shopify://shop_images/454038998_527523629600134_6803821018450237794_n.png",
