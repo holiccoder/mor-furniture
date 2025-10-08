@@ -147,8 +147,8 @@
         "image": "shopify://shop_images/e3acbac5b84e5a74c8e09d2df9025827704b3532.png",
         "image_position": "left",
         "margin_top": 0,
-        "margin_bottom": 90,
-        "margin_top_m": 100,
+        "margin_bottom": 160,
+        "margin_top_m": 110,
         "margin_bottom_m": 100
       }
     },
