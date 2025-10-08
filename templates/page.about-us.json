@@ -206,17 +206,17 @@
             "margin_bottom": 29
           }
         },
-        "subtitle_kFUtFh": {
-          "type": "subtitle",
+        "button_TXDrMV": {
+          "type": "button",
           "settings": {
-            "title": "<p>As such, we’re dedicated to their long-term growth and success.<br/>We trust and empower our team, recognize their accomplishments, and seek to understand and fulfill their needs as partners in our shared success.</p>",
-            "subtitle_size": 25
+            "button_text": "Learn More About Open Roles",
+            "button_link": "https://mor-furniture.myshopify.com/pages/about-us"
           }
         }
       },
       "block_order": [
         "title_7jL39G",
-        "subtitle_kFUtFh"
+        "button_TXDrMV"
       ],
       "name": "About Us Banner",
       "settings": {
