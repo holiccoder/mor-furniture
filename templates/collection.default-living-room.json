@@ -459,9 +459,9 @@
         "card_ecYEax": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/a9cf8785ec8849ed749fb7f6065c883f7de0c0f1.png",
+            "image": "shopify://shop_images/immersivesound_livingroom_1.jpg",
             "title": "Immersive Sound Sofas",
-            "description": "Lightweight pieces make switchingup your space easier than everNo tools required"
+            "description": ""
           }
         },
         "card_9KTnD8": {
@@ -1090,7 +1090,11 @@
       "disabled": true,
       "name": "CollectionMore Explore",
       "settings": {
-        "heading": "More Options By Style"
+        "heading": "More Options By Style",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
       }
     },
     "widget_content_7RtdFF": {
