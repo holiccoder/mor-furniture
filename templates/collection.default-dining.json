@@ -692,7 +692,7 @@
       "name": "New Collection Banner",
       "settings": {
         "full_width": false,
-        "image": "shopify://shop_images/f3288dd62b626b3f8b594539141d88db1dc19a20_1.png",
+        "image": "shopify://shop_images/Mariana_Tbl_8_Chrs_Vintage_Mocha_Styled_1.jpg",
         "image_mobile": "shopify://shop_images/f3288dd62b626b3f8b594539141d88db1dc19a20_1.png",
         "pc_height": 320,
         "mobile_height": 540,
@@ -1080,7 +1080,11 @@
       ],
       "name": "CollectionMore Explore",
       "settings": {
-        "heading": "More Options By Style"
+        "heading": "More Options By Style",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
       }
     },
     "widget_content_7RtdFF": {
