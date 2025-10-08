@@ -73,6 +73,7 @@
         letter-spacing: -0.24px;
         font-family: Figtree;
         margin-top: 0;
+        margin-bottom: 24px;
     }
     .about-us-card-column__card-description {
       color: #434341;
@@ -85,7 +86,7 @@
       margin: 0;
     }
 
-    @media screen and (max-width: 989px) {
+    @media screen and (max-width: 768px) {
       .about-us-card-column.margin-top-m-{{ section.settings.margin_top_m }} {
         margin-top: {{ section.settings.margin_top_m }}px;
       }
@@ -116,11 +117,10 @@
         margin-bottom: 24px;
       }
       .about-us-card-column__card-title {
-        font-size: 20px;
-        margin-bottom: 16px;
+        font-size: 24px;
       }
       .about-us-card-column__card-description {
-        font-size: 14px;
+        font-size: 15px;
       }
     }
 {% endstyle %}
