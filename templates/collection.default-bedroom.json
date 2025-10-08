@@ -732,15 +732,15 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/RUFF_HEWN_PANEL_BED_NONE_SAMUEL_LAWRENCE_BROWN_TWIN_5_bedroom.png",
-            "title": "Manual Reclining",
+            "title": "Twin Beds",
             "url": ""
           }
         },
         "column_JTbiGt": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Cortez_Power_Recliner_in_Dark_Brown_Angle_LivingRoom.png",
-            "title": "Power Reclining",
+            "image": "shopify://shop_images/5_Single_shot_FULL_MODUS_BROWN_NONE_bedroom.png",
+            "title": "Full Beds",
             "url": ""
           }
         },
