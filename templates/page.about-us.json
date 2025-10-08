@@ -55,6 +55,18 @@
         "show_mobile_overlay": true
       }
     },
+    "about_us_image_with_text_GTzkNq": {
+      "type": "about-us-image-with-text",
+      "name": "AboutUs Image With Text",
+      "settings": {
+        "image": "shopify://shop_images/454038998_527523629600134_6803821018450237794_n.png",
+        "image_position": "left",
+        "margin_top": 180,
+        "margin_bottom": 90,
+        "margin_top_m": 100,
+        "margin_bottom_m": 100
+      }
+    },
     "about_us_banner_e3E63e": {
       "type": "about-us-banner",
       "blocks": {
@@ -98,6 +110,7 @@
     "main",
     "widget_breadcrumb_QXYdMK",
     "delivery_banner_9eMM9x",
+    "about_us_image_with_text_GTzkNq",
     "about_us_banner_e3E63e"
   ]
 }
