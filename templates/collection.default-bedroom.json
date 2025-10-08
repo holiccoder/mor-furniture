@@ -383,7 +383,7 @@
         "category_xdPzpG": {
           "type": "category",
           "settings": {
-            "title": "Lamps",
+            "title": "Bedroom Decor",
             "image": "shopify://shop_images/Naareman_Tbl_Lamp.png",
             "url": ""
           }
@@ -485,6 +485,7 @@
         "card_9KTnD8",
         "card_dCmMCe"
       ],
+      "disabled": true,
       "name": "Collection Card",
       "settings": {}
     },
@@ -540,6 +541,7 @@
         "column_BMaCPd",
         "column_mcarTq"
       ],
+      "disabled": true,
       "name": "Collection Column",
       "settings": {
         "column_per_row": 4
@@ -551,14 +553,14 @@
         "heading_xdKVJe": {
           "type": "heading",
           "settings": {
-            "heading": "Luxurious Leather",
+            "heading": "Shop Beds with Storage",
             "heading_size": "h1"
           }
         },
         "text_eJBbUT": {
           "type": "text",
           "settings": {
-            "text": "<p>Discover the unmistakable styeand superior durability of leather</p>",
+            "text": "<p>Maximize your space without sacrificing style, explore our beds with built-in storage solutions.<br/><br/></p>",
             "text_style": "body"
           }
         },
@@ -580,7 +582,7 @@
       "settings": {
         "full_width": false,
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/85e6a97752ec3939c81ba06587a186cf261611e8.png",
+        "image": "shopify://shop_images/Meadow_Panel_Bed_w_Storage_Dresser_Mirror_Nightstand_in_Brown_Styled_a259add3-5591-4269-9df1-40ddace992e4.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
