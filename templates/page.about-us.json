@@ -98,31 +98,54 @@
         "heading_R7JQwN": {
           "type": "heading",
           "settings": {
-            "title": "Our Story"
+            "title": "Committed to Community."
           }
         },
         "description_XqBLki": {
           "type": "description",
           "settings": {
-            "text": "<p>Mor Furniture for Less started in 1977 in San Diego, California as asingle waterbed store and quickly grew to multiple locations.In 1983, the company opened a location in Spokane, Washington,followed by Portland, Oregon in 1984.By 1987, there were storeslocated throughout San Diego, Portland, Spokane, and Seattle.Washington.</p>"
-          }
-        },
-        "description_aYxAm9": {
-          "type": "description",
-          "settings": {
-            "text": "<p>During the 1990's, Mor Furniture for Less grew along the West Coast,under the name Bedroom Superstore, with locations throughoutWashington, Oregon, and California, including Bakersfield and Fresno.In the 2000s, the first Mor Furniture for Less locations opened in Reno,Boise and Phoenix and we have been growing ever since!</p>"
+            "text": "<p>We’re committed to the communities we serve. We<br/>actively invest our time, resources, and expertise in<br/>the local and national causes our customers care<br/>most about! </p>"
           }
         }
       },
       "block_order": [
         "heading_R7JQwN",
-        "description_XqBLki",
-        "description_aYxAm9"
+        "description_XqBLki"
       ],
       "name": "AboutUs Image With Text",
       "settings": {
-        "image": "shopify://shop_images/454038998_527523629600134_6803821018450237794_n.png",
+        "image": "shopify://shop_images/e3acbac5b84e5a74c8e09d2df9025827704b3532.png",
         "image_position": "right",
+        "margin_top": 0,
+        "margin_bottom": 90,
+        "margin_top_m": 100,
+        "margin_bottom_m": 100
+      }
+    },
+    "about_us_image_with_text_VrDV7m": {
+      "type": "about-us-image-with-text",
+      "blocks": {
+        "heading_qmy4L7": {
+          "type": "heading",
+          "settings": {
+            "title": "Committed to Community."
+          }
+        },
+        "description_JBngKk": {
+          "type": "description",
+          "settings": {
+            "text": "<p>We’re committed to the communities we serve. We<br/>actively invest our time, resources, and expertise in<br/>the local and national causes our customers care<br/>most about! </p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qmy4L7",
+        "description_JBngKk"
+      ],
+      "name": "AboutUs Image With Text",
+      "settings": {
+        "image": "shopify://shop_images/e3acbac5b84e5a74c8e09d2df9025827704b3532.png",
+        "image_position": "left",
         "margin_top": 0,
         "margin_bottom": 90,
         "margin_top_m": 100,
@@ -174,6 +197,7 @@
     "delivery_banner_9eMM9x",
     "about_us_image_with_text_GTzkNq",
     "about_us_image_with_text_KQLkxr",
+    "about_us_image_with_text_VrDV7m",
     "about_us_banner_e3E63e"
   ]
 }
