@@ -50,6 +50,7 @@
       "settings": {
         "heading": "Shop our Newest Arrivals",
         "collection": "aame-mariposa-collection",
+        "background_color": "#f1ece2",
         "button_label": "View All",
         "button_url": "",
         "desktop_slides": 4,
