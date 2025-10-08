@@ -1,5 +1,5 @@
 {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
-<div class="widget-collection-product" style="background-color: {{ section.settings.background_color }}">
+<div class="widget-collection-product {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}" style="background-color: {{ section.settings.background_color }}">
   <div class="page-width">
     {% if section.settings.heading != blank %}
       <div class="section-heading">
@@ -171,6 +171,15 @@
     .widget-collection-product .slider {
       grid-auto-columns: calc((100% - 15px) / 4);
     }
+    .widget-collection-product.mobile-no-swipe .swiper .swiper-wrapper {
+      flex-wrap: wrap !important;
+      justify-content: space-between;
+    }
+    .widget-collection-product.mobile-no-swipe .swiper .swiper-slide {
+      width: calc(50% - 8px) !important;
+      margin-bottom: 16px !important;
+      margin-right: 0 !important;
+    }
   }
   @media screen and (max-width: 375px) {
     .widget-collection-product .slider {
@@ -193,6 +202,16 @@
       "type": "collection",
       "id": "collection",
       "label": "Collection"
+    },
+    {
+      "type": "select",
+      "id": "is_mobile_swipe",
+      "label": "Enable Mobile Swipe",
+      "options": [
+        { "value": "true", "label": "Yes" },
+        { "value": "false", "label": "No" }
+      ],
+      "default": "true"
     },
     {
       "type": "color",
