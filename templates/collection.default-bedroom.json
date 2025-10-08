@@ -214,129 +214,6 @@
         "background_color": ""
       }
     },
-    "collection_widget_more_explore1_btDyFU": {
-      "type": "collection-widget-more-explore1",
-      "blocks": {
-        "item_4ezdWn": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/beds_c57b210a-9511-4212-9992-3c27380713f2.jpg",
-            "title": "Beds",
-            "url": "shopify://collections/living-room-sofas"
-          }
-        },
-        "item_VfHKGX": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/nightstands.jpg",
-            "title": "Nightstands & Bedside Tables",
-            "url": ""
-          }
-        },
-        "item_aiBD3Y": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/dress_mirrors.jpg",
-            "title": "Dressers & Mirrors",
-            "url": ""
-          }
-        },
-        "item_azganb": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/chests.jpg",
-            "title": "Armoires & Chests",
-            "url": ""
-          }
-        },
-        "item_ExCkiU": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/bedsets.jpg",
-            "title": "Beds Sets",
-            "url": ""
-          }
-        },
-        "item_LkcwMb": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/kidsbedroom.jpg",
-            "title": "Kids Bedroom",
-            "url": ""
-          }
-        }
-      },
-      "block_order": [
-        "item_4ezdWn",
-        "item_VfHKGX",
-        "item_aiBD3Y",
-        "item_azganb",
-        "item_ExCkiU",
-        "item_LkcwMb"
-      ],
-      "name": "Shop Your Perfect Bedroom",
-      "settings": {
-        "heading": "Shop Your Perfect Bedroom"
-      }
-    },
-    "collection_image_with_text_FzXTbK": {
-      "type": "collection-image-with-text",
-      "blocks": {
-        "heading_3qPpYK": {
-          "type": "heading",
-          "settings": {
-            "heading": "Our Best-Selling Bedroom Sets",
-            "heading_size": "h1"
-          }
-        },
-        "text_reJA3m": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Find out why these sets are our most loved, crafted to bring comfort, beauty, and balance to your space.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_nJGNiK": {
-          "type": "button",
-          "settings": {
-            "button_label": "Shop the Best",
-            "button_link": "shopify://collections/2607-living-room",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_3qPpYK",
-        "text_reJA3m",
-        "button_nJGNiK"
-      ],
-      "name": "CollectionImageWithText",
-      "settings": {
-        "full_width": false,
-        "link_to_sub_nav": "",
-        "image": "shopify://shop_images/Riley_Bookcase_Bed_w_Storage_in_Carbonite_Queen_Styled.jpg",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "layout_mobile": "image_bottom",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
     "collection_category_4EwbFt": {
       "type": "collection-category",
       "blocks": {
@@ -402,6 +279,129 @@
         "title": "Shop by Category",
         "content_align": "left",
         "mobile_per_slide": 2
+      }
+    },
+    "collection_image_with_text_FzXTbK": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_3qPpYK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Best-Selling Bedroom Sets",
+            "heading_size": "h1"
+          }
+        },
+        "text_reJA3m": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Find out why these sets are our most loved, crafted to bring comfort, beauty, and balance to your space.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_nJGNiK": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop the Best",
+            "button_link": "shopify://collections/2607-living-room",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_3qPpYK",
+        "text_reJA3m",
+        "button_nJGNiK"
+      ],
+      "name": "CollectionImageWithText",
+      "settings": {
+        "full_width": false,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/P3820200_1.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_bottom",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "collection_widget_more_explore1_btDyFU": {
+      "type": "collection-widget-more-explore1",
+      "blocks": {
+        "item_4ezdWn": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/beds_c57b210a-9511-4212-9992-3c27380713f2.jpg",
+            "title": "Beds",
+            "url": "shopify://collections/living-room-sofas"
+          }
+        },
+        "item_VfHKGX": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/nightstands.jpg",
+            "title": "Nightstands & Bedside Tables",
+            "url": ""
+          }
+        },
+        "item_aiBD3Y": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/dress_mirrors.jpg",
+            "title": "Dressers & Mirrors",
+            "url": ""
+          }
+        },
+        "item_azganb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/chests.jpg",
+            "title": "Armoires & Chests",
+            "url": ""
+          }
+        },
+        "item_ExCkiU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/bedsets.jpg",
+            "title": "Beds Sets",
+            "url": ""
+          }
+        },
+        "item_LkcwMb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/kidsbedroom.jpg",
+            "title": "Kids Bedroom",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_4ezdWn",
+        "item_VfHKGX",
+        "item_aiBD3Y",
+        "item_azganb",
+        "item_ExCkiU",
+        "item_LkcwMb"
+      ],
+      "name": "Shop Your Perfect Bedroom",
+      "settings": {
+        "heading": "Shop Your Perfect Bedroom"
       }
     },
     "collection_product_gallery_Ji79GT": {
