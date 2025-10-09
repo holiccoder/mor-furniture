@@ -49,7 +49,7 @@
       ],
       "name": "Delivery Banner",
       "settings": {
-        "desktop_image": "shopify://shop_images/30f025949ff2f0eb330e156d1d214e4045a6a2db.png",
+        "desktop_image": "shopify://shop_images/category_2_top_banner.jpg",
         "mobile_image": "shopify://shop_images/30f025949ff2f0eb330e156d1d214e4045a6a2db.png",
         "show_overlay": false,
         "show_mobile_overlay": true
@@ -144,7 +144,7 @@
       ],
       "name": "AboutUs Image With Text",
       "settings": {
-        "image": "shopify://shop_images/e3acbac5b84e5a74c8e09d2df9025827704b3532.png",
+        "image": "shopify://shop_images/delivery_customerpickup_desktop.jpg",
         "image_position": "left",
         "margin_top": 0,
         "margin_bottom": 160,
@@ -185,6 +185,7 @@
         "card_aVeqTg",
         "card_a446jw"
       ],
+      "disabled": true,
       "name": "AboutUs Card Column",
       "settings": {
         "title": "Our Value Equation",
@@ -233,75 +234,6 @@
         "margin_bottom": 100
       }
     },
-    "collection_widget_more_explore_RBk6Tf": {
-      "type": "collection-widget-more-explore",
-      "blocks": {
-        "item_EhMHpn": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Rectangle_4.png",
-            "title": "sofas",
-            "url": ""
-          }
-        },
-        "item_d4yrf4": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
-            "title": "Table",
-            "url": ""
-          }
-        },
-        "item_fNC9fA": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
-            "title": "Lamps",
-            "url": ""
-          }
-        },
-        "item_CLFQnA": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
-            "title": "Sleeper",
-            "url": ""
-          }
-        },
-        "item_ytkP98": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
-            "title": "Sofa & Loveseat Sets",
-            "url": ""
-          }
-        },
-        "item_eV3Y8Y": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
-            "title": "Sofa and Couches",
-            "url": ""
-          }
-        }
-      },
-      "block_order": [
-        "item_EhMHpn",
-        "item_d4yrf4",
-        "item_fNC9fA",
-        "item_CLFQnA",
-        "item_ytkP98",
-        "item_eV3Y8Y"
-      ],
-      "name": "CollectionMore Explore",
-      "settings": {
-        "heading": "Discover Your Perfect Living Room",
-        "padding_top": 0,
-        "padding_bottom": 140,
-        "padding_top_m": 0,
-        "padding_bottom_m": 160
-      }
-    },
     "17600440616a0fa094": {
       "type": "_blocks",
       "settings": {}
@@ -316,7 +248,6 @@
     "about_us_image_with_text_VrDV7m",
     "about_us_card_column_UGmqQj",
     "about_us_banner_e3E63e",
-    "collection_widget_more_explore_RBk6Tf",
     "17600440616a0fa094"
   ]
 }
