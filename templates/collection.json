@@ -376,6 +376,38 @@
             "image": "shopify://shop_images/c9d558d6aedfd843c0701a7431b75980d73f55bc_1.png",
             "url": ""
           }
+        },
+        "category_LdBTxN": {
+          "type": "category",
+          "settings": {
+            "title": "Chair and Accent Chairs",
+            "image": "shopify://shop_images/c9d558d6aedfd843c0701a7431b75980d73f55bc_1.png",
+            "url": ""
+          }
+        },
+        "category_YddzeC": {
+          "type": "category",
+          "settings": {
+            "title": "Chair and Accent Chairs",
+            "image": "shopify://shop_images/c9d558d6aedfd843c0701a7431b75980d73f55bc_1.png",
+            "url": ""
+          }
+        },
+        "category_EAqCfc": {
+          "type": "category",
+          "settings": {
+            "title": "Chair and Accent Chairs",
+            "image": "shopify://shop_images/c9d558d6aedfd843c0701a7431b75980d73f55bc_1.png",
+            "url": ""
+          }
+        },
+        "category_nRp8r3": {
+          "type": "category",
+          "settings": {
+            "title": "Chair and Accent Chairs",
+            "image": "shopify://shop_images/c9d558d6aedfd843c0701a7431b75980d73f55bc_1.png",
+            "url": ""
+          }
         }
       },
       "block_order": [
@@ -398,7 +430,11 @@
         "category_XhMLUJ",
         "category_FfymW6",
         "category_JDk9dr",
-        "category_xdPzpG"
+        "category_xdPzpG",
+        "category_LdBTxN",
+        "category_YddzeC",
+        "category_EAqCfc",
+        "category_nRp8r3"
       ],
       "name": "Collection Category",
       "settings": {
