@@ -659,6 +659,15 @@
             "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
             "url": ""
           }
+        },
+        "item_qTrbYw": {
+          "type": "item",
+          "name": "Sherwoood",
+          "settings": {
+            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
+            "url": ""
+          }
         }
       },
       "block_order": [
@@ -666,7 +675,8 @@
         "item_zBjKcX",
         "item_8KxtDA",
         "item_w3nNmC",
-        "item_fm6RXh"
+        "item_fm6RXh",
+        "item_qTrbYw"
       ],
       "name": "Discover Brand",
       "settings": {
