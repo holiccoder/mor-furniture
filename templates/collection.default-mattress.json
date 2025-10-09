@@ -403,7 +403,7 @@
       "type": "collection-product-gallery",
       "name": "Shop Best Sellers",
       "settings": {
-        "title": "Shop Our Best Selling Sofas",
+        "title": "Shop Our Best Selling Mattresses",
         "show_shop_all": true,
         "shop_all_url": "shopify://collections/best-selling-sofas"
       }
@@ -414,7 +414,7 @@
         "heading_KxQ6U6": {
           "type": "heading",
           "settings": {
-            "heading": "",
+            "heading": "Find Your Perfect Comfort",
             "heading_size": 58,
             "mobile_heading_size": 46
           }
@@ -422,7 +422,7 @@
         "subtitle_Vcmex4": {
           "type": "subtitle",
           "settings": {
-            "subtitle": "Step into your living room, where comfort meets style",
+            "subtitle": "Whether you love sinking into softness or need extra support, we have mattresses in every comfort level.",
             "subtitle_size": 20,
             "mobile_subtitle_size": 16,
             "max_width": 1000,
@@ -435,7 +435,6 @@
         "heading_KxQ6U6",
         "subtitle_Vcmex4"
       ],
-      "disabled": true,
       "name": "New Collection Banner",
       "settings": {
         "full_width": false,
