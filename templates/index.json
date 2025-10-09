@@ -638,7 +638,7 @@
           "name": "Tempur",
           "settings": {
             "image": "shopify://shop_images/Tempur_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/tempur_bw_logo_db4fa668-c806-469a-815e-74bbd7800974.svg",
+            "brand_logo": "shopify://shop_images/tempur_bw_logo_3b3e0bc0-808c-4993-af25-b30bae408e14.svg",
             "url": ""
           }
         },
@@ -653,9 +653,10 @@
         },
         "item_fm6RXh": {
           "type": "item",
+          "name": "Stearns&Foster",
           "settings": {
             "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/SleepMor_1_f2d25597-5ae9-4e4d-9159-029619d2ca2b.png",
+            "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
             "url": ""
           }
         }
