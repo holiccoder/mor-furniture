@@ -1,6 +1,10 @@
 .accordion {
   --icon-size: 10px;
 }
+.accordion details {
+  border-radius: 4px;
+  overflow: hidden;
+}
 .accordion summary {
   display: flex;
   position: relative;
