@@ -1,7 +1,7 @@
 {% style %}
   .collection-small-card {
     margin-top: 16px;
-    margin-bottom: 100px;
+    margin-bottom: var(--spacing-sections-desktop);
   }
   .collection-small-card__grid {
     display: grid;
@@ -40,6 +40,9 @@
     text-decoration: underline;
   }
   @media screen and (max-width: 768px) {
+    .collection-small-card {
+      margin-bottom: var(--spacing-sections-mobile);
+    }
     .collection-small-card__grid {
         grid-template-columns: repeat(1, auto);
     }

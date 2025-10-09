@@ -2,9 +2,9 @@
 {{ 'custom-pagination.css' | asset_url | stylesheet_tag }}
 
 {% style %}
-.collection-product-gallery {
-    margin-top: 166px;
-}
+  .collection-product-gallery {
+    margin-top: var(--spacing-sections-desktop);
+  }
   .collection-product-gallery__grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -23,15 +23,15 @@
   }
   @media screen and (max-width: 1280px) {
     .collection-product-gallery__grid {
-        grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, 1fr);
     }
   }
   @media screen and (max-width: 768px) {
     .collection-product-gallery {
-      margin-top: 13.33vw;
+      margin-top: var(--spacing-sections-mobile);
     }
     .collection-product-gallery__grid {
-        grid-template-columns: repeat(2, calc((100% - 16px) / 2));
+      grid-template-columns: repeat(2, calc((100% - 16px) / 2));
     }
   }
 {% endstyle %}
