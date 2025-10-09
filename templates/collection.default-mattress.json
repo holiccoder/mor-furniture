@@ -790,6 +790,7 @@
     },
     "image_banner_fJVHKn": {
       "type": "image-banner",
+      "disabled": true,
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/Screenshot_2025-10-09_090639.png",
