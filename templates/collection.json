@@ -856,8 +856,8 @@
         "full_width": false,
         "image": "shopify://shop_images/f3288dd62b626b3f8b594539141d88db1dc19a20_1.png",
         "image_mobile": "shopify://shop_images/f3288dd62b626b3f8b594539141d88db1dc19a20_1.png",
-        "pc_height": 320,
-        "mobile_height": 540,
+        "pc_height": 475,
+        "mobile_height": 600,
         "show_overlay": true,
         "background_color": "#35454e"
       }
