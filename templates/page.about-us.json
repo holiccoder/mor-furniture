@@ -49,7 +49,7 @@
       ],
       "name": "Delivery Banner",
       "settings": {
-        "desktop_image": "shopify://shop_images/category_2_top_banner.jpg",
+        "desktop_image": "shopify://shop_images/30f025949ff2f0eb330e156d1d214e4045a6a2db.png",
         "mobile_image": "shopify://shop_images/30f025949ff2f0eb330e156d1d214e4045a6a2db.png",
         "show_overlay": false,
         "show_mobile_overlay": true
