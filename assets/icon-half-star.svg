@@ -1,7 +1,7 @@
 <svg width="16" height="16" viewBox="0 0 24 24">
     <defs>
     <linearGradient id="half">
-        <stop offset="50%" stop-color="#434341"/>
+        <stop offset="50%" stop-color="currentColor"/>
         <stop offset="50%" stop-color="#E0E0E0"/>
     </linearGradient>
     </defs>

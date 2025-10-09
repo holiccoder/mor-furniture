@@ -48,7 +48,7 @@
 }
 .store-locator-side__item {
     background: #FFF;
-    padding: 24px 20px;
+    padding: 24px 10px 24px 20px;
     margin-bottom: 10px;
     position: relative;
 }
@@ -73,6 +73,7 @@
     right: 22px;
     bottom: 28px;
     border: none;
+    background: transparent;
 }
 
 .store-locator-side__search button svg {
@@ -87,7 +88,8 @@
     width: 17px;
     height: 19px;
     fill: var(--3, #444340);
-    top: 3px;
+    top: 1px;
+    right: 0;
     transform: rotate(0deg);
     transition: transform 0.3s ease;
 }
@@ -157,6 +159,13 @@
     width: 18px;
     height: 18px;
 }
+.custom-checkbox svg {
+    position: absolute;
+    top: 3px;
+    left: 4px;
+    width: 11px;
+    height: 13px;
+}
 .store-locator-side__filters--item label {
     width: 100%;
     padding-left: 28px;
@@ -185,6 +194,7 @@
     font-weight: 700;
     line-height: 130%;
     margin: 0;
+    color: var(--Color, #434341);
 }
 
 .store-locator-main__item .store-distance {
@@ -201,6 +211,7 @@
     --rating-size: 12px;
     font-size: var(--rating-size);
     margin-top: 15px;
+    color: #35454E;
 }
 .half-star svg {
     position: relative;
@@ -232,6 +243,10 @@
     --color-button: 83, 112, 117;
     height: 34px;
     min-height: unset;
+}
+
+.store-locator-main .review-count {
+    color: #999;
 }
 
 .store-locator-main__actions a {
