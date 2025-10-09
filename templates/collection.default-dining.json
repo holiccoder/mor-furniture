@@ -744,8 +744,17 @@
         "item_MhRJYQ": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/b634381aa6ec27b518f4c96cf7c121aa519e1f5b.png",
-            "title": "Traditional",
+            "image": "shopify://shop_images/Casual.jpg",
+            "title": "Casual",
+            "url": "",
+            "label_text": ""
+          }
+        },
+        "item_CXChVw": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
+            "title": "Glam",
             "url": "",
             "label_text": ""
           }
@@ -756,7 +765,8 @@
         "item_HaPmJW",
         "item_GdN8rV",
         "item_zG8zgU",
-        "item_MhRJYQ"
+        "item_MhRJYQ",
+        "item_CXChVw"
       ],
       "name": "Mor Options by Style",
       "settings": {
