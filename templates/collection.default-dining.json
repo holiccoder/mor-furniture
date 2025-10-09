@@ -781,6 +781,7 @@
       "blocks": {
         "heading_93DmJr": {
           "type": "heading",
+          "disabled": true,
           "settings": {
             "heading": "Small Space Solutions",
             "heading_size": "h1"
@@ -788,6 +789,7 @@
         },
         "text_zcCQdA": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "<p>Elevate the coziness of your sanctuary with piecesthat complement your style and enhance your space.</p>",
             "text_style": "body"
@@ -807,6 +809,7 @@
         "text_zcCQdA",
         "button_T6WyA4"
       ],
+      "disabled": true,
       "name": "CollectionImageWithText",
       "settings": {
         "full_width": false,
@@ -867,6 +870,7 @@
         "small_card_BzLXpc",
         "small_card_UYRVRy"
       ],
+      "disabled": true,
       "name": "Collection Small Card",
       "settings": {}
     },
