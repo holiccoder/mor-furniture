@@ -58,14 +58,14 @@
         "description_PrP8fH": {
           "type": "description",
           "settings": {
-            "text": "<p>ltem(s) will be delivered into your home on the scheduled day and time. A signature is required.</p>",
+            "text": "<p>Our expert team delivers your item(s) right to your room of choice and handles all the assembly for you.</p>",
             "discription_icon": "shopify://shop_images/Group_1321317347.png"
           }
         },
         "description_DFxjqM": {
           "type": "description",
           "settings": {
-            "text": "<p>Our expert team delivers your item(s) right to your room of choice and handles all the assembly for you.</p>",
+            "text": "<p>A signature is required on the day of delivery.</p>",
             "discription_icon": "shopify://shop_images/Group.png"
           }
         },
