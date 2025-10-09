@@ -608,8 +608,8 @@
       "name": "About Mor Widget",
       "settings": {
         "image": "shopify://shop_images/Rectangle_13.png",
-        "title": "About SleepMor",
-        "subtitle": "With over 40 years in the sleep industry, we know the power of a good night's rest.",
+        "title": "Shop SleepMor",
+        "subtitle": "Unlock better sleep with unbeatable prices on top mattresses. Shop online or visit our showrooms today!",
         "button_text": "Shop Mattresses",
         "button_link": "shopify://collections/mattresses-mattresses"
       }
