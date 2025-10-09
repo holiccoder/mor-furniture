@@ -64,12 +64,11 @@
     border-radius: 4px;
     background: var(--2, #35454E);
     color: #fff;
-    cursor: pointer;
-    transition: background 0.3s ease;
-    border-radius: 0;
     text-decoration: none;
     display: inline-block;
     flex: 1;
+    font-size: 16px;
+    height: 61px;
   }
 
   .delivery-confirm__text-wrapper {
@@ -116,10 +115,6 @@
     border-radius: 0;
   }
 
-  .delivery-confirm__button:hover {
-    background: #444;
-  }
-
   .delivery-confirm__button.button--secondary {
     background: #666;
   }
@@ -154,12 +149,6 @@
     .delivery-confirm__subheading {
       font-size: 16px !important;
     }
-    .delivery-confirm__button {
-      background: #35454E;
-      font-weight: 500;
-      font-family: Figtree;
-      font-size: 13px !important;
-    }
     .delivery-confirm__container {
       padding: 2rem;
       width: 100%;
@@ -168,5 +157,6 @@
     .delivery-confirm__button {
       width: 100%;
       margin: 0.5rem 0;
+      height: 58px;
     }
   }

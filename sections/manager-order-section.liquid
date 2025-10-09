@@ -32,7 +32,7 @@
               {% if button.settings.url != blank %}
                 <a
                   href="{{ button.settings.url }}"
-                  class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %} fs-{{ button.settings.font_size }}"
+                  class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %}"
                   {{ button.shopify_attributes }}
                 >
                   {{ button.settings.text }}
@@ -40,7 +40,7 @@
               {% else %}
                 <button
                   type="button"
-                  class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %} fs-{{ button.settings.font_size }}"
+                  class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %}"
                   {{ button.shopify_attributes }}
                 >
                   {{ button.settings.text }}
