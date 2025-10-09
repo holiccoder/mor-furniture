@@ -73,6 +73,8 @@
             "text": "Can't find your customer code?",
             "text1": "",
             "link_text": "View Example",
+            "popup_image_desktop": "shopify://shop_images/1_d93cee34-6fe1-47b1-a1ee-692ea1a9883c.png",
+            "popup_image_mobile": "shopify://shop_images/2_1.png",
             "font_size": 14
           }
         }
