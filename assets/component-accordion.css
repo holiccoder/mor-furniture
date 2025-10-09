@@ -5,6 +5,10 @@
   border-radius: 4px;
   overflow: hidden;
 }
+
+.accordion details p {
+  margin: 24px 0;
+}
 .accordion summary {
   display: flex;
   position: relative;
