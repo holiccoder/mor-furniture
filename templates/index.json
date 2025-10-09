@@ -646,7 +646,7 @@
           "type": "item",
           "name": "Sealy",
           "settings": {
-            "image": "shopify://shop_images/Sealy_Homepage_Desktop.jpg",
+            "image": "shopify://shop_images/Sealy_Homepage_Desktop_d6efdf55-c494-4800-981d-ff4c2c9c1aed.jpg",
             "brand_logo": "shopify://shop_images/Sealy_dd9f9ad5-0eda-491c-9ff3-7692d5604d09.png",
             "url": ""
           }
@@ -659,15 +659,6 @@
             "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
             "url": ""
           }
-        },
-        "item_qTrbYw": {
-          "type": "item",
-          "name": "Sherwoood",
-          "settings": {
-            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/sherwood-logo_10_9_2025_3_27_50_PM.jpg",
-            "url": ""
-          }
         }
       },
       "block_order": [
@@ -675,8 +666,7 @@
         "item_zBjKcX",
         "item_8KxtDA",
         "item_w3nNmC",
-        "item_fm6RXh",
-        "item_qTrbYw"
+        "item_fm6RXh"
       ],
       "name": "Discover Brand",
       "settings": {
