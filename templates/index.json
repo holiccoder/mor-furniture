@@ -586,16 +586,18 @@
       "blocks": {
         "text_AMcA8Y": {
           "type": "text",
+          "disabled": true,
           "settings": {
-            "heading": "Who We Are",
-            "text": "Furnitre power is a software as services for multiperpose business management system, suitable for all kinds of business."
+            "heading": "",
+            "text": ""
           }
         },
         "text_4yhAjb": {
           "type": "text",
+          "disabled": true,
           "settings": {
-            "heading": "Who We Are",
-            "text": "Furnitre power is a software as services for multiperpose business management system, suitable for all kinds of business."
+            "heading": "",
+            "text": ""
           }
         }
       },
@@ -609,7 +611,7 @@
         "title": "About SleepMor",
         "subtitle": "With over 40 years in the sleep industry, we know the power of a good night's rest.",
         "button_text": "Shop Mattresses",
-        "button_link": ""
+        "button_link": "shopify://collections/mattresses-mattresses"
       }
     },
     "widget_discover_brands_fUiMXk": {
