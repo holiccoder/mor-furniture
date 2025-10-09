@@ -687,7 +687,7 @@
         "column_F67p7f",
         "column_8BEPKj"
       ],
-      "name": "Recliners",
+      "name": "Bed Size",
       "settings": {
         "column_per_row": 4
       }
@@ -788,6 +788,27 @@
       "name": "Collection Small Card",
       "settings": {}
     },
+    "image_banner_fJVHKn": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Screenshot_2025-10-09_090639.png",
+        "image_overlay_opacity": 0,
+        "image_height": "small",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
     "widget_limited_sale_4qg3Pd": {
       "type": "widget-limited-sale",
       "blocks": {
@@ -860,7 +881,7 @@
         "item_ymcUxG",
         "item_iiVAFP"
       ],
-      "name": "Limited Time Sales",
+      "name": "More Options By Room",
       "settings": {
         "heading": "More Options By Room",
         "color_scheme": ""
@@ -1123,6 +1144,7 @@
     "collection_column_CdDNQ3",
     "collection_image_with_text_MrpWEz",
     "collection_small_card_AhTPBK",
+    "image_banner_fJVHKn",
     "widget_limited_sale_4qg3Pd",
     "widget_more_links_NpcQxt",
     "collection_widget_more_explore_BNKreW",
