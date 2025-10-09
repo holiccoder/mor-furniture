@@ -301,6 +301,10 @@
         "padding_top_m": 0,
         "padding_bottom_m": 160
       }
+    },
+    "17600440616a0fa094": {
+      "type": "_blocks",
+      "settings": {}
     }
   },
   "order": [
@@ -312,6 +316,7 @@
     "about_us_image_with_text_VrDV7m",
     "about_us_card_column_UGmqQj",
     "about_us_banner_e3E63e",
-    "collection_widget_more_explore_RBk6Tf"
+    "collection_widget_more_explore_RBk6Tf",
+    "17600440616a0fa094"
   ]
 }
