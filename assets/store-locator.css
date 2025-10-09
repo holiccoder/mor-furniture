@@ -103,7 +103,7 @@
     --icon-size: 13px;
     margin-right: 3px;
     position: relative;
-    top: -2px;
+    top: -0.5px;
 }
 .store-locator-side details:not([open]) summary .icon-caret {
     transform: rotate(180deg);
