@@ -50,9 +50,9 @@
           </div>
         {% when 'text' %}
           <div class="delivery-confirm__text-wrapper" {{ block.shopify_attributes }}>
-            <span class="delivery-confirm__text fs-{{ block.settings.font_size }}">{{ block.settings.text }}</span>
+            <span class="delivery-confirm__text">{{ block.settings.text }}</span>
             {% if block.settings.text1 != blank %}
-              <span class="delivery-confirm__text fs-{{ block.settings.font_size }}">{{ block.settings.text1 }}</span>
+              <span class="delivery-confirm__text">{{ block.settings.text1 }}</span>
             {% endif %}
             {% if block.settings.link_text != blank %}
               <style>
