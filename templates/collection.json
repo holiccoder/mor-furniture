@@ -225,7 +225,55 @@
             "url": ""
           }
         },
+        "category_3yENdF": {
+          "type": "category",
+          "settings": {
+            "title": "Sofa & Loveseat Set",
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "url": ""
+          }
+        },
+        "category_7qQxGA": {
+          "type": "category",
+          "settings": {
+            "title": "Sofa & Loveseat Set",
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "url": ""
+          }
+        },
+        "category_dCiynh": {
+          "type": "category",
+          "settings": {
+            "title": "Sofa & Loveseat Set",
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "url": ""
+          }
+        },
         "category_GrFyKx": {
+          "type": "category",
+          "settings": {
+            "title": "Sofa and Couches",
+            "image": "shopify://shop_images/868960265ec436b0e616bda33f8bedb3f8faa98b.png",
+            "url": ""
+          }
+        },
+        "category_eTqbPL": {
+          "type": "category",
+          "settings": {
+            "title": "Sofa and Couches",
+            "image": "shopify://shop_images/868960265ec436b0e616bda33f8bedb3f8faa98b.png",
+            "url": ""
+          }
+        },
+        "category_Vp8yUc": {
+          "type": "category",
+          "settings": {
+            "title": "Sofa and Couches",
+            "image": "shopify://shop_images/868960265ec436b0e616bda33f8bedb3f8faa98b.png",
+            "url": ""
+          }
+        },
+        "category_94TpKV": {
           "type": "category",
           "settings": {
             "title": "Sofa and Couches",
@@ -241,6 +289,30 @@
             "url": ""
           }
         },
+        "category_z3jqH3": {
+          "type": "category",
+          "settings": {
+            "title": "Sectional Couches and Sofas",
+            "image": "shopify://shop_images/Cody2PowerSofainWalnutSide.jpg",
+            "url": ""
+          }
+        },
+        "category_TpPkf7": {
+          "type": "category",
+          "settings": {
+            "title": "Sectional Couches and Sofas",
+            "image": "shopify://shop_images/Cody2PowerSofainWalnutSide.jpg",
+            "url": ""
+          }
+        },
+        "category_DAtXey": {
+          "type": "category",
+          "settings": {
+            "title": "Sectional Couches and Sofas",
+            "image": "shopify://shop_images/Cody2PowerSofainWalnutSide.jpg",
+            "url": ""
+          }
+        },
         "category_9L3YDY": {
           "type": "category",
           "settings": {
@@ -249,7 +321,47 @@
             "url": ""
           }
         },
+        "category_ztmNYJ": {
+          "type": "category",
+          "settings": {
+            "title": "Loveseats",
+            "image": "shopify://shop_images/e054994323d3ccac8aaebe899aa07b697e361ef2_1.png",
+            "url": ""
+          }
+        },
+        "category_KijW4d": {
+          "type": "category",
+          "settings": {
+            "title": "Loveseats",
+            "image": "shopify://shop_images/e054994323d3ccac8aaebe899aa07b697e361ef2_1.png",
+            "url": ""
+          }
+        },
+        "category_tjyf4M": {
+          "type": "category",
+          "settings": {
+            "title": "Loveseats",
+            "image": "shopify://shop_images/e054994323d3ccac8aaebe899aa07b697e361ef2_1.png",
+            "url": ""
+          }
+        },
         "category_XhMLUJ": {
+          "type": "category",
+          "settings": {
+            "title": "Chair and Accent Chairs",
+            "image": "shopify://shop_images/c9d558d6aedfd843c0701a7431b75980d73f55bc_1.png",
+            "url": ""
+          }
+        },
+        "category_FfymW6": {
+          "type": "category",
+          "settings": {
+            "title": "Chair and Accent Chairs",
+            "image": "shopify://shop_images/c9d558d6aedfd843c0701a7431b75980d73f55bc_1.png",
+            "url": ""
+          }
+        },
+        "category_JDk9dr": {
           "type": "category",
           "settings": {
             "title": "Chair and Accent Chairs",
@@ -268,10 +380,24 @@
       },
       "block_order": [
         "category_9HzhPT",
+        "category_3yENdF",
+        "category_7qQxGA",
+        "category_dCiynh",
         "category_GrFyKx",
+        "category_eTqbPL",
+        "category_Vp8yUc",
+        "category_94TpKV",
         "category_FQVLab",
+        "category_z3jqH3",
+        "category_TpPkf7",
+        "category_DAtXey",
         "category_9L3YDY",
+        "category_ztmNYJ",
+        "category_KijW4d",
+        "category_tjyf4M",
         "category_XhMLUJ",
+        "category_FfymW6",
+        "category_JDk9dr",
         "category_xdPzpG"
       ],
       "name": "Collection Category",
@@ -1010,7 +1136,8 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
+        "link_position": "bottom"
       }
     },
     "collection_widget_more_explore_BNKreW": {
@@ -1075,7 +1202,11 @@
       ],
       "name": "CollectionMore Explore",
       "settings": {
-        "heading": "More Options By Style"
+        "heading": "More Options By Style",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
       }
     },
     "widget_content_7RtdFF": {
