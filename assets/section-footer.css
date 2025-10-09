@@ -486,6 +486,13 @@
   .footer-block__newsletter {
     flex-direction: column;
   }
+  .footer__list-social {
+    gap: 16px;
+  }
+  .footer__list-social .list-social__item {
+    border-radius: 250px;
+    background: rgb(0 0 0 / 60%);
+  }
 }
 
 @media screen and (min-width: 769px) {
