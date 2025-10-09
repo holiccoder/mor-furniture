@@ -185,6 +185,7 @@
         "card_aVeqTg",
         "card_a446jw"
       ],
+      "disabled": true,
       "name": "AboutUs Card Column",
       "settings": {
         "title": "Our Value Equation",
@@ -201,7 +202,7 @@
         "title_7jL39G": {
           "type": "title",
           "settings": {
-            "title": "Our Employees Are Our Most Valuable Asset.",
+            "title": "Our Employees Are Our Most Valuable Asset",
             "title_size": 50,
             "margin_bottom": 29
           }
