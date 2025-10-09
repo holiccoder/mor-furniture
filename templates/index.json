@@ -622,7 +622,7 @@
           "name": "Sleep Mor",
           "settings": {
             "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/SleepMor_1_f2d25597-5ae9-4e4d-9159-029619d2ca2b.png",
+            "brand_logo": "shopify://shop_images/9_logoSleepMor.png",
             "url": ""
           }
         },
@@ -631,7 +631,7 @@
           "name": "Mlily",
           "settings": {
             "image": "shopify://shop_images/Mlily_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/MLILY.png",
+            "brand_logo": "shopify://shop_images/9_logoMlily_05b2148a-230a-4c50-8289-54f844b59517.png",
             "url": ""
           }
         },
@@ -640,7 +640,7 @@
           "name": "Tempur",
           "settings": {
             "image": "shopify://shop_images/Tempur_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/tempur_bw_logo_3b3e0bc0-808c-4993-af25-b30bae408e14.svg",
+            "brand_logo": "shopify://shop_images/9_logoTempur_a89eab8e-fb9e-4134-a8c5-5c1a42fbfb05.png",
             "url": ""
           }
         },
@@ -649,7 +649,7 @@
           "name": "Sealy",
           "settings": {
             "image": "shopify://shop_images/Sealy_Homepage_Desktop_d6efdf55-c494-4800-981d-ff4c2c9c1aed.jpg",
-            "brand_logo": "shopify://shop_images/Sealy_dd9f9ad5-0eda-491c-9ff3-7692d5604d09.png",
+            "brand_logo": "shopify://shop_images/9_logoSealy.png",
             "url": ""
           }
         },
