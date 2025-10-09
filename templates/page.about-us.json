@@ -221,9 +221,9 @@
       ],
       "name": "About Us Banner",
       "settings": {
-        "show_device": "desktop",
-        "bg_image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
-        "bg_mobile_image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
+        "show_device": "mobile",
+        "bg_image": "shopify://shop_images/aboutus_banner.png",
+        "bg_mobile_image": "shopify://shop_images/aboutus_mobile_47ccb07a-bfae-4fce-b094-9fe7b85ee3c3.jpg",
         "banner_url": "",
         "text_color": "#ffffff",
         "mobile_text_color": "#000000",
