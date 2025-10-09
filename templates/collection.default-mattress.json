@@ -151,7 +151,7 @@
           "name": "Sleep Mor",
           "settings": {
             "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/SleepMor_1_f2d25597-5ae9-4e4d-9159-029619d2ca2b.png",
+            "brand_logo": "shopify://shop_images/9_logoSleepMor.png",
             "url": ""
           }
         },
@@ -160,7 +160,7 @@
           "name": "Mlily",
           "settings": {
             "image": "shopify://shop_images/Mlily_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/MLILY.png",
+            "brand_logo": "shopify://shop_images/9_logoMlily_05b2148a-230a-4c50-8289-54f844b59517.png",
             "url": ""
           }
         },
@@ -169,7 +169,7 @@
           "name": "Tempur-Pedic",
           "settings": {
             "image": "shopify://shop_images/Tempur_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/Tempur-Pedic.png",
+            "brand_logo": "shopify://shop_images/9_logoTempur_a89eab8e-fb9e-4134-a8c5-5c1a42fbfb05.png",
             "url": ""
           }
         },
@@ -177,17 +177,8 @@
           "type": "item",
           "name": "Sealy",
           "settings": {
-            "image": "shopify://shop_images/Sealy_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/Sealy_dd9f9ad5-0eda-491c-9ff3-7692d5604d09.png",
-            "url": ""
-          }
-        },
-        "item_PkqJNW": {
-          "type": "item",
-          "name": "Sealy",
-          "settings": {
-            "image": "shopify://shop_images/Sherwood.jpg",
-            "brand_logo": "shopify://shop_images/Sealy_dd9f9ad5-0eda-491c-9ff3-7692d5604d09.png",
+            "image": "shopify://shop_images/Sealy_Homepage_Desktop_d6efdf55-c494-4800-981d-ff4c2c9c1aed.jpg",
+            "brand_logo": "shopify://shop_images/9_logoSealy.png",
             "url": ""
           }
         },
@@ -196,7 +187,7 @@
           "name": "StearnsFoster",
           "settings": {
             "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/MLILY.png",
+            "brand_logo": "shopify://shop_images/stearns_bw_logo.svg",
             "url": ""
           }
         }
@@ -206,7 +197,6 @@
         "item_HaQqQG",
         "item_gYUmMD",
         "item_fNtzGg",
-        "item_PkqJNW",
         "item_H9Rgnh"
       ],
       "name": "Discover Brand",
@@ -1026,7 +1016,11 @@
       "disabled": true,
       "name": "CollectionMore Explore",
       "settings": {
-        "heading": "More Options By Style"
+        "heading": "More Options By Style",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
       }
     },
     "widget_content_7RtdFF": {
