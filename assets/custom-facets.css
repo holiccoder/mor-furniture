@@ -413,7 +413,9 @@
     }
 
     .main-collection-product-grid-new1 .facets__form {
-        display: block;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
     }
 
     .main-collection-product-grid-new1 .product-card-wrapper .card {
