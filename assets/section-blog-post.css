@@ -301,7 +301,7 @@ article p img + img {
     border-radius: 4px;
     overflow: hidden;
     position: relative;
-    padding-top: 25%;
+    aspect-ratio: 4 / 3;
 }
 
 .sidebar-image-wrapper img {
