@@ -33,13 +33,13 @@
         "heading_paYP6i": {
           "type": "heading",
           "settings": {
-            "title": "Mor Furniture For Less"
+            "title": "About Mor"
           }
         },
         "subtitle_LKjFAi": {
           "type": "subtitle",
           "settings": {
-            "title": "From design to buying tips, Mor Furniture help you design, decorate, clean, and maximize functionality in every room."
+            "title": ""
           }
         }
       },
@@ -61,19 +61,19 @@
         "heading_zrRegj": {
           "type": "heading",
           "settings": {
-            "title": "Our Story"
+            "title": "Nowhere else will you find a furniture store like this!"
           }
         },
         "description_aLmwNj": {
           "type": "description",
           "settings": {
-            "text": "<p>Mor Furniture for Less started in 1977 in San Diego, California as asingle waterbed store and quickly grew to multiple locations.In 1983, the company opened a location in Spokane, Washington,followed by Portland, Oregon in 1984.By 1987, there were storeslocated throughout San Diego, Portland, Spokane, and Seattle.Washington.</p>"
+            "text": "<p>Mor Furniture for Less was founded over 40 years ago and is an industry-leading retailer that consistently ranks among the top 100 furniture retailers in the US. The company's purpose is based upon creating opportunities to improve people’s lives which Mor stives to achieve with our customers, vendors, the communities in which we operate, and our over 500 employees. Originally a family owned and operated company, Mor was acquired by one of our suppliers in 2020 and now strives to become a vertically integrated retailer capable of providing quality merchandise at prices that beat the internet.</p>"
           }
         },
         "description_7pHtt4": {
           "type": "description",
           "settings": {
-            "text": "<p>During the 1990's, Mor Furniture for Less grew along the West Coast,under the name Bedroom Superstore, with locations throughoutWashington, Oregon, and California, including Bakersfield and Fresno.In the 2000s, the first Mor Furniture for Less locations opened in Reno,Boise and Phoenix and we have been growing ever since!</p>"
+            "text": ""
           }
         }
       },
@@ -98,13 +98,13 @@
         "heading_R7JQwN": {
           "type": "heading",
           "settings": {
-            "title": "Committed to Community."
+            "title": "Always the Best Value"
           }
         },
         "description_XqBLki": {
           "type": "description",
           "settings": {
-            "text": "<p>We’re committed to the communities we serve. We<br/>actively invest our time, resources, and expertise in<br/>the local and national causes our customers care<br/>most about! </p>"
+            "text": "<p>At Mor Furniture for Less, you will find a huge selection of home furnishings, with a wide variety of living rooms, bedrooms and dining rooms to fit any budget and fill any space. Whether you are looking for a $299 sofa or a $2999 sofa, a small sofa or a giant sectional, the best sofa for your needs is at Mor.<br/><br/>With 36 stores in 7 states, Mor Furniture for Less has grown to become a premier furniture company on the West Coast, which means big savings for you! We have great relationships with quality furniture makers such as Ashley, Magnussen, and many more. That means we buy furniture for less and can offer it to you for less than anyone else can, we guarantee it! We stand by that guarantee with Double the Difference. If you find your furniture purchase at another store within 30 days, we don’t just give you the difference back, we double it! More about our <a href=\"https://www.morfurniture.com/double-the-difference\">Double the Difference Price Guarantee</a>.  <br/></p>"
           }
         }
       },
@@ -128,13 +128,13 @@
         "heading_qmy4L7": {
           "type": "heading",
           "settings": {
-            "title": "In the 2000s"
+            "title": "World Class Customer Service"
           }
         },
         "description_JBngKk": {
           "type": "description",
           "settings": {
-            "text": "<p>The first Mor Furniture for Less locations opened in Reno, Boise and Phoenix and we have been growing ever since! </p>"
+            "text": "<p>Our goal is to exceed your expectations. That means we will always listen to our customers and do our best to make sure your furniture buying experience is as enjoyable and trouble-free as possible. We’d love to hear from you! If there is anything we can do to help or even just answer a question, please contact us. We have our specially-trained Customer Service Representatives waiting to help you.</p>"
           }
         }
       },
@@ -144,7 +144,7 @@
       ],
       "name": "AboutUs Image With Text",
       "settings": {
-        "image": "shopify://shop_images/e3acbac5b84e5a74c8e09d2df9025827704b3532.png",
+        "image": "shopify://shop_images/delivery_customerpickup_desktop.jpg",
         "image_position": "left",
         "margin_top": 0,
         "margin_bottom": 160,
@@ -185,6 +185,7 @@
         "card_aVeqTg",
         "card_a446jw"
       ],
+      "disabled": true,
       "name": "AboutUs Card Column",
       "settings": {
         "title": "Our Value Equation",
@@ -201,7 +202,7 @@
         "title_7jL39G": {
           "type": "title",
           "settings": {
-            "title": "Our Employees Are Our Most Valuable Asset.",
+            "title": "Our Employees Are Our Most Valuable Asset",
             "title_size": 50,
             "margin_bottom": 29
           }
@@ -220,9 +221,8 @@
       ],
       "name": "About Us Banner",
       "settings": {
-        "show_device": "desktop",
-        "bg_image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
-        "bg_mobile_image": "shopify://shop_images/150_2x_3259ff3d-45f3-4456-b7ef-ff304ec3a3a6.png",
+        "show_device": "all",
+        "bg_image": "shopify://shop_images/Mask_group.png",
         "banner_url": "",
         "text_color": "#ffffff",
         "mobile_text_color": "#000000",
@@ -233,74 +233,9 @@
         "margin_bottom": 100
       }
     },
-    "collection_widget_more_explore_RBk6Tf": {
-      "type": "collection-widget-more-explore",
-      "blocks": {
-        "item_EhMHpn": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Rectangle_4.png",
-            "title": "sofas",
-            "url": ""
-          }
-        },
-        "item_d4yrf4": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
-            "title": "Table",
-            "url": ""
-          }
-        },
-        "item_fNC9fA": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
-            "title": "Lamps",
-            "url": ""
-          }
-        },
-        "item_CLFQnA": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
-            "title": "Sleeper",
-            "url": ""
-          }
-        },
-        "item_ytkP98": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
-            "title": "Sofa & Loveseat Sets",
-            "url": ""
-          }
-        },
-        "item_eV3Y8Y": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
-            "title": "Sofa and Couches",
-            "url": ""
-          }
-        }
-      },
-      "block_order": [
-        "item_EhMHpn",
-        "item_d4yrf4",
-        "item_fNC9fA",
-        "item_CLFQnA",
-        "item_ytkP98",
-        "item_eV3Y8Y"
-      ],
-      "name": "CollectionMore Explore",
-      "settings": {
-        "heading": "Discover Your Perfect Living Room",
-        "padding_top": 0,
-        "padding_bottom": 140,
-        "padding_top_m": 0,
-        "padding_bottom_m": 160
-      }
+    "17600440616a0fa094": {
+      "type": "_blocks",
+      "settings": {}
     }
   },
   "order": [
@@ -312,6 +247,6 @@
     "about_us_image_with_text_VrDV7m",
     "about_us_card_column_UGmqQj",
     "about_us_banner_e3E63e",
-    "collection_widget_more_explore_RBk6Tf"
+    "17600440616a0fa094"
   ]
 }

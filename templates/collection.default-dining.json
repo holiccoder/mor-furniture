@@ -708,7 +708,7 @@
         "item_WNkf6n": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/4f594e7c77b54e7632fd85edc844bc69ef0366fa.png",
+            "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
             "title": "Farmhouse",
             "url": "",
             "label_text": ""
@@ -717,8 +717,8 @@
         "item_HaPmJW": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/90ecd2b3303ee1fa7db420aab26dd505f6e3cbc6.png",
-            "title": "Glam",
+            "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
+            "title": "Transitional",
             "url": "",
             "label_text": ""
           }
@@ -726,8 +726,8 @@
         "item_GdN8rV": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/9dfbe89d10552b9b2131f1c3864609caa96aec63.png",
-            "title": "Modern",
+            "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
+            "title": "Traditional",
             "url": "",
             "label_text": ""
           }
@@ -735,8 +735,8 @@
         "item_zG8zgU": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/b634381aa6ec27b518f4c96cf7c121aa519e1f5b.png",
-            "title": "Traditional",
+            "image": "shopify://shop_images/Comtemp_Homepage_Desktop.jpg",
+            "title": "Contemporary",
             "url": "",
             "label_text": ""
           }
@@ -744,8 +744,17 @@
         "item_MhRJYQ": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/b634381aa6ec27b518f4c96cf7c121aa519e1f5b.png",
-            "title": "Traditional",
+            "image": "shopify://shop_images/Casual.jpg",
+            "title": "Casual",
+            "url": "",
+            "label_text": ""
+          }
+        },
+        "item_CXChVw": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
+            "title": "Glam",
             "url": "",
             "label_text": ""
           }
@@ -756,11 +765,14 @@
         "item_HaPmJW",
         "item_GdN8rV",
         "item_zG8zgU",
-        "item_MhRJYQ"
+        "item_MhRJYQ",
+        "item_CXChVw"
       ],
       "name": "Mor Options by Style",
       "settings": {
         "heading": "More Options By Style",
+        "button_text": "",
+        "button_url": "",
         "color_scheme": ""
       }
     },
@@ -769,6 +781,7 @@
       "blocks": {
         "heading_93DmJr": {
           "type": "heading",
+          "disabled": true,
           "settings": {
             "heading": "Small Space Solutions",
             "heading_size": "h1"
@@ -776,6 +789,7 @@
         },
         "text_zcCQdA": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "<p>Elevate the coziness of your sanctuary with piecesthat complement your style and enhance your space.</p>",
             "text_style": "body"
@@ -795,6 +809,7 @@
         "text_zcCQdA",
         "button_T6WyA4"
       ],
+      "disabled": true,
       "name": "CollectionImageWithText",
       "settings": {
         "full_width": false,
@@ -855,6 +870,7 @@
         "small_card_BzLXpc",
         "small_card_UYRVRy"
       ],
+      "disabled": true,
       "name": "Collection Small Card",
       "settings": {}
     },
@@ -895,7 +911,7 @@
           "type": "item",
           "name": "Mattresses",
           "settings": {
-            "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Mattresses_HomePage_Desktop_f6d1efbe-3ae0-447e-a9ac-b7e7d5057b1c.jpg",
             "title": "Mattresses",
             "url": "shopify://collections/mattresses",
             "label_text": ""
@@ -932,7 +948,7 @@
       ],
       "name": "Limited Time Sales",
       "settings": {
-        "heading": "More Options By Style",
+        "heading": "More Options By Collection",
         "color_scheme": ""
       }
     },

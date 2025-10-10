@@ -586,16 +586,18 @@
       "blocks": {
         "text_AMcA8Y": {
           "type": "text",
+          "disabled": true,
           "settings": {
-            "heading": "Who We Are",
-            "text": "Furnitre power is a software as services for multiperpose business management system, suitable for all kinds of business."
+            "heading": "",
+            "text": ""
           }
         },
         "text_4yhAjb": {
           "type": "text",
+          "disabled": true,
           "settings": {
-            "heading": "Who We Are",
-            "text": "Furnitre power is a software as services for multiperpose business management system, suitable for all kinds of business."
+            "heading": "",
+            "text": ""
           }
         }
       },
@@ -606,10 +608,10 @@
       "name": "About Mor Widget",
       "settings": {
         "image": "shopify://shop_images/Rectangle_13.png",
-        "title": "About SleepMor",
-        "subtitle": "With over 40 years in the sleep industry, we know the power of a good night's rest.",
+        "title": "Shop SleepMor",
+        "subtitle": "Unlock better sleep with unbeatable prices on top mattresses. Shop online or visit our showrooms today!",
         "button_text": "Shop Mattresses",
-        "button_link": ""
+        "button_link": "shopify://collections/mattresses-mattresses"
       }
     },
     "widget_discover_brands_fUiMXk": {
@@ -620,7 +622,7 @@
           "name": "Sleep Mor",
           "settings": {
             "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/SleepMor_1_f2d25597-5ae9-4e4d-9159-029619d2ca2b.png",
+            "brand_logo": "shopify://shop_images/9_logoSleepMor.png",
             "url": ""
           }
         },
@@ -629,7 +631,7 @@
           "name": "Mlily",
           "settings": {
             "image": "shopify://shop_images/Mlily_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/MLILY.png",
+            "brand_logo": "shopify://shop_images/9_logoMlily_05b2148a-230a-4c50-8289-54f844b59517.png",
             "url": ""
           }
         },
@@ -638,7 +640,7 @@
           "name": "Tempur",
           "settings": {
             "image": "shopify://shop_images/Tempur_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/Tempur-Pedic.png",
+            "brand_logo": "shopify://shop_images/9_logoTempur_a89eab8e-fb9e-4134-a8c5-5c1a42fbfb05.png",
             "url": ""
           }
         },
@@ -646,16 +648,17 @@
           "type": "item",
           "name": "Sealy",
           "settings": {
-            "image": "shopify://shop_images/Sealy_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/Sealy_dd9f9ad5-0eda-491c-9ff3-7692d5604d09.png",
+            "image": "shopify://shop_images/Sealy_Homepage_Desktop_d6efdf55-c494-4800-981d-ff4c2c9c1aed.jpg",
+            "brand_logo": "shopify://shop_images/9_logoSealy.png",
             "url": ""
           }
         },
         "item_fm6RXh": {
           "type": "item",
+          "name": "Stearns&Foster",
           "settings": {
             "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop.jpg",
-            "brand_logo": "shopify://shop_images/SleepMor_1_f2d25597-5ae9-4e4d-9159-029619d2ca2b.png",
+            "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
             "url": ""
           }
         }

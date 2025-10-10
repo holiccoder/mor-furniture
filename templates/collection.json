@@ -813,6 +813,8 @@
       "name": "Limited Time Sales New",
       "settings": {
         "heading": "More Options By Style",
+        "button_text": "",
+        "button_url": "",
         "color_scheme": ""
       }
     },
@@ -856,8 +858,8 @@
         "full_width": false,
         "image": "shopify://shop_images/f3288dd62b626b3f8b594539141d88db1dc19a20_1.png",
         "image_mobile": "shopify://shop_images/f3288dd62b626b3f8b594539141d88db1dc19a20_1.png",
-        "pc_height": 320,
-        "mobile_height": 540,
+        "pc_height": 475,
+        "mobile_height": 600,
         "show_overlay": true,
         "background_color": "#35454e"
       }
@@ -1011,84 +1013,6 @@
       ],
       "name": "Collection Small Card",
       "settings": {}
-    },
-    "widget_limited_sale_4qg3Pd": {
-      "type": "widget-limited-sale",
-      "blocks": {
-        "item_FbjBfC": {
-          "type": "item",
-          "name": "Living Room",
-          "settings": {
-            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
-            "title": "Living Room",
-            "url": "shopify://collections/living-room",
-            "label_text": "UP TO 30% OFF**"
-          }
-        },
-        "item_PWwW4E": {
-          "type": "item",
-          "name": "Bedroom",
-          "settings": {
-            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
-            "title": "Bedroom",
-            "url": "shopify://collections/bedroom",
-            "label_text": ""
-          }
-        },
-        "item_7TYedX": {
-          "type": "item",
-          "name": "Dining Room",
-          "settings": {
-            "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
-            "title": "Dining Room",
-            "url": "shopify://collections/dining-room",
-            "label_text": ""
-          }
-        },
-        "item_eCwt67": {
-          "type": "item",
-          "name": "Mattresses",
-          "settings": {
-            "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
-            "title": "Mattresses",
-            "url": "shopify://collections/mattresses",
-            "label_text": ""
-          }
-        },
-        "item_ymcUxG": {
-          "type": "item",
-          "name": "Reclining",
-          "settings": {
-            "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
-            "title": "Reclining",
-            "url": "shopify://collections/living-room-recliners",
-            "label_text": ""
-          }
-        },
-        "item_iiVAFP": {
-          "type": "item",
-          "name": "Outdoor",
-          "settings": {
-            "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
-            "title": "Outdoor",
-            "url": "shopify://collections/outdoor-furniture",
-            "label_text": ""
-          }
-        }
-      },
-      "block_order": [
-        "item_FbjBfC",
-        "item_PWwW4E",
-        "item_7TYedX",
-        "item_eCwt67",
-        "item_ymcUxG",
-        "item_iiVAFP"
-      ],
-      "name": "Limited Time Sales",
-      "settings": {
-        "heading": "More Options By Style",
-        "color_scheme": ""
-      }
     },
     "widget_more_links_NpcQxt": {
       "type": "widget-more-links",
@@ -1347,7 +1271,6 @@
     "collection_product_gallery_Ji79GT",
     "collection_image_with_text_MrpWEz",
     "collection_small_card_AhTPBK",
-    "widget_limited_sale_4qg3Pd",
     "widget_more_links_NpcQxt",
     "collection_widget_more_explore_BNKreW",
     "widget_content_7RtdFF"

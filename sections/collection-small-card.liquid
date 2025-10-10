@@ -1,7 +1,7 @@
 {% style %}
   .collection-small-card {
     margin-top: 16px;
-    margin-bottom: 100px;
+    margin-bottom: var(--spacing-sections-desktop);
   }
   .collection-small-card__grid {
     display: grid;
@@ -15,6 +15,8 @@
     padding-top: calc(min(var(--ratio), 350px));
     position: relative;
     height: 100%;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.60) 0%, rgba(255, 255, 255, 0.60) 100%);
+    mix-blend-mode: darken;
   }
   .collection-small-card__image img {
     width: 100%;
@@ -38,6 +40,9 @@
     text-decoration: underline;
   }
   @media screen and (max-width: 768px) {
+    .collection-small-card {
+      margin-bottom: var(--spacing-sections-mobile);
+    }
     .collection-small-card__grid {
         grid-template-columns: repeat(1, auto);
     }
