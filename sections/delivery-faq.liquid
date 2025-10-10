@@ -44,31 +44,33 @@
     display: none;
   }
 
-  .delivery-faq__item summary::after {
-    content: '+';
-    font-size: 24px;
-    font-weight: 400;
-    width: 24px;
-    height: 24px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    transition: transform 0.3s ease;
+  .delivery-faq__item summary .icon {
+    display: none;
+    height: 17px;
+    width: 17px;
+  }
+  .delivery-faq__item summary .icon.icon-plus {
+    display: inline-block;
+  }
+  .delivery-faq__item summary .icon.icon-minus {
+    display: none;
   }
   .delivery-faq__item:has(details[open]) {
     margin-bottom: 16px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   }
   .delivery-faq__item details[open] summary {
     background: var(--2-2, #537075);
     color: white;
+    
   }
-
-  .delivery-faq__item details[open] summary::after {
-    content: '−';
-    transform: rotate(0deg);
+  .delivery-faq__item details[open] summary .icon.icon-minus {
+    display: inline-block;
+    color: white;
   }
-
+  .delivery-faq__item details[open] summary .icon.icon-plus {
+    display: none;
+  }
   .delivery-faq__content {
     background: white;
     padding: 18px 38px;
@@ -82,7 +84,7 @@
   }
 
   .delivery-faq__content p {
-    margin: 0 0 16px 0;
+    margin: 0 0 24px 0;
   }
 
   .delivery-faq__content p:last-child {
@@ -146,6 +148,8 @@
           >
             <summary>
               {{ block.settings.question }}
+              <i class="icon icon-plus">{{ 'icon-plus.svg' | inline_asset_content }}</i>
+              <i class="icon icon-minus">{{ 'icon-minus.svg' | inline_asset_content }}</i>
             </summary>
             <div class="delivery-faq__content">
               {{ block.settings.answer }}
@@ -160,6 +164,7 @@
 {% schema %}
 {
   "name": "Delivery FAQ",
+  "class": "section",
   "settings": [
     {
       "type": "text",
