@@ -74,6 +74,23 @@
     top: 0;
     bottom: 0;
   }
+  .new-delivery-banner__zip_code input {
+    position: relative;
+    z-index: 2;
+    color: #616161;
+    font-family: Figtree;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    border: none;
+    background: transparent;
+    text-align: center;
+  }
+  .new-delivery-banner__zip_code input:focus-visible {
+    outline: none;
+    box-shadow: none;
+  }
   .new-delivery-banner__zip_code::before {
     content: 'Your Zip Code';
     color: #616161;
@@ -159,7 +176,8 @@
               width="auto"
               height="auto"
             >
-            {{ block.settings.zip_code }}
+            {% comment %} {{ block.settings.zip_code }} {% endcomment %}
+             <input type="text" class="new-delivery-banner__zip_code-input" value="{{ block.settings.zip_code }}">
           </div>
           <a href="{{ block.settings.button_link }}" class="new-delivery-banner__button">
             {{- block.settings.button_text -}}

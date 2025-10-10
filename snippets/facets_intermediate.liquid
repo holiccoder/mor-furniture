@@ -132,7 +132,8 @@
                             {{ 'products.facets.filter_and_operator_subtitle' | t }}
                           </span>
                         {%- endif -%}
-                        {{- 'arrow-down.png' | asset_url | img_tag -}}
+                        {% comment %} {{- 'arrow-down.png' | asset_url | img_tag -}} {% endcomment %}
+                        {{ 'icon-caret.svg' | inline_asset_content }}
                       </div>
                     </summary>
                     <div
