@@ -358,7 +358,7 @@ article p img + img {
   position: absolute;
   left: 0;
 }
-#comments circle-divider {
+#comments .circle-divider {
   text-transform: capitalize;
 }
 .fake-photo {
