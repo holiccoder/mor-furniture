@@ -248,6 +248,9 @@
 .popular-posts-list__item + .popular-posts-list__item {
     margin-top: 20px;
 }
+.popular-posts-list__content {
+    flex: 1;
+}
 .popular-posts-list__item-link {
     display: flex;
     align-items: center;
