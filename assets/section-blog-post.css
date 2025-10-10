@@ -61,6 +61,7 @@
   font-size: 32px;
   font-weight: 600;
   line-height: 125%;
+  color: var(--Color, #434341);
 }
 
 .article-template__title:not(:only-child) {
