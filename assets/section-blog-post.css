@@ -132,6 +132,8 @@
 .article-template__comments-comment {
   color: #616161;
   padding: 24px 0;
+  position: relative;
+  padding-left: 52px;
 }
 
 .article-template__comments-comment p {
@@ -352,7 +354,25 @@ article p img + img {
   padding: 60px 0;
   margin-top: 0 !important;
 }
+#comments .fake-photo {
+  position: absolute;
+  left: 0;
+}
 
+.fake-photo {
+  background: #F1EEE7;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-wrap: wrap;
+  color: #35454E;
+  font-weight: 700;
+  border-radius: 100px;
+  font-size: 19px;
+  overflow: hidden;
+}
 
 @media screen and (max-width: 990px) {
   .article-2-column {
@@ -362,3 +382,4 @@ article p img + img {
     display: none;
   }
 }
+
