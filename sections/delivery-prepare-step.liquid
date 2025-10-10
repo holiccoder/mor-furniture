@@ -1,12 +1,12 @@
 {% style %}
-  .delivery-prepare-step.padding-top-{{ section.settings.padding_top }} {
+  /* .delivery-prepare-step.padding-top-{{ section.settings.padding_top }} {
     padding-top: {{ section.settings.padding_top }}px;
   }
   .delivery-prepare-step.padding-bottom-{{ section.settings.padding_bottom }} {
     padding-bottom: {{ section.settings.padding_bottom }}px;
-  }
+  } */
   .delivery-prepare-step__title {
-    color: var(--2, #35454E);
+    color: var(--Color, #434341);
     text-align: center;
     font-family: Aleo;
     font-size: 42px;
@@ -61,6 +61,7 @@
     font-weight: 600;
     line-height: normal;
     margin: 0 0 8px 0;
+    font-family: Figtree;
   }
   
   .delivery-prepare-step__description {
@@ -92,12 +93,12 @@
   }
   
   @media screen and (max-width: 768px) {
-    .delivery-prepare-step.padding-top-{{ section.settings.padding_top_m }} {
+    /* .delivery-prepare-step.padding-top-{{ section.settings.padding_top_m }} {
       padding: {{ section.settings.padding_top_m }}px;
     }
     .delivery-prepare-step.padding-bottom-{{ section.settings.padding_bottom_m }} {
       padding-bottom: {{ section.settings.padding_bottom_m }}px;
-    }
+    } */
     .delivery-prepare-step__title {
       font-size: 28px;
       margin-bottom: 44px;
@@ -182,6 +183,7 @@
 {% schema %}
 {
   "name": "Delivery Prepare Step",
+  "class": "section",
   "settings": [
     {
       "type": "text",

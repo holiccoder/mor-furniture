@@ -12,11 +12,11 @@
 {% endstyle %}
 <div
   class="delivery-divider page-width {% if section.settings.show_device == 'mobile' %}medium:hide{% endif %} {% if section.settings.show_device == 'desktop' %}small:hide{% endif %}"
-  style="margin-top:{{ section.settings.margin-top }}px;margin-bottom: {{ section.settings.margin-bottom }}px"
 ></div>
 {% schema %}
 {
   "name": "Delivery Divider",
+  "class": "section",
   "settings": [
     {
       "type": "select",
