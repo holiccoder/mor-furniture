@@ -1,3 +1,6 @@
+#MainContent {
+    background: #FAF9F5;
+}
 .blog-banner {
     position: relative;
 }
@@ -265,4 +268,7 @@
     color: #3A3845;
     font-size: 14px;
     line-height: 142.857%;
+}
+.main-blog .card--standard>.card__content .card__information h3 {
+    font-family: var(--font-heading-family);
 }
