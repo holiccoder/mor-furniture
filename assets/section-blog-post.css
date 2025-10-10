@@ -1,6 +1,10 @@
 #MainContent {
     background: #FAF9F5;
 }
+.widget-breadcrumbs .breadcrumbs {
+  padding: 25px 10px 25px 0;
+  background: #FAF9F5;
+}
 .article-template > *:first-child:not(.article-template__hero-container) {
   margin-top: 5rem;
 }
