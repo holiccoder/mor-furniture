@@ -188,7 +188,13 @@ class FacetFiltersFormIntermediate extends HTMLElement {
   static renderProductCount(html) {
     if (!new DOMParser()
       .parseFromString(html, "text/html")
-      .getElementById("ProductCount")) return;
+      .getElementById("ProductCount")) {
+        const loadingSpinners = document.querySelectorAll(
+          ".facets-container .loading__spinner, facet-filters-form-intermediate .loading__spinner"
+        );
+        loadingSpinners.forEach((spinner) => spinner.classList.add("hidden"));
+        return
+      } 
     const count = new DOMParser()
       .parseFromString(html, "text/html")
       .getElementById("ProductCount").innerHTML;
