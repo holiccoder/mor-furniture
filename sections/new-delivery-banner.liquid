@@ -146,9 +146,16 @@
         <div class="new-delivery-banner__content-inner">
           <div class="new-delivery-banner__zip_code">
             <img
-              src="{{ "border.png" | asset_url }}"
+              src="{{ "border.svg" | asset_url }}"
               alt="Border"
-              class="new-delivery-banner__zip_code-border"
+              class="new-delivery-banner__zip_code-border small:hide"
+              width="auto"
+              height="auto"
+            >
+            <img
+              src="{{ "border-small.svg" | asset_url }}"
+              alt="Border"
+              class="new-delivery-banner__zip_code-border medium:hide"
               width="auto"
               height="auto"
             >
@@ -165,6 +172,7 @@
 {% schema %}
 {
   "name": "New Delivery Banner",
+  "class": "section",
   "settings": [
     {
       "type": "image_picker",
