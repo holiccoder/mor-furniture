@@ -358,7 +358,9 @@ article p img + img {
   position: absolute;
   left: 0;
 }
-
+#comments circle-divider {
+  text-transform: capitalize;
+}
 .fake-photo {
   background: #F1EEE7;
   width: 40px;
