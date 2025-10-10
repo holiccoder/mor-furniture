@@ -431,115 +431,9 @@
         "faq_item_LrTh6N",
         "faq_item_n9Twjn"
       ],
-      "disabled": true,
       "name": "Delivery FAQ",
       "settings": {
         "title": "Policies And Services"
-      }
-    },
-    "collapsible_content_a34bAd": {
-      "type": "collapsible-content",
-      "blocks": {
-        "collapsible_row_EzhV36": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "How long do I have to wait to have my items delivered?",
-            "icon": "check_mark",
-            "row_content": "<p>If you are in our local delivery area and all of your items are in stock, your order can be scheduled for any date beginning 2 days from the date of purchase.</p><p>Delivery dates are subject to availability.</p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_yqrFEc": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "How much is shipping?",
-            "icon": "check_mark",
-            "row_content": "<p>Fees and charges are determined by subtotal.  Please visit our <a href=\"https://www.morfurniture.com/furniture-delivery-and-pickup\">website </a>or ask a sales associate at 866-466-7435 for more details.</p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_GtXyiH": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Do you offer free shipping?",
-            "icon": "check_mark",
-            "row_content": "<p>We offer free shipping on all accents.  Accents include pillows, bedding, candleholders, decorative accents and other items.  Please ask your sales associate for more details.</p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_VgfBt8": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "What is White Glove Delivery?",
-            "icon": "check_mark",
-            "row_content": "<p>When you choose our white glove furniture delivery service, our team will deliver and set up your furniture. Once your furniture is assembled, the team will remove any packaging materials from your home. If you have ordered a mattress, we will remove your old mattress at no charge. For items that are in stock, you will get expedited delivery.</p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_6H4aLT": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Will you move my existing furniture?",
-            "icon": "check_mark",
-            "row_content": "<p>Our insurance prevents us from moving around any of the existing furniture and electronics in your home. We ask that you clear the area where you want the furniture placed before the delivery team's arrival. It is recommended that you measure the space to ensure that the furniture will fit in advance.</p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_HL8NqT": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Will you take my old furniture?",
-            "icon": "check_mark",
-            "row_content": "<p>We are unable to remove any old furniture.  However, Mor Furniture does offer an exclusive furniture donation program.  Please ask a sales associate for more details.</p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_aCRwc6": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "How do I schedule my delivery?",
-            "icon": "check_mark",
-            "row_content": "<p>Delivery is scheduled at the same time the order is placed if all items are in stock.  If you did not schedule a date at the time of placing your order, or if you need to postpone your delivery, please call or text our Customer Service Team at (866)-466-7435.  We request that you do so at least 2 days prior to your scheduled delivery.</p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_CcVqhg": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Can I pick up my order?",
-            "icon": "check_mark",
-            "row_content": "<p>Yes, you can pick up your items from one of our local warehouses.</p><p><strong>*A valid driver’s license or state ID must be presented at the time of pick up.</strong></p>",
-            "page": ""
-          }
-        }
-      },
-      "block_order": [
-        "collapsible_row_EzhV36",
-        "collapsible_row_yqrFEc",
-        "collapsible_row_GtXyiH",
-        "collapsible_row_VgfBt8",
-        "collapsible_row_6H4aLT",
-        "collapsible_row_HL8NqT",
-        "collapsible_row_aCRwc6",
-        "collapsible_row_CcVqhg"
-      ],
-      "name": "t:sections.collapsible_content.presets.name",
-      "settings": {
-        "link_to_sub_nav": "",
-        "link_to_tab": "",
-        "faq_nav_id": "",
-        "caption": "",
-        "heading": "Delivery and Pick-up",
-        "heading_size": "h1",
-        "heading_alignment": "center",
-        "layout": "none",
-        "container_color_scheme": "",
-        "color_scheme": "",
-        "open_first_collapsible_row": false,
-        "image_ratio": "adapt",
-        "desktop_layout": "image_second",
-        "padding_top": 36,
-        "padding_bottom": 36
       }
     }
   },
@@ -558,7 +452,6 @@
     "delivery_prepare_step_dEeifb",
     "delivery_divider_YcNCCw",
     "delivery_card_4UEfiB",
-    "delivery_faq_p8gcCd",
-    "collapsible_content_a34bAd"
+    "delivery_faq_p8gcCd"
   ]
 }
