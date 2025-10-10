@@ -283,19 +283,7 @@
                     <article id="{{ comment.id }}" class="article-template__comments-comment">
                       
                       <header>
-                        <div class="fake-photo">
-                          {% liquid
-                            assign author = comment.author
-                            assign author_split = author | split: ' '
-                            assign initials = ''
-                            
-                            for name in author_split
-                              assign first_letter = name | slice: 0, 1
-                              assign initials = initials | append: first_letter
-                            endfor
-                          %}
-                          {{ initials | upcase }}
-                        </div>
+                        {% render 'fake-author-photo', author: comment.author %}
                         <span class="circle-divider">{{ comment.author }}</span
                         ><span class="article-date">
                           {{- comment.created_at | time_tag: format: 'date' -}}
