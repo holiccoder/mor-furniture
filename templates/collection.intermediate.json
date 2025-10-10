@@ -75,7 +75,7 @@
       "type": "main-collection-product-grid_new1",
       "name": "Intermediate Collection",
       "settings": {
-        "products_per_page": 16,
+        "products_per_page": 18,
         "columns_desktop": 4,
         "columns_mobile": "2",
         "color_scheme": "",
@@ -174,7 +174,8 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
+        "link_position": "bottom"
       }
     },
     "widget_collection_product_n7eV8L": {
@@ -183,6 +184,10 @@
       "settings": {
         "heading": "Recommended For You",
         "collection": "accents",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "Shop All",
         "button_url": "",
         "desktop_slides": 5.5,
@@ -342,7 +347,11 @@
       ],
       "name": "CollectionMore Explore",
       "settings": {
-        "heading": "Discover Your Perfect Living Room"
+        "heading": "Discover Your Perfect Living Room",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
       }
     },
     "widget_content_N8zNCV": {
