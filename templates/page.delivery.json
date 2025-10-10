@@ -431,6 +431,7 @@
         "faq_item_LrTh6N",
         "faq_item_n9Twjn"
       ],
+      "disabled": true,
       "name": "Delivery FAQ",
       "settings": {
         "title": "Policies And Services"
