@@ -51,7 +51,7 @@
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    left: 10px;
+    left: 16px;
   }
   .delivery-confirm__input:focus + label {
     display: none;
@@ -109,10 +109,10 @@
 
   .delivery-confirm__input {
     width: 100%;
-    padding: 1.2rem;
+    padding: 1.2rem 16px;
     height: 58px;
     border: 1px solid #D5D5D5;
-    border-radius: 0;
+    border-radius: 4px;
   }
 
   .delivery-confirm__button.button--secondary {
