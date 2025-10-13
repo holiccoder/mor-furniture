@@ -207,7 +207,7 @@
       "settings": {
         "full_width": true,
         "image": "shopify://shop_images/bedroom_desktopbanner.jpg",
-        "image_mobile": "shopify://shop_images/bedroom_mobile.jpg",
+        "image_mobile": "shopify://shop_images/bedroom_mobile_1.jpg",
         "pc_height": 465,
         "mobile_height": 465,
         "show_overlay": true,
