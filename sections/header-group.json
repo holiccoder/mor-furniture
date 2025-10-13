@@ -137,18 +137,25 @@
             "collection_name": "Dining Room"
           }
         },
-        "collection_ambi7Y": {
-          "type": "collection",
-          "settings": {
-            "collection": "office-entertainment",
-            "collection_name": "Office&Entertainment"
-          }
-        },
         "collection_mBwiWT": {
           "type": "collection",
           "settings": {
             "collection": "mattresses",
             "collection_name": "Mattresses"
+          }
+        },
+        "collection_ambi7Y": {
+          "type": "collection",
+          "settings": {
+            "collection": "office-entertainment",
+            "collection_name": "Office & Entertainment"
+          }
+        },
+        "collection_QgCpcz": {
+          "type": "collection",
+          "settings": {
+            "collection": "accents-lamps-lighting",
+            "collection_name": "Lighting & Decor"
           }
         }
       },
@@ -157,8 +164,9 @@
         "collection_AxqTQ7",
         "collection_GC9HKb",
         "collection_g6YCWP",
+        "collection_mBwiWT",
         "collection_ambi7Y",
-        "collection_mBwiWT"
+        "collection_QgCpcz"
       ],
       "name": "Header Collection",
       "settings": {}
