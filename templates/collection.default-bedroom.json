@@ -190,7 +190,7 @@
         "subtitle_QezajN": {
           "type": "subtitle",
           "settings": {
-            "subtitle": "Step into your living room, where comfort meets style",
+            "subtitle": "Create your perfect retreat with stylish bedroom furniture designed for comfort and functionality.",
             "subtitle_size": 20,
             "mobile_subtitle_size": 16,
             "max_width": 1000,
@@ -675,6 +675,8 @@
       "name": "Limited Time Sales New",
       "settings": {
         "heading": "More Options By Style",
+        "button_text": "",
+        "button_url": "",
         "color_scheme": ""
       }
     },
