@@ -22,7 +22,7 @@
       "type": "faq-banner",
       "name": "FAQ Banner",
       "settings": {
-        "faq_banner_image": "shopify://shop_images/Vector.png",
+        "faq_banner_image": "shopify://shop_images/category_top_banner.jpg",
         "faq_banner_title": "Frequently asked questions",
         "faq_banner_subtitle": "Let us help! Choose a topic below to get started."
       }

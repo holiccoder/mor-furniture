@@ -1,0 +1,16 @@
+{% comment %} 
+ {% render 'fake-author-photo', author: comment.author %} 
+{% endcomment %}
+
+<div class="fake-photo">
+    {% liquid
+    assign author_split = author | split: ' '
+    assign initials = ''
+    
+    for name in author_split
+        assign first_letter = name | slice: 0, 1
+        assign initials = initials | append: first_letter
+    endfor
+    %}
+    {{ initials | upcase }}
+</div>

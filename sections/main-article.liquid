@@ -283,6 +283,7 @@
                     <article id="{{ comment.id }}" class="article-template__comments-comment">
                       
                       <header>
+                        {% render 'fake-author-photo', author: comment.author %}
                         <span class="circle-divider">{{ comment.author }}</span
                         ><span class="article-date">
                           {{- comment.created_at | time_tag: format: 'date' -}}

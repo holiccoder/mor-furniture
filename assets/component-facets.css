@@ -32,7 +32,7 @@
 }
 
 .facet-filters {
-  align-items: flex-start;
+  align-items: center;
   display: flex;
   grid-column: 2;
   grid-row: 1;

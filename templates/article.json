@@ -9,6 +9,15 @@
  */
 {
   "sections": {
+    "widget_breadcrumb_rXrTQW": {
+      "type": "widget-breadcrumb",
+      "name": "Breadcrumbs",
+      "settings": {
+        "text": "Breadcrumbs",
+        "background_color": "#f5f5f5",
+        "margin_inline": 70
+      }
+    },
     "main": {
       "type": "main-article",
       "blocks": {
@@ -94,6 +103,7 @@
     }
   },
   "order": [
+    "widget_breadcrumb_rXrTQW",
     "main",
     "widget_collection_product_3TegpT",
     "widget_collection_product_jxK8U4"

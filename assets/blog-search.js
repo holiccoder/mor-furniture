@@ -23,6 +23,7 @@ class BlogSearchInput extends HTMLElement {
             height: 17px;
             vertical-align: bottom;
             margin-right: 8px;
+            color: #999;
         }
         .blog-input-wrapper input {
             width: 100%;
