@@ -1401,11 +1401,13 @@
       "block_order": [
         "ai_gen_block_8d9005c_BeLDhm"
       ],
+      "name": "Hero Video",
       "settings": {}
     }
   },
   "order": [
     "slideshow_y9E48k",
+    "1760396947d8573fa5",
     "upto_kr79wP",
     "widget_limited_sale_mGt7j4",
     "widget_shop_best_w3KDym",
@@ -1428,7 +1430,6 @@
     "widget_cards_k8PUcH",
     "image_with_text_HadY3A",
     "widget_content_N8zNCV",
-    "newsletter_xQJdqf",
-    "1760396947d8573fa5"
+    "newsletter_xQJdqf"
   ]
 }
