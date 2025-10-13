@@ -409,6 +409,10 @@ article p img + img {
   background: var(--2-2, #537075);
   text-decoration: none;
 }
+.article-template__social-sharing-icons .item svg {
+  height: 16px;
+  width: 15px;
+}
 .article-author-and-photo {
   display: flex;
   flex-wrap: wrap;
