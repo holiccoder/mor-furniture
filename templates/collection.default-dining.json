@@ -207,7 +207,7 @@
       "settings": {
         "full_width": true,
         "image": "shopify://shop_images/DiningBanner_Desktop.jpg",
-        "image_mobile": "shopify://shop_images/33c21aafbc1ddbb015c6760b140c0d506d75b415.jpg",
+        "image_mobile": "shopify://shop_images/dining_mobilebanner.jpg",
         "pc_height": 565,
         "mobile_height": 540,
         "show_overlay": true,
