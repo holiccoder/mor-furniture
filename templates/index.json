@@ -9,12 +9,55 @@
  */
 {
   "sections": {
+    "1760398705775a72bc": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_6989f83_j8mxGM": {
+          "type": "ai_gen_block_6989f83",
+          "settings": {
+            "video_url": "https://morfurniture.canto.com/direct/video/svvpbe2ufh0jl04gu7n0jqqm5s/LN0PS5FVY4xr0s88ISOeLFG61P8/play",
+            "custom_link": "",
+            "autoplay": true,
+            "loop": false,
+            "muted": true,
+            "show_controls": true,
+            "max_width": 1600,
+            "desktop_height": 600,
+            "mobile_height": 425,
+            "border_radius": 8,
+            "section_padding_top": 40,
+            "section_padding_bottom": 40,
+            "background_color": "#ffffff",
+            "show_content": false,
+            "title": "",
+            "subtitle": "",
+            "button_text": "",
+            "button_link": "",
+            "show_overlay": false,
+            "overlay_opacity": 30,
+            "text_color": "#ffffff",
+            "title_size": 36,
+            "subtitle_size": 18,
+            "button_bg_color": "#000000",
+            "button_text_color": "#ffffff",
+            "button_hover_bg_color": "#333333",
+            "button_hover_text_color": "#ffffff",
+            "button_border_radius": 4
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_6989f83_j8mxGM"
+      ],
+      "name": "Video Hero",
+      "settings": {}
+    },
     "slideshow_y9E48k": {
       "type": "slideshow",
       "blocks": {
         "slide_cGnrJh": {
           "type": "slide",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/banner_1.png",
             "image_mobile": "shopify://shop_images/banner.jpg",
@@ -37,6 +80,7 @@
       "block_order": [
         "slide_cGnrJh"
       ],
+      "disabled": true,
       "name": "Hero Image",
       "settings": {
         "layout": "full_bleed",
@@ -1367,47 +1411,11 @@
         "padding_top": 72,
         "padding_bottom": 68
       }
-    },
-    "1760396947d8573fa5": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_8d9005c_BeLDhm": {
-          "type": "ai_gen_block_8d9005c",
-          "settings": {
-            "banner_height": 600,
-            "mobile_banner_height": 400,
-            "show_overlay": true,
-            "overlay_opacity": 30,
-            "heading": "Welcome to our store",
-            "subheading": "Discover amazing products and exceptional quality",
-            "text_alignment": "center",
-            "text_color": "#ffffff",
-            "content_max_width": 600,
-            "heading_size": 48,
-            "subheading_size": 18,
-            "primary_button_text": "Shop now",
-            "primary_button_link": "",
-            "primary_button_color": "#35454e",
-            "primary_button_text_color": "#ffffff",
-            "primary_button_hover_color": "#2b3a42",
-            "secondary_button_text": "Learn more",
-            "secondary_button_link": "",
-            "secondary_button_text_color": "#ffffff",
-            "secondary_button_hover_text_color": "#35454e"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_8d9005c_BeLDhm"
-      ],
-      "name": "Hero Video",
-      "settings": {}
     }
   },
   "order": [
+    "1760398705775a72bc",
     "slideshow_y9E48k",
-    "1760396947d8573fa5",
     "upto_kr79wP",
     "widget_limited_sale_mGt7j4",
     "widget_shop_best_w3KDym",
