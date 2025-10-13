@@ -66,6 +66,8 @@
     font-weight: 400;
     margin: 0;
     position: relative;
+    border: 1px solid #D9D9D9;
+    border-radius: 4px;
   }
   .new-delivery-banner__zip_code svg {
     position: absolute;
@@ -86,6 +88,7 @@
     border: none;
     background: transparent;
     text-align: center;
+    width: 100%;
   }
   .new-delivery-banner__zip_code input:focus-visible {
     outline: none;
@@ -103,6 +106,8 @@
     left: 50%;
     transform: translateX(-50%);
     white-space: nowrap;
+    background: #faf9f5;
+    padding: 0 8px;
   }
   .new-delivery-banner__zip_code-border {
     position: absolute;
@@ -162,20 +167,6 @@
         <h2 class="new-delivery-banner__title">{{ block.settings.title }}</h2>
         <div class="new-delivery-banner__content-inner">
           <div class="new-delivery-banner__zip_code">
-            <img
-              src="{{ "border.svg" | asset_url }}"
-              alt="Border"
-              class="new-delivery-banner__zip_code-border small:hide"
-              width="auto"
-              height="auto"
-            >
-            <img
-              src="{{ "border-small.svg" | asset_url }}"
-              alt="Border"
-              class="new-delivery-banner__zip_code-border medium:hide"
-              width="auto"
-              height="auto"
-            >
             {% comment %} {{ block.settings.zip_code }} {% endcomment %}
              <input type="text" class="new-delivery-banner__zip_code-input" value="{{ block.settings.zip_code }}">
           </div>
