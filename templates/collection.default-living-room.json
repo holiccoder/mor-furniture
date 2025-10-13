@@ -190,7 +190,7 @@
         "subtitle_QezajN": {
           "type": "subtitle",
           "settings": {
-            "subtitle": "Step into your living room, where comfort meets style",
+            "subtitle": "Step into your living room, where comfort meets style.",
             "subtitle_size": 20,
             "mobile_subtitle_size": 16,
             "max_width": 1000,
@@ -682,6 +682,8 @@
       "name": "Limited Time Sales New",
       "settings": {
         "heading": "More Options By Style",
+        "button_text": "",
+        "button_url": "",
         "color_scheme": ""
       }
     },
