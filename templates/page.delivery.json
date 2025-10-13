@@ -206,6 +206,12 @@
     "delivery_description_RnhtNH": {
       "type": "delivery-description",
       "blocks": {
+        "heading_hhPjet": {
+          "type": "heading",
+          "settings": {
+            "heading": "Delivery Fees"
+          }
+        },
         "description_PfQ33T": {
           "type": "description",
           "settings": {
@@ -215,11 +221,12 @@
         "message_CiXfY8": {
           "type": "message",
           "settings": {
-            "text": ""
+            "text": "<p>* If your order qualifies for free shipping, your items will be delivered to your driveway or the threshold of your front door, ready for you to unwrap and install.</p>"
           }
         }
       },
       "block_order": [
+        "heading_hhPjet",
         "description_PfQ33T",
         "message_CiXfY8"
       ],
