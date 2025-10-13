@@ -9,6 +9,33 @@
  */
 {
   "sections": {
+    "176039961886895859": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_ae6b005_TWMEbb": {
+          "type": "ai_gen_block_ae6b005",
+          "settings": {
+            "video_url": "https://morfurniture.canto.com/direct/video/svvpbe2ufh0jl04gu7n0jqqm5s/LN0PS5FVY4xr0s88ISOeLFG61P8/play",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "show_controls": false,
+            "video_fit": "fill",
+            "video_height": 720,
+            "background_color": "#000000",
+            "border_thickness": 0,
+            "border_color": "#000000",
+            "border_opacity": 100,
+            "border_radius": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_ae6b005_TWMEbb"
+      ],
+      "settings": {}
+    },
     "slideshow_y9E48k": {
       "type": "slideshow",
       "blocks": {
@@ -36,6 +63,7 @@
       "block_order": [
         "slide_cGnrJh"
       ],
+      "disabled": true,
       "name": "Hero Image",
       "settings": {
         "layout": "full_bleed",
@@ -1369,6 +1397,7 @@
     }
   },
   "order": [
+    "176039961886895859",
     "slideshow_y9E48k",
     "upto_kr79wP",
     "widget_limited_sale_mGt7j4",
