@@ -487,6 +487,19 @@
             "button_link": "https://www.todos-juntos.net/",
             "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_02.jpg?v=1758249578,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_05.jpg?v=1758249575,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_04.jpg?v=1758249590,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_01.jpg?v=1758249618"
           }
+        },
+        "item_4FN773": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Tommys_Legacy_Logo.jpg",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Tommy's Legacy Inc.",
+            "description": "<p>Our ministry is made up of three parts: a men’s home, women’s home, and a church home. All three share the goal of providing people a safe and healthy place to grow their relationships with God and each other.</p><p>Our campus includes a completely remodeled housing facility where up to 30 men and 20 women can experience Christian living. Our programs are designed for people who want freedom from addictions and destructive lifestyles and to seek the restoration of their families. We do this through hard work, learning about God’s love, and Christian mentoring.</p>",
+            "button_text": "Visit todos-juntos.net",
+            "button_link": "https://www.todos-juntos.net/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_02.jpg?v=1758249578,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_05.jpg?v=1758249575,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_04.jpg?v=1758249590,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_01.jpg?v=1758249618"
+          }
         }
       },
       "block_order": [
@@ -521,7 +534,8 @@
         "item_3bzBnL",
         "item_kEcWnV",
         "item_34Lrqz",
-        "item_jBbfMi"
+        "item_jBbfMi",
+        "item_4FN773"
       ],
       "name": "Page GiveMor",
       "settings": {}
