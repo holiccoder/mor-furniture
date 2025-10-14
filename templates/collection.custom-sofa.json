@@ -266,7 +266,7 @@
         "text_q4GK9b",
         "button_DUGjic"
       ],
-      "name": "CollectionImageWithText",
+      "name": "Oracle",
       "settings": {
         "full_width": true,
         "link_to_sub_nav": "",
@@ -295,10 +295,10 @@
     },
     "widget_collection_product_nfKqye": {
       "type": "widget-collection-product",
-      "name": "Collection Products",
+      "name": "Oracle Collection",
       "settings": {
         "heading": "",
-        "collection": "oracle-collection",
+        "collection": "accents-wall-art",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
