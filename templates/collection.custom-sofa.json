@@ -256,7 +256,7 @@
           "type": "button",
           "settings": {
             "button_label": "Shop Oracle",
-            "button_link": "shopify://collections/2607-living-room",
+            "button_link": "shopify://collections/oracle-collection",
             "button_style_secondary": false
           }
         }
