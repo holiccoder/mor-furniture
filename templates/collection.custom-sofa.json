@@ -412,7 +412,7 @@
         "text_rtnHyP": {
           "type": "text",
           "settings": {
-            "text": "<p>With sleek and modern styling, this collectionis perfect for contemporary homes.</p>",
+            "text": "<p>A contemporary design and detailed piping enhance the natural beauty of the Brazil collection. </p>",
             "text_style": "body"
           }
         },
@@ -430,7 +430,7 @@
         "text_rtnHyP",
         "button_MLRmNA"
       ],
-      "name": "CollectionImageWithText",
+      "name": "Brazil",
       "settings": {
         "full_width": true,
         "link_to_sub_nav": "",
