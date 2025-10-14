@@ -253,6 +253,19 @@
             "button_link": "https://hopeforsd.org",
             "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image002_1_e8656ff4-3a13-4cc1-8421-89eebfb1287d.jpg?v=1760416230"
           }
+        },
+        "item_izi8QY": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Logo_National_Tag_Vertical_FullColor.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Humble Design",
+            "description": "<p>Humble Design is a nonprofit interior design company serving families, veterans, and individuals leaving homelessness. Using donated furniture and home goods, our professional designers take our clients’ empty houses and transform them into beautiful, personalized homes. This act of service restores dignity, security, and hope to our clients – and it breaks the cycle of homelessness. Nationwide, nearly 50% of people exiting homelessness return to shelters or the streets within a year. But 97% of Humble San Diego clients remain in their homes.</p><p>Simply put, Humble Design changes lives for good.</p>",
+            "button_text": "Visit humbledesign.org",
+            "button_link": "https://www.humbledesign.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/humbledesignsandiego-image-1634588610790.jpg?v=1758249554,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/humbledesignsandiego-image-1634588580533.jpg?v=1758249556"
+          }
         }
       },
       "block_order": [
@@ -269,7 +282,8 @@
         "item_zdgc3w",
         "item_4NtrTr",
         "item_kQF7Fg",
-        "item_TWeynC"
+        "item_TWeynC",
+        "item_izi8QY"
       ],
       "name": "Page GiveMor",
       "settings": {}
