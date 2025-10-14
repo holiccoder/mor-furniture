@@ -219,48 +219,54 @@
       "blocks": {
         "category_9HzhPT": {
           "type": "category",
+          "name": "Lamps & Lighting",
           "settings": {
-            "title": "Dining Sets",
+            "title": "Lamps & Lighting",
             "image": "shopify://shop_images/Baggio_Dining_Set_In_Gray_Side_diningset.png",
             "url": ""
           }
         },
         "category_GrFyKx": {
           "type": "category",
+          "name": "Rugs",
           "settings": {
-            "title": "Dining Tables",
+            "title": "Rugs",
             "image": "shopify://shop_images/Riley_Round_Dining_Table_in_Carbonite_Front_diningroom.png",
             "url": ""
           }
         },
         "category_FQVLab": {
           "type": "category",
+          "name": "Wall Art",
           "settings": {
-            "title": "Dining Chairs",
+            "title": "Wall Art",
             "image": "shopify://shop_images/Napa_Counter_Height_Stool_in_Gray_Angled_diningchair.png",
             "url": ""
           }
         },
         "category_9L3YDY": {
           "type": "category",
+          "name": "Decorative Accents",
           "settings": {
-            "title": "Dining Benches",
+            "title": "Decorative Accents",
             "image": "shopify://shop_images/Meadow_Bench_In_Brown_Angled_dining.png",
             "url": ""
           }
         },
         "category_CmdekK": {
           "type": "category",
+          "name": "Accent Pillows",
           "settings": {
-            "title": "Dining Stools",
+            "title": "Accent Pillows",
             "image": "shopify://shop_images/New_Haven_Barstool_in_Gray_Front_dining.png",
             "url": ""
           }
         },
         "category_XhMLUJ": {
           "type": "category",
+          "name": "Decorative Furniture",
           "settings": {
-            "title": "Buffets, Hutches & Sideboards",
+            "title": "Decorative Furniture",
             "image": "shopify://shop_images/Meadow_Sideboard_In_Gray_Angled_Dining.png",
             "url": ""
           }
@@ -347,7 +353,8 @@
           "settings": {
             "image": "shopify://shop_images/diningtables.jpg",
             "title": "Dining Sets",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_VfHKGX": {
@@ -355,7 +362,8 @@
           "settings": {
             "image": "shopify://shop_images/diningtables_1.jpg",
             "title": "Dining Tables",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_aiBD3Y": {
@@ -363,7 +371,8 @@
           "settings": {
             "image": "shopify://shop_images/diningchairs.jpg",
             "title": "Dining Chairs",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_ExCkiU": {
@@ -371,7 +380,8 @@
           "settings": {
             "image": "shopify://shop_images/DiningRoom_HomePage_Desktop_5deb01c5-f967-4afe-9164-419076c264ff.jpg",
             "title": "Dining Benches",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_azganb": {
@@ -379,7 +389,8 @@
           "settings": {
             "image": "shopify://shop_images/diningdecor.jpg",
             "title": "Dining Decor",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_LkcwMb": {
@@ -387,7 +398,8 @@
           "settings": {
             "image": "shopify://shop_images/diningbuffets.jpg",
             "title": "Dining Storage",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         }
       },
@@ -1046,7 +1058,8 @@
           "settings": {
             "image": "shopify://shop_images/Rectangle_4.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_rNPNQW": {
@@ -1054,7 +1067,8 @@
           "settings": {
             "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_mxitLj": {
@@ -1062,7 +1076,8 @@
           "settings": {
             "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_nCcYkp": {
@@ -1070,7 +1085,8 @@
           "settings": {
             "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_PUJjMe": {
@@ -1078,7 +1094,8 @@
           "settings": {
             "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_gt87hB": {
@@ -1086,7 +1103,8 @@
           "settings": {
             "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         }
       },
