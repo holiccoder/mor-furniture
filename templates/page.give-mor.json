@@ -370,6 +370,19 @@
             "button_link": "https://www.washoecounty.gov/hsa/adult_services/our_place/index.php",
             "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0503.jpg?v=1758249619,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0504.jpg?v=1758249620,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0502.jpg?v=1758249617,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0517.jpg?v=1758249608"
           }
+        },
+        "item_iiFbxX": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Pamoja_logo_2.png",
+            "img_background": "#ffffff",
+            "area": "Oregon",
+            "title": "Pamoja House International",
+            "description": "<p>Pamoja House is a multicultural organization serving the diverse immigrant community of Southwest Portland through education, counseling, and vocational services. We specialize in teaching English as a Second Language (ESL), driver’s education, tutoring, and citizenship classes. In addition to meeting these fundamental needs, Pamoja prides itself in community-building and providing personal support to students. We are able to focus on students’ individual needs by maintaining a high level of personal interaction, small class sizes, and a caring volunteer staff.</p>",
+            "button_text": "Visit pamojahouse.org",
+            "button_link": "https://pamojahouse.org/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_07.jpg?v=1758249589,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_02.jpg?v=1758249616,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_05.jpg?v=1758249619,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_01.jpg?v=1758249615"
+          }
         }
       },
       "block_order": [
@@ -395,7 +408,8 @@
         "item_bYhUB3",
         "item_BnVF9B",
         "item_YVnE46",
-        "item_8Dp98A"
+        "item_8Dp98A",
+        "item_iiFbxX"
       ],
       "name": "Page GiveMor",
       "settings": {}
