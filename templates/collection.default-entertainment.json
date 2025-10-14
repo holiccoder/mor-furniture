@@ -206,8 +206,8 @@
       "name": "New Collection Banner",
       "settings": {
         "full_width": true,
-        "image": "shopify://shop_images/bedroom_desktopbanner.jpg",
-        "image_mobile": "shopify://shop_images/bedroom_mobile_1.jpg",
+        "image": "shopify://shop_images/OfficeandEntertainment_Category_Desktopbanner_jpg.png",
+        "image_mobile": "shopify://shop_images/entertainment_banner.jpg",
         "pc_height": 465,
         "mobile_height": 465,
         "show_overlay": true,
