@@ -33,7 +33,7 @@
                 </div>
                 {% if block.settings.title != blank %}
                   <div class="widget-explore__link--wrapper">
-                    <a href="{{ block.settings.url }}" class="title full-link">{{ block.settings.title }}</a>
+                    <a href="{{ block.settings.url }}" class="title full-link" style="font-weight: {{ block.settings.title_font_weight }}">{{ block.settings.title }}</a>
                   </div>
                 {% endif %}
               </div>
@@ -162,6 +162,15 @@
             "type": "url",
             "id": "url",
             "label": "URL"
+          },
+          {
+            "type": "range",
+            "id": "title_font_weight",
+            "label": "Title font weight",
+            "default": 600,
+            "min": 400,
+            "max": 700,
+            "step": 100,
           }
         ]
       }
