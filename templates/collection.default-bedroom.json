@@ -699,7 +699,7 @@
         "heading_d9jx3T": {
           "type": "heading",
           "settings": {
-            "heading": "Recliners Made for Relaxation",
+            "heading": "Find Your Ideal Bed Size",
             "heading_size": 42,
             "mobile_heading_size": 28
           }
@@ -707,31 +707,23 @@
         "subtitle_xgNaRH": {
           "type": "subtitle",
           "settings": {
-            "subtitle": "Discover the perfect balance of comfort, support, and style for every living space.",
+            "subtitle": "From cozy singles to spacious kings, we have the bed that fits your needs.",
             "subtitle_size": 20,
             "mobile_subtitle_size": 18,
             "max_width": 450,
             "mobile_max_width": 550,
             "text_color": "#e5e5e5"
           }
-        },
-        "button_KqgXwB": {
-          "type": "button",
-          "settings": {
-            "button_text": "Shop Recliners",
-            "button_link": "shopify://collections/living-room-recliners"
-          }
         }
       },
       "block_order": [
         "heading_d9jx3T",
-        "subtitle_xgNaRH",
-        "button_KqgXwB"
+        "subtitle_xgNaRH"
       ],
       "name": "New Collection Banner",
       "settings": {
         "full_width": false,
-        "image": "shopify://shop_images/Boyington_2_Power_Sofa_in_Black_Styled_Angled_1.jpg",
+        "image": "shopify://shop_images/Easton_Uph_Bed_Styled_1.jpg",
         "image_mobile": "shopify://shop_images/Boyington_2_Power_Sofa_in_Black_Styled_Angled_1.jpg",
         "pc_height": 320,
         "mobile_height": 540,
