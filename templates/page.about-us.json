@@ -232,11 +232,79 @@
         "margin_bottom": 100
       }
     },
-    "collection_widget_more_explore1_YtMzba": {
-      "type": "collection-widget-more-explore1",
-      "name": "New More Explore",
+    "collection_widget_more_explore_Dfrn8d": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_Ly69N9": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_4.png",
+            "title": "sofas",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_DdzXhD": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
+            "title": "Table",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_xf8qFP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
+            "title": "Lamps",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_9wjReY": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
+            "title": "Sleeper",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_344pCM": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
+            "title": "Sofa & Loveseat Sets",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_HhnMeU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
+            "title": "Sofa and Couches",
+            "url": "",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_Ly69N9",
+        "item_DdzXhD",
+        "item_xf8qFP",
+        "item_9wjReY",
+        "item_344pCM",
+        "item_HhnMeU"
+      ],
+      "name": "CollectionMore Explore",
       "settings": {
-        "heading": "Discover Your Perfect Living Room"
+        "heading": "Discover Your Perfect Living Room",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
       }
     }
   },
@@ -249,6 +317,6 @@
     "about_us_image_with_text_VrDV7m",
     "about_us_card_column_UGmqQj",
     "about_us_banner_e3E63e",
-    "collection_widget_more_explore1_YtMzba"
+    "collection_widget_more_explore_Dfrn8d"
   ]
 }
