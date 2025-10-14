@@ -312,6 +312,7 @@
         "text_reJA3m",
         "button_nJGNiK"
       ],
+      "disabled": true,
       "name": "CollectionImageWithText",
       "settings": {
         "full_width": false,
