@@ -396,6 +396,19 @@
             "button_link": "https://www.thepathoflife.com/",
             "images": ""
           }
+        },
+        "item_xLQQLg": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/SampleLogoREDTEST.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Path of Life Ministries",
+            "description": "<p>To help people become productive in life by addressing barriers of dysfunction through the process of rescuing, restoring, and rebuilding lives.</p>",
+            "button_text": "Visit thepathoflife.com",
+            "button_link": "https://www.thepathoflife.com/",
+            "images": ""
+          }
         }
       },
       "block_order": [
@@ -423,7 +436,8 @@
         "item_YVnE46",
         "item_8Dp98A",
         "item_iiFbxX",
-        "item_XmCT79"
+        "item_XmCT79",
+        "item_xLQQLg"
       ],
       "name": "Page GiveMor",
       "settings": {}
