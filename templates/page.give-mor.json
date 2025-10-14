@@ -474,6 +474,19 @@
             "button_link": "https://stateoftheheartrecovery.com/",
             "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2239.jpg?v=1758249551,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2231.jpg?v=1758249552,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2247.jpg?v=1758249551,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2246.jpg?v=1758249551"
           }
+        },
+        "item_jBbfMi": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/TJ_Logo.png",
+            "img_background": "#ffffff",
+            "area": "New Mexico",
+            "title": "State of the Heart Recovery",
+            "description": "<p>Created to Serve & Heal</p><p>State of the Heart Recovery Center (SHRC) is a non-profit, all-inclusive treatment center for substance abuse (including opioid addiction). We are unique in that our holistic approach addresses all aspects of an individual’s emotional, physical, and spiritual well-being. Our programs incorporate traditional evidence-based treatments (e.g., group therapy and individual counseling), cutting-edge technology (e.g., 24/7 outreach support through mobile apps with integrated biometric feedback), and self-care therapies (e.g., massage and group fitness).</p><p>In addition with helping clients navigate recovery, we also lay the groundwork for successful reintegration into a sober lifestyle. Through our Comprehensive Community Support Services, our certified peer support workers (CPSW’s) work with individual clients to provide guidance and support with employment, education, housing, nutrition, and other necessary life skills. We ensure our clients have the tools to succeed and to become a member of our community.</p>",
+            "button_text": "Visit stateoftheheartrecovery.com",
+            "button_link": "https://stateoftheheartrecovery.com/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2239.jpg?v=1758249551,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2231.jpg?v=1758249552,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2247.jpg?v=1758249551,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2246.jpg?v=1758249551"
+          }
         }
       },
       "block_order": [
@@ -507,7 +520,8 @@
         "item_wcLz9H",
         "item_3bzBnL",
         "item_kEcWnV",
-        "item_34Lrqz"
+        "item_34Lrqz",
+        "item_jBbfMi"
       ],
       "name": "Page GiveMor",
       "settings": {}
