@@ -70,8 +70,22 @@
     configuration="{{ cylindo_config }}"
   >
     <cylindo-360></cylindo-360>
-    <cylindo-360-frame frame="8"></cylindo-360-frame>
-    <cylindo-model></cylindo-model>
+ {% comment %}    frames logic by default [5, 29, 1, 9, 25, 17], 
+    we need to add logic for when facing = Right with this frames [29, 5, 1, 9, 25, 17] {% endcomment %}
+    <cylindo-360-frame frame="5"></cylindo-360-frame>
+    <cylindo-360-frame frame="29"></cylindo-360-frame>
+    <cylindo-360-frame frame="1"></cylindo-360-frame>
+    <cylindo-360-frame frame="9"></cylindo-360-frame>
+    <cylindo-360-frame frame="25"></cylindo-360-frame>
+    <cylindo-360-frame frame="17"></cylindo-360-frame>
+
+{% comment %}     <cylindo-model></cylindo-model>
+ {% endcomment %}    {% comment %} <cylindo-custom-content slot="Picture(03)">
+      <img
+        src="https://picsum.photos/id/37/1600/1200.webp"
+          width="100%"
+          height="100%"    />
+    </cylindo-custom-content> {% endcomment %}
     <cylindo-thumbnail-bar/>
   </cylindo-viewer>
 
