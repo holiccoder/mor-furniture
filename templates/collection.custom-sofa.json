@@ -487,21 +487,21 @@
         "heading_njj8Nc": {
           "type": "heading",
           "settings": {
-            "heading": "Oracle",
+            "heading": "Catamaran",
             "heading_size": "h1"
           }
         },
         "text_pdVXVL": {
           "type": "text",
           "settings": {
-            "text": "<p>With sleek and modern styling, this collectionis perfect for contemporary homes.</p>",
+            "text": "<p>Form and funcation define the Catamaran collection, but it's nothing short of beautiful.</p>",
             "text_style": "body"
           }
         },
         "button_fgfQL7": {
           "type": "button",
           "settings": {
-            "button_label": "Learn More",
+            "button_label": "Shop Catamaran",
             "button_link": "shopify://collections/2607-living-room",
             "button_style_secondary": false
           }
@@ -512,7 +512,7 @@
         "text_pdVXVL",
         "button_fgfQL7"
       ],
-      "name": "CollectionImageWithText",
+      "name": "Catamaran",
       "settings": {
         "full_width": true,
         "link_to_sub_nav": "",
@@ -541,7 +541,7 @@
     },
     "widget_collection_product_m8HyKk": {
       "type": "widget-collection-product",
-      "name": "Collection Products",
+      "name": "Catamaran Collection",
       "settings": {
         "heading": "",
         "collection": "accents-wall-art",
