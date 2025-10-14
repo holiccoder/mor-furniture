@@ -500,6 +500,19 @@
             "button_link": "https://tommyslegacyinc.com/",
             "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_9316.jpg?v=1758249616,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_9303.jpg?v=1758249612,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_9304.jpg?v=1758249612,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_9311.jpg?v=1758249605"
           }
+        },
+        "item_6mmV7N": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Logo-Small.png",
+            "img_background": "#ffffff",
+            "area": "Oregon",
+            "title": "Touch 1 Life",
+            "description": "<p>Our primary mission is simple: To give refugee kids and their families a little bit of joy and hope in their new lives.</p><p>Touch 1 Life was established in the Spring of 2022, shortly after the war broke out in Ukraine. Our initial effort was working with local organizations to send humanitarian aid to the people fleeing their homes, often with nothing more than a single suitcase. As refugees began arriving in the US however, we shifted our focus more toward helping these families access the essentials they need to restart their lives here in Oregon and SW Washington. Our organization has helped many families, connecting them with generous donors willing to provide things like: beds to sleep on, couches and dining tables on which to gather and much more.</p><p>In particular though, Touch 1 Life is focused on helping refugee children.</p>",
+            "button_text": "Visit tommyslegacyinc.com",
+            "button_link": "https://tommyslegacyinc.com/",
+            "images": ""
+          }
         }
       },
       "block_order": [
@@ -535,7 +548,8 @@
         "item_kEcWnV",
         "item_34Lrqz",
         "item_jBbfMi",
-        "item_4FN773"
+        "item_4FN773",
+        "item_6mmV7N"
       ],
       "name": "Page GiveMor",
       "settings": {}
