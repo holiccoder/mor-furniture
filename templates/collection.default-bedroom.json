@@ -301,8 +301,8 @@
         "button_nJGNiK": {
           "type": "button",
           "settings": {
-            "button_label": "Shop Crypton",
-            "button_link": "shopify://collections/2607-living-room",
+            "button_label": "Shop Beds",
+            "button_link": "shopify://collections/bedroom-beds",
             "button_style_secondary": false
           }
         }
@@ -316,7 +316,7 @@
       "settings": {
         "full_width": false,
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/P3520153_d.jpg",
+        "image": "shopify://shop_images/product_page_banner1200x800_33d33116-d80a-4d3b-8805-aaa98ce8f4ad.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -345,8 +345,8 @@
         "item_4ezdWn": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/collection_sofa.jpg",
-            "title": "Sofas",
+            "image": "shopify://shop_images/beds_16f39511-8f95-4db4-b142-013a589eb9bc.jpg",
+            "title": "Beds",
             "url": "shopify://collections/living-room-sofas",
             "title_font_weight": 600
           }
@@ -354,8 +354,35 @@
         "item_VfHKGX": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/collection_table.jpg",
-            "title": "Table",
+            "image": "shopify://shop_images/bedsets_c3fd542f-5b4c-4ba3-b050-19c76f607dd9.jpg",
+            "title": "Bedroom Sets",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_azganb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/nightstands.jpg",
+            "title": "Nightstands & Bedside Tables",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_ExCkiU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/dress_mirrors_51ac92a8-eb87-437a-8814-18e4b5dc1238.jpg",
+            "title": "Dressers & Mirrors",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_LkcwMb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Youth_Category_Desktop.jpg",
+            "title": "Kids Beds & Bunk Beds",
             "url": "",
             "title_font_weight": 600
           }
@@ -364,34 +391,7 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/collection_lamp.jpg",
-            "title": "Lamps",
-            "url": "",
-            "title_font_weight": 600
-          }
-        },
-        "item_azganb": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/collection_sleeper.jpg",
-            "title": "Sleeper",
-            "url": "",
-            "title_font_weight": 600
-          }
-        },
-        "item_ExCkiU": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/collection_sectionals.jpg",
-            "title": "Sectionals",
-            "url": "",
-            "title_font_weight": 600
-          }
-        },
-        "item_LkcwMb": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/collection_sofa_loveseat.jpg",
-            "title": "Sofa & Loveseat Sets",
+            "title": "Bedroom Decor",
             "url": "",
             "title_font_weight": 600
           }
@@ -400,10 +400,10 @@
       "block_order": [
         "item_4ezdWn",
         "item_VfHKGX",
-        "item_aiBD3Y",
         "item_azganb",
         "item_ExCkiU",
-        "item_LkcwMb"
+        "item_LkcwMb",
+        "item_aiBD3Y"
       ],
       "name": "Shop Your Perfect Living Room",
       "settings": {
