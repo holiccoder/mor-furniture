@@ -377,7 +377,7 @@
     },
     "widget_collection_product_eJD9RT": {
       "type": "widget-collection-product",
-      "name": "Collection Products",
+      "name": "Bermuda Products",
       "settings": {
         "heading": "",
         "collection": "accents-wall-art",
@@ -405,7 +405,7 @@
         "heading_deqkHU": {
           "type": "heading",
           "settings": {
-            "heading": "Oracle",
+            "heading": "Brazil",
             "heading_size": "h1"
           }
         },
