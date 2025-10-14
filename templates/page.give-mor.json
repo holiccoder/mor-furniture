@@ -357,6 +357,19 @@
             "button_link": "https://www.olivecrest.org/",
             "images": ""
           }
+        },
+        "item_8Dp98A": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Key_Logo_-_Official_New_with_Seal.png",
+            "img_background": "#ffffff",
+            "area": "Nevada",
+            "title": "Our Place",
+            "description": "<p>In Washoe County, all sheltered homeless residents are housed in one location. These mixed populations create issues in an already-challenged environment for those facing homelessness. Our Place will separate populations with the goal of reducing assault, human trafficking, and property theft while providing a tailored approach for each population.<br/>In an effort to identify barriers and address root causes of homelessness for women and families, the Washoe County Human Services Agency (HSA) partnered with the State of Nevada’s Department of Health and Human Services to renovate existing buildings on the State Campus to accommodate and serve individuals experiencing homelessness using a different model.<br/>Our Place is an outcome-based campus designed to create a safe and stable environment where women and  families who are experiencing homelessness are treated with dignity and respect while being connected to services. </p>",
+            "button_text": "Visit washoecounty.gov/ourplace",
+            "button_link": "https://www.washoecounty.gov/hsa/adult_services/our_place/index.php",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0503.jpg?v=1758249619,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0504.jpg?v=1758249620,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0502.jpg?v=1758249617,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0517.jpg?v=1758249608"
+          }
         }
       },
       "block_order": [
@@ -381,7 +394,8 @@
         "item_Q466Px",
         "item_bYhUB3",
         "item_BnVF9B",
-        "item_YVnE46"
+        "item_YVnE46",
+        "item_8Dp98A"
       ],
       "name": "Page GiveMor",
       "settings": {}
