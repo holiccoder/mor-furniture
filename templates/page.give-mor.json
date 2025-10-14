@@ -266,6 +266,19 @@
             "button_link": "https://www.humbledesign.org",
             "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/humbledesignsandiego-image-1634588610790.jpg?v=1758249554,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/humbledesignsandiego-image-1634588580533.jpg?v=1758249556"
           }
+        },
+        "item_hUyG4m": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Interfaith_Logo_2.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Interfaith Community Services",
+            "description": "<p>Interfaith Community Services empowers people in need to stabilize and improve their lives through comprehensive programs, in partnership with diverse faith communities and people of compassion. As the largest social services agency in North County San Diego, with over 40 years of experience, Interfaith stands as something completely unique. With our broad continuum of programs and wide array of services, the resources we provide stabilize and rebuild the lives of people in crisis. Our methods continuously evolve to meet the needs of our community, but our motto stays the same. We are Helping People Help Themselves.  </p>",
+            "button_text": "Visit interfaithservices.org",
+            "button_link": "https://www.interfaithservices.org",
+            "images": ""
+          }
         }
       },
       "block_order": [
@@ -283,7 +296,8 @@
         "item_4NtrTr",
         "item_kQF7Fg",
         "item_TWeynC",
-        "item_izi8QY"
+        "item_izi8QY",
+        "item_hUyG4m"
       ],
       "name": "Page GiveMor",
       "settings": {}
