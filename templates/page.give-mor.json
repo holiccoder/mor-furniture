@@ -406,7 +406,20 @@
             "title": "Pine Hill Dormitory",
             "description": "<p>The Pine Hill Dormitory provides temporary home-like housing for K-12 students attending Pine Hill Schools.</p><p>Warrior Pledge: I believe in myself and my ability to do my best at all times. I believe I should treat others as I want them to treat me. I believe in the strength of my heritage that is the foundation upon which I stand. And so, I dedicate myself to study hard and take pride in myself and my school.</p>",
             "button_text": "Visit phswarriors.rnsb.k12.nm.us",
-            "button_link": "https://www.thepathoflife.com/",
+            "button_link": "https://phswarriors.rnsb.k12.nm.us/",
+            "images": ""
+          }
+        },
+        "item_e9KnJB": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/SampleLogoREDTEST.png",
+            "img_background": "#ffffff",
+            "area": "New Mexico",
+            "title": "Pine Hill Dormitory",
+            "description": "<p>The Pine Hill Dormitory provides temporary home-like housing for K-12 students attending Pine Hill Schools.</p><p>Warrior Pledge: I believe in myself and my ability to do my best at all times. I believe I should treat others as I want them to treat me. I believe in the strength of my heritage that is the foundation upon which I stand. And so, I dedicate myself to study hard and take pride in myself and my school.</p>",
+            "button_text": "Visit phswarriors.rnsb.k12.nm.us",
+            "button_link": "https://phswarriors.rnsb.k12.nm.us/",
             "images": ""
           }
         }
@@ -437,7 +450,8 @@
         "item_8Dp98A",
         "item_iiFbxX",
         "item_XmCT79",
-        "item_xLQQLg"
+        "item_xLQQLg",
+        "item_e9KnJB"
       ],
       "name": "Page GiveMor",
       "settings": {}
