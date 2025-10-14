@@ -27,16 +27,16 @@
         "margin_inline": 70
       }
     },
-    "delivery_banner_9eMM9x": {
-      "type": "delivery-banner",
+    "give_mor_banner_HE6i6G": {
+      "type": "give-mor-banner",
       "blocks": {
-        "heading_paYP6i": {
+        "heading_HFx8Xm": {
           "type": "heading",
           "settings": {
             "title": "Mor Furniture For Less"
           }
         },
-        "subtitle_LKjFAi": {
+        "subtitle_4bmDLY": {
           "type": "subtitle",
           "settings": {
             "title": "From design to buying tips, Mor Furniture help you design, decorate, clean, and maximize functionality in every room."
@@ -44,15 +44,15 @@
         }
       },
       "block_order": [
-        "heading_paYP6i",
-        "subtitle_LKjFAi"
+        "heading_HFx8Xm",
+        "subtitle_4bmDLY"
       ],
-      "name": "Delivery Banner",
+      "name": "Give Mor Banner",
       "settings": {
         "desktop_image": "shopify://shop_images/Vector_2.png",
         "mobile_image": "shopify://shop_images/Vector_3.png",
         "show_overlay": false,
-        "show_mobile_overlay": true
+        "show_mobile_overlay": false
       }
     },
     "about_us_image_with_text_GTzkNq": {
@@ -311,7 +311,7 @@
   "order": [
     "main",
     "widget_breadcrumb_QXYdMK",
-    "delivery_banner_9eMM9x",
+    "give_mor_banner_HE6i6G",
     "about_us_image_with_text_GTzkNq",
     "about_us_image_with_text_KQLkxr",
     "about_us_image_with_text_VrDV7m",
