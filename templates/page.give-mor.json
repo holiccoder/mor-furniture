@@ -344,6 +344,19 @@
             "button_link": "https://www.nu-wayicm.org/",
             "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image_666787327.jpg?v=1758249553,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image_67188481.jpg?v=1758249593,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image_6489327.jpg?v=1758249555,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2634.jpg?v=1758249604"
           }
+        },
+        "item_YVnE46": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Olive-Crest_FullColorLogo_Tagline-HiRes.jpg",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Olive Crest Foundation",
+            "description": "<p>VISION<br/>A strong family for every child.</p><p>MISSION<br/>Olive Crest is dedicated to preventing child abuse by strengthening, equipping, and restoring children and families in crisis…“One Life at a Time.”®</p><p>OUR MODEL | CONTINUUM OF CARE<br/>Olive Crest transforms the lives of children and families in crisis through the healing power of God, family, and community.</p>",
+            "button_text": "Visit olivecrest.org",
+            "button_link": "https://www.olivecrest.org/",
+            "images": ""
+          }
         }
       },
       "block_order": [
@@ -367,7 +380,8 @@
         "item_bEG3qz",
         "item_Q466Px",
         "item_bYhUB3",
-        "item_BnVF9B"
+        "item_BnVF9B",
+        "item_YVnE46"
       ],
       "name": "Page GiveMor",
       "settings": {}
