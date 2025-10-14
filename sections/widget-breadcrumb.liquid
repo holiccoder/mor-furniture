@@ -24,7 +24,7 @@
           {% endif %}
 
           <span class="breadcrumb__divider" aria-hidden="true">></span>
-          <span>{{ product.title }}</span>
+          <span class="breadcrumb__title">{{ product.title }}</span>
 
           {% if product.tags.first != null %}
             <span>/ {{ product.tags.first }}</span>
@@ -67,7 +67,7 @@
               <path d="M1.5 1.25L5.25 5L1.5 8.75" stroke="#434341" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </span>
-          <span>{{ page.title }}</span>
+          <span class="breadcrumb__title">{{ page.title }}</span>
 
         {% elsif template.name == 'search' %}
           <span class="breadcrumb__divider" aria-hidden="true">
@@ -83,7 +83,7 @@
               <path d="M1.5 1.25L5.25 5L1.5 8.75" stroke="#434341" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </span>
-          <span>{{ section.settings.text }}</span>
+          <span class="breadcrumb__title">{{ section.settings.text }}</span>
         {% endif %}
       </nav>
     {% endunless %}
@@ -115,7 +115,8 @@
         display: flex;
         align-items: center;
       }
-      a:last-child {
+      a:last-child,
+      .breadcrumb__title{
         color: #537075;
         font-weight: 600;
       }
