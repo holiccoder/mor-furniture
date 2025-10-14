@@ -121,7 +121,14 @@
             {{
               block.settings.main_image
               | image_url: width: 750
-              | image_tag: width: 750, loading: 'lazy', sizes: '100vw', widths: '375, 550, 750'
+              | image_tag: width: 750, loading: 'lazy', sizes: '100vw', widths: '375, 550, 750',class: "small:hide"
+            }}
+          {% endif %}
+          {% if block.settings.main_image_mobile != blank %}
+            {{
+              block.settings.main_image_mobile
+              | image_url: width: 750
+              | image_tag: width: 750, loading: 'lazy', sizes: '100vw', widths: '375, 550, 750',class: "medium:hide"
             }}
           {% endif %}
         </div>
@@ -174,6 +181,11 @@
           "type": "image_picker",
           "id": "main_image",
           "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "main_image_mobile",
+          "label": "Mobile Image"
         },
         {
           "type": "color",
