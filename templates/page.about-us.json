@@ -232,9 +232,12 @@
         "margin_bottom": 100
       }
     },
-    "17600440616a0fa094": {
-      "type": "_blocks",
-      "settings": {}
+    "collection_widget_more_explore1_YtMzba": {
+      "type": "collection-widget-more-explore1",
+      "name": "New More Explore",
+      "settings": {
+        "heading": "Discover Your Perfect Living Room"
+      }
     }
   },
   "order": [
@@ -246,6 +249,6 @@
     "about_us_image_with_text_VrDV7m",
     "about_us_card_column_UGmqQj",
     "about_us_banner_e3E63e",
-    "17600440616a0fa094"
+    "collection_widget_more_explore1_YtMzba"
   ]
 }
