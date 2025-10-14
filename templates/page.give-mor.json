@@ -513,6 +513,19 @@
             "button_link": "https://tommyslegacyinc.com/",
             "images": ""
           }
+        },
+        "item_UkriRg": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Vine-Maple-Place-LOGO_transparent_background.png",
+            "img_background": "#ffffff",
+            "area": "Washington",
+            "title": "Vine Maple Place",
+            "description": "<p>Vine Maple Place is a Christian organization that breaks the generational cycle of homelessness by working with single parents and their children.</p>",
+            "button_text": "Visit vinemapleplace.org",
+            "button_link": "https://www.vinemapleplace.org",
+            "images": ""
+          }
         }
       },
       "block_order": [
@@ -549,7 +562,8 @@
         "item_34Lrqz",
         "item_jBbfMi",
         "item_4FN773",
-        "item_6mmV7N"
+        "item_6mmV7N",
+        "item_UkriRg"
       ],
       "name": "Page GiveMor",
       "settings": {}
