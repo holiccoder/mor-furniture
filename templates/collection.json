@@ -14,7 +14,7 @@
       "name": "Breadcrumbs",
       "settings": {
         "text": "Breadcrumbs",
-        "background_color": "#f5f5f5",
+        "background_color": "rgba(0,0,0,0)",
         "margin_inline": 70
       }
     },
