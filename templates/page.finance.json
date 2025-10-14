@@ -41,7 +41,9 @@
       "name": "Delivery Banner",
       "settings": {
         "desktop_image": "shopify://shop_images/FinanceBanner_Desktop.png",
-        "mobile_image": "shopify://shop_images/FinanceBanner_Mobile_3.jpg"
+        "mobile_image": "shopify://shop_images/FinanceBanner_Mobile_3.jpg",
+        "show_overlay": false,
+        "show_mobile_overlay": false
       }
     },
     "delivery_description_VtnpR3": {
@@ -50,9 +52,7 @@
         "description_T99RCr": {
           "type": "description",
           "settings": {
-            "title": "<p>Apply for one of our special furniture financing options and take home your purchases today. At Mor Furniture for Less, our mission is to deliver high-quality furniture at affordable prices. This is our commitment to our community, and we offer exceptional promotional financing options to suit any family’s budget.<br/><br/>Great furniture, the best prices, and special financing near you – what more can you ask for? Before you know it, you’ll be home relaxing and enjoying your new furniture.</p>",
-            "size": 30,
-            "mobile_text_color": "rgba(0,0,0,0)"
+            "title": "<p>Apply for one of our special furniture financing options and take home your purchases today. At Mor Furniture for Less, our mission is to deliver high-quality furniture at affordable prices. This is our commitment to our community, and we offer exceptional promotional financing options to suit any family’s budget.<br/><br/>Great furniture, the best prices, and special financing near you – what more can you ask for? Before you know it, you’ll be home relaxing and enjoying your new furniture.</p>"
           }
         }
       },
@@ -60,12 +60,7 @@
         "description_T99RCr"
       ],
       "name": "Delivery Description",
-      "settings": {
-        "padding_top": 100,
-        "padding_bottom": 42,
-        "mobile_padding_top": 100,
-        "mobile_padding_bottom": 18
-      }
+      "settings": {}
     },
     "finance_credit_cards_section_QWfLqk": {
       "type": "finance-credit-cards-section",
@@ -73,7 +68,7 @@
         "card_VBhqLM": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/Special_furniture_financing_offers_with_Mor_Furniture_Credit_Card_by_S_2x_364a0e4d-ce65-4336-be2f-14f8ab0d2391.png",
+            "card_image": "shopify://shop_images/1_12a1b1b5-6a07-42a8-95e8-57d071e6f773.png",
             "title": "Mor Furniture Synchrony Credit Card",
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Special financing offers</li><li>Early invitations to special events & sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
@@ -89,15 +84,7 @@
       "name": "Credit Cards Section",
       "settings": {
         "is_main_page_width": false,
-        "main_title": "",
-        "main_title_size": 40,
-        "content_title_size": 28,
-        "content_title_color": "#35454e",
-        "content_subtitle_size": 18,
-        "content_text_size": 17,
-        "button_font_size": 18,
-        "button_bg_color": "#5a6e72",
-        "button_text_color": "#ffffff"
+        "main_title": ""
       }
     },
     "finance_widget_multicolumn_MAnrmY": {
@@ -151,11 +138,7 @@
         "background_style": "primary",
         "color_scheme": "",
         "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "mobile_padding_top": 36,
-        "mobile_padding_bottom": 36
+        "swipe_on_mobile": false
       }
     },
     "finance_table_PbHXGg": {
@@ -184,7 +167,7 @@
         "card_LWeY8t": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/morfurniture_creditcard.jpg",
+            "card_image": "shopify://shop_images/2_708070ed-d23d-4b49-82b2-d8d9987a1e94.png",
             "title": "Mor Furniture Silver Card",
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony or the Mor Furniture for Less Credit Card</li></ul>",
@@ -202,7 +185,7 @@
         "card_jeQXYQ": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/morfurniture_creditcard.jpg",
+            "card_image": "shopify://shop_images/2_708070ed-d23d-4b49-82b2-d8d9987a1e94.png",
             "title": "American First Finance Card",
             "subtitle": "Financing options regardless of credit",
             "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 day payment options</li></ul>",
@@ -226,14 +209,7 @@
       "settings": {
         "is_main_page_width": true,
         "main_title": "Less than perfect credit? No worries.",
-        "main_title_size": 40,
-        "content_title_size": 28,
-        "content_title_color": "#35454e",
-        "content_subtitle_size": 18,
-        "content_text_size": 16,
-        "button_font_size": 18,
-        "button_bg_color": "#222222",
-        "button_text_color": "#ffffff"
+        "content_title_size": 28
       }
     },
     "finance_tab_JdqdH6": {
