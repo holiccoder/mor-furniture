@@ -323,21 +323,21 @@
         "heading_w7kmmd": {
           "type": "heading",
           "settings": {
-            "heading": "Oracle",
+            "heading": "Bermuda",
             "heading_size": "h1"
           }
         },
         "text_Fn4RFy": {
           "type": "text",
           "settings": {
-            "text": "<p>With sleek and modern styling, this collectionis perfect for contemporary homes.</p>",
+            "text": "<p>Overstuffed and full of comfort, the Bermuda collection is where you'll want to rest your head.</p>",
             "text_style": "body"
           }
         },
         "button_Tt9WBU": {
           "type": "button",
           "settings": {
-            "button_label": "Learn More",
+            "button_label": "Shop Bermuda",
             "button_link": "shopify://collections/2607-living-room",
             "button_style_secondary": false
           }
@@ -348,7 +348,7 @@
         "text_Fn4RFy",
         "button_Tt9WBU"
       ],
-      "name": "CollectionImageWithText",
+      "name": "Bermuda",
       "settings": {
         "full_width": true,
         "link_to_sub_nav": "",
