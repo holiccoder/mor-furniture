@@ -96,7 +96,7 @@
             "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
             "title": "Living Room",
             "url": "shopify://collections/living-room",
-            "label_text": "UP TO 30% OFF**"
+            "label_text": ""
           }
         },
         "item_GaJKUw": {
@@ -261,7 +261,7 @@
         "heading": "Shop Bestsellers",
         "heading_size": 34,
         "button_label": "View All",
-        "button_url": ""
+        "button_url": "shopify://collections/living-room-sofas"
       }
     },
     "widget_arrivals_zKXiGb": {
@@ -652,7 +652,7 @@
           "settings": {
             "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
             "brand_logo": "shopify://shop_images/9_logoSleepMor.png",
-            "url": ""
+            "url": "shopify://pages/sleepmor"
           }
         },
         "item_zBjKcX": {
@@ -661,7 +661,7 @@
           "settings": {
             "image": "shopify://shop_images/Mlily_Homepage_Desktop.jpg",
             "brand_logo": "shopify://shop_images/9_logoMlily_05b2148a-230a-4c50-8289-54f844b59517.png",
-            "url": ""
+            "url": "shopify://pages/mlily-mattresses"
           }
         },
         "item_8KxtDA": {
@@ -670,7 +670,7 @@
           "settings": {
             "image": "shopify://shop_images/Tempur_Homepage_Desktop.jpg",
             "brand_logo": "shopify://shop_images/9_logoTempur_a89eab8e-fb9e-4134-a8c5-5c1a42fbfb05.png",
-            "url": ""
+            "url": "shopify://pages/tempur-pedic-mattresses"
           }
         },
         "item_w3nNmC": {
@@ -679,7 +679,7 @@
           "settings": {
             "image": "shopify://shop_images/Sealy_Homepage_Desktop_d6efdf55-c494-4800-981d-ff4c2c9c1aed.jpg",
             "brand_logo": "shopify://shop_images/9_logoSealy.png",
-            "url": ""
+            "url": "shopify://pages/sealy-mattresses"
           }
         },
         "item_fm6RXh": {
