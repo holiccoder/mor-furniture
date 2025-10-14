@@ -2,12 +2,6 @@
         .delivery-description-section {
           position: relative;
         }
-        /* #delivery-description-section-{{ section.id }}.delivery-description-section.padding-top-{{ section.settings.padding_top }} {
-          padding-top: {{ section.settings.padding_top }}px;
-        }
-        #delivery-description-section-{{ section.id }}.delivery-description-section.padding-bottom-{{ section.settings.padding_bottom }} {
-          padding-bottom: {{ section.settings.padding_bottom }}px;
-        } */
         .delivery-description-section p {
           margin: 0;
         }
@@ -41,12 +35,6 @@
           font-size: 14px;
         }
         @media (max-width: 768px) {
-          /* #delivery-description-section-{{ section.id }}.delivery-description-section.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
-            padding-top: {{ section.settings.mobile_padding_top }}px;
-          }
-          #delivery-description-section-{{ section.id }}.delivery-description-section.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
-            padding-bottom: {{ section.settings.mobile_padding_bottom }}px;
-          } */
           .delivery-description-heading {
             font-size: 28px;
             margin-bottom: 24px;
@@ -90,44 +78,7 @@
 {
   "name": "Delivery Description",
   "class": "section",
-  "settings": [
-    {
-      "type": "range",
-      "id": "padding_top",
-      "label": "Padding Top",
-      "min": 0,
-      "step": 10,
-      "max": 150,
-      "default": 0
-    },
-    {
-      "type": "range",
-      "id": "padding_bottom",
-      "label": "Padding Bottom",
-      "min": 0,
-      "max": 150,
-      "step": 10,
-      "default": 0
-    },
-    {
-      "type": "range",
-      "id": "mobile_padding_top",
-      "label": "Mobile Padding Top",
-      "min": 0,
-      "max": 150,
-      "step": 10,
-      "default": 0
-    },
-    {
-      "type": "range",
-      "id": "mobile_padding_bottom",
-      "label": "Mobile Padding Bottom",
-      "min": 0,
-      "max": 150,
-      "step": 10,
-      "default": 0
-    }
-  ],
+  "settings": [],
   "blocks": [
     {
       "type": "heading",

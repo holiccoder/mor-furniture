@@ -55,6 +55,8 @@
     }
     .delivery-banner__mobile-image {
       height: 540px;
+      background: rgba(0, 0, 0, 0.40);
+      mix-blend-mode: multiply;
     }
     .delivery-banner__content .delivery-banner__title {
       font-size: 46px;
@@ -113,6 +115,7 @@
 {% schema %}
 {
   "name": "Delivery Banner",
+  "class": "section",
   "settings": [
     {
       "type": "image_picker",
