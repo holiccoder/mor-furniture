@@ -195,7 +195,7 @@
         "desktop_image_UgejFg": {
           "type": "desktop_image",
           "settings": {
-            "image": "shopify://shop_images/bac7ea44d850927b3306460d88c43b4380ed630e_1.jpg",
+            "image": "shopify://shop_images/dining_mobilebanner.jpg",
             "link": ""
           }
         },
@@ -322,6 +322,8 @@
           "disabled": true,
           "settings": {
             "review_data": "sample_data",
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget",
             "max_width": 1200
           }
         },
@@ -466,6 +468,7 @@
       "settings": {
         "link_to_sub_nav": "",
         "link_to_tab": "Q_A",
+        "faq_nav_id": "",
         "caption": "",
         "heading": "",
         "heading_size": "h1",
