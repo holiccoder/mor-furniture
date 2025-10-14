@@ -222,7 +222,7 @@
           "settings": {
             "title": "Beds",
             "image": "shopify://shop_images/Naialyn_Bookcase_Bed_w_Storage_in_Gray_Front_bedroom.png",
-            "url": ""
+            "url": "shopify://collections/bedroom-beds"
           }
         },
         "category_GrFyKx": {
@@ -230,7 +230,7 @@
           "settings": {
             "title": "Nightstands & Bedside Tables",
             "image": "shopify://shop_images/MARIANA_NIGHTSTAND_5_Bedroom.png",
-            "url": ""
+            "url": "shopify://collections/bedroom-nightstands-bedside-tables"
           }
         },
         "category_FQVLab": {
