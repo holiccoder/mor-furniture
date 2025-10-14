@@ -411,6 +411,7 @@
         "item_azganb",
         "item_LkcwMb"
       ],
+      "disabled": true,
       "name": "New More Explore",
       "settings": {
         "heading": "Shop Your Perfect Dining Room"
@@ -551,6 +552,7 @@
     },
     "collection_product_gallery_Ji79GT": {
       "type": "collection-product-gallery",
+      "disabled": true,
       "name": "Best Sellers",
       "settings": {
         "title": "Shop Best Sellers",
