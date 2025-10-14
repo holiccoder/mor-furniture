@@ -182,7 +182,7 @@
         "heading_CdHcjk": {
           "type": "heading",
           "settings": {
-            "heading": "Bedroom",
+            "heading": "Office & Entertainment",
             "heading_size": 58,
             "mobile_heading_size": 46
           }
@@ -347,7 +347,8 @@
           "settings": {
             "image": "shopify://shop_images/beds_c57b210a-9511-4212-9992-3c27380713f2.jpg",
             "title": "Beds",
-            "url": "shopify://collections/living-room-sofas"
+            "url": "shopify://collections/living-room-sofas",
+            "title_font_weight": 600
           }
         },
         "item_VfHKGX": {
@@ -355,7 +356,8 @@
           "settings": {
             "image": "shopify://shop_images/nightstands.jpg",
             "title": "Nightstands & Bedside Tables",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_aiBD3Y": {
@@ -363,7 +365,8 @@
           "settings": {
             "image": "shopify://shop_images/dress_mirrors.jpg",
             "title": "Dressers & Mirrors",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_azganb": {
@@ -371,7 +374,8 @@
           "settings": {
             "image": "shopify://shop_images/chests.jpg",
             "title": "Armoires & Chests",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_ExCkiU": {
@@ -379,7 +383,8 @@
           "settings": {
             "image": "shopify://shop_images/bedsets.jpg",
             "title": "Beds Sets",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_LkcwMb": {
@@ -387,7 +392,8 @@
           "settings": {
             "image": "shopify://shop_images/kidsbedroom.jpg",
             "title": "Kids Bedroom",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         }
       },
@@ -1042,7 +1048,8 @@
           "settings": {
             "image": "shopify://shop_images/Rectangle_4.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_rNPNQW": {
@@ -1050,7 +1057,8 @@
           "settings": {
             "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_mxitLj": {
@@ -1058,7 +1066,8 @@
           "settings": {
             "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_nCcYkp": {
@@ -1066,7 +1075,8 @@
           "settings": {
             "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_PUJjMe": {
@@ -1074,7 +1084,8 @@
           "settings": {
             "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_gt87hB": {
@@ -1082,7 +1093,8 @@
           "settings": {
             "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         }
       },
