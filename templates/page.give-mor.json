@@ -18,16 +18,16 @@
         "padding_bottom": 28
       }
     },
-    "delivery_banner_8VRimA": {
-      "type": "delivery-banner",
+    "give_mor_banner_mJhMEd": {
+      "type": "give-mor-banner",
       "blocks": {
-        "heading_JFYbFc": {
+        "heading_UPbLxG": {
           "type": "heading",
           "settings": {
             "title": "Mor Gives Back to the Community"
           }
         },
-        "subtitle_pAMwfK": {
+        "subtitle_pgfAi4": {
           "type": "subtitle",
           "settings": {
             "title": "Relax, get comfortable and let yourself go. Once you try one of these sofas and armchairs you won't want any others. May the style be with you!"
@@ -35,15 +35,15 @@
         }
       },
       "block_order": [
-        "heading_JFYbFc",
-        "subtitle_pAMwfK"
+        "heading_UPbLxG",
+        "subtitle_pgfAi4"
       ],
-      "name": "Delivery Banner",
+      "name": "Give Mor Banner",
       "settings": {
-        "desktop_image": "shopify://shop_images/Mattress_Contribution_Mor_Furniture_for_Less_9_c1547787-077c-4a44-9d0c-c9f4a14f20e4.png",
-        "mobile_image": "shopify://shop_images/Mattress_Contribution_Mor_Furniture_for_Less_9.png",
+        "desktop_image": "shopify://shop_images/Mattress_Contribution_Mor_Furniture_for_Less_9_1612059c-3dfc-42cc-af6d-d2df5afe6e8d.png",
+        "mobile_image": "shopify://shop_images/Mask_group_3.png",
         "show_overlay": false,
-        "show_mobile_overlay": true
+        "show_mobile_overlay": false
       }
     },
     "delivery_description_kY9J9J": {
@@ -622,7 +622,7 @@
   },
   "order": [
     "main",
-    "delivery_banner_8VRimA",
+    "give_mor_banner_mJhMEd",
     "delivery_description_kY9J9J",
     "page_givemor_p3FF3r",
     "page_givemor_footer_nLxEn8"
