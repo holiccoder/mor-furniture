@@ -221,7 +221,7 @@
           "type": "category",
           "settings": {
             "title": "Entertainment Centers",
-            "image": "shopify://shop_images/Naialyn_Bookcase_Bed_w_Storage_in_Gray_Front_bedroom.png",
+            "image": "shopify://shop_images/Altamonte_4_Piece_Entertainment_Media_Center_in_Black_Angle_office_entertainment.png",
             "url": ""
           }
         },
@@ -405,6 +405,7 @@
         "item_ExCkiU",
         "item_LkcwMb"
       ],
+      "disabled": true,
       "name": "Shop Your Perfect Bedroom",
       "settings": {
         "heading": "Shop Your Perfect Bedroom"
