@@ -244,14 +244,14 @@
         "item_TWeynC": {
           "type": "item",
           "settings": {
-            "main_image": "shopify://shop_images/haven-logo-3.png",
+            "main_image": "shopify://shop_images/HFSD_Logo_Digital_600_600.png",
             "img_background": "#ffffff",
-            "area": "New Mexico",
-            "title": "Haven House",
-            "description": "<p>Help domestic violence victims gain immediate safety plus the knowledge, skills and resources to succeed in lives free of violence.</p>",
-            "button_text": "Visit havenhouseinc.org",
-            "button_link": "https://www.havenhouseinc.org",
-            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/one.jpg?v=1758249552,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/two.jpg?v=1758249556,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/four.jpg?v=1758249565,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/three.jpg?v=1758249556"
+            "area": "California",
+            "title": "Hope for San Diego",
+            "description": "<p>We know that you care about the poor and marginalized in our community – those who are in most need of help. Children abandoned to foster care, women trafficked ruthlessly for sex, families living on the streets, refugees suffering from post-traumatic stress. But sometimes it’s hard to know how to help. That’s where Hope for San Diego comes in. Our vision is for all people to thrive in beautiful San Diego – even the most vulnerable and hurting.<br/>Hope for San Diego engages our community to care for and invest in our under-served neighbors. We work with trusted affiliates throughout the city, providing funding and volunteers to programs offering holistic and sustainable assistance to those most in need.</p>",
+            "button_text": "Visit hopeforsd.org",
+            "button_link": "https://hopeforsd.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image002_1_e8656ff4-3a13-4cc1-8421-89eebfb1287d.jpg?v=1760416230"
           }
         }
       },
