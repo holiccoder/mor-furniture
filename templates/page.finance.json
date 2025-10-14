@@ -40,7 +40,7 @@
       ],
       "name": "Delivery Banner",
       "settings": {
-        "desktop_image": "shopify://shop_images/FinanceBanner_Desktop.png",
+        "desktop_image": "shopify://shop_images/Mask_group_2.png",
         "mobile_image": "shopify://shop_images/Mask_group_1.png",
         "show_overlay": false,
         "show_mobile_overlay": false
