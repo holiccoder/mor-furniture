@@ -260,9 +260,9 @@
         "category_xdPzpG": {
           "type": "category",
           "settings": {
-            "title": "Office Decor",
+            "title": "Office Lighting",
             "image": "shopify://shop_images/Naareman_Tbl_Lamp.png",
-            "url": ""
+            "url": "shopify://collections/accents-lamps-lighting"
           }
         }
       },
