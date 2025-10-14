@@ -448,6 +448,19 @@
             "button_link": "https://www.ccs-soaz.org/services/detail/safe-house-domestic-violence-shelter",
             "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_6953.jpg?v=1758249549,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_6954.jpg?v=1758249549,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_6959.jpg?v=1758249549"
           }
+        },
+        "item_kEcWnV": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/SHP-Mission-Color-Black_2x_8575d1bf-c7ee-48f5-a360-8f14fc2b6f65.png",
+            "img_background": "#ffffff",
+            "area": "California,Idaho,Nevada",
+            "title": "Sleep in Heavenly Peace",
+            "description": "<p>No Kid Sleeps On The Floor In Our Town. </p><p>We believe that every child deserves to have the safety and comfort of their own bed. And we strongly believe that through the efforts of the community coming together we can end child bedlessness!</p>",
+            "button_text": "Visit ccs-soaz.org",
+            "button_link": "https://www.ccs-soaz.org/services/detail/safe-house-domestic-violence-shelter",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_6953.jpg?v=1758249549,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_6954.jpg?v=1758249549,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_6959.jpg?v=1758249549"
+          }
         }
       },
       "block_order": [
@@ -479,7 +492,8 @@
         "item_xLQQLg",
         "item_e9KnJB",
         "item_wcLz9H",
-        "item_3bzBnL"
+        "item_3bzBnL",
+        "item_kEcWnV"
       ],
       "name": "Page GiveMor",
       "settings": {}
