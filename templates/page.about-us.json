@@ -23,7 +23,7 @@
       "name": "Breadcrumbs",
       "settings": {
         "text": "Breadcrumbs",
-        "background_color": "#ffffff",
+        "background_color": "rgba(0,0,0,0)",
         "margin_inline": 70
       }
     },
