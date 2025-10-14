@@ -312,7 +312,7 @@
         "notebook_slide_gap": 16,
         "tablet_slides": 4,
         "tablet_slide_gap": 16,
-        "mobile_slides": 1.5,
+        "mobile_slides": 2,
         "mobile_slide_gap": 16
       }
     },
