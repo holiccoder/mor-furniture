@@ -11,6 +11,7 @@
   "sections": {
     "widget_breadcrumb_hLDm3K": {
       "type": "widget-breadcrumb",
+      "disabled": true,
       "name": "Breadcrumbs",
       "settings": {
         "text": "Breadcrumbs",
@@ -233,6 +234,37 @@
         "title": "Shop by Category",
         "content_align": "center",
         "mobile_per_slide": 5
+      }
+    },
+    "rich_text_UWRdfC": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_FfBLQ6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Custom Order",
+            "heading_size": "h1"
+          }
+        },
+        "text_HaRWyX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Choose your frame & fabric</p><p>The ball is in your court! These collections are completely customizable with your choice of fabrics, seat composition, and orientation so that you can get furniture that works perfectly for your home. Choose a style and make it your own with a wide variety of looks and layouts.<br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_FfBLQ6",
+        "text_HaRWyX"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 24,
+        "padding_bottom": 0
       }
     },
     "collection_image_with_text_mpLLD8": {
@@ -654,6 +686,7 @@
     "main_collection_product_grid_new1_yhAcpX",
     "newsletter_YY9XPQ",
     "collection_category_4EwbFt",
+    "rich_text_UWRdfC",
     "collection_image_with_text_mpLLD8",
     "widget_collection_product_nfKqye",
     "collection_image_with_text_wP6hJg",
