@@ -1,10 +1,10 @@
 {% style %}
-    .about-us-card-column.margin-top-{{ section.settings.margin_top }} {
+    /* .about-us-card-column.margin-top-{{ section.settings.margin_top }} {
       margin-top: {{ section.settings.margin_top }}px;
     }
     .about-us-card-column.margin-bottom-{{ section.settings.margin_bottom }} {
       margin-bottom: {{ section.settings.margin_bottom }}px;
-    }
+    } */
     .about-us-card-column__header {
       text-align: center;
       margin-bottom: 60px;
@@ -65,7 +65,7 @@
         z-index: 1;
     }
     .about-us-card-column__card-title {
-        color: #444341;
+        color: var(--Color, #434341);
         font-size: 24px;
         font-style: normal;
         font-weight: 600;
@@ -85,14 +85,13 @@
     .about-us-card-column__card-description p {
       margin: 0;
     }
-
     @media screen and (max-width: 768px) {
-      .about-us-card-column.margin-top-m-{{ section.settings.margin_top_m }} {
+      /* .about-us-card-column.margin-top-m-{{ section.settings.margin_top_m }} {
         margin-top: {{ section.settings.margin_top_m }}px;
       }
       .about-us-card-column.margin-bottom-m-{{ section.settings.margin_bottom_m }} {
         margin-bottom: {{ section.settings.margin_bottom_m }}px;
-      }
+      } */
       .about-us-card-column__header {
         margin-bottom: 40px;
       }
@@ -115,12 +114,19 @@
         height: 60px;
         font-size: 28px;
         margin-bottom: 24px;
+        line-height: 60px;
       }
       .about-us-card-column__card-title {
         font-size: 24px;
       }
       .about-us-card-column__card-description {
         font-size: 15px;
+      }
+      .about-us-card-column__card-number::after {
+        left: 18px;
+      }
+      .about-us-card-column {
+        margin-top: 100px;
       }
     }
 {% endstyle %}
@@ -157,6 +163,7 @@
 {% schema %}
 {
   "name": "AboutUs Card Column",
+  "class": "section",
   "settings": [
     {
       "type": "text",
