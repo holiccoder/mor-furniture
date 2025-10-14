@@ -98,7 +98,6 @@
 {% endstyle %}
 <section
   class="about-us-banner-section {% if section.settings.show_device == 'desktop' %}small:hide{% endif %}{% if section.settings.show_device == 'mobile' %}medium:hide{% endif %} {% if section.settings.is_full_width == false %}about-us-page-width{% endif %} {% if section.settings.full_width_on_mobile == true %}full-width-mobile{% endif %} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
-  style="margin: {{ section.settings.margin_top }}px auto {{ section.settings.margin_bottom }}px auto;"
 >
   {% if section.settings.banner_url != blank %}
     <a href="{{ section.settings.banner_url }}">
@@ -176,6 +175,7 @@
 {% schema %}
 {
   "name": "About Us Banner",
+  "class": "section",
   "settings": [
     {
       "type": "select",
