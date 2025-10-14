@@ -1,7 +1,7 @@
 {% style %}
   .page-givemor__item {
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     gap: 5.16vw;
     padding: 50px 0;
   }
@@ -47,6 +47,7 @@
     letter-spacing: 0.2px;
     display: inline-block;
     margin-bottom: 22px;
+    margin-right: 8px;
   }
   .page-givemor__item-title {
     color: var(--1, #434341);
@@ -126,7 +127,13 @@
         </div>
         <div class="page-givemor__item-content">
           {% if block.settings.area != blank %}
-            <div class="page-givemor__item-area">{{ block.settings.area }}</div>
+            {% assign ar = block.settings.area | split: ',' %}
+            <div class="page-givemor__item-areas">
+              {% for area in ar %}
+                <div class="page-givemor__item-area">{{ area }}</div>
+              {% endfor %}
+            </div>
+            {% comment %} <div class="page-givemor__item-area">{{ block.settings.area }}</div> {% endcomment %}
           {% endif %}
           {% if block.settings.title != blank %}
             <div class="page-givemor__item-title">{{ block.settings.title }}</div>
