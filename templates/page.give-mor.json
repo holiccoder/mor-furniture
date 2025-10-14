@@ -318,6 +318,19 @@
             "button_link": "https://www.lfsrm.org",
             "images": ""
           }
+        },
+        "item_bYhUB3": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Mercy_Housing_logo.png",
+            "img_background": "#ffffff",
+            "area": "Washington",
+            "title": "Mercy Housing",
+            "description": "<p>To create stable, vibrant, and healthy communities by developing, financing, and operating affordable, program-enriched housing for families, seniors, and people with special needs who lack the economic resources to access quality, safe housing opportunities.</p>",
+            "button_text": "Visit mercyhousing.org",
+            "button_link": "https://www.mercyhousing.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image001_b21c96e7-dc53-47e0-83bd-5b852839cf93.jpg?v=1760416951,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image002_2.jpg?v=1760416984"
+          }
         }
       },
       "block_order": [
@@ -339,7 +352,8 @@
         "item_hUyG4m",
         "item_BtptMh",
         "item_bEG3qz",
-        "item_Q466Px"
+        "item_Q466Px",
+        "item_bYhUB3"
       ],
       "name": "Page GiveMor",
       "settings": {}
