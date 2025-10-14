@@ -67,12 +67,7 @@
         "description_7KJpfD"
       ],
       "name": "Delivery Description",
-      "settings": {
-        "padding_top": 100,
-        "padding_bottom": 80,
-        "mobile_padding_top": 60,
-        "mobile_padding_bottom": 20
-      }
+      "settings": {}
     },
     "page_givemor_p3FF3r": {
       "type": "page-givemor",
@@ -83,10 +78,10 @@
             "main_image": "shopify://shop_images/bd7a8455395980c769da966084ab804157d21af8.png",
             "img_background": "#ffffff",
             "area": "New Mexico",
-            "title": "Afghan Society of New Mexico",
-            "description": "<p>Afghan Society of New Mexico is a non-profit organization serving Afghans who fled Afghanistan from the Taliban extremists leaving behind their homes, belongings and families.Thousands of families got settled in New Mexico.</p>",
+            "title": "Afgan Society of New Mexico",
+            "description": "<p>Afghan Society of New Mexico is a non-profit organization serving Afghans who fled Afghanistan from the Taliban extremists leaving behind their homes, belongings and families.</p><p>Thousands of families got settled in New Mexico.</p>",
             "button_text": "Visit fb.com/ASNM",
-            "button_link": "Visit fb.com/ASNM",
+            "button_link": "https://www.facebook.com/ASNM505/",
             "images": ""
           }
         },
