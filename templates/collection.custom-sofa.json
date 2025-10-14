@@ -270,7 +270,7 @@
       "settings": {
         "full_width": true,
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/1528_1.png",
+        "image": "shopify://shop_images/Desktop_LP_Oracle.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -623,7 +623,7 @@
     },
     "widget_collection_product_3kh4Kn": {
       "type": "widget-collection-product",
-      "name": "Catamaran Collection",
+      "name": "Casper Collection",
       "settings": {
         "heading": "",
         "collection": "accents-wall-art",
