@@ -5,6 +5,12 @@
     gap: 5.16vw;
     padding: 50px 0;
   }
+  .page-givemor__item:first-child {
+    padding-top: 0;
+  }
+  .page-givemor__item:last-child {
+    padding-bottom: 0;
+  }
   .page-givemor__item:not(:last-child) {
     border-bottom: 1px solid #d5d5d5;
   }
@@ -21,6 +27,8 @@
   .page-givemor__item-image img {
     width: 100%;
     height: auto;
+    max-height: 100%;
+    object-fit: cover;
   }
   .page-givemor__item-content {
     display: flex;
@@ -148,6 +156,7 @@
 {% schema %}
 {
   "name": "Page GiveMor",
+  "class": "section",
   "settings": [],
   "blocks": [
     {

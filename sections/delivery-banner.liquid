@@ -72,7 +72,7 @@
 {% endstyle %}
 <div class="delivery-banner {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
   {% if section.settings.show_overlay or section.settings.show_mobile_overlay %}
-    <div class="delivery-banner__overlay {% if section.settings.show_mobile_overlay %}medium:hide{% else %}small:hide{% endif %}">&nbsp;</div>
+    <div class="delivery-banner__overlay {% if !section.settings.show_mobile_overlay %}small:hide{% endif %} {% if !section.settings.show_overlay %}medium:hide{% endif %}">&nbsp;</div>
   {% endif %}
   <div class="delivery-banner__desktop-image {% if section.settings.mobile_image != blank %}small:hide{% endif %}">
     {% if section.settings.desktop_image != blank %}
