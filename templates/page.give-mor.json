@@ -279,6 +279,19 @@
             "button_link": "https://www.interfaithservices.org",
             "images": ""
           }
+        },
+        "item_BtptMh": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Kamalii_logo_2.jpg",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Kamali'i Foster Family Agency",
+            "description": "<p>Kamali’i Foster Family Agency is a 501(c)(3) non-profit organization providing therapeutic services to children and young adults ages 0-25 years who have been or are currently in the foster care system.  Kamali'i FFA currently provides services to foster youth in Riverside, San Diego, and San Bernardino counties with over 120 long term placements in either resource family homes or off site apartment units.  Kamali’i FFA envisions a future where families are supported in keeping children safe and healthy while empowering youth for future success.</p>",
+            "button_text": "Visit kamalii.org",
+            "button_link": "https://www.kamalii.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Kamalii_03.jpg?v=1758249563,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Kamalii_01.jpg?v=1758249551,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Kamalii_02.jpg?v=1758249552,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/087.jpg?v=1758249614"
+          }
         }
       },
       "block_order": [
@@ -297,7 +310,8 @@
         "item_kQF7Fg",
         "item_TWeynC",
         "item_izi8QY",
-        "item_hUyG4m"
+        "item_hUyG4m",
+        "item_BtptMh"
       ],
       "name": "Page GiveMor",
       "settings": {}
