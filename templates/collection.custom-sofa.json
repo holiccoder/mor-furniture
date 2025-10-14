@@ -227,6 +227,7 @@
         "category_9L3YDY",
         "category_XhMLUJ"
       ],
+      "disabled": true,
       "name": "Collection Category",
       "settings": {
         "title": "Shop by Category",
@@ -254,7 +255,7 @@
         "button_DUGjic": {
           "type": "button",
           "settings": {
-            "button_label": "Learn More",
+            "button_label": "Shop Oracle",
             "button_link": "shopify://collections/2607-living-room",
             "button_style_secondary": false
           }
@@ -297,7 +298,7 @@
       "name": "Collection Products",
       "settings": {
         "heading": "",
-        "collection": "accents-wall-art",
+        "collection": "oracle-collection",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
