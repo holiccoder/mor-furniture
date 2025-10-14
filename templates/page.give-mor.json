@@ -76,6 +76,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/bd7a8455395980c769da966084ab804157d21af8.png",
+            "main_image_mobile": "shopify://shop_images/1_df3e4c7c-a33d-4db2-959f-32feab1f6e2f.png",
             "img_background": "#ffffff",
             "area": "New Mexico",
             "title": "Afgan Society of New Mexico",
@@ -89,6 +90,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/logo.jpg",
+            "main_image_mobile": "shopify://shop_images/2_eb113d3b-5485-4163-b2cd-ba81da17ea01.png",
             "img_background": "#ffffff",
             "area": "New Mexico",
             "title": "Albuquerque Public Schools (APS) - Title I Homeless Project",
@@ -102,6 +104,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/AlphaProject_Logo.png",
+            "main_image_mobile": "shopify://shop_images/3.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "Alpha Project - Where Miracles Happen!",
@@ -114,7 +117,8 @@
         "item_7MbUD7": {
           "type": "item",
           "settings": {
-            "main_image": "shopify://shop_images/EVItAkMVt.png",
+            "main_image": "shopify://shop_images/4.png",
+            "main_image_mobile": "shopify://shop_images/4.png",
             "img_background": "#ffffff",
             "area": "Nevada",
             "title": "Awaken Justice",
@@ -128,6 +132,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Logo_1.jpg",
+            "main_image_mobile": "shopify://shop_images/5.png",
             "img_background": "#ffffff",
             "area": "New Mexico",
             "title": "Beds4Kidz",
@@ -141,6 +146,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/logo2.png",
+            "main_image_mobile": "shopify://shop_images/6.png",
             "img_background": "#ffffff",
             "area": "Washington",
             "title": "Bridge Disability Ministries",
@@ -154,6 +160,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/DGM_full_yellow_on_blue.png",
+            "main_image_mobile": "shopify://shop_images/7_712151fe-1840-4688-8277-27bc937f26f5.png",
             "img_background": "#0c2340",
             "area": "Oregon",
             "title": "Do Good Multnomah",
@@ -167,6 +174,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Logo_Stacked.png",
+            "main_image_mobile": "shopify://shop_images/36_073436be-404f-4318-b682-2f1c0fe5159b.png",
             "img_background": "#ffffff",
             "area": "Arizona",
             "title": "Furnishing Dignity",
@@ -180,6 +188,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Furnishing_Dignity.jpg",
+            "main_image_mobile": "shopify://shop_images/8_7203c3e9-d118-4aae-9ed4-36eb9228a7e6.png",
             "img_background": "#ffffff",
             "area": "New Mexico",
             "title": "Enlace Comunitario",
@@ -193,6 +202,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Larkspur_Church_logo.jpg",
+            "main_image_mobile": "shopify://shop_images/9.png",
             "img_background": "#ffffff",
             "area": "Arizona",
             "title": "Gilbert Dominguez (via Larkspur Christian Church)",
@@ -206,6 +216,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/logo.webp",
+            "main_image_mobile": "shopify://shop_images/10.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "The Grandparents Connection",
@@ -219,6 +230,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/H3S.jpg",
+            "main_image_mobile": "shopify://shop_images/11.png",
             "img_background": "#ffffff",
             "area": "Oregon",
             "title": "H3S Health, Housing & Human Services - Clackamas County",
@@ -232,6 +244,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/haven-logo-3.png",
+            "main_image_mobile": "shopify://shop_images/12.png",
             "img_background": "#ffffff",
             "area": "New Mexico",
             "title": "Haven House",
@@ -245,6 +258,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/HFSD_Logo_Digital_600_600.png",
+            "main_image_mobile": "shopify://shop_images/13.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "Hope for San Diego",
@@ -258,6 +272,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Logo_National_Tag_Vertical_FullColor.png",
+            "main_image_mobile": "shopify://shop_images/14.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "Humble Design",
@@ -271,6 +286,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Interfaith_Logo_2.png",
+            "main_image_mobile": "shopify://shop_images/15.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "Interfaith Community Services",
@@ -284,6 +300,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Kamalii_logo_2.jpg",
+            "main_image_mobile": "shopify://shop_images/16.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "Kamali'i Foster Family Agency",
@@ -297,6 +314,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/KTGrace-logo.png",
+            "main_image_mobile": "shopify://shop_images/17.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "KTGrace Foundation",
@@ -310,6 +328,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Main_Logo_Orange_Rocky_Mountains_Horizontal.jpg",
+            "main_image_mobile": "shopify://shop_images/18.png",
             "img_background": "#ffffff",
             "area": "New Mexico",
             "title": "Lutheran Family Services Rocky Mountains",
@@ -323,6 +342,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Mercy_Housing_logo.png",
+            "main_image_mobile": "shopify://shop_images/19.png",
             "img_background": "#ffffff",
             "area": "Washington",
             "title": "Mercy Housing",
@@ -336,6 +356,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/NU-WAY_LOGO-snd.png",
+            "main_image_mobile": "shopify://shop_images/20.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "Nu-Way Ministry",
@@ -349,6 +370,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Olive-Crest_FullColorLogo_Tagline-HiRes.jpg",
+            "main_image_mobile": "shopify://shop_images/21.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "Olive Crest Foundation",
@@ -362,6 +384,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Key_Logo_-_Official_New_with_Seal.png",
+            "main_image_mobile": "shopify://shop_images/22_bf35761a-2854-422c-b8e4-5531a8355514.png",
             "img_background": "#ffffff",
             "area": "Nevada",
             "title": "Our Place",
@@ -375,6 +398,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Pamoja_logo_2.png",
+            "main_image_mobile": "shopify://shop_images/23_1445ea86-03a8-4868-8669-4eabb03cf6cf.png",
             "img_background": "#ffffff",
             "area": "Oregon",
             "title": "Pamoja House International",
@@ -388,6 +412,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/thumbnail_Path_of_Life_Logo_Transparent_Blue_Green.png",
+            "main_image_mobile": "shopify://shop_images/24_a462280a-0d38-4bbf-8798-26b0f5d33422.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "Path of Life Ministries",
@@ -401,6 +426,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/SampleLogoREDTEST.png",
+            "main_image_mobile": "shopify://shop_images/25_fd207f89-7542-4527-bbd4-2679d9e41932.png",
             "img_background": "#ffffff",
             "area": "New Mexico",
             "title": "Pine Hill Dormitory",
@@ -414,6 +440,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/PT-LOGO-hands-091420.png",
+            "main_image_mobile": "shopify://shop_images/26_456d493b-2731-45bf-8762-17647e9cf9a4.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "Project T.O.U.C.H.",
@@ -427,6 +454,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/logo.png",
+            "main_image_mobile": "shopify://shop_images/27.png",
             "img_background": "#ffffff",
             "area": "Oregon",
             "title": "Roosevelt High School - Social Work Team",
@@ -440,6 +468,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/CCS_of_SAZ_inc_logo_pms_287_copy_2.jpg",
+            "main_image_mobile": "shopify://shop_images/27_9f5f4e09-a244-4afe-84ed-35fc10740455.png",
             "img_background": "#ffffff",
             "area": "Arizona",
             "title": "Safe House Yuma - Catholic Community Services",
@@ -453,6 +482,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/SHP-Mission-Color-Black_2x_8575d1bf-c7ee-48f5-a360-8f14fc2b6f65.png",
+            "main_image_mobile": "shopify://shop_images/28.png",
             "img_background": "#ffffff",
             "area": "California,Idaho,Nevada",
             "title": "Sleep in Heavenly Peace",
@@ -466,6 +496,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/State-Heart-Recovery-MasterLogo-Combo.png",
+            "main_image_mobile": "shopify://shop_images/29_c172ce15-5372-489f-94e2-e3cd8841bc99.png",
             "img_background": "#005982",
             "area": "New Mexico",
             "title": "State of the Heart Recovery",
@@ -479,6 +510,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/TJ_Logo.png",
+            "main_image_mobile": "shopify://shop_images/30.png",
             "img_background": "#ffffff",
             "area": "Oregon",
             "title": "Todos Juntos",
@@ -492,6 +524,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Tommys_Legacy_Logo.jpg",
+            "main_image_mobile": "shopify://shop_images/31_77a575eb-d746-45ba-a743-f2f9d6ebcf36.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "Tommy's Legacy Inc.",
@@ -505,6 +538,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Logo-Small.png",
+            "main_image_mobile": "shopify://shop_images/32.png",
             "img_background": "#ffffff",
             "area": "Oregon",
             "title": "Touch 1 Life",
@@ -518,6 +552,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Vine-Maple-Place-LOGO_transparent_background.png",
+            "main_image_mobile": "shopify://shop_images/33_8ac95566-5c48-4658-9327-7824a7d6ddb3.png",
             "img_background": "#ffffff",
             "area": "Washington",
             "title": "Vine Maple Place",
@@ -531,6 +566,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/WFFS_Master_Logo_2019.png",
+            "main_image_mobile": "shopify://shop_images/34_4df06fc9-ab91-4b8a-8d5f-a744d7fa0e47.png",
             "img_background": "#ffffff",
             "area": "California",
             "title": "Warrior Foundation Freedom Station",
@@ -544,6 +580,7 @@
           "type": "item",
           "settings": {
             "main_image": "shopify://shop_images/Youth-Era.png",
+            "main_image_mobile": "shopify://shop_images/35_9be82331-6399-4b47-9a32-4e11677c0b53.png",
             "img_background": "#ffffff",
             "area": "Oregon",
             "title": "Youth Era",
