@@ -383,6 +383,19 @@
             "button_link": "https://pamojahouse.org/",
             "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_07.jpg?v=1758249589,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_02.jpg?v=1758249616,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_05.jpg?v=1758249619,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_01.jpg?v=1758249615"
           }
+        },
+        "item_XmCT79": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/thumbnail_Path_of_Life_Logo_Transparent_Blue_Green.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Path of Life Ministries",
+            "description": "<p>To help people become productive in life by addressing barriers of dysfunction through the process of rescuing, restoring, and rebuilding lives.</p>",
+            "button_text": "Visit thepathoflife.com",
+            "button_link": "https://www.thepathoflife.com/",
+            "images": ""
+          }
         }
       },
       "block_order": [
@@ -409,7 +422,8 @@
         "item_BnVF9B",
         "item_YVnE46",
         "item_8Dp98A",
-        "item_iiFbxX"
+        "item_iiFbxX",
+        "item_XmCT79"
       ],
       "name": "Page GiveMor",
       "settings": {}
