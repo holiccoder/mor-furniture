@@ -163,6 +163,19 @@
             "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image003_917f8b67-784d-4db7-beba-888f157391b0.jpg?v=1760414995,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image002_80a0fdaa-b080-4451-b1af-cfb4e2578ec5.jpg?v=1760414996"
           }
         },
+        "item_jkfgyn": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Logo_Stacked.png",
+            "img_background": "#ffffff",
+            "area": "New Mexico",
+            "title": "Enlace Comunitario",
+            "description": "<p>Enlace Comunitario transforms the lives of individuals and their families experiencing domestic violence by working to decrease gender inequity and intimate partner violence in the Latino immigrant community in Central New Mexico.</p>",
+            "button_text": "Visit enlacenm.org",
+            "button_link": "https://www.enlacenm.org",
+            "images": ""
+          }
+        },
         "item_GrUi8a": {
           "type": "item",
           "settings": {
@@ -198,6 +211,7 @@
         "item_MhKJ3p",
         "item_9VXVPC",
         "item_iW9gdr",
+        "item_jkfgyn",
         "item_GrUi8a",
         "item_Lkr9yA"
       ],
