@@ -50,7 +50,7 @@
       "name": "Delivery Banner",
       "settings": {
         "desktop_image": "shopify://shop_images/Vector_2.png",
-        "mobile_image": "shopify://shop_images/30f025949ff2f0eb330e156d1d214e4045a6a2db.png",
+        "mobile_image": "shopify://shop_images/Vector_3.png",
         "show_overlay": false,
         "show_mobile_overlay": true
       }
