@@ -14,7 +14,7 @@
       "name": "Breadcrumbs",
       "settings": {
         "text": "Breadcrumbs",
-        "background_color": "#f5f5f5",
+        "background_color": "rgba(0,0,0,0)",
         "margin_inline": 70
       }
     },
@@ -298,6 +298,10 @@
       "settings": {
         "heading": "",
         "collection": "living-room-sofa-loveseat-sets",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "",
         "desktop_slides": 4,
@@ -376,6 +380,10 @@
       "settings": {
         "heading": "",
         "collection": "living-room-sofa-loveseat-sets",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "",
         "desktop_slides": 4,
@@ -454,6 +462,10 @@
       "settings": {
         "heading": "",
         "collection": "living-room-sofa-loveseat-sets",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "",
         "desktop_slides": 4,
@@ -532,6 +544,10 @@
       "settings": {
         "heading": "",
         "collection": "living-room-sofa-loveseat-sets",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "",
         "desktop_slides": 4,
