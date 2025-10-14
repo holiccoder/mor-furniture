@@ -174,7 +174,7 @@
             "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/about-us\" title=\"About Us\">Here</a>.</p>",
             "button_label1": "Manage Account",
             "button_url1": "",
-            "button_bg_color1": "#35454e",
+            "button_bg_color1": "#537075",
             "button_text_color1": "#ffffff",
             "button_label2": "",
             "button_url2": "",
@@ -196,7 +196,7 @@
             "button_text_color1": "#434341",
             "button_label2": "Apply",
             "button_url2": "",
-            "button_bg_color2": "#35454e",
+            "button_bg_color2": "#537075",
             "button_text_color2": "#ffffff"
           }
         }
