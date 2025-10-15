@@ -394,7 +394,7 @@
           "settings": {
             "image": "shopify://shop_images/collection_sectionals.jpg",
             "title": "Sectionals",
-            "url": "",
+            "url": "shopify://collections/sectional-sofas",
             "title_font_weight": 600
           }
         },

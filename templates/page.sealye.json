@@ -61,8 +61,8 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "banner_image": "shopify://shop_images/2x_4bf0e70b-00bd-4b95-bdb2-77b860f28cf1.png",
-        "mobile_banner_image": "shopify://shop_images/2x_4bf0e70b-00bd-4b95-bdb2-77b860f28cf1.png",
+        "banner_image": "shopify://shop_images/Sealy_Hybrid_PosturepedicPlus_21SE-PLH5_SplitKing_Ease_Styled.jpg",
+        "mobile_banner_image": "shopify://shop_images/Sealy_Hybrid_PosturepedicPlus_21SE-PLH5_SplitKing_Ease_Styled.jpg",
         "banner_item-background": "",
         "banner_item-text-color": ""
       }
@@ -167,7 +167,7 @@
         "heading_6D7EWD": {
           "type": "heading",
           "settings": {
-            "heading": "RESERVE",
+            "heading": "ALBANY II",
             "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
             "heading_font_size": 50,
             "heading_size": "h1"
@@ -199,7 +199,7 @@
         "custom_class": "brand-page-width",
         "theme_color": "#1d4f91",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/2x_e0929b97-70fd-4609-acde-b3315834608b.png",
+        "image": "shopify://shop_images/Albany_Hybrid_II_Styled.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -227,7 +227,7 @@
         "heading_7NdY3q": {
           "type": "heading",
           "settings": {
-            "heading": "LUX ESTATE",
+            "heading": "BRENHAM II",
             "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
             "heading_font_size": 50,
             "heading_size": "h1"
@@ -259,7 +259,7 @@
         "custom_class": "brand-page-width",
         "theme_color": "#1d4f91",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/2x_6c27663c-9ef7-49b3-8abb-896a458b7a88.png",
+        "image": "shopify://shop_images/Brenham_Hybrid_II_Split_Styled.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -281,26 +281,26 @@
         "inline_padding_m": false
       }
     },
-    "brand_image_with_text_9epYBM": {
+    "brand_image_with_text_bjJHrY": {
       "type": "brand-image-with-text",
       "blocks": {
-        "heading_PpiD7R": {
+        "heading_NKXjc3": {
           "type": "heading",
           "settings": {
-            "heading": "ESTATE",
+            "heading": "HIGH POINT II",
             "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
             "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
-        "text_iqkHbm": {
+        "text_xfdG6P": {
           "type": "text",
           "settings": {
-            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
+            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
             "text_style": "body"
           }
         },
-        "button_W8jJij": {
+        "button_3Q34n3": {
           "type": "button",
           "settings": {
             "button_label": "shop now",
@@ -310,79 +310,19 @@
         }
       },
       "block_order": [
-        "heading_PpiD7R",
-        "text_iqkHbm",
-        "button_W8jJij"
+        "heading_NKXjc3",
+        "text_xfdG6P",
+        "button_3Q34n3"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "custom_class": "brand-page-width",
         "theme_color": "#1d4f91",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/2x_1.png",
+        "image": "shopify://shop_images/Sealy_Hybrid_PosturepedicPlus_21SE-PLH5_SplitKing_Ease_Styled_6adbc059-2dc0-4e17-bfb9-57404f1d461a.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_7B678F": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_4dJt8F": {
-          "type": "heading",
-          "settings": {
-            "heading": "STUDIO",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1"
-          }
-        },
-        "text_tDBiKX": {
-          "type": "text",
-          "settings": {
-            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_DynC3p": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_4dJt8F",
-        "text_tDBiKX",
-        "button_DynC3p"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "custom_class": "brand-page-width",
-        "theme_color": "#1d4f91",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/2x_1_fe34cb7d-33c8-4e12-8426-77b3b64efa16.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
         "desktop_content_position": "middle",
@@ -673,8 +613,7 @@
     "brand_voted_product_XtFnwT",
     "brand_image_with_text_j4ipyx",
     "brand_image_with_text_MG3TwF",
-    "brand_image_with_text_9epYBM",
-    "brand_image_with_text_7B678F",
+    "brand_image_with_text_bjJHrY",
     "brand_pay_UPiPbk",
     "brand_video_with_text_HyBYzd",
     "brand_why_sealye_AWNtxA",
