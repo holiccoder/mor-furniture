@@ -1217,7 +1217,7 @@
           "name": "Find Living Room Furniture Stores Near You",
           "settings": {
             "title": "Find Living Room Furniture Stores Near You",
-            "body": "<p>\"Where is the best living room furniture store near me?\" This is a question we hear West Coast residents ask regularly. Mor Furniture for Less has more than 30 showrooms and warehouses throughout seven states, making it easy to shop living room furniture near you. <a href=\"https://www.morfurniture.com/storelocator\" target=\"_blank\">Find a store </a>today. Visit your local Mor Furniture for Less showroom or shop our collection of living room furniture online to transform the look and feel of your space.</p>"
+            "body": "<p>\"Where is the best living room furniture store near me?\" This is a question we hear West Coast residents ask regularly. Mor Furniture for Less has more than 30 showrooms and warehouses throughout seven states, making it easy to shop living room furniture near you. <a href=\"/pages/store-locator\" target=\"_blank\" title=\"Store Locator\">Find a store </a>today. Visit your local Mor Furniture for Less showroom or shop our collection of living room furniture online to transform the look and feel of your space.</p>"
           }
         }
       },
