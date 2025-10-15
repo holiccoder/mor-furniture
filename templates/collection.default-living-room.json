@@ -842,7 +842,7 @@
         "button_T6WyA4"
       ],
       "disabled": true,
-      "name": "CollectionImageWithText",
+      "name": "Shop by Catagory",
       "settings": {
         "full_width": false,
         "link_to_sub_nav": "",
@@ -978,7 +978,7 @@
         "item_ymcUxG",
         "item_iiVAFP"
       ],
-      "name": "Limited Time Sales",
+      "name": "More Options By Collection",
       "settings": {
         "heading": "More Options By Collection",
         "color_scheme": ""
