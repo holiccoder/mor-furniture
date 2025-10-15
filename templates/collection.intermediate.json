@@ -113,14 +113,14 @@
           "type": "item",
           "settings": {
             "text": "Beds",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/beds"
           }
         },
         "item_XfRnag": {
           "type": "item",
           "settings": {
-            "text": "Mattress",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "text": "Mattresses",
+            "url": "shopify://collections/mattresses-1"
           }
         },
         "item_8qXNK6": {
