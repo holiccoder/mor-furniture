@@ -528,14 +528,6 @@
             "title": "Kids Bedroom",
             "url": "shopify://collections/kids-bedroom-sets-bunk-beds"
           }
-        },
-        "item_rnQRFa": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Outdoor_Desktop.jpg",
-            "title": "Outdoor",
-            "url": "shopify://collections/outdoor-furniture"
-          }
         }
       },
       "block_order": [
@@ -545,8 +537,7 @@
         "item_3zgC8R",
         "item_VH8Nae",
         "item_X9jLnh",
-        "item_6yjQUt",
-        "item_rnQRFa"
+        "item_6yjQUt"
       ],
       "settings": {
         "heading": "More to Explore"
