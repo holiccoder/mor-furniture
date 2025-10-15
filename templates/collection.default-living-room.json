@@ -456,7 +456,7 @@
         "button_GBKHBA": {
           "type": "button",
           "settings": {
-            "button_text": "Shop Sofas",
+            "button_text": "Shop Sofas with Features",
             "button_link": ""
           }
         }
@@ -466,7 +466,7 @@
         "subtitle_Vcmex4",
         "button_GBKHBA"
       ],
-      "name": "New Collection Banner",
+      "name": "More Than Just a Sofa",
       "settings": {
         "full_width": false,
         "image": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
