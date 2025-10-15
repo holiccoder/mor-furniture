@@ -373,16 +373,17 @@
           "name": "Coffee Tables",
           "settings": {
             "image": "shopify://shop_images/collection_table.jpg",
-            "title": "Coffee Tables",
+            "title": "Coffee & End Tables",
             "url": "shopify://collections/coffee-tables",
             "title_font_weight": 600
           }
         },
         "item_aiBD3Y": {
           "type": "item",
+          "name": "Decor",
           "settings": {
             "image": "shopify://shop_images/collection_lamp.jpg",
-            "title": "Lamps",
+            "title": "Lighting & Decor",
             "url": "",
             "title_font_weight": 600
           }
@@ -391,7 +392,7 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/collection_sleeper.jpg",
-            "title": "Sleeper",
+            "title": "Sleeper Sofas",
             "url": "",
             "title_font_weight": 600
           }
