@@ -177,6 +177,19 @@
         "padding_bottom": 52
       }
     },
+    "collection_banner_niwVWf": {
+      "type": "collection-banner",
+      "name": "New Collection Banner",
+      "settings": {
+        "full_width": true,
+        "image": "shopify://shop_images/image_12.png",
+        "image_mobile": "shopify://shop_images/image_12_1.png",
+        "pc_height": 565,
+        "mobile_height": 540,
+        "show_overlay": true,
+        "background_color": ""
+      }
+    },
     "collection_category_4EwbFt": {
       "type": "collection-category",
       "blocks": {
@@ -674,17 +687,6 @@
         "tablet_slide_gap": 16,
         "mobile_slides": 2,
         "mobile_slide_gap": 16
-      }
-    },
-    "collection_banner_niwVWf": {
-      "type": "collection-banner",
-      "name": "New Collection Banner",
-      "settings": {
-        "full_width": true,
-        "pc_height": 565,
-        "mobile_height": 540,
-        "show_overlay": true,
-        "background_color": ""
       }
     }
   },
