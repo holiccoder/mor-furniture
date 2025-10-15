@@ -155,7 +155,7 @@
         "voted_banner_heading": "Voted #1 Most Trusted Mattress Brand in America",
         "voted_banner_subtext": "2024 BrandSpark® American Trust Study",
         "voted_heading": "Featuring our latest cool",
-        "voted_subtext": "Featuring our latest cool",
+        "voted_subtext": "Your best rest comes from Sealy®",
         "section_background_color": "#1e4f91",
         "button_background_color": "#1e4f92",
         "subtext_color": "#dc0069"
@@ -353,20 +353,6 @@
     "image_banner_B9kVD7": {
       "type": "image-banner",
       "blocks": {
-        "heading_7PLqfU": {
-          "type": "heading",
-          "settings": {
-            "heading": "Image banner",
-            "heading_size": "h1"
-          }
-        },
-        "text_7h9hpH": {
-          "type": "text",
-          "settings": {
-            "text": "Give customers details about the banner image(s) or content on the template.",
-            "text_style": "body"
-          }
-        },
         "buttons_wYPCAi": {
           "type": "buttons",
           "settings": {
@@ -380,12 +366,11 @@
         }
       },
       "block_order": [
-        "heading_7PLqfU",
-        "text_7h9hpH",
         "buttons_wYPCAi"
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
+        "image": "shopify://shop_images/42727-01-SEA25_PP_Campaign2_EVG_Jul25_TV_Tag_A_02_THUMB_10_15_2025_7_03_58_PM.jpg",
         "image_overlay_opacity": 0,
         "image_height": "medium",
         "image_behavior": "none",
