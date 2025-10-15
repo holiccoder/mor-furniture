@@ -764,6 +764,7 @@
       "blocks": {
         "column_w3CWec": {
           "type": "column",
+          "name": "Manual Reclining",
           "settings": {
             "image": "shopify://shop_images/Diamond_Recliner_in_Gray_Angled_LivingRoom.png",
             "title": "Manual Reclining",
@@ -772,6 +773,7 @@
         },
         "column_JTbiGt": {
           "type": "column",
+          "name": "Power Reclining",
           "settings": {
             "image": "shopify://shop_images/Cortez_Power_Recliner_in_Dark_Brown_Angle_LivingRoom.png",
             "title": "Power Reclining",
@@ -780,6 +782,7 @@
         },
         "column_F67p7f": {
           "type": "column",
+          "name": "Lift Reclining",
           "settings": {
             "image": "shopify://shop_images/Hermes_Lift_Chair_in_Brown_Lift_LivingRoom.png",
             "title": "Lift Reclining",
@@ -788,10 +791,11 @@
         },
         "column_8BEPKj": {
           "type": "column",
+          "name": "All Reclining Furniture",
           "settings": {
             "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
             "title": "All Reclining Furniture",
-            "url": ""
+            "url": "shopify://collections/recliners"
           }
         }
       },
