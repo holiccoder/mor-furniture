@@ -353,8 +353,8 @@
           "name": "Sofas",
           "settings": {
             "image": "shopify://shop_images/collection_sofa.jpg",
-            "title": "Sofas",
-            "url": "shopify://collections/sofas",
+            "title": "Sofas & Couches",
+            "url": "shopify://collections/sofa-couches",
             "title_font_weight": 600
           }
         },
