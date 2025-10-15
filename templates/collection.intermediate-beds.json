@@ -95,18 +95,18 @@
     "widget_more_links_rj69gj": {
       "type": "widget-more-links",
       "blocks": {
+        "item_zaWAaW": {
+          "type": "item",
+          "settings": {
+            "text": "Sofas",
+            "url": "shopify://collections/sofas"
+          }
+        },
         "item_GfxtEQ": {
           "type": "item",
           "settings": {
             "text": "Beds",
             "url": "shopify://collections/beds"
-          }
-        },
-        "item_zaWAaW": {
-          "type": "item",
-          "settings": {
-            "text": "Sofas",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_XfRnag": {
@@ -160,8 +160,8 @@
         }
       },
       "block_order": [
-        "item_GfxtEQ",
         "item_zaWAaW",
+        "item_GfxtEQ",
         "item_XfRnag",
         "item_8qXNK6",
         "item_TkRbQx",
