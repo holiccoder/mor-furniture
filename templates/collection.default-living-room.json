@@ -652,7 +652,7 @@
           "settings": {
             "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
             "title": "Modern Farmhouse",
-            "url": "",
+            "url": "shopify://collections/modern-farmhouse",
             "label_text": ""
           }
         },
