@@ -61,8 +61,8 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "banner_image": "shopify://shop_images/Sealy_Hybrid_PosturepedicPlus_21SE-PLH5_SplitKing_Ease_Styled.jpg",
-        "mobile_banner_image": "shopify://shop_images/Sealy_Hybrid_PosturepedicPlus_21SE-PLH5_SplitKing_Ease_Styled.jpg",
+        "banner_image": "shopify://shop_images/42367-01-SEA_PP_EVG_2025_BetterSleep_Ban_Home_1920x890_A_03_10_15_2025_6_18_08_PM.jpg",
+        "mobile_banner_image": "shopify://shop_images/42367-01-SEA_PP_EVG_2025_BetterSleep_Ban_Home_1920x890_A_03_10_15_2025_6_18_08_PM.jpg",
         "banner_item-background": "",
         "banner_item-text-color": ""
       }
@@ -104,7 +104,7 @@
         "card_text_align": "center",
         "heading": "Reliable Support for Restful Sleep",
         "title_font_size": 30,
-        "description": "<p>Inspired by our pioneering work with orthopedic specialists, this is a collection 140 years in the making. Each Posturepedic® mattress features Sealy's legendary targeted support for your core and responsive coils for a satisfying night's sleep.</p>",
+        "description": "<p>Inspired by Sealy's pioneering work with orthopedic specialists, this is a collection 140 years in the making. Each Posturepedic® mattress features Sealy's legendary targeted support for your core and responsive coils for a satisfying night's sleep.</p>",
         "text_color": "#1a1b18",
         "card_background_color": "#f7f7f7",
         "columns": 3,
@@ -176,7 +176,7 @@
         "text_t9BPtr": {
           "type": "text",
           "settings": {
-            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
+            "text": "<p>The Sealy Albany II Hybrid Medium Mattress offers a balanced sleep experience that’s perfect for growing teens, guest rooms, or solo sleepers who want supportive comfort without sacrificing softness. Its hybrid design combines the contouring benefits of memory foam with the responsive support of coils, helping to relieve pressure while keeping your spine aligned.</p>",
             "text_style": "body"
           }
         },
@@ -236,7 +236,7 @@
         "text_AAYCmV": {
           "type": "text",
           "settings": {
-            "text": "<p>If you want to be your best, you have to sleep your best. That's why our signature Posturepedic®Elite collection features the best in Sealy®materials and expertise.</p>",
+            "text": "<p>When you’re strong but like things soft, the Sealy 13.5” Soft Hybrid Brenham Mattress, is for you. Made with the support of high-density coils and the softness of memory foam, it has the comfort level you are looking for. </p>",
             "text_style": "body"
           }
         },
@@ -296,7 +296,7 @@
         "text_xfdG6P": {
           "type": "text",
           "settings": {
-            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
+            "text": "<p>Enjoy a relaxed and supportive sleep on the Sealy Hybrid High Point Mattress. The modern hybrid structure of high-density coils and the softness of memory foam combine to create a comfortable mattress with firm support. This is the firm mattress of your dreams. Make your nights better and your dreams sweeter, so your days will be better. Wake up feeling your best and prepared to take on whatever the day can throw at you!</p>",
             "text_style": "body"
           }
         },
@@ -350,68 +350,56 @@
         "mobile_image": "shopify://shop_images/pay-ways.png"
       }
     },
-    "brand_video_with_text_HyBYzd": {
-      "type": "brand-video-with-text",
+    "image_banner_B9kVD7": {
+      "type": "image-banner",
       "blocks": {
-        "sub_title_CwVi8m": {
-          "type": "sub_title",
-          "settings": {
-            "sub_title": "Our Quality"
-          }
-        },
-        "heading_kqx6B8": {
+        "heading_7PLqfU": {
           "type": "heading",
           "settings": {
-            "heading": "Industry-Leading Standards",
+            "heading": "Image banner",
             "heading_size": "h1"
           }
         },
-        "text_PdEgUq": {
+        "text_7h9hpH": {
           "type": "text",
           "settings": {
-            "text": "<p>When you sleep on a Sealy®, you can be confident that it’s built to last. All our mattresses are engineered to exceed industry testing standards to ensure they’ll stand the test of time. It’s next-level support and all-over comfort, backed by quality you can trust.</p>",
+            "text": "Give customers details about the banner image(s) or content on the template.",
             "text_style": "body"
           }
         },
-        "button_6PQRef": {
-          "type": "button",
+        "buttons_wYPCAi": {
+          "type": "buttons",
           "settings": {
-            "button_label": "learn more",
-            "button_link": "",
-            "button_style_secondary": false
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
           }
         }
       },
       "block_order": [
-        "sub_title_CwVi8m",
-        "heading_kqx6B8",
-        "text_PdEgUq",
-        "button_6PQRef"
+        "heading_7PLqfU",
+        "text_7h9hpH",
+        "buttons_wYPCAi"
       ],
+      "name": "t:sections.image-banner.presets.name",
       "settings": {
-        "theme_color": "#1d4f91",
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "cover_image": "shopify://shop_images/2x_2.png",
-        "description": "",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
         "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
         "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
       }
     },
     "brand_why_sealye_AWNtxA": {
@@ -615,7 +603,7 @@
     "brand_image_with_text_MG3TwF",
     "brand_image_with_text_bjJHrY",
     "brand_pay_UPiPbk",
-    "brand_video_with_text_HyBYzd",
+    "image_banner_B9kVD7",
     "brand_why_sealye_AWNtxA",
     "brand_product_with_button_X4zje3",
     "brand_review_slider_7gaFGE",
