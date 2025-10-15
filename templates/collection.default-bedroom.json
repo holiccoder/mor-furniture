@@ -219,10 +219,11 @@
       "blocks": {
         "category_9HzhPT": {
           "type": "category",
+          "name": "Beds",
           "settings": {
             "title": "Beds",
             "image": "shopify://shop_images/Naialyn_Bookcase_Bed_w_Storage_in_Gray_Front_bedroom.png",
-            "url": "shopify://collections/bedroom-beds"
+            "url": ""
           }
         },
         "category_GrFyKx": {
