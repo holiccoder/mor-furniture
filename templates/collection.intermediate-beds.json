@@ -293,7 +293,8 @@
           "settings": {
             "image": "shopify://shop_images/Rectangle_4.png",
             "title": "Sofas",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_YhVTTw": {
@@ -301,7 +302,8 @@
           "settings": {
             "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
             "title": "Table",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_Gcacqn": {
@@ -309,7 +311,8 @@
           "settings": {
             "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
             "title": "Lamps",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_aDy7rj": {
@@ -317,7 +320,8 @@
           "settings": {
             "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
             "title": "Sleeper",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_aM4DcW": {
@@ -325,7 +329,8 @@
           "settings": {
             "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
             "title": "Sofa & Loveseat Sets",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_tmMEgV": {
@@ -333,7 +338,8 @@
           "settings": {
             "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
             "title": "Sofa and Couches",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         }
       },
@@ -345,6 +351,7 @@
         "item_aM4DcW",
         "item_tmMEgV"
       ],
+      "disabled": true,
       "name": "CollectionMore Explore",
       "settings": {
         "heading": "Discover Your Perfect Living Room",
@@ -360,8 +367,8 @@
         "content_GznB4T": {
           "type": "content",
           "settings": {
-            "title": "Get Mor from Your Home Furniture Store",
-            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.</p>"
+            "title": "",
+            "body": "<p>Mor Furniture for Less carries endless options of beds for sale — all at rock-bottom pricing. Our collection features quality beds built to last, from timeless classics to modern trends. Explore sturdy wood frames, upholstered headboards, and thoughtfully crafted designs that blend seamlessly with your décor. Whether you prefer a rustic, contemporary, or elegant look, you'll find the perfect piece to match your vision — all without breaking the bank.</p><p>At Mor Furniture for Less, we know that your bedroom is your personal retreat, and the right bed is at the heart of it all. Whether upgrading your space or furnishing a new home, we offer a wide variety of bedroom beds designed to bring comfort, style, and lasting quality into your home.</p><p>There are many types and styles of beds, whether you need to furnish a <a href=\"https://www.morfurniture.com/catalog/bedroom-kids-beds\" target=\"_self\">children's room</a> or want to create an elegant and alluring space to slumber away at the end of a long day.</p><p>We spend about a third of our day in the bedroom, so creating a bedroom you love to spend time in is paramount. That means choosing the perfect <a href=\"https://www.morfurniture.com/catalog/bedroom\" target=\"_self\">bedroom furniture</a> to instill just the right mood. Mor Furniture for Less offers a huge selection of twin, full, queen, king, and California king beds for sale in every style, including platform, storage, canopy, sleigh, panel, and more.</p><p>Transform the vibe of your bedroom by updating the most important piece of furniture in the space. Depending on what you choose, you can create a grand feeling, a <a href=\"https://www.morfurniture.com/inspiration/transform-your-bedroom-into-a-serene-retreat\" target=\"_self\">serene retreat</a>, or anything in between.</p><p>Keep reading to learn more about six different types of beds for sale at Mor Furniture for Less, plus tips for finding the best bed materials and bed frames, decorating tips for your room, and tips to consider when purchasing bedroom furniture. We also carry complete <a href=\"https://www.morfurniture.com/catalog/bedroom-furniture-sets\" target=\"_self\">bedroom sets</a> to redecorate your room with a cohesive matching style.</p>"
           }
         },
         "content_8nprHr": {
@@ -373,44 +380,50 @@
         },
         "content_MNFQbK": {
           "type": "content",
+          "name": "Explore Our Range of Bed Styles",
           "settings": {
-            "title": "Why Shop Mor Home Furniture Store",
-            "body": "<p>We find that many casual shoppers become Mor Furniture for Less customers for life after purchasing home furniture from our friendly design associates. That's because here at Mor, we present several undeniable offers. Not only do we offer traditional price matching to ensure that if the sum of your total purchase is offered for less during the 30 days after receiving your merchandise, we will issue you an in-store credit for the difference, but we also feature a Double-the-Difference Guarantee. This guarantee states that should you find an identical piece of home furniture at a local competitor for less within 30 days after receiving your merchandise, we will give you back the difference as a store credit times two. Not many furniture stores can say that.</p>"
+            "title": "Explore Our Range of Bed Styles",
+            "body": "<p>If you're looking for a bed built to last and designed to impress, our collection of quality beds combines durable materials with stylish finishes to bring lasting comfort and elegance to your bedroom. We carry styles to suit all tastes and needs. Browse the styles of beds we stock below to discover which is right for you.<br/><br/></p>"
           }
         },
         "content_W4jfdP": {
           "type": "content",
+          "name": "Canopy Beds",
           "settings": {
-            "title": "Mor Furniture Store: Warranties & Protection Plans",
-            "body": "<p>Mor Furniture Store: Warranties & Protection Plans</p>"
+            "title": "Canopy Beds",
+            "body": "<p>With draped fabric surrounding you, a canopy bed can give you extra privacy and soften the bright morning sunlight as it streams into your bedroom. Without the fabric, a canopy bed offers a sculptural silhouette and architectural drama that can suit the scale of a large or high-ceilinged bedroom. Both create an instant Sunday morning sanctuary.</p><p>Canopy beds bring a sense of elegance and romance to any space, making them ideal for creating a cozy, luxurious retreat with a dramatic focal point.</p>"
           }
         },
         "content_eWN69m": {
           "type": "content",
+          "name": "Storage Beds",
           "settings": {
-            "title": "Flexible Financing On Your West Coast Furniture",
-            "body": "<p>If you're looking into furniture leasing, be sure to check out our flexible financing options for those who qualify. Shop Mor Furniture for Less today, either in-person at one of our beautiful showrooms, outlets, or clearance centers, or browse products online from anywhere. Let's transform your house into a home.</p>"
+            "title": "Storage Beds",
+            "body": "<p>Storage beds are a great way to add extra space to a room for clothes, bedding, or miscellaneous items. Storage beds are available in every style and size, easily fitting into your room's décor while adding extra functionality. Consider a storage bed if you want to keep clutter out of sight and create more space in your bedroom.</p><p>Storage beds are a smart way to maximize your bedroom space. They're especially great for small bedrooms or shared spaces, helping you stay organized without sacrificing style or comfort.</p>"
           }
         },
         "content_ypDwgb": {
           "type": "content",
+          "name": "Platform Beds",
           "settings": {
-            "title": "Mor Furniture for Less Delivery & Pickup",
-            "body": "<p>We offer three easy ways to get your furniture:</p><ul><li>In-store pickup</li><li>Doorstep delivery</li><li>White-glove delivery</li></ul><p>When you select our white-glove option, you can schedule delivery for a day you'll be home and let us take care of all the work. We'll remove old mattresses for free, haul away packaging, and arrange your new furniture just as you wish. You can also request doorstep delivery, and our drivers will bring your purchase to your home for you to set up at whatever time works best for you.</p>"
+            "title": "Platform Beds",
+            "body": "<p>Platform beds are generally lower to the ground and do not require a box spring. The low profile gives your room the illusion of more space and allows you to use any <a href=\"https://www.morfurniture.com/catalog/mattresses\" target=\"_self\">mattress</a> you wish.</p><p>Due to their low profile, platform beds are ideal for anyone seeking a sleek, modern look with streamlined functionality.</p>"
           }
         },
         "content_ykzAxU": {
           "type": "content",
+          "name": "Panel Beds",
           "settings": {
-            "title": "Find a \"Mor Furniture Store Near Me\"",
-            "body": "<p>With nearly 40 locations throughout seven states, it's easy to find West Coast furniture at Mor Furniture for Less using our convenient store locator. Shop warehouses and showrooms in the following states:</p><ul><li>California</li><li>Washington</li><li>Oregon</li><li>Idaho</li><li>Arizona</li><li>Nevada</li><li>New Mexico</li></ul><p>You can also browse our online furniture store and order items for delivery to our covered regions. Pick from the same convenient options, including doorstep or white-glove delivery, to get your new furniture in the way that works for you.</p>"
+            "title": "Panel Beds",
+            "body": "<p>Similar to a platform bed, a panel bed has a decorated headboard and may or may not have a footboard. It differs from a platform bed in that it has side rails to hold a box spring and mattress.</p><p>Panel beds are perfect for those who love a classic, elevated look and want the added support of a box spring for a more traditional sleep experience.</p>"
           }
         },
         "content_z9wzEz": {
           "type": "content",
+          "name": "Sleigh Beds",
           "settings": {
-            "title": "Washington",
-            "body": "<p>Mor Furniture for Less is proud to offer rock-bottom prices year-round with our double-the-difference guarantee*. However, that doesn't stop us from regularly running show-stopping doorbuster deals! Find special discounts on holiday weekends, seasonal steals and deals, and a large selection of furniture on sale every day of the week. Beautifying your home shouldn't break the bank; we're here to help you make it happen–without the hassle!</p>"
+            "title": "Sleigh Beds",
+            "body": "<p>This simple style of bed adds elegance and class to your bedroom décor. The gentle curves create a uniquely charming look that will quickly become the focal point of your bedroom. The wooden frame adds a traditional touch to the piece, pulling together your bedroom décor.</p><p>Sleigh beds are perfect for those who appreciate timeless, sophisticated design and want to create a cozy, inviting atmosphere in their bedroom.</p>"
           }
         },
         "content_Xw9Trq": {
