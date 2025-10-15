@@ -121,6 +121,7 @@
         },
         "item_iTBBnU": {
           "type": "item",
+          "name": "Nightstands",
           "settings": {
             "text": "Nightstands",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
@@ -128,6 +129,7 @@
         },
         "item_XfRnag": {
           "type": "item",
+          "name": "Mattresses ",
           "settings": {
             "text": "Mattress",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
