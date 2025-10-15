@@ -99,9 +99,11 @@
       .collection-image-with-text  {
       margin-top: var(--spacing-sections-mobile);
     }
+    .collection-image-with-text >div:not(.page-width) {
+      padding: 0 16px;
+    }
       .collection-image-with-text .image-with-text {
         height: auto;
-        padding: 0 16px;
       }
       .collection-image-with-text .image-with-text .image-with-text__media {
         height: 86.67vw;
@@ -137,9 +139,6 @@
         height: 50px;
         font-size: 16px;
         font-weight: 600;
-      }
-      .collection-image-with-text .image-with-text__media img {
-        border-radius: 4px 4px 0 0;
       }
     }
 {%- endstyle -%}
