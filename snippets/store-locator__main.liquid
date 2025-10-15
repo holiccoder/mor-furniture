@@ -1,16 +1,22 @@
+{% assign store_locators = shop.metafields.custom.stores_data.value %}
+
 <div class="store-locator-main">
-    {% for index in (1..10) %}
+    {% for store in store_locators %}
     <div class="store-locator-main__item">
         <div class="store-locator-main__item--header flex justify-between align-center">
-            <h2 class="store-name">Store Name</h2>
-            <div class="store-distance">5 miles</div>
+            <h2 class="store-name">{{ store['store-name'] }}</h2>
+            {% if store.distance != blank %}
+                <div class="store-distance">{{ store.distance }} miles</div>
+            {% endif %}
         </div>
         <div class="flex justify-between store-locator-main__item--body">
             <div class="store-info">
-                <div class="store-address">1234 Street Name, City, State, ZIP</div>
+                <div class="store-address">
+                    {{ store.addr1 }} {{ store.city }} {{ store.st }} {{ store['zip-cd'] }}
+                </div>
                 <a href="#" class="store-directions">Directions</a>
                 <div class="store-hours">Open Today | 10am - 9pm</div>
-                <div class="store-phone">877-266-7300</div>
+                <div class="store-phone">{{ store.phone }}</div>
             </div>
             <div class="store-rating">
                 {% for star in (1..4) %}
