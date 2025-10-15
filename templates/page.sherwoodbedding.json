@@ -61,7 +61,8 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "banner_image": "shopify://shop_images/SHERWOOD_HERO_2_2x_6bea3c32-078d-401c-84cf-fb7a996f62ef.png",
+        "brand_logo_image": "shopify://shop_images/sherwood-logo_10_9_2025_3_27_50_PM.jpg",
+        "banner_image": "shopify://shop_images/Natural_Brillance_Medium_Q_Styled.jpg",
         "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
         "banner_item-background": "",
         "banner_item-text-color": ""
@@ -102,7 +103,7 @@
       ],
       "settings": {
         "card_text_align": "center",
-        "heading": "Welcome to Sherwoodbedding",
+        "heading": "Welcome to Sherwood Bedding",
         "title_font_size": 30,
         "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
         "text_color": "#1a1b18",
@@ -365,14 +366,6 @@
         "inline_padding_m": false
       }
     },
-    "brand_pay_UPiPbk": {
-      "type": "brand-pay",
-      "settings": {
-        "url": "",
-        "image": "shopify://shop_images/5-_2x_1.png",
-        "mobile_image": "shopify://shop_images/5-_2x_1.png"
-      }
-    },
     "brand_voted_product_XtFnwT": {
       "type": "brand-voted-product",
       "blocks": {
@@ -447,7 +440,7 @@
         "heading_96pPwc": {
           "type": "heading",
           "settings": {
-            "heading": "TEMPUR - ActiveBreeze",
+            "heading": "Natural Brilliance",
             "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
             "heading_font_size": 50,
             "heading_size": "h1"
@@ -456,7 +449,7 @@
         "text_4e98c7": {
           "type": "text",
           "settings": {
-            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.</h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/></li></ul>",
+            "text": "<h2>THE BUILD</h2><ul><li>Tencel™ stretch-knit fabric provides a cool, breathable cover by allowing air to flow freely while wicking away moisture.</li><li>This comforting, gel-infused foam layer, just below the cover, contours to your body for enhanced pressure relief.</li><li>The ultra-firm, high-density reactive support layer is designed to provide long-lasting support for your body throughout the life of the sleep system.</li><li>The ultra-firm, high-density reactive support layer is designed to provide long-lasting support for your body throughout the life of the sleep system.</li><li>A fusion of blended British wool, viscose, Egyptian cotton, kapok, alpaca, homegrown hemp, and mohair creates an unparalleled natural comfort layer.</li><li>The transitional Latex layer provides long-lasting support and dynamic cool comfort.</li><li>Gel memory foam that cradles your body, helps you sleep cool, relieves pressure points, and reduces tossing and turning.</li><li>The ultra-firm, high-density reactive support layer is designed to provide long-lasting support for your body throughout the life of the sleep system.</li><li>The zoned fabric-encased coil system with Quantum Edge steel border provides personalized comfort and a firm coil perimeter that allows you to sleep comfortably at the edge of your mattress.</li><li>Ultra-firm, high-density support foam layer is designed to provide long-lasting firm support for the sleep system.<br/></li></ul>",
             "text_style": "body"
           }
         },
@@ -479,13 +472,13 @@
         "title_c33nne": {
           "type": "title",
           "settings": {
-            "title": "Customize your sleep"
+            "title": "Quality Products Reduce Waste"
           }
         },
         "sub_title_CwNaGE": {
           "type": "sub_title",
           "settings": {
-            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.</p>"
+            "sub_title": "<p>In an era of fringe manufacturing and disposable-quality mattresses, we are proud that every one of our hand-made mattresses are built to last, which translates into less disposing of mattresses. Not only are we building green-friendly products, these products are making an impact by being some of the most durable on the market!</p>"
           }
         }
       },
@@ -502,7 +495,7 @@
         "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/Barcelona_Firm_ET_2x_37f06d6c-ea85-4809-aa3c-3924ada5f5cd.png",
+        "image": "shopify://shop_images/Effortless_PT_Cutaway_300dpi_10_15_2025_8_38_17_PM.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -563,13 +556,13 @@
         "heading_WykPft": {
           "type": "heading",
           "settings": {
-            "heading": "Purple Reviews"
+            "heading": "Sherwood Bedding Reviews"
           }
         },
         "sub_heading_xFe3Xz": {
           "type": "sub_heading",
           "settings": {
-            "heading": "Don't take our word for it, read what real people like you are saying about Purple\" products!"
+            "heading": "Don't take our word for it, read what real people like you are saying about Sherwood Bedding products!"
           }
         }
       },
@@ -589,7 +582,7 @@
         "full_width_button_Rh7ABV": {
           "type": "full_width_button",
           "settings": {
-            "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
+            "content": "SHOP ALL SHERWOOD BEDDING MATTRESSES >>",
             "button_link": "",
             "background_color": "#1a293a",
             "text_color": "#ffffff"
@@ -643,7 +636,6 @@
     "brand_image_with_text_Bmkaar",
     "brand_image_with_text_JRdYwY",
     "brand_image_with_text_hC9UNj",
-    "brand_pay_UPiPbk",
     "brand_voted_product_XtFnwT",
     "video_fEtVmD",
     "brand_image_with_text_rUJdBT",
