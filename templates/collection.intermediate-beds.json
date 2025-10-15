@@ -137,6 +137,7 @@
         },
         "item_YpA6RD": {
           "type": "item",
+          "name": "Pillows",
           "settings": {
             "text": "Pillows",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
@@ -144,6 +145,7 @@
         },
         "item_TkRbQx": {
           "type": "item",
+          "name": "Dining Tables",
           "settings": {
             "text": "Dining Tables",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
@@ -151,6 +153,7 @@
         },
         "item_8qXNK6": {
           "type": "item",
+          "name": "Chairs",
           "settings": {
             "text": "Chairs",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
