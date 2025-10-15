@@ -296,7 +296,7 @@
             "image": "shopify://shop_images/diningstartingat99_f4b525ed-6f70-4e32-a88d-2bf8a878fcbe.svg",
             "title": "Dining Tables Starting at $99",
             "description": "Fresh Looks for Modern Dining Spaces.",
-            "button_link": "shopify://collections/accents",
+            "button_link": "shopify://collections/dining-tables",
             "button_text": "Shop Dining"
           }
         },
@@ -378,7 +378,7 @@
           "type": "button",
           "settings": {
             "button_label": "Shop Custom",
-            "button_link": "shopify://collections/1058",
+            "button_link": "shopify://pages/custom-order-test",
             "button_style_secondary": false
           }
         }
