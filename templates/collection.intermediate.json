@@ -164,6 +164,20 @@
             "text": "Desks",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
+        },
+        "item_r838WR": {
+          "type": "item",
+          "settings": {
+            "text": "Lighting",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_UUjaUM": {
+          "type": "item",
+          "settings": {
+            "text": "Rugs",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
         }
       },
       "block_order": [
@@ -176,7 +190,9 @@
         "item_TkRbQx",
         "item_fMpiY6",
         "item_YpA6RD",
-        "item_aD3a7g"
+        "item_aD3a7g",
+        "item_r838WR",
+        "item_UUjaUM"
       ],
       "name": "More Links",
       "settings": {
