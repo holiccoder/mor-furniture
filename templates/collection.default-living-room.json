@@ -1062,7 +1062,7 @@
         "item_XTQJgF",
         "item_HU3dzJ"
       ],
-      "name": "More Links",
+      "name": "More Furniture Links",
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
@@ -1232,6 +1232,7 @@
         "content_GVPqQk",
         "content_4kgTrf"
       ],
+      "name": "SEO Content",
       "settings": {}
     }
   },
