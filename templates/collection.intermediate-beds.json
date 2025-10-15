@@ -97,6 +97,7 @@
       "blocks": {
         "item_zaWAaW": {
           "type": "item",
+          "name": "Sofa",
           "settings": {
             "text": "Sofas",
             "url": "shopify://collections/sofas"
@@ -104,6 +105,7 @@
         },
         "item_GfxtEQ": {
           "type": "item",
+          "name": "Beds",
           "settings": {
             "text": "Beds",
             "url": "shopify://collections/beds"
@@ -111,9 +113,10 @@
         },
         "item_XfRnag": {
           "type": "item",
+          "name": "Mattress",
           "settings": {
             "text": "Mattress",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/mattresses"
           }
         },
         "item_8qXNK6": {
