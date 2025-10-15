@@ -1,6 +1,11 @@
 {{ 'store-locator.css' | asset_url | stylesheet_tag }}
-<script src="{{ 'store-locator.js' | asset_url }}" async></script>
+{% liquid
+    assign store_locators = shop.metafields.custom.stores_data.value
+%}
 
+<script type="application/json" data-stores>
+    {{ store_locators | json }}
+</script>
 <div class="section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
     <div class="page-width">
         <div class="store-locator-description small:hide">{{ section.settings.store_locator_description }}</div>
@@ -18,12 +23,15 @@
         </div>
 
         <div class="store-locator__content">
+            {%- render 'loading-spinner' -%}
             {% render 'store-locator__side' %}
-            {% render 'store-locator__main' %}
+            {% render 'store-locator__main', store_locators: store_locators %}
         </div>
 
     </div>
 </div>
+
+<script src="{{ 'store-locator.js' | asset_url }}" async></script>
 
 {% schema %}
  {

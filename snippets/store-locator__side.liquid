@@ -9,7 +9,7 @@
                     Filters
                 </button>
                 <input type="text" placeholder="Enter ZIP Code" />
-                <button class="btn store-locator-side__search--button" type="button">
+                <button class="btn store-locator-side__search--button store-locator-side__search--button-zipcode" type="button">
                     {{ 'icon-search.svg' | inline_asset_content }}
                 </button>
             </div>
@@ -24,48 +24,34 @@
                 </button>
                 <span class="drawer__close-button--text">Close</span>
             </div>
-            <div class="store-locator-side__item store-locator-side__filters">
+            <div class="store-locator-side__item store-locator-side__filters" data-filter="store-features">
                 <details open>
                     <summary >
-                        <div class="store-locator-side__item--title">Filters</div>
+                        <div class="store-locator-side__item--title">Store Features</div>
                         <div class="store-locator-side__item--icon">
                             {{ 'icon-caret.svg' | inline_asset_content }}
                         </div>
                     </summary>
                     <div class="store-locator-side__filters--content">
-                        {% for index in (1..10) %}
-                        <div class="store-locator-side__filters--item">
-                            <div class="custom-checkbox">
-                                <input type="checkbox" id="filter{{ index }}" name="filter{{ index }}" />
-                                {{ 'right.svg' | inline_asset_content }}
-                            </div>
-                            <label for="filter{{ index }}">Filtery {{ index }} ({{ index }})</label>
-                        </div>
-                        {% endfor %}
+                        &nbsp;
                     </div>
                 </details>
             </div>
-            <div class="store-locator-side__item store-locator-side__filters">
+
+            <div class="store-locator-side__item store-locator-side__filters" data-filter="store-locations">
                 <details open>
                     <summary >
-                        <div class="store-locator-side__item--title">Filters</div>
+                        <div class="store-locator-side__item--title">Store Locations</div>
                         <div class="store-locator-side__item--icon">
                             {{ 'icon-caret.svg' | inline_asset_content }}
                         </div>
                     </summary>
                     <div class="store-locator-side__filters--content">
-                        {% for index in (1..10) %}
-                        <div class="store-locator-side__filters--item">
-                            <div class="custom-checkbox">
-                                <input type="checkbox" id="filter{{ index }}" name="filter{{ index }}" />
-                                {{ 'icon-checkmark.svg' | inline_asset_content }}
-                            </div>
-                            <label for="filter{{ index }}">Filtery {{ index }} ({{ index }})</label>
-                        </div>
-                        {% endfor %}
+                        &nbsp;
                     </div>
                 </details>
             </div>
+            
         </div>
 
     </store-locator-drawer>
