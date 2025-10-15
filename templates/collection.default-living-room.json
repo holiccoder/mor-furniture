@@ -383,7 +383,7 @@
           "settings": {
             "image": "shopify://shop_images/collection_sleeper.jpg",
             "title": "Sleeper Sofas",
-            "url": "",
+            "url": "shopify://collections/sleeper-sofas",
             "title_font_weight": 600
           }
         },
