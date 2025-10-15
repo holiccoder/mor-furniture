@@ -120,28 +120,28 @@
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
             "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
-            "product_title": "Classic Comfort",
-            "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
+            "product_title": "Sealy Posturepedic Spring",
+            "product_description": "<p>Provides responside comfort & support at an affordable price.</p>"
           }
         },
         "product_6aXCKk": {
           "type": "product",
           "settings": {
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "label_text": "Classic Comfort",
-            "image": "shopify://shop_images/A_Posturepedic_Plus_mattress_2x_9b122928-3b31-485a-89d6-ba655876ca36.png",
-            "product_title": "Classic Comfort",
-            "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
+            "product": "sealy-albany-ii-hybrid-medium-mattress-salbm",
+            "label_text": "Most Popular",
+            "image": "shopify://shop_images/Albany_Hybd_II_Med_Angle.jpg",
+            "product_title": "Sealy Posturepedic Hybrid",
+            "product_description": "<p>Best-selling mattress inspired by our work with orthopedic specialists</p>"
           }
         },
         "product_xM7y69": {
           "type": "product",
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "label_text": "Classic Comfort",
+            "label_text": "Most Advanced",
             "image": "shopify://shop_images/Sealy_Posturepedic_Hybrid_mattress_with_a_red_badge_advertising_2x_a8315aba-1d14-4577-8fdb-04799fb8834c.png",
-            "product_title": "Classic Comfort",
-            "product_description": "<p>Our classic collection provides ultra<br/>responsive support and comfort at an<br/>affordable price.</p>"
+            "product_title": "Sealy Posturepedic Elite",
+            "product_description": "<p>A superior collection that takes cooling, comfort & support to the next level</p>"
           }
         }
       },
@@ -510,7 +510,7 @@
       "name": "Why Sealy",
       "settings": {
         "background_image": "shopify://shop_images/s-_13.png",
-        "heading": "Why Sealye?",
+        "heading": "Why Sealy?",
         "subheading": "Inspired by Science. Trusted by Millions."
       }
     },
@@ -621,7 +621,7 @@
         "full_width_button_Rh7ABV": {
           "type": "full_width_button",
           "settings": {
-            "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
+            "content": "SHOP ALL SEALY MATTRESSES >>",
             "button_link": "",
             "background_color": "#1e4f91",
             "text_color": "#ffffff"

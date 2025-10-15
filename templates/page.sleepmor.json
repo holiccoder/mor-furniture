@@ -118,7 +118,7 @@
       ],
       "settings": {
         "card_text_align": "center",
-        "heading": "WELCOME TO SHERWOOD",
+        "heading": "WELCOME TO SLEEPMOR",
         "title_font_size": 30,
         "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
         "text_color": "#1a1b18",
@@ -463,7 +463,7 @@
         "text_n768im": {
           "type": "text",
           "settings": {
-            "text": "<p>When you sleep on a Sealy®, you can be confident that it’s built to last. All our mattresses are engineered to exceed industry testing standards to ensure they’ll stand the test of time. It’s next-level support and all-over comfort, backed by quality you can trust.</p>",
+            "text": "<p>When you sleep on a SleepMor® mattress, you can be confident that it’s built to last. All our mattresses are engineered to exceed industry testing standards to ensure they’ll stand the test of time. It’s next-level support and all-over comfort, backed by quality you can trust.</p>",
             "text_style": "body"
           }
         },
