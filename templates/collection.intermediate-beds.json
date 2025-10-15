@@ -457,6 +457,22 @@
             "title": "Mattresses & Mattress Support Systems",
             "body": "<p>When selecting your new furniture, you want your bed to be durable, resilient, and comfortable. Choose from mattress materials like memory foam, gel, hybrid, and more for your needed sleep support.</p><p>When choosing a mattress, the support system is key in providing proper spinal alignment and overall comfort. Options include innerspring, pocket coil mattresses, hybrid support systems, and adjustable base support.</p>"
           }
+        },
+        "content_6cwD86": {
+          "type": "content",
+          "name": "Bed Frame Composition",
+          "settings": {
+            "title": "Bed Frame Composition",
+            "body": "<p>Your bed frame should be made of sturdy material and feature adequate hardware. Generally, look for wood and metal composition. Solid wood and veneers are frequent combinations in bed frames, providing the reliability you expect while saving on the cost typically associated with solid wood frames.</p><p>For metal bed frames, steel construction is the way to go. This metal is known for being lightweight but highly sustainable. It's known for its strength, meaning the frame is less likely to warp, bend, or break over time.</p>"
+          }
+        },
+        "content_yw4zLk": {
+          "type": "content",
+          "name": "How to Determine What Style Bed is Best for Your Bedroom",
+          "settings": {
+            "title": "How to Determine What Style Bed is Best for Your Bedroom",
+            "body": "<p>Tips for buying a bed include space considerations, the existing style of your room, and the purpose of the bed. For example, are you shopping for youth beds on sale that require features like a built-in desk or storage space? Or do you need a smaller, no-frills bed for a guest bedroom? A Murphy bed or futon may do if you want to add additional sleep space to an already furnished area.</p><p>If looking at beds on sale for a primary suite, you may want a king bed with more features like drawers underneath for extra linens or seasonal clothing. Keep in mind that when it comes to bed size, there should always be 36-inch pathways between your bed frame and all other furniture or walls, allowing you to navigate the area comfortably without bumping knees or stubbing toes.</p><p>When adding <a href=\"https://www.morfurniture.com/catalog/bedroom-nightstands-bedside-tables\" target=\"_self\">nightstands</a> or end tables, ensure at least 3 to 4 inches between the bed and the next piece of furniture and the same amount of space between the table and the wall. This helps the room avoid looking cramped and allows you to access outlets and open drawers easily.</p>"
+          }
         }
       },
       "block_order": [
@@ -471,7 +487,9 @@
         "content_Xw9Trq",
         "content_XyjDdn",
         "content_NWiMWy",
-        "content_Wi8Yat"
+        "content_Wi8Yat",
+        "content_6cwD86",
+        "content_yw4zLk"
       ],
       "name": "Content",
       "settings": {}
