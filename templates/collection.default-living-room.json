@@ -692,7 +692,7 @@
           "settings": {
             "image": "shopify://shop_images/Comtemp_Homepage_Desktop.jpg",
             "title": "Contemporary",
-            "url": "",
+            "url": "shopify://collections/contemporary",
             "label_text": ""
           }
         }
