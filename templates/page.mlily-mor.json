@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
@@ -101,11 +102,14 @@
         "feature_8Lw8pB"
       ],
       "settings": {
+        "card_text_align": "center",
         "heading": "WELCOME TO SHERWOOD",
+        "title_font_size": 30,
         "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
         "text_color": "#1a1b18",
         "card_background_color": "#e8eaef",
-        "columns": 3
+        "columns": 3,
+        "card_padding": 20
       }
     },
     "brand_image_with_text_jBxgCN": {
@@ -115,6 +119,8 @@
           "type": "heading",
           "settings": {
             "heading": "Mlily-Fusion Luxe",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -150,6 +156,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/45.png",
@@ -181,6 +188,8 @@
           "type": "heading",
           "settings": {
             "heading": "Fusion Supreme",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -207,6 +216,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/595.png",
@@ -238,6 +248,8 @@
           "type": "heading",
           "settings": {
             "heading": "Mlily onyx-firm",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -264,6 +276,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/596.png",
@@ -303,6 +316,8 @@
           "type": "heading",
           "settings": {
             "heading": "TEMPUR - ActiveBreeze",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -338,6 +353,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/MS300_Adjustable_Mattress_Base_Customizable_MassageSleep_Modes.png",
@@ -369,6 +385,8 @@
           "type": "heading",
           "settings": {
             "heading": "Breeze®Collection",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -395,6 +413,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/MS200_Adjustable_Mattress_Base_by_MLILIYWireless_Remote_Mlilyus.png",
@@ -426,6 +445,8 @@
           "type": "heading",
           "settings": {
             "heading": "Adapt® Collection",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -452,6 +473,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/MS300_Adjustable_Mattress_Base_Customizable_MassageSleep_Modes.png",
@@ -638,6 +660,8 @@
           "type": "heading",
           "settings": {
             "heading": "Why MLlLY Delivers Superior Sleep",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -665,6 +689,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
@@ -720,71 +745,6 @@
         "sleep_solution_nQBnA3"
       ],
       "settings": {}
-    },
-    "brand_service_cards_JVDtck": {
-      "type": "brand-service-cards",
-      "blocks": {
-        "service_NNeAc9": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Track_My_Delivery_Icon_2x_59bd3e53-e5b5-43be-a1a8-9c89bae82280.png",
-            "title": "Track My Delivery",
-            "link": ""
-          }
-        },
-        "service_HMTTp4": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Find_a_Store_Icon_2x_252daf27-3515-4d61-8775-0e241f0b1523.png",
-            "title": "Find a Store",
-            "link": ""
-          }
-        },
-        "service_BiiBHC": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Help_Center_Icon_2x_73e42325-7884-4df6-8739-954055ec7268.png",
-            "title": "Help Center",
-            "link": ""
-          }
-        },
-        "service_8bDrjQ": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Financing_Options_Icon_2x_84862c39-6cbf-4b6a-9f2d-afba6df04809.png",
-            "title": "Financing Options",
-            "link": ""
-          }
-        },
-        "service_qYPxJK": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Manage_My_Order_Icon_2x_0e6c67b8-00e7-40bb-bd46-9a6e732d3b5b.png",
-            "title": "Manage My Order",
-            "link": ""
-          }
-        },
-        "service_JyMNkc": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Chat_With_a_Designer_Icon_2x_1acb653e-845e-45e4-bcdd-fbcca92a70ec.png",
-            "title": "Chat With a Designer",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "service_NNeAc9",
-        "service_HMTTp4",
-        "service_BiiBHC",
-        "service_8bDrjQ",
-        "service_qYPxJK",
-        "service_JyMNkc"
-      ],
-      "name": "Service Cards",
-      "settings": {
-        "background_color": "#fafafa"
-      }
     }
   },
   "order": [
@@ -803,7 +763,6 @@
     "brand_mlily_question_fpaNJP",
     "brand_mlily_reviews_WFtWrh",
     "brand_image_with_text_ywi6MG",
-    "brand_description_TPQ3Hr",
-    "brand_service_cards_JVDtck"
+    "brand_description_TPQ3Hr"
   ]
 }

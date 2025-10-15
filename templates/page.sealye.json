@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
@@ -100,11 +101,14 @@
         "feature_8Lw8pB"
       ],
       "settings": {
+        "card_text_align": "center",
         "heading": "Engineered for Excellence, Designed for Dreams",
+        "title_font_size": 30,
         "description": "<p>Rest & Renew brings next-level sleep innovation to your bedroom. Crafted with advanced materialslike graphene-infused cooling fabrics, pressure-relieving copper gel foams, and precision-engineeredzoned support, our mattresses are built to optimize your rest.</p>",
         "text_color": "#1a1b18",
         "card_background_color": "#f7f7f7",
-        "columns": 3
+        "columns": 3,
+        "card_padding": 20
       }
     },
     "brand_voted_product_XtFnwT": {
@@ -164,6 +168,8 @@
           "type": "heading",
           "settings": {
             "heading": "RESERVE",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -190,6 +196,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#1d4f91",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/2x_e0929b97-70fd-4609-acde-b3315834608b.png",
@@ -221,6 +228,8 @@
           "type": "heading",
           "settings": {
             "heading": "LUX ESTATE",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -247,6 +256,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#1d4f91",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/2x_6c27663c-9ef7-49b3-8abb-896a458b7a88.png",
@@ -278,6 +288,8 @@
           "type": "heading",
           "settings": {
             "heading": "ESTATE",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -304,6 +316,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#1d4f91",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/2x_1.png",
@@ -335,6 +348,8 @@
           "type": "heading",
           "settings": {
             "heading": "STUDIO",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -361,6 +376,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#1d4f91",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/2x_1_fe34cb7d-33c8-4e12-8426-77b3b64efa16.png",
@@ -387,6 +403,7 @@
     },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
+      "disabled": true,
       "settings": {
         "url": "",
         "image": "shopify://shop_images/pay-ways.png",
@@ -647,71 +664,6 @@
         "sleep_solution_nQBnA3"
       ],
       "settings": {}
-    },
-    "brand_service_cards_JVDtck": {
-      "type": "brand-service-cards",
-      "blocks": {
-        "service_NNeAc9": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Track_My_Delivery_Icon_2x_59bd3e53-e5b5-43be-a1a8-9c89bae82280.png",
-            "title": "Track My Delivery",
-            "link": ""
-          }
-        },
-        "service_HMTTp4": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Find_a_Store_Icon_2x_252daf27-3515-4d61-8775-0e241f0b1523.png",
-            "title": "Find a Store",
-            "link": ""
-          }
-        },
-        "service_BiiBHC": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Help_Center_Icon_2x_73e42325-7884-4df6-8739-954055ec7268.png",
-            "title": "Help Center",
-            "link": ""
-          }
-        },
-        "service_8bDrjQ": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Financing_Options_Icon_2x_84862c39-6cbf-4b6a-9f2d-afba6df04809.png",
-            "title": "Financing Options",
-            "link": ""
-          }
-        },
-        "service_qYPxJK": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Manage_My_Order_Icon_2x_0e6c67b8-00e7-40bb-bd46-9a6e732d3b5b.png",
-            "title": "Manage My Order",
-            "link": ""
-          }
-        },
-        "service_JyMNkc": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Chat_With_a_Designer_Icon_2x_1acb653e-845e-45e4-bcdd-fbcca92a70ec.png",
-            "title": "Chat With a Designer",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "service_NNeAc9",
-        "service_HMTTp4",
-        "service_BiiBHC",
-        "service_8bDrjQ",
-        "service_qYPxJK",
-        "service_JyMNkc"
-      ],
-      "name": "Service Cards",
-      "settings": {
-        "background_color": "#fafafa"
-      }
     }
   },
   "order": [
@@ -728,7 +680,6 @@
     "brand_why_sealye_AWNtxA",
     "brand_product_with_button_X4zje3",
     "brand_review_slider_7gaFGE",
-    "brand_description_TPQ3Hr",
-    "brand_service_cards_JVDtck"
+    "brand_description_TPQ3Hr"
   ]
 }
