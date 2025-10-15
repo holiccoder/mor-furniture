@@ -1057,6 +1057,13 @@
             "text": "Chairs",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
+        },
+        "item_HDLDx3": {
+          "type": "item",
+          "settings": {
+            "text": "Consoles",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
         }
       },
       "block_order": [
@@ -1069,7 +1076,8 @@
         "item_dpTJcR",
         "item_Y6rCKY",
         "item_XTQJgF",
-        "item_HU3dzJ"
+        "item_HU3dzJ",
+        "item_HDLDx3"
       ],
       "name": "More Furniture Links",
       "settings": {
