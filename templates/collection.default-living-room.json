@@ -403,7 +403,7 @@
           "settings": {
             "image": "shopify://shop_images/collection_sofa_loveseat.jpg",
             "title": "Sofa & Loveseat Sets",
-            "url": "",
+            "url": "shopify://collections/sofa-loveseat-sets",
             "title_font_weight": 600
           }
         }
