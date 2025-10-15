@@ -52,7 +52,7 @@
         "desktop_image": "shopify://shop_images/Group_1321317457.png",
         "mobile_image": "shopify://shop_images/Vector_3.png",
         "show_overlay": false,
-        "show_mobile_overlay": false
+        "show_mobile_overlay": true
       }
     },
     "about_us_image_with_text_GTzkNq": {
