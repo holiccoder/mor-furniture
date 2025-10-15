@@ -780,20 +780,20 @@
     "widget_more_options_Uww98C": {
       "type": "widget-more-options",
       "blocks": {
-        "item_RbxTb6": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
-            "title": "Modern Farmhouse",
-            "url": "shopify://collections/modern-farmhouse"
-          }
-        },
         "item_ME4GMz": {
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
             "title": "Transitional",
             "url": "shopify://collections/transitional-style"
+          }
+        },
+        "item_RbxTb6": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
+            "title": "Modern Farmhouse",
+            "url": "shopify://collections/modern-farmhouse"
           }
         },
         "item_k8fKxm": {
@@ -825,13 +825,13 @@
           "settings": {
             "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
             "title": "Glam",
-            "url": "shopify://collections/casual"
+            "url": "shopify://collections/glam"
           }
         }
       },
       "block_order": [
-        "item_RbxTb6",
         "item_ME4GMz",
+        "item_RbxTb6",
         "item_k8fKxm",
         "item_hKbzXp",
         "item_VyQY7H",
