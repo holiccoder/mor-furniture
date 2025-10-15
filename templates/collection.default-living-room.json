@@ -989,12 +989,20 @@
       "blocks": {
         "item_Wfeith": {
           "type": "item",
+          "name": "New",
           "settings": {
             "text": "New！",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_VLjyKi": {
+          "type": "item",
+          "settings": {
+            "text": "Hot Buys",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_BcK8Ja": {
           "type": "item",
           "settings": {
             "text": "Living Room",
@@ -1054,6 +1062,7 @@
       "block_order": [
         "item_Wfeith",
         "item_VLjyKi",
+        "item_BcK8Ja",
         "item_yyzAD8",
         "item_jxkLHE",
         "item_YbkMU4",
