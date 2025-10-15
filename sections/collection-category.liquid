@@ -39,21 +39,16 @@
     width: 100%;
   }
   @media screen and (max-width: 768px) {
-    .collection-category {
-      margin-bottom: 120px;
-    }
     .collection-category__grid {
       gap: 4.5rem;
       justify-content: center;
     }
     .collection-category__item {
-      /* max-width: 38.4vw; */
+      max-width: fit-content;
     }
     .collection-category__item-image {
-      /* height: 38.4vw;
-      width: 38.4vw; */
-      width: 100%;
-      height: auto;
+      height: 38.4vw;
+      width: 38.4vw;
       padding-top: 100%;
       position: relative;
     }
@@ -66,6 +61,7 @@
       justify-content: center;
       padding: 0 48px;
       box-sizing: border-box;
+      place-items: center;
     }
     .collection-category__grid .swiper-navigation {
       margin-top: 60px;
