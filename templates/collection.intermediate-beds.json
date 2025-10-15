@@ -428,9 +428,34 @@
         },
         "content_Xw9Trq": {
           "type": "content",
+          "name": "Upholstered Beds",
           "settings": {
-            "title": "Shop Mor Furniture for Less Today",
-            "body": "<p>Shop Mor Furniture for Less today and see why customers are raving about their experience at our furniture stores! Our Google reviews speak for themselves. People say the Mor staff is \"amazing,\" \"kind,\" and \"welcoming.\" We're known for providing a great variety of items in all shapes, sizes, colors, and styles. Here, you'll find durable, elegant, fashionable furniture for every space.<br/><br/>From the largest homes to the smallest apartments, we have the items you need to complete the look you're going for. With complete furniture sets and the perfect finishing touches, there's nothing we don't have. Shop our line of accessories, including bedding and decorative accents, and make any place feel just like home.</p>"
+            "title": "Upholstered Beds",
+            "body": "<p>The ultimate in plush luxury, an upholstered bed incorporates fabric and padding into the headboard for added comfort. It is often embellished with welting, button studding, and other details that underline their luxurious looks.</p><p>Upholstered beds are excellent for those who want to add a touch of softness and opulence to their bedroom while enjoying extra comfort and style with every night's rest.</p>"
+          }
+        },
+        "content_XyjDdn": {
+          "type": "content",
+          "name": "Daybeds",
+          "settings": {
+            "title": "Daybeds",
+            "body": "<p>If you're looking for a subtle accent piece to add to your living space, a daybed is a great option for comfortable lounging when you aspire to take a load off and read or rest in the middle of the day. These styles usually come upholstered and offer a unique piece of bedroom furniture that isn't limited to just any one room.</p><p>Daybeds are wonderful for those needing a multifunctional piece that offers extra seating and a cozy spot for daytime naps or lounging. They're an excellent option for smaller spaces or guest rooms.</p>"
+          }
+        },
+        "content_NWiMWy": {
+          "type": "content",
+          "name": "Quality Beds: The Best Materials and Construction",
+          "settings": {
+            "title": "Quality Beds: The Best Materials and Construction",
+            "body": "<p>Buying a bed is a significant investment. Not only is it the centerpiece of your bedroom, but your bed is mainly responsible for your sleep quality. The right bed and mattress combination can help reduce aches and pains, resolve nighttime restlessness, and minimize tossing and turning. This leaves you feeling rested and rejuvenated for everything the day throws.</p><p>You also want your bed to last as long as possible. It's a large purchase, and it's not one you should be replacing frequently. At Mor Furniture for Less, we carry the highest quality beds on sale with attractive bed frames to match.</p>"
+          }
+        },
+        "content_Wi8Yat": {
+          "type": "content",
+          "name": "Mattresses & Mattress Support Systems",
+          "settings": {
+            "title": "Mattresses & Mattress Support Systems",
+            "body": "<p>When selecting your new furniture, you want your bed to be durable, resilient, and comfortable. Choose from mattress materials like memory foam, gel, hybrid, and more for your needed sleep support.</p><p>When choosing a mattress, the support system is key in providing proper spinal alignment and overall comfort. Options include innerspring, pocket coil mattresses, hybrid support systems, and adjustable base support.</p>"
           }
         }
       },
@@ -443,7 +468,10 @@
         "content_ypDwgb",
         "content_ykzAxU",
         "content_z9wzEz",
-        "content_Xw9Trq"
+        "content_Xw9Trq",
+        "content_XyjDdn",
+        "content_NWiMWy",
+        "content_Wi8Yat"
       ],
       "name": "Content",
       "settings": {}
