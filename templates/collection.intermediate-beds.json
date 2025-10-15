@@ -152,6 +152,20 @@
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
+        "item_zqrVTw": {
+          "type": "item",
+          "settings": {
+            "text": "Consoles",
+            "url": ""
+          }
+        },
+        "item_cYF6XH": {
+          "type": "item",
+          "settings": {
+            "text": "Desks",
+            "url": ""
+          }
+        },
         "item_Vmbxir": {
           "type": "item",
           "name": "Lighting",
@@ -178,6 +192,8 @@
         "item_YpA6RD",
         "item_TkRbQx",
         "item_8qXNK6",
+        "item_zqrVTw",
+        "item_cYF6XH",
         "item_Vmbxir",
         "item_X7xUaG"
       ],
