@@ -662,7 +662,7 @@
           "settings": {
             "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
             "title": "Traditional",
-            "url": "",
+            "url": "shopify://collections/traditional",
             "label_text": ""
           }
         },
