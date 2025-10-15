@@ -95,17 +95,24 @@
     "widget_more_links_rj69gj": {
       "type": "widget-more-links",
       "blocks": {
-        "item_GfxtEQ": {
-          "type": "item",
-          "settings": {
-            "text": "Beds",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
-          }
-        },
         "item_zaWAaW": {
           "type": "item",
           "settings": {
             "text": "Sofas",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_i3E6tw": {
+          "type": "item",
+          "settings": {
+            "text": "Recliners",
+            "url": "shopify://collections/recliners"
+          }
+        },
+        "item_GfxtEQ": {
+          "type": "item",
+          "settings": {
+            "text": "Beds",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
@@ -160,8 +167,9 @@
         }
       },
       "block_order": [
-        "item_GfxtEQ",
         "item_zaWAaW",
+        "item_i3E6tw",
+        "item_GfxtEQ",
         "item_XfRnag",
         "item_8qXNK6",
         "item_TkRbQx",
@@ -293,7 +301,8 @@
           "settings": {
             "image": "shopify://shop_images/Rectangle_4.png",
             "title": "Sofas",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_YhVTTw": {
@@ -301,7 +310,8 @@
           "settings": {
             "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
             "title": "Table",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_Gcacqn": {
@@ -309,7 +319,8 @@
           "settings": {
             "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
             "title": "Lamps",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_aDy7rj": {
@@ -317,7 +328,8 @@
           "settings": {
             "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
             "title": "Sleeper",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_aM4DcW": {
@@ -325,7 +337,8 @@
           "settings": {
             "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
             "title": "Sofa & Loveseat Sets",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_tmMEgV": {
@@ -333,7 +346,8 @@
           "settings": {
             "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
             "title": "Sofa and Couches",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         }
       },
