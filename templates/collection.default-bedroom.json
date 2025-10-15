@@ -457,6 +457,7 @@
         "subtitle_Vcmex4",
         "button_GBKHBA"
       ],
+      "disabled": true,
       "name": "New Collection Banner",
       "settings": {
         "full_width": false,
@@ -501,6 +502,7 @@
         "card_9KTnD8",
         "card_dCmMCe"
       ],
+      "disabled": true,
       "name": "Collection Card",
       "settings": {}
     },

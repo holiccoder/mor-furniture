@@ -97,107 +97,87 @@
       "blocks": {
         "item_zaWAaW": {
           "type": "item",
-          "name": "Sofa",
           "settings": {
             "text": "Sofas",
-            "url": "shopify://collections/sofas"
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
-        "item_n3nQyY": {
+        "item_Hk4Dxc": {
           "type": "item",
-          "name": "Sofa",
+          "name": "Reclining",
           "settings": {
-            "text": "Recliners",
-            "url": "shopify://collections/recliners"
+            "text": "Reclining",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_GfxtEQ": {
           "type": "item",
-          "name": "Beds",
           "settings": {
             "text": "Beds",
-            "url": "shopify://collections/beds"
-          }
-        },
-        "item_iTBBnU": {
-          "type": "item",
-          "settings": {
-            "text": "Nightstands",
-            "url": "shopify://collections/nightstands"
-          }
-        },
-        "item_fMpiY6": {
-          "type": "item",
-          "settings": {
-            "text": "Dressers",
-            "url": "shopify://collections/dressers"
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_XfRnag": {
           "type": "item",
-          "name": "Mattress",
           "settings": {
             "text": "Mattress",
-            "url": "shopify://collections/mattresses-1"
-          }
-        },
-        "item_VQncjH": {
-          "type": "item",
-          "name": "Mattress",
-          "settings": {
-            "text": "Pillows",
-            "url": "shopify://collections/mattresses"
-          }
-        },
-        "item_TkRbQx": {
-          "type": "item",
-          "settings": {
-            "text": "Tables",
-            "url": ""
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_8qXNK6": {
           "type": "item",
           "settings": {
             "text": "Chairs",
-            "url": ""
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_TkRbQx": {
+          "type": "item",
+          "settings": {
+            "text": "Tables",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_fMpiY6": {
+          "type": "item",
+          "settings": {
+            "text": "Dressers",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_iTBBnU": {
+          "type": "item",
+          "settings": {
+            "text": "Nightstands",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_YpA6RD": {
           "type": "item",
           "settings": {
-            "text": "Lamps",
+            "text": "Pillows",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_aD3a7g": {
           "type": "item",
           "settings": {
-            "text": "Rugs",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
-          }
-        },
-        "item_gNr9KT": {
-          "type": "item",
-          "settings": {
-            "text": "Outdoor Lounge",
+            "text": "Desk",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         }
       },
       "block_order": [
         "item_zaWAaW",
-        "item_n3nQyY",
+        "item_Hk4Dxc",
         "item_GfxtEQ",
-        "item_iTBBnU",
-        "item_fMpiY6",
         "item_XfRnag",
-        "item_VQncjH",
-        "item_TkRbQx",
         "item_8qXNK6",
+        "item_TkRbQx",
+        "item_fMpiY6",
+        "item_iTBBnU",
         "item_YpA6RD",
-        "item_aD3a7g",
-        "item_gNr9KT"
+        "item_aD3a7g"
       ],
       "name": "More Links",
       "settings": {
@@ -212,13 +192,13 @@
       "name": "Collection Products",
       "settings": {
         "heading": "Recommended For You",
-        "collection": "bedroom",
+        "collection": "accents",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
         "background_color": "rgba(0,0,0,0)",
         "button_label": "Shop All",
-        "button_url": "shopify://collections/bedroom",
+        "button_url": "",
         "desktop_slides": 5.5,
         "desktop_slide_gap": 5,
         "medium_slides": 5.5,
@@ -396,8 +376,8 @@
         "content_GznB4T": {
           "type": "content",
           "settings": {
-            "title": "",
-            "body": "<p>Mor Furniture for Less carries endless options of beds for sale — all at rock-bottom pricing. Our collection features quality beds built to last, from timeless classics to modern trends. Explore sturdy wood frames, upholstered headboards, and thoughtfully crafted designs that blend seamlessly with your décor. Whether you prefer a rustic, contemporary, or elegant look, you'll find the perfect piece to match your vision — all without breaking the bank.</p><p>At Mor Furniture for Less, we know that your bedroom is your personal retreat, and the right bed is at the heart of it all. Whether upgrading your space or furnishing a new home, we offer a wide variety of bedroom beds designed to bring comfort, style, and lasting quality into your home.</p><p>There are many types and styles of beds, whether you need to furnish a <a href=\"https://www.morfurniture.com/catalog/bedroom-kids-beds\" target=\"_self\">children's room</a> or want to create an elegant and alluring space to slumber away at the end of a long day.</p><p>We spend about a third of our day in the bedroom, so creating a bedroom you love to spend time in is paramount. That means choosing the perfect <a href=\"https://www.morfurniture.com/catalog/bedroom\" target=\"_self\">bedroom furniture</a> to instill just the right mood. Mor Furniture for Less offers a huge selection of twin, full, queen, king, and California king beds for sale in every style, including platform, storage, canopy, sleigh, panel, and more.</p><p>Transform the vibe of your bedroom by updating the most important piece of furniture in the space. Depending on what you choose, you can create a grand feeling, a <a href=\"https://www.morfurniture.com/inspiration/transform-your-bedroom-into-a-serene-retreat\" target=\"_self\">serene retreat</a>, or anything in between.</p><p>Keep reading to learn more about six different types of beds for sale at Mor Furniture for Less, plus tips for finding the best bed materials and bed frames, decorating tips for your room, and tips to consider when purchasing bedroom furniture. We also carry complete <a href=\"https://www.morfurniture.com/catalog/bedroom-furniture-sets\" target=\"_self\">bedroom sets</a> to redecorate your room with a cohesive matching style.</p>"
+            "title": "Get Mor from Your Home Furniture Store",
+            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.</p>"
           }
         },
         "content_8nprHr": {
@@ -409,138 +389,51 @@
         },
         "content_MNFQbK": {
           "type": "content",
-          "name": "Explore Our Range of Bed Styles",
           "settings": {
-            "title": "Explore Our Range of Bed Styles",
-            "body": "<p>If you're looking for a bed built to last and designed to impress, our collection of quality beds combines durable materials with stylish finishes to bring lasting comfort and elegance to your bedroom. We carry styles to suit all tastes and needs. Browse the styles of beds we stock below to discover which is right for you.<br/><br/></p>"
+            "title": "Why Shop Mor Home Furniture Store",
+            "body": "<p>We find that many casual shoppers become Mor Furniture for Less customers for life after purchasing home furniture from our friendly design associates. That's because here at Mor, we present several undeniable offers. Not only do we offer traditional price matching to ensure that if the sum of your total purchase is offered for less during the 30 days after receiving your merchandise, we will issue you an in-store credit for the difference, but we also feature a Double-the-Difference Guarantee. This guarantee states that should you find an identical piece of home furniture at a local competitor for less within 30 days after receiving your merchandise, we will give you back the difference as a store credit times two. Not many furniture stores can say that.</p>"
           }
         },
         "content_W4jfdP": {
           "type": "content",
-          "name": "Canopy Beds",
           "settings": {
-            "title": "Canopy Beds",
-            "body": "<p>With draped fabric surrounding you, a canopy bed can give you extra privacy and soften the bright morning sunlight as it streams into your bedroom. Without the fabric, a canopy bed offers a sculptural silhouette and architectural drama that can suit the scale of a large or high-ceilinged bedroom. Both create an instant Sunday morning sanctuary.</p><p>Canopy beds bring a sense of elegance and romance to any space, making them ideal for creating a cozy, luxurious retreat with a dramatic focal point.</p>"
+            "title": "Mor Furniture Store: Warranties & Protection Plans",
+            "body": "<p>Mor Furniture Store: Warranties & Protection Plans</p>"
           }
         },
         "content_eWN69m": {
           "type": "content",
-          "name": "Storage Beds",
           "settings": {
-            "title": "Storage Beds",
-            "body": "<p>Storage beds are a great way to add extra space to a room for clothes, bedding, or miscellaneous items. Storage beds are available in every style and size, easily fitting into your room's décor while adding extra functionality. Consider a storage bed if you want to keep clutter out of sight and create more space in your bedroom.</p><p>Storage beds are a smart way to maximize your bedroom space. They're especially great for small bedrooms or shared spaces, helping you stay organized without sacrificing style or comfort.</p>"
+            "title": "Flexible Financing On Your West Coast Furniture",
+            "body": "<p>If you're looking into furniture leasing, be sure to check out our flexible financing options for those who qualify. Shop Mor Furniture for Less today, either in-person at one of our beautiful showrooms, outlets, or clearance centers, or browse products online from anywhere. Let's transform your house into a home.</p>"
           }
         },
         "content_ypDwgb": {
           "type": "content",
-          "name": "Platform Beds",
           "settings": {
-            "title": "Platform Beds",
-            "body": "<p>Platform beds are generally lower to the ground and do not require a box spring. The low profile gives your room the illusion of more space and allows you to use any <a href=\"https://www.morfurniture.com/catalog/mattresses\" target=\"_self\">mattress</a> you wish.</p><p>Due to their low profile, platform beds are ideal for anyone seeking a sleek, modern look with streamlined functionality.</p>"
+            "title": "Mor Furniture for Less Delivery & Pickup",
+            "body": "<p>We offer three easy ways to get your furniture:</p><ul><li>In-store pickup</li><li>Doorstep delivery</li><li>White-glove delivery</li></ul><p>When you select our white-glove option, you can schedule delivery for a day you'll be home and let us take care of all the work. We'll remove old mattresses for free, haul away packaging, and arrange your new furniture just as you wish. You can also request doorstep delivery, and our drivers will bring your purchase to your home for you to set up at whatever time works best for you.</p>"
           }
         },
         "content_ykzAxU": {
           "type": "content",
-          "name": "Panel Beds",
           "settings": {
-            "title": "Panel Beds",
-            "body": "<p>Similar to a platform bed, a panel bed has a decorated headboard and may or may not have a footboard. It differs from a platform bed in that it has side rails to hold a box spring and mattress.</p><p>Panel beds are perfect for those who love a classic, elevated look and want the added support of a box spring for a more traditional sleep experience.</p>"
+            "title": "Find a \"Mor Furniture Store Near Me\"",
+            "body": "<p>With nearly 40 locations throughout seven states, it's easy to find West Coast furniture at Mor Furniture for Less using our convenient store locator. Shop warehouses and showrooms in the following states:</p><ul><li>California</li><li>Washington</li><li>Oregon</li><li>Idaho</li><li>Arizona</li><li>Nevada</li><li>New Mexico</li></ul><p>You can also browse our online furniture store and order items for delivery to our covered regions. Pick from the same convenient options, including doorstep or white-glove delivery, to get your new furniture in the way that works for you.</p>"
           }
         },
         "content_z9wzEz": {
           "type": "content",
-          "name": "Sleigh Beds",
           "settings": {
-            "title": "Sleigh Beds",
-            "body": "<p>This simple style of bed adds elegance and class to your bedroom décor. The gentle curves create a uniquely charming look that will quickly become the focal point of your bedroom. The wooden frame adds a traditional touch to the piece, pulling together your bedroom décor.</p><p>Sleigh beds are perfect for those who appreciate timeless, sophisticated design and want to create a cozy, inviting atmosphere in their bedroom.</p>"
+            "title": "Washington",
+            "body": "<p>Mor Furniture for Less is proud to offer rock-bottom prices year-round with our double-the-difference guarantee*. However, that doesn't stop us from regularly running show-stopping doorbuster deals! Find special discounts on holiday weekends, seasonal steals and deals, and a large selection of furniture on sale every day of the week. Beautifying your home shouldn't break the bank; we're here to help you make it happen–without the hassle!</p>"
           }
         },
         "content_Xw9Trq": {
           "type": "content",
-          "name": "Upholstered Beds",
           "settings": {
-            "title": "Upholstered Beds",
-            "body": "<p>The ultimate in plush luxury, an upholstered bed incorporates fabric and padding into the headboard for added comfort. It is often embellished with welting, button studding, and other details that underline their luxurious looks.</p><p>Upholstered beds are excellent for those who want to add a touch of softness and opulence to their bedroom while enjoying extra comfort and style with every night's rest.</p>"
-          }
-        },
-        "content_XyjDdn": {
-          "type": "content",
-          "name": "Daybeds",
-          "settings": {
-            "title": "Daybeds",
-            "body": "<p>If you're looking for a subtle accent piece to add to your living space, a daybed is a great option for comfortable lounging when you aspire to take a load off and read or rest in the middle of the day. These styles usually come upholstered and offer a unique piece of bedroom furniture that isn't limited to just any one room.</p><p>Daybeds are wonderful for those needing a multifunctional piece that offers extra seating and a cozy spot for daytime naps or lounging. They're an excellent option for smaller spaces or guest rooms.</p>"
-          }
-        },
-        "content_NWiMWy": {
-          "type": "content",
-          "name": "Quality Beds: The Best Materials and Construction",
-          "settings": {
-            "title": "Quality Beds: The Best Materials and Construction",
-            "body": "<p>Buying a bed is a significant investment. Not only is it the centerpiece of your bedroom, but your bed is mainly responsible for your sleep quality. The right bed and mattress combination can help reduce aches and pains, resolve nighttime restlessness, and minimize tossing and turning. This leaves you feeling rested and rejuvenated for everything the day throws.</p><p>You also want your bed to last as long as possible. It's a large purchase, and it's not one you should be replacing frequently. At Mor Furniture for Less, we carry the highest quality beds on sale with attractive bed frames to match.</p>"
-          }
-        },
-        "content_Wi8Yat": {
-          "type": "content",
-          "name": "Mattresses & Mattress Support Systems",
-          "settings": {
-            "title": "Mattresses & Mattress Support Systems",
-            "body": "<p>When selecting your new furniture, you want your bed to be durable, resilient, and comfortable. Choose from mattress materials like memory foam, gel, hybrid, and more for your needed sleep support.</p><p>When choosing a mattress, the support system is key in providing proper spinal alignment and overall comfort. Options include innerspring, pocket coil mattresses, hybrid support systems, and adjustable base support.</p>"
-          }
-        },
-        "content_6cwD86": {
-          "type": "content",
-          "name": "Bed Frame Composition",
-          "settings": {
-            "title": "Bed Frame Composition",
-            "body": "<p>Your bed frame should be made of sturdy material and feature adequate hardware. Generally, look for wood and metal composition. Solid wood and veneers are frequent combinations in bed frames, providing the reliability you expect while saving on the cost typically associated with solid wood frames.</p><p>For metal bed frames, steel construction is the way to go. This metal is known for being lightweight but highly sustainable. It's known for its strength, meaning the frame is less likely to warp, bend, or break over time.</p>"
-          }
-        },
-        "content_yw4zLk": {
-          "type": "content",
-          "name": "How to Determine What Style Bed is Best for Your Bedroom",
-          "settings": {
-            "title": "How to Determine What Style Bed is Best for Your Bedroom",
-            "body": "<p>Tips for buying a bed include space considerations, the existing style of your room, and the purpose of the bed. For example, are you shopping for youth beds on sale that require features like a built-in desk or storage space? Or do you need a smaller, no-frills bed for a guest bedroom? A Murphy bed or futon may do if you want to add additional sleep space to an already furnished area.</p><p>If looking at beds on sale for a primary suite, you may want a king bed with more features like drawers underneath for extra linens or seasonal clothing. Keep in mind that when it comes to bed size, there should always be 36-inch pathways between your bed frame and all other furniture or walls, allowing you to navigate the area comfortably without bumping knees or stubbing toes.</p><p>When adding <a href=\"https://www.morfurniture.com/catalog/bedroom-nightstands-bedside-tables\" target=\"_self\">nightstands</a> or end tables, ensure at least 3 to 4 inches between the bed and the next piece of furniture and the same amount of space between the table and the wall. This helps the room avoid looking cramped and allows you to access outlets and open drawers easily.</p>"
-          }
-        },
-        "content_XgL6CM": {
-          "type": "content",
-          "name": "Quality Beds with Functional Features",
-          "settings": {
-            "title": "Quality Beds with Functional Features",
-            "body": "<p>We prioritize both comfort and practicality in our selection of beds. Designed to cater to a range of needs, many of our beds come with built-in features that enhance your bedroom's functionality. From extra storage space to additional comfort, these beds offer everything you need for a clutter-free and organized sleep environment.</p><p>Examples of these features include:</p><ul><li><strong>Built-in Shelving</strong>: Convenient storage for books, alarm clocks, or décor is right at your fingertips.</li><li><strong>Drawers & Storage Spaces</strong>: Maximize bedroom storage with hidden drawers or under-bed compartments for seasonal items or extra bedding.</li><li><strong>Integrated End Tables</strong>: Some beds feature attached end tables for a sleek, space-saving solution.</li><li><strong>USB Charging Ports</strong>: Easily charge your devices from the comfort of your bed with built-in charging ports.</li><li><strong>Headboard Lighting</strong>: Many beds include headboards with integrated lighting, perfect for late-night reading.</li></ul><p>Whether you want to save space or add convenience, these beds combine top-notch quality with functional designs.</p>"
-          }
-        },
-        "content_e9EQ4W": {
-          "type": "content",
-          "name": "Room Layout and Bed Sizing Tips",
-          "settings": {
-            "title": "Room Layout and Bed Sizing Tips",
-            "body": "<p>Choosing the right bed size and layout for your bedroom is essential for creating a functional and comfortable space. When planning your room, consider both the size of the bed and the available floor space to ensure easy movement and accessibility. Whether you live in a one-bedroom apartment or a six-bedroom home, knowing the correct dimensions of your space and the floor plan you're working with is essential.<br/><br/></p>"
-          }
-        },
-        "content_rFgURt": {
-          "type": "content",
-          "name": "Choosing the Right Bed Size for Your Space",
-          "settings": {
-            "title": "Choosing the Right Bed Size for Your Space",
-            "body": "<p>When choosing the right bed size for your space, consider room dimensions and your needs. A Twin or Full works well for smaller rooms, while a Queen is ideal for couples. A King or California King provides extra comfort and space for larger rooms.</p><p>You always want to leave four inches of clearance between walls and other furniture, and three feet for walkways and doorways. Take note of outlet placement, television placement, and more within your space.</p><p>Below are the standard measurements for beds of various sizes. It's always a good idea to pre-measure the dimensions of your room and use painter's tape to mark key boundaries.</p><ul><li><strong>Twin Beds.</strong> 38\" x 75\". Great for kids or small spaces.</li><li><strong>Full Beds.</strong> 54\" x 75\". Perfect for solo sleepers who need more space.</li><li><strong>Queen Beds.</strong> 60\" x 80\". It is a popular choice for couples or individuals who want extra room.</li><li><strong>King Beds.</strong> 76\" x 80\". It is ideal for couples seeking more sleeping space.</li><li><strong>California King Beds</strong>. 72\" x 84\" Provides extra length, great for taller sleepers.</li></ul><p>Additionally, always account for bed frames, headboards, and footboards. Some types of bedroom beds, like sleigh beds, for example, require extra room to accommodate the features of their design.</p>"
-          }
-        },
-        "content_jkUtxf": {
-          "type": "content",
-          "name": "Maintenance and Care for Longevity",
-          "settings": {
-            "title": "Maintenance and Care for Longevity",
-            "body": "<p>Proper maintenance of bedroom beds is essential to prolong the life of your furniture and keep it looking great. Regular care ensures comfort and helps preserve the structural integrity of your mattress and frame. Following a few simple steps, you can maintain your investment and enjoy restful nights for years.</p><ul><li><strong>Rotate Your Mattress. </strong>Flip or rotate every 3-6 months to ensure even wear.</li><li><strong>Clean Regularly.</strong> Vacuum your mattress to remove dust, allergens, and debris.</li><li><strong>Use a Mattress Protector.</strong> Protect from spills, stains, and wear with a durable cover.</li><li><strong>Tighten Bed Frame Screws.</strong> Check periodically to prevent squeaks and ensure stability.</li><li><strong>Avoid Jumping.</strong> This helps maintain the bed's structural integrity over time.</li></ul>"
-          }
-        },
-        "content_V6ATNE": {
-          "type": "content",
-          "name": "Why Buy Beds from Mor Furniture for Less?",
-          "settings": {
-            "title": "Why Buy Beds from Mor Furniture for Less?",
-            "body": "<p>At Mor Furniture for Less, you can find traditional styles crafted with fine detail, modern platform beds with tufted headboards and clean lines, rustic pieces constructed from beautifully weathered solid wood, and classic midcentury-inspired beds. Complete your room with a mattress from SleepMor, and rest assured you'll sleep comfortably and in style.</p><p>You'll also get the lowest pricing on all beds for sale, backed by our <em><strong>double-the-difference guarantee*. </strong></em>For even more savings, check out our beds on sale in the clearance section or discounts that run through our regular promotions.</p>"
+            "title": "Shop Mor Furniture for Less Today",
+            "body": "<p>Shop Mor Furniture for Less today and see why customers are raving about their experience at our furniture stores! Our Google reviews speak for themselves. People say the Mor staff is \"amazing,\" \"kind,\" and \"welcoming.\" We're known for providing a great variety of items in all shapes, sizes, colors, and styles. Here, you'll find durable, elegant, fashionable furniture for every space.<br/><br/>From the largest homes to the smallest apartments, we have the items you need to complete the look you're going for. With complete furniture sets and the perfect finishing touches, there's nothing we don't have. Shop our line of accessories, including bedding and decorative accents, and make any place feel just like home.</p>"
           }
         }
       },
@@ -553,17 +446,7 @@
         "content_ypDwgb",
         "content_ykzAxU",
         "content_z9wzEz",
-        "content_Xw9Trq",
-        "content_XyjDdn",
-        "content_NWiMWy",
-        "content_Wi8Yat",
-        "content_6cwD86",
-        "content_yw4zLk",
-        "content_XgL6CM",
-        "content_e9EQ4W",
-        "content_rFgURt",
-        "content_jkUtxf",
-        "content_V6ATNE"
+        "content_Xw9Trq"
       ],
       "name": "Content",
       "settings": {}
