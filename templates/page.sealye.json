@@ -394,24 +394,24 @@
           "type": "column",
           "settings": {
             "title": "Support",
-            "subtitle": "Perfect Sleep.Life Balance",
-            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
+            "subtitle": "Perfect Sleep",
+            "desc": "The newest Sealy collections feature the best materials — and the latest innovation in coil design — for the deep, relaxing sleep you need to take on tomorrow."
           }
         },
         "column_KVzV4Q": {
           "type": "column",
           "settings": {
-            "title": "Support",
-            "subtitle": "Perfect Sleep.Life Balance",
-            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
+            "title": "Quality",
+            "subtitle": "Life Balance",
+            "desc": "All of our Sealy mattresses are rigorously tested to exceed industry testing standards, ensuring they’ll stand the test of time."
           }
         },
         "column_47pkzT": {
           "type": "column",
           "settings": {
-            "title": "Support",
-            "subtitle": "Perfect Sleep.Life Balance",
-            "desc": "We partnered with orthopedic specialists to create the targeted support and whole-body comfort you need to sleep deeper, wake refreshed, and take on tomorrow."
+            "title": "Value",
+            "subtitle": "Best Savings",
+            "desc": "Sealy is committed to delivering a restful night to every sleeper — regardless of shape, size, sleep style, or budget."
           }
         }
       },
@@ -424,7 +424,7 @@
       "settings": {
         "background_image": "shopify://shop_images/s-_13.png",
         "heading": "Why Sealy?",
-        "subheading": "Inspired by Science. Trusted by Millions."
+        "subheading": "Tested beyond industry standards, Sealy® has provided quality,comfort, and trusted support, giving millions of people agreat night’s sleep."
       }
     },
     "brand_product_with_button_X4zje3": {
