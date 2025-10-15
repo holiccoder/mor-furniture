@@ -473,6 +473,46 @@
             "title": "How to Determine What Style Bed is Best for Your Bedroom",
             "body": "<p>Tips for buying a bed include space considerations, the existing style of your room, and the purpose of the bed. For example, are you shopping for youth beds on sale that require features like a built-in desk or storage space? Or do you need a smaller, no-frills bed for a guest bedroom? A Murphy bed or futon may do if you want to add additional sleep space to an already furnished area.</p><p>If looking at beds on sale for a primary suite, you may want a king bed with more features like drawers underneath for extra linens or seasonal clothing. Keep in mind that when it comes to bed size, there should always be 36-inch pathways between your bed frame and all other furniture or walls, allowing you to navigate the area comfortably without bumping knees or stubbing toes.</p><p>When adding <a href=\"https://www.morfurniture.com/catalog/bedroom-nightstands-bedside-tables\" target=\"_self\">nightstands</a> or end tables, ensure at least 3 to 4 inches between the bed and the next piece of furniture and the same amount of space between the table and the wall. This helps the room avoid looking cramped and allows you to access outlets and open drawers easily.</p>"
           }
+        },
+        "content_XgL6CM": {
+          "type": "content",
+          "name": "Quality Beds with Functional Features",
+          "settings": {
+            "title": "Quality Beds with Functional Features",
+            "body": "<p>We prioritize both comfort and practicality in our selection of beds. Designed to cater to a range of needs, many of our beds come with built-in features that enhance your bedroom's functionality. From extra storage space to additional comfort, these beds offer everything you need for a clutter-free and organized sleep environment.</p><p>Examples of these features include:</p><ul><li><strong>Built-in Shelving</strong>: Convenient storage for books, alarm clocks, or décor is right at your fingertips.</li><li><strong>Drawers & Storage Spaces</strong>: Maximize bedroom storage with hidden drawers or under-bed compartments for seasonal items or extra bedding.</li><li><strong>Integrated End Tables</strong>: Some beds feature attached end tables for a sleek, space-saving solution.</li><li><strong>USB Charging Ports</strong>: Easily charge your devices from the comfort of your bed with built-in charging ports.</li><li><strong>Headboard Lighting</strong>: Many beds include headboards with integrated lighting, perfect for late-night reading.</li></ul><p>Whether you want to save space or add convenience, these beds combine top-notch quality with functional designs.</p>"
+          }
+        },
+        "content_e9EQ4W": {
+          "type": "content",
+          "name": "Room Layout and Bed Sizing Tips",
+          "settings": {
+            "title": "Room Layout and Bed Sizing Tips",
+            "body": "<p>Choosing the right bed size and layout for your bedroom is essential for creating a functional and comfortable space. When planning your room, consider both the size of the bed and the available floor space to ensure easy movement and accessibility. Whether you live in a one-bedroom apartment or a six-bedroom home, knowing the correct dimensions of your space and the floor plan you're working with is essential.<br/><br/></p>"
+          }
+        },
+        "content_rFgURt": {
+          "type": "content",
+          "name": "Choosing the Right Bed Size for Your Space",
+          "settings": {
+            "title": "Choosing the Right Bed Size for Your Space",
+            "body": "<p>When choosing the right bed size for your space, consider room dimensions and your needs. A Twin or Full works well for smaller rooms, while a Queen is ideal for couples. A King or California King provides extra comfort and space for larger rooms.</p><p>You always want to leave four inches of clearance between walls and other furniture, and three feet for walkways and doorways. Take note of outlet placement, television placement, and more within your space.</p><p>Below are the standard measurements for beds of various sizes. It's always a good idea to pre-measure the dimensions of your room and use painter's tape to mark key boundaries.</p><ul><li><strong>Twin Beds.</strong> 38\" x 75\". Great for kids or small spaces.</li><li><strong>Full Beds.</strong> 54\" x 75\". Perfect for solo sleepers who need more space.</li><li><strong>Queen Beds.</strong> 60\" x 80\". It is a popular choice for couples or individuals who want extra room.</li><li><strong>King Beds.</strong> 76\" x 80\". It is ideal for couples seeking more sleeping space.</li><li><strong>California King Beds</strong>. 72\" x 84\" Provides extra length, great for taller sleepers.</li></ul><p>Additionally, always account for bed frames, headboards, and footboards. Some types of bedroom beds, like sleigh beds, for example, require extra room to accommodate the features of their design.</p>"
+          }
+        },
+        "content_jkUtxf": {
+          "type": "content",
+          "name": "Maintenance and Care for Longevity",
+          "settings": {
+            "title": "Maintenance and Care for Longevity",
+            "body": "<p>Proper maintenance of bedroom beds is essential to prolong the life of your furniture and keep it looking great. Regular care ensures comfort and helps preserve the structural integrity of your mattress and frame. Following a few simple steps, you can maintain your investment and enjoy restful nights for years.</p><ul><li><strong>Rotate Your Mattress. </strong>Flip or rotate every 3-6 months to ensure even wear.</li><li><strong>Clean Regularly.</strong> Vacuum your mattress to remove dust, allergens, and debris.</li><li><strong>Use a Mattress Protector.</strong> Protect from spills, stains, and wear with a durable cover.</li><li><strong>Tighten Bed Frame Screws.</strong> Check periodically to prevent squeaks and ensure stability.</li><li><strong>Avoid Jumping.</strong> This helps maintain the bed's structural integrity over time.</li></ul>"
+          }
+        },
+        "content_V6ATNE": {
+          "type": "content",
+          "name": "Why Buy Beds from Mor Furniture for Less?",
+          "settings": {
+            "title": "Why Buy Beds from Mor Furniture for Less?",
+            "body": "<p>At Mor Furniture for Less, you can find traditional styles crafted with fine detail, modern platform beds with tufted headboards and clean lines, rustic pieces constructed from beautifully weathered solid wood, and classic midcentury-inspired beds. Complete your room with a mattress from SleepMor, and rest assured you'll sleep comfortably and in style.</p><p>You'll also get the lowest pricing on all beds for sale, backed by our <em><strong>double-the-difference guarantee*. </strong></em>For even more savings, check out our beds on sale in the clearance section or discounts that run through our regular promotions.</p>"
+          }
         }
       },
       "block_order": [
@@ -489,7 +529,12 @@
         "content_NWiMWy",
         "content_Wi8Yat",
         "content_6cwD86",
-        "content_yw4zLk"
+        "content_yw4zLk",
+        "content_XgL6CM",
+        "content_e9EQ4W",
+        "content_rFgURt",
+        "content_jkUtxf",
+        "content_V6ATNE"
       ],
       "name": "Content",
       "settings": {}
