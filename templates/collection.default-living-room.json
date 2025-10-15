@@ -241,7 +241,7 @@
           "settings": {
             "title": "Recliner Chairs",
             "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
-            "url": ""
+            "url": "shopify://collections/recliner-lift-chairs"
           }
         },
         "category_FQVLab": {
@@ -255,6 +255,7 @@
         },
         "category_9L3YDY": {
           "type": "category",
+          "name": "Loveseats",
           "settings": {
             "title": "Loveseats",
             "image": "shopify://shop_images/Martina_2_Power_Loveseat_in_Dark_Brown_Angled_LivingRoom.png",
@@ -263,6 +264,7 @@
         },
         "category_XhMLUJ": {
           "type": "category",
+          "name": "Chair and Accent Chairs",
           "settings": {
             "title": "Chair and Accent Chairs",
             "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
@@ -271,6 +273,7 @@
         },
         "category_xdPzpG": {
           "type": "category",
+          "name": "Ottomans",
           "settings": {
             "title": "Ottomans",
             "image": "shopify://shop_images/York_Ottoman_in_York_Chestnut_Angle_LivingRoom.png",
