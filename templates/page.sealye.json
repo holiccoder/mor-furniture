@@ -102,9 +102,9 @@
       ],
       "settings": {
         "card_text_align": "center",
-        "heading": "Engineered for Excellence, Designed for Dreams",
+        "heading": "Reliable Support for Restful Sleep",
         "title_font_size": 30,
-        "description": "<p>Rest & Renew brings next-level sleep innovation to your bedroom. Crafted with advanced materialslike graphene-infused cooling fabrics, pressure-relieving copper gel foams, and precision-engineeredzoned support, our mattresses are built to optimize your rest.</p>",
+        "description": "<p>Inspired by our pioneering work with orthopedic specialists, this is a collection 140 years in the making. Each Posturepedic® mattress features Sealy's legendary targeted support for your core and responsive coils for a satisfying night's sleep.</p>",
         "text_color": "#1a1b18",
         "card_background_color": "#f7f7f7",
         "columns": 3,
@@ -120,7 +120,7 @@
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
             "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
-            "product_title": "Sealy Posturepedic Spring",
+            "product_title": "Sealy Posturepedic® Spring",
             "product_description": "<p>Provides responside comfort & support at an affordable price.</p>"
           }
         },
@@ -130,7 +130,7 @@
             "product": "sealy-albany-ii-hybrid-medium-mattress-salbm",
             "label_text": "Most Popular",
             "image": "shopify://shop_images/Albany_Hybd_II_Med_Angle.jpg",
-            "product_title": "Sealy Posturepedic Hybrid",
+            "product_title": "Sealy Posturepedic® Hybrid",
             "product_description": "<p>Best-selling mattress inspired by our work with orthopedic specialists</p>"
           }
         },
@@ -140,7 +140,7 @@
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Most Advanced",
             "image": "shopify://shop_images/Sealy_Posturepedic_Hybrid_mattress_with_a_red_badge_advertising_2x_a8315aba-1d14-4577-8fdb-04799fb8834c.png",
-            "product_title": "Sealy Posturepedic Elite",
+            "product_title": "Sealy Posturepedic® Elite",
             "product_description": "<p>A superior collection that takes cooling, comfort & support to the next level</p>"
           }
         }
@@ -236,7 +236,7 @@
         "text_AAYCmV": {
           "type": "text",
           "settings": {
-            "text": "<p>Every mattress in the Lux Estate Collection provides an elevated level ofsupport by combining our exclusive TEMPUR-indulge\" Memory Foam andIntelliCoile innersprings to provide supportive pressure relief night after night.</p>",
+            "text": "<p>If you want to be your best, you have to sleep your best. That's why our signature Posturepedic®Elite collection features the best in Sealy®materials and expertise.</p>",
             "text_style": "body"
           }
         },
