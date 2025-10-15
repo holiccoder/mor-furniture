@@ -179,6 +179,31 @@
     },
     "collection_banner_niwVWf": {
       "type": "collection-banner",
+      "blocks": {
+        "heading_i6NT4V": {
+          "type": "heading",
+          "settings": {
+            "heading": "Custom Order",
+            "heading_size": 58,
+            "mobile_heading_size": 46
+          }
+        },
+        "subtitle_4LNKT9": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "The ball is in your court! These collections are completely customizable with your choice of fabrics, seat composition, and orientation so that you can get furniture that works perfectly for your home. Choose a style and make it your own with a wide variety of looks and layouts.",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 16,
+            "max_width": 1000,
+            "mobile_max_width": 1000,
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "heading_i6NT4V",
+        "subtitle_4LNKT9"
+      ],
       "name": "New Collection Banner",
       "settings": {
         "full_width": true,
