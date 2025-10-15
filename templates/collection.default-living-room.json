@@ -638,6 +638,7 @@
       "blocks": {
         "item_GdN8rV": {
           "type": "item",
+          "name": "Transitional",
           "settings": {
             "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
             "title": "Transitional",
@@ -647,6 +648,7 @@
         },
         "item_HaPmJW": {
           "type": "item",
+          "name": "Modern Farmhouse",
           "settings": {
             "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
             "title": "Modern Farmhouse",
@@ -699,7 +701,7 @@
         "item_zG8zgU",
         "item_MhRJYQ"
       ],
-      "name": "Limited Time Sales New",
+      "name": "More Options By Style",
       "settings": {
         "heading": "More Options By Style",
         "button_text": "",
