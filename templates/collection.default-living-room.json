@@ -360,10 +360,11 @@
       "blocks": {
         "item_4ezdWn": {
           "type": "item",
+          "name": "Sofas",
           "settings": {
             "image": "shopify://shop_images/collection_sofa.jpg",
             "title": "Sofas",
-            "url": "shopify://collections/living-room-sofas",
+            "url": "shopify://collections/sofas",
             "title_font_weight": 600
           }
         },
