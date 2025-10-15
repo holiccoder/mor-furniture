@@ -360,7 +360,7 @@
         },
         "item_VfHKGX": {
           "type": "item",
-          "name": "Coffee Tables",
+          "name": "Coffee & End Tables",
           "settings": {
             "image": "shopify://shop_images/collection_table.jpg",
             "title": "Coffee & End Tables",
@@ -370,11 +370,11 @@
         },
         "item_aiBD3Y": {
           "type": "item",
-          "name": "Decor",
+          "name": "Lighting & Decor",
           "settings": {
             "image": "shopify://shop_images/collection_lamp.jpg",
             "title": "Lighting & Decor",
-            "url": "",
+            "url": "shopify://collections/living-room-decor",
             "title_font_weight": 600
           }
         },
