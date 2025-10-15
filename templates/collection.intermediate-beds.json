@@ -107,7 +107,7 @@
           "type": "item",
           "name": "Reclining",
           "settings": {
-            "text": "Reclining",
+            "text": "Recliners",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
@@ -131,7 +131,7 @@
           "type": "item",
           "name": "Mattresses ",
           "settings": {
-            "text": "Mattress",
+            "text": "Mattresses",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
@@ -161,6 +161,7 @@
         },
         "item_zqrVTw": {
           "type": "item",
+          "name": "Consoles",
           "settings": {
             "text": "Consoles",
             "url": ""
@@ -168,6 +169,7 @@
         },
         "item_cYF6XH": {
           "type": "item",
+          "name": "Desks",
           "settings": {
             "text": "Desks",
             "url": ""
