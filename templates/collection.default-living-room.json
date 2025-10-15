@@ -370,10 +370,11 @@
         },
         "item_VfHKGX": {
           "type": "item",
+          "name": "Coffee Tables",
           "settings": {
             "image": "shopify://shop_images/collection_table.jpg",
-            "title": "Table",
-            "url": "",
+            "title": "Coffee Tables",
+            "url": "shopify://collections/coffee-tables",
             "title_font_weight": 600
           }
         },
