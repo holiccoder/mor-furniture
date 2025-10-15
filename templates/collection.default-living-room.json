@@ -217,15 +217,6 @@
     "collection_category_4EwbFt": {
       "type": "collection-category",
       "blocks": {
-        "category_9HzhPT": {
-          "type": "category",
-          "name": "Sofa & Loveseat Sets",
-          "settings": {
-            "title": "Sofa & Loveseat Sets",
-            "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
-            "url": "shopify://collections/sofa-loveseat-sets"
-          }
-        },
         "category_F4zWXT": {
           "type": "category",
           "name": "Sofas & Couches",
@@ -282,7 +273,6 @@
         }
       },
       "block_order": [
-        "category_9HzhPT",
         "category_F4zWXT",
         "category_GrFyKx",
         "category_FQVLab",
