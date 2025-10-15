@@ -318,7 +318,7 @@
           "type": "button",
           "settings": {
             "button_label": "Shop Crypton",
-            "button_link": "shopify://collections/2607-living-room",
+            "button_link": "shopify://collections/crypton-fabric",
             "button_style_secondary": false
           }
         }
@@ -328,7 +328,7 @@
         "text_reJA3m",
         "button_nJGNiK"
       ],
-      "name": "CollectionImageWithText",
+      "name": "Shop Crypton ",
       "settings": {
         "full_width": false,
         "link_to_sub_nav": "",
