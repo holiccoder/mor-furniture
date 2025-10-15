@@ -380,6 +380,7 @@
         },
         "item_azganb": {
           "type": "item",
+          "name": "Sleeper Sofas",
           "settings": {
             "image": "shopify://shop_images/collection_sleeper.jpg",
             "title": "Sleeper Sofas",
@@ -389,6 +390,7 @@
         },
         "item_ExCkiU": {
           "type": "item",
+          "name": "Sectionals",
           "settings": {
             "image": "shopify://shop_images/collection_sectionals.jpg",
             "title": "Sectionals",
