@@ -739,7 +739,7 @@
           "type": "button",
           "settings": {
             "button_text": "Shop Recliners",
-            "button_link": "shopify://collections/living-room-recliners"
+            "button_link": "shopify://collections/recliners"
           }
         }
       },
