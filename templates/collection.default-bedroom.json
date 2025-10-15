@@ -738,33 +738,37 @@
       "blocks": {
         "column_w3CWec": {
           "type": "column",
+          "name": "Twin Size",
           "settings": {
-            "image": "shopify://shop_images/Diamond_Recliner_in_Gray_Angled_LivingRoom.png",
-            "title": "Manual Reclining",
+            "image": "shopify://shop_images/RUFF_HEWN_PANEL_BED_NONE_SAMUEL_LAWRENCE_BROWN_TWIN_5_bedroom.png",
+            "title": "Twin Size",
             "url": ""
           }
         },
         "column_JTbiGt": {
           "type": "column",
+          "name": "Full Size",
           "settings": {
-            "image": "shopify://shop_images/Cortez_Power_Recliner_in_Dark_Brown_Angle_LivingRoom.png",
-            "title": "Power Reclining",
+            "image": "shopify://shop_images/5_Single_shot_FULL_MODUS_BROWN_NONE_bedroom.png",
+            "title": "Full Size",
             "url": ""
           }
         },
         "column_F67p7f": {
           "type": "column",
+          "name": "Queen Size",
           "settings": {
-            "image": "shopify://shop_images/Hermes_Lift_Chair_in_Brown_Lift_LivingRoom.png",
-            "title": "Lift Reclining",
+            "image": "shopify://shop_images/Yellowstone_Panel_Bed_in_Canyon_Queen_Angle_queenbedroom.png",
+            "title": "Queen Size",
             "url": ""
           }
         },
         "column_8BEPKj": {
           "type": "column",
+          "name": "King Size",
           "settings": {
-            "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
-            "title": "All Reclining Furniture",
+            "image": "shopify://shop_images/Mariana_Panel_Bed_in_Vintage_Creme_CA_King_Angled_bedroomking.png",
+            "title": "King Size",
             "url": ""
           }
         }
@@ -775,7 +779,7 @@
         "column_F67p7f",
         "column_8BEPKj"
       ],
-      "name": "Recliners",
+      "name": "Bed Size",
       "settings": {
         "column_per_row": 4
       }
