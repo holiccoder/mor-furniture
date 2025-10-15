@@ -203,7 +203,7 @@
         "heading_CdHcjk",
         "subtitle_QezajN"
       ],
-      "name": "New Collection Banner",
+      "name": "Bedroom Banner",
       "settings": {
         "full_width": true,
         "image": "shopify://shop_images/bedroom_desktopbanner.jpg",
@@ -228,6 +228,7 @@
         },
         "category_GrFyKx": {
           "type": "category",
+          "name": "Nightstands & Bedside Tables",
           "settings": {
             "title": "Nightstands & Bedside Tables",
             "image": "shopify://shop_images/MARIANA_NIGHTSTAND_5_Bedroom.png",
