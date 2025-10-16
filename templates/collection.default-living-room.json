@@ -324,6 +324,15 @@
             "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
             "url": "shopify://collections/tv-stands-media-storage"
           }
+        },
+        "category_yG6TzV": {
+          "type": "category",
+          "name": "TV Stands & Media Storage",
+          "settings": {
+            "title": "Accent Cabinets",
+            "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
+            "url": "shopify://collections/accent-cabinets"
+          }
         }
       },
       "block_order": [
@@ -338,7 +347,8 @@
         "category_XhMLUJ",
         "category_xjCyVC",
         "category_UrRJRt",
-        "category_qmckBM"
+        "category_qmckBM",
+        "category_yG6TzV"
       ],
       "name": "Shop by Living Room Category",
       "settings": {
