@@ -610,6 +610,7 @@
       "blocks": {
         "heading_d9jx3T": {
           "type": "heading",
+          "disabled": true,
           "settings": {
             "heading": "Shop by Mattress Size",
             "heading_size": 42,
@@ -640,6 +641,7 @@
         "subtitle_xgNaRH",
         "button_KqgXwB"
       ],
+      "disabled": true,
       "name": "New Collection Banner",
       "settings": {
         "full_width": false,
@@ -693,6 +695,7 @@
         "column_F67p7f",
         "column_8BEPKj"
       ],
+      "disabled": true,
       "name": "Bed Size",
       "settings": {
         "column_per_row": 4
