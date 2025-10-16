@@ -316,7 +316,7 @@
         "heading_3qPpYK": {
           "type": "heading",
           "settings": {
-            "heading": "Best Selling Beds",
+            "heading": "Best Selling Bedroom Sets",
             "heading_size": "h1"
           }
         },
@@ -330,7 +330,7 @@
         "button_nJGNiK": {
           "type": "button",
           "settings": {
-            "button_label": "Shop Beds",
+            "button_label": "Shop Bedroom Sets",
             "button_link": "shopify://collections/bedroom-beds",
             "button_style_secondary": false
           }
