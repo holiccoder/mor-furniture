@@ -221,7 +221,7 @@
       "name": "About Us Banner",
       "settings": {
         "show_device": "all",
-        "bg_image": "shopify://shop_images/20251014163015_7_24.png",
+        "bg_image": "shopify://shop_images/designerseries_mobile.svg",
         "bg_mobile_image": "shopify://shop_images/20251014163031_8_24.png",
         "banner_url": "",
         "text_color": "#ffffff",
@@ -299,6 +299,7 @@
         "item_344pCM",
         "item_HhnMeU"
       ],
+      "disabled": true,
       "name": "CollectionMore Explore",
       "settings": {
         "heading": "Discover Your Perfect Living Room",
