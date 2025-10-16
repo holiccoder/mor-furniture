@@ -9,7 +9,11 @@
   {% render 'product-variant-picker', product: product, block: block, product_form_id: product_form_id %}
 {% endcomment %}
 
-
+<script>
+  window.addEventListener('load', () => {
+    console.log('oi');
+  })
+</script>
 
 {%- unless product.has_only_default_variant -%}
   <variant-selects
