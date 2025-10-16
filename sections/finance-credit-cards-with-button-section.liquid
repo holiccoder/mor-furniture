@@ -88,6 +88,12 @@
           "default": "#fff"
         },
         {
+          "type": "color",
+          "id": "button_border_color1",
+          "label": "Button1 Border Color",
+          "default": "rgba(78, 78, 78, 0.84)"
+        },
+        {
           "type": "text",
           "id": "button_label2",
           "label": "Button2 Label",
@@ -109,6 +115,11 @@
           "id": "button_text_color2",
           "label": "Button2 Text Color",
           "default": "#fff"
+        },
+        {
+          "type": "color",
+          "id": "button_border_color2",
+          "label": "Button2 Border Color",
         }
       ]
     }
@@ -153,7 +164,7 @@
                   class="credit-card-btn "
                   href="{{ block.settings.button_url1 }}"
                   target="_blank"
-                  style="background:{{ block.settings.button_bg_color1 }};color:{{ block.settings.button_text_color1 }};"
+                  style="background:{{ block.settings.button_bg_color1 }};color:{{ block.settings.button_text_color1 }};{% if block.settings.button_border_color1 != blank %}border: 1px solid {{ block.settings.button_border_color1 }};{% endif %}"
                 >
                   {{- block.settings.button_label1 -}}
                 </a>
@@ -163,7 +174,7 @@
                   class="credit-card-btn "
                   href="{{ block.settings.button_url2 }}"
                   target="_blank"
-                  style="background:{{ block.settings.button_bg_color2 }};color:{{ block.settings.button_text_color2 }};"
+                  style="background:{{ block.settings.button_bg_color2 }};color:{{ block.settings.button_text_color2 }};{% if block.settings.button_border_color2 != blank %}border: 1px solid {{ block.settings.button_border_color2 }};{% endif %}"
                 >
                   {{- block.settings.button_label2 -}}
                 </a>
@@ -312,6 +323,7 @@
       }
       .credit-cards-with-button-section .credit-card-btn:first-child {
         margin-right: 8px;
+        margin-bottom: 8px;
       }
       .credit-cards-with-button-section .credit-card-footer:not(empty) {
         margin: 8px 0 32px 0;
@@ -320,7 +332,7 @@
       .credit-cards-with-button-section .credit-card-footer a {
         color: #0086b2;
       }
-      @media screen and (max-width: 990px) {
+      @media (max-width: 990px) {
         .credit-cards-with-button-section .credit-cards-list {
           flex-direction: column;
         }
@@ -341,8 +353,6 @@
          .credit-cards-with-button-section .credit-cards-list>div:last-child {
           padding-top: 100px;
          }
-      }
-      @media (max-width: 768px) {
         .credit-cards-with-button-section .credit-cards-main-title {
           margin-bottom: 32px;
           font-size: 28px;
