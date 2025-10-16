@@ -90,8 +90,10 @@
         {% for attr in attrs_array %}
           {% liquid
             assign attr_handle = attr | handleize
+            assign real_attr_handle = attr_handle | prepend: 'extra_data_'
             assign attr_title = attr | replace: '_', ' ' | capitalize
-            assign attr_value = product.metafields.custom[attr_handle]
+            assign product_first_variant = product.first_available_variant
+            assign attr_value = product_first_variant.metafields.custom[real_attr_handle]
           %}
           {% if attr_value != blank %}
             {% assign actual_attr_number = actual_attr_number | plus: 1 %}
