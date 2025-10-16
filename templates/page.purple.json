@@ -115,9 +115,9 @@
         "title_font_size": 28,
         "description": "",
         "text_color": "#1a1b18",
-        "card_background_color": "#efe9f5",
+        "card_background_color": "#f8f5f3",
         "columns": 4,
-        "card_padding": 20
+        "card_padding": 30
       }
     },
     "brand_image_with_text_jBxgCN": {
@@ -151,7 +151,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://collections/vendor-stearns-foster",
             "button_style_secondary": false
           }
         }
@@ -165,7 +165,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "custom_class": "brand-page-width",
-        "theme_color": "#2b2b2b",
+        "theme_color": "#00103b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/RestorePlus_mattress_in_bedroom_setting.png",
         "height": "adapt",
@@ -222,10 +222,11 @@
         "text_WAg8kT",
         "button_zemgcY"
       ],
+      "disabled": true,
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "custom_class": "brand-page-width",
-        "theme_color": "#2b2b2b",
+        "theme_color": "#00103b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/Restore_mattress_in_bedroom_setting.png",
         "height": "adapt",
@@ -285,7 +286,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "custom_class": "brand-page-width",
-        "theme_color": "#2b2b2b",
+        "theme_color": "#00103b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/SF175YearsBV1.original_1.width-1000.avif",
         "height": "adapt",
@@ -354,7 +355,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "custom_class": "brand-page-width",
-        "theme_color": "#2b2b2b",
+        "theme_color": "#00103b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/SF175YearsAV2.original_1.width-1000.avif",
         "height": "adapt",
@@ -414,7 +415,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "custom_class": "brand-page-width",
-        "theme_color": "#2b2b2b",
+        "theme_color": "#00103b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/SF175YearsCV1.original_1.width-1000.avif",
         "height": "adapt",
