@@ -932,13 +932,6 @@
             "url": "shopify://collections/recliners"
           }
         },
-        "item_yyzAD8": {
-          "type": "item",
-          "settings": {
-            "text": "Mattress",
-            "url": "shopify://collections/mattresses-1"
-          }
-        },
         "item_jxkLHE": {
           "type": "item",
           "settings": {
@@ -949,8 +942,15 @@
         "item_YbkMU4": {
           "type": "item",
           "settings": {
-            "text": "Tables",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "text": "Nightstands",
+            "url": "shopify://collections/nightstands"
+          }
+        },
+        "item_yyzAD8": {
+          "type": "item",
+          "settings": {
+            "text": "Mattress",
+            "url": "shopify://collections/mattresses-1"
           }
         },
         "item_dpTJcR": {
@@ -985,9 +985,9 @@
       "block_order": [
         "item_Wfeith",
         "item_VLjyKi",
-        "item_yyzAD8",
         "item_jxkLHE",
         "item_YbkMU4",
+        "item_yyzAD8",
         "item_dpTJcR",
         "item_Y6rCKY",
         "item_XTQJgF",
