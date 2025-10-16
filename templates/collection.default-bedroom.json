@@ -371,21 +371,21 @@
     "collection_widget_more_explore1_btDyFU": {
       "type": "collection-widget-more-explore1",
       "blocks": {
+        "item_VfHKGX": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/bedsets_c3fd542f-5b4c-4ba3-b050-19c76f607dd9.jpg",
+            "title": "Bedroom Sets",
+            "url": "shopify://collections/bed-sets",
+            "title_font_weight": 600
+          }
+        },
         "item_4ezdWn": {
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/beds_16f39511-8f95-4db4-b142-013a589eb9bc.jpg",
             "title": "Beds",
             "url": "shopify://collections/living-room-sofas",
-            "title_font_weight": 600
-          }
-        },
-        "item_VfHKGX": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/bedsets_c3fd542f-5b4c-4ba3-b050-19c76f607dd9.jpg",
-            "title": "Bedroom Sets",
-            "url": "",
             "title_font_weight": 600
           }
         },
@@ -427,14 +427,14 @@
         }
       },
       "block_order": [
-        "item_4ezdWn",
         "item_VfHKGX",
+        "item_4ezdWn",
         "item_azganb",
         "item_ExCkiU",
         "item_LkcwMb",
         "item_aiBD3Y"
       ],
-      "name": "Shop Your Perfect Living Room",
+      "name": "Shop Your Perfect Bedroom",
       "settings": {
         "heading": "Shop Your Perfect Bedroom"
       }
