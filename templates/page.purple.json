@@ -24,32 +24,32 @@
         "banner_item_7qNgjF": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/nighttime_2x_938f348b-421e-41a9-b330-89e8806e4b9a.png",
-            "title": "90-Night Trial",
+            "item_icon": "shopify://shop_images/Enhance_Value_Props.original.avif",
+            "title": "In-Home Delivery",
             "item_subtitle": ""
           }
         },
         "banner_item_PbjMyA": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/daytime_icon_2x_cc6f6577-ff17-4334-9bfc-b782d102d4ce.png",
-            "title": "White Glove Delivery",
+            "item_icon": "shopify://shop_images/Enhance-Value-Props_0006_Vector-Smart-Object.original.avif",
+            "title": "90-Night Sleep Trial",
             "item_subtitle": ""
           }
         },
         "banner_item_FA4MhK": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/1_year_warranty_2x_a7609b9d-09d7-4eec-b531-3e5932c9e15e.png",
-            "title": "10-Year Warranty",
+            "item_icon": "shopify://shop_images/Enhance-Value-Props_0002_Vector-Smart-Object.avif",
+            "title": "0%APR for 60 Months",
             "item_subtitle": ""
           }
         },
         "banner_item_HWQWn7": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/star_icon_2x_2bb6fbcc-c916-465b-a67f-9108349074db.png",
-            "title": "0% APR for 36 Months!",
+            "item_icon": "shopify://shop_images/Enhance-Value-Props_0001_Vector-Smart-Object.original.avif",
+            "title": "10-Year Warranty",
             "item_subtitle": ""
           }
         }
@@ -63,8 +63,8 @@
       "settings": {
         "banner_image": "shopify://shop_images/22.png",
         "mobile_banner_image": "shopify://shop_images/22.png",
-        "banner_item-background": "#efe8f5",
-        "banner_item-text-color": "#1f1a5e"
+        "banner_item-background": "#ffffff",
+        "banner_item-text-color": "#00103b"
       }
     },
     "brand_features_YtbpzR": {
@@ -73,33 +73,33 @@
         "feature_yH7ixD": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/34.png",
-            "title": "Moves as You Move",
-            "description": "<p>The GelFlex® Grid is designed to offer auniversally life-changing sleep for all bodies and positions.</p>"
+            "image": "shopify://shop_images/OrderPlaced.width-250.avif",
+            "title": "Order Placed",
+            "description": "<p>Within 48 hours of receiving your online mattress order, we’ll send it to one of our US-based manufacturing facilities.</p>"
           }
         },
         "feature_Kz6KJk": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/35.png",
-            "title": "Balances Temperature",
-            "description": "<p>Fall asleep and stay asleep - Grid design features up to 1,400 air channels that naturally draw away excess heat ensuringan optimal sleep temperature and cooler sleep.</p>"
+            "image": "shopify://shop_images/HandcraftV2.width-250.avif",
+            "title": "Handcrafting Begins",
+            "description": "<p>Our Master Craftsmen will carefully hand-build your mattress using the highest-quality materials available.</p>"
           }
         },
         "feature_DX6gDP": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Clipboard_-_2025-04-28_19.50.52.png",
-            "title": "Instant Pressure Relief",
-            "description": "<p>Proprietary design conforms around the body and cradles pressure points for comfortable alignment that may reduce common aches and pains.</p>"
+            "image": "shopify://shop_images/ShippingSchedV2.width-250.avif",
+            "title": "Shipping Details",
+            "description": "<p>Once complete, we’ll package your order and ship it to a local delivery partner who will reach out to schedule delivery.</p>"
           }
         },
         "feature_f8wrwe": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/36.png",
-            "title": "Always Supportive",
-            "description": "<p>No sinking, no sagging, no problem. Airy,durable, bounce-back Grid keeps backand limbs supported.</p>"
+            "image": "shopify://shop_images/InHomeHepburnV2.width-250.avif",
+            "title": "In-Home Delivery",
+            "description": "<p>Our local team will place your new mattress in the room of your choice and even remove your old one (if requested).</p>"
           }
         }
       },
@@ -111,7 +111,7 @@
       ],
       "settings": {
         "card_text_align": "left",
-        "heading": "SOLUTIONS FOR YOUR SLEEP PROBLEMS",
+        "heading": "Made to Order Just for You",
         "title_font_size": 28,
         "description": "",
         "text_color": "#1a1b18",
@@ -311,6 +311,7 @@
     },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
+      "disabled": true,
       "settings": {
         "url": "",
         "image": "shopify://shop_images/25_5babe965-35c8-4573-a401-efbf76701150.png",
@@ -612,28 +613,25 @@
         "stat_BLM383": {
           "type": "stat",
           "settings": {
-            "icon": "shopify://shop_images/pain_icon_2x_96d78ae1-9c70-4494-8eb4-d38adf616746.png",
-            "value": "40%",
-            "label": "Reduction in pain",
-            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+            "value": "\"Quality & Comfort\"",
+            "label": "",
+            "description": "The comfort of Stearns & Foster is simply unmatched. The Reserve gives me enough support while being solid, yet soft on the top. I felt in love it from the start.\n\n- Agnes Alexandria, VA"
           }
         },
         "stat_LBND8J": {
           "type": "stat",
           "settings": {
-            "icon": "shopify://shop_images/cooling_icon_2x_7f0e416b-662b-47ae-b791-52d5c5f79cf6.png",
-            "value": "UP TO 4X",
-            "label": "Reduction in pain",
-            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+            "value": "\"Best Sleep Ever!\"",
+            "label": "",
+            "description": "Fell into the most luxurious sleep experience of my life! Once my body succumbed to this mattress I did not want to move! 10/10 I would recommend to my friends and family.\n\n-Sandman Morgan City, LA"
           }
         },
         "stat_R4mD3k": {
           "type": "stat",
           "settings": {
-            "icon": "shopify://shop_images/night_icon_2x_a0760a88-6fd1-4aeb-8bd5-1607635037b0.png",
-            "value": "21%",
-            "label": "Reduction in pain",
-            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+            "value": "\"Simply The Best\"",
+            "label": "",
+            "description": "Simply the best sleep I've ever experienced. I sleep comfortably and wake up refreshed. No more tossing and turning because of neck and back discomfort. Thank you!\n\n-Don San Jose, CA"
           }
         }
       },
@@ -644,7 +642,7 @@
       ],
       "name": "Trusted Stats",
       "settings": {
-        "title": "Trusted by 12.6 million sleepers",
+        "title": "Sleepers Love Stearns & Foster®",
         "background_color": "#f8f3ff",
         "title_color": "#2d1657",
         "card_background_color": "#f3e9ff",
