@@ -193,7 +193,7 @@
             "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 day payment options</li></ul>",
             "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/contact\" title=\"Contact\">Here</a>.</p>",
             "button_label1": "Manage Account",
-            "button_url1": "",
+            "button_url1": "https://americanfirstfinance.com/customer/",
             "button_bg_color1": "rgba(0,0,0,0)",
             "button_text_color1": "#434341",
             "button_border_color1": "#4e4e4ed6",
