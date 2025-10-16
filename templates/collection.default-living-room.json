@@ -297,6 +297,15 @@
             "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
             "url": "shopify://collections/chair"
           }
+        },
+        "category_xjCyVC": {
+          "type": "category",
+          "name": "Coffee Tables",
+          "settings": {
+            "title": "Coffee Tables",
+            "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
+            "url": "shopify://collections/coffee-tables"
+          }
         }
       },
       "block_order": [
@@ -308,7 +317,8 @@
         "category_GrFyKx",
         "category_byPp93",
         "category_xdPzpG",
-        "category_XhMLUJ"
+        "category_XhMLUJ",
+        "category_xjCyVC"
       ],
       "name": "Shop by Living Room Category",
       "settings": {
