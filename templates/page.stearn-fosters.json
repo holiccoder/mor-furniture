@@ -73,7 +73,7 @@
         "heading_NKXjc3": {
           "type": "heading",
           "settings": {
-            "heading": "Estate Collection",
+            "heading": "Lux Estate",
             "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
             "heading_font_size": 50,
             "heading_size": "h1"
@@ -162,7 +162,7 @@
       ],
       "settings": {
         "card_text_align": "center",
-        "heading": "175 Years of comfort, perfected.",
+        "heading": "Stearns & Fosters | 175 Years of comfort, perfected.",
         "title_font_size": 30,
         "description": "",
         "text_color": "#1a1b18",
@@ -178,46 +178,6 @@
         "url": "",
         "image": "shopify://shop_images/pay-ways.png",
         "mobile_image": "shopify://shop_images/pay-ways.png"
-      }
-    },
-    "brand_why_sealye_AWNtxA": {
-      "type": "brand-why-sealye",
-      "blocks": {
-        "column_rJtBCw": {
-          "type": "column",
-          "settings": {
-            "title": "Support",
-            "subtitle": "Perfect Sleep",
-            "desc": "The newest Sealy collections feature the best materials — and the latest innovation in coil design — for the deep, relaxing sleep you need to take on tomorrow."
-          }
-        },
-        "column_KVzV4Q": {
-          "type": "column",
-          "settings": {
-            "title": "Quality",
-            "subtitle": "Life Balance",
-            "desc": "All of our Sealy mattresses are rigorously tested to exceed industry testing standards, ensuring they’ll stand the test of time."
-          }
-        },
-        "column_47pkzT": {
-          "type": "column",
-          "settings": {
-            "title": "Value",
-            "subtitle": "Best Savings",
-            "desc": "Sealy is committed to delivering a restful night to every sleeper — regardless of shape, size, sleep style, or budget."
-          }
-        }
-      },
-      "block_order": [
-        "column_rJtBCw",
-        "column_KVzV4Q",
-        "column_47pkzT"
-      ],
-      "name": "Why Sealy",
-      "settings": {
-        "background_image": "shopify://shop_images/s-_13.png",
-        "heading": "Why Stearns & Fosters?",
-        "subheading": "Tested beyond industry standards, Sealy® has provided quality,comfort, and trusted support, giving millions of people agreat night’s sleep."
       }
     },
     "brand_review_slider_7gaFGE": {
@@ -322,7 +282,6 @@
     "brand_image_with_text_bjJHrY",
     "brand_features_YtbpzR",
     "brand_pay_UPiPbk",
-    "brand_why_sealye_AWNtxA",
     "brand_review_slider_7gaFGE",
     "brand_description_TPQ3Hr"
   ]
