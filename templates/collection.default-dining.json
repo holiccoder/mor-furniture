@@ -347,7 +347,8 @@
           "settings": {
             "image": "shopify://shop_images/diningtables.jpg",
             "title": "Dining Sets",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_VfHKGX": {
@@ -355,7 +356,8 @@
           "settings": {
             "image": "shopify://shop_images/diningtables_1.jpg",
             "title": "Dining Tables",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_aiBD3Y": {
@@ -363,7 +365,8 @@
           "settings": {
             "image": "shopify://shop_images/diningchairs.jpg",
             "title": "Dining Chairs",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_ExCkiU": {
@@ -371,7 +374,8 @@
           "settings": {
             "image": "shopify://shop_images/DiningRoom_HomePage_Desktop_5deb01c5-f967-4afe-9164-419076c264ff.jpg",
             "title": "Dining Benches",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_azganb": {
@@ -379,7 +383,8 @@
           "settings": {
             "image": "shopify://shop_images/diningdecor.jpg",
             "title": "Dining Decor",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_LkcwMb": {
@@ -387,7 +392,8 @@
           "settings": {
             "image": "shopify://shop_images/diningbuffets.jpg",
             "title": "Dining Storage",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         }
       },
@@ -948,7 +954,7 @@
       ],
       "name": "Limited Time Sales",
       "settings": {
-        "heading": "More Options By Collection",
+        "heading": "More Options By Category",
         "color_scheme": ""
       }
     },
@@ -1046,7 +1052,8 @@
           "settings": {
             "image": "shopify://shop_images/Rectangle_4.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_rNPNQW": {
@@ -1054,7 +1061,8 @@
           "settings": {
             "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_mxitLj": {
@@ -1062,7 +1070,8 @@
           "settings": {
             "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_nCcYkp": {
@@ -1070,7 +1079,8 @@
           "settings": {
             "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_PUJjMe": {
@@ -1078,7 +1088,8 @@
           "settings": {
             "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         },
         "item_gt87hB": {
@@ -1086,7 +1097,8 @@
           "settings": {
             "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
             "title": "",
-            "url": ""
+            "url": "",
+            "title_font_weight": 600
           }
         }
       },
