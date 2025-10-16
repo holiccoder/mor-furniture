@@ -221,7 +221,7 @@
       "name": "About Us Banner",
       "settings": {
         "show_device": "all",
-        "bg_image": "shopify://shop_images/designerseries_mobile.svg",
+        "bg_image": "shopify://shop_images/DesingerSeries.svg",
         "bg_mobile_image": "shopify://shop_images/20251014163031_8_24.png",
         "banner_url": "",
         "text_color": "#ffffff",
