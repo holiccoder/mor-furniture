@@ -953,6 +953,13 @@
             "url": "shopify://collections/mattresses-1"
           }
         },
+        "item_gBEATj": {
+          "type": "item",
+          "settings": {
+            "text": "Pillows",
+            "url": "shopify://collections/pillows"
+          }
+        },
         "item_dpTJcR": {
           "type": "item",
           "settings": {
@@ -988,6 +995,7 @@
         "item_jxkLHE",
         "item_YbkMU4",
         "item_yyzAD8",
+        "item_gBEATj",
         "item_dpTJcR",
         "item_Y6rCKY",
         "item_XTQJgF",
