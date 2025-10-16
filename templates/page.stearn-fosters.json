@@ -61,104 +61,10 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "banner_image": "shopify://shop_images/42367-01-SEA_PP_EVG_2025_BetterSleep_Ban_Home_1920x890_A_03_10_15_2025_6_18_08_PM.jpg",
-        "mobile_banner_image": "shopify://shop_images/42367-01-SEA_PP_EVG_2025_BetterSleep_Ban_Home_1920x890_A_03_10_15_2025_6_18_08_PM.jpg",
+        "banner_image": "shopify://shop_images/42289-02-SF_EVG_Refresh_In_Market_Campaign_Static_HP_Banners_1440x500_Alt_A_05.jpg",
+        "mobile_banner_image": "shopify://shop_images/42289-02-SF_EVG_Refresh_In_Market_Campaign_Static_HP_Banners_1440x500_Alt_A_05.jpg",
         "banner_item-background": "",
         "banner_item-text-color": ""
-      }
-    },
-    "brand_features_YtbpzR": {
-      "type": "brand-features",
-      "blocks": {
-        "feature_yH7ixD": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/1_2x_1_8288e123-d339-4243-93a7-c22ad0047841.png",
-            "title": "Comfort you can count on",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
-          }
-        },
-        "feature_yYXjgN": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/1_2x_2.png",
-            "title": "Proud Supporter of You",
-            "description": "<p>indulge in personlized comfort with Copper Gel Aero Fusion foam and bamboo charcoal layers. These premium materials regulate temperature, absorb odors, and cushion your body for enhanced support and durability</p>"
-          }
-        },
-        "feature_8Lw8pB": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/1_2x_3.png",
-            "title": "Industry-Leading Standards",
-            "description": "<p>When you sleep on a Sealy®, you can be confident that it’s built to last. All our mattresses are engineered to exceed industry testing standards to ensure they’ll stand the test of time. It’s next-level support and all-over comfort, backed by quality you can trust.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "feature_yH7ixD",
-        "feature_yYXjgN",
-        "feature_8Lw8pB"
-      ],
-      "settings": {
-        "card_text_align": "center",
-        "heading": "Reliable Support for Restful Sleep",
-        "title_font_size": 30,
-        "description": "<p>Inspired by Sealy's pioneering work with orthopedic specialists, this is a collection 140 years in the making. Each Posturepedic® mattress features Sealy's legendary targeted support for your core and responsive coils for a satisfying night's sleep.</p>",
-        "text_color": "#1a1b18",
-        "card_background_color": "#f7f7f7",
-        "columns": 3,
-        "card_padding": 20
-      }
-    },
-    "brand_voted_product_XtFnwT": {
-      "type": "brand-voted-product",
-      "blocks": {
-        "product_XVVCp4": {
-          "type": "product",
-          "settings": {
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "label_text": "Classic Comfort",
-            "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
-            "product_title": "Sealy Posturepedic® Spring",
-            "product_description": "<p>Provides responside comfort & support at an affordable price.</p>"
-          }
-        },
-        "product_6aXCKk": {
-          "type": "product",
-          "settings": {
-            "product": "sealy-albany-ii-hybrid-medium-mattress-salbm",
-            "label_text": "Most Popular",
-            "image": "shopify://shop_images/ALBANY.png",
-            "product_title": "Sealy Posturepedic® Hybrid",
-            "product_description": "<p>Best-selling mattress inspired by our work with orthopedic specialists</p>"
-          }
-        },
-        "product_xM7y69": {
-          "type": "product",
-          "settings": {
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "label_text": "Most Advanced",
-            "image": "shopify://shop_images/Sealy_Posturepedic_Hybrid_mattress_with_a_red_badge_advertising_2x_a8315aba-1d14-4577-8fdb-04799fb8834c.png",
-            "product_title": "Sealy Posturepedic® Elite",
-            "product_description": "<p>A superior collection that takes cooling, comfort & support to the next level</p>"
-          }
-        }
-      },
-      "block_order": [
-        "product_XVVCp4",
-        "product_6aXCKk",
-        "product_xM7y69"
-      ],
-      "settings": {
-        "voted_banner_icon": "shopify://shop_images/Americas_1_Mattress_Brand_2x_3979d2f3-79bd-4e0c-bbcf-b6c2e152ec0e.png",
-        "voted_banner_heading": "Voted #1 Most Trusted Mattress Brand in America",
-        "voted_banner_subtext": "2024 BrandSpark® American Trust Study",
-        "voted_heading": "Featuring our latest cool",
-        "voted_subtext": "Your best rest comes from Sealy®",
-        "section_background_color": "#1e4f91",
-        "button_background_color": "#1e4f92",
-        "subtext_color": "#dc0069"
       }
     },
     "brand_image_with_text_j4ipyx": {
@@ -339,6 +245,50 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
+      }
+    },
+    "brand_features_YtbpzR": {
+      "type": "brand-features",
+      "blocks": {
+        "feature_yH7ixD": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/S_and_F_ReserveEPT_Queen_ERGO3.0_Lifestyle_Mar2022_5x7_10_16_2025_8_36_11_PM.jpg",
+            "title": "Comfort",
+            "description": "<h4>E<strong>xceptional Support</strong></h4><p>The Lux Estate Collection features our upgraded <strong>IntelliCoil®</strong> <strong>HD</strong> innersprings — a one-of-a-kind design allowing sleepers of all body types to enjoy a perfect level of all-night support.</p>"
+          }
+        },
+        "feature_yYXjgN": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/S_and_F_EstateTT_Queen_StyledRoom_Flat_TopHeadOn_Feb2022_5x7_10_16_2025_8_41_42_PM.jpg",
+            "title": "Style",
+            "description": "<h4><strong>Timeless Design</strong></h4><p>We know how much time and care you put into designing your bedroom, so we put the same time and care into designing our mattresses. Ensuring the timeless design of your bed will last for years to come.</p>"
+          }
+        },
+        "feature_8Lw8pB": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/1_2x_3.png",
+            "title": "Craftsmanship",
+            "description": "<h4><strong>Hand-Layered Luxury</strong></h4><p>Our most-talented Master Craftsmen spend more than 6 months refining and perfecting their skills. They hand-stitch every inch of the mattress and hand-sign the label once it’s complete.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "feature_yH7ixD",
+        "feature_yYXjgN",
+        "feature_8Lw8pB"
+      ],
+      "settings": {
+        "card_text_align": "center",
+        "heading": "175 Years of comfort, perfected.",
+        "title_font_size": 30,
+        "description": "",
+        "text_color": "#1a1b18",
+        "card_background_color": "#f7f7f7",
+        "columns": 3,
+        "card_padding": 20
       }
     },
     "brand_pay_UPiPbk": {
@@ -593,11 +543,10 @@
   "order": [
     "main",
     "brand_page_banner_94iRHK",
-    "brand_features_YtbpzR",
-    "brand_voted_product_XtFnwT",
     "brand_image_with_text_j4ipyx",
     "brand_image_with_text_MG3TwF",
     "brand_image_with_text_bjJHrY",
+    "brand_features_YtbpzR",
     "brand_pay_UPiPbk",
     "image_banner_B9kVD7",
     "brand_image_with_text_MzFBaP",
