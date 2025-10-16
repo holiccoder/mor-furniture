@@ -278,6 +278,14 @@
         "category_xdPzpG": {
           "type": "category",
           "settings": {
+            "title": "Rugs",
+            "image": "shopify://shop_images/Gatsby_107012_Rug_In_Ivory_Green2_lighting_decor_3ee0b3f7-4d7d-4c4d-a404-1ad3903b2f4f.png",
+            "url": ""
+          }
+        },
+        "category_wU4FYM": {
+          "type": "category",
+          "settings": {
             "title": "Bedroom Decor",
             "image": "shopify://shop_images/Naareman_Tbl_Lamp.png",
             "url": ""
@@ -292,7 +300,8 @@
         "category_9L3YDY",
         "category_XhMLUJ",
         "category_WGgiea",
-        "category_xdPzpG"
+        "category_xdPzpG",
+        "category_wU4FYM"
       ],
       "name": "Collection Category",
       "settings": {
