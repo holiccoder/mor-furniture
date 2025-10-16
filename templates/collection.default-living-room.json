@@ -226,15 +226,6 @@
             "url": "shopify://collections/sofa-couches"
           }
         },
-        "category_WY8Vht": {
-          "type": "category",
-          "name": "Sofas & Couches",
-          "settings": {
-            "title": "Sleeper Sofas & Futons",
-            "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
-            "url": "shopify://collections/sleeper-sofas"
-          }
-        },
         "category_9L3YDY": {
           "type": "category",
           "name": "Loveseats",
@@ -251,6 +242,24 @@
             "title": "Sectional Couches and Sofas",
             "image": "shopify://shop_images/Ashfield_Tux_Sofa_Chaise_Sectional_in_Ashfield_Granite_Right_Facing_Front_LivingRoom.png",
             "url": "shopify://collections/sectional-sofas-couches"
+          }
+        },
+        "category_WY8Vht": {
+          "type": "category",
+          "name": "Sleeper Sofas",
+          "settings": {
+            "title": "Sleeper Sofas & Futons",
+            "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
+            "url": "shopify://collections/sleeper-sofas"
+          }
+        },
+        "category_qhGhR7": {
+          "type": "category",
+          "name": "Sleeper Sofas",
+          "settings": {
+            "title": "Living",
+            "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
+            "url": "shopify://collections/living-room-sets"
           }
         },
         "category_GrFyKx": {
@@ -283,9 +292,10 @@
       },
       "block_order": [
         "category_F4zWXT",
-        "category_WY8Vht",
         "category_9L3YDY",
         "category_FQVLab",
+        "category_WY8Vht",
+        "category_qhGhR7",
         "category_GrFyKx",
         "category_xdPzpG",
         "category_XhMLUJ"
