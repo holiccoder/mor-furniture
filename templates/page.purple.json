@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
@@ -125,14 +126,16 @@
         "heading_T3iJWB": {
           "type": "heading",
           "settings": {
-            "heading": "Essentials Collection",
+            "heading": "Estate  Collection",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_qziRL6": {
           "type": "text",
           "settings": {
-            "text": "<p>Experience the instantly adaptive GelFlex® Grid - at Purple's best price.</p><ul><li><strong>Patented GelFlex® Grid relieves pressure + supports</strong></li><li><strong>Naturally balances temperature for cooler sleep</strong></li></ul>",
+            "text": "<p>Upgraded beds that take pressure relief and support to the next level.</p><ul><li><strong>Features an enhanced cool-to-the-touch cover.</strong></li><li><strong>TEMPUR-Indulge™ Memory Foam – a premium foam engineered by the sleep scientists at Tempur-Pedic®.</strong></li></ul>",
             "text_style": "subtitle"
           }
         },
@@ -161,6 +164,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/RestorePlus_mattress_in_bedroom_setting.png",
@@ -192,6 +196,8 @@
           "type": "heading",
           "settings": {
             "heading": "Premium Collection",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -218,6 +224,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/Restore_mattress_in_bedroom_setting.png",
@@ -249,6 +256,8 @@
           "type": "heading",
           "settings": {
             "heading": "Luxe Collection",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -275,6 +284,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/RestorePremier_mattress_in_bedroom_setting.png",
@@ -314,6 +324,8 @@
           "type": "heading",
           "settings": {
             "heading": "Purple Harmony\" Pillow",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -340,6 +352,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/31.png",
@@ -371,6 +384,8 @@
           "type": "heading",
           "settings": {
             "heading": "SoftStretch® Sheet Set",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -397,6 +412,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
@@ -435,6 +451,8 @@
           "type": "heading",
           "settings": {
             "heading": "Purple sleep is life-changing sleep",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -462,6 +480,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "#efe8f5",
         "image": "shopify://shop_images/26.png",
