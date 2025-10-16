@@ -270,9 +270,9 @@
         "category_WGgiea": {
           "type": "category",
           "settings": {
-            "title": "Vanities",
+            "title": "Vanities & Mirrors",
             "image": "shopify://shop_images/Valentino_Vanity_Mirror_in_Silver_Front_bedroom.png",
-            "url": ""
+            "url": "shopify://collections/vanities-mirrors"
           }
         },
         "category_xdPzpG": {
