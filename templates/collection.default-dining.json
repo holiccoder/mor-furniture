@@ -222,7 +222,7 @@
           "settings": {
             "title": "Dining Sets",
             "image": "shopify://shop_images/Baggio_Dining_Set_In_Gray_Side_diningset.png",
-            "url": ""
+            "url": "shopify://collections/dining-room-sets"
           }
         },
         "category_GrFyKx": {
@@ -230,7 +230,7 @@
           "settings": {
             "title": "Dining Tables",
             "image": "shopify://shop_images/Riley_Round_Dining_Table_in_Carbonite_Front_diningroom.png",
-            "url": ""
+            "url": "shopify://collections/dining-tables"
           }
         },
         "category_FQVLab": {
