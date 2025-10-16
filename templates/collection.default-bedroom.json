@@ -238,7 +238,15 @@
         "category_FQVLab": {
           "type": "category",
           "settings": {
-            "title": "Dressers & Mirrors",
+            "title": "Dressers",
+            "image": "shopify://shop_images/Penny_DR_Buff_Cream_Angle_Bedroom.png",
+            "url": "shopify://collections/bedroom-dressers-mirrors"
+          }
+        },
+        "category_Dqindg": {
+          "type": "category",
+          "settings": {
+            "title": "Mirrors",
             "image": "shopify://shop_images/Penny_DR_Buff_Cream_Angle_Bedroom.png",
             "url": "shopify://collections/bedroom-dressers-mirrors"
           }
@@ -272,6 +280,7 @@
         "category_9HzhPT",
         "category_GrFyKx",
         "category_FQVLab",
+        "category_Dqindg",
         "category_9L3YDY",
         "category_XhMLUJ",
         "category_xdPzpG"
