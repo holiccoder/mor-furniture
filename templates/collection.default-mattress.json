@@ -823,7 +823,7 @@
       "type": "featured-blog",
       "name": "t:sections.featured-blog.presets.name",
       "settings": {
-        "blog": "news",
+        "blog": "better-sleep",
         "post_limit": 3,
         "heading": "Read More About Better Sleep",
         "heading_size": "h1",
