@@ -463,7 +463,7 @@
           "type": "full_width_button",
           "settings": {
             "content": "SHOP ALL SHERWOOD BEDDING MATTRESSES >>",
-            "button_link": "",
+            "button_link": "shopify://collections/vendor-sherwood",
             "background_color": "#1a293a",
             "text_color": "#ffffff"
           }
