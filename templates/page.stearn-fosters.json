@@ -67,6 +67,50 @@
         "banner_item-text-color": ""
       }
     },
+    "brand_features_YtbpzR": {
+      "type": "brand-features",
+      "blocks": {
+        "feature_yH7ixD": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/S_and_F_ReserveEPT_Queen_ERGO3.0_Lifestyle_Mar2022_5x7_10_16_2025_8_36_11_PM.jpg",
+            "title": "Comfort",
+            "description": "<h4>E<strong>xceptional Support</strong></h4><p>The Lux Estate Collection features our upgraded <strong>IntelliCoil®</strong> <strong>HD</strong> innersprings — a one-of-a-kind design allowing sleepers of all body types to enjoy a perfect level of all-night support.</p>"
+          }
+        },
+        "feature_yYXjgN": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/S_and_F_EstateTT_Queen_StyledRoom_Flat_TopHeadOn_Feb2022_5x7_10_16_2025_8_41_42_PM.jpg",
+            "title": "Style",
+            "description": "<h4><strong>Timeless Design</strong></h4><p>We know how much time and care you put into designing your bedroom, so we put the same time and care into designing our mattresses. Ensuring the timeless design of your bed will last for years to come.</p>"
+          }
+        },
+        "feature_8Lw8pB": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/1_2x_3.png",
+            "title": "Craftsmanship",
+            "description": "<h4><strong>Hand-Layered Luxury</strong></h4><p>Our most-talented Master Craftsmen spend more than 6 months refining and perfecting their skills. They hand-stitch every inch of the mattress and hand-sign the label once it’s complete.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "feature_yH7ixD",
+        "feature_yYXjgN",
+        "feature_8Lw8pB"
+      ],
+      "settings": {
+        "card_text_align": "center",
+        "heading": "Stearns & Fosters | 175 Years of comfort, perfected.",
+        "title_font_size": 30,
+        "description": "",
+        "text_color": "#1a1b18",
+        "card_background_color": "#f7f7f7",
+        "columns": 3,
+        "card_padding": 20
+      }
+    },
     "brand_image_with_text_bjJHrY": {
       "type": "brand-image-with-text",
       "blocks": {
@@ -125,50 +169,6 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
-      }
-    },
-    "brand_features_YtbpzR": {
-      "type": "brand-features",
-      "blocks": {
-        "feature_yH7ixD": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/S_and_F_ReserveEPT_Queen_ERGO3.0_Lifestyle_Mar2022_5x7_10_16_2025_8_36_11_PM.jpg",
-            "title": "Comfort",
-            "description": "<h4>E<strong>xceptional Support</strong></h4><p>The Lux Estate Collection features our upgraded <strong>IntelliCoil®</strong> <strong>HD</strong> innersprings — a one-of-a-kind design allowing sleepers of all body types to enjoy a perfect level of all-night support.</p>"
-          }
-        },
-        "feature_yYXjgN": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/S_and_F_EstateTT_Queen_StyledRoom_Flat_TopHeadOn_Feb2022_5x7_10_16_2025_8_41_42_PM.jpg",
-            "title": "Style",
-            "description": "<h4><strong>Timeless Design</strong></h4><p>We know how much time and care you put into designing your bedroom, so we put the same time and care into designing our mattresses. Ensuring the timeless design of your bed will last for years to come.</p>"
-          }
-        },
-        "feature_8Lw8pB": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/1_2x_3.png",
-            "title": "Craftsmanship",
-            "description": "<h4><strong>Hand-Layered Luxury</strong></h4><p>Our most-talented Master Craftsmen spend more than 6 months refining and perfecting their skills. They hand-stitch every inch of the mattress and hand-sign the label once it’s complete.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "feature_yH7ixD",
-        "feature_yYXjgN",
-        "feature_8Lw8pB"
-      ],
-      "settings": {
-        "card_text_align": "center",
-        "heading": "Stearns & Fosters | 175 Years of comfort, perfected.",
-        "title_font_size": 30,
-        "description": "",
-        "text_color": "#1a1b18",
-        "card_background_color": "#f7f7f7",
-        "columns": 3,
-        "card_padding": 20
       }
     },
     "brand_pay_UPiPbk": {
@@ -279,8 +279,8 @@
   "order": [
     "main",
     "brand_page_banner_94iRHK",
-    "brand_image_with_text_bjJHrY",
     "brand_features_YtbpzR",
+    "brand_image_with_text_bjJHrY",
     "brand_pay_UPiPbk",
     "brand_review_slider_7gaFGE",
     "brand_description_TPQ3Hr"
