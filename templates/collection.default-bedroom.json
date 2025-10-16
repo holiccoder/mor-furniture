@@ -394,7 +394,7 @@
           "settings": {
             "image": "shopify://shop_images/nightstands.jpg",
             "title": "Nightstands",
-            "url": "",
+            "url": "shopify://collections/nightstands",
             "title_font_weight": 600
           }
         },
