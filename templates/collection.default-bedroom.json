@@ -402,8 +402,8 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/dress_mirrors_51ac92a8-eb87-437a-8814-18e4b5dc1238.jpg",
-            "title": "Dressers & Mirrors",
-            "url": "",
+            "title": "Dressers",
+            "url": "shopify://collections/dressers",
             "title_font_weight": 600
           }
         },
@@ -412,7 +412,7 @@
           "settings": {
             "image": "shopify://shop_images/Youth_Category_Desktop.jpg",
             "title": "Kids Beds & Bunk Beds",
-            "url": "",
+            "url": "shopify://collections/kids-bedroom-sets-bunk-beds",
             "title_font_weight": 600
           }
         },
@@ -421,7 +421,7 @@
           "settings": {
             "image": "shopify://shop_images/collection_lamp.jpg",
             "title": "Bedroom Decor",
-            "url": "",
+            "url": "shopify://collections/bedroom-decor",
             "title_font_weight": 600
           }
         }
