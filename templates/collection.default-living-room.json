@@ -255,9 +255,9 @@
         },
         "category_qhGhR7": {
           "type": "category",
-          "name": "Sleeper Sofas",
+          "name": "Living Room Sets",
           "settings": {
-            "title": "Living",
+            "title": "Living Room Sets",
             "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
             "url": "shopify://collections/living-room-sets"
           }
@@ -266,7 +266,16 @@
           "type": "category",
           "name": "Recliner Chairs",
           "settings": {
-            "title": "Recliner Chairs",
+            "title": "Reclining Furniture",
+            "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
+            "url": "shopify://collections/recliner-lift-chairs"
+          }
+        },
+        "category_byPp93": {
+          "type": "category",
+          "name": "Recliners",
+          "settings": {
+            "title": "Recliners",
             "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
             "url": "shopify://collections/recliner-lift-chairs"
           }
@@ -297,6 +306,7 @@
         "category_WY8Vht",
         "category_qhGhR7",
         "category_GrFyKx",
+        "category_byPp93",
         "category_xdPzpG",
         "category_XhMLUJ"
       ],
