@@ -231,12 +231,7 @@
         "message_CiXfY8"
       ],
       "name": "Delivery Description",
-      "settings": {
-        "padding_top": 110,
-        "padding_bottom": 90,
-        "mobile_padding_top": 100,
-        "mobile_padding_bottom": 60
-      }
+      "settings": {}
     },
     "delivery_table_kJfFke": {
       "type": "delivery-table",
