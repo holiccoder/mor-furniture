@@ -66,7 +66,7 @@
   <cylindo-viewer 
     id="cylindo-viewer"
     customer-id="5057"
-    code="{{ extra_data.WEB_PRODUCT_GROUP_STACKED }}" 
+    code="{% if extra_data.CUSTOM_SKU == 'Y' %}{{ extra_data.WEB_PRODUCT_GROUP_STACKED | remove: ' CUSTOM' }}{% else %}{{ extra_data.WEB_PRODUCT_GROUP_STACKED }}{% endif %}"
     configuration="{{ cylindo_config }}"
   >
     <cylindo-360></cylindo-360>
