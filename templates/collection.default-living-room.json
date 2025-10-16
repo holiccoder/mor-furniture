@@ -222,7 +222,7 @@
           "name": "Sofas & Couches",
           "settings": {
             "title": "Sofas & Couches",
-            "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
+            "image": "shopify://shop_images/Stonemeade_Sofa_in_Nutmeg_Frontv10.jpg",
             "url": "shopify://collections/sofa-couches"
           }
         },
@@ -264,10 +264,10 @@
         },
         "category_GrFyKx": {
           "type": "category",
-          "name": "Recliner Chairs",
+          "name": "Reclining Furniture",
           "settings": {
             "title": "Reclining Furniture",
-            "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
+            "image": "shopify://shop_images/Boyington_2_Power_Console_Loveseat_in_Gray_Detailed_Open_v30_f6771f7d-b386-4b60-95f5-997f369f73db.jpg",
             "url": "shopify://collections/recliner-lift-chairs"
           }
         },
@@ -303,7 +303,7 @@
           "name": "Coffee Tables",
           "settings": {
             "title": "Coffee Tables",
-            "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
+            "image": "shopify://shop_images/Icon_Round_Coffee_Table_in_White_Front.jpg",
             "url": "shopify://collections/coffee-tables"
           }
         },
@@ -312,7 +312,7 @@
           "name": "End & Side Tables",
           "settings": {
             "title": "End & Side Tables",
-            "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
+            "image": "shopify://shop_images/Rencott_End_Table_in_Light_Brown_Angle.jpg",
             "url": "shopify://collections/end-side-tables"
           }
         },
@@ -321,7 +321,7 @@
           "name": "TV Stands & Media Storage",
           "settings": {
             "title": "TV Stands & Media Storage",
-            "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
+            "image": "shopify://shop_images/375-60-front.jpg",
             "url": "shopify://collections/tv-stands-media-storage"
           }
         },
@@ -330,7 +330,7 @@
           "name": "Accent Cabinets",
           "settings": {
             "title": "Accent Cabinets",
-            "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
+            "image": "shopify://shop_images/Astral_3_Door_Accent_Cabinet_in_Natural_Angled_35418033-8c41-48fe-b910-89374f1625eb.jpg",
             "url": "shopify://collections/accent-cabinets"
           }
         }
