@@ -209,7 +209,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://collections/sherwood-natural-brilliance",
             "button_style_secondary": false
           }
         }
