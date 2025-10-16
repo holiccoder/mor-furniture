@@ -333,7 +333,7 @@
         "text_M799LC": {
           "type": "text",
           "settings": {
-            "text": "<p>The Greatest Pillow Ever Invented\". Unmatched cooling comfort with a luxurious,weightless feel and responsive support.</p><ul><li><strong>Honeycomb GelFlex® Grid boosts cooling + pressure relief</strong></li><li><strong>Talalay Latex promotes an airy, bouncy feel</strong></li><li><strong>Moisture-Wicking, Stretch Knit Cover adds breathability</strong></li><li><strong>3 height options for all sleep positions</strong></li><li><strong>Safe,Certified Clean Air Gold materials</strong></li></ul>",
+            "text": "<p></p><p>We know how much time and care you put into designing your bedroom, so we put the same time and care into designing our mattresses. Ensuring the timeless design of your bed will last for years to come.<br/></p><p></p>",
             "text_style": "subtitle"
           }
         },
@@ -384,7 +384,7 @@
         "heading_UDpn3w": {
           "type": "heading",
           "settings": {
-            "heading": "SoftStretch® Sheet Set",
+            "heading": "<strong>Hand-Layered Luxury</strong>",
             "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
             "heading_font_size": 50,
             "heading_size": "h1"
@@ -393,7 +393,7 @@
         "text_Ei9yBq": {
           "type": "text",
           "settings": {
-            "text": "<p>Indulge in luxurious comfort with a Quilted Euro Top - Purple's Rejuvenate mattressesare supported by a zoned coil system and GelFlex Grid Plus\" for maximum bodysupport and pressure relief.</p><ul><li><strong>Silky-soft, stretchy sheets</strong></li><li><strong>Designed to enhance the true comfort of your Purple mattress</strong></li><li><strong>One-of-a-kind moisture-wicking, breathable, Bamboo Viscose sheets</strong></li><li><strong>Temperature regulating so you don't sleep too hot or too cold</strong></li><li><strong>Superior durability with noticeably high-quality fabric that feels like a million bucks</strong></li><li><strong>True fit, stay-put band, and satisfyingly flowy fabric look picture perfect</strong></li></ul>",
+            "text": "<p></p><p>Our most-talented Master Craftsmen spend more than 6 months refining and perfecting their skills. They hand-stitch every inch of the mattress and hand-sign the label once it’s complete.</p><p></p><p></p>",
             "text_style": "subtitle"
           }
         },
@@ -416,7 +416,7 @@
         "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
+        "image": "shopify://shop_images/SF175YearsCV1.original_1.width-1000.avif",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -514,7 +514,7 @@
           "settings": {
             "banner": "shopify://shop_images/33.png",
             "content_position": "left",
-            "banner_title": "You Dream. Together We Give.",
+            "banner_title": "175 Years of Comfort, Perfected.",
             "banner_subtitle": "<p>Test a mattress. Get a qift. We'll make a donation. In 2023 alone,<br/>we raised over $1,500,000 for our partner charities.</p>",
             "text_color": "#000000",
             "banner_button_link": "",
@@ -570,7 +570,7 @@
         "heading_t73DwW": {
           "type": "heading",
           "settings": {
-            "heading": "Purple Reviews"
+            "heading": "175 Years of Comfort, Perfected."
           }
         },
         "sub_heading_eeU89R": {
@@ -592,6 +592,7 @@
     },
     "video_9XKdEt": {
       "type": "video",
+      "disabled": true,
       "name": "t:sections.video.presets.name",
       "settings": {
         "heading": "",
@@ -643,15 +644,15 @@
       "name": "Trusted Stats",
       "settings": {
         "title": "Sleepers Love Stearns & Foster®",
-        "background_color": "#f8f3ff",
+        "background_color": "#ffffff",
         "title_color": "#2d1657",
-        "card_background_color": "#f3e9ff",
+        "card_background_color": "#d4e1eb",
         "icon_color": "#6b4199",
-        "value_color": "#6b4199",
+        "value_color": "#00103b",
         "label_color": "#6b4199",
-        "description_color": "#1f1a5d",
+        "description_color": "#00103b",
         "footnote_color": "#1f1a5d",
-        "footnote": "<p>*Based on independent studies conducted with Purple's Restore Collection mattresses and competitors.</p>"
+        "footnote": ""
       }
     },
     "brand_description_JRtJUk": {
@@ -660,11 +661,12 @@
         "description_jR3mYK": {
           "type": "description",
           "settings": {
-            "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.</p>"
+            "description": "<p>Consumer Reviews and Testimonials: The comments expressed by consumers on this website are not intended as advertisements. To the extent certain comments include endorsements by a consumer about the performance of an advertised product, those comments should not be interpreted as meaning that every person will have the same experience or achieve the same or similar results. A consumer testimonial is a representation of one person's subjective experience.</p>"
           }
         },
         "sleep_solution_tWzQ4d": {
           "type": "sleep_solution",
+          "disabled": true,
           "settings": {
             "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, Tempur-Pedic® has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.<br/><br/><strong>Show More</strong></p>"
           }
@@ -736,6 +738,7 @@
         "service_qYPxJK",
         "service_JyMNkc"
       ],
+      "disabled": true,
       "name": "Service Cards",
       "settings": {
         "background_color": "#fafafa"
