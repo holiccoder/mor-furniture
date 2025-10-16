@@ -441,12 +441,11 @@
     },
     "collection_product_gallery_Ji79GT": {
       "type": "collection-product-gallery",
-      "disabled": true,
       "name": "Shop Best Sellers",
       "settings": {
-        "title": "Shop Our Best Selling Sofas",
+        "title": "Shop Our Best Selling Beds",
         "show_shop_all": true,
-        "shop_all_url": "shopify://collections/best-selling-sofas"
+        "shop_all_url": "shopify://collections/beds"
       }
     },
     "collection_banner_bBhmFC": {
@@ -751,6 +750,7 @@
         "heading_d9jx3T",
         "subtitle_xgNaRH"
       ],
+      "disabled": true,
       "name": "New Collection Banner",
       "settings": {
         "full_width": false,
