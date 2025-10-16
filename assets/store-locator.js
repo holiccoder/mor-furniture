@@ -15,9 +15,7 @@ class StoreLocatorDrawer extends HTMLElement {
     this.filteredStores = this.allStoresData
     this.storeFeatureOptions = [
       {label: 'Showroom', count: 0},
-      {label: 'Warehouse', count: 0},
-      {label: 'Office', count: 0},
-      {label: 'Distribution Center', count: 0}
+      {label: 'Warehouse', count: 0}
     ];
     this.storeLocationOptions = {}
     this.filterParams = {
@@ -58,14 +56,8 @@ class StoreLocatorDrawer extends HTMLElement {
        if (store['store-name'].toLowerCase().includes('showroom')) {
          this.storeFeatureOptions[0].count += 1;
        }
-       if (store['store-name'].toLowerCase().includes('warehouse')) {
+       if (store['store-name'].toLowerCase().includes('warehouse') || store['store-name'].toLowerCase().includes('distribution center')) {
          this.storeFeatureOptions[1].count += 1;
-       }
-       if (store['store-name'].toLowerCase().includes('office')) {
-         this.storeFeatureOptions[2].count += 1;
-       }
-       if (store['store-name'].toLowerCase().includes('distribution center')) {
-         this.storeFeatureOptions[3].count += 1;
        }
       }
     });
@@ -90,9 +82,7 @@ class StoreLocatorDrawer extends HTMLElement {
   renderOptions() {
     this.storeFeatureOptions = [
       {label: 'Showroom', count: 0},
-      {label: 'Warehouse', count: 0},
-      {label: 'Office', count: 0},
-      {label: 'Distribution Center', count: 0}
+      {label: 'Warehouse', count: 0}
     ];
     this.storeLocationOptions = {}
     this.getStoreFeaturesOptionsCount();
