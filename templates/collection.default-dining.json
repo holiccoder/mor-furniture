@@ -302,7 +302,7 @@
           "type": "button",
           "settings": {
             "button_label": "Shop Tables",
-            "button_link": "shopify://collections/2607-living-room",
+            "button_link": "shopify://collections/dining-tables",
             "button_style_secondary": false
           }
         }
