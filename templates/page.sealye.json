@@ -244,7 +244,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://products/sealy-brenham-ii-hybrid-firm-mattress-sbrem",
             "button_style_secondary": false
           }
         }
