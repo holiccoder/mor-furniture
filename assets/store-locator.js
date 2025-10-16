@@ -155,7 +155,16 @@ class StoreLocatorDrawer extends HTMLElement {
     setTimeout(() => {
       this.filteredStores = this.allStoresData.filter(store => {
         const zipcode = store['zip-cd'].toString();
-        const matchFeatures = this.filterParams.features.length === 0 || this.filterParams.features.some(feature => store['store-name'] && store['store-name'].toLowerCase().includes(feature.toLowerCase()));
+        const matchFeatures = this.filterParams.features.length === 0 
+          || this.filterParams.features.some(feature => {
+            if (feature === 'Showroom') {
+              return store['store-name'] && store['store-name'].toLowerCase().includes('showroom');
+            }
+            if (feature === 'Warehouse') {
+              return store['store-name'] && (store['store-name'].toLowerCase().includes('warehouse') || store['store-name'].toLowerCase().includes('distribution center'));
+            }
+            return store['store-name'] && store['store-name'].toLowerCase().includes(feature.toLowerCase());
+          });
         const matchLocations = this.filterParams.locations.length === 0 || this.filterParams.locations.includes(store.st);
         const matchZipcode = this.filterParams.zipcode === '' || zipcode.match(this.filterParams.zipcode);
 
