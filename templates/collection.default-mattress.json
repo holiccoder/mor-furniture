@@ -823,9 +823,9 @@
       "type": "featured-blog",
       "name": "t:sections.featured-blog.presets.name",
       "settings": {
-        "blog": "",
+        "blog": "news",
         "post_limit": 3,
-        "heading": "Blog posts",
+        "heading": "Read More About Better Sleep",
         "heading_size": "h1",
         "columns_desktop": 3,
         "show_view_all": true,
