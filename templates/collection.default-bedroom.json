@@ -323,7 +323,7 @@
         "text_reJA3m": {
           "type": "text",
           "settings": {
-            "text": "<p><br/>Discover the beds everyone’s loving.<br/><br/></p>",
+            "text": "<p>Discover the beds everyone’s loving. </p><p>From cozy twin beds for the kids to spacious kings for ultimate comfort. Explore stylish designs, durable craftsmanship, and options with built-in storage to make the most of your space.</p>",
             "text_style": "body"
           }
         },
@@ -341,7 +341,7 @@
         "text_reJA3m",
         "button_nJGNiK"
       ],
-      "name": "CollectionImageWithText",
+      "name": "Best Selling Beds",
       "settings": {
         "full_width": false,
         "link_to_sub_nav": "",
