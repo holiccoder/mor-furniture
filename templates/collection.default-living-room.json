@@ -315,6 +315,15 @@
             "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
             "url": "shopify://collections/end-side-tables"
           }
+        },
+        "category_qmckBM": {
+          "type": "category",
+          "name": "TV Stands & Media Storage",
+          "settings": {
+            "title": "TV Stands & Media Storage",
+            "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
+            "url": "shopify://collections/tv-stands-media-storage"
+          }
         }
       },
       "block_order": [
@@ -328,7 +337,8 @@
         "category_xdPzpG",
         "category_XhMLUJ",
         "category_xjCyVC",
-        "category_UrRJRt"
+        "category_UrRJRt",
+        "category_qmckBM"
       ],
       "name": "Shop by Living Room Category",
       "settings": {
