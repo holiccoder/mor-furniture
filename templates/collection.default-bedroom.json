@@ -685,7 +685,7 @@
           "settings": {
             "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
             "title": "Glam",
-            "url": "",
+            "url": "shopify://collections/glam",
             "label_text": ""
           }
         },
