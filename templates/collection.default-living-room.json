@@ -226,13 +226,22 @@
             "url": "shopify://collections/sofa-couches"
           }
         },
-        "category_GrFyKx": {
+        "category_WY8Vht": {
           "type": "category",
-          "name": "Recliner Chairs",
+          "name": "Sofas & Couches",
           "settings": {
-            "title": "Recliner Chairs",
-            "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
-            "url": "shopify://collections/recliner-lift-chairs"
+            "title": "Sleeper Sofas & Futons",
+            "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
+            "url": "shopify://collections/sleeper-sofas"
+          }
+        },
+        "category_9L3YDY": {
+          "type": "category",
+          "name": "Loveseats",
+          "settings": {
+            "title": "Loveseats",
+            "image": "shopify://shop_images/Martina_2_Power_Loveseat_in_Dark_Brown_Angled_LivingRoom.png",
+            "url": "shopify://collections/loveseat"
           }
         },
         "category_FQVLab": {
@@ -244,6 +253,15 @@
             "url": "shopify://collections/sectional-sofas-couches"
           }
         },
+        "category_GrFyKx": {
+          "type": "category",
+          "name": "Recliner Chairs",
+          "settings": {
+            "title": "Recliner Chairs",
+            "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
+            "url": "shopify://collections/recliner-lift-chairs"
+          }
+        },
         "category_xdPzpG": {
           "type": "category",
           "name": "Ottomans",
@@ -251,15 +269,6 @@
             "title": "Ottomans",
             "image": "shopify://shop_images/York_Ottoman_in_York_Chestnut_Angle_LivingRoom.png",
             "url": "shopify://collections/ottomans"
-          }
-        },
-        "category_9L3YDY": {
-          "type": "category",
-          "name": "Loveseats",
-          "settings": {
-            "title": "Loveseats",
-            "image": "shopify://shop_images/Martina_2_Power_Loveseat_in_Dark_Brown_Angled_LivingRoom.png",
-            "url": "shopify://collections/loveseat"
           }
         },
         "category_XhMLUJ": {
@@ -274,10 +283,11 @@
       },
       "block_order": [
         "category_F4zWXT",
-        "category_GrFyKx",
-        "category_FQVLab",
-        "category_xdPzpG",
+        "category_WY8Vht",
         "category_9L3YDY",
+        "category_FQVLab",
+        "category_GrFyKx",
+        "category_xdPzpG",
         "category_XhMLUJ"
       ],
       "name": "Shop by Living Room Category",
