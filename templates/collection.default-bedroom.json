@@ -768,6 +768,7 @@
         "column_w3CWec": {
           "type": "column",
           "name": "Twin Size",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/RUFF_HEWN_PANEL_BED_NONE_SAMUEL_LAWRENCE_BROWN_TWIN_5_bedroom.png",
             "title": "Twin Size",
@@ -777,6 +778,7 @@
         "column_JTbiGt": {
           "type": "column",
           "name": "Full Size",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/5_Single_shot_FULL_MODUS_BROWN_NONE_bedroom.png",
             "title": "Full Size",
@@ -786,6 +788,7 @@
         "column_F67p7f": {
           "type": "column",
           "name": "Queen Size",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Yellowstone_Panel_Bed_in_Canyon_Queen_Angle_queenbedroom.png",
             "title": "Queen Size",
@@ -795,6 +798,7 @@
         "column_8BEPKj": {
           "type": "column",
           "name": "King Size",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Mariana_Panel_Bed_in_Vintage_Creme_CA_King_Angled_bedroomking.png",
             "title": "King Size",
