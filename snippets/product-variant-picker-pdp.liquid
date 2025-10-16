@@ -10,7 +10,7 @@
 {% endcomment %}
 {%- unless product.has_only_default_variant -%}
   <script>
-    console.log({{ shop.metafields.custom.variant_label_mappings.value | json }})
+    console.log('label mapping: '{{ shop.metafields.custom.variant_label_mappings.value | json }})
   </script>
   <variant-selects
     id="variant-selects-{{ section.id }}"
