@@ -134,7 +134,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "shopify://products/sealy-high-point-ii-hybrid-firm-mattress-ship2",
+            "button_link": "shopify://collections/stearns-foster-mattresses",
             "button_style_secondary": false
           }
         }
