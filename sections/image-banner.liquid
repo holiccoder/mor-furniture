@@ -8,7 +8,7 @@
     {% assign aspect_ratio = section.settings.image_mobile.aspect_ratio %}
   {%- endif -%}
 
-    @media screen and (max-width: 749px) {
+    @media screen and (min-width: 769px) {
       #Banner-{{ section.id }}::before,
       #Banner-{{ section.id }} .banner__media::before,
       #Banner-{{ section.id }}:not(.banner--mobile-bottom) .banner__content::before {
@@ -16,9 +16,7 @@
         content: '';
         display: block;
       }
-    }
-
-    @media screen and (min-width: 769px) {
+      
       #Banner-{{ section.id }}::before,
       #Banner-{{ section.id }} .banner__media::before {
         padding-bottom: {{ 1 | divided_by: section.settings.image.aspect_ratio | times: 100 }}%;
@@ -30,10 +28,12 @@
 {%- endif -%}
 
 {%- style -%}
-  #Banner-{{ section.id }}::after {
-    opacity: {{ section.settings.image_overlay_opacity | divided_by: 100.0 }};
+  @media screen and (min-width: 769px) {
+    #Banner-{{ section.id }}::after {
+      opacity: {{ section.settings.image_overlay_opacity | divided_by: 100.0 }};
+    }
   }
-  @media screen and (max-width: 767px) {
+  @media screen and (max-width: 768px) {
     #Banner-{{ section.id }} .banner__text {
       font-size: 14px;
     }
