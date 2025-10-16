@@ -173,7 +173,7 @@
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony or the Mor Furniture for Less Credit Card</li></ul>",
             "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/about-us\" title=\"About Us\">Here</a>.</p>",
             "button_label1": "Manage Account",
-            "button_url1": "",
+            "button_url1": "https://www.myfortiva.com/my-account/login",
             "button_bg_color1": "#537075",
             "button_text_color1": "#ffffff",
             "button_border_color1": "#4e4e4ed6",
