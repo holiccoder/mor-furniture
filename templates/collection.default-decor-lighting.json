@@ -203,11 +203,11 @@
         "heading_CdHcjk",
         "subtitle_QezajN"
       ],
-      "name": "New Collection Banner",
+      "name": "Accents Banner",
       "settings": {
         "full_width": true,
         "image": "shopify://shop_images/decor_lightingbanner.jpg",
-        "image_mobile": "shopify://shop_images/33c21aafbc1ddbb015c6760b140c0d506d75b415.jpg",
+        "image_mobile": "shopify://shop_images/decor_lightingbanner.jpg",
         "pc_height": 565,
         "mobile_height": 540,
         "show_overlay": true,
