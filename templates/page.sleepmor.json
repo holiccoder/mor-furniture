@@ -466,12 +466,23 @@
             "heading": "Read our five-star reviews and see why customers love SleepMor"
           }
         },
+        "review_9hmzCw": {
+          "type": "review",
+          "settings": {
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
+            "title": "Great Mattress",
+            "content": "\"I really like this mattress and have had it for several years and it is still pretty comfy especially since the cost is so budget friendly.\"",
+            "author": "- Robert",
+            "card_background_color": "",
+            "text_color": ""
+          }
+        },
         "review_3qxqCA": {
           "type": "review",
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
             "title": "Breath of Fresh Air",
-            "content": "I love my new lavender topper. It's very soft and smells good every time I get into bed. I was worried about it shifting because it does not have any straps but I have not had any problems. It comes compressed in a box so it's easy to transport. I let it expand for 2 days and let it sit out an extra two days to let the initial smell dissipate. I couldn't be happier.",
+            "content": "\"I love my new lavender topper. It's very soft and smells good every time I get into bed. I was worried about it shifting because it does not have any straps but I have not had any problems. It comes compressed in a box so it's easy to transport. I let it expand for 2 days and let it sit out an extra two days to let the initial smell dissipate. I couldn't be happier.\"",
             "author": "-Mshell",
             "card_background_color": "",
             "text_color": ""
@@ -482,19 +493,8 @@
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
             "title": "Cool Night",
-            "content": "This mattress is awesome, since I'm a hot sleeper, it keeps me cool at night.",
+            "content": "\"This mattress is awesome, since I'm a hot sleeper, it keeps me cool at night.\"",
             "author": "-Oscar",
-            "card_background_color": "",
-            "text_color": ""
-          }
-        },
-        "review_9hmzCw": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Love my new Purple Hybrid Mattress",
-            "content": "\"Ordered the Oracle collection in a special configuration and it looks great. Super comfortable and supportive right from the get go though I know it’ll soften up a little. Super happy with it.\"",
-            "author": "- Linda A.",
             "card_background_color": "",
             "text_color": ""
           }
@@ -503,9 +503,9 @@
       "block_order": [
         "heading_DW7irX",
         "sub_heading_iHprnt",
+        "review_9hmzCw",
         "review_3qxqCA",
-        "review_nQXqqV",
-        "review_9hmzCw"
+        "review_nQXqqV"
       ],
       "name": "Review Slider",
       "settings": {}
