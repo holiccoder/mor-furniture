@@ -221,9 +221,9 @@
           "type": "category",
           "name": "Lamps & Lighting",
           "settings": {
-            "title": "Lamps & Lighting",
+            "title": "Outdoor Lounge",
             "image": "shopify://shop_images/Naareman_Tbl_Lamp.png",
-            "url": "shopify://collections/lamps-lighting"
+            "url": "shopify://collections/outdoor-lounge-furniture"
           }
         },
         "category_GrFyKx": {
@@ -1175,6 +1175,7 @@
         "content_ArDgRc",
         "content_9gLAai"
       ],
+      "disabled": true,
       "name": "Additional Content ",
       "settings": {}
     }
