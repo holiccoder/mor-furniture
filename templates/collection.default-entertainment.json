@@ -209,7 +209,7 @@
         "image": "shopify://shop_images/OfficeandEntertainment_Category_Desktopbanner_jpg.png",
         "image_mobile": "shopify://shop_images/entertainment_banner.jpg",
         "pc_height": 465,
-        "mobile_height": 465,
+        "mobile_height": 300,
         "show_overlay": true,
         "background_color": ""
       }
