@@ -20,64 +20,8 @@
     },
     "brand_page_banner_94iRHK": {
       "type": "brand-page-banner",
-      "blocks": {
-        "banner_content_9n7HRX": {
-          "type": "banner_content",
-          "settings": {
-            "end_time": "ENDS TOMORROW",
-            "event_name": "April Savings Event",
-            "discount_percentage": "35",
-            "product_name": "Posturepedic® Hybrid mattress",
-            "original_price": 1249,
-            "sale_price": 799,
-            "gift_card_amount": 200,
-            "gift_card_condition": "with any Posturepedic® Plus mattress",
-            "button_link": "shopify://products/dennon-sofa-1",
-            "button_text": "View more"
-          }
-        },
-        "banner_item_7qNgjF": {
-          "type": "banner_item",
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_3.png",
-            "title": "90-Night Trial",
-            "item_subtitle": "<p>Our risk-free<br/>promise</p>"
-          }
-        },
-        "banner_item_PbjMyA": {
-          "type": "banner_item",
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_2.png",
-            "title": "White Glove Delivery",
-            "item_subtitle": "<p>FREE with select</p><p>mattress purchases</p>"
-          }
-        },
-        "banner_item_FA4MhK": {
-          "type": "banner_item",
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
-            "title": "10-Year Warranty",
-            "item_subtitle": "<p>Sleep worry-free</p><p>for a full decade</p>"
-          }
-        },
-        "banner_item_HWQWn7": {
-          "type": "banner_item",
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
-            "title": "0% APR for 36 Months!",
-            "item_subtitle": "<p>Special financing</p><p>offer available</p>"
-          }
-        }
-      },
-      "block_order": [
-        "banner_content_9n7HRX",
-        "banner_item_7qNgjF",
-        "banner_item_PbjMyA",
-        "banner_item_FA4MhK",
-        "banner_item_HWQWn7"
-      ],
       "settings": {
-        "banner_image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less_1.png",
+        "banner_image": "shopify://shop_images/SleepMor_banner_81a81f7f-bad6-4f9f-8588-0a6066c29ef9.jpg",
         "mobile_banner_image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less_1.png",
         "banner_item-background": "#f7f7f7",
         "banner_item-text-color": ""
@@ -116,6 +60,7 @@
         "feature_yYXjgN",
         "feature_8Lw8pB"
       ],
+      "disabled": true,
       "settings": {
         "card_text_align": "center",
         "heading": "WELCOME TO SLEEPMOR",
