@@ -1030,6 +1030,20 @@
             "text": "Desks",
             "url": "shopify://collections/desks-chairs-file-cabinets"
           }
+        },
+        "item_CpRqqg": {
+          "type": "item",
+          "settings": {
+            "text": "Desks",
+            "url": "shopify://collections/desks-chairs-file-cabinets"
+          }
+        },
+        "item_bb84fU": {
+          "type": "item",
+          "settings": {
+            "text": "Rugs",
+            "url": "shopify://collections/rugs"
+          }
         }
       },
       "block_order": [
@@ -1042,7 +1056,9 @@
         "item_N7qKdJ",
         "item_Y6rCKY",
         "item_XTQJgF",
-        "item_HU3dzJ"
+        "item_HU3dzJ",
+        "item_CpRqqg",
+        "item_bb84fU"
       ],
       "name": "More Links",
       "settings": {
