@@ -978,14 +978,14 @@
           "type": "item",
           "settings": {
             "text": "Consoles",
-            "url": ""
+            "url": "shopify://collections/media-consoles-hutches"
           }
         },
         "item_zJxAKB": {
           "type": "item",
           "settings": {
             "text": "Desks",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/desks-chairs-file-cabinets"
           }
         },
         "item_HU3dzJ": {
