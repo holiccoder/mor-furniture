@@ -1003,24 +1003,31 @@
             "url": "shopify://collections/pillows"
           }
         },
+        "item_N7qKdJ": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Tables",
+            "url": "shopify://collections/dining-tables"
+          }
+        },
         "item_Y6rCKY": {
           "type": "item",
           "settings": {
-            "text": "Nightstands",
+            "text": "Dining Chairs",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_XTQJgF": {
           "type": "item",
           "settings": {
-            "text": "Pillows",
+            "text": "Consoles",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_HU3dzJ": {
           "type": "item",
           "settings": {
-            "text": "Desk",
+            "text": "Desks",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         }
@@ -1032,6 +1039,7 @@
         "item_jxkLHE",
         "item_YbkMU4",
         "item_dpTJcR",
+        "item_N7qKdJ",
         "item_Y6rCKY",
         "item_XTQJgF",
         "item_HU3dzJ"
