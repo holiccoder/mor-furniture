@@ -256,6 +256,7 @@
         "category_qhGhR7": {
           "type": "category",
           "name": "Living Room Sets",
+          "disabled": true,
           "settings": {
             "title": "Living Room Sets",
             "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
@@ -266,16 +267,16 @@
           "type": "category",
           "name": "Reclining Furniture",
           "settings": {
-            "title": "Reclining Furniture",
+            "title": "Reclining Sofas",
             "image": "shopify://shop_images/Boyington_2_Power_Console_Loveseat_in_Gray_Detailed_Open_v30_f6771f7d-b386-4b60-95f5-997f369f73db.jpg",
-            "url": "shopify://collections/recliner-lift-chairs"
+            "url": "shopify://collections/reclining-sofa"
           }
         },
         "category_byPp93": {
           "type": "category",
           "name": "Recliners",
           "settings": {
-            "title": "Recliners",
+            "title": "Recliners & Lift Chairs",
             "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
             "url": "shopify://collections/recliner-lift-chairs"
           }
