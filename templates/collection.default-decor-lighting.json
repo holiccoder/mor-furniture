@@ -1024,6 +1024,13 @@
             "text": "Consoles",
             "url": "shopify://collections/media-consoles-hutches"
           }
+        },
+        "item_paneUa": {
+          "type": "item",
+          "settings": {
+            "text": "Desks",
+            "url": "shopify://collections/desks-chairs-file-cabinets"
+          }
         }
       },
       "block_order": [
@@ -1035,7 +1042,8 @@
         "item_dpTJcR",
         "item_Y6rCKY",
         "item_XTQJgF",
-        "item_HU3dzJ"
+        "item_HU3dzJ",
+        "item_paneUa"
       ],
       "name": "More Links",
       "settings": {
