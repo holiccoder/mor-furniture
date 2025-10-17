@@ -202,8 +202,8 @@
         "button_NKFGUn": {
           "type": "button",
           "settings": {
-            "button_label": "shop now",
-            "button_link": "",
+            "button_label": "Shop Collection",
+            "button_link": "shopify://collections/tempur-adapt®-collection",
             "button_style_secondary": false
           }
         }
