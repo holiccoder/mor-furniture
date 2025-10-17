@@ -225,7 +225,7 @@
         "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/Tempur-Pedic_Ergo_Pro_Smart_Ad.png",
+        "image": "shopify://shop_images/SleepMor_Copper_Infused_Mattress_Queen_Medium_12_Inch_Angled_Sleepmor.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -253,8 +253,8 @@
         "heading_y7hGww": {
           "type": "heading",
           "settings": {
-            "heading": "ESTATE",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading": "SleepMor 2 Inch Lavender Infused Mattress Topper",
+            "heading_family": "Experience a relaxing night’s sleep with the SleepMor 2 Inch Lavender Infused Mattress Topper, Queen. This mattress topper is infused with lavender, known for its calming properties, to help you unwind and enjoy a restful sleep. The two-inch thickness adds plush comfort and the breathable design ensures cool airflow, making this the perfect upgrade for any queen mattress.",
             "heading_font_size": 50,
             "heading_size": "h1"
           }
