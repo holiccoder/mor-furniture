@@ -10,12 +10,17 @@
       -webkit-overflow-scrolling: touch;
     }
 
-    .more-in-collection__grid:after {
+    .recommended-products__wrapper {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .recommended-products__wrapper:after {
       position: absolute;
       right: 0;
       top: 0;
-      bottom: 25px;
-      height: calc(100% - 25px);
+      bottom: 50px;
+      height: calc(100% - 50px);
       content: "";
       width: 16.4rem;
       z-index: 2;
@@ -24,8 +29,11 @@
       transition: .3s;
       background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, #fff 100%);
     }
-    .more-in-collection__grid:hover:after{
+    .recommended-products__wrapper:hover:after{
       opacity: 0;
+    }
+    .recommended-products__wrapper .more-in-collection__grid:after {
+      content: none !important;
     }
     @media screen and (min-width: 1400px) {
       .more-in-collection__grid {
@@ -56,7 +64,7 @@
         grid-auto-flow: row;
         grid-template-columns: repeat(2, auto);
       }
-      .more-in-collection__grid:after {
+      ..recommended-products__wrapper:after {
         content: none;
       }
     }
@@ -98,15 +106,17 @@
       <div class="section-heading">
         <h2>{{ section.settings.title | escape }}</h2>
       </div>
-      <recommend-products-by-name 
-        data-product-title="{{ product.title | escape }}" 
-        class="more-in-collection__grid slider"
-        data-open-modal="true"
-      >
-       
-        {% render 'more-in-collection-card', product: product, open_modal: true %}
-          
-      </recommend-products-by-name>
+      <div class="recommended-products__wrapper">
+        <recommend-products-by-name 
+          data-product-title="{{ product.title | escape }}" 
+          class="more-in-collection__grid slider"
+          data-open-modal="true"
+        >
+        
+          {% render 'more-in-collection-card', product: product, open_modal: true %}
+            
+        </recommend-products-by-name>
+      </div>
     </div>
   </div>
 
