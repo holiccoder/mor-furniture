@@ -649,7 +649,7 @@
           "settings": {
             "image": "shopify://shop_images/Casual.jpg",
             "title": "Casual",
-            "url": "",
+            "url": "shopify://collections/casual",
             "label_text": ""
           }
         },
@@ -658,7 +658,7 @@
           "settings": {
             "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
             "title": "Glam",
-            "url": "",
+            "url": "shopify://collections/glam",
             "label_text": ""
           }
         },
