@@ -420,24 +420,24 @@
             "text_color": ""
           }
         },
-        "review_AyzybC": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
-            "title": "Why did I wait so long?",
-            "content": "BEST mattress I ever bought! Sleep",
-            "author": "-Finally Happy",
-            "card_background_color": "#f9f9fa",
-            "text_color": ""
-          }
-        },
         "review_gtHLac": {
           "type": "review",
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
             "title": "Why did l wait so long?",
             "content": "BEST mattress l ever bought! Sleep better than l have in years! Add this with the power base's massage feature and I sleep so sound it's AMAZING! If it holds up as well as they say it does, this is probably the LAST mattress l will ever buy! THANKS GUYS.",
-            "author": "- Finaly Happy",
+            "author": "- Finally Happy",
+            "card_background_color": "#f9f9fa",
+            "text_color": ""
+          }
+        },
+        "review_AyzybC": {
+          "type": "review",
+          "settings": {
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
+            "title": "Best mattress ever",
+            "content": "This mattress changed my life! I'm so thankful! No more back pain or waking up in the middle of the night. Would recommend to everyone!",
+            "author": "-Finally Happy",
             "card_background_color": "#f9f9fa",
             "text_color": ""
           }
@@ -445,8 +445,8 @@
       },
       "block_order": [
         "review_3qxqCA",
-        "review_AyzybC",
-        "review_gtHLac"
+        "review_gtHLac",
+        "review_AyzybC"
       ],
       "name": "Review Slider",
       "settings": {}
