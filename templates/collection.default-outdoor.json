@@ -182,7 +182,7 @@
         "heading_CdHcjk": {
           "type": "heading",
           "settings": {
-            "heading": "Decor & Lighting",
+            "heading": "Outdoor",
             "heading_size": 58,
             "mobile_heading_size": 46
           }
@@ -203,7 +203,7 @@
         "heading_CdHcjk",
         "subtitle_QezajN"
       ],
-      "name": "Accents Banner",
+      "name": "Outdoor Banner",
       "settings": {
         "full_width": true,
         "image": "shopify://shop_images/decor_lightingbanner.jpg",
