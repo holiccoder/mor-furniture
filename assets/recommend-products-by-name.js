@@ -1,0 +1,94 @@
+class RecommendProductsByName extends HTMLElement {
+  constructor() {
+    super();
+    this.init();
+  }
+
+  renderProducts(productItems) {
+    let itemHTML = ''
+    productItems.forEach(item => {
+        console.log('item', item);
+        const itemTitle = item.querySelector('.card__heading a').innerText;
+        const price = item.querySelector('.price__container').innerHTML;
+
+        item.querySelector('.card__media .media img').classList.add('more-in-collection__image');
+        const imgDom = item.querySelector('.card__media .media').innerHTML;
+
+        const link = item.querySelector('.card__heading a').href;
+        const whishDom = item.querySelector('.wishlist-badge').innerHTML;
+        const openModal = this.dataset.openModal === 'true';
+        const priceSale = Number(item.querySelector('.price__sale .price-item--last').innerHTML);
+        const priceRegular = Number(item.querySelector('.price__regular .price-item--regular').innerHTML);
+        const actionDom =
+            openModal ? `
+                <quick-view data-product-url="${link}">
+                    <button class="more-in-collection__quicklook">Quicklook</button>
+                </quick-view>`
+            : `
+                <a href="${link}" class="more-in-collection__quicklook">Quicklook</a>
+            `;
+        let discountDom = '';
+        
+        if (isNaN(priceRegular) && isNaN(priceSale)) {
+            if (priceRegular > priceSale) {
+                const discount = Math.round((priceRegular - priceSale) / priceRegular * 100);
+                discountDom = `
+                    <span class="more-in-collection__discount">
+                        ${discount}% OFF
+                    </span>
+                `;
+            }
+        }
+
+        itemHTML += `
+            <div class="more-in-collection__card">
+                ${discountDom}
+                
+                <div class="more-in-collection__image-wrapper">
+                    ${imgDom}
+                    <div class="wishlist-badge more-in-collection__wishlist">
+                        ${whishDom}
+                    </div>
+                </div>
+
+                <div class="more-in-collection__info">
+                    <a href="${link}" class="more-in-collection__title-link">
+                        ${itemTitle}
+                    </a>
+                    <div class="more-in-collection__info-inner">
+                        <div class="more-in-collection__price-wrapper">
+                            <div class="more-in-collection__price">
+                                ${price}
+                            </div>
+                        </div>
+                        ${actionDom}
+                    </div>
+                </div>
+            </div>
+        `
+    });
+
+    this.innerHTML = itemHTML
+  }
+
+  init() {
+    const productTitle = this.dataset.productTitle;
+    if (!productTitle) return;
+    const firstWord = productTitle.split(' ')[0].toLowerCase();
+
+    fetch(`/search?type=product&q=${firstWord}`)
+        .then(response => response.text())
+        .then(html => {
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(html, 'text/html');
+            const productItems = doc.querySelectorAll('#MainContent .template-search .template-search__results > ul li');
+
+            if (!productItems.length) return;
+            this.renderProducts(productItems);
+            console.log(productItems);
+        })
+        .catch(error => console.error('Error fetching products:', error));
+  }
+}
+
+customElements.define('recommend-products-by-name', RecommendProductsByName);

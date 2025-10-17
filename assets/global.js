@@ -2594,9 +2594,12 @@ class Quickview extends HTMLElement {
     fetch(sectionUrl)
       .then((response) => response.text())
       .then((responseText) => {
-        // const productElement = new DOMParser().parseFromString(responseText, 'text/html').querySelector(this.selector);
-        this.drawer.querySelector('.quickview-modal__content').innerHTML = responseText;
-        this.open();
+        const html = new DOMParser().parseFromString(responseText, 'text/html');
+        const productElement = html.querySelector('#MainContent > section > product-info');
+        if (productElement) {
+          this.drawer.querySelector('.quickview-modal__content').innerHTML = productElement.innerHTML;
+          this.open();
+        }
       })
       .catch((error) => {
         console.info('Error fetching or parsing product content:', error);

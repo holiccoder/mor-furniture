@@ -1,0 +1,179 @@
+{% style %}
+    .more-in-collection__grid {
+      position: relative;
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: calc((100% - 20px) / 5);
+      gap: 0.5rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .more-in-collection__grid:after {
+      position: absolute;
+      right: 0;
+      top: 0;
+      bottom: 25px;
+      height: calc(100% - 25px);
+      content: "";
+      width: 16.4rem;
+      z-index: 2;
+      opacity: 1;
+      pointer-events: none;
+      transition: .3s;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, #fff 100%);
+    }
+    .more-in-collection__grid:hover:after{
+      opacity: 0;
+    }
+    @media screen and (min-width: 1400px) {
+      .more-in-collection__grid {
+        grid-auto-columns: calc((100% - 10px) / 5);
+      }
+    }
+    @media screen and (min-width: 990px) and (max-width: 1399px) {
+      .more-in-collection__grid {
+        grid-auto-columns: calc((100% - 10px) / 4);
+      }
+    }
+    @media screen and (max-width: 989px) {
+      .more-in-collection__grid {
+        grid-auto-columns: calc((100% - 10px) / 3);
+      }
+      .more-in-collection {
+        padding-bottom: 4rem ;
+      }
+      .more-in-collection.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
+        padding-top: {{ section.settings.mobile_padding_top }}px !important;
+      }
+      .more-in-collection.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
+        padding-bottom: {{ section.settings.mobile_padding_bottom }}px !important;
+      }
+    }
+    @media screen and (max-width: 768px) {
+      .more-in-collection__grid {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(2, auto);
+      }
+      .more-in-collection__grid:after {
+        content: none;
+      }
+    }
+    @media screen and (max-width: 376px) {
+      .more-in-collection__grid {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(1, auto);
+      }
+    }
+    /* 横向滚动条样式 */
+  recommend-products-by-name.more-in-collection__grid {
+    scrollbar-width: thin;
+    scrollbar-color: #35454E transparent;
+    padding-bottom: 40px;
+  }
+
+  /* Webkit 浏览器自定义滚动条 */
+  recommend-products-by-name.more-in-collection__grid::-webkit-scrollbar {
+    height: 8px;
+    background: transparent;
+    border-radius: 4px;
+  }
+  recommend-products-by-name.more-in-collection__grid::-webkit-scrollbar-thumb {
+    background: #35454E;
+    border-radius: 4px;
+  }
+  recommend-products-by-name.more-in-collection__grid::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 4px;
+  }
+{% endstyle %}
+{{ 'component-rating.css' | asset_url | stylesheet_tag }}
+{{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+
+  <div
+    class="more-in-collection mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
+  >
+    <div class="more-in-collection__inner page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+      <div class="section-heading">
+        <h2>{{ section.settings.title | escape }}</h2>
+      </div>
+      <recommend-products-by-name 
+        data-product-title="{{ product.title | escape }}" 
+        class="more-in-collection__grid slider"
+        data-open-modal="true"
+      >
+       
+        {% render 'more-in-collection-card', product: product, open_modal: true %}
+          
+      </recommend-products-by-name>
+    </div>
+  </div>
+
+  <script src="{{ 'recommend-products-by-name.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+{
+  "name": "Recommend by Name",
+  "class": "section",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "More in Collection"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "label": "Mobile Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "label": "Mobile Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Recommend by Name"
+    }
+  ]
+}
+{% endschema %}

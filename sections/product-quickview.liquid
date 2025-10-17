@@ -29,8 +29,12 @@
   left: 50%;
   transform: translate(-50%, -50%);
   background: #fff;
-  padding: 20px;
+  padding: 40px;
   min-height: 600px;
+}
+.quickview-modal__content {
+  max-height: 80vh;
+  overflow-y: auto;
 }
 
 .quickview-modal[open] {
@@ -39,8 +43,8 @@
 
 .quickview-modal__close {
   position: absolute;
-  right: 20px;
-  top: 20px;
+  right: 9px;
+  top: 9px;
   font-size: 24px;
   border: none;
   background: none;
@@ -48,6 +52,7 @@
 }
 .quickview-modal .page-width {
   background: white;
+  padding: 0;
 }
 {% endstyle %}
 
