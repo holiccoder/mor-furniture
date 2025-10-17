@@ -206,8 +206,8 @@
       "name": "Outdoor Banner",
       "settings": {
         "full_width": true,
-        "image": "shopify://shop_images/decor_lightingbanner.jpg",
-        "image_mobile": "shopify://shop_images/decor_lightingbanner.jpg",
+        "image": "shopify://shop_images/OUTDOOR_desktopbanner.jpg",
+        "image_mobile": "shopify://shop_images/OUTDOOR_banner_mobile.jpg",
         "pc_height": 565,
         "mobile_height": 300,
         "show_overlay": true,
