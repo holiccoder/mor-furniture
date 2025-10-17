@@ -1063,8 +1063,8 @@
       "name": "More Links",
       "settings": {
         "heading": "More Furniture Links",
-        "button_text": "View More Furniture",
-        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
+        "button_text": "",
+        "button_url": "shopify://collections",
         "link_position": "bottom"
       }
     },
