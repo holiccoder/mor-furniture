@@ -119,7 +119,7 @@
         "title_font_size": 30,
         "description": "",
         "text_color": "#ffffff",
-        "card_background_color": "#121212",
+        "card_background_color": "#f3f3f3",
         "columns": 4,
         "card_padding": 20
       }
