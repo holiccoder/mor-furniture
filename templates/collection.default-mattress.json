@@ -136,7 +136,7 @@
       "settings": {
         "full_width": true,
         "image": "shopify://shop_images/bedroom_desktopbanner_2.jpg",
-        "image_mobile": "shopify://shop_images/MattressBanner_Desktop.jpg",
+        "image_mobile": "shopify://shop_images/mattresses_banner_mobile.jpg",
         "pc_height": 465,
         "mobile_height": 300,
         "show_overlay": true,
