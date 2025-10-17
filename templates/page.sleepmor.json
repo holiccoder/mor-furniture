@@ -120,7 +120,7 @@
         "card_text_align": "center",
         "heading": "WELCOME TO SLEEPMOR",
         "title_font_size": 30,
-        "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
+        "description": "",
         "text_color": "#1a1b18",
         "card_background_color": "#f7f7f7",
         "columns": 3,
@@ -352,6 +352,7 @@
         "product_card_iMm6Y9",
         "product_card_njh4JT"
       ],
+      "disabled": true,
       "settings": {
         "heading": "Customize your sleep",
         "subheading": "",
@@ -551,6 +552,7 @@
         "feature_Gxaptg",
         "feature_GVCJxg"
       ],
+      "disabled": true,
       "name": "Sleep Mor Features",
       "settings": {
         "background_image": "shopify://shop_images/581.png",
@@ -563,9 +565,9 @@
         "full_width_button_Rh7ABV": {
           "type": "full_width_button",
           "settings": {
-            "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
+            "content": "SHOP ALL Sleepmor MATTRESSES >>",
             "button_link": "",
-            "background_color": "#2b2b2b",
+            "background_color": "#537075",
             "text_color": "#ffffff"
           }
         },
