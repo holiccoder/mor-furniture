@@ -622,7 +622,7 @@
           "settings": {
             "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
             "title": "Transitional",
-            "url": "",
+            "url": "shopify://collections/transitional-style",
             "label_text": ""
           }
         },
@@ -631,7 +631,7 @@
           "settings": {
             "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
             "title": "Modern Farmhouse",
-            "url": "",
+            "url": "shopify://collections/modern-farmhouse",
             "label_text": ""
           }
         },
