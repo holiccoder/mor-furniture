@@ -309,6 +309,7 @@
     },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
+      "disabled": true,
       "settings": {
         "url": "",
         "image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png",
@@ -361,8 +362,8 @@
       "type": "brand-sleepmor-banner",
       "name": "SleepMor Banner",
       "settings": {
-        "background_image": "shopify://shop_images/s-_13.png",
-        "background_image_mobile": "shopify://shop_images/s-_13.png",
+        "background_image": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
+        "background_image_mobile": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
         "logo": "shopify://shop_images/20250516152108.png",
         "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
       }
