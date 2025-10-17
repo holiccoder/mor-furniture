@@ -1118,28 +1118,28 @@
           "type": "item",
           "settings": {
             "text": "Consoles",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/media-consoles-hutches"
           }
         },
         "item_xVNN6L": {
           "type": "item",
           "settings": {
             "text": "Desks",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/desks-chairs-file-cabinets"
           }
         },
         "item_fngkQT": {
           "type": "item",
           "settings": {
-            "text": "Lighting",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "text": "Lamps",
+            "url": "shopify://collections/lamps-lighting"
           }
         },
         "item_mah776": {
           "type": "item",
           "settings": {
             "text": "Rugs",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/rugs"
           }
         }
       },
