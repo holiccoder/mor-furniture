@@ -203,13 +203,13 @@
         "heading_CdHcjk",
         "subtitle_QezajN"
       ],
-      "name": "New Collection Banner",
+      "name": "Living Room Banner",
       "settings": {
         "full_width": true,
         "image": "shopify://shop_images/livingroom_collectionbanner_desktop.jpg",
         "image_mobile": "shopify://shop_images/LivingRoom_CollectionBanner_Mobile.jpg",
         "pc_height": 465,
-        "mobile_height": 465,
+        "mobile_height": 300,
         "show_overlay": true,
         "background_color": ""
       }
