@@ -118,8 +118,8 @@
         "heading": "",
         "title_font_size": 30,
         "description": "",
-        "text_color": "#1a1b18",
-        "card_background_color": "#f7f7f7",
+        "text_color": "#ffffff",
+        "card_background_color": "#121212",
         "columns": 4,
         "card_padding": 20
       }
