@@ -890,7 +890,7 @@
             "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
             "title": "Living Room",
             "url": "shopify://collections/living-room",
-            "label_text": "UP TO 30% OFF**"
+            "label_text": ""
           }
         },
         "item_PWwW4E": {
@@ -961,72 +961,71 @@
     "widget_more_links_NpcQxt": {
       "type": "widget-more-links",
       "blocks": {
-        "item_Wfeith": {
-          "type": "item",
-          "settings": {
-            "text": "New！",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
-          }
-        },
         "item_VLjyKi": {
           "type": "item",
           "settings": {
-            "text": "Living Room",
+            "text": "Sofas",
             "url": "shopify://collections/living-room"
           }
         },
         "item_yyzAD8": {
           "type": "item",
           "settings": {
-            "text": "Mattress",
+            "text": "Recliners",
             "url": "shopify://collections/mattresses"
           }
         },
         "item_jxkLHE": {
           "type": "item",
           "settings": {
-            "text": "Chairs",
+            "text": "Beds",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_YbkMU4": {
           "type": "item",
           "settings": {
-            "text": "Tables",
+            "text": "Nightstands",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_dpTJcR": {
           "type": "item",
           "settings": {
-            "text": "Dressers",
+            "text": "Mattresses",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_Y6rCKY": {
           "type": "item",
           "settings": {
-            "text": "Nightstands",
+            "text": "Pillows",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_XTQJgF": {
           "type": "item",
           "settings": {
-            "text": "Pillows",
+            "text": "Dining Tables",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_HU3dzJ": {
           "type": "item",
           "settings": {
-            "text": "Desk",
+            "text": "Dining Chairs",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_bL9XtD": {
+          "type": "item",
+          "settings": {
+            "text": "Consoles",
+            "url": "shopify://collections/media-consoles-hutches"
           }
         }
       },
       "block_order": [
-        "item_Wfeith",
         "item_VLjyKi",
         "item_yyzAD8",
         "item_jxkLHE",
@@ -1034,7 +1033,8 @@
         "item_dpTJcR",
         "item_Y6rCKY",
         "item_XTQJgF",
-        "item_HU3dzJ"
+        "item_HU3dzJ",
+        "item_bL9XtD"
       ],
       "name": "More Links",
       "settings": {
