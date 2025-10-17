@@ -454,13 +454,19 @@
     "brand_review_slider_7gaFGE": {
       "type": "brand-review-slider",
       "blocks": {
+        "heading_DW7irX": {
+          "type": "heading",
+          "settings": {
+            "heading": "Why Customers Love SleepMor"
+          }
+        },
         "review_3qxqCA": {
           "type": "review",
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Best mattress ever",
-            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
-            "author": "-Zack A.",
+            "title": "Breath of Fresh Air",
+            "content": "I love my new lavender topper. It's very soft and smells good every time I get into bed. I was worried about it shifting because it does not have any straps but I have not had any problems. It comes compressed in a box so it's easy to transport. I let it expand for 2 days and let it sit out an extra two days to let the initial smell dissipate. I couldn't be happier.",
+            "author": "-Mshell",
             "card_background_color": "",
             "text_color": ""
           }
@@ -487,12 +493,6 @@
             "text_color": ""
           }
         },
-        "heading_DW7irX": {
-          "type": "heading",
-          "settings": {
-            "heading": "Why Love Us"
-          }
-        },
         "sub_heading_iHprnt": {
           "type": "sub_heading",
           "settings": {
@@ -501,10 +501,10 @@
         }
       },
       "block_order": [
+        "heading_DW7irX",
         "review_3qxqCA",
         "review_nQXqqV",
         "review_9hmzCw",
-        "heading_DW7irX",
         "sub_heading_iHprnt"
       ],
       "name": "Review Slider",
@@ -573,12 +573,14 @@
         },
         "description_qG6RGN": {
           "type": "description",
+          "disabled": true,
           "settings": {
             "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.</p>"
           }
         },
         "sleep_solution_nQBnA3": {
           "type": "sleep_solution",
+          "disabled": true,
           "settings": {
             "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, Tempur-Pedic® has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.<br/><br/><strong>Show More</strong></p>"
           }
