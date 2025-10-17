@@ -12,7 +12,7 @@
 
 .picture-wall__grid {
   display: grid;
-  gap: 3.2rem;
+  gap: 16px;
   grid-template-columns: repeat(2, 1fr);
 }
 
@@ -50,7 +50,6 @@
 @media screen and (min-width: 750px) {
   .picture-wall__grid {
     display: grid;
-    gap: 3.2rem;
     grid-template-columns: repeat(7, 1fr);
     grid-template-rows: repeat(2, 33rem);
   }
@@ -99,10 +98,6 @@
 }
 
 @media screen and (max-width: 749px) {
-  .picture-wall__grid {
-    gap: 2rem;
-  }
-  
   .picture-wall__item {
     height: 25rem;
   }
