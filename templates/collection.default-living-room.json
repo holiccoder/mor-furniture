@@ -1058,21 +1058,6 @@
     "widget_more_links_NpcQxt": {
       "type": "widget-more-links",
       "blocks": {
-        "item_Wfeith": {
-          "type": "item",
-          "name": "New",
-          "settings": {
-            "text": "New！",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
-          }
-        },
-        "item_VLjyKi": {
-          "type": "item",
-          "settings": {
-            "text": "Hot Buys",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
-          }
-        },
         "item_BcK8Ja": {
           "type": "item",
           "settings": {
@@ -1112,14 +1097,14 @@
           "type": "item",
           "settings": {
             "text": "Pillows",
-            "url": ""
+            "url": "shopify://collections/pillows"
           }
         },
         "item_XTQJgF": {
           "type": "item",
           "settings": {
             "text": "Dining Tables",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/dining-tables"
           }
         },
         "item_HU3dzJ": {
@@ -1159,8 +1144,6 @@
         }
       },
       "block_order": [
-        "item_Wfeith",
-        "item_VLjyKi",
         "item_BcK8Ja",
         "item_yyzAD8",
         "item_jxkLHE",
