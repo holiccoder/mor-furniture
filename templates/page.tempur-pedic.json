@@ -18,14 +18,14 @@
         "padding_bottom": 28
       }
     },
-    "17607398596ae7a4a8": {
+    "176074030085cc9721": {
       "type": "_blocks",
       "blocks": {
-        "ai_gen_block_a11ee25_NPtd9Y": {
-          "type": "ai_gen_block_a11ee25",
+        "ai_gen_block_8bf0eee_4t93TV": {
+          "type": "ai_gen_block_8bf0eee",
           "settings": {
             "banner_image": "shopify://shop_images/Tempur-Pedic_Banner.png",
-            "image_alt_text": "Don't let aches and pains ruin a good nights sleep",
+            "image_alt_text": "Don't Let Aches and pains ruin a good night.",
             "image_height": "large",
             "collection": "tempur-mattresses"
           },
@@ -33,7 +33,7 @@
         }
       },
       "block_order": [
-        "ai_gen_block_a11ee25_NPtd9Y"
+        "ai_gen_block_8bf0eee_4t93TV"
       ],
       "settings": {}
     },
@@ -129,7 +129,7 @@
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/Tempur_ActiveBreeze_Mor.png",
-        "height": "adapt",
+        "height": "large",
         "desktop_image_width": "medium",
         "layout": "text_first",
         "image_behavior": "none",
@@ -556,7 +556,7 @@
   },
   "order": [
     "main",
-    "17607398596ae7a4a8",
+    "176074030085cc9721",
     "brand_features_YtbpzR",
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_RMUBRJ",
