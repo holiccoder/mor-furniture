@@ -150,10 +150,10 @@
         "inline_padding_m": false
       }
     },
-    "brand_image_with_text_RMUBRJ": {
+    "brand_image_with_text_k6F8rt": {
       "type": "brand-image-with-text",
       "blocks": {
-        "heading_9UXJHK": {
+        "heading_ABRehJ": {
           "type": "heading",
           "settings": {
             "heading": "Adapt® Collection",
@@ -162,14 +162,14 @@
             "heading_size": "h1"
           }
         },
-        "text_Gw7zAB": {
+        "text_nd7LfC": {
           "type": "text",
           "settings": {
             "text": "<h2>Designed for aches and pain relief.</h2><p>The TEMPUR-Adapt collection features the latest advancements in one-of-a-kind, infinitely adaptable, and body-conforming TEMPUR-Material™- for exceptional pressure relief to reduce aches and pains and get your best night's sleep.<br/></p><ul><li>Made with TEMPUR-Material™</li><li>Pressure Relief</li><li>Motion Cancellation</li></ul>",
             "text_style": "body"
           }
         },
-        "button_NKFGUn": {
+        "button_wBaxfi": {
           "type": "button",
           "settings": {
             "button_label": "Shop Collection",
@@ -179,9 +179,9 @@
         }
       },
       "block_order": [
-        "heading_9UXJHK",
-        "text_Gw7zAB",
-        "button_NKFGUn"
+        "heading_ABRehJ",
+        "text_nd7LfC",
+        "button_wBaxfi"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
@@ -252,6 +252,66 @@
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_RMUBRJ": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_9UXJHK": {
+          "type": "heading",
+          "settings": {
+            "heading": "TEMPUR-Flat® Foundations",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
+            "heading_size": "h1"
+          }
+        },
+        "text_Gw7zAB": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Designed for aches and pain relief.</h2><p>The TEMPUR-Adapt collection features the latest advancements in one-of-a-kind, infinitely adaptable, and body-conforming TEMPUR-Material™- for exceptional pressure relief to reduce aches and pains and get your best night's sleep.<br/></p><ul><li>Made with TEMPUR-Material™</li><li>Pressure Relief</li><li>Motion Cancellation</li></ul>",
+            "text_style": "body"
+          }
+        },
+        "button_NKFGUn": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Collection",
+            "button_link": "shopify://collections/tempur-adapt®-collection",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_9UXJHK",
+        "text_Gw7zAB",
+        "button_NKFGUn"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "brand-page-width",
+        "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Tempur-adapt_mor.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
         "desktop_content_position": "middle",
@@ -559,8 +619,9 @@
     "176074030085cc9721",
     "brand_features_YtbpzR",
     "brand_image_with_text_xGhdUq",
-    "brand_image_with_text_RMUBRJ",
+    "brand_image_with_text_k6F8rt",
     "brand_image_with_text_WGnXH4",
+    "brand_image_with_text_RMUBRJ",
     "brand_tempur_product_cards_pEr34H",
     "brand_pay_UPiPbk",
     "brand_tempur_mattress_hero_bdekib",
