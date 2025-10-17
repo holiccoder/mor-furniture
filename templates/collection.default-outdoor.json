@@ -190,7 +190,7 @@
         "subtitle_QezajN": {
           "type": "subtitle",
           "settings": {
-            "subtitle": "Brighten your home with statement lighting and finishing touches that complete every room",
+            "subtitle": "Our outdoor furniture blends function, style, and endless moments of relaxation.",
             "subtitle_size": 20,
             "mobile_subtitle_size": 16,
             "max_width": 1000,
@@ -261,15 +261,6 @@
             "image": "shopify://shop_images/Finnbrook_Accent_Pillow_Green_Front_lighting_decor.png",
             "url": "shopify://collections/outdoor-firepits"
           }
-        },
-        "category_XhMLUJ": {
-          "type": "category",
-          "name": "Decorative Furniture",
-          "settings": {
-            "title": "Decorative Furniture",
-            "image": "shopify://shop_images/Sweed_Pouf_lighting_decor.png",
-            "url": "shopify://collections/decorative-furniture"
-          }
         }
       },
       "block_order": [
@@ -277,8 +268,7 @@
         "category_GrFyKx",
         "category_FQVLab",
         "category_9L3YDY",
-        "category_CmdekK",
-        "category_XhMLUJ"
+        "category_CmdekK"
       ],
       "name": "Collection Category",
       "settings": {
