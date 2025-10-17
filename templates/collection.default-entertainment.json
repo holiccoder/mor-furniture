@@ -779,7 +779,7 @@
         "column_8BEPKj"
       ],
       "disabled": true,
-      "name": "Recliners",
+      "name": "Beds by Size",
       "settings": {
         "column_per_row": 4
       }
@@ -929,7 +929,7 @@
           "settings": {
             "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
             "title": "Reclining",
-            "url": "shopify://collections/living-room-recliners",
+            "url": "shopify://collections/reclining-furniture",
             "label_text": ""
           }
         },
@@ -939,7 +939,7 @@
           "settings": {
             "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
             "title": "Outdoor",
-            "url": "shopify://collections/outdoor-furniture",
+            "url": "shopify://collections/outdoor",
             "label_text": ""
           }
         }
