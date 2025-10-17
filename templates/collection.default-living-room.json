@@ -1036,7 +1036,7 @@
           "settings": {
             "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
             "title": "Outdoor",
-            "url": "",
+            "url": "shopify://collections/outdoor",
             "label_text": ""
           }
         }
