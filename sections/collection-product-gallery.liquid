@@ -1,318 +1,84 @@
-<link rel="stylesheet" href="{{ "tem_opt0224-normalize.css" | asset_url }}">
-<link rel="stylesheet" href="{{ "tem_opt0224-swiper-bundle.min.css" | asset_url }}">
-<link rel="stylesheet" href="{{ "tem_opt0225-NoAB-styles.css" | asset_url }}">
+{{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+{{ 'custom-pagination.css' | asset_url | stylesheet_tag }}
 
-<div class="tem-wrapper">
-  <section class="tem-header">
-    <div class="tem-header__inner">
-      <div class="tem-header__content-container">
-        <img src="{{ "tem_opt0224-logo.svg" | asset_url }}" width="150" alt="Tempur-Pedic">
-        <h1>Sleep Like No Other.</h1>
-        <p>
-          Tempur-Pedic® tirelessly works to innovate solutions for anything standing between you and your best sleep.
-        </p>
-      </div>
-      <div class="tem-header__btn-container">
-        <a href="#" class="btn btn--blue">Shop All Tempur-Pedic&reg; Products</a>
-      </div>
+{% style %}
+  .collection-product-gallery {
+    margin-top: var(--spacing-sections-desktop);
+  }
+  .collection-product-gallery__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.6rem;
+  }
+  .collection-product-gallery .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .collection-product-gallery .section-heading a {
+    text-decoration: underline;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--2-2, #537075);
+  }
+  @media screen and (max-width: 1280px) {
+    .collection-product-gallery__grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .collection-product-gallery {
+      margin-top: var(--spacing-sections-mobile);
+    }
+    .collection-product-gallery__grid {
+      grid-template-columns: repeat(2, calc((100% - 16px) / 2));
+    }
+  }
+{% endstyle %}
+<div class="collection-product-gallery">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.title }}</h2>
+      {% if section.settings.show_shop_all %}
+        <a href="{{ section.settings.shop_all_url }}" class="collection-product-gallery__shop-all">Shop All</a>
+      {% endif %}
     </div>
-  </section>
-
-  <section class="rtbs">
-    <div class="rtbs__inner">
-      <!-- Slider main container -->
-      <div class="swiper">
-        <!-- Additional required wrapper -->
-        <div class="swiper-wrapper">
-          <!-- Slides -->
-          <div class="swiper-slide aches">
-            <div class="inner">
-              <div class="image">Two people sleeping</div>
-              <div class="content-container">
-                <h3>Do You Experience Aches & Pains?</h3>
-                <p>
-                  Pressure-relieving TEMPUR-Material™ found in every <span class="no-wrap">Tempur-Pedic&reg;</span> mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="swiper-slide hot">
-            <div class="inner">
-              <div class="image">10 degrees cooler</div>
-              <div class="content-container">
-                <h3>Do You or Your Partner Sleep <span class="stop-wrap">Too Hot?</span></h3>
-                <p>
-                  The exclusive cooling technology in TEMPUR-Breeze® mattresses quickly absorbs and dissipates excess body heat to deliver a cool and comfortable sleep experience all night long.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="swiper-slide snore">
-            <div class="inner">
-              <div class="image">Two people sleeping</div>
-              <div class="content-container">
-                <h3>Does Snoring Wake <span class="stop-wrap">You Up?</span></h3>
-                <p>
-                  The TEMPUR-Ergo® Smart adjustable base uses Snore Response™ technology to sense snoring and raise your head to a position that may reduce it** for more restful sleep.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="swiper-slide restlessness">
-            <div class="inner">
-              <div class="image">A person sleeping</div>
-              <div class="content-container">
-                <h3>Do You Feel Too Restless To <span class="stop-wrap">Fall Asleep?</span></h3>
-                <p>
-                  The TEMPUR-Ergo® ProSmart® adjustable base features the exclusive SoundScape™ Mode that helps calm your mind and body so you can drift off to sleep with soothing meditations.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- If we need pagination -->
-        <div class="swiper-pagination"></div>
+    {% paginate collection.products by 12 %}
+      <div class="collection-product-gallery__grid">
+        {% for product in collection.products %}
+          {% render 'more-in-collection-card', product: product, open_modal: false %}
+        {% endfor %}
       </div>
-    </div>
-  </section>
-
-  <section class="adapt product-container">
-    <div class="product-container__inner">
-      <div class="adapt__image">A stack of three Adapt&reg; Collection mattresses</div>
-      <div class="product-container__content-container">
-        <h2>Adapt&reg; Collection</h2>
-        <h3>Designed for aches and pains relief.</h3>
-        <p>
-          The TEMPUR-Adapt® collection features the latest advancements in the one-of-a-kind, infinitely adaptable, and 
-          body-conforming TEMPUR-Material™—for exceptional pressure relief to reduce aches and pains and get your best night’s sleep.
-        </p>
-        <ul>
-          <li>Made with TEMPUR-Material&trade;</li>
-          <li>Pressure Relief</li>
-          <li>Motion Cancellation</li>
-        </ul>
-        <div class="product-container__btn-container">
-          <a href="#" class="btn btn--blue">Shop all Adapt&reg; Mattresses</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="breeze product-container">
-    <div class="product-container__inner product-container__inner--alt">
-      <div class="breeze__image">A stack of three Breeze&reg; Collection mattresses</div>
-      <div class="product-container__content-container">
-        <h2>Breeze&reg; Collection</h2>
-        <h3>Discover measurably <span class="no-wrap">cooler sleep.*</span></h3>
-        <p>
-          TEMPUR-Breeze® mattresses feature exclusive cooling technology that quickly absorbs and dissipates excess body
-          heat so you can enjoy cool, comfortable sleep every night.
-        </p>
-        <ul>
-          <li>All-Night Cooling Technology</li>
-          <li>Made with TEMPUR-Material™</li>
-          <li>Pressure Relief</li>
-          <li>Motion Cancellation</li>
-        </ul>
-        <div class="product-container__btn-container">
-          <a href="#" class="btn btn--blue">Shop all Breeze&reg; Mattresses</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="split-king-head product-container">
-    <div class="product-container__inner">
-      <div class="split-king-head__image">Split Head King mattress on adjustable base</div>
-      <div class="product-container__content-container">
-        <h2 class="split">Split Head King Sleep System</h2>
-        <h3>The perfect mattress for partners.</h3>
-        <p>Featuring the latest cooling technology, the Tempur-Pedic&reg; Split Head King provides separate features at the top of the bed, including lumbar support, head positioning, and Snore Response&trade;,** while maintaining a seamless sleep surface at the bottom.</p>
-        <ul>
-            <li>Automatic Snore Response&trade;**</li>
-            <li>Sleep Coaching Powered by Sleeptracker-AI&reg;</li>
-            <li>Massage Features</li>
-            <li>Ergonomic Support</li>
-        </ul>
-        <div class="product-container__btn-container">
-          <a href="#" class="btn btn--blue">Shop The Split Head King System</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="bases product-container">
-    <div class="product-container__inner product-container__inner--alt">
-      <div class="bases__image">
-        Snore Response&trade;, Wave Form Massage&trade;, SoundScape&trade; Mode, TEMPUR-Ergo&reg; ProSmart&trade; Base
-      </div>
-      <div class="product-container__content-container">
-        <h2>Tempur-Pedic&reg; Power Bases</h2>
-        <h3>A personalized sleep experience.</h3>
-        <p>
-          Tempur-Pedic® power bases offer customizable sleep positions with head and foot elevation. Adjust your bed
-          with ease for ultimate comfort.
-        </p>
-        <div class="product-container__btn-container">
-          <a href="#" class="btn btn--blue">Shop All Tempur-Pedic&reg; Bases</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="flatfoundation product-container">
-    <div class="product-container__inner">
-      <div class="flatfoundation__image">Tempur-Pedic&reg; Foundations</div>
-      <div class="product-container__content-container">
-        <h2>TEMPUR-Flat® Foundations</h2>
-        <h3>Strong and durable platforms.</h3>
-        <p>Engineered to support any Tempur-Pedic® mattress with a perfectly flat and solid surface.</p>
-        <div class="product-container__btn-container">
-          <a href="#" target="_blank" class="btn btn--blue">Shop all TEMPUR-Flat® Foundations</a>
-        </div>
-      </div>
-    </div>
-  </section>
-  
-  <section class="pillows product-container">
-  <div class="product-container__inner product-container__inner--alt">
-      <div class="pillows__image">An image of a Tempur-Pedic&reg; Pillow</div>
-      <div class="product-container__content-container">
-        <h2>Tempur-Pedic&reg; Pillows</h2>
-        <h3>Complete your premium sleep system with new pillows.</h3>
-        <p>Premium Tempur-Pedic® pillows are made with the same pressure-relieving and cooling materials featured in Tempur-Pedic® mattresses. They are designed to reduce aches and pains and keep you cool for your best night’s sleep night after night.</p>
-        <div class="product-container__btn-container">
-          <a href="#" target="_blank" class="btn btn--blue">Shop All Tempur-Pedic&reg; Pillows</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="testimonials">
-    <div class="testimonials__inner">
-      <!-- Slider main container -->
-      <div class="swiper">
-        <!-- Additional required wrapper -->
-        <div class="swiper-wrapper">
-          <!-- Slides -->
-          <div class="swiper-slide">
-            <div class="inner">
-              <div class="stars">5 stars</div>
-              <h3>Amazing</h3>
-              <p>
-                Our new Temperpedic Breeze is hands down, the best mattress I have ever slept in. I have insomnia but
-                have slept every night since the bed arrived!!!
-              </p>
-              <div class="customer">&ndash; Insomnia girl</div>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="inner">
-              <div class="stars">5 stars</div>
-              <h3>Best mattress we have ever owned!!</h3>
-              <p>
-                We are so incredibly happy with our purchase! I no longer wake up with neck or back pain anymore. I
-                absolutely love how cool the mattress is too since I am a hot sleeper.
-              </p>
-              <div class="customer">&ndash; Janeen</div>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="inner">
-              <div class="stars">5 stars</div>
-              <h3>Why did I wait so long?</h3>
-              <p>
-                BEST mattress I ever bought! Sleep better than I have in years! Add this with the power base's massage
-                feature and I sleep so sound it's AMAZING! If it holds up as well as they say it does, this is probably
-                the LAST mattress I will ever buy! THANKS GUYS
-              </p>
-              <div class="customer">&ndash; Finally Happy</div>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="inner">
-              <div class="stars">5 stars</div>
-              <h3>Best mattress ever</h3>
-              <p>
-                The mattress changed my life! I'm so thankful! No more back pain or waking up in the middle of the
-                night. Would recommend to everyone!
-              </p>
-              <div class="customer">&ndash; Happy Customer</div>
-            </div>
-          </div>
-
-          <div class="swiper-slide">
-            <div class="inner">
-              <div class="stars">5 stars</div>
-              <h3>Amazing mattress!</h3>
-              <p>
-                I just wish we would have bought it sooner. We are finally sleeping thought the night, no aches and
-                pains in the morning. The most comfortable mattress I have ever used.
-              </p>
-              <div class="customer">&ndash; Sapphireknitter</div>
-            </div>
-          </div>
-        </div>
-        <!-- If we need pagination -->
-        <div class="swiper-pagination"></div>
-      </div>
-
-      <!-- If we need navigation buttons -->
-      <div class="swiper-button-prev"></div>
-      <div class="swiper-button-next"></div>
-    </div>
-  </section>
-
-  <section class="why">
-    <div class="why__inner">
-      <div class="why__content-container">
-        <h2>
-          Why <span class="no-wrap">Tempur-Pedic<span style="font-weight: 400;">&reg;</span>?</span>
-        </h2>
-        <p>
-          Crafted with indulgent comfort and pressure-relieving support in mind, Tempur-Pedic® helps you achieve the
-          deep, undisturbed rest you deserve every single night.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section class="video">
-    <div class="video__inner">
-      <div class="video__container">
-        <div class="embed-container">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/Hq90G-L2UTU?si=S4ThnrIygD3V2Z-F&amp;controls=0"
-            title="YouTube video player"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-          ></iframe>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="disclaimers">
-    <div class="disclaimers__inner">
-      <p>
-        *Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-ProAdapt® models measured over an
-        8-hour period.
-      </p>
-      <p>
-        **Bed raises once approximately 12 degrees in response to snoring. This may reduce snoring in otherwise healthy
-        individuals who snore due to body positioning.
-      </p>
-      <p>Copyright 2025 Tempur-Pedic North America, LLC. All rights reserved.</p>
-    </div>
-  </section>
+      {% render 'pagination', paginate: paginate, anchor: '', class: 'custom-pagination' %}
+    {% endpaginate %}
+  </div>
 </div>
-
-<script src="{{ "tem_opt0224-swiper-bundle.min.js" | asset_url }}"></script>
-<script src="{{ "tem_opt0224-scripts.js" | asset_url }}"></script>
+{% schema %}
+{
+  "name": "Product Gallery",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_shop_all",
+      "label": "Show Shop All",
+      "default": false
+    },
+    {
+      "type": "url",
+      "id": "shop_all_url",
+      "label": "Shop All URL"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Gallery"
+    }
+  ]
+}
+{% endschema %}
