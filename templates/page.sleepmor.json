@@ -424,6 +424,7 @@
         "title_EciKmR",
         "sub_title_q9Ky3Q"
       ],
+      "disabled": true,
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "custom_class": "brand-page-width",
@@ -566,7 +567,7 @@
           "type": "full_width_button",
           "settings": {
             "content": "SHOP ALL Sleepmor MATTRESSES >>",
-            "button_link": "",
+            "button_link": "shopify://collections/sleepmor-mattresses",
             "background_color": "#537075",
             "text_color": "#ffffff"
           }
