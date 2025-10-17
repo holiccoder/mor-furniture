@@ -127,87 +127,13 @@
         "card_padding": 20
       }
     },
-    "brand_image_with_text_jBxgCN": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_T3iJWB": {
-          "type": "heading",
-          "settings": {
-            "heading": "STUDIO",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1"
-          }
-        },
-        "text_qziRL6": {
-          "type": "text",
-          "settings": {
-            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_KYcEBw": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        },
-        "title_GEcxbi": {
-          "type": "title",
-          "settings": {
-            "title": "Customize your sleep"
-          }
-        },
-        "sub_title_JxP8pp": {
-          "type": "sub_title",
-          "settings": {
-            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "heading_T3iJWB",
-        "text_qziRL6",
-        "button_KYcEBw",
-        "title_GEcxbi",
-        "sub_title_JxP8pp"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "custom_class": "brand-page-width",
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/Purple_Premier_Plus_Smart_Adju_Angled.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
     "brand_image_with_text_xGhdUq": {
       "type": "brand-image-with-text",
       "blocks": {
         "heading_arFmMJ": {
           "type": "heading",
           "settings": {
-            "heading": "RESERVE",
+            "heading": "SleepMor 12 Inch Hybrid Cool Medium Mattress, Queen",
             "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
             "heading_font_size": 50,
             "heading_size": "h1"
@@ -216,7 +142,7 @@
         "text_WAg8kT": {
           "type": "text",
           "settings": {
-            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
+            "text": "<p>Escape the nighttime heat and get ready to embrace deep slumber with the SleepMor 12 Inch Hybrid Cool Medium Mattress, Queen. This mattress is ideal for those who toss and turn through the night due to problems with temperature regulation. The innovative hybrid design combines the pressure-relieving comfort of memory foam with the cooling breathability of gel and the supportive bounce of innerspring, creating a medium-firm haven for perfect rest.<br/></p>",
             "text_style": "body"
           }
         },
@@ -224,7 +150,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://products/sleepmor-12-inch-hybrid-cool-medium-mattress-amh12",
             "button_style_secondary": false
           }
         }
@@ -667,7 +593,6 @@
     "main",
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
-    "brand_image_with_text_jBxgCN",
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_RMUBRJ",
     "brand_image_with_text_6GhTJa",
