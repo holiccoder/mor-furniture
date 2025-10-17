@@ -679,14 +679,14 @@ a.product__text {
 } */
 .product-form .product-form__buttons {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 10px;
   border-top: 1.3px solid #e4e4e4;
   padding-top: 40px;
 }
 .product-form .product-form__buttons .product__action {
   flex: 1;
-  min-width: 180px;
+  min-width: 150px;
 }
 .product-form__quantity--select {
   position: relative;
@@ -731,13 +731,26 @@ a.product__text {
 .product-form .product__wishlist-wrapper product-collect svg path {
   fill: #33454E;
 }
-
-@media(max-width: 440px) {
+@media screen and (max-width: 1200px) {
+  product-form .product__action .product-form__submit {
+    font-size: 18px !important;
+  }
+  .product-form .product-form__buttons .product__action {
+    min-width: 120px;
+  }
+  .product-form__quantity--select {
+    width: 65px;
+  }
+  .product-form .product__wishlist-wrapper product-collect svg {
+    width: 20px;
+  }
+  .product-form .product__wishlist-wrapper {
+    padding: 0 4px;
+  }
+}
+@media screen and (max-width: 440px) {
   .product-form .product-form__buttons .product__action {
     min-width: 180px;
-  }
-  product-form .product__action .product-form__submit {
-    font-size: 20px;
   }
   .product-form__quantity--select {
     width: 80px;
@@ -1962,6 +1975,7 @@ product-form .product__action .product-form__submit {
   font-weight: 600;
   color: #fff;
   --color-button: 51, 69, 78;
+  padding: 0 5px;
 }
 product-form .product-form__submit::after,
 product-form .product-form__submit::before {
