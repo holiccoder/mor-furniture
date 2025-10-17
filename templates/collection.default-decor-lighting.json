@@ -1038,6 +1038,13 @@
             "text": "Lamps",
             "url": "shopify://collections/lamps-lighting"
           }
+        },
+        "item_9QC3iX": {
+          "type": "item",
+          "settings": {
+            "text": "Rugs",
+            "url": "shopify://collections/rugs"
+          }
         }
       },
       "block_order": [
@@ -1051,7 +1058,8 @@
         "item_XTQJgF",
         "item_HU3dzJ",
         "item_paneUa",
-        "item_Ggi4bR"
+        "item_Ggi4bR",
+        "item_9QC3iX"
       ],
       "name": "More Links",
       "settings": {
