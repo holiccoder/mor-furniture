@@ -724,6 +724,7 @@
         "subtitle_xgNaRH",
         "button_KqgXwB"
       ],
+      "disabled": true,
       "name": "New Collection Banner",
       "settings": {
         "full_width": false,
@@ -777,6 +778,7 @@
         "column_F67p7f",
         "column_8BEPKj"
       ],
+      "disabled": true,
       "name": "Recliners",
       "settings": {
         "column_per_row": 4
