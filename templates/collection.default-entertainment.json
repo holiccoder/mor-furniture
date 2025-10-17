@@ -246,7 +246,7 @@
           "settings": {
             "title": "Desks, Chairs & File Cabinets",
             "image": "shopify://shop_images/Oxford_Office_Desk_w_File_Cabient_in_Mineral_Angle_office_entertainment.png",
-            "url": "shopify://collections/office-entertainment-desks-chairs-file-cabinets"
+            "url": "shopify://collections/desks-chairs-file-cabinets"
           }
         },
         "category_XhMLUJ": {
@@ -254,7 +254,7 @@
           "settings": {
             "title": "Fireplaces",
             "image": "shopify://shop_images/Telluride_Fireplace_Console_in_Driftwood_Angle_office_entertainment.png",
-            "url": "shopify://collections/office-entertainment-fireplaces"
+            "url": "shopify://collections/fireplaces"
           }
         },
         "category_xdPzpG": {
@@ -262,7 +262,7 @@
           "settings": {
             "title": "Office Lighting",
             "image": "shopify://shop_images/Naareman_Tbl_Lamp.png",
-            "url": "shopify://collections/accents-lamps-lighting"
+            "url": "shopify://collections/lamps-lighting"
           }
         }
       },
