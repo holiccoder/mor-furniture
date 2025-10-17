@@ -1031,6 +1031,13 @@
             "text": "Desks",
             "url": "shopify://collections/desks-chairs-file-cabinets"
           }
+        },
+        "item_Ggi4bR": {
+          "type": "item",
+          "settings": {
+            "text": "Lamps",
+            "url": "shopify://collections/lamps-lighting"
+          }
         }
       },
       "block_order": [
@@ -1043,7 +1050,8 @@
         "item_Y6rCKY",
         "item_XTQJgF",
         "item_HU3dzJ",
-        "item_paneUa"
+        "item_paneUa",
+        "item_Ggi4bR"
       ],
       "name": "More Links",
       "settings": {
