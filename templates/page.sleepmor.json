@@ -460,6 +460,12 @@
             "heading": "Why Customers Love SleepMor"
           }
         },
+        "sub_heading_iHprnt": {
+          "type": "sub_heading",
+          "settings": {
+            "heading": "Read our five-star reviews and see why customers love SleepMor"
+          }
+        },
         "review_3qxqCA": {
           "type": "review",
           "settings": {
@@ -492,20 +498,14 @@
             "card_background_color": "",
             "text_color": ""
           }
-        },
-        "sub_heading_iHprnt": {
-          "type": "sub_heading",
-          "settings": {
-            "heading": "Read our five-star reviews and see why customers love us!"
-          }
         }
       },
       "block_order": [
         "heading_DW7irX",
+        "sub_heading_iHprnt",
         "review_3qxqCA",
         "review_nQXqqV",
-        "review_9hmzCw",
-        "sub_heading_iHprnt"
+        "review_9hmzCw"
       ],
       "name": "Review Slider",
       "settings": {}
