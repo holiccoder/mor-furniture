@@ -241,7 +241,7 @@
           "settings": {
             "title": "Wall Art",
             "image": "shopify://shop_images/Pryorley_Wall_Art_light_decor.png",
-            "url": ""
+            "url": "shopify://collections/wall-art"
           }
         },
         "category_9L3YDY": {
@@ -250,7 +250,7 @@
           "settings": {
             "title": "Decorative Accents",
             "image": "shopify://shop_images/Meadie_Bowl_in_Blue_lighting_decor.png",
-            "url": ""
+            "url": "shopify://collections/decorative-accents"
           }
         },
         "category_CmdekK": {
@@ -259,7 +259,7 @@
           "settings": {
             "title": "Accent Pillows",
             "image": "shopify://shop_images/Finnbrook_Accent_Pillow_Green_Front_lighting_decor.png",
-            "url": ""
+            "url": "shopify://collections/accent-pillows"
           }
         },
         "category_XhMLUJ": {
