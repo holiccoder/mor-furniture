@@ -9,6 +9,7 @@
   top: 15px;
   color:  #434341;
 }
+.header__search-wrapper.small\:hide .field__input:not(:placeholder-shown)~.field__label,
 .header__search-wrapper.small\:hide .field__input:focus~.field__label {
   font-size: 1rem;
   top: 2px;

@@ -88,7 +88,7 @@ customElements.define("custom-tab", class extends HTMLElement {
       const tabId = tab.getAttribute('data-tab-id');
       
       const content = document.querySelector(`[data-tab-target=${tabId}].tab-section-target`);
-      console.log('content', content,`.tab-section-target[data-tab-target=${tabId}]`)
+      // console.log('content', content,`.tab-section-target[data-tab-target=${tabId}]`)
       if (content) {
         this.hideAllTargets()
         const targetSection = content.closest(".shopify-section");

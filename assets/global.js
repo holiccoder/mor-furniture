@@ -2702,6 +2702,7 @@ class ProductModalOpener extends HTMLElement {
   constructor() {
     super();
     this.button = this.querySelector('button');
+    if (!this.button) return;
     this.button.addEventListener('click', this.onClick.bind(this));
   }
 
