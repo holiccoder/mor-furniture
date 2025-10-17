@@ -317,6 +317,7 @@
     },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
+      "disabled": true,
       "settings": {
         "url": "",
         "image": "shopify://shop_images/5-_2x_3a21ecf1-da9b-4813-81f2-119783ea9e77.png",
