@@ -135,7 +135,7 @@
       "name": "New Collection Banner",
       "settings": {
         "full_width": true,
-        "image": "shopify://shop_images/MattressBanner_Desktop_2.jpg",
+        "image": "shopify://shop_images/bedroom_desktopbanner_2.jpg",
         "image_mobile": "shopify://shop_images/MattressBanner_Desktop.jpg",
         "pc_height": 465,
         "mobile_height": 300,
