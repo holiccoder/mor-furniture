@@ -79,7 +79,7 @@
           "settings": {
             "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
             "title": "DO you experience ACHES & PAINS?",
-            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
+            "description": "<p>Pressure-relieving TEMPUR-Material™ found in every Tempur-Pedic® mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
           }
         },
         "feature_Kz6KJk": {
@@ -370,6 +370,7 @@
         "product_card_LnALea",
         "product_card_6HjGU7"
       ],
+      "disabled": true,
       "name": "Tempur Product Cards",
       "settings": {
         "title": "Featuring our latest cool",
@@ -464,6 +465,7 @@
         "card_yXhMrA",
         "button_jcDKP8"
       ],
+      "disabled": true,
       "name": "Tempur-Pedic Difference",
       "settings": {
         "accent_color": "#2f5d8a",
