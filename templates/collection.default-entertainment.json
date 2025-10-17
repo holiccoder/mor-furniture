@@ -203,7 +203,7 @@
         "heading_CdHcjk",
         "subtitle_QezajN"
       ],
-      "name": "New Collection Banner",
+      "name": "Office & Entertainment Banner",
       "settings": {
         "full_width": true,
         "image": "shopify://shop_images/OfficeandEntertainment_Category_Desktopbanner_jpg.png",
@@ -222,7 +222,7 @@
           "settings": {
             "title": "Entertainment Centers",
             "image": "shopify://shop_images/Altamonte_4_Piece_Entertainment_Media_Center_in_Black_Angle_office_entertainment.png",
-            "url": "shopify://collections/office-entertainment-entertainment-sets"
+            "url": "shopify://collections/entertainment-center"
           }
         },
         "category_GrFyKx": {
