@@ -501,16 +501,16 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/Mattresses_Category_Desktop_7b955a4c-d928-41f5-8d42-e54ef8d70f26.jpg",
-            "title": "Mattress",
+            "title": "Mattresses",
             "url": "shopify://collections/mattresses"
           }
         },
-        "item_VH8Nae": {
+        "item_6yjQUt": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Accents_Category_Desktop.jpg",
-            "title": "Accents",
-            "url": "shopify://collections/accents"
+            "image": "shopify://shop_images/Youth_Category_Desktop.jpg",
+            "title": "Kids Bedroom",
+            "url": "shopify://collections/kids-bedroom-sets-bunk-beds"
           }
         },
         "item_X9jLnh": {
@@ -521,12 +521,20 @@
             "url": "shopify://collections/office-entertainment"
           }
         },
-        "item_6yjQUt": {
+        "item_VH8Nae": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Youth_Category_Desktop.jpg",
-            "title": "Kids Bedroom",
-            "url": "shopify://collections/kids-bedroom-sets-bunk-beds"
+            "image": "shopify://shop_images/Accents_Category_Desktop.jpg",
+            "title": "Accents",
+            "url": "shopify://collections/accents"
+          }
+        },
+        "item_QtwUTT": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/OfficeandEntertainment_Category_Desktop.jpg",
+            "title": "Outdoor",
+            "url": "shopify://collections/outdoor"
           }
         }
       },
@@ -535,9 +543,10 @@
         "item_NDUUw3",
         "item_R4MgGn",
         "item_3zgC8R",
-        "item_VH8Nae",
+        "item_6yjQUt",
         "item_X9jLnh",
-        "item_6yjQUt"
+        "item_VH8Nae",
+        "item_QtwUTT"
       ],
       "settings": {
         "heading": "More to Explore"
