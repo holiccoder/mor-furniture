@@ -94,7 +94,7 @@
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/24.png",
-            "title": "DO you experience ACHES & PAINS?",
+            "title": "Does snoring wake you up?",
             "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
           }
         },
@@ -102,7 +102,7 @@
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/25.png",
-            "title": "DO you experience ACHES & PAINS?",
+            "title": "Do you feel too restless to fall asleep?",
             "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
           }
         }
