@@ -991,8 +991,8 @@
         "item_HU3dzJ": {
           "type": "item",
           "settings": {
-            "text": "Lighting",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "text": "Lamps",
+            "url": "shopify://collections/lamps-lighting"
           }
         },
         "item_x8UnDf": {
@@ -1021,7 +1021,7 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
+        "button_url": "shopify://collections",
         "link_position": "bottom"
       }
     },
