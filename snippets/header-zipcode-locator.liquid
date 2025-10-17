@@ -1,5 +1,5 @@
 <header-zipcode-locator class="header-zipcode-locator">
-    <div class="header-zipcode-locator__title">Your Closet Mor</div>
+    <div class="header-zipcode-locator__title">Your Closest Mor</div>
     <div class="header-zipcode-locator__result">
         <details>
             <summary class="header-zipcode-locator__result--summary">
@@ -10,8 +10,18 @@
             </summary>
             <div class="header-zipcode-locator__result--dropdown">
                 <form method="get" action="/" class="header-zipcode-locator__form" role="search">
+                    <button
+                    type="button"
+                    class="header-zipcode-locator__close"
+                    aria-label="Close"
+                    style="
+                        background: transparent;
+                        border: none;
+                    ">
+                        {{ 'icon-close-small.svg' | inline_asset_content }}
+                    </button>
                     <div class="header-zipcode-locator__form--title">Change Your Location</div>
-                    
+
                     <div class="header-zipcode-locator__form--wrapper">
                         <input
                         type="search"
@@ -23,12 +33,189 @@
                         />
                         <button type="submit" class="button" aria-label="Submit Zip Code">GO</button>
                     </div>
-                    <div>Outside of delivery area.</div>
-                    <a class="button" href="/pages/store-locator">FIND A STORE</a>
-                    {{ 'icon-close-small.svg' | inline_asset_content }}
+                    <div class="header-zipcode-locator__error" style="display: none; color: red; margin-top: 10px;">Outside of delivery area.</div>
+                    <a class="button header-zipcode-locator__find-store" href="/pages/store-locator">FIND A STORE</a>
                 </form>
                 <div class="overlay"> </div>
             </div>
         </details>
     </div>
 </header-zipcode-locator>
+
+<script type="application/json" id="store-metafields">
+    {{ shop.metafields.custom.stores_data.value | json }}
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const zipcodeLocator = document.querySelector('header-zipcode-locator');
+
+  if (!zipcodeLocator) return;
+
+  const form = zipcodeLocator.querySelector('.header-zipcode-locator__form');
+  const input = zipcodeLocator.querySelector('.header-zipcode-locator__input');
+  const submitButton = zipcodeLocator.querySelector('button[type="submit"]');
+  const closeButton = zipcodeLocator.querySelector('.header-zipcode-locator__close');
+  const errorMessage = zipcodeLocator.querySelector('.header-zipcode-locator__error');
+  const emptyText = zipcodeLocator.querySelector('.header-zipcode-locator__result--empty');
+  const details = zipcodeLocator.querySelector('details');
+
+  // Load stored data from localStorage
+  const storedZipCode = localStorage.getItem('mor_zipcode');
+  const storedStoreCode = localStorage.getItem('mor_store_code');
+  const storedStoreName = localStorage.getItem('mor_store_name');
+
+  if (storedZipCode && storedStoreCode) {
+    // Display store name if available, otherwise zip code
+    emptyText.textContent = storedStoreName || storedZipCode;
+    input.value = storedZipCode;
+  }
+
+  // Handle form submission
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const zipCode = input.value.trim();
+
+    if (!zipCode) {
+      showError('Please enter a zip code');
+      return;
+    }
+
+    // Disable button during request
+    submitButton.disabled = true;
+    submitButton.textContent = '...';
+
+    try {
+      // Call the locate API
+      const response = await fetch('https://gers.production.mor.merce.io/store/locate', {
+        method: 'POST',
+        headers: {
+          'Accept': 'application/json, text/plain, */*',
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          storeOrZipCode: zipCode
+        })
+      });
+
+      if (!response.ok) {
+        throw new Error('API request failed');
+      }
+
+      const data = await response.json();
+
+      // Check if the response is successful
+      if (data.errorCode === "200" && data.storeCode) {
+        // Get store name based on store code
+        const storeName = getStoreName(data.storeCode);
+
+        // Store the data locally
+        localStorage.setItem('mor_zipcode', data.zipCode);
+        localStorage.setItem('mor_store_code', data.storeCode);
+        localStorage.setItem('mor_warehouse_code', data.warehouseCode);
+        localStorage.setItem('mor_store_name', storeName);
+
+        // Update the display with store name
+        emptyText.textContent = storeName;
+
+        // Hide error messages
+        hideError();
+
+        // Update cart with store code attribute
+        await updateCartAttribute(data.storeCode);
+
+        // Close the dropdown
+        details.open = false;
+        document.querySelector('body').classList.remove('disabled-scroll');
+
+        console.log('Store code saved:', data.storeCode);
+      } else {
+        showError('Outside of delivery area.');
+      }
+    } catch (error) {
+      console.error('Error fetching location:', error);
+      showError('Error validating zip code. Please try again.');
+    } finally {
+      // Re-enable button
+      submitButton.disabled = false;
+      submitButton.textContent = 'GO';
+    }
+  });
+
+  // Handle close button
+  if (closeButton) {
+    closeButton.addEventListener('click', () => {
+      details.open = false;
+      document.querySelector('body').classList.remove('disabled-scroll');
+    });
+  }
+
+  function getStoreName(storeCode) {
+    try {
+      // Get store metafields from the script tag
+      const storeMetafieldsScript = document.querySelector('#store-metafields');
+
+      if (!storeMetafieldsScript) {
+        console.warn('Store metafields not found');
+        return 'Out of delivery area';
+      }
+
+      // Parse the JSON content
+      const storeData = JSON.parse(storeMetafieldsScript.textContent);
+
+      // Find the store with matching store-cd
+      const store = storeData.find(s => s['store-cd'] === storeCode);
+
+      if (store && store['store-name']) {
+        return store['store-name'];
+      }
+
+      // Fallback if store not found
+      console.warn(`Store with code ${storeCode} not found in metafields`);
+      return 'Out of delivery area';
+    } catch (error) {
+      console.error('Error parsing store metafields:', error);
+      return 'Out of delivery area';
+    }
+  }
+
+  async function updateCartAttribute(storeCode) {
+    try {
+      const response = await fetch('/cart/update.js', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          attributes: {
+            'store_code': storeCode
+          }
+        })
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to update cart');
+      }
+
+      const cart = await response.json();
+      console.log('Cart updated with store code:', cart.attributes.store_code);
+    } catch (error) {
+      console.error('Error updating cart:', error);
+    }
+  }
+
+  function showError(message) {
+    if (errorMessage) {
+      errorMessage.textContent = message;
+      errorMessage.style.display = 'block';
+    }
+  }
+
+  function hideError() {
+    if (errorMessage) {
+      errorMessage.style.display = 'none';
+    }
+  }
+});
+</script>
