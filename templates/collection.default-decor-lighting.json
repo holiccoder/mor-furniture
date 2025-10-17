@@ -223,7 +223,7 @@
           "settings": {
             "title": "Lamps & Lighting",
             "image": "shopify://shop_images/Naareman_Tbl_Lamp.png",
-            "url": ""
+            "url": "shopify://collections/lamps-lighting"
           }
         },
         "category_GrFyKx": {
@@ -232,7 +232,7 @@
           "settings": {
             "title": "Rugs",
             "image": "shopify://shop_images/Gatsby_107012_Rug_In_Ivory_Green2_lighting_decor_3ee0b3f7-4d7d-4c4d-a404-1ad3903b2f4f.png",
-            "url": ""
+            "url": "shopify://collections/rugs"
           }
         },
         "category_FQVLab": {
