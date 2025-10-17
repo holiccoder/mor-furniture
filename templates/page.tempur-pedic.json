@@ -120,75 +120,6 @@
         "card_padding": 20
       }
     },
-    "brand_image_with_text_jBxgCN": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_T3iJWB": {
-          "type": "heading",
-          "settings": {
-            "heading": "TEMPUR - ActiveBreeze",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1"
-          }
-        },
-        "text_qziRL6": {
-          "type": "text",
-          "settings": {
-            "text": "<h2>Delivers a sleep temperature range of </h2><h2>up to 30 degrees.</h2><p><br/>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/><br/></li></ul>",
-            "text_style": "subtitle"
-          }
-        },
-        "button_KYcEBw": {
-          "type": "button",
-          "settings": {
-            "button_label": "Learn more",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        },
-        "button_CwkHX9": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_T3iJWB",
-        "text_qziRL6",
-        "button_KYcEBw",
-        "button_CwkHX9"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "custom_class": "brand-page-width",
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
     "brand_image_with_text_xGhdUq": {
       "type": "brand-image-with-text",
       "blocks": {
@@ -204,7 +135,7 @@
         "text_WAg8kT": {
           "type": "text",
           "settings": {
-            "text": "<h2>Feels up to 10° cooler* all night long.</h2><p></p><p>eaturing our latest cooling technologies, the TEMPUR-Breeze\" collection delivers trulycooler sleep* with our exclusive Pure Cool\" material lthat can help pull heat away fromyour body so you sleep cool all night long.<br/></p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>eMotion Cancellation</strong></li><li><strong>Cooling Technology</strong></li></ul>",
+            "text": "<h2>Discover measurablt cooler sleep.*</h2><p>The TEMPUR-Breeze® collection features exclusive cooling technology that quickly absorbs and dissipates excess body heat so you can enjoy cool, comfortable sleep every night.</p><ul><li>All-Night Cooling Technology</li><li>Made with TEMPUR Material</li><li>Pressure Relief</li><li>Motion Cancellation</li></ul>",
             "text_style": "body"
           }
         },
@@ -227,7 +158,7 @@
         "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/3_2x_8e3214bd-ddbb-4ffc-ad6d-8396e10e7b2a.png",
+        "image": "shopify://shop_images/Tempur_ActiveBreeze_Mor.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -658,7 +589,6 @@
     "main",
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
-    "brand_image_with_text_jBxgCN",
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_RMUBRJ",
     "brand_tempur_product_cards_pEr34H",
