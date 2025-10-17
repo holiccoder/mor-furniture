@@ -1150,8 +1150,8 @@
         "content_eNBT3h": {
           "type": "content",
           "settings": {
-            "title": "Get Mor from Your Home Furniture Store",
-            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.</p>"
+            "title": "",
+            "body": "<p>Your dining room is the one place where your entire family comes together each day. During a hectic week, sitting down for dinner may be the only chance you get to check in with your family. Our goal is to make this space as beautiful and comforting as the time you spend in it.</p>"
           }
         },
         "content_ArDgRc": {
@@ -1222,6 +1222,7 @@
         "content_GVPqQk",
         "content_4kgTrf"
       ],
+      "name": "SEO Content",
       "settings": {}
     }
   },
