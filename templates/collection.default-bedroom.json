@@ -1046,15 +1046,15 @@
         "item_HU3dzJ": {
           "type": "item",
           "settings": {
-            "text": "Chairs",
-            "url": "shopify://collections/chair"
+            "text": "Dining Chairs",
+            "url": "shopify://collections/dining-chairs"
           }
         },
         "item_TwUCLY": {
           "type": "item",
           "settings": {
             "text": "Consoles",
-            "url": ""
+            "url": "shopify://collections/media-consoles-hutches"
           }
         },
         "item_KgphAc": {
