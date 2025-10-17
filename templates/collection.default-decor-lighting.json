@@ -209,7 +209,7 @@
         "image": "shopify://shop_images/decor_lightingbanner.jpg",
         "image_mobile": "shopify://shop_images/decor_lightingbanner.jpg",
         "pc_height": 565,
-        "mobile_height": 540,
+        "mobile_height": 300,
         "show_overlay": true,
         "background_color": ""
       }
