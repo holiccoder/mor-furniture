@@ -1151,8 +1151,8 @@
         "content_eNBT3h": {
           "type": "content",
           "settings": {
-            "title": "Get Mor from Your Home Furniture Store",
-            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.</p>"
+            "title": "",
+            "body": "<p>It's often the little things that count. Accent pieces in a room are like the jewelry that makes your outfit pop. They add that little something extra that turns a good design into a great design. At Mor Furniture for Less we offer accent decor that transforms your space into a completed room.<br/> </p><p>Art accent pieces, throw pillows, candle holders, clocks, mirrors, area rugs, vases, trays, and wall art add the perfect finishing touch of sparkle, texture, or color. Every room in your home can benefit from the right accent pieces.</p>"
           }
         },
         "content_ArDgRc": {
@@ -1223,6 +1223,7 @@
         "content_GVPqQk",
         "content_4kgTrf"
       ],
+      "name": "Additional Content ",
       "settings": {}
     }
   },
