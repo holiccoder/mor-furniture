@@ -18,58 +18,24 @@
         "padding_bottom": 28
       }
     },
-    "brand_page_banner_94iRHK": {
-      "type": "brand-page-banner",
+    "17607398596ae7a4a8": {
+      "type": "_blocks",
       "blocks": {
-        "banner_item_7qNgjF": {
-          "type": "banner_item",
-          "disabled": true,
+        "ai_gen_block_a11ee25_NPtd9Y": {
+          "type": "ai_gen_block_a11ee25",
           "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_3.png",
-            "title": "90-Night Trial",
-            "item_subtitle": "<p>Our risk-free<br/>promise</p>"
-          }
-        },
-        "banner_item_PbjMyA": {
-          "type": "banner_item",
-          "disabled": true,
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_2.png",
-            "title": "White Glove Delivery",
-            "item_subtitle": "<p>FREE with select</p><p>mattress purchases</p>"
-          }
-        },
-        "banner_item_FA4MhK": {
-          "type": "banner_item",
-          "disabled": true,
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
-            "title": "10-Year Warranty",
-            "item_subtitle": "<p>Sleep worry-free</p><p>for a full decade</p>"
-          }
-        },
-        "banner_item_HWQWn7": {
-          "type": "banner_item",
-          "disabled": true,
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
-            "title": "0% APR for 36 Months!",
-            "item_subtitle": "<p>Special financing</p><p>offer available</p>"
-          }
+            "banner_image": "shopify://shop_images/39903-01-TEM-Adapt_EVG-Ban_Home_1440x500-A_02_10_17_2025_10_21_58_PM.jpg",
+            "image_alt_text": "",
+            "image_height": "large",
+            "collection": "tempur-mattresses"
+          },
+          "blocks": {}
         }
       },
       "block_order": [
-        "banner_item_7qNgjF",
-        "banner_item_PbjMyA",
-        "banner_item_FA4MhK",
-        "banner_item_HWQWn7"
+        "ai_gen_block_a11ee25_NPtd9Y"
       ],
-      "settings": {
-        "banner_image": "shopify://shop_images/39903-01-TEM-Adapt_EVG-Ban_Home_1440x500-A_02_10_17_2025_10_21_58_PM.jpg",
-        "mobile_banner_image": "shopify://shop_images/39903-01-TEM-Adapt_EVG-Ban_Home_1920x890-A_02_10_17_2025_10_20_44_PM.jpg",
-        "banner_item-background": "#f7f7f7",
-        "banner_item-text-color": ""
-      }
+      "settings": {}
     },
     "brand_features_YtbpzR": {
       "type": "brand-features",
@@ -590,7 +556,7 @@
   },
   "order": [
     "main",
-    "brand_page_banner_94iRHK",
+    "17607398596ae7a4a8",
     "brand_features_YtbpzR",
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_RMUBRJ",
