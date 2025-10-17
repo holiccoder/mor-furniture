@@ -940,7 +940,7 @@
           "settings": {
             "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
             "title": "Outdoor",
-            "url": "shopify://collections/outdoor-furniture",
+            "url": "shopify://collections/outdoor",
             "label_text": ""
           }
         }
