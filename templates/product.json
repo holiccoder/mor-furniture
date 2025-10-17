@@ -156,12 +156,12 @@
         "mobile_padding_bottom": 0
       }
     },
-    "more_in_collection_48CJBq": {
-      "type": "more-in-collection",
-      "name": "More in Collection",
+    "recommend_products_by_name_HYfKJJ": {
+      "type": "recommend-products-by-name",
+      "name": "Recommend by Name",
       "settings": {
-        "color_scheme": "scheme-2",
-        "title": "Shop the Collection",
+        "color_scheme": "",
+        "title": "More in Collection",
         "padding_top": 0,
         "padding_bottom": 0,
         "mobile_padding_top": 0,
@@ -488,7 +488,7 @@
     "main",
     "pdp_addtional_info_Cq9Jjb",
     "product_image_with_text_QLiM63",
-    "more_in_collection_48CJBq",
+    "recommend_products_by_name_HYfKJJ",
     "more_in_collection_mcjTRy",
     "product_info_table_Ber7je",
     "product_picture_wall_m9tCAE",
