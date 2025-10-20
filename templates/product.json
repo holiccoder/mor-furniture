@@ -196,7 +196,7 @@
           "type": "desktop_image",
           "settings": {
             "image": "shopify://shop_images/dining_mobilebanner.jpg",
-            "link": ""
+            "link": "shopify://products/barry-dining-table-4-chairs-bench-hdred"
           }
         },
         "desktop_image_wKkqUK": {
@@ -259,7 +259,7 @@
           "type": "mobile_image",
           "settings": {
             "image": "shopify://shop_images/Stratus_5PC_Sect_Aline_Saddle_Styled_Angle.jpg",
-            "link": ""
+            "link": "shopify://products/stratus-5-piece-sectional-kstrs"
           }
         }
       },
