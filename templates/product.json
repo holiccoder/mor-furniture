@@ -53,6 +53,10 @@
             "swatch_shape": "circle"
           }
         },
+        "bazaarvoice_reviews_photos_reviews_block_DHH8Dm": {
+          "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/reviews-block/766ed9d3-b120-48f3-8444-448f45152f47",
+          "settings": {}
+        },
         "custom_variant_qg9biM": {
           "type": "custom_variant",
           "settings": {}
@@ -86,6 +90,7 @@
         "title",
         "price",
         "variant_picker",
+        "bazaarvoice_reviews_photos_reviews_block_DHH8Dm",
         "custom_variant_qg9biM",
         "buy_buttons",
         "description",
