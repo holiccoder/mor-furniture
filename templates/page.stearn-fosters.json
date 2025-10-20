@@ -89,7 +89,7 @@
         "feature_8Lw8pB": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/1_2x_3.png",
+            "image": "shopify://shop_images/sf_opt0123-mattress-pattern.jpg",
             "title": "Craftsmanship",
             "description": "<h4><strong>Hand-Layered Luxury</strong></h4><p>Our most-talented Master Craftsmen spend more than 6 months refining and perfecting their skills. They hand-stitch every inch of the mattress and hand-sign the label once it’s complete.</p>"
           }
@@ -149,7 +149,7 @@
         "custom_class": "brand-page-width",
         "theme_color": "#1d4f91",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/SF_ESTATE_FIRM_TIGHT_TOP_STYLED.jpg",
+        "image": "shopify://shop_images/sf_opt0123-collection-estate.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
