@@ -171,6 +171,23 @@
         "inline_padding_m": false
       }
     },
+    "video_eaALdH": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "Video",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "show_play_button": true,
+        "video": "shopify://files/videos/sf_opt0123-FeatureVideo_Intellicoil_August2022.mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
       "disabled": true,
@@ -281,6 +298,7 @@
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
     "brand_image_with_text_bjJHrY",
+    "video_eaALdH",
     "brand_pay_UPiPbk",
     "brand_review_slider_7gaFGE",
     "brand_description_TPQ3Hr"
