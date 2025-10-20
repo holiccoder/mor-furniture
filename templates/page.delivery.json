@@ -150,7 +150,7 @@
       ],
       "name": "Dropoff Delivery",
       "settings": {
-        "image": "shopify://shop_images/4ba747ca1dd86b7fc678002a0c74db75b6ccdc68.jpg",
+        "image": "shopify://shop_images/delivery_dropoff_desktop.jpg",
         "image_position": "right",
         "margin_top": 0,
         "margin_bottom": 79,
