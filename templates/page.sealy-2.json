@@ -100,6 +100,7 @@
         "feature_yYXjgN",
         "feature_8Lw8pB"
       ],
+      "disabled": true,
       "settings": {
         "card_text_align": "center",
         "heading": "Reliable Support for Restful Sleep",
@@ -116,6 +117,7 @@
       "blocks": {
         "product_XVVCp4": {
           "type": "product",
+          "disabled": true,
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Classic Comfort",
@@ -126,6 +128,7 @@
         },
         "product_6aXCKk": {
           "type": "product",
+          "disabled": true,
           "settings": {
             "product": "sealy-albany-ii-hybrid-medium-mattress-salbm",
             "label_text": "Most Popular",
@@ -136,6 +139,7 @@
         },
         "product_xM7y69": {
           "type": "product",
+          "disabled": true,
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "label_text": "Most Advanced",
