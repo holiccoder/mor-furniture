@@ -245,14 +245,14 @@
           "type": "mobile_image",
           "settings": {
             "image": "shopify://shop_images/product_page_banner1200x800_33d33116-d80a-4d3b-8805-aaa98ce8f4ad.jpg",
-            "link": ""
+            "link": "shopify://products/flax-swivel-chair-kflxs"
           }
         },
         "mobile_image_EnR3iM": {
           "type": "mobile_image",
           "settings": {
             "image": "shopify://shop_images/features_livingroom_f1207159-613b-4bc9-9c2a-adc734cc5bd7.jpg",
-            "link": ""
+            "link": "shopify://products/bowden-2-power-console-loveseat-kjets"
           }
         },
         "mobile_image_DCtMDG": {
