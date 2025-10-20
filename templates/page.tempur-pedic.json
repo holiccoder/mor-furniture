@@ -248,6 +248,7 @@
         "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Tempur-Pedic_AdjustableFoundation.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
