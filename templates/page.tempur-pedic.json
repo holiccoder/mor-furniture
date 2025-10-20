@@ -270,65 +270,6 @@
         "inline_padding_m": false
       }
     },
-    "brand_image_with_text_RMUBRJ": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_9UXJHK": {
-          "type": "heading",
-          "settings": {
-            "heading": "TEMPUR-Flat® Foundations",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1"
-          }
-        },
-        "text_Gw7zAB": {
-          "type": "text",
-          "settings": {
-            "text": "<h2>Strong and durable platforms.</h2><p>Engineered to support any Tempur-Pedic® mattress with a perfectly solid, flat surface.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_NKFGUn": {
-          "type": "button",
-          "settings": {
-            "button_label": "Shop Collection",
-            "button_link": "shopify://collections/tempur-adapt®-collection",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_9UXJHK",
-        "text_Gw7zAB",
-        "button_NKFGUn"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "custom_class": "brand-page-width",
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
     "brand_image_with_text_wHjCMb": {
       "type": "brand-image-with-text",
       "blocks": {
@@ -367,9 +308,10 @@
         "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "height": "large",
+        "image": "shopify://shop_images/Tempur-Pedic_Pillows.jpg",
+        "height": "adapt",
         "desktop_image_width": "medium",
-        "layout": "text_first",
+        "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
         "desktop_content_position": "middle",
@@ -679,7 +621,6 @@
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_k6F8rt",
     "brand_image_with_text_WGnXH4",
-    "brand_image_with_text_RMUBRJ",
     "brand_image_with_text_wHjCMb",
     "brand_tempur_product_cards_pEr34H",
     "brand_pay_UPiPbk",
