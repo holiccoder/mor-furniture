@@ -358,6 +358,10 @@
 }
 
 @media screen and (min-width: 769px) {
+
+  .banner__box > * + .banner__text {
+    margin-top: 2rem;
+  }
   .banner__box {
     padding: 4rem 3.5rem;
   }
@@ -403,12 +407,6 @@
   margin-top: 1.5rem;
 }
 
-@media screen and (min-width: 769px) {
-  .banner__box > * + .banner__text {
-    margin-top: 2rem;
-  }
-}
-
 .banner__box > * + * {
   margin-top: 1rem;
 }
@@ -418,6 +416,9 @@
 }
 
 @media screen and (max-width: 749px) {
+  .banner__box > * + .banner__text {
+    font-size: 16px !important;
+  }
   .banner--stacked .banner__box {
     width: 100%;
   }
@@ -504,7 +505,7 @@
 
 .banner__box .h1 {
   letter-spacing: 0px;
-  font-size: calc(var(--font-heading-scale) * 2.1rem);
+  font-size: 24px;
 }
 
 .banner__text {
