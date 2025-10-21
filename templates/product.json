@@ -353,23 +353,6 @@
         "include_margins": true
       }
     },
-    "1753432045ea81044e": {
-      "type": "apps",
-      "blocks": {
-        "bazaarvoice_reviews_photos_reviews_block_7QNr8V": {
-          "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/reviews-block/766ed9d3-b120-48f3-8444-448f45152f47",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "bazaarvoice_reviews_photos_reviews_block_7QNr8V"
-      ],
-      "settings": {
-        "link_to_sub_nav": "",
-        "link_to_tab": "",
-        "include_margins": true
-      }
-    },
     "scroll_to_bar_YGrNpA": {
       "type": "scroll-to-bar",
       "blocks": {
@@ -489,7 +472,6 @@
     "tabs_VmegzB",
     "17528194369031857f",
     "1753324125ea42a863",
-    "1753432045ea81044e",
     "scroll_to_bar_YGrNpA",
     "collapsible_content_xzMPx3"
   ]
