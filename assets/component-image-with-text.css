@@ -427,6 +427,11 @@
   .collapse-padding .image-with-text__grid--reverse .image-with-text__content:not(.image-with-text__content--desktop-center) {
     padding-left: 0;
   }
+  .image-with-text__content .image-with-text__text+.button {
+    height: 44px;
+    font-size: 16px;
+    font-weight: 600;
+  }
 }
 
 /* check for flexbox gap in older Safari versions */
