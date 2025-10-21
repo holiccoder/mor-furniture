@@ -412,6 +412,12 @@
   margin-bottom: 1rem;
 }
 
+.image-with-text__content .image-with-text__text+.button {
+  height: 44px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
 @media screen and (max-width: 749px) {
   .collapse-padding .image-with-text__grid .image-with-text__content {
     padding-left: 0;
@@ -426,11 +432,6 @@
 
   .collapse-padding .image-with-text__grid--reverse .image-with-text__content:not(.image-with-text__content--desktop-center) {
     padding-left: 0;
-  }
-  .image-with-text__content .image-with-text__text+.button {
-    height: 44px;
-    font-size: 16px;
-    font-weight: 600;
   }
 }
 
@@ -454,6 +455,13 @@
 
 .image-with-text-wyw {
   background: #FAF9F5;
+}
+
+@media screen and (max-width: 768px) {
+  .image-with-text-wyw .image-with-text__heading {
+    font-size: 24px;
+    font-weight: 700;
+  }
 }
 
 @media screen and (min-width: 769px) {
