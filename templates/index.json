@@ -434,7 +434,7 @@
           "type": "button",
           "settings": {
             "button_label": "Shop Now",
-            "button_link": "shopify://collections",
+            "button_link": "shopify://collections/fall-favorites",
             "button_style_secondary": false
           }
         }
