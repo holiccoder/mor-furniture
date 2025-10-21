@@ -464,6 +464,9 @@
     margin-top: var(--spacing-sections-desktop);
     margin-bottom: var(--spacing-sections-desktop);
   }
+  .image-with-text .grid--3-col-tablet .grid__item {
+      width: 40%;
+  }
 }
 
 @media screen and (min-width: 990px) {
@@ -480,10 +483,4 @@
   .image-with-text__heading {
     font-size: 42px;
   }
-}
-
-@media screen and (min-width: 769px) {
-    .image-with-text .grid--3-col-tablet .grid__item {
-        width: 40%;
-    }
 }
