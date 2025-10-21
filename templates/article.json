@@ -82,7 +82,7 @@
       "name": "Collection Products",
       "settings": {
         "heading": "Shop our Newest Arrivals",
-        "collection": "aame-mariposa-collection",
+        "collection": "accent-cabinets",
         "is_mobile_swipe": "false",
         "product_card_style": "style1",
         "hide_on_desktop": false,
