@@ -820,6 +820,16 @@
       {{ product | structured_data }}
     </script>
   </div>
+  <script type="application/json" id="product-recently-viewed-data">
+    {
+      "id": "{{ product.id }}",
+      "handle": "{{ product.handle }}",
+      "price": "{{ product.price | money }}",
+      "compare_at_price": "{{ product.compare_at_price | money }}",
+      "title": "{{ product.title | escape }}",
+      "image": "{{ product.featured_image | img_url: 'master' }}"
+    }
+  </script>
 </product-info>
 {% schema %}
 {

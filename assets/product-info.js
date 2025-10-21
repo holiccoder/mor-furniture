@@ -27,6 +27,32 @@ if (!customElements.get('product-info')) {
 
         this.initQuantityHandlers();
         this.dispatchEvent(new CustomEvent('product-info:loaded', { bubbles: true }));
+        this.setRecentlyViewedProduct();
+      }
+
+      setRecentlyViewedProduct() {
+        const key = '__recently_viewed_products__';
+        const recentlyViewed = JSON.parse(localStorage.getItem(key)) || [];
+        const currentProduct = this.querySelector('script#product-recently-viewed-data');
+        if (!currentProduct) return;
+
+        const productData = JSON.parse(currentProduct.innerHTML) || {};
+        if (!productData.id) return;
+
+        const index = recentlyViewed.findIndex(r_p => r_p.id === productData.id);
+
+        // move to front if already in list
+        if (index !== -1 && index !== 0) {
+          recentlyViewed.splice(index, 1);
+        }
+        if (index !== 0) {
+          recentlyViewed.unshift(productData);
+        }
+
+        if (recentlyViewed.length > 20) {
+          recentlyViewed.pop();
+        }
+        localStorage.setItem(key, JSON.stringify(recentlyViewed));
       }
 
       addPreProcessCallback(callback) {
