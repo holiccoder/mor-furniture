@@ -303,6 +303,29 @@
     }
 }
 
+
+@media screen and (max-width: 1280px) {
+    .store-locater-section h1 {
+        font-size: 32px;
+    }
+
+    .selected-store, 
+    .selected-zipcode {
+        font-size: 16px;
+    }
+
+    .store-locator-main__item {
+        width: calc((100% - 5px) / 2);
+    }
+}
+
+@media screen and (max-width: 1080px) {
+    .store-locator-main__item {
+        width: 100%;
+    }
+}
+
+
 @media screen and (max-width: 768px) {
     .store-locator-title__wrapper {
         padding: 16px 0 26px;
@@ -360,27 +383,5 @@
     }
     .svg-wrapper {
         width: 16px;
-    }
-}
-
-
-@media screen and (max-width: 1280px) {
-    .store-locater-section h1 {
-        font-size: 32px;
-    }
-
-    .selected-store, 
-    .selected-zipcode {
-        font-size: 16px;
-    }
-
-    .store-locator-main__item {
-        width: calc((100% - 5px) / 2);
-    }
-}
-
-@media screen and (max-width: 1080px) {
-    .store-locator-main__item {
-        width: 100%;
     }
 }
