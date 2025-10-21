@@ -93,6 +93,13 @@
     top: 6px;
     right: 6px;
   }
+  .widget-collection-product .swiper:not(.swiper-initialized) .swiper-wrapper {
+    display: flex;
+  }
+  .widget-collection-product .swiper:not(.swiper-initialized) .swiper-slide {
+    width: calc(25% - 16px);
+    margin-right: 16px;
+  }
 
   .widget-collection-product .card__badge {
     position: absolute;
@@ -188,6 +195,9 @@
       width: calc(50% - 8px) !important;
       margin-bottom: 16px !important;
       margin-right: 0 !important;
+    }
+    .widget-collection-product .swiper:not(.swiper-initialized) .swiper-slide {
+      width: 66.66%;
     }
   }
   @media screen and (max-width: 375px) {
