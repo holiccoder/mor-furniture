@@ -47,7 +47,9 @@
                       {% assign aspect_ratio = image.aspect_ratio %}
                     {% endif %}
                     <div class="skeleton-image" style="--ratio: 76%;">
+                      {% if image %}
                       <img src="{{ image | image_url: width: 460 }}" alt="{{ card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
+                      {% endif %}
                     </div>
                     <h3 class="ellipsis3">{{ card_product.title }}</h3>
                     <div class="shop_best-product_footer">
