@@ -64,6 +64,7 @@
       "name": "Recent Blog",
       "settings": {
         "heading": "Get Shopping Help",
+        "hide_on_desktop": false,
         "background_color": "#ffffff",
         "slides_per_view_pc": 3,
         "heading_size": 30,
@@ -128,6 +129,10 @@
       "settings": {
         "heading": "Get Shopping Help",
         "collection": "2607-living-room",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "",
         "button_url": "shopify://pages/about-us",
         "desktop_slides": 4,
@@ -142,14 +147,18 @@
         "mobile_slide_gap": 5
       }
     },
-    "widget_collection_product_iinFMb": {
-      "type": "widget-collection-product",
-      "name": "Collection Products",
+    "widget_recently_viewed_GBwep7": {
+      "type": "widget-recently-viewed",
+      "name": "Recently Viewed",
       "settings": {
         "heading": "Your Recently Viewed ltems",
-        "collection": "2607-living-room",
-        "button_label": "",
-        "button_url": "shopify://pages/about-us",
+        "collection": "sofas-with-features",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "transparent",
+        "button_label": "View All",
+        "button_url": "",
         "desktop_slides": 4,
         "desktop_slide_gap": 5,
         "medium_slides": 4,
@@ -186,7 +195,7 @@
     "widget_blog_x4KwLc",
     "widget_more_links_MpR3dn",
     "widget_collection_product_3tKtHh",
-    "widget_collection_product_iinFMb",
+    "widget_recently_viewed_GBwep7",
     "widget_content_G4Vcwr"
   ]
 }
