@@ -322,23 +322,12 @@
     "17528194369031857f": {
       "type": "apps",
       "blocks": {
-        "judge_me_reviews_review_widget_ffKxDm": {
-          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "disabled": true,
-          "settings": {
-            "review_data": "sample_data",
-            "show_shop_reviews": false,
-            "empty_state": "empty_widget",
-            "max_width": 1200
-          }
-        },
         "bazaarvoice_reviews_photos_reviews_block_KEPbB3": {
           "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/reviews-block/766ed9d3-b120-48f3-8444-448f45152f47",
           "settings": {}
         }
       },
       "block_order": [
-        "judge_me_reviews_review_widget_ffKxDm",
         "bazaarvoice_reviews_photos_reviews_block_KEPbB3"
       ],
       "settings": {
