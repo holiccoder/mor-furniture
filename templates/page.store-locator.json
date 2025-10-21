@@ -152,7 +152,7 @@
       "name": "Recently Viewed",
       "settings": {
         "heading": "Your Recently Viewed ltems",
-        "collection": "bar-carts",
+        "collection": "sofas-with-features",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
