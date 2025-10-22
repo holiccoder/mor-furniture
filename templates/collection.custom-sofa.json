@@ -671,7 +671,7 @@
         "image": "shopify://shop_images/Mobile_HP_Casper.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
-        "layout": "text_first",
+        "layout": "image_first",
         "layout_mobile": "image_top",
         "image_behavior": "none",
         "content_layout": "no-overlap",
