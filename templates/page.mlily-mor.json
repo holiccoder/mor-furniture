@@ -351,6 +351,34 @@
         "button_background": "#0066cc"
       }
     },
+    "brand_mlily_video_kHgpcj": {
+      "type": "brand-mlily-video",
+      "blocks": {
+        "video_93w96c": {
+          "type": "video",
+          "settings": {
+            "cover_image": "shopify://shop_images/540_7df5ea1d-bc97-464b-95e5-0379cecf45eb.png",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "video_QTUjKH": {
+          "type": "video",
+          "settings": {
+            "cover_image": "shopify://shop_images/540.png",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        }
+      },
+      "block_order": [
+        "video_93w96c",
+        "video_QTUjKH"
+      ],
+      "name": "Brand Mlily Video",
+      "settings": {
+        "title": "WHAT OUR CUSTOMMERS FROM AROUND THE WORLD SAYABOUT SLEEPING ON PREASSURE RELIEVING MATTRESS",
+        "subtitle": "We are a best-selling sleep brand in 73 countries, including the USA, Great Britain and Japan"
+      }
+    },
     "brand_image_with_text_tHja7e": {
       "type": "brand-image-with-text",
       "blocks": {
@@ -421,34 +449,6 @@
         "inline_padding_m": false
       }
     },
-    "brand_mlily_video_kHgpcj": {
-      "type": "brand-mlily-video",
-      "blocks": {
-        "video_93w96c": {
-          "type": "video",
-          "settings": {
-            "cover_image": "shopify://shop_images/540_7df5ea1d-bc97-464b-95e5-0379cecf45eb.png",
-            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
-          }
-        },
-        "video_QTUjKH": {
-          "type": "video",
-          "settings": {
-            "cover_image": "shopify://shop_images/540.png",
-            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
-          }
-        }
-      },
-      "block_order": [
-        "video_93w96c",
-        "video_QTUjKH"
-      ],
-      "name": "Brand Mlily Video",
-      "settings": {
-        "title": "WHAT OUR CUSTOMMERS FROM AROUND THE WORLD SAYABOUT SLEEPING ON PREASSURE RELIEVING MATTRESS",
-        "subtitle": "We are a best-selling sleep brand in 73 countries, including the USA, Great Britain and Japan"
-      }
-    },
     "brand_mlily_question_fpaNJP": {
       "type": "brand-mlily-question",
       "blocks": {
@@ -504,7 +504,7 @@
       "settings": {
         "title": "What's Compatible?",
         "subtitle": "<p>Tempur-Pedic mattresses need a solid, elevated surface to deliver<br/>your best sleep ever.</p>",
-        "description": "<p>Additional Questions? <a href=\"/pages/find-store\" title=\"Furniture & Mattress Store Near Me\">Please Visit Our Help Center</a></p>",
+        "description": "",
         "image": "shopify://shop_images/MS200_Adjustable_Mattress_Base_by_MLILIYWireless_Remote_Mlilyus.png"
       }
     },
