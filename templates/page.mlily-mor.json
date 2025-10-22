@@ -304,6 +304,17 @@
     "brand_mlily_product_cards_8pWNEf": {
       "type": "brand-mlily-product-cards",
       "blocks": {
+        "product_card_kVpzew": {
+          "type": "product_card",
+          "settings": {
+            "product": "",
+            "product_image": "shopify://shop_images/MLILY_Adj_Base.png",
+            "status": "MLILY",
+            "product_title": "Adjustable Foundations",
+            "product_subtitle": "<p>Position yourself for optimal sleep at the touch of a button.</p>",
+            "button_text": "shop now"
+          }
+        },
         "product_card_xX3dpq": {
           "type": "product_card",
           "settings": {
@@ -312,17 +323,6 @@
             "status": "MLILY",
             "product_title": "Mattress Protectors",
             "product_subtitle": "<p>Protect your mattress from all of life's messes</p>",
-            "button_text": "shop now"
-          }
-        },
-        "product_card_kVpzew": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "product_image": "shopify://shop_images/Bundle_And_Save_300_accessories_sheets_and_pillows_2x_d45ecbb6-a8dc-488f-9d36-38387db0b6c4.png",
-            "status": "MLILY",
-            "product_title": "Adjustable Foundations",
-            "product_subtitle": "<p>Position yourself for optimal sleep at the touch of a button.</p>",
             "button_text": "shop now"
           }
         },
@@ -339,8 +339,8 @@
         }
       },
       "block_order": [
-        "product_card_xX3dpq",
         "product_card_kVpzew",
+        "product_card_xX3dpq",
         "product_card_nncVWW"
       ],
       "name": "Mlily Product Cards",
@@ -349,34 +349,6 @@
         "sub_title": "Experience better sleep with MLILY",
         "background_image": "shopify://shop_images/4_2x_a2fc5ed2-88ff-48bc-877f-a4f20099fa88.png",
         "button_background": "#0066cc"
-      }
-    },
-    "brand_mlily_video_kHgpcj": {
-      "type": "brand-mlily-video",
-      "blocks": {
-        "video_93w96c": {
-          "type": "video",
-          "settings": {
-            "cover_image": "shopify://shop_images/540_7df5ea1d-bc97-464b-95e5-0379cecf45eb.png",
-            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
-          }
-        },
-        "video_QTUjKH": {
-          "type": "video",
-          "settings": {
-            "cover_image": "shopify://shop_images/540.png",
-            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
-          }
-        }
-      },
-      "block_order": [
-        "video_93w96c",
-        "video_QTUjKH"
-      ],
-      "name": "Brand Mlily Video",
-      "settings": {
-        "title": "WHAT OUR CUSTOMMERS FROM AROUND THE WORLD SAYABOUT SLEEPING ON PREASSURE RELIEVING MATTRESS",
-        "subtitle": "We are a best-selling sleep brand in 73 countries, including the USA, Great Britain and Japan"
       }
     },
     "brand_image_with_text_tHja7e": {
@@ -449,6 +421,34 @@
         "inline_padding_m": false
       }
     },
+    "brand_mlily_video_kHgpcj": {
+      "type": "brand-mlily-video",
+      "blocks": {
+        "video_93w96c": {
+          "type": "video",
+          "settings": {
+            "cover_image": "shopify://shop_images/540_7df5ea1d-bc97-464b-95e5-0379cecf45eb.png",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "video_QTUjKH": {
+          "type": "video",
+          "settings": {
+            "cover_image": "shopify://shop_images/540.png",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        }
+      },
+      "block_order": [
+        "video_93w96c",
+        "video_QTUjKH"
+      ],
+      "name": "Brand Mlily Video",
+      "settings": {
+        "title": "WHAT OUR CUSTOMMERS FROM AROUND THE WORLD SAYABOUT SLEEPING ON PREASSURE RELIEVING MATTRESS",
+        "subtitle": "We are a best-selling sleep brand in 73 countries, including the USA, Great Britain and Japan"
+      }
+    },
     "brand_mlily_question_fpaNJP": {
       "type": "brand-mlily-question",
       "blocks": {
@@ -504,8 +504,8 @@
       "settings": {
         "title": "What's Compatible?",
         "subtitle": "<p>Tempur-Pedic mattresses need a solid, elevated surface to deliver<br/>your best sleep ever.</p>",
-        "description": "",
-        "image": "shopify://shop_images/Mlily_NL400F_Adjustable_Foundation_Full.gif"
+        "description": "<p>Additional Questions? <a href=\"/pages/find-store\" title=\"Furniture & Mattress Store Near Me\">Please Visit Our Help Center</a></p>",
+        "image": "shopify://shop_images/MS200_Adjustable_Mattress_Base_by_MLILIYWireless_Remote_Mlilyus.png"
       }
     },
     "brand_mlily_reviews_WFtWrh": {
@@ -622,8 +622,8 @@
     "brand_image_with_text_RMUBRJ",
     "brand_pay_UPiPbk",
     "brand_mlily_product_cards_8pWNEf",
-    "brand_mlily_video_kHgpcj",
     "brand_image_with_text_tHja7e",
+    "brand_mlily_video_kHgpcj",
     "brand_mlily_question_fpaNJP",
     "brand_mlily_reviews_WFtWrh",
     "brand_image_with_text_ywi6MG",
