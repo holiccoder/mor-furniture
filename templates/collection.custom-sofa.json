@@ -305,88 +305,6 @@
         "padding_bottom": 0
       }
     },
-    "collection_image_with_text_mpLLD8": {
-      "type": "collection-image-with-text",
-      "blocks": {
-        "heading_CGHrpB": {
-          "type": "heading",
-          "settings": {
-            "heading": "Oracle",
-            "heading_size": "h1"
-          }
-        },
-        "text_q4GK9b": {
-          "type": "text",
-          "settings": {
-            "text": "<p>With sleek and modern styling, this collectionis perfect for contemporary homes.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_DUGjic": {
-          "type": "button",
-          "settings": {
-            "button_label": "Shop Oracle",
-            "button_link": "shopify://collections/oracle",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_CGHrpB",
-        "text_q4GK9b",
-        "button_DUGjic"
-      ],
-      "name": "Oracle",
-      "settings": {
-        "full_width": true,
-        "link_to_sub_nav": "",
-        "image": "shopify://shop_images/Mobile_LP_Oracle_753b6548-eff1-412e-b9b5-c25ab67a2a47.jpg",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "layout_mobile": "image_top",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "widget_collection_product_nfKqye": {
-      "type": "widget-collection-product",
-      "name": "Oracle Collection",
-      "settings": {
-        "heading": "",
-        "collection": "oracle",
-        "is_mobile_swipe": "true",
-        "product_card_style": "style1",
-        "hide_on_desktop": false,
-        "background_color": "rgba(0,0,0,0)",
-        "button_label": "View All",
-        "button_url": "",
-        "desktop_slides": 4,
-        "desktop_slide_gap": 16,
-        "medium_slides": 4,
-        "medium_slide_gap": 16,
-        "notebook_slides": 4,
-        "notebook_slide_gap": 16,
-        "tablet_slides": 4,
-        "tablet_slide_gap": 16,
-        "mobile_slides": 2,
-        "mobile_slide_gap": 16
-      }
-    },
     "collection_image_with_text_wP6hJg": {
       "type": "collection-image-with-text",
       "blocks": {
@@ -551,6 +469,170 @@
         "mobile_slide_gap": 16
       }
     },
+    "collection_image_with_text_QMrEKe": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_pFEqqr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Casper",
+            "heading_size": "h1"
+          }
+        },
+        "text_C4KgM9": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Casper collection is perfect for your modern living space.</p><p>Stylish designs with luxurious pieces that offer ample seating.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_fxAbcT": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Casper",
+            "button_link": "shopify://collections/casper",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_pFEqqr",
+        "text_C4KgM9",
+        "button_fxAbcT"
+      ],
+      "name": "Casper",
+      "settings": {
+        "full_width": true,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Mobile_HP_Casper.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_top",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "widget_collection_product_3kh4Kn": {
+      "type": "widget-collection-product",
+      "name": "Casper Collection",
+      "settings": {
+        "heading": "",
+        "collection": "casper",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 16,
+        "medium_slides": 4,
+        "medium_slide_gap": 16,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 16,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 16,
+        "mobile_slides": 2,
+        "mobile_slide_gap": 16
+      }
+    },
+    "collection_image_with_text_mpLLD8": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_CGHrpB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Oracle",
+            "heading_size": "h1"
+          }
+        },
+        "text_q4GK9b": {
+          "type": "text",
+          "settings": {
+            "text": "<p>With sleek and modern styling, this collectionis perfect for contemporary homes.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_DUGjic": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Oracle",
+            "button_link": "shopify://collections/oracle",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_CGHrpB",
+        "text_q4GK9b",
+        "button_DUGjic"
+      ],
+      "name": "Oracle",
+      "settings": {
+        "full_width": true,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Mobile_LP_Oracle_753b6548-eff1-412e-b9b5-c25ab67a2a47.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "layout_mobile": "image_top",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "widget_collection_product_nfKqye": {
+      "type": "widget-collection-product",
+      "name": "Oracle Collection",
+      "settings": {
+        "heading": "",
+        "collection": "oracle",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 16,
+        "medium_slides": 4,
+        "medium_slide_gap": 16,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 16,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 16,
+        "mobile_slides": 2,
+        "mobile_slide_gap": 16
+      }
+    },
     "collection_image_with_text_ct9g4J": {
       "type": "collection-image-with-text",
       "blocks": {
@@ -632,88 +714,6 @@
         "mobile_slides": 2,
         "mobile_slide_gap": 16
       }
-    },
-    "collection_image_with_text_QMrEKe": {
-      "type": "collection-image-with-text",
-      "blocks": {
-        "heading_pFEqqr": {
-          "type": "heading",
-          "settings": {
-            "heading": "Casper",
-            "heading_size": "h1"
-          }
-        },
-        "text_C4KgM9": {
-          "type": "text",
-          "settings": {
-            "text": "<p>The Casper collection is perfect for your modern living space.</p><p>Stylish designs with luxurious pieces that offer ample seating.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_fxAbcT": {
-          "type": "button",
-          "settings": {
-            "button_label": "Shop Casper",
-            "button_link": "shopify://collections/casper",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_pFEqqr",
-        "text_C4KgM9",
-        "button_fxAbcT"
-      ],
-      "name": "Casper",
-      "settings": {
-        "full_width": true,
-        "link_to_sub_nav": "",
-        "image": "shopify://shop_images/Mobile_HP_Casper.jpg",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "layout_mobile": "image_top",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "widget_collection_product_3kh4Kn": {
-      "type": "widget-collection-product",
-      "name": "Casper Collection",
-      "settings": {
-        "heading": "",
-        "collection": "casper",
-        "is_mobile_swipe": "true",
-        "product_card_style": "style1",
-        "hide_on_desktop": false,
-        "background_color": "rgba(0,0,0,0)",
-        "button_label": "View All",
-        "button_url": "",
-        "desktop_slides": 4,
-        "desktop_slide_gap": 16,
-        "medium_slides": 4,
-        "medium_slide_gap": 16,
-        "notebook_slides": 4,
-        "notebook_slide_gap": 16,
-        "tablet_slides": 4,
-        "tablet_slide_gap": 16,
-        "mobile_slides": 2,
-        "mobile_slide_gap": 16
-      }
     }
   },
   "order": [
@@ -726,15 +726,15 @@
     "collection_banner_niwVWf",
     "collection_category_4EwbFt",
     "rich_text_UWRdfC",
-    "collection_image_with_text_mpLLD8",
-    "widget_collection_product_nfKqye",
     "collection_image_with_text_wP6hJg",
     "widget_collection_product_eJD9RT",
     "collection_image_with_text_Cc9i8Q",
     "widget_collection_product_bDJYYX",
+    "collection_image_with_text_QMrEKe",
+    "widget_collection_product_3kh4Kn",
     "collection_image_with_text_ct9g4J",
     "widget_collection_product_m8HyKk",
-    "collection_image_with_text_QMrEKe",
-    "widget_collection_product_3kh4Kn"
+    "collection_image_with_text_mpLLD8",
+    "widget_collection_product_nfKqye"
   ]
 }
