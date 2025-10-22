@@ -357,7 +357,7 @@
         "heading_MPe6Eh": {
           "type": "heading",
           "settings": {
-            "heading": "NL200F Adjustable Foundation",
+            "heading": "MLILY Adjustable Foundation",
             "heading_family": "",
             "heading_font_size": 50,
             "heading_size": "h1"
@@ -366,7 +366,7 @@
         "text_XMgmz3": {
           "type": "text",
           "settings": {
-            "text": "<p>Set yourself up for sleep success when you start with a great foundation for your mattress. The Mlily NL200F Adjustable Foundation in Gray, Twin XL is operated by wireless remote. The power to adjust your bed is at your fingertips. Elevate your head or feet at the touch of a button and create the sleep position that works for you. Good sleep is important.<br/><br/>With four settings pre-programmed and space to save two more, you can be sure to find the most comfortable setting for you in a flash. Say goodbye to discomfort and trouble sleeping when you have the right foundation. It’s better to seize the day when you wake up already rested and feeling restored. Rise and shine!<br/><br/>Product Details:<br/>• Stay at the right height with 4 in 1 adjustable legs<br/>• Single-touch reset button gets you back to where you want to be<br/>• Remote lock feature keeps accidental adjustments away<br/>• Head and foot adjust simultaneously</p>",
+            "text": "<p>Set yourself up for sleep success when you start with a great foundation for your mattress. The Mlily Adjustable Foundation is operated by wireless remote. The power to adjust your bed is at your fingertips. Elevate your head or feet at the touch of a button and create the sleep position that works for you. Good sleep is important.<br/><br/>With four settings pre-programmed and space to save two more, you can be sure to find the most comfortable setting for you in a flash. Say goodbye to discomfort and trouble sleeping when you have the right foundation. It’s better to seize the day when you wake up already rested and feeling restored. Rise and shine!<br/><br/>Product Details:<br/>• Stay at the right height with 4 in 1 adjustable legs<br/>• Single-touch reset button gets you back to where you want to be<br/>• Remote lock feature keeps accidental adjustments away<br/>• Head and foot adjust simultaneously</p>",
             "text_style": "body"
           }
         },
@@ -405,126 +405,6 @@
         "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_rRDrTh": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_GTxLaf": {
-          "type": "heading",
-          "settings": {
-            "heading": "Breeze®Collection",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1"
-          }
-        },
-        "text_ihM4e4": {
-          "type": "text",
-          "settings": {
-            "text": "<h2>Feels up to 10° cooler* all night long.</h2><p>eaturing our latest cooling technologies, the TEMPUR-Breeze\" collection delivers trulycooler sleep* with our exclusive Pure Cool\" material lthat can help pull heat away fromyour body so you sleep cool all night long.</p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>eMotion Cancellation</strong></li><li><strong>Cooling Technology</strong></li></ul>",
-            "text_style": "body"
-          }
-        },
-        "button_wKkKyc": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_GTxLaf",
-        "text_ihM4e4",
-        "button_wKkKyc"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "custom_class": "brand-page-width",
-        "theme_color": "#004194",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/MS200_Adjustable_Mattress_Base_by_MLILIYWireless_Remote_Mlilyus.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_fUR67W": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_nqQkCE": {
-          "type": "heading",
-          "settings": {
-            "heading": "Adapt® Collection",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1"
-          }
-        },
-        "text_n3Py6q": {
-          "type": "text",
-          "settings": {
-            "text": "<h2>Tempur-Pedic's most pressure-relieving collection ever.</h2><p>The TEMPUR-Adapt collection features the latest advancements in one-of-a-kind,infinitely adaptable,and body-conforming TEMPUR-Material\"_for exceptional pressure relief to reduce aches and pains and help you get your best night's sleep</p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Motion Cancellation</strong></li></ul>",
-            "text_style": "body"
-          }
-        },
-        "button_PYiPGF": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_nqQkCE",
-        "text_n3Py6q",
-        "button_PYiPGF"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "custom_class": "brand-page-width",
-        "theme_color": "#004194",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/MS300_Adjustable_Mattress_Base_Customizable_MassageSleep_Modes.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
         "desktop_content_position": "middle",
         "desktop_image_position": "stretch",
         "custom_width": false,
@@ -743,8 +623,6 @@
     "brand_pay_UPiPbk",
     "brand_mlily_product_cards_8pWNEf",
     "brand_image_with_text_tHja7e",
-    "brand_image_with_text_rRDrTh",
-    "brand_image_with_text_fUR67W",
     "brand_mlily_video_kHgpcj",
     "brand_mlily_question_fpaNJP",
     "brand_mlily_reviews_WFtWrh",
