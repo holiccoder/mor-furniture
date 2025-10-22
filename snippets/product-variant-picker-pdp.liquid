@@ -9,12 +9,561 @@
   {% render 'product-variant-picker', product: product, block: block, product_form_id: product_form_id %}
 {% endcomment %}
 
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    window.PEAK = window.PEAK || {};
+    window.PEAK.product = {{ product | json }};
+    window.PEAK.product.swatches = {{ product.metafields.custom.swatches_info.value | json }} || null;
+
+    const customSwatches = [];
+    const inventorySwatches = [];
+
+    if (window.PEAK.product.swatches) {
+      window.PEAK.product.swatches.forEach(s => {
+        if (s.SKU_TYPE === 'CUSTOM') {
+          customSwatches.push(s);
+        } else {
+          inventorySwatches.push(s);
+        }
+      });
+    }
+
+    console.log('custom:', customSwatches);
+    console.log('inventory:', inventorySwatches);
+
+    // Função para agrupar swatches por OPTION_NAME
+    function groupSwatchesByOption(swatches) {
+      const grouped = {};
+      swatches.forEach(swatch => {
+        if (swatch.VALUE_DISPLAY_TYPE === 'SWATCH') {
+          const optionName = swatch.OPTION_NAME;
+          if (!grouped[optionName]) {
+            grouped[optionName] = [];
+          }
+          grouped[optionName].push(swatch);
+        }
+      });
+      return grouped;
+    }
+
+    // Criar tooltip element
+    const tooltip = document.createElement('div');
+    tooltip.className = 'swatch-tooltip';
+    tooltip.style.cssText = `
+      position: fixed;
+      background: rgba(0, 0, 0, 0.9);
+      color: white;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+      z-index: 1000;
+      white-space: nowrap;
+      transform: translateX(-50%);
+    `;
+    document.body.appendChild(tooltip);
+
+    // Função para renderizar os grupos de swatches
+    function renderSwatchGroups(swatches, container) {
+      const grouped = groupSwatchesByOption(swatches);
+      let html = '';
+
+      Object.keys(grouped).forEach((optionName, groupIndex) => {
+        const options = grouped[optionName];
+        const wrapperId = `swatch-wrapper-${groupIndex}`;
+        const scrollId = `swatch-scroll-${groupIndex}`;
+
+        html += `
+          <div class="swatch-group" style="margin-bottom: 20px;">
+            <h3 class="swatch-group__title" style="
+              font-size: 14px;
+              font-weight: 600;
+              margin-bottom: 12px;
+              text-transform: capitalize;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+              <span>${optionName.replace(/_/g, ' ').toLowerCase()}</span>
+              <span class="swatch-group__selected" data-group="${optionName}" style="
+                font-weight: 400;
+                color: #8b4513;
+                font-size: 13px;
+              "></span>
+            </h3>
+            <div id="${wrapperId}" class="swatch-group__wrapper" style="position: relative;">
+              <style>
+                #${scrollId}::-webkit-scrollbar {
+                  width: 6px;
+                }
+                #${scrollId}::-webkit-scrollbar-track {
+                  background: #f0f0f0;
+                  border-radius: 3px;
+                }
+                #${scrollId}::-webkit-scrollbar-thumb {
+                  background: #c9a882;
+                  border-radius: 3px;
+                  transition: background 0.2s ease;
+                }
+                #${scrollId}::-webkit-scrollbar-thumb:hover {
+                  background: #8b4513;
+                }
+                #${scrollId} {
+                  scrollbar-width: thin;
+                  scrollbar-color: #c9a882 #f0f0f0;
+                }
+              </style>
+              <div id="${scrollId}" class="swatch-group__options" style="
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+                gap: 8px;
+                max-height: 180px;
+                overflow-y: auto;
+                padding-right: 8px;
+              ">
+        `;
+
+        options.forEach(swatch => {
+          html += `
+            <button
+              class="swatch-option"
+              data-option-name="${swatch.OPTION_NAME}"
+              data-option-value="${swatch.OPTN_VALUE}"
+              data-edi-code="${swatch.OPTN_VAL_EDI_CODE}"
+              style="
+                width: 60px;
+                height: 60px;
+                padding: 0;
+                border: none;
+                background: #f5f5f5;
+                cursor: pointer;
+                transition: all 0.2s ease;
+                position: relative;
+                overflow: hidden;
+              "
+            >
+              <img
+                src="${swatch.IMAGE_URL}"
+                alt="${swatch.OPTN_VALUE}"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  display: block;
+                "
+                loading="lazy"
+              />
+              <div class="swatch-option__overlay" style="
+                position: absolute;
+                inset: 0;
+                border: 3px solid transparent;
+                box-shadow: none;
+                transition: all 0.2s ease;
+                pointer-events: none;
+              "></div>
+              <div class="swatch-option__check" style="
+                position: absolute;
+                top: 4px;
+                right: 4px;
+                width: 20px;
+                height: 20px;
+                background: #8b4513;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                opacity: 0;
+                transform: scale(0.5);
+                transition: all 0.2s ease;
+                pointer-events: none;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+              ">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M10 3L4.5 8.5L2 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </button>
+          `;
+        });
+
+        html += `
+              </div>
+              <div class="scroll-indicator scroll-indicator--top" style="
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 8px;
+                height: 28px;
+                background: linear-gradient(to bottom, white 0%, transparent 100%);
+                pointer-events: none;
+                opacity: 0;
+                transition: opacity 0.3s ease;
+                display: flex;
+                align-items: flex-start;
+                justify-content: center;
+                padding-top: 4px;
+                z-index: 1;
+              ">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="none" style="filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3));">
+                  <path d="M10 7L5 12L6.41 13.41L10 9.83L13.59 13.41L15 12L10 7Z" fill="#8b4513"/>
+                </svg>
+              </div>
+              <div class="scroll-indicator scroll-indicator--bottom" style="
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                right: 8px;
+                height: 28px;
+                background: linear-gradient(to top, white 0%, transparent 100%);
+                pointer-events: none;
+                opacity: 0;
+                transition: opacity 0.3s ease;
+                display: flex;
+                align-items: flex-end;
+                justify-content: center;
+                padding-bottom: 4px;
+                z-index: 1;
+              ">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="none" style="filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3));">
+                  <path d="M10 13L15 8L13.59 6.59L10 10.17L6.41 6.59L5 8L10 13Z" fill="#8b4513"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+
+      // Setup scroll indicators
+      container.querySelectorAll('.swatch-group__wrapper').forEach((wrapper) => {
+        const scrollContainer = wrapper.querySelector('.swatch-group__options');
+        const topIndicator = wrapper.querySelector('.scroll-indicator--top');
+        const bottomIndicator = wrapper.querySelector('.scroll-indicator--bottom');
+
+        function updateScrollIndicators() {
+          const { scrollTop, scrollHeight, clientHeight } = scrollContainer;
+          const hasScroll = scrollHeight > clientHeight;
+
+          if (!hasScroll) {
+            topIndicator.style.opacity = '0';
+            bottomIndicator.style.opacity = '0';
+            return;
+          }
+
+          const isAtTop = scrollTop <= 5;
+          const isAtBottom = scrollTop + clientHeight >= scrollHeight - 5;
+
+          topIndicator.style.opacity = isAtTop ? '0' : '1';
+          bottomIndicator.style.opacity = isAtBottom ? '0' : '1';
+        }
+
+        scrollContainer.addEventListener('scroll', updateScrollIndicators);
+        setTimeout(updateScrollIndicators, 100);
+      });
+
+      // Adicionar event listeners para seleção e tooltip
+      container.querySelectorAll('.swatch-option').forEach(button => {
+        // Click handler
+        button.addEventListener('click', function() {
+          const optionName = this.dataset.optionName;
+
+          // Remove seleção anterior do mesmo grupo
+          container.querySelectorAll(`[data-option-name="${optionName}"]`).forEach(btn => {
+            const overlay = btn.querySelector('.swatch-option__overlay');
+            const check = btn.querySelector('.swatch-option__check');
+            btn.classList.remove('selected');
+            btn.style.boxShadow = 'none';
+            overlay.style.borderColor = 'transparent';
+            check.style.opacity = '0';
+            check.style.transform = 'scale(0.5)';
+          });
+
+          // Adiciona seleção ao botão clicado
+          const overlay = this.querySelector('.swatch-option__overlay');
+          const check = this.querySelector('.swatch-option__check');
+          this.classList.add('selected');
+          this.style.boxShadow = '0 0 0 3px #8b4513, 0 4px 12px rgba(139, 69, 19, 0.4)';
+          overlay.style.borderColor = '#8b4513';
+          check.style.opacity = '1';
+          check.style.transform = 'scale(1)';
+
+          // Log da seleção atual
+          const selectedOptions = {};
+          const selectedSwatchesFullData = [];
+
+          container.querySelectorAll('.swatch-option.selected').forEach(selected => {
+            selectedOptions[selected.dataset.optionName] = {
+              value: selected.dataset.optionValue,
+              ediCode: selected.dataset.ediCode
+            };
+
+            // Encontrar os dados completos do swatch
+            const fullSwatchData = customSwatches.find(s =>
+              s.OPTION_NAME === selected.dataset.optionName &&
+              s.OPTN_VAL_EDI_CODE === selected.dataset.ediCode
+            );
+            if (fullSwatchData) {
+              selectedSwatchesFullData.push(fullSwatchData);
+            }
+          });
+
+          console.log('Joaquin, look here:', selectedSwatchesFullData);
+
+          // Atualizar URL com as seleções
+          updateURLWithSelections(selectedOptions);
+
+          // Atualizar propriedades do formulário
+          updateFormProperties(selectedOptions);
+
+          // Atualizar o nome do swatch selecionado no título
+          updateSelectedSwatchName(this);
+        });
+
+        // Tooltip handlers
+        button.addEventListener('mouseenter', function(e) {
+          tooltip.textContent = this.dataset.optionValue;
+          tooltip.style.opacity = '1';
+          updateTooltipPosition(e);
+        });
+
+        button.addEventListener('mousemove', updateTooltipPosition);
+
+        button.addEventListener('mouseleave', function() {
+          tooltip.style.opacity = '0';
+        });
+      });
+    }
+
+    function updateTooltipPosition(e) {
+      tooltip.style.left = e.clientX + 'px';
+      tooltip.style.top = (e.clientY - 40) + 'px';
+    }
+
+    // Função para atualizar o nome do swatch selecionado no título do grupo
+    function updateSelectedSwatchName(button) {
+      const optionName = button.dataset.optionName;
+      const optionValue = button.dataset.optionValue;
+
+      // Encontrar o elemento de texto do grupo correspondente
+      const selectedLabel = document.querySelector(`.swatch-group__selected[data-group="${optionName}"]`);
+
+      if (selectedLabel) {
+        selectedLabel.textContent = `- ${optionValue}`;
+      }
+    }
+
+    // Função para atualizar a URL com as seleções
+    function updateURLWithSelections(selectedOptions) {
+      const url = new URL(window.location.href);
+      const params = new URLSearchParams(url.search);
+
+      // Limpar parâmetros de opções antigas
+      for (const [key] of params.entries()) {
+        if (key.startsWith('option_') || key.startsWith('custom_')) {
+          params.delete(key);
+        }
+      }
+
+      // Adicionar novas seleções
+      Object.keys(selectedOptions).forEach(optionName => {
+        const paramKey = `custom_${optionName.toLowerCase()}`;
+        const optionData = selectedOptions[optionName];
+        const paramValue = optionData.ediCode || optionData.value;
+        params.set(paramKey, paramValue);
+      });
+
+      // Atualizar URL sem recarregar a página
+      const newURL = `${url.pathname}?${params.toString()}`;
+      window.history.replaceState({ selectedOptions }, '', newURL);
+    }
+
+    // Função para atualizar propriedades do formulário de produto
+    function updateFormProperties(selectedOptions) {
+      // Encontrar o formulário de produto usando o data-type
+      let productForm = document.querySelector('form[data-type="add-to-cart-form"]');
+
+      if (!productForm) {
+        console.warn('Product form not found');
+        return;
+      }
+
+      // Encontrar o container que já existe no HTML
+      let propertiesContainer = productForm.querySelector('.custom-swatch-properties');
+
+      if (!propertiesContainer) {
+        console.error('Properties container not found in form!');
+        return;
+      }
+
+      // Limpar container
+      propertiesContainer.innerHTML = '';
+
+      // Adicionar novas propriedades
+      Object.keys(selectedOptions).forEach(optionName => {
+        const optionData = selectedOptions[optionName];
+
+        const input = document.createElement('input');
+        input.type = 'hidden';
+        input.name = `properties[${optionName}]`;
+        input.value = optionData.value;
+        input.dataset.customSwatchProperty = 'true';
+
+        propertiesContainer.appendChild(input);
+      });
+
+      // Log todos os inputs do formulário
+      const allInputs = Array.from(productForm.querySelectorAll('input'));
+      
+      // Adicionar listener para verificar FormData no submit
+      if (!productForm.dataset.customSwatchListenerAdded) {
+        productForm.addEventListener('submit', function(e) {
+          console.log('=== FORM SUBMIT ===');
+          const formData = new FormData(productForm);
+          console.log('FormData entries:');
+          for (let [key, value] of formData.entries()) {
+            console.log(`  ${key}: ${value}`);
+          }
+        }, true);
+        productForm.dataset.customSwatchListenerAdded = 'true';
+      }
+    }
+
+    // Função para restaurar seleções da URL ao carregar a página
+    function restoreSelectionsFromURL(container) {
+      const url = new URL(window.location.href);
+      const params = new URLSearchParams(url.search);
+      let foundSelections = false;
+
+      params.forEach((value, key) => {
+        if (key.startsWith('custom_')) {
+          // Extrair o nome da opção do parâmetro da URL (ex: custom_accent_color2 -> ACCENT_COLOR2)
+          const optionNameFromURL = key.replace('custom_', '').toUpperCase();
+
+          // Encontrar todos os botões com o valor correspondente
+          const buttons = container.querySelectorAll(
+            `[data-edi-code="${value}"], [data-option-value="${value}"]`
+          );
+
+          // Procurar o botão que corresponde ao grupo correto
+          let button = null;
+          buttons.forEach(btn => {
+            const btnOptionName = btn.dataset.optionName.replace(/_/g, '').replace(/\s+/g, '');
+            const urlOptionName = optionNameFromURL.replace(/_/g, '').replace(/\s+/g, '');
+
+            if (btnOptionName === urlOptionName) {
+              button = btn;
+            }
+          });
+
+          if (button) {
+            button.click();
+            foundSelections = true;
+          } else {
+            console.warn('Button NOT found for', key, '=', value, '(checked', buttons.length, 'buttons)');
+          }
+        }
+      });
+
+      return foundSelections;
+    }
+
+    // Função para selecionar a primeira opção de cada grupo por padrão
+    function selectDefaultOptions(container) {
+      const groups = {};
+
+      // Agrupar swatches por option name
+      container.querySelectorAll('.swatch-option').forEach(button => {
+        const optionName = button.dataset.optionName;
+        if (!groups[optionName]) {
+          groups[optionName] = [];
+        }
+        groups[optionName].push(button);
+      });
+
+      // Selecionar o primeiro de cada grupo
+      Object.values(groups).forEach(groupButtons => {
+        if (groupButtons.length > 0) {
+          groupButtons[0].click();
+        }
+      });
+    }
+
+    // Renderizar custom swatches
+    const customSwatchesContainer = document.querySelector('.js-custom-swatches');
+    
+    if (customSwatchesContainer && customSwatches.length > 0) {
+      renderSwatchGroups(customSwatches, customSwatchesContainer);
+
+      // Restaurar seleções da URL ou selecionar primeira opção de cada grupo
+      setTimeout(() => {
+        const hasURLSelections = restoreSelectionsFromURL(customSwatchesContainer);
+
+        // Se não houver seleções na URL, selecionar primeira opção de cada grupo
+        if (!hasURLSelections) {
+          selectDefaultOptions(customSwatchesContainer);
+        }
+
+        // Garantir que as propriedades do formulário estejam atualizadas após seleção inicial
+        setTimeout(() => {
+          const selectedOptions = {};
+          customSwatchesContainer.querySelectorAll('.swatch-option.selected').forEach(selected => {
+            selectedOptions[selected.dataset.optionName] = {
+              value: selected.dataset.optionValue,
+              ediCode: selected.dataset.ediCode
+            };
+          });
+          if (Object.keys(selectedOptions).length > 0) {
+            updateFormProperties(selectedOptions);
+          }
+
+          // Scroll para os itens selecionados se houver pré-seleção da URL
+          if (hasURLSelections) {
+            scrollToSelectedItems(customSwatchesContainer);
+          }
+        }, 50);
+      }, 100);
+    }
+
+    // Função para scroll automático até os itens selecionados
+    function scrollToSelectedItems(container) {
+      const groups = container.querySelectorAll('.swatch-group__wrapper');
+
+      groups.forEach(wrapper => {
+        const scrollContainer = wrapper.querySelector('.swatch-group__options');
+        const selectedButton = scrollContainer.querySelector('.swatch-option.selected');
+
+        if (selectedButton && scrollContainer) {
+          // Calcular a posição do item selecionado
+          const containerRect = scrollContainer.getBoundingClientRect();
+          const buttonRect = selectedButton.getBoundingClientRect();
+
+          // Verificar se o item está fora da área visível
+          const isAboveView = buttonRect.top < containerRect.top;
+          const isBelowView = buttonRect.bottom > containerRect.bottom;
+
+          if (isAboveView || isBelowView) {
+            // Scroll para centralizar o item selecionado
+            const scrollTop = selectedButton.offsetTop - (scrollContainer.clientHeight / 2) + (selectedButton.clientHeight / 2);
+            scrollContainer.scrollTo({
+              top: Math.max(0, scrollTop),
+              behavior: 'smooth'
+            });
+          }
+        }
+      });
+    }
+  })
+</script>
+
 {%- unless product.has_only_default_variant -%}
   <variant-selects
     id="variant-selects-{{ section.id }}"
     data-section="{{ section.id }}"
-    {{ block.shopify_attributes }}
-  >
+    {{ block.shopify_attributes }}>
+    <div class="js-custom-swatches" style="padding: 20px; background: #fafafa; border-radius: 8px; margin-bottom: 20px;"></div>
     {%- for option in product.options_with_values -%}
       {%- liquid
         assign front_end_name = option.name
@@ -39,7 +588,7 @@
       {% if option.name == "Accent Color" %}
         {% assign picker_type = 'swatch' %}
       {% endif %}
-      
+
       {% if option.name == "Preference" %}
         {% assign picker_type = 'custom_swatch' %}
       {% endif %}
@@ -56,11 +605,11 @@
               {{- option.selected_value -}}
             </span>
           </legend>
-          {% render 'product-variant-options',
-            product: product,
-            option: option,
-            block: block,
-            picker_type: picker_type
+          {% render 'product-variant-options'
+            , product: product
+            , option: option
+            , block: block
+            , picker_type: picker_type
           %}
         </fieldset>
       {%- elsif picker_type == 'custom_swatch' -%}
@@ -71,11 +620,11 @@
               {{- option.selected_value -}}
             </span>
           </legend>
-          {% render 'product-variant-options',
-            product: product,
-            option: option,
-            block: block,
-            picker_type: picker_type
+          {% render 'product-variant-options'
+            , product: product
+            , option: option
+            , block: block
+            , picker_type: picker_type
           %}
         </fieldset>
       {%- elsif picker_type == 'button' -%}
@@ -86,11 +635,11 @@
               {{- option.selected_value -}}
             </span>
           </legend>
-          {% render 'product-variant-options',
-            product: product,
-            option: option,
-            block: block,
-            picker_type: picker_type
+          {% render 'product-variant-options'
+            , product: product
+            , option: option
+            , block: block
+            , picker_type: picker_type
           %}
         </fieldset>
       {%- else -%}
@@ -100,24 +649,22 @@
           </label>
           <div class="select">
             {%- if picker_type == 'swatch_dropdown' -%}
-              <span
-                data-selected-value
-                class="dropdown-swatch"
-              >
-                {% render 'swatch', swatch: option.selected_value.swatch, shape: block.settings.swatch_shape %}
+              <span data-selected-value class="dropdown-swatch">
+                {% render 'swatch'
+                  , swatch: option.selected_value.swatch
+                  , shape: block.settings.swatch_shape %}
               </span>
             {%- endif -%}
             <select
               id="Option-{{ section.id }}-{{ forloop.index0 }}"
               class="select__select"
               name="options[{{ option.name | escape }}]"
-              form="{{ product_form_id }}"
-            >
-              {% render 'product-variant-options',
-                product: product,
-                option: option,
-                block: block,
-                picker_type: picker_type
+              form="{{ product_form_id }}">
+              {% render 'product-variant-options'
+                , product: product
+                , option: option
+                , block: block
+                , picker_type: picker_type
               %}
             </select>
             <span class="svg-wrapper">

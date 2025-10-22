@@ -56,6 +56,9 @@
           class="product-variant-id"
         >
 
+        {%- comment -%}Custom swatch properties container{%- endcomment -%}
+        <div class="custom-swatch-properties" style="display: none;"></div>
+
         {%- if gift_card_recipient_feature_active -%}
           {%- render 'gift-card-recipient-form', product: product, form: form, section: section -%}
         {%- endif -%}
