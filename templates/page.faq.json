@@ -387,6 +387,15 @@
             "row_content": "<p>We are only able to accept US credit cards.</p>",
             "page": ""
           }
+        },
+        "collapsible_row_VYd47X": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What are mattress recycling fees?",
+            "icon": "check_mark",
+            "row_content": "<p>In California, the mattress recycling fee is $16 per unit, and in Oregon, it is $22.50 per unit as of January 1, 2025. These fees help to fund state-run mattress recycling programs.</p>",
+            "page": ""
+          }
         }
       },
       "block_order": [
@@ -396,7 +405,8 @@
         "collapsible_row_FjQRE3",
         "collapsible_row_HrdWAh",
         "collapsible_row_9mAG3t",
-        "collapsible_row_3JqQbf"
+        "collapsible_row_3JqQbf",
+        "collapsible_row_VYd47X"
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
