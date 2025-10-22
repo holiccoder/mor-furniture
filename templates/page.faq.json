@@ -393,7 +393,7 @@
           "settings": {
             "heading": "What are mattress recycling fees?",
             "icon": "check_mark",
-            "row_content": "<p>In California, the mattress recycling fee is $16 per unit, and in Oregon, it is $22.50 per unit as of January 1, 2025. These fees help to fund state-run mattress recycling programs.</p>",
+            "row_content": "<p>Yes, for orders shipping to California or Oregon, a mattress recycling fee is required: <br/>California: $16 per mattress<br/>Oregon: $22.50 per mattress</p><p>This fee is automatically added at checkout based on your shipping ZIP code.</p>",
             "page": ""
           }
         }
