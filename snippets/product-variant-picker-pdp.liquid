@@ -12,13 +12,16 @@
 <script>
   window.addEventListener('DOMContentLoaded', () => {
     window.PEAK = window.PEAK || {};
-    window.PEAK.product = {{ product | json }};
-    window.PEAK.product.swatches = {{ product.metafields.custom.swatches_info.value | json }} || null;
+    window.PEAK.product = {{ product | json }} || null;
+
+    if (window.PEAK.product) {
+      window.PEAK.product.swatches = {{ product.metafields.custom.swatches_info.value | json }} || null;
+    }
 
     const customSwatches = [];
     const inventorySwatches = [];
 
-    if (window.PEAK.product.swatches) {
+    if (window.PEAK?.product?.swatches) {
       window.PEAK.product.swatches.forEach(s => {
         if (s.SKU_TYPE === 'CUSTOM') {
           customSwatches.push(s);
