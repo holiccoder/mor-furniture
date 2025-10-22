@@ -384,6 +384,7 @@ product-info {
 }
 .product-form__input .form__label [data-selected-value] {
   font-weight: 700;
+  color: #434341;
 }
 
 .product-form__input .select {
