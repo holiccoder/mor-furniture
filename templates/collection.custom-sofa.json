@@ -368,7 +368,7 @@
       "name": "Oracle Collection",
       "settings": {
         "heading": "",
-        "collection": "accents-wall-art",
+        "collection": "oracle",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
@@ -450,7 +450,7 @@
       "name": "Bermuda Products",
       "settings": {
         "heading": "",
-        "collection": "accents-wall-art",
+        "collection": "bermuda",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
@@ -532,7 +532,7 @@
       "name": "Brazil Products",
       "settings": {
         "heading": "",
-        "collection": "accents-wall-art",
+        "collection": "brazil",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
@@ -614,7 +614,7 @@
       "name": "Catamaran Collection",
       "settings": {
         "heading": "",
-        "collection": "accents-wall-art",
+        "collection": "catamaran",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
@@ -696,7 +696,7 @@
       "name": "Casper Collection",
       "settings": {
         "heading": "",
-        "collection": "accents-wall-art",
+        "collection": "casper",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
