@@ -345,8 +345,8 @@
       ],
       "name": "Mlily Product Cards",
       "settings": {
-        "title": "Experience better sleep with MLILY",
-        "sub_title": "Discover our Sleep Products",
+        "title": "Discover our Sleep Products",
+        "sub_title": "Experience better sleep with MLILY",
         "background_image": "shopify://shop_images/4_2x_a2fc5ed2-88ff-48bc-877f-a4f20099fa88.png",
         "button_background": "#0066cc"
       }
