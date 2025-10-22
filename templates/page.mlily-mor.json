@@ -357,8 +357,8 @@
         "heading_MPe6Eh": {
           "type": "heading",
           "settings": {
-            "heading": "TEMPUR - ActiveBreeze",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading": "NL200F Adjustable Foundation",
+            "heading_family": "",
             "heading_font_size": 50,
             "heading_size": "h1"
           }
@@ -366,12 +366,13 @@
         "text_XMgmz3": {
           "type": "text",
           "settings": {
-            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.</h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.<br/></p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/></li></ul>",
+            "text": "<p>Set yourself up for sleep success when you start with a great foundation for your mattress. The Mlily NL200F Adjustable Foundation in Gray, Twin XL is operated by wireless remote. The power to adjust your bed is at your fingertips. Elevate your head or feet at the touch of a button and create the sleep position that works for you. Good sleep is important.<br/><br/>With four settings pre-programmed and space to save two more, you can be sure to find the most comfortable setting for you in a flash. Say goodbye to discomfort and trouble sleeping when you have the right foundation. It’s better to seize the day when you wake up already rested and feeling restored. Rise and shine!<br/><br/>Product Details:<br/>• Stay at the right height with 4 in 1 adjustable legs<br/>• Single-touch reset button gets you back to where you want to be<br/>• Remote lock feature keeps accidental adjustments away<br/>• Head and foot adjust simultaneously</p>",
             "text_style": "body"
           }
         },
         "button_w3h8mH": {
           "type": "button",
+          "disabled": true,
           "settings": {
             "button_label": "learn more",
             "button_link": "",
