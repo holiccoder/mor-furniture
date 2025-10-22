@@ -54,8 +54,13 @@
   style="--ratio: {{ media.aspect_ratio | default: 1.0 }}; --preview-ratio: {{ media.preview_image.aspect_ratio | default: 1.0 }};"
 >
   {%- assign extra_data = product.selected_or_first_available_variant.metafields.custom.extra_data.value -%}
-
-{%- if extra_data and extra_data.IMAGE360 == "Y" -%}
+  
+  <script>
+  // Safely expose to JS
+    const extraData = {{ extra_data | json }};
+  console.log('extra_data.IMAGE360:', extraData?.IMAGE360);
+  </script>
+  {%- if extra_data and extra_data.IMAGE360 == "Y" -%}
 
 {%- capture cylindo_config -%}
     {%- if extra_data.COLOR -%}color:{{ extra_data.CYLINDO_MATERIAL_CD }}{%- endif -%}
@@ -70,8 +75,6 @@
     configuration="{{ cylindo_config }}"
   >
     <cylindo-360></cylindo-360>
- {% comment %}    frames logic by default [5, 29, 1, 9, 25, 17], 
-    we need to add logic for when facing = Right with this frames [29, 5, 1, 9, 25, 17] {% endcomment %}
     <cylindo-360-frame frame="5"></cylindo-360-frame>
     <cylindo-360-frame frame="29"></cylindo-360-frame>
     <cylindo-360-frame frame="1"></cylindo-360-frame>
@@ -79,13 +82,6 @@
     <cylindo-360-frame frame="25"></cylindo-360-frame>
     <cylindo-360-frame frame="17"></cylindo-360-frame>
 
-{% comment %}     <cylindo-model></cylindo-model>
- {% endcomment %}    {% comment %} <cylindo-custom-content slot="Picture(03)">
-      <img
-        src="https://picsum.photos/id/37/1600/1200.webp"
-          width="100%"
-          height="100%"    />
-    </cylindo-custom-content> {% endcomment %}
     <cylindo-thumbnail-bar/>
   </cylindo-viewer>
 
@@ -97,19 +93,80 @@
     {% endfor %}
   };
 
+    // ===== CYLINDO CONFIGURATION UPDATER =====
+    function updateCylindoConfiguration(configString) {
+      const viewer = document.getElementById("cylindo-viewer");
+      if (!viewer) {
+        console.warn('Cylindo viewer not found for configuration update');
+        return;
+      }
 
+      console.log('🎨 Updating Cylindo configuration to:', configString);
+      viewer.setAttribute("configuration", "color:MICHAEL NICHOLAS>CACTUS MIST,accent_pillow:MICHAEL NICHOLAS>ISLANDER MOCHA");
+      
+      // Force a refresh if needed (some versions of Cylindo require this)
+      if (viewer.refresh && typeof viewer.refresh === 'function') {
+        viewer.refresh();
+      }
+    }
+
+    // ===== CYLINDO FRAME UPDATER =====
+    function updateCylindoFrames(facingValue) {
+      const viewer = document.getElementById("cylindo-viewer");
+      if (!viewer) return;
+
+      const cylindo360 = viewer.querySelector('cylindo-360');
+      if (!cylindo360) return;
+
+      // Remove existing frames
+      const existingFrames = cylindo360.querySelectorAll('cylindo-360-frame');
+      existingFrames.forEach(frame => frame.remove());
+
+      // Define frames based on FACING
+      let frames = [5, 29, 1, 9, 25, 17]; // Default (Left)
+      
+      if (facingValue && facingValue.toUpperCase().includes('RIGHT')) {
+        frames = [29, 5, 1, 9, 25, 17];
+      }
+
+      // Add new frames
+      frames.forEach(frameNumber => {
+        const frameElement = document.createElement('cylindo-360-frame');
+        frameElement.setAttribute('frame', frameNumber.toString());
+        cylindo360.appendChild(frameElement);
+      });
+
+      console.log('🔄 Updated Cylindo frames for facing:', facingValue, 'Frames:', frames);
+    }
+let configString2 = null
+    // ===== LISTEN FOR CUSTOM SWATCH CHANGES =====
+    document.addEventListener('customSwatchesChanged', function(event) {
+      console.log('📢 Received customSwatchesChanged event:', event.detail);
+      
+      const { selectedSwatchesFullData, configString, facingValue } = event.detail;
+      
+      // Update configuration
+      if (configString) {
+        configString2 = configString;
+        updateCylindoConfiguration(configString);
+      }
+      
+      // Update frames if facing changed
+      if (facingValue) {
+        // updateCylindoFrames(facingValue);
+      }
+    });
+
+    // ===== ORIGINAL VARIANT CHANGE LOGIC =====
     const initVariantObserver = () => {
       const variantInput = document.querySelector('.product-variant-id');
       if (!variantInput) return;
       
       const updateCylindo = () => {
+        console.log("aca", configString2)
         const variantId = variantInput.value;
-        // Grab your product data (depends how Shopify exposes it)
         const variantData = {{ product.variants | json }}.find(v => v.id == variantId);
-        console.log(variantData)
         const extraData = window.variantExtraData?.[variantId];
-
-        console.log(extraData)
 
         const viewer = document.getElementById("cylindo-viewer");
         const cylindoKeyMap = {
@@ -124,7 +181,6 @@
           const optionValue = variantData[`option${i}`];
           if (!optionValue) continue;
 
-          // Find which key in extraData matches this option value
           const matchedKey = Object.keys(extraData).find(
             key => typeof extraData[key] === "string" && extraData[key].toUpperCase() === optionValue.toUpperCase()
           );
@@ -133,7 +189,6 @@
             const cylindoKey = cylindoKeyMap[matchedKey] || matchedKey.toLowerCase();
             let value;
 
-            // Special handling: COLOR uses CYLINDO_MATERIAL_CD as its real value
             if (matchedKey === "COLOR" && extraData.CYLINDO_MATERIAL_CD) {
               value = extraData.CYLINDO_MATERIAL_CD;
             } else {
@@ -145,27 +200,26 @@
         }
 
         const configString = configParts.join(",");
-        console.log("Cylindo config:", configString);
-        viewer.setAttribute("configuration", configString);
+        viewer.setAttribute("configuration", configString2);
       };
 
-  // Run once
-  updateCylindo();
+      // Run once
+      updateCylindo();
 
-  // Watch for changes
-  const observer = new MutationObserver(updateCylindo);
-  observer.observe(variantInput, { attributes: true, attributeFilter: ['value'] });
-};
+      // Watch for changes
+      const observer = new MutationObserver(updateCylindo);
+      observer.observe(variantInput, { attributes: true, attributeFilter: ['value'] });
+    };
 
-// Re-attach whenever DOM is replaced
-const bodyObserver = new MutationObserver(() => {
-  if (document.querySelector('.product-variant-id')) {
+    // Re-attach whenever DOM is replaced
+    const bodyObserver = new MutationObserver(() => {
+      if (document.querySelector('.product-variant-id')) {
+        initVariantObserver();
+      }
+    });
+    bodyObserver.observe(document.body, { childList: true, subtree: true });
+
     initVariantObserver();
-  }
-});
-bodyObserver.observe(document.body, { childList: true, subtree: true });
-
-initVariantObserver();
 
   </script>
 {%- else -%}
