@@ -1,0 +1,1199 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "widget_breadcrumb_hLDm3K": {
+      "type": "widget-breadcrumb",
+      "name": "Breadcrumbs",
+      "settings": {
+        "text": "Breadcrumbs",
+        "background_color": "#f5f5f5",
+        "margin_inline": 70
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection_customized_product_pUC8r6": {
+      "type": "collection-customized-product",
+      "blocks": {
+        "text_wqTCFA": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_6pUMcT": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_ygqzYy": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_E4yMmN": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_CJ9rDW": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_GCY9Lg": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_CUwcKd": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "text_wqTCFA",
+        "title_6pUMcT",
+        "price_ygqzYy",
+        "variant_picker_E4yMmN",
+        "quantity_selector_CJ9rDW",
+        "buy_buttons_GCY9Lg",
+        "share_CUwcKd"
+      ],
+      "disabled": true,
+      "name": "Customized product",
+      "settings": {
+        "product": "",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "main_collection_product_grid_new1_yhAcpX": {
+      "type": "main-collection-product-grid_new1",
+      "disabled": true,
+      "name": "Intermediate Collection",
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "newsletter_YY9XPQ": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_nXhjqY": {
+          "type": "heading",
+          "settings": {
+            "heading": "Subscribe to our emails",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_FVb3GX": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+          }
+        },
+        "email_form_cCQQUC": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_nXhjqY",
+        "paragraph_FVb3GX",
+        "email_form_cCQQUC"
+      ],
+      "disabled": true,
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "collection_banner_gTdtHy": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_CdHcjk": {
+          "type": "heading",
+          "settings": {
+            "heading": "Office & Entertainment",
+            "heading_size": 58,
+            "mobile_heading_size": 46
+          }
+        },
+        "subtitle_QezajN": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "Discover stylish desks, chairs, and media pieces that make every moment at home effortless.",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 16,
+            "max_width": 1000,
+            "mobile_max_width": 1000,
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "heading_CdHcjk",
+        "subtitle_QezajN"
+      ],
+      "name": "Office & Entertainment Banner",
+      "settings": {
+        "full_width": true,
+        "image": "shopify://shop_images/OfficeandEntertainment_Category_Desktopbanner_jpg.png",
+        "image_mobile": "shopify://shop_images/entertainment_banner.jpg",
+        "pc_height": 465,
+        "mobile_height": 300,
+        "show_overlay": true,
+        "background_color": ""
+      }
+    },
+    "collection_category_4EwbFt": {
+      "type": "collection-category",
+      "blocks": {
+        "category_9HzhPT": {
+          "type": "category",
+          "settings": {
+            "title": "Entertainment Centers",
+            "image": "shopify://shop_images/Altamonte_4_Piece_Entertainment_Media_Center_in_Black_Angle_office_entertainment.png",
+            "url": "shopify://collections/entertainment-center"
+          }
+        },
+        "category_GrFyKx": {
+          "type": "category",
+          "settings": {
+            "title": "Media Consoles & Hutches",
+            "image": "shopify://shop_images/mediastands_office_entertainment.png",
+            "url": "shopify://collections/media-consoles-hutches"
+          }
+        },
+        "category_FQVLab": {
+          "type": "category",
+          "settings": {
+            "title": "Bookcases & Library Walls",
+            "image": "shopify://shop_images/Tybee_Blk_2dr_Bkcs_Front_office_entertainment.png",
+            "url": "shopify://collections/bookcases-library-walls"
+          }
+        },
+        "category_9L3YDY": {
+          "type": "category",
+          "settings": {
+            "title": "Desks, Chairs & File Cabinets",
+            "image": "shopify://shop_images/Oxford_Office_Desk_w_File_Cabient_in_Mineral_Angle_office_entertainment.png",
+            "url": "shopify://collections/desks-chairs-file-cabinets"
+          }
+        },
+        "category_XhMLUJ": {
+          "type": "category",
+          "settings": {
+            "title": "Fireplaces",
+            "image": "shopify://shop_images/Telluride_Fireplace_Console_in_Driftwood_Angle_office_entertainment.png",
+            "url": "shopify://collections/fireplaces"
+          }
+        },
+        "category_xdPzpG": {
+          "type": "category",
+          "settings": {
+            "title": "Office Lighting",
+            "image": "shopify://shop_images/Naareman_Tbl_Lamp.png",
+            "url": "shopify://collections/lamps-lighting"
+          }
+        }
+      },
+      "block_order": [
+        "category_9HzhPT",
+        "category_GrFyKx",
+        "category_FQVLab",
+        "category_9L3YDY",
+        "category_XhMLUJ",
+        "category_xdPzpG"
+      ],
+      "name": "Collection Category",
+      "settings": {
+        "title": "Shop by Category",
+        "content_align": "left",
+        "mobile_per_slide": 2
+      }
+    },
+    "collection_image_with_text_FzXTbK": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_3qPpYK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Best-Selling Bedroom Sets",
+            "heading_size": "h1"
+          }
+        },
+        "text_reJA3m": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Find out why these sets are our most loved, crafted to bring comfort, beauty, and balance to your space.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_nJGNiK": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop the Best",
+            "button_link": "shopify://collections/2607-living-room",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_3qPpYK",
+        "text_reJA3m",
+        "button_nJGNiK"
+      ],
+      "disabled": true,
+      "name": "CollectionImageWithText",
+      "settings": {
+        "full_width": false,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/P3820200_1.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_bottom",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "collection_widget_more_explore1_btDyFU": {
+      "type": "collection-widget-more-explore1",
+      "blocks": {
+        "item_4ezdWn": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/beds_c57b210a-9511-4212-9992-3c27380713f2.jpg",
+            "title": "Beds",
+            "url": "shopify://collections/living-room-sofas",
+            "title_font_weight": 600
+          }
+        },
+        "item_VfHKGX": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/nightstands.jpg",
+            "title": "Nightstands & Bedside Tables",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_aiBD3Y": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/dress_mirrors.jpg",
+            "title": "Dressers & Mirrors",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_azganb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/chests.jpg",
+            "title": "Armoires & Chests",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_ExCkiU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/bedsets.jpg",
+            "title": "Beds Sets",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_LkcwMb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/kidsbedroom.jpg",
+            "title": "Kids Bedroom",
+            "url": "",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_4ezdWn",
+        "item_VfHKGX",
+        "item_aiBD3Y",
+        "item_azganb",
+        "item_ExCkiU",
+        "item_LkcwMb"
+      ],
+      "disabled": true,
+      "name": "Shop Your Perfect Bedroom",
+      "settings": {
+        "heading": "Shop Your Perfect Bedroom"
+      }
+    },
+    "collection_product_gallery_Ji79GT": {
+      "type": "collection-product-gallery",
+      "name": "Shop Best Sellers",
+      "settings": {
+        "title": "Shop Our Best Selling Office & Entertainment",
+        "show_shop_all": true,
+        "shop_all_url": "shopify://collections/accents-wall-art"
+      }
+    },
+    "collection_banner_bBhmFC": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_KxQ6U6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Living Room",
+            "heading_size": 58,
+            "mobile_heading_size": 46
+          }
+        },
+        "subtitle_Vcmex4": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "Step into your living room, where comfort meets style",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 16,
+            "max_width": 1000,
+            "mobile_max_width": 1000,
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "heading_KxQ6U6",
+        "subtitle_Vcmex4"
+      ],
+      "disabled": true,
+      "name": "New Collection Banner",
+      "settings": {
+        "full_width": false,
+        "image": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
+        "image_mobile": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
+        "pc_height": 320,
+        "mobile_height": 540,
+        "show_overlay": false,
+        "background_color": "#35454e"
+      }
+    },
+    "collection_card_cwaPUA": {
+      "type": "collection-card",
+      "blocks": {
+        "card_ecYEax": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/a9cf8785ec8849ed749fb7f6065c883f7de0c0f1.png",
+            "title": "MOVABLE",
+            "description": "Lightweight pieces make switchingup your space easier than everNo tools required"
+          }
+        },
+        "card_9KTnD8": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/35933815c9e145a5266dfb16929e75bb7f8577b7.png",
+            "title": "MOVABLE",
+            "description": "Lightweight pieces make switchingup your space easier than everNo tools required"
+          }
+        },
+        "card_dCmMCe": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/cedad9811c22b2613c77efb100534220ba8444f8.png",
+            "title": "MOVABLE",
+            "description": "Lightweight pieces make switchingup your space easier than everNo tools required"
+          }
+        }
+      },
+      "block_order": [
+        "card_ecYEax",
+        "card_9KTnD8",
+        "card_dCmMCe"
+      ],
+      "disabled": true,
+      "name": "Collection Card",
+      "settings": {}
+    },
+    "collection_column_MqcnBq": {
+      "type": "collection-column",
+      "blocks": {
+        "column_b9ymbF": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Sofas",
+            "url": ""
+          }
+        },
+        "column_tRxUpW": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Recliners",
+            "url": ""
+          }
+        },
+        "column_UrAwXx": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Sectionals",
+            "url": ""
+          }
+        },
+        "column_BMaCPd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Loveseats",
+            "url": ""
+          }
+        },
+        "column_mcarTq": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Shop All Modulars",
+            "url": "shopify://collections/2607-living-room"
+          }
+        }
+      },
+      "block_order": [
+        "column_b9ymbF",
+        "column_tRxUpW",
+        "column_UrAwXx",
+        "column_BMaCPd",
+        "column_mcarTq"
+      ],
+      "disabled": true,
+      "name": "Collection Column",
+      "settings": {
+        "column_per_row": 4
+      }
+    },
+    "collection_image_with_text_RgLyUQ": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_xdKVJe": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shop Beds with Storage",
+            "heading_size": "h1"
+          }
+        },
+        "text_eJBbUT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Maximize your space without sacrificing style, explore our beds with built-in storage solutions.<br/><br/></p>",
+            "text_style": "body"
+          }
+        },
+        "button_K6LFkQ": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify://collections/2607-living-room",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_xdKVJe",
+        "text_eJBbUT",
+        "button_K6LFkQ"
+      ],
+      "disabled": true,
+      "name": "CollectionImageWithText",
+      "settings": {
+        "full_width": false,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Meadow_Panel_Bed_w_Storage_Dresser_Mirror_Nightstand_in_Brown_Styled_a259add3-5591-4269-9df1-40ddace992e4.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "layout_mobile": "image_bottom",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "collection_limited_sale_B8X3Kk": {
+      "type": "collection-limited-sale",
+      "blocks": {
+        "item_GdN8rV": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
+            "title": "Transitional",
+            "url": "shopify://collections/transitional-style",
+            "label_text": ""
+          }
+        },
+        "item_HaPmJW": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
+            "title": "Modern Farmhouse",
+            "url": "shopify://collections/modern-farmhouse",
+            "label_text": ""
+          }
+        },
+        "item_WNkf6n": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
+            "title": "Traditional",
+            "url": "shopify://collections/traditional",
+            "label_text": ""
+          }
+        },
+        "item_bTJLNq": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Casual.jpg",
+            "title": "Casual",
+            "url": "shopify://collections/casual",
+            "label_text": ""
+          }
+        },
+        "item_zG8zgU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
+            "title": "Glam",
+            "url": "shopify://collections/glam",
+            "label_text": ""
+          }
+        },
+        "item_MhRJYQ": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Comtemp_Homepage_Desktop.jpg",
+            "title": "Contemporary",
+            "url": "shopify://collections/contemporary",
+            "label_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_GdN8rV",
+        "item_HaPmJW",
+        "item_WNkf6n",
+        "item_bTJLNq",
+        "item_zG8zgU",
+        "item_MhRJYQ"
+      ],
+      "name": "More Options by Style",
+      "settings": {
+        "heading": "More Options By Style",
+        "button_text": "",
+        "button_url": "",
+        "color_scheme": ""
+      }
+    },
+    "collection_banner_UbJzyW": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_d9jx3T": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shop Beds by Size",
+            "heading_size": 42,
+            "mobile_heading_size": 28
+          }
+        },
+        "subtitle_xgNaRH": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "Explore our full range of sizes from Twin to King to find your ideal fit.",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 18,
+            "max_width": 450,
+            "mobile_max_width": 550,
+            "text_color": "#e5e5e5"
+          }
+        },
+        "button_KqgXwB": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Shop Recliners",
+            "button_link": "shopify://collections/living-room-recliners"
+          }
+        }
+      },
+      "block_order": [
+        "heading_d9jx3T",
+        "subtitle_xgNaRH",
+        "button_KqgXwB"
+      ],
+      "disabled": true,
+      "name": "New Collection Banner",
+      "settings": {
+        "full_width": false,
+        "image": "shopify://shop_images/Easton_Uph_Bed_Styled_2.jpg",
+        "image_mobile": "shopify://shop_images/Easton_Uph_Bed_Styled_2.jpg",
+        "pc_height": 320,
+        "mobile_height": 540,
+        "show_overlay": true,
+        "background_color": "#35454e"
+      }
+    },
+    "collection_column_CdDNQ3": {
+      "type": "collection-column",
+      "blocks": {
+        "column_w3CWec": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/RUFF_HEWN_PANEL_BED_NONE_SAMUEL_LAWRENCE_BROWN_TWIN_5_bedroom.png",
+            "title": "Twin Beds",
+            "url": ""
+          }
+        },
+        "column_JTbiGt": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/5_Single_shot_FULL_MODUS_BROWN_NONE_bedroom.png",
+            "title": "Full Beds",
+            "url": ""
+          }
+        },
+        "column_F67p7f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Yellowstone_Panel_Bed_in_Canyon_Queen_Angle_queenbedroom.png",
+            "title": "Queen Beds",
+            "url": ""
+          }
+        },
+        "column_8BEPKj": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Mariana_Panel_Bed_in_Vintage_Creme_CA_King_Angled_bedroomking.png",
+            "title": "King Beds",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_w3CWec",
+        "column_JTbiGt",
+        "column_F67p7f",
+        "column_8BEPKj"
+      ],
+      "disabled": true,
+      "name": "Beds by Size",
+      "settings": {
+        "column_per_row": 4
+      }
+    },
+    "collection_image_with_text_MrpWEz": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_93DmJr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Small Space Solutions",
+            "heading_size": "h1"
+          }
+        },
+        "text_zcCQdA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Elevate the coziness of your sanctuary with piecesthat complement your style and enhance your space.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_T6WyA4": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify://collections/2607-living-room",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_93DmJr",
+        "text_zcCQdA",
+        "button_T6WyA4"
+      ],
+      "disabled": true,
+      "name": "CollectionImageWithText",
+      "settings": {
+        "full_width": false,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/0247c84e17fc64e9ccc6e7bdc1cb5999cd3de5a7.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_bottom",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "collection_small_card_AhTPBK": {
+      "type": "collection-small-card",
+      "blocks": {
+        "small_card_hYLHPn": {
+          "type": "small-card",
+          "settings": {
+            "image": "shopify://shop_images/8bed12eb96e3f60bfd6ef7019665c70b8ff77500.png",
+            "title": "TV Stands",
+            "url": ""
+          }
+        },
+        "small_card_BzLXpc": {
+          "type": "small-card",
+          "settings": {
+            "image": "shopify://shop_images/56542435cc6a08acef37cc055db15cf1b4535716.png",
+            "title": "Chairs",
+            "url": ""
+          }
+        },
+        "small_card_UYRVRy": {
+          "type": "small-card",
+          "settings": {
+            "image": "shopify://shop_images/41a0a7bbeb1a24ab85f21556b6c8e48429d498bc.png",
+            "title": "Tables",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "small_card_hYLHPn",
+        "small_card_BzLXpc",
+        "small_card_UYRVRy"
+      ],
+      "disabled": true,
+      "name": "Collection Small Card",
+      "settings": {}
+    },
+    "widget_limited_sale_4qg3Pd": {
+      "type": "widget-limited-sale",
+      "blocks": {
+        "item_FbjBfC": {
+          "type": "item",
+          "name": "Living Room",
+          "settings": {
+            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
+            "title": "Living Room",
+            "url": "shopify://collections/living-room",
+            "label_text": ""
+          }
+        },
+        "item_PWwW4E": {
+          "type": "item",
+          "name": "Bedroom",
+          "settings": {
+            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
+            "title": "Bedroom",
+            "url": "shopify://collections/bedroom",
+            "label_text": ""
+          }
+        },
+        "item_7TYedX": {
+          "type": "item",
+          "name": "Dining Room",
+          "settings": {
+            "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
+            "title": "Dining Room",
+            "url": "shopify://collections/dining-room",
+            "label_text": ""
+          }
+        },
+        "item_eCwt67": {
+          "type": "item",
+          "name": "Mattresses",
+          "settings": {
+            "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
+            "title": "Mattresses",
+            "url": "shopify://collections/mattresses",
+            "label_text": ""
+          }
+        },
+        "item_ymcUxG": {
+          "type": "item",
+          "name": "Reclining",
+          "settings": {
+            "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
+            "title": "Reclining",
+            "url": "shopify://collections/reclining-furniture",
+            "label_text": ""
+          }
+        },
+        "item_iiVAFP": {
+          "type": "item",
+          "name": "Outdoor",
+          "settings": {
+            "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
+            "title": "Outdoor",
+            "url": "shopify://collections/outdoor",
+            "label_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_FbjBfC",
+        "item_PWwW4E",
+        "item_7TYedX",
+        "item_eCwt67",
+        "item_ymcUxG",
+        "item_iiVAFP"
+      ],
+      "name": "Limited Time Sales",
+      "settings": {
+        "heading": "More Options By Collection",
+        "color_scheme": ""
+      }
+    },
+    "widget_more_links_NpcQxt": {
+      "type": "widget-more-links",
+      "blocks": {
+        "item_Wfeith": {
+          "type": "item",
+          "settings": {
+            "text": "Sofas",
+            "url": "shopify://collections/sofas"
+          }
+        },
+        "item_VLjyKi": {
+          "type": "item",
+          "settings": {
+            "text": "Recliners",
+            "url": "shopify://collections/recliners"
+          }
+        },
+        "item_yyzAD8": {
+          "type": "item",
+          "settings": {
+            "text": "Beds",
+            "url": "shopify://collections/beds"
+          }
+        },
+        "item_jxkLHE": {
+          "type": "item",
+          "settings": {
+            "text": "Nightstands",
+            "url": "shopify://collections/nightstands"
+          }
+        },
+        "item_YbkMU4": {
+          "type": "item",
+          "settings": {
+            "text": "Mattresses",
+            "url": "shopify://collections/mattresses-1"
+          }
+        },
+        "item_dpTJcR": {
+          "type": "item",
+          "settings": {
+            "text": "Pillows",
+            "url": "shopify://collections/pillows"
+          }
+        },
+        "item_N7qKdJ": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Tables",
+            "url": "shopify://collections/dining-tables"
+          }
+        },
+        "item_Y6rCKY": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Chairs",
+            "url": "shopify://collections/dining-chairs"
+          }
+        },
+        "item_XTQJgF": {
+          "type": "item",
+          "settings": {
+            "text": "Consoles",
+            "url": "shopify://collections/media-consoles-hutches"
+          }
+        },
+        "item_HU3dzJ": {
+          "type": "item",
+          "settings": {
+            "text": "Desks",
+            "url": "shopify://collections/desks-chairs-file-cabinets"
+          }
+        },
+        "item_CpRqqg": {
+          "type": "item",
+          "settings": {
+            "text": "Lamps",
+            "url": "shopify://collections/lamps-lighting"
+          }
+        },
+        "item_bb84fU": {
+          "type": "item",
+          "settings": {
+            "text": "Rugs",
+            "url": "shopify://collections/rugs"
+          }
+        }
+      },
+      "block_order": [
+        "item_Wfeith",
+        "item_VLjyKi",
+        "item_yyzAD8",
+        "item_jxkLHE",
+        "item_YbkMU4",
+        "item_dpTJcR",
+        "item_N7qKdJ",
+        "item_Y6rCKY",
+        "item_XTQJgF",
+        "item_HU3dzJ",
+        "item_CpRqqg",
+        "item_bb84fU"
+      ],
+      "name": "More Links",
+      "settings": {
+        "heading": "More Furniture Links",
+        "button_text": "View More Furniture",
+        "button_url": "shopify://collections",
+        "link_position": "bottom"
+      }
+    },
+    "collection_widget_more_explore_BNKreW": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_W3cpMA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_4.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_rNPNQW": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_mxitLj": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_nCcYkp": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_PUJjMe": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_gt87hB": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_W3cpMA",
+        "item_rNPNQW",
+        "item_mxitLj",
+        "item_nCcYkp",
+        "item_PUJjMe",
+        "item_gt87hB"
+      ],
+      "disabled": true,
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "More Options By Style",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
+      }
+    },
+    "widget_content_7RtdFF": {
+      "type": "widget-content",
+      "blocks": {
+        "content_eNBT3h": {
+          "type": "content",
+          "settings": {
+            "title": "Home Office and Entertainment Furniture",
+            "body": "<p>Tie your entire living room or office together with a Mor Furniture for Less <a href=\"https://www.morfurniture.com/catalog/office-entertainment-entertainment-sets\" target=\"_self\">entertainment center</a>, TV stand, or media cabinet that combines ample storage with handsome good looks. Available in modern, contemporary, industrial, and traditional styles, our media centers and consoles give you the flexibility to use as one large unit, or as separate storage elements throughout a room. Our multipurpose units house TVs of different sizes, include mirrored display space for barware, store books and media, and conveniently hide unsightly wires and cables. Complete the look with a complementary <a href=\"https://www.morfurniture.com/catalog/office-entertainment-desks-chairs-file-cabinets\" target=\"_self\">office desk</a> and chair, TV table, or computer desk and you’ll be ready to focus on the work and play that matters most to you and your family.</p>"
+          }
+        },
+        "content_ArDgRc": {
+          "type": "content",
+          "settings": {
+            "title": "The Premier Home Office Furniture Store",
+            "body": "<p>Mor Furniture for Less is the home office furniture store of choice for countless families and individuals on the West Coast. As a family-owned business ourselves, we understand the importance of reliability, dependability, and of course, value. We also know that when you're shopping for office and entertainment furniture that you need pieces that are sure to last for years to come.</p><p>That's why here at Mor Furniture for Less we stock our showrooms with the latest styles at the lowest prices available in the business. In fact, we're so sure that no competitors can beat our prices on home office furniture that we offer the exclusive <em>Double the Difference Guarantee. </em>If you find the identical office and entertainment furniture at a local competitor, we will refund you the difference <em><strong>times two.</strong></em></p><h2>Shop for Home Office & Entertainment Furniture Today</h2><p>Shop Mor Furniture for Less for all your home office and entertainment furniture needs. You can visit one of our showrooms if you would like to browse a home office furniture store in person or shop conveniently online at any time of day or night. We also offer virtual appointments with our friendly design associates if you would like assistance shopping from the privacy and comfort of your own home.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_eNBT3h",
+        "content_ArDgRc"
+      ],
+      "name": "SEO Copy",
+      "settings": {}
+    }
+  },
+  "order": [
+    "widget_breadcrumb_hLDm3K",
+    "banner",
+    "product-grid",
+    "collection_customized_product_pUC8r6",
+    "main_collection_product_grid_new1_yhAcpX",
+    "newsletter_YY9XPQ",
+    "collection_banner_gTdtHy",
+    "collection_category_4EwbFt",
+    "collection_image_with_text_FzXTbK",
+    "collection_widget_more_explore1_btDyFU",
+    "collection_product_gallery_Ji79GT",
+    "collection_banner_bBhmFC",
+    "collection_card_cwaPUA",
+    "collection_column_MqcnBq",
+    "collection_image_with_text_RgLyUQ",
+    "collection_limited_sale_B8X3Kk",
+    "collection_banner_UbJzyW",
+    "collection_column_CdDNQ3",
+    "collection_image_with_text_MrpWEz",
+    "collection_small_card_AhTPBK",
+    "widget_limited_sale_4qg3Pd",
+    "widget_more_links_NpcQxt",
+    "collection_widget_more_explore_BNKreW",
+    "widget_content_7RtdFF"
+  ]
+}
