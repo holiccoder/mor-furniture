@@ -2,7 +2,7 @@
     background: #FAF9F5;
 }
 .widget-breadcrumbs .breadcrumbs {
-  padding: 25px 10px 25px 0;
+  padding: 16px 10px 16px 0;
   background: #FAF9F5;
 }
 .article-template > *:first-child:not(.article-template__hero-container) {
@@ -382,6 +382,15 @@ article p img + img {
   }
   .article-2-column__right {
     display: none;
+  }
+
+  .article-template__title {
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .article-template__content {
+    font-size: 14px;
   }
 }
 
