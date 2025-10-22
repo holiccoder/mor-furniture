@@ -2318,7 +2318,7 @@ product-form .product-form__submit::before {
     bottom: 0;
   }
   .wyw-product-info_price > .flex.justify-between.align-center{
-    align-items: flex-start;
+    height: 40px;
   }
   .wyw-product-info_price .jdgm-prev-badge__text {
     color:  #616161;
