@@ -223,6 +223,7 @@
 .store-locator-main__item .store-distance {
     font-size: 14px;
     font-weight: 500;
+    white-space: nowrap;
 }
 .store-locator-main__item .store-address {
     font-size: 18px;
