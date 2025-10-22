@@ -378,7 +378,7 @@
           "type": "button",
           "settings": {
             "button_label": "Shop Custom",
-            "button_link": "shopify://pages/custom-order-test",
+            "button_link": "shopify://collections/custom-sofas",
             "button_style_secondary": false
           }
         }
