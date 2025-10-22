@@ -57,7 +57,7 @@
       "type": "widget-collection-product",
       "name": "Collection Products",
       "settings": {
-        "heading": "Your Shopping Cart History",
+        "heading": "Product Recommendation",
         "collection": "{{ article.metafields.custom.collection.value }}",
         "is_mobile_swipe": "true",
         "product_card_style": "style2",
