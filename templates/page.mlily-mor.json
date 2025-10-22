@@ -480,34 +480,6 @@
         "image": "shopify://shop_images/MS200_Adjustable_Mattress_Base_by_MLILIYWireless_Remote_Mlilyus.png"
       }
     },
-    "brand_mlily_video_kHgpcj": {
-      "type": "brand-mlily-video",
-      "blocks": {
-        "video_93w96c": {
-          "type": "video",
-          "settings": {
-            "cover_image": "shopify://shop_images/540_7df5ea1d-bc97-464b-95e5-0379cecf45eb.png",
-            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
-          }
-        },
-        "video_QTUjKH": {
-          "type": "video",
-          "settings": {
-            "cover_image": "shopify://shop_images/540.png",
-            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
-          }
-        }
-      },
-      "block_order": [
-        "video_93w96c",
-        "video_QTUjKH"
-      ],
-      "name": "Brand Mlily Video",
-      "settings": {
-        "title": "WHAT OUR CUSTOMMERS FROM AROUND THE WORLD SAYABOUT SLEEPING ON PREASSURE RELIEVING MATTRESS",
-        "subtitle": "We are a best-selling sleep brand in 73 countries, including the USA, Great Britain and Japan"
-      }
-    },
     "brand_mlily_reviews_WFtWrh": {
       "type": "brand-mlily-reviews",
       "name": "MLily Reviews",
@@ -611,6 +583,53 @@
         "description_qG6RGN"
       ],
       "settings": {}
+    },
+    "image_with_text_9AJEPf": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_gYacFg": {
+          "type": "heading",
+          "settings": {
+            "heading": "Proudly Made in the USA",
+            "heading_size": "h1"
+          }
+        },
+        "text_ehKK93": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We take pride in being a global company, but we’ve invested time and resources to establish a well-rested community in the United States. While our roots are in Asia, our parent company has expanded to develop an extensive manufacturing footprint, including two factories and five warehouses throughout the country.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gYacFg",
+        "text_ehKK93"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/MLILY_Super_Cool_Protector_Crnr1.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
     }
   },
   "order": [
@@ -624,9 +643,9 @@
     "brand_mlily_product_cards_8pWNEf",
     "brand_image_with_text_tHja7e",
     "brand_mlily_question_fpaNJP",
-    "brand_mlily_video_kHgpcj",
     "brand_mlily_reviews_WFtWrh",
     "brand_image_with_text_ywi6MG",
-    "brand_description_TPQ3Hr"
+    "brand_description_TPQ3Hr",
+    "image_with_text_9AJEPf"
   ]
 }
