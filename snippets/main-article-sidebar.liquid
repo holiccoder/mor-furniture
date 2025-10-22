@@ -8,7 +8,6 @@
         <div class="sidebar-title">Recommended Products</div>
         <ul class="popular-posts-list">
             {%- assign recommended_collection = article.metafields.custom.collection.value -%}
-            {{ recommended_collection }}
             {%- assign recommended_products = recommended_collection.products -%}
 
             {%- for recommended_product in recommended_products limit: 5 -%}
