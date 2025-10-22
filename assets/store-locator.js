@@ -24,11 +24,50 @@ class StoreLocatorDrawer extends HTMLElement {
       zipcode: ''
     };
 
-    // console.log('this.allStoresData', this.allStoresData)
+    console.log('this.allStoresData', this.allStoresData)
     this.renderOptions()
     this.bindZipCodeSearch()
     this.bindDrawerEvent.bind(this)();
+    this.getCurrentPosition();
   }
+
+  getCurrentPosition() {
+    if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition((position) => {
+        const userLat = position.coords.latitude;
+        const userLng = position.coords.longitude;
+        console.log('userLat, userLng', userLat, userLng);
+
+        this.allStoresData.forEach(store => {
+          if (store.latitude && store.longitude) {
+            store.distance = this.calcGeoDistance(userLat, userLng, store.latitude, store.longitude);
+          } else {
+            store.distance = null;
+          }
+        });
+        
+        this.filterStores();
+      });
+    } else {
+      console.log("Geolocation is not supported by this browser.");
+    }
+  }
+
+  calcGeoDistance(lat1, lon1, lat2, lon2) {
+    const toRad = angle => angle * Math.PI / 180;
+    const earthRadius = 3959; // 英里，公里用 6371
+    const dLat = toRad(lat2 - lat1);
+    const dLon = toRad(lon2 - lon1);
+    const lat1Rad = toRad(lat1);
+    const lat2Rad = toRad(lat2);
+
+    const a = Math.sin(dLat/2) ** 2 +
+              Math.cos(lat1Rad) * Math.cos(lat2Rad) *
+              Math.sin(dLon/2) ** 2;
+    const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    return +(earthRadius * c).toFixed(2);
+  }
+
 
   bindZipCodeSearch() {
     this.zipCodeSearchButton.addEventListener('click', (e) => {
