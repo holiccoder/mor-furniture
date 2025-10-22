@@ -74,25 +74,25 @@
         "feature_yH7ixD": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/2.png",
-            "title": "SUPPORT",
-            "description": "<p>Crafted with high-guality materials, includingexclusive hybrid and innerspring technologies thatprovide long-lasting stability night after night.</p>"
+            "image": "shopify://shop_images/Mlily_3_Inch_Gel_Infused_5_Zone_Mattress_Cover_Queen_Detail.jpg",
+            "title": "Proprietary Foams & Machinery",
+            "description": "<p>Our team of product designers and engineers use a science-based approach to dream up and build our growing collection of specialized patented foams all produced on our very own machines</p>"
           }
         },
         "feature_yYXjgN": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/1_8c3212ae-7248-413e-a682-87b8fd70583b.png",
-            "title": "PRESSURE RELIEF",
-            "description": "<p>Indulgent memory foam layers adapt to your uniquebody shape for pressure relief where you need it.</p>"
+            "image": "shopify://shop_images/image-4_3.avif",
+            "title": "Quality Control",
+            "description": "<p>Our products, materials and processes are all designed and manufactured solely by MLILY for unparalleled quality control you can trust. Our foams, springs and mattresses undergo thousands of cycles of testing.</p>"
           }
         },
         "feature_8Lw8pB": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/MLily_Global_Partner_of_Manchester_United.png",
-            "title": "COOLING",
-            "description": "<p>Sleep comfortably in any season thanks to additionalcooling technology like improved airflow and cool-to-the-touch covers.</p>"
+            "image": "shopify://shop_images/Mlily_3_Inch_Gel_Infused_Ventilated_Mattress_Topper_Hand_3.jpg",
+            "title": "Certifications",
+            "description": "<p>Our foams are made without ozone depleters and maintain CertiPUR-US Safety Standards of textile articles at all stages of production.</p>"
           }
         }
       },
@@ -635,6 +635,7 @@
   "order": [
     "main",
     "brand_page_banner_94iRHK",
+    "image_with_text_9AJEPf",
     "brand_features_YtbpzR",
     "brand_image_with_text_jBxgCN",
     "brand_image_with_text_xGhdUq",
@@ -645,7 +646,6 @@
     "brand_mlily_question_fpaNJP",
     "brand_mlily_reviews_WFtWrh",
     "brand_image_with_text_ywi6MG",
-    "brand_description_TPQ3Hr",
-    "image_with_text_9AJEPf"
+    "brand_description_TPQ3Hr"
   ]
 }
