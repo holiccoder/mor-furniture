@@ -123,18 +123,18 @@
         "link_position": "top"
       }
     },
-    "widget_collection_product_3tKtHh": {
-      "type": "widget-collection-product",
-      "name": "Collection Products",
+    "widget_recently_added_to_cart_product_KBVacC": {
+      "type": "widget-recently-added-to-cart-product",
+      "name": "Recently Added Products",
       "settings": {
-        "heading": "Get Shopping Help",
-        "collection": "2607-living-room",
+        "heading": "Your Shopping Cart History",
+        "collection": "accent-cabinets",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
-        "background_color": "rgba(0,0,0,0)",
-        "button_label": "",
-        "button_url": "shopify://pages/about-us",
+        "background_color": "transparent",
+        "button_label": "View All",
+        "button_url": "",
         "desktop_slides": 4,
         "desktop_slide_gap": 5,
         "medium_slides": 4,
@@ -156,7 +156,7 @@
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
-        "background_color": "transparent",
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "",
         "desktop_slides": 4,
@@ -194,7 +194,7 @@
     "store_locator_ERAe6B",
     "widget_blog_x4KwLc",
     "widget_more_links_MpR3dn",
-    "widget_collection_product_3tKtHh",
+    "widget_recently_added_to_cart_product_KBVacC",
     "widget_recently_viewed_GBwep7",
     "widget_content_G4Vcwr"
   ]
