@@ -26,6 +26,19 @@
         height="{{ image.height | default: product.featured_image.height }}"
         loading="lazy"
       >
+    {% else %}
+      <img
+        src=""
+        sizes="
+          (min-width: 1200px) 19vw,
+          (min-width: 750px) 33vw,
+          77vw
+        "
+        class="more-in-collection__image"
+        width="100%"
+        height="auto"
+        loading="lazy"
+      >
     {% endif %}
     <div class="wishlist-badge more-in-collection__wishlist">
       {% render 'wishlist-button-intermediate', id: product.id %}

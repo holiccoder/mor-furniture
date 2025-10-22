@@ -15,8 +15,7 @@
         {% endif %}
       </div>
     {% endif %}
-    {% if section.settings.collection != blank and section.settings.collection.products.size > 0 %}
-      <recently-viewed-products data-local-storage-key="__recently_added_products">
+    <recently-viewed-products data-local-storage-key="__recently_added_products">
         <common-swiper class="swiper-father">
           <script type="application/json" data-swiper-config>
             {
@@ -74,8 +73,8 @@
           </div>
           <div class="swiper-scrollbar"></div>
         </common-swiper>
-      </recently-viewed-products>
-    {% endif %}
+    </recently-viewed-products>
+  
   </div>
 </div>
 
@@ -86,8 +85,6 @@
     }
   }
 </style>
-
-<script src="{{ 'recently-products.js' | asset_url }}" async></script>
 
 {% schema %}
 {
