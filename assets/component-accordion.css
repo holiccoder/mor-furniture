@@ -74,6 +74,7 @@
   word-break: break-word;
   overflow-x: auto;
   padding: 18px 38px;
+  font-size: 14px;
 }
 
 .accordion__content img {
