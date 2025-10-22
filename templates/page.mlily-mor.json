@@ -68,6 +68,53 @@
         "banner_item-text-color": ""
       }
     },
+    "image_with_text_9AJEPf": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_gYacFg": {
+          "type": "heading",
+          "settings": {
+            "heading": "Proudly Made in the USA",
+            "heading_size": "h1"
+          }
+        },
+        "text_ehKK93": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We take pride in being a global company, but we’ve invested time and resources to establish a well-rested community in the United States. While our roots are in Asia, our parent company has expanded to develop an extensive manufacturing footprint, including two factories and five warehouses throughout the country.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gYacFg",
+        "text_ehKK93"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/MLILY_Super_Cool_Protector_Crnr1.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
     "brand_features_YtbpzR": {
       "type": "brand-features",
       "blocks": {
@@ -429,7 +476,7 @@
           "settings": {
             "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
             "title": "Power Base- Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.</p>"
           }
         },
         "question_ALfHPY": {
@@ -437,7 +484,7 @@
           "settings": {
             "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
             "title": "Flat Foundation-Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.</p>"
           }
         },
         "question_wE4djt": {
@@ -445,7 +492,7 @@
           "settings": {
             "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
             "title": "Platform Bed- Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.</p>"
           }
         },
         "question_aAn8cd": {
@@ -453,7 +500,7 @@
           "settings": {
             "question_icon": "shopify://shop_images/2x_c63abb4d-663d-4aa5-bb84-bcd2b2952630.png",
             "title": "Platform Bed- Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.</p>"
           }
         },
         "question_3Dhixq": {
@@ -461,7 +508,7 @@
           "settings": {
             "question_icon": "shopify://shop_images/2x_c63abb4d-663d-4aa5-bb84-bcd2b2952630.png",
             "title": "The Floor - incompatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.</p>"
           }
         }
       },
@@ -477,7 +524,7 @@
         "title": "What's Compatible?",
         "subtitle": "<p>MLILY mattresses need a solid, elevated surface to deliver<br/>your best sleep ever.</p>",
         "description": "",
-        "image": "shopify://shop_images/MS200_Adjustable_Mattress_Base_by_MLILIYWireless_Remote_Mlilyus.png"
+        "image": "shopify://shop_images/MS200-Adjustable-Base1029x690-5-1-2048x1373.webp"
       }
     },
     "brand_mlily_reviews_WFtWrh": {
@@ -583,53 +630,6 @@
         "description_qG6RGN"
       ],
       "settings": {}
-    },
-    "image_with_text_9AJEPf": {
-      "type": "image-with-text",
-      "blocks": {
-        "heading_gYacFg": {
-          "type": "heading",
-          "settings": {
-            "heading": "Proudly Made in the USA",
-            "heading_size": "h1"
-          }
-        },
-        "text_ehKK93": {
-          "type": "text",
-          "settings": {
-            "text": "<p>We take pride in being a global company, but we’ve invested time and resources to establish a well-rested community in the United States. While our roots are in Asia, our parent company has expanded to develop an extensive manufacturing footprint, including two factories and five warehouses throughout the country.</p>",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "heading_gYacFg",
-        "text_ehKK93"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "link_to_sub_nav": "",
-        "image": "shopify://shop_images/MLILY_Super_Cool_Protector_Crnr1.jpg",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
     }
   },
   "order": [
