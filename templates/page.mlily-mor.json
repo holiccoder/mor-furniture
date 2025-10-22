@@ -475,40 +475,40 @@
           "type": "question",
           "settings": {
             "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
-            "title": "Power Base- Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.</p>"
+            "title": "Pain Relief",
+            "answer": "<p>Customized positions can reduce pressure on the spine, hips, and joints, which helps alleviate back pain, arthritis pain, and other chronic aches.</p>"
           }
         },
         "question_ALfHPY": {
           "type": "question",
           "settings": {
             "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
-            "title": "Flat Foundation-Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.</p>"
+            "title": "Improved Breathing",
+            "answer": "<p>Elevating the head can open airways, which may help reduce snoring, alleviate symptoms of sleep apnea, and relieve pressure from allergies and asthma.</p>"
           }
         },
         "question_wE4djt": {
           "type": "question",
           "settings": {
             "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
-            "title": "Platform Bed- Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.</p>"
+            "title": "Bettter Circulation",
+            "answer": "<p>Lifting the legs can improve blood flow and reduce swelling in the legs and feet.</p>"
           }
         },
         "question_aAn8cd": {
           "type": "question",
           "settings": {
-            "question_icon": "shopify://shop_images/2x_c63abb4d-663d-4aa5-bb84-bcd2b2952630.png",
-            "title": "Platform Bed- Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.</p>"
+            "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
+            "title": "Digestive Health",
+            "answer": "<p>Keeping the upper body elevated can help with digestion and reduce symptoms of acid reflux and heartburn.</p>"
           }
         },
         "question_3Dhixq": {
           "type": "question",
           "settings": {
-            "question_icon": "shopify://shop_images/2x_c63abb4d-663d-4aa5-bb84-bcd2b2952630.png",
-            "title": "The Floor - incompatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.</p>"
+            "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
+            "title": "Reduced Insomnia",
+            "answer": "<p>Finding a more comfortable position can lead to a more restful night's sleep and help combat insomnia.</p>"
           }
         }
       },
