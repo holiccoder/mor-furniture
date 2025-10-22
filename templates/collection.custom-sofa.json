@@ -221,41 +221,41 @@
         "category_9HzhPT": {
           "type": "category",
           "settings": {
-            "title": "Sofa & Loveseat Set",
+            "title": "Bermuda",
             "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
-            "url": ""
+            "url": "shopify://collections/bermuda"
           }
         },
         "category_GrFyKx": {
           "type": "category",
           "settings": {
-            "title": "Sofa and Couches",
+            "title": "Brazil",
             "image": "shopify://shop_images/868960265ec436b0e616bda33f8bedb3f8faa98b.png",
-            "url": ""
+            "url": "shopify://collections/brazil"
           }
         },
         "category_FQVLab": {
           "type": "category",
           "settings": {
-            "title": "Sectional Couches and Sofas",
+            "title": "Casper",
             "image": "shopify://shop_images/Cody2PowerSofainWalnutSide.jpg",
-            "url": ""
+            "url": "shopify://collections/casper"
           }
         },
         "category_9L3YDY": {
           "type": "category",
           "settings": {
-            "title": "Loveseats",
+            "title": "Catamaran",
             "image": "shopify://shop_images/e054994323d3ccac8aaebe899aa07b697e361ef2_1.png",
-            "url": ""
+            "url": "shopify://collections/catamaran"
           }
         },
         "category_XhMLUJ": {
           "type": "category",
           "settings": {
-            "title": "Chair and Accent Chairs",
+            "title": "Oracle",
             "image": "shopify://shop_images/c9d558d6aedfd843c0701a7431b75980d73f55bc_1.png",
-            "url": ""
+            "url": "shopify://collections/oracle"
           }
         }
       },
