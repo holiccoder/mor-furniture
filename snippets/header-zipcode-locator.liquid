@@ -60,10 +60,29 @@ document.addEventListener('DOMContentLoaded', function() {
   const emptyText = zipcodeLocator.querySelector('.header-zipcode-locator__result--empty');
   const details = zipcodeLocator.querySelector('details');
 
-  // Load stored data from localStorage
-  const storedZipCode = localStorage.getItem('mor_zipcode');
-  const storedStoreCode = localStorage.getItem('mor_store_code');
-  const storedStoreName = localStorage.getItem('mor_store_name');
+  // Cookie helper functions
+  function setCookie(name, value, days = 365) {
+    const date = new Date();
+    date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+    const expires = "expires=" + date.toUTCString();
+    document.cookie = name + "=" + encodeURIComponent(value) + ";" + expires + ";path=/";
+  }
+
+  function getCookie(name) {
+    const nameEQ = name + "=";
+    const ca = document.cookie.split(';');
+    for (let i = 0; i < ca.length; i++) {
+      let c = ca[i];
+      while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+      if (c.indexOf(nameEQ) === 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
+    }
+    return null;
+  }
+
+  // Load stored data from cookies
+  const storedZipCode = getCookie('mor_zipcode');
+  const storedStoreCode = getCookie('mor_store_code');
+  const storedStoreName = getCookie('mor_store_name');
 
   if (storedZipCode && storedStoreCode) {
     // Display store name if available, otherwise zip code
@@ -110,11 +129,11 @@ document.addEventListener('DOMContentLoaded', function() {
         // Get store name based on store code
         const storeName = getStoreName(data.storeCode);
 
-        // Store the data locally
-        localStorage.setItem('mor_zipcode', data.zipCode);
-        localStorage.setItem('mor_store_code', data.storeCode);
-        localStorage.setItem('mor_warehouse_code', data.warehouseCode);
-        localStorage.setItem('mor_store_name', storeName);
+        // Store the data in cookies
+        setCookie('mor_zipcode', data.zipCode);
+        setCookie('mor_store_code', data.storeCode);
+        setCookie('mor_warehouse_code', data.warehouseCode);
+        setCookie('mor_store_name', storeName);
 
         // Update the display with store name
         emptyText.textContent = storeName;
