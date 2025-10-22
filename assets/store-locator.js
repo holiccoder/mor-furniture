@@ -45,6 +45,12 @@ class StoreLocatorDrawer extends HTMLElement {
             store.distance = null;
           }
         });
+
+        this.allStoresData.sort((a, b) => {
+          if (a.distance === null) return 1;
+          if (b.distance === null) return -1;
+          return a.distance - b.distance;
+        });
         
         this.filterStores();
       });
