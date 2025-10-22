@@ -544,7 +544,7 @@
       "name": "Mlily Product Cards",
       "settings": {
         "title": "Featuring our latest cool",
-        "sub_title": "Featuring our latest cool",
+        "sub_title": "Experience better sleep with MLILY",
         "background_image": "shopify://shop_images/4_2x_a2fc5ed2-88ff-48bc-877f-a4f20099fa88.png",
         "button_background": "#0066cc"
       }
@@ -640,10 +640,10 @@
       "type": "brand-mlily-reviews",
       "name": "MLily Reviews",
       "settings": {
-        "brand_name": "TEMPUR-LUXEADAPT",
-        "title": "All-Night Comfort. All-Night Relief",
-        "quote": "After sleeping on my mattress for a few months, I can confidently say that it has made a significant difference in my comfort and quality of sleep. I no longer wake up with pain, which has been a substantial improvement in my overall quality of life.",
-        "author": "The Dane, Alabama",
+        "brand_name": "MLILY USA",
+        "title": "I love my MLILY adjustable frame and mattress",
+        "quote": "I love my MLILY adjustable frame and mattress. I used to wake up with back pain, and with the adjustable base, I am able to relieve the pressure on my back and I no longer wake up with those back pains. The app is very easy to uses as well, which is a plus. I would highly recommend MLILY is you are looking for something new.",
+        "author": "Joel",
         "stars_image": "shopify://shop_images/Sealy_Review_Stars_Light_Blue_2x_1.png"
       }
     },
