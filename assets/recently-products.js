@@ -2,6 +2,7 @@ class RecentlyViewedProducts extends HTMLElement {
   constructor() {
     super();
     this.recentlyViewedProducts = [];
+    this.localStorageKey = this.dataset.localStorageKey || '__recently_viewed_products__';
   }
 
   connectedCallback() {
