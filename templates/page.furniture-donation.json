@@ -35,26 +35,82 @@
       ],
       "settings": {}
     },
-    "rich_text_GfxWAy": {
-      "type": "rich-text",
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_with_text_RAEG4V": {
+      "type": "image-with-text",
       "blocks": {
-        "heading_DXXatc": {
+        "heading_EKgJQ8": {
           "type": "heading",
           "settings": {
             "heading": "Looking to refresh your space with something new? Mor Furniture can help!",
             "heading_size": "h1"
           }
         },
-        "text_xDeWWA": {
+        "text_GbVDQP": {
           "type": "text",
           "settings": {
-            "text": "<p>Out with the old, in with the good! We’re excited to launch our <strong>Furniture Donation Program</strong>, giving you a simple, meaningful way to make room for something new — while helping others in need.</p><p>When you purchase new furniture with Mor, you now have the <strong>option to donate your gently used, good-condition pieces</strong>. We’ll coordinate pickup and ensure your furniture finds a second home through our trusted local charity partners.</p>"
+            "text": "<p>Out with the old, in with the good! We’re excited to launch our <strong>Furniture Donation Program</strong>, giving you a simple, meaningful way to make room for something new — while helping others in need.</p><p>When you purchase new furniture with Mor, you now have the <strong>option to donate your gently used, good-condition pieces</strong>. We’ll coordinate pickup and ensure your furniture finds a second home through our trusted local charity partners.</p>",
+            "text_style": "body"
           }
         }
       },
       "block_order": [
-        "heading_DXXatc",
-        "text_xDeWWA"
+        "heading_EKgJQ8",
+        "text_GbVDQP"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Screenshot_2025-10-23_at_9.25.42_AM.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "rich_text_tBCDfR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_TyCW4r": {
+          "type": "heading",
+          "settings": {
+            "heading": "Donate your old furniture in 2 simple steps",
+            "heading_size": "h2"
+          }
+        },
+        "text_3BGdyB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TyCW4r",
+        "text_3BGdyB"
       ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
@@ -65,20 +121,12 @@
         "padding_top": 40,
         "padding_bottom": 52
       }
-    },
-    "main": {
-      "type": "main-page",
-      "disabled": true,
-      "settings": {
-        "show_title": false,
-        "padding_top": 28,
-        "padding_bottom": 28
-      }
     }
   },
   "order": [
     "176123566337adc610",
-    "rich_text_GfxWAy",
-    "main"
+    "main",
+    "image_with_text_RAEG4V",
+    "rich_text_tBCDfR"
   ]
 }
