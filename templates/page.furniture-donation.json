@@ -88,7 +88,7 @@
         "desktop_image_width": "medium",
         "layout": "image_first",
         "image_behavior": "none",
-        "content_layout": "no-overlap",
+        "content_layout": "overlap",
         "desktop_content_position": "middle",
         "desktop_image_position": "stretch",
         "custom_width": false,
