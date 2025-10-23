@@ -2346,7 +2346,7 @@ product-form .product-form__submit::before {
     font-size: 16px;
   }
   .product-form .product-form__buttons {
-    padding-top: 20px;
+    padding-top: 30px;
   }
   product-form {
     --action-height: 48px;
@@ -2363,11 +2363,6 @@ product-form .product-form__submit::before {
   .form__label {
     font-size: 18px;
   }
-
-  .product-form__input {
-    padding: 0 1.2rem;
-    margin: 0 0 3.2rem;
-  }
   .product-form__input:not(.product-form__input--swatch) {
     display: flex;
     flex-wrap: wrap;
@@ -2375,7 +2370,6 @@ product-form .product-form__submit::before {
   }
   .product-form__input .form__label {
     width: 100%;
-    margin-left: -1.2rem;
   }
 }
 
