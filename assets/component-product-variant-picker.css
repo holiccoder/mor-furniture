@@ -78,13 +78,6 @@ variant-selects {
   content: "";
   position: absolute;
   left: 10px;
-  /* top: calc(var(--variant-pills-border-width) * -1);
-  right: calc(var(--variant-pills-border-width) * -1);
-  bottom: calc(var(--variant-pills-border-width) * -1);
-  z-index: -1;
-  border-radius: var(--variant-pills-radius);
-  box-shadow: var(--variant-pills-shadow-horizontal-offset) var(--variant-pills-shadow-vertical-offset) var(--variant-pills-shadow-blur-radius)
-    rgba(var(--color-shadow), var(--variant-pills-shadow-opacity)); */
   width: 16px;
   height: 16px;
   border: 1px solid;
@@ -199,18 +192,6 @@ variant-selects {
 }
 
 @media screen and (max-width: 768px) {
-  .product-form__input--pill input[type="radio"] + label {
-    min-width: 15rem;
-    margin: 1.6rem 0 0;
-    padding: 0.9rem 1rem 1rem;
-    min-width: calc(50% - 1.1rem);
-  }
-  .product-form__input--pill input[type="radio"]:nth-child(4n + 2) + label {
-    margin-right: 0;
-  }
-  .product-form__input--pill input[type="radio"]:nth-child(4n + 4) + label {
-    float: right;
-  }
   .swatch__image .swatch {
     row-gap: 1.2rem;
     padding: 0rem 1.2rem 0;

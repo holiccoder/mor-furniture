@@ -2366,7 +2366,6 @@ product-form .product-form__submit::before {
   .product-form__input:not(.product-form__input--swatch) {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
   }
   .product-form__input .form__label {
     width: 100%;
