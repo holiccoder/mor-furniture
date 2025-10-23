@@ -183,8 +183,8 @@
             "background_color": "#ffffff",
             "video_url": "https://morfurniture.canto.com/direct/video/ttojbv16nt11909aaoh3kgu56s/fDPQ4_D00NIcyH8u3AYpXSlvQG4/play",
             "video_border_radius": 0,
-            "heading": "Discover our story",
-            "text": "Experience the perfect blend of style and comfort with our carefully curated collection.",
+            "heading": "Comfort you can count on",
+            "text": "Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work – testing above and beyond industry standards to give you the quality you need for the sleep you deserve.",
             "text_padding": 20,
             "heading_size": 40,
             "heading_size_mobile": 28,
@@ -633,7 +633,7 @@
         "description_qG6RGN": {
           "type": "description",
           "settings": {
-            "description": "<p>**Sleep on your new mattress and protective cover for at least 30 nights to get used to the<br/>amazing comfort and support it offers. If you're not happy with your new sleep system,<br/>prior to the 75th night contact Mor Furniture to begin the process of exchanging your<br/>mattress top(s) for a different TempurPedic / Sealy system more suitable for your<br/>sleeping needs. Exchanges must be completed prior to the 90th day. Mor will work with<br/>you to answer your questions and resolve your concerns.</p>"
+            "description": "<p>*Based on OpenBrand survey for 12 months ending 12/31/2024.</p><p>**Sleep on your new mattress and protective cover for at least 30 nights to get used to the<br/>amazing comfort and support it offers. If you're not happy with your new sleep system,<br/>prior to the 75th night contact Mor Furniture to begin the process of exchanging your<br/>mattress top(s) for a different TempurPedic / Sealy system more suitable for your<br/>sleeping needs. Exchanges must be completed prior to the 90th day. Mor will work with<br/>you to answer your questions and resolve your concerns.</p>"
           }
         }
       },
