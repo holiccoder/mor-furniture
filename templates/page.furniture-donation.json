@@ -69,13 +69,6 @@
     "image_with_text_RAEG4V": {
       "type": "image-with-text",
       "blocks": {
-        "heading_EKgJQ8": {
-          "type": "heading",
-          "settings": {
-            "heading": "Looking to refresh your space with something new? Mor Furniture can help!",
-            "heading_size": "h1"
-          }
-        },
         "text_GbVDQP": {
           "type": "text",
           "settings": {
@@ -85,7 +78,6 @@
         }
       },
       "block_order": [
-        "heading_EKgJQ8",
         "text_GbVDQP"
       ],
       "name": "t:sections.image-with-text.presets.name",
