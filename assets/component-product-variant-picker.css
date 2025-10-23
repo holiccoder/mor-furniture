@@ -70,7 +70,7 @@ variant-selects {
   transition: border var(--duration-short) ease;
   color: #616161;
   line-height: normal;
-  border-radius: 8px;
+  border-radius: 4px;
   background: #F3F3F3;
 }
 
