@@ -35,6 +35,28 @@
       ],
       "settings": {}
     },
+    "17612376889c5e1f11": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_aad5329_3m4Yay": {
+          "type": "ai_gen_block_aad5329",
+          "settings": {
+            "heading_text": "Looking to refresh your space with something new? Mor Furniture can help!",
+            "heading_tag": "h2",
+            "font_size": 32,
+            "font_weight": "700",
+            "text_color": "#2b2b2b",
+            "padding_top": 40,
+            "padding_bottom": 40
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_aad5329_3m4Yay"
+      ],
+      "settings": {}
+    },
     "main": {
       "type": "main-page",
       "disabled": true,
@@ -138,6 +160,7 @@
   },
   "order": [
     "176123566337adc610",
+    "17612376889c5e1f11",
     "main",
     "image_with_text_RAEG4V",
     "multicolumn_yW44pP"
