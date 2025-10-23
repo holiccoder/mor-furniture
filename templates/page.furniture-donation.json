@@ -91,37 +91,6 @@
         "inline_padding_m": false
       }
     },
-    "rich_text_tBCDfR": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_TyCW4r": {
-          "type": "heading",
-          "settings": {
-            "heading": "Donate your old furniture in 2 simple steps",
-            "heading_size": "h2"
-          }
-        },
-        "text_3BGdyB": {
-          "type": "text",
-          "settings": {
-            "text": ""
-          }
-        }
-      },
-      "block_order": [
-        "heading_TyCW4r",
-        "text_3BGdyB"
-      ],
-      "name": "t:sections.rich-text.presets.name",
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
     "multicolumn_yW44pP": {
       "type": "multicolumn",
       "blocks": {
@@ -171,7 +140,6 @@
     "176123566337adc610",
     "main",
     "image_with_text_RAEG4V",
-    "rich_text_tBCDfR",
     "multicolumn_yW44pP"
   ]
 }
