@@ -47,7 +47,7 @@
             "font_weight": "700",
             "text_color": "#2b2b2b",
             "padding_top": 40,
-            "padding_bottom": 40
+            "padding_bottom": 0
           },
           "blocks": {}
         }
@@ -105,39 +105,49 @@
         "inline_padding_m": false
       }
     },
-    "multicolumn_yW44pP": {
+    "multicolumn_gEbNE3": {
       "type": "multicolumn",
       "blocks": {
-        "column_crR3Kn": {
+        "column_bGJzP3": {
           "type": "column",
           "settings": {
             "title": "Step 1",
-            "text": "<p>Make a purchase of new furniture from Mor. </p>",
+            "text": "<p>Make a purchase of your new furntiure from any Mor Furniture Showroom!</p>",
             "link_label": "",
             "link": ""
           }
         },
-        "column_Gm6wAb": {
+        "column_9EmhHE": {
           "type": "column",
           "settings": {
             "title": "Step 2",
-            "text": "<p>Submit pictures of your used furniture to ensure that it is still in good, clean and usable condition. </p>",
+            "text": "<p>Submit pictures of your used furniture for donation approval to ensure that your furniture is still in good, clean and usable condition.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_YVgUxL": {
+          "type": "column",
+          "settings": {
+            "title": "Step 3",
+            "text": "<p>When approved, schedule the delivery of your new furniture and the pick up of your donated furniture. </p>",
             "link_label": "",
             "link": ""
           }
         }
       },
       "block_order": [
-        "column_crR3Kn",
-        "column_Gm6wAb"
+        "column_bGJzP3",
+        "column_9EmhHE",
+        "column_YVgUxL"
       ],
       "name": "t:sections.multicolumn.presets.name",
       "settings": {
-        "title": "Donate your old furniture in 2 simple steps",
+        "title": "Donate your old furniture in 3 simple steps",
         "heading_size": "h1",
         "image_width": "full",
         "image_ratio": "adapt",
-        "button_label": "Button label",
+        "button_label": "",
         "button_link": "",
         "columns_desktop": 3,
         "column_alignment": "left",
@@ -155,6 +165,6 @@
     "17612376889c5e1f11",
     "main",
     "image_with_text_RAEG4V",
-    "multicolumn_yW44pP"
+    "multicolumn_gEbNE3"
   ]
 }
