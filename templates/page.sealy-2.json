@@ -9,6 +9,10 @@
  */
 {
   "sections": {
+    "1761244668e32203ad": {
+      "type": "_blocks",
+      "settings": {}
+    },
     "main": {
       "type": "main-page",
       "disabled": true,
@@ -197,6 +201,52 @@
       },
       "block_order": [
         "ai_gen_block_b21afc4_fAEP7D"
+      ],
+      "settings": {}
+    },
+    "17612447505b72ee66": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_b20847c_kRrAiy": {
+          "type": "ai_gen_block_b20847c",
+          "settings": {
+            "layout": "text_left",
+            "max_width": 1600,
+            "gap": 40,
+            "gap_mobile": 20,
+            "background_color": "#ffffff",
+            "video_url": "https://morfurniture.canto.com/direct/video/ttojbv16nt11909aaoh3kgu56s/fDPQ4_D00NIcyH8u3AYpXSlvQG4/play",
+            "video_border_radius": 0,
+            "heading": "Discover our story",
+            "text": "Experience the perfect blend of style and comfort with our carefully curated collection.",
+            "text_padding": 20,
+            "heading_size": 40,
+            "heading_size_mobile": 28,
+            "heading_color": "#2b2b2b",
+            "heading_spacing": 20,
+            "text_size": 16,
+            "text_size_mobile": 14,
+            "text_color": "#434341",
+            "text_spacing": 25,
+            "button_text": "Learn more",
+            "button_link": "",
+            "button_text_size": 16,
+            "button_bg_color": "#35454e",
+            "button_hover_bg_color": "#2b2b2b",
+            "button_text_color": "#ffffff",
+            "button_border_radius": 4,
+            "padding_top": 50,
+            "padding_bottom": 50,
+            "padding_horizontal": 20,
+            "padding_top_mobile": 30,
+            "padding_bottom_mobile": 30,
+            "padding_horizontal_mobile": 15
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_b20847c_kRrAiy"
       ],
       "settings": {}
     },
@@ -630,11 +680,13 @@
     }
   },
   "order": [
+    "1761244668e32203ad",
     "main",
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
     "brand_voted_product_XtFnwT",
     "1761244076573d5f20",
+    "17612447505b72ee66",
     "brand_image_with_text_j4ipyx",
     "brand_image_with_text_MG3TwF",
     "brand_image_with_text_bjJHrY",
