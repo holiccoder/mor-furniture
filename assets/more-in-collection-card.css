@@ -147,7 +147,7 @@
   }
   @media screen and (max-width: 768px) {
     .more-in-collection__quicklook {
-      height: 32px;
+      height: 34px;
     }
     .more-in-collection__card {
       padding: 20px;
