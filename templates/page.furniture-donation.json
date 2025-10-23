@@ -158,6 +158,61 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "image_with_text_QeCLC9": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_rcNepN": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Furniture Donation Requirements:  </strong>",
+            "heading_size": "h1"
+          }
+        },
+        "text_Hw3LPr": {
+          "type": "text",
+          "settings": {
+            "text": "<p></p><ul><li>Furniture must be in good, clean, repurposed condition. No rips, tears or stains of any kind.</li><li>Donation furniture must be the same type of furniture being purchased.</li></ul><p><strong>Example:</strong> We cannot pick up a bedroom set if the purchase is for a new living room set.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_iFQeqD": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_rcNepN",
+        "text_Hw3LPr",
+        "button_iFQeqD"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
     }
   },
   "order": [
@@ -165,6 +220,7 @@
     "17612376889c5e1f11",
     "main",
     "image_with_text_RAEG4V",
-    "multicolumn_gEbNE3"
+    "multicolumn_gEbNE3",
+    "image_with_text_QeCLC9"
   ]
 }
