@@ -7,7 +7,7 @@ class RecommendProductsByName extends HTMLElement {
   renderProducts(productItems) {
     let itemHTML = ''
     productItems.forEach(item => {
-        console.log('item', item);
+        // console.log('item', item);
         const itemTitle = item.querySelector('.card__heading a').innerText;
         const price = item.querySelector('.price__container').innerHTML;
 

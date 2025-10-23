@@ -383,6 +383,7 @@ product-info {
   font-size: 20px;
   font-weight: 700;
   color: #434341;
+  line-height: normal;
 }
 .product-form__input .form__label [data-selected-value] {
   font-weight: 400;
