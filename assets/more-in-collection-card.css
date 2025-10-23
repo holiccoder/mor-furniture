@@ -145,7 +145,10 @@
     border-radius: 2px;
     height: 30px;
   }
-  @media screen and (max-width: 751px) {
+  @media screen and (max-width: 768px) {
+    .more-in-collection__quicklook {
+      height: 32px;
+    }
     .more-in-collection__card {
       padding: 20px;
     }
