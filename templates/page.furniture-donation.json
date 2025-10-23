@@ -184,6 +184,7 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Screenshot_2025-10-23_at_9.25.42_AM.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
