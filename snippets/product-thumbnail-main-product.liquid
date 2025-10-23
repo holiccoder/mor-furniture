@@ -55,12 +55,8 @@
 >
   {%- assign extra_data = product.selected_or_first_available_variant.metafields.custom.extra_data.value -%}
   
-  <script>
-  // Safely expose to JS
-    const extraData = {{ extra_data | json }};
-  console.log('extra_data.IMAGE360:', extraData?.IMAGE360);
-  </script>
-  {%- if extra_data and extra_data.IMAGE360 == "Y" -%}
+
+{%- if extra_data and extra_data.IMAGE360 == "Y" -%}
 
 {%- capture cylindo_config -%}
     {%- if extra_data.COLOR -%}color:{{ extra_data.CYLINDO_MATERIAL_CD }}{%- endif -%}
@@ -93,52 +89,7 @@
     {% endfor %}
   };
 
-    // ===== CYLINDO CONFIGURATION UPDATER =====
-    function updateCylindoConfiguration(configString) {
-      const viewer = document.getElementById("cylindo-viewer");
-      if (!viewer) {
-        console.warn('Cylindo viewer not found for configuration update');
-        return;
-      }
-
-      console.log('🎨 Updating Cylindo configuration to:', configString);
-      viewer.setAttribute("configuration", "color:MICHAEL NICHOLAS>CACTUS MIST,accent_pillow:MICHAEL NICHOLAS>ISLANDER MOCHA");
-      
-      // Force a refresh if needed (some versions of Cylindo require this)
-      if (viewer.refresh && typeof viewer.refresh === 'function') {
-        viewer.refresh();
-      }
-    }
-
-    // ===== CYLINDO FRAME UPDATER =====
-    function updateCylindoFrames(facingValue) {
-      const viewer = document.getElementById("cylindo-viewer");
-      if (!viewer) return;
-
-      const cylindo360 = viewer.querySelector('cylindo-360');
-      if (!cylindo360) return;
-
-      // Remove existing frames
-      const existingFrames = cylindo360.querySelectorAll('cylindo-360-frame');
-      existingFrames.forEach(frame => frame.remove());
-
-      // Define frames based on FACING
-      let frames = [5, 29, 1, 9, 25, 17]; // Default (Left)
-      
-      if (facingValue && facingValue.toUpperCase().includes('RIGHT')) {
-        frames = [29, 5, 1, 9, 25, 17];
-      }
-
-      // Add new frames
-      frames.forEach(frameNumber => {
-        const frameElement = document.createElement('cylindo-360-frame');
-        frameElement.setAttribute('frame', frameNumber.toString());
-        cylindo360.appendChild(frameElement);
-      });
-
-      console.log('🔄 Updated Cylindo frames for facing:', facingValue, 'Frames:', frames);
-    }
-let configString2 = null
+    let customConfigString = null
     // ===== LISTEN FOR CUSTOM SWATCH CHANGES =====
     document.addEventListener('customSwatchesChanged', function(event) {
       console.log('📢 Received customSwatchesChanged event:', event.detail);
@@ -147,13 +98,7 @@ let configString2 = null
       
       // Update configuration
       if (configString) {
-        configString2 = configString;
-        updateCylindoConfiguration(configString);
-      }
-      
-      // Update frames if facing changed
-      if (facingValue) {
-        // updateCylindoFrames(facingValue);
+        customConfigString = configString;
       }
     });
 
@@ -163,44 +108,50 @@ let configString2 = null
       if (!variantInput) return;
       
       const updateCylindo = () => {
-        console.log("aca", configString2)
-        const variantId = variantInput.value;
-        const variantData = {{ product.variants | json }}.find(v => v.id == variantId);
-        const extraData = window.variantExtraData?.[variantId];
-
         const viewer = document.getElementById("cylindo-viewer");
-        const cylindoKeyMap = {
-          COLOR: "color",
-          FACING: "facing",
-          ARM_STYLE: "arm_style"
-        };
 
-        let configParts = [];
-
-        for (let i = 1; i <= 3; i++) {
-          const optionValue = variantData[`option${i}`];
-          if (!optionValue) continue;
-
-          const matchedKey = Object.keys(extraData).find(
-            key => typeof extraData[key] === "string" && extraData[key].toUpperCase() === optionValue.toUpperCase()
-          );
-
-          if (matchedKey) {
-            const cylindoKey = cylindoKeyMap[matchedKey] || matchedKey.toLowerCase();
-            let value;
-
-            if (matchedKey === "COLOR" && extraData.CYLINDO_MATERIAL_CD) {
-              value = extraData.CYLINDO_MATERIAL_CD;
-            } else {
-              value = extraData[matchedKey];
+        let configString = null;
+        if (customConfigString) {
+          configString = customConfigString;
+        } else {
+          const variantId = variantInput.value;
+          const variantData = {{ product.variants | json }}.find(v => v.id == variantId);
+          const extraData = window.variantExtraData?.[variantId];
+  
+          const cylindoKeyMap = {
+            COLOR: "color",
+            FACING: "facing",
+            ARM_STYLE: "arm_style"
+          };
+  
+          let configParts = [];
+  
+          for (let i = 1; i <= 3; i++) {
+            const optionValue = variantData[`option${i}`];
+            if (!optionValue) continue;
+  
+            const matchedKey = Object.keys(extraData).find(
+              key => typeof extraData[key] === "string" && extraData[key].toUpperCase() === optionValue.toUpperCase()
+            );
+  
+            if (matchedKey) {
+              const cylindoKey = cylindoKeyMap[matchedKey] || matchedKey.toLowerCase();
+              let value;
+  
+              if (matchedKey === "COLOR" && extraData.CYLINDO_MATERIAL_CD) {
+                value = extraData.CYLINDO_MATERIAL_CD;
+              } else {
+                value = extraData[matchedKey];
+              }
+  
+              configParts.push(`${cylindoKey}:${value}`);
             }
-
-            configParts.push(`${cylindoKey}:${value}`);
           }
+  
+          configString = configParts.join(",");
         }
-
-        const configString = configParts.join(",");
-        viewer.setAttribute("configuration", configString2);
+        
+        viewer.setAttribute("configuration", configString);
       };
 
       // Run once

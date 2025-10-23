@@ -35,7 +35,7 @@
     console.log('inventory:', inventorySwatches);
 
      function buildCylindoConfig(selectedSwatchesFullData) {
-      const cylindoKeyMap = {
+      const keyMap = {
         COLOR: "color",
         ACCENT_COLOR: "accent_color",
         ACCENT_COLOR2: "accent_color2",
@@ -50,22 +50,22 @@
 
       selectedSwatchesFullData.forEach(swatch => {
         const optionName = swatch.OPTION_NAME;
-        const cylindoKey = cylindoKeyMap[optionName] || optionName.toLowerCase();
-        let cylindoKeyFixed = cylindoKey
-        if (cylindoKey == "body_color") {
-          cylindoKeyFixed = "color"
+        const key = keyMap[optionName] || optionName.toLowerCase();
+        let cylindoKey = key
+        
+        if (key == "body_color") {
+          cylindoKey = "color"
         }
- if (cylindoKey == "accent_color") {
-          cylindoKeyFixed = "accent_pillow"
+        if (key == "accent_color") {
+          cylindoKey = "accent_pillow"
         }
-
 
         
         // Use CYLINDO_MATERIAL_CD if available, otherwise use OPTN_VAL_EDI_CODE
         const value = swatch.CYLINDO_MATERIAL_CD || swatch.OPTN_VAL_EDI_CODE;
         
         if (value) {
-          configParts.push(`${cylindoKeyFixed}:${value}`);
+          configParts.push(`${cylindoKey}:${value}`);
         }
 
         // Capture facing value for frame updates
@@ -113,82 +113,6 @@
       transform: translateX(-50%);
     `;
     document.body.appendChild(tooltip);
-
-    // NOVA FUNÇÃO: Atualizar Cylindo Viewer com dados de swatches customizados
-    function updateCylindoFromSwatches(selectedSwatchesFullData) {
-      const viewer = document.getElementById("cylindo-viewer");
-      
-      if (!viewer) {
-        console.warn('Cylindo viewer not found');
-        return;
-      }
-
-      // Mapeamento de propriedades para configuração Cylindo
-      const cylindoKeyMap = {
-        COLOR: "color",
-        ACCENT_COLOR: "accent_color",
-        ACCENT_COLOR2: "accent_color2",
-        FACING: "facing",
-        ARM_STYLE: "arm_style",
-        LEG_STYLE: "leg_style",
-        CUSHION_STYLE: "cushion_style"
-      };
-
-      let configParts = [];
-
-      // Processar cada swatch selecionado
-      selectedSwatchesFullData.forEach(swatch => {
-        const optionName = swatch.OPTION_NAME;
-        const cylindoKey = cylindoKeyMap[optionName] || optionName.toLowerCase();
-        
-        // Usar CYLINDO_MATERIAL_CD se disponível, caso contrário usar OPTN_VAL_EDI_CODE
-        const value = swatch.CYLINDO_MATERIAL_CD || swatch.OPTN_VAL_EDI_CODE;
-        
-        if (value) {
-          configParts.push(`${cylindoKey}:${value}`);
-        }
-      });
-
-      const configString = configParts.join(",");
-      console.log("Cylindo config from swatches:", configString);
-      
-      viewer.setAttribute("configuration", configString);
-
-      // NOVO: Atualizar frames se FACING for alterado
-      const facingSwatch = selectedSwatchesFullData.find(s => s.OPTION_NAME === 'FACING');
-      if (facingSwatch) {
-        updateCylindoFrames(facingSwatch.OPTN_VALUE || facingSwatch.OPTN_VAL_EDI_CODE);
-      }
-    }
-
-    // NOVA FUNÇÃO: Atualizar frames do Cylindo baseado em FACING
-    function updateCylindoFrames(facingValue) {
-      const viewer = document.getElementById("cylindo-viewer");
-      if (!viewer) return;
-
-      const cylindo360 = viewer.querySelector('cylindo-360');
-      if (!cylindo360) return;
-
-      // Remover frames existentes
-      const existingFrames = cylindo360.querySelectorAll('cylindo-360-frame');
-      existingFrames.forEach(frame => frame.remove());
-
-      // Definir frames baseado em FACING
-      let frames = [5, 29, 1, 9, 25, 17]; // Default (Left)
-      
-      if (facingValue && facingValue.toUpperCase() === 'RIGHT') {
-        frames = [29, 5, 1, 9, 25, 17];
-      }
-
-      // Adicionar novos frames
-      frames.forEach(frameNumber => {
-        const frameElement = document.createElement('cylindo-360-frame');
-        frameElement.setAttribute('frame', frameNumber.toString());
-        cylindo360.appendChild(frameElement);
-      });
-
-      console.log('Updated Cylindo frames for facing:', facingValue, 'Frames:', frames);
-    }
 
     // Função para renderizar os grupos de swatches
     function renderSwatchGroups(swatches, container) {
@@ -567,6 +491,9 @@
         productForm.dataset.customSwatchListenerAdded = 'true';
       }
     }
+
+    // Log todos os inputs do formulário
+    const allInputs = Array.from(productForm.querySelectorAll('input'));
 
     // Função para restaurar seleções da URL ao carregar a página
     function restoreSelectionsFromURL(container) {
