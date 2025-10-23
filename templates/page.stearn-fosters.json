@@ -111,6 +111,32 @@
         "card_padding": 20
       }
     },
+    "1761242301564e935a": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_d44c711_UwCmaj": {
+          "type": "ai_gen_block_d44c711",
+          "settings": {
+            "video_url": "https://morfurniture.canto.com/direct/video/h1oeg6b0fl35d7g3vr1dilt67e/QfkeV1ZVEdsxAkzm8TJHPdSo72Y/play",
+            "muted": true,
+            "show_controls": false,
+            "show_mute_button": true,
+            "max_width": 1200,
+            "aspect_ratio": "56.25",
+            "object_fit": "cover",
+            "border_radius": 0,
+            "show_overlay": false,
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_d44c711_UwCmaj"
+      ],
+      "settings": {}
+    },
     "brand_image_with_text_bjJHrY": {
       "type": "brand-image-with-text",
       "blocks": {
@@ -170,32 +196,6 @@
         "padding_bottom_m": 20,
         "inline_padding_m": false
       }
-    },
-    "1761242301564e935a": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_d44c711_UwCmaj": {
-          "type": "ai_gen_block_d44c711",
-          "settings": {
-            "video_url": "https://morfurniture.canto.com/direct/video/h1oeg6b0fl35d7g3vr1dilt67e/QfkeV1ZVEdsxAkzm8TJHPdSo72Y/play",
-            "muted": true,
-            "show_controls": false,
-            "show_mute_button": true,
-            "max_width": 1200,
-            "aspect_ratio": "56.25",
-            "object_fit": "cover",
-            "border_radius": 0,
-            "show_overlay": false,
-            "overlay_color": "#000000",
-            "overlay_opacity": 30
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_d44c711_UwCmaj"
-      ],
-      "settings": {}
     },
     "brand_review_slider_7gaFGE": {
       "type": "brand-review-slider",
@@ -297,8 +297,8 @@
     "main",
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
-    "brand_image_with_text_bjJHrY",
     "1761242301564e935a",
+    "brand_image_with_text_bjJHrY",
     "brand_review_slider_7gaFGE",
     "brand_description_TPQ3Hr"
   ]
