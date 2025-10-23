@@ -18,48 +18,6 @@
         "padding_bottom": 28
       }
     },
-    "image_banner_JbWtrB": {
-      "type": "image-banner",
-      "blocks": {
-        "heading_BLWFFT": {
-          "type": "heading",
-          "settings": {
-            "heading": "Sherwood Bedding",
-            "heading_size": "h1"
-          }
-        },
-        "text_tkKLFw": {
-          "type": "text",
-          "settings": {
-            "text": "WHERE SLEEP TAKES CENTER STAGE",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "heading_BLWFFT",
-        "text_tkKLFw"
-      ],
-      "name": "t:sections.image-banner.presets.name",
-      "settings": {
-        "image": "shopify://shop_images/Sherwood_Bedding.png",
-        "image_mobile": "shopify://shop_images/Sherwood_Bedding.png",
-        "image_overlay_opacity": 0,
-        "image_height": "small",
-        "image_behavior": "none",
-        "desktop_content_position": "middle-center",
-        "desktop_content_alignment": "center",
-        "show_text_box": true,
-        "background_opacity": 1,
-        "color_scheme": "",
-        "mobile_text_color": "",
-        "mobile_text_container_color": "",
-        "stack_images_on_mobile": true,
-        "mobile_content_alignment": "center",
-        "show_text_below": true,
-        "mobile_container": true
-      }
-    },
     "brand_page_banner_94iRHK": {
       "type": "brand-page-banner",
       "blocks": {
@@ -490,7 +448,6 @@
   },
   "order": [
     "main",
-    "image_banner_JbWtrB",
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
     "brand_image_with_text_qjikeL",
