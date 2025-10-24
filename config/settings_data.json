@@ -158,6 +158,18 @@
         "type": "shopify://apps/s-store-locator/blocks/embed-app/e7003487-cc51-4321-9488-2c47c07a5b17",
         "disabled": false,
         "settings": {}
+      },
+      "13642770171112532620": {
+        "type": "shopify://apps/ab-tasty/blocks/abtasty-tag/50439cd8-89e0-4240-838a-2948c07c763d",
+        "disabled": false,
+        "settings": {
+          "abtasty_identifier": "92770cd2313eaabb8a5c4a7fc936903b",
+          "abtasty_flagship_enabled": false,
+          "abtasty_flagship_environment_id": "",
+          "abtasty_flagship_visitor_id_storage_method": "localStorage",
+          "abtasty_sync_tag": true,
+          "abtasty_should_handle_subdomain": true
+        }
       }
     },
     "color_schemes": {
