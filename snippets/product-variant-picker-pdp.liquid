@@ -631,6 +631,7 @@
           %}
         </fieldset>
       {%- elsif picker_type == 'button' -%}
+        {% if product.variants.size > 1 %}
         <fieldset class="js product-form__input product-form__input--pill">
           <legend class="form__label">
             <span class="form__label--title">{{ front_end_name }}:</span>
@@ -645,6 +646,7 @@
             , picker_type: picker_type
           %}
         </fieldset>
+        {% endif %}
       {%- else -%}
         <div class="product-form__input product-form__input--dropdown">
           <label class="form__label" for="Option-{{ section.id }}-{{ forloop.index0 }}">
