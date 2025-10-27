@@ -29,6 +29,23 @@ class StoreLocatorDrawer extends HTMLElement {
     this.bindZipCodeSearch()
     this.bindDrawerEvent.bind(this)();
     this.getCurrentPosition();
+
+    this.getCurrentStore();
+    this.renderCurrentStore();
+  }
+
+  getCurrentStore() {
+    const storedStore = localStorage.getItem('myStore');
+    if (storedStore) {
+      try {
+        this.currentStore = JSON.parse(storedStore);
+      } catch (e) {
+        console.error('error parsing stored store', e);
+        this.currentStore = {};
+      }
+    } else {
+      this.currentStore = {};
+    }
   }
 
   getCurrentPosition() {
@@ -268,7 +285,7 @@ class StoreLocatorDrawer extends HTMLElement {
         </div>
         <div class="store-locator-main__actions">
             <button class="button" type="button">Store Info</button>
-            <set-my-store-button data-store-name="${store['store-name']}">
+            <set-my-store-button>
               <span >Set as My Store</span>
             </set-my-store-button>
         </div>
@@ -287,6 +304,19 @@ class StoreLocatorDrawer extends HTMLElement {
     } else {
       addLoadingWrapper.classList.remove('loading');
     }
+  }
+
+  renderCurrentStore() {
+    const currentStoreInfoDom = document.querySelector('.store-locator__my-store-info')
+
+    if (!currentStoreInfoDom) return;
+    const currentStoreNameDom = currentStoreInfoDom.querySelector('.selected-store span');
+    if (!currentStoreNameDom) return;
+    currentStoreNameDom.textContent = this.currentStore['store-name'] || '';
+
+    const currentStoreZipcodeDom = currentStoreInfoDom.querySelector('.selected-zipcode span');
+    if (!currentStoreZipcodeDom) return;
+    currentStoreZipcodeDom.textContent = this.currentStore['zip-cd'] || '';
   }
 
 }
