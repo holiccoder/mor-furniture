@@ -3243,7 +3243,7 @@ class StorePrice extends HTMLElement {
     if (!storesPriceDom) return
 
     const storesPriceString = storesPriceDom.textContent;
-    console.log('storesPriceString', storesPriceString)
+    // console.log('storesPriceString', storesPriceString)
     try {
       this.storesPrice = JSON.parse(storesPriceString);
     } catch (e) {
