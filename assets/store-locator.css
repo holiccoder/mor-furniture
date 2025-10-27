@@ -273,9 +273,11 @@
     color: #999;
 }
 
-.store-locator-main__actions a {
+.store-locator-main__actions set-my-store-button span {
     color: var(--Color, #434341);
     line-height: 32px;
+    cursor: pointer;
+    text-decoration: underline;
 }
 
 .store-locator-side {
