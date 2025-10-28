@@ -1,6 +1,211 @@
+{% doc %}
+  @prompt
+    Create a hero video section that only displays on mobile devices, autoplays the video, and includes a field where the merchant can paste a video URL to connect their video. The video should be muted for autoplay compatibility and loop continuously.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-mobile-hero-video-{{ ai_gen_id }} {
+    display: none;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-mobile-hero-video-{{ ai_gen_id }} {
+      display: block;
+    }
+  }
+
+  .ai-mobile-hero-video-wrapper-{{ ai_gen_id }} {
+    position: relative;
+    width: 100%;
+    padding-bottom: {{ block.settings.aspect_ratio }}%;
+    background-color: {{ block.settings.background_color }};
+  }
+
+  .ai-mobile-hero-video-iframe-{{ ai_gen_id }} {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  .ai-mobile-hero-video-placeholder-{{ ai_gen_id }} {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f4f4;
+  }
+
+  .ai-mobile-hero-video-empty-state-{{ ai_gen_id }} {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 20px;
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+    pointer-events: none;
+  }
+
+  .ai-mobile-hero-video-placeholder-{{ ai_gen_id }} svg {
+    width: 100%;
+    height: 100%;
+    max-width: 300px;
+    max-height: 300px;
+  }
+{% endstyle %}
+
+<mobile-hero-video-{{ ai_gen_id }}
+  class="ai-mobile-hero-video-{{ ai_gen_id }}"
+  {{ block.shopify_attributes }}
+>
+  <div class="ai-mobile-hero-video-wrapper-{{ ai_gen_id }}">
+    {% if block.settings.video_url != blank %}
+      <iframe
+        class="ai-mobile-hero-video-iframe-{{ ai_gen_id }}"
+        src=""
+        data-video-url="{{ block.settings.video_url }}"
+        allow="autoplay; encrypted-media"
+        allowfullscreen
+        loading="lazy"
+      ></iframe>
+    {% else %}
+      <div class="ai-mobile-hero-video-placeholder-{{ ai_gen_id }}">
+        {{ 'hero-apparel-1' | placeholder_svg_tag }}
+        <div class="ai-mobile-hero-video-empty-state-{{ ai_gen_id }}">
+          Next, add a video URL
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</mobile-hero-video-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class MobileHeroVideo{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+      }
+
+      connectedCallback() {
+        this.iframe = this.querySelector('.ai-mobile-hero-video-iframe-{{ ai_gen_id }}');
+        if (this.iframe) {
+          this.setupVideo();
+        }
+      }
+
+      setupVideo() {
+        const videoUrl = this.iframe.dataset.videoUrl;
+        if (!videoUrl) return;
+
+        const embedUrl = this.getEmbedUrl(videoUrl);
+        if (embedUrl) {
+          this.iframe.src = embedUrl;
+        }
+      }
+
+      getEmbedUrl(url) {
+        let videoId = '';
+        let platform = '';
+
+        if (url.includes('youtube.com') || url.includes('youtu.be')) {
+          platform = 'youtube';
+          if (url.includes('youtu.be/')) {
+            videoId = url.split('youtu.be/')[1].split('?')[0];
+          } else if (url.includes('watch?v=')) {
+            videoId = url.split('watch?v=')[1].split('&')[0];
+          } else if (url.includes('embed/')) {
+            videoId = url.split('embed/')[1].split('?')[0];
+          }
+          if (videoId) {
+            return `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1&loop=1&playlist=${videoId}&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1`;
+          }
+        } else if (url.includes('vimeo.com')) {
+          platform = 'vimeo';
+          const matches = url.match(/vimeo\.com\/(\d+)/);
+          if (matches && matches[1]) {
+            videoId = matches[1];
+            return `https://player.vimeo.com/video/${videoId}?autoplay=1&muted=1&loop=1&background=1&controls=0`;
+          }
+        }
+
+        return url;
+      }
+    }
+
+    customElements.define('mobile-hero-video-{{ ai_gen_id }}', MobileHeroVideo{{ ai_gen_id }});
+  })();
+</script>
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Mobile hero video",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Video"
+    },
+    {
+      "type": "text",
+      "id": "video_url",
+      "label": "Video URL",
+      "info": "Paste a YouTube or Vimeo video URL"
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "select",
+      "id": "aspect_ratio",
+      "label": "Aspect ratio",
+      "options": [
+        {
+          "value": "56.25",
+          "label": "16:9"
+        },
+        {
+          "value": "75",
+          "label": "4:3"
+        },
+        {
+          "value": "100",
+          "label": "1:1"
+        },
+        {
+          "value": "125",
+          "label": "4:5"
+        },
+        {
+          "value": "177.78",
+          "label": "9:16"
+        }
+      ],
+      "default": "177.78"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#000000"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Mobile hero video"
+    }
+  ]
+}
 {% endschema %}
