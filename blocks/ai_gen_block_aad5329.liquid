@@ -1,0 +1,168 @@
+{% doc %}
+  @prompt
+    heading that is centered text
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-centered-heading-{{ ai_gen_id }} {
+    text-align: center;
+    margin: 0;
+    padding: {{ block.settings.padding_top }}px 20px {{ block.settings.padding_bottom }}px;
+    color: {{ block.settings.text_color }};
+    font-size: {{ block.settings.font_size }}px;
+    font-weight: {{ block.settings.font_weight }};
+    line-height: 1.2;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-centered-heading-{{ ai_gen_id }} {
+      font-size: calc({{ block.settings.font_size }}px * 0.8);
+    }
+  }
+{% endstyle %}
+
+<div {{ block.shopify_attributes }}>
+  {% if block.settings.heading_text != blank %}
+    {% if block.settings.heading_tag == 'h1' %}
+      <h1 class="ai-centered-heading-{{ ai_gen_id }}">{{ block.settings.heading_text }}</h1>
+    {% elsif block.settings.heading_tag == 'h2' %}
+      <h2 class="ai-centered-heading-{{ ai_gen_id }}">{{ block.settings.heading_text }}</h2>
+    {% elsif block.settings.heading_tag == 'h3' %}
+      <h3 class="ai-centered-heading-{{ ai_gen_id }}">{{ block.settings.heading_text }}</h3>
+    {% elsif block.settings.heading_tag == 'h4' %}
+      <h4 class="ai-centered-heading-{{ ai_gen_id }}">{{ block.settings.heading_text }}</h4>
+    {% elsif block.settings.heading_tag == 'h5' %}
+      <h5 class="ai-centered-heading-{{ ai_gen_id }}">{{ block.settings.heading_text }}</h5>
+    {% else %}
+      <h6 class="ai-centered-heading-{{ ai_gen_id }}">{{ block.settings.heading_text }}</h6>
+    {% endif %}
+  {% else %}
+    <h2 class="ai-centered-heading-{{ ai_gen_id }}" style="color: #999; font-style: italic;">
+      Add your heading text
+    </h2>
+  {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "Centered heading",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading_text",
+      "label": "Heading text",
+      "default": "Your heading here"
+    },
+    {
+      "type": "select",
+      "id": "heading_tag",
+      "label": "Heading tag",
+      "options": [
+        {
+          "value": "h1",
+          "label": "H1"
+        },
+        {
+          "value": "h2",
+          "label": "H2"
+        },
+        {
+          "value": "h3",
+          "label": "H3"
+        },
+        {
+          "value": "h4",
+          "label": "H4"
+        },
+        {
+          "value": "h5",
+          "label": "H5"
+        },
+        {
+          "value": "h6",
+          "label": "H6"
+        }
+      ],
+      "default": "h2"
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "range",
+      "id": "font_size",
+      "min": 16,
+      "max": 80,
+      "step": 2,
+      "unit": "px",
+      "label": "Font size",
+      "default": 32
+    },
+    {
+      "type": "select",
+      "id": "font_weight",
+      "label": "Font weight",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light"
+        },
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        },
+        {
+          "value": "600",
+          "label": "Semi-bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        }
+      ],
+      "default": "700"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#2b2b2b"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 40
+    }
+  ],
+  "presets": [
+    {
+      "name": "Centered heading"
+    }
+  ]
+}
+{% endschema %}

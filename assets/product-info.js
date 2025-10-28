@@ -187,6 +187,28 @@ if (!customElements.get('product-info')) {
         }
       }
 
+      updateMediaViaSkuFromAlt(html) {
+        const media360 = document.querySelector('cylindo-viewer')
+        if (!media360) {
+          const mediaWrapper = html.querySelector('.product__media-wrapper')
+          console.log('mediaWrapper', mediaWrapper);
+          if (mediaWrapper) {
+            HTMLUpdateUtility.viewTransition(this.querySelector('.product__media-wrapper'), mediaWrapper, this.preProcessHtmlCallbacks);
+          }
+        }
+      }
+
+      updateDescription(html) {
+        const descriptionSource = html.querySelector('.product__description');
+        const descriptionDestinations = this.querySelectorAll('.product__description');
+
+        descriptionDestinations.forEach((descriptionDestination) => {
+          if (descriptionSource && descriptionDestination) {
+            descriptionDestination.innerHTML = descriptionSource.innerHTML;
+          }
+        });
+      }
+
       handleUpdateProductInfo(productUrl) {
         return (html) => {
           const variant = this.getSelectedVariant(html);
@@ -201,7 +223,11 @@ if (!customElements.get('product-info')) {
             return;
           }
 
-          this.updateMedia(html, variant?.featured_media?.id);
+          // replace this function
+          // this.updateMedia(html, variant?.featured_media?.id);
+          // filter product media alt via variant sku
+          this.updateMediaViaSkuFromAlt(html)
+          this.updateDescription(html);
 
           const updateSourceFromDestination = (id, shouldHide = (source) => false) => {
             const source = html.getElementById(`${id}-${this.sectionId}`);
@@ -226,7 +252,7 @@ if (!customElements.get('product-info')) {
             html.getElementById(`ProductSubmitButton-${this.sectionId}`)?.hasAttribute('disabled') ?? true,
             window.variantStrings.soldOut
           );
-
+          console.log('Product information updated', html);
           publish(PUB_SUB_EVENTS.variantChange, {
             data: {
               sectionId: this.sectionId,

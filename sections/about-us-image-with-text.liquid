@@ -27,14 +27,14 @@
 
   .about-us-image-with-text__content {
       flex: 1;
-      padding-left: 175px;
+      padding-left: 100px;
       padding-right: 0;
       box-sizing: border-box;
       max-width: 50%;
   }
   .flex-row-reverse .about-us-image-with-text__content {
     padding-left: 0;
-    padding-right: 175px;
+    padding-right: 100px;
   }
   .about-us-image-with-text__title {
     color: var(--2-2, #537075);
@@ -67,9 +67,9 @@
   .about-us-image-with-text__description:not(:last-child) {
     margin-bottom: 26px;
   }
-  .about-us-image-with-text__description p {
+  .about-us-image-with-text__description{
     margin: 0;
-    color: #616161;
+    color: var(--Color, #434341);
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -122,8 +122,9 @@
         padding: 0 29px;
         gap: 16px;
       }
-      .about-us-image-with-text__description p  {
+      .about-us-image-with-text__description {
         text-align: center;
+        font-size: 14px;
       }
   }
 {% endstyle %}

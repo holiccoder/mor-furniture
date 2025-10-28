@@ -1,0 +1,244 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "176123566337adc610": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_c9eb670_RLF9XE": {
+          "type": "ai_gen_block_c9eb670",
+          "settings": {
+            "video_url": "https://morfurniture.canto.com/direct/video/1qghevh04933b3nvfiie5ubd76/deni0SfBW7-KBKJUWdPUH3HbqEk/play",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "aspect_ratio": "56.25",
+            "border_radius": 0,
+            "background_color": "#000000",
+            "show_controls": true,
+            "control_bg_color": "#000000",
+            "control_icon_color": "#ffffff",
+            "control_opacity": 70
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_c9eb670_RLF9XE"
+      ],
+      "settings": {}
+    },
+    "17612376889c5e1f11": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_aad5329_3m4Yay": {
+          "type": "ai_gen_block_aad5329",
+          "settings": {
+            "heading_text": "Looking to refresh your space with something new? Mor Furniture can help!",
+            "heading_tag": "h2",
+            "font_size": 32,
+            "font_weight": "700",
+            "text_color": "#2b2b2b",
+            "padding_top": 40,
+            "padding_bottom": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_aad5329_3m4Yay"
+      ],
+      "settings": {}
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_with_text_RAEG4V": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_GbVDQP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Out with the old, in with the good! We’re excited to launch our <strong>Furniture Donation Program</strong>, giving you a simple, meaningful way to make room for something new — while helping others in need.</p><p>When you purchase new furniture with Mor, you now have the <strong>option to donate your gently used, good-condition pieces</strong>. We’ll coordinate pickup and ensure your furniture finds a second home through our trusted local charity partners.</p><p>✨ <strong>Why Donate?</strong></p><ul><li>Give back to your community<br/></li><li>Reduce landfill waste and promote sustainability<br/></li><li>Enjoy a seamless, stress-free replacement experience<br/></li></ul><p>Make your next home refresh one that gives back.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "text_GbVDQP"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Screenshot_2025-10-23_at_9.25.42_AM.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "multicolumn_gEbNE3": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_bGJzP3": {
+          "type": "column",
+          "settings": {
+            "title": "Step 1",
+            "text": "<p>Make a purchase of your new furntiure from any Mor Furniture Showroom!</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_9EmhHE": {
+          "type": "column",
+          "settings": {
+            "title": "Step 2",
+            "text": "<p>Submit pictures of your used furniture for donation approval to ensure that your furniture is still in good, clean and usable condition.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_YVgUxL": {
+          "type": "column",
+          "settings": {
+            "title": "Step 3",
+            "text": "<p>When approved, schedule the delivery of your new furniture and the pick up of your donated furniture. </p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_bGJzP3",
+        "column_9EmhHE",
+        "column_YVgUxL"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Donate your old furniture in 3 simple steps",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_QeCLC9": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_rcNepN": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Furniture Donation Requirements:  </strong>",
+            "heading_size": "h1"
+          }
+        },
+        "text_Hw3LPr": {
+          "type": "text",
+          "settings": {
+            "text": "<p></p><ul><li>Furniture must be in good, clean, repurposed condition. No rips, tears or stains of any kind.</li><li>Donation furniture must be the same type of furniture being purchased.</li></ul><p><strong>Example:</strong> We cannot pick up a bedroom set if the purchase is for a new living room set.</p><h2>How to submit your pictures for Furniture Donation approval:</h2><h5>• You must submit multiple clear photos of the item(s) you are trying to donate.<br/>• Text your photos to 866-466-7435.<br/>• Photos must be submitted no later than 1 PM the day after the purchase was made. Example: A guest who makes a purchase on Tuesday must submit their photos by 1 PM on Wednesday.</h5>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_rcNepN",
+        "text_Hw3LPr"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Screenshot_2025-10-23_at_10.46.34_AM.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "middle",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "1761238291e8c5f507": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_a95b34f_FqVqhg": {
+          "type": "ai_gen_block_a95b34f",
+          "settings": {
+            "heading": "",
+            "text": "<p><em>There is always a possibility that the non-profit donation center does not approve or authorize the donation. In this case, Mor Furniture will not be able to pickup your old furniture. It will also be the customer's responsibilty to ensure that the area/room for the new furniture is clear prior to the delivery of the new furniture.</em></p>",
+            "max_width": 800,
+            "spacing": 16,
+            "padding_top": 40,
+            "padding_bottom": 40,
+            "heading_size": 32,
+            "text_size": 16,
+            "text_color": "#2b2b2b",
+            "background_color": "#ffffff"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_a95b34f_FqVqhg"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "176123566337adc610",
+    "17612376889c5e1f11",
+    "main",
+    "image_with_text_RAEG4V",
+    "multicolumn_gEbNE3",
+    "image_with_text_QeCLC9",
+    "1761238291e8c5f507"
+  ]
+}

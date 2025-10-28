@@ -3232,3 +3232,59 @@ class RecentlyViewedProducts extends HTMLElement {
 }
 
 customElements.define('recently-viewed-products', RecentlyViewedProducts);
+
+class StorePrice extends HTMLElement {
+  constructor() {
+    super();
+  }
+
+  connectedCallback() {
+    const storesPriceDom = this.querySelector('script[data-store-price]');
+    if (!storesPriceDom) return
+
+    const storesPriceString = storesPriceDom.textContent;
+    // console.log('storesPriceString', storesPriceString)
+    try {
+      this.storesPrice = JSON.parse(storesPriceString);
+    } catch (e) {
+      this.storesPrice = null;
+    }
+
+    this.getCurrentStoreCode()
+    console.log('this.currentStoreCode', this.currentStoreCode)
+    if (this.storesPrice) {
+      this.renderPrice();
+      this.renderOriginalPrice();
+    }
+  }
+
+  formatPrice(value) {
+    if (!value) return '';
+    const moneyFormat = this.dataset.moneyFormat || '${{amount}}';
+    return moneyFormat.replace('{{amount}}', value);
+  }
+
+  renderPrice() {
+    const priceDom = this.querySelector('[data-store-price-value]');
+    if (priceDom && this.storesPrice[this.currentStoreCode]) {
+      priceDom.textContent = this.formatPrice(this.storesPrice[this.currentStoreCode].price || this.storesPrice[this.currentStoreCode].storePrice);
+    }
+  }
+
+  getCurrentStoreCode() {
+    const storeSelectString = localStorage.getItem('myStore')
+
+    if (!storeSelectString) return null;
+    const storeSelect = JSON.parse(storeSelectString);
+    this.currentStoreCode = storeSelect ? storeSelect['store-cd'] : '';
+  }
+
+  renderOriginalPrice() {
+    const originalPriceDom = this.querySelector('[data-store-original-price-value]');
+    if (originalPriceDom && this.storesPrice.original_price) {
+      originalPriceDom.textContent = this.storesPrice.original_price;
+    }
+  }
+}
+
+customElements.define('store-price', StorePrice);

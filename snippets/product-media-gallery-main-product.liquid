@@ -40,6 +40,19 @@
   elsif section.settings.media_size == 'small'
     assign media_width = 0.45
   endif
+
+
+  assign selected_variant = product.selected_or_first_available_variant
+  assign selected_variant_sku = selected_variant.sku
+  assign product_type = product.metafields.custom.product_extra_data_vendor_type
+
+  assign is_custom_order = false
+  assign is_not_custom_order = true
+  if product_type == 'CUSTOM ORDER'
+    assign is_custom_order = true
+    assign is_not_custom_order = false
+  endif
+  
 -%}
 
 <media-gallery
@@ -86,6 +99,11 @@
         </li>
       {%- endif -%}
       {%- for media in product.media -%}
+        {% liquid
+           assign media_alt = media.alt | default: '' 
+           assign media_sku = media_alt | split: ':' | first
+        %}
+
         {% if media_position >= limit
           or media_position >= 1
           and section.settings.hide_variants
@@ -95,6 +113,14 @@
         {% endif %}
 
         {%- unless media.id == product.selected_or_first_available_variant.featured_media.id -%}
+          {% liquid
+            if is_not_custom_order and media_sku == selected_variant_sku
+              assign not_custom_order_and_same_sku = true
+            else
+              assign not_custom_order_and_same_sku = false
+            endif
+          %}
+          {% if not_custom_order_and_same_sku or is_custom_order %}
           <li
             id="Slide-{{ section.id }}-{{ media.id }}"
             class="product__media-item grid__item slider__slide{% if single_media_visible %} product__media-item--single{% endif %}{% if product.selected_or_first_available_variant.featured_media == nil and forloop.index == 1 %} is-active{% endif %}{% if media.media_type != 'image' %} product__media-item--full{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}"
@@ -122,6 +148,7 @@
               lazy_load: lazy_load
             %}
           </li>
+          {% endif %}
         {%- endunless -%}
       {%- endfor -%}
     </ul>
@@ -259,7 +286,18 @@
           </li>
         {%- endif -%}
         {%- for media in product.media -%}
-          {%- unless media.id == product.selected_or_first_available_variant.featured_media.id -%}
+          {% liquid
+            assign media_alt = media.alt | default: '' 
+            assign media_sku = media_alt | split: ':' | first
+          %}
+          {% liquid
+            if is_not_custom_order and media_sku != selected_variant_sku
+              assign not_custom_order_and_different_sku = true
+            else
+              assign not_custom_order_and_different_sku = false
+            endif
+          %}
+          {%- unless media.id == product.selected_or_first_available_variant.featured_media.id or not_custom_order_and_different_sku -%}
             {%- liquid
               capture media_index
                 if media.media_type == 'model'

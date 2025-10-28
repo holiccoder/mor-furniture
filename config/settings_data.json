@@ -158,6 +158,23 @@
         "type": "shopify://apps/s-store-locator/blocks/embed-app/e7003487-cc51-4321-9488-2c47c07a5b17",
         "disabled": false,
         "settings": {}
+      },
+      "13642770171112532620": {
+        "type": "shopify://apps/ab-tasty/blocks/abtasty-tag/50439cd8-89e0-4240-838a-2948c07c763d",
+        "disabled": false,
+        "settings": {
+          "abtasty_identifier": "92770cd2313eaabb8a5c4a7fc936903b",
+          "abtasty_flagship_enabled": false,
+          "abtasty_flagship_environment_id": "",
+          "abtasty_flagship_visitor_id_storage_method": "localStorage",
+          "abtasty_sync_tag": true,
+          "abtasty_should_handle_subdomain": true
+        }
+      },
+      "855628211100114053": {
+        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
@@ -291,6 +308,17 @@
           "button_label": "#ffffff",
           "secondary_button_label": "#35454e",
           "shadow": "#35454e"
+        }
+      },
+      "scheme-1549178c-1f6e-4345-9a04-8d5ea89275e0": {
+        "settings": {
+          "background": "#537075",
+          "background_gradient": "",
+          "text": "#ffffff",
+          "button": "#35454e",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#35454e",
+          "shadow": "#434341"
         }
       }
     }

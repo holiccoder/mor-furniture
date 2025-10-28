@@ -43,14 +43,23 @@
         <a href="{{ section.settings.shop_all_url }}" class="collection-product-gallery__shop-all">Shop All</a>
       {% endif %}
     </div>
-    {% paginate collection.products by 12 %}
+    {% if collection %}
+      {% paginate collection.products by 12 %}
+        <div class="collection-product-gallery__grid">
+          {% for product in collection.products %}
+            {% render 'more-in-collection-card', product: product, open_modal: false %}
+          {% endfor %}
+        </div>
+        {% render 'pagination', paginate: paginate, anchor: '', class: 'custom-pagination' %}
+      {% endpaginate %}
+
+    {% elsif section.settings.custom_collection %}
       <div class="collection-product-gallery__grid">
-        {% for product in collection.products %}
+        {% for product in section.settings.custom_collection.products %}
           {% render 'more-in-collection-card', product: product, open_modal: false %}
         {% endfor %}
       </div>
-      {% render 'pagination', paginate: paginate, anchor: '', class: 'custom-pagination' %}
-    {% endpaginate %}
+    {% endif %}
   </div>
 </div>
 {% schema %}
@@ -73,6 +82,11 @@
       "type": "url",
       "id": "shop_all_url",
       "label": "Shop All URL"
+    },
+    {
+      "type": "collection",
+      "id": "custom_collection",
+      "label": "Custom Collection"
     }
   ],
   "presets": [

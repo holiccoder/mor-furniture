@@ -146,6 +146,16 @@
     "widget_discover_brands_xzQzxy": {
       "type": "widget-discover-brands",
       "blocks": {
+        "item_WWgKVm": {
+          "type": "item",
+          "name": "Sherwood",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Sherwood.jpg",
+            "brand_logo": "shopify://shop_images/sherwood-logo_10_9_2025_3_27_50_PM.jpg",
+            "url": ""
+          }
+        },
         "item_9w6HFN": {
           "type": "item",
           "name": "Sleep Mor",
@@ -193,12 +203,14 @@
         }
       },
       "block_order": [
+        "item_WWgKVm",
         "item_9w6HFN",
         "item_HaQqQG",
         "item_gYUmMD",
         "item_fNtzGg",
         "item_H9Rgnh"
       ],
+      "custom_css": [],
       "name": "Discover Brand",
       "settings": {
         "heading": "Shop Mattresses by Brand",

@@ -207,8 +207,8 @@
       "name": "New Collection Banner",
       "settings": {
         "full_width": true,
-        "image": "shopify://shop_images/image_12.png",
-        "image_mobile": "shopify://shop_images/image_12_1.png",
+        "image": "shopify://shop_images/CUSTOM_desktopbanner_3.jpg",
+        "image_mobile": "shopify://shop_images/CUSTOM_banner_mobile.jpg",
         "pc_height": 565,
         "mobile_height": 540,
         "show_overlay": true,

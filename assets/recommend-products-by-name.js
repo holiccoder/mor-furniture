@@ -11,8 +11,15 @@ class RecommendProductsByName extends HTMLElement {
         const itemTitle = item.querySelector('.card__heading a').innerText;
         const price = item.querySelector('.price__container').innerHTML;
 
-        item.querySelector('.card__media .media img').classList.add('more-in-collection__image');
-        const imgDom = item.querySelector('.card__media .media').innerHTML;
+        const mediaEl = item.querySelector('.card__media .media');
+        const imgEl = item.querySelector('.card__media .media img');
+        let imgDom = '';
+        if (imgEl) {
+            imgEl.classList.add('more-in-collection__image');
+        }
+        if (mediaEl) {
+            imgDom = mediaEl.innerHTML;
+        }
 
         const link = item.querySelector('.card__heading a').href;
         const whishDom = item.querySelector('.wishlist-badge').innerHTML;

@@ -298,30 +298,13 @@
         "subtext_color": "#0086b3"
       }
     },
-    "video_fEtVmD": {
-      "type": "video",
-      "name": "t:sections.video.presets.name",
-      "settings": {
-        "heading": "",
-        "heading_size": "h1",
-        "enable_video_looping": false,
-        "show_play_button": true,
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "cover_image": "shopify://shop_images/580_2x_f7f42f51-5200-435c-93a2-d10fafbe3b7f.png",
-        "description": "",
-        "full_width": true,
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "brand_image_with_text_rUJdBT": {
       "type": "brand-image-with-text",
       "blocks": {
         "heading_96pPwc": {
           "type": "heading",
           "settings": {
-            "heading": "Natural Brilliance",
+            "heading": "Quality Products Reduce Waste",
             "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
             "heading_font_size": 50,
             "heading_size": "h1"
@@ -330,37 +313,14 @@
         "text_4e98c7": {
           "type": "text",
           "settings": {
-            "text": "<h2>THE BUILD</h2><ul><li>Tencel™ stretch-knit fabric provides a cool, breathable cover by allowing air to flow freely while wicking away moisture.</li><li>This comforting, gel-infused foam layer, just below the cover, contours to your body for enhanced pressure relief.</li><li>The ultra-firm, high-density reactive support layer is designed to provide long-lasting support for your body throughout the life of the sleep system.</li><li>The ultra-firm, high-density reactive support layer is designed to provide long-lasting support for your body throughout the life of the sleep system.</li><li>A fusion of blended British wool, viscose, Egyptian cotton, kapok, alpaca, homegrown hemp, and mohair creates an unparalleled natural comfort layer.</li><li>The transitional Latex layer provides long-lasting support and dynamic cool comfort.</li><li>Gel memory foam that cradles your body, helps you sleep cool, relieves pressure points, and reduces tossing and turning.</li><li>The ultra-firm, high-density reactive support layer is designed to provide long-lasting support for your body throughout the life of the sleep system.</li><li>The zoned fabric-encased coil system with Quantum Edge steel border provides personalized comfort and a firm coil perimeter that allows you to sleep comfortably at the edge of your mattress.</li><li>Ultra-firm, high-density support foam layer is designed to provide long-lasting firm support for the sleep system.<br/></li></ul>",
+            "text": "<p>In an era of fringe manufacturing and disposable-quality mattresses, we are proud that every one of our hand-made mattresses are built to last, which translates into less disposing of mattresses. Not only are we building green-friendly products, these products are making an impact by being some of the most durable on the market!<br/></p>",
             "text_style": "body"
-          }
-        },
-        "button_dQKgtc": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop all",
-            "button_link": "shopify://collections/vendor-sherwood",
-            "button_style_secondary": false
-          }
-        },
-        "title_c33nne": {
-          "type": "title",
-          "settings": {
-            "title": "Quality Products Reduce Waste"
-          }
-        },
-        "sub_title_CwNaGE": {
-          "type": "sub_title",
-          "settings": {
-            "sub_title": "<p>In an era of fringe manufacturing and disposable-quality mattresses, we are proud that every one of our hand-made mattresses are built to last, which translates into less disposing of mattresses. Not only are we building green-friendly products, these products are making an impact by being some of the most durable on the market!</p>"
           }
         }
       },
       "block_order": [
         "heading_96pPwc",
-        "text_4e98c7",
-        "button_dQKgtc",
-        "title_c33nne",
-        "sub_title_CwNaGE"
+        "text_4e98c7"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
@@ -493,7 +453,6 @@
     "brand_image_with_text_qjikeL",
     "brand_image_with_text_Bmkaar",
     "brand_voted_product_XtFnwT",
-    "video_fEtVmD",
     "brand_image_with_text_rUJdBT",
     "brand_review_slider_7gaFGE",
     "brand_description_TPQ3Hr"

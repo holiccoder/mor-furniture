@@ -58,7 +58,12 @@
                       </div>
                       <div class="flex justify-between">
                         <div class="shop_best-product_price">
-                          <span class="currency">$</span>{{ card_product.price | money | replace: '$', '' }}
+                          <store-price data-money-format="{{ shop.money_format }}">
+                            {% assign selected_product = product.selected_or_first_available_variant %}
+                            <script type="application/json" data-store-price>{{ selected_product.metafields.custom.location_info | default: '' }}</script>
+                            <div data-store-price-value></div>
+                            <div data-store-original-price-value></div>
+                          </store-price>
                         </div>
                         <a class="shop_best-product_button" href="{{ card_product.url }}" title="shop now">
                           {{ 'icon-plus.svg' | inline_asset_content }}
