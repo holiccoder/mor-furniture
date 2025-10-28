@@ -157,6 +157,13 @@
             "collection": "accents-lamps-lighting",
             "collection_name": "Lighting & Decor"
           }
+        },
+        "collection_fmheVQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "itm_status-dropped",
+            "collection_name": "Clearance"
+          }
         }
       },
       "block_order": [
@@ -166,7 +173,8 @@
         "collection_g6YCWP",
         "collection_mBwiWT",
         "collection_ambi7Y",
-        "collection_QgCpcz"
+        "collection_QgCpcz",
+        "collection_fmheVQ"
       ],
       "name": "Header Collection",
       "settings": {}
