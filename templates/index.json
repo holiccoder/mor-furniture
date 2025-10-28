@@ -901,15 +901,6 @@
     "widget_blog_R7rLQY": {
       "type": "widget-blog",
       "blocks": {
-        "item_kTH39R": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
-            "title": "Living Room",
-            "description": "14 0utdoor Living Trends to Try in 2025",
-            "url": ""
-          }
-        },
         "item_WKTPVH": {
           "type": "item",
           "settings": {
@@ -917,6 +908,15 @@
             "title": "Designer Series: Lauren Saylor’s Journey to Curated Comfort",
             "description": "From fashion design to interiors, Lauren Saylor’s creative evolution is a testament to the power of following your passion.",
             "url": "shopify://blogs/designer-series"
+          }
+        },
+        "item_kTH39R": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
+            "title": "Living Room",
+            "description": "14 0utdoor Living Trends to Try in 2025",
+            "url": ""
           }
         },
         "item_UrAXDL": {
@@ -948,8 +948,8 @@
         }
       },
       "block_order": [
-        "item_kTH39R",
         "item_WKTPVH",
+        "item_kTH39R",
         "item_UrAXDL",
         "item_PRBQFL",
         "item_pRmDUD"
