@@ -79,12 +79,16 @@ class FacetFiltersFormIntermediate extends HTMLElement {
       }
     });
   }
-
   initShowControlEvent(){
-    this.querySelectorAll("[id^='Details-filter'],[id^='Details-Mobile-filter']").forEach((filter) => {
-      console.log(filter.querySelector(".filter-size-control"));
+    document.querySelector(".filter-aside").querySelectorAll("[id^='Details-filter'],[id^='Details-Mobile-filter']").forEach((filter) => {
       if(filter.querySelector(".filter-size-control")){
         filter.querySelector(".filter-size-control").addEventListener("click", () => {
+          filter.querySelectorAll("li").forEach(li => {
+            if (li.classList.contains("show-more-item")) {
+              li.classList.toggle("hidden");
+            }
+          });
+          
           if(filter.hasAttribute("show")){
             filter.removeAttribute("show");
           } else {
