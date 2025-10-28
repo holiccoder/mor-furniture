@@ -112,8 +112,8 @@
         "collection_zdcWby": {
           "type": "collection",
           "settings": {
-            "collection": "frontpage",
-            "collection_name": "New !"
+            "collection": "new",
+            "collection_name": "New Arrivals"
           }
         },
         "collection_AxqTQ7": {
