@@ -37,6 +37,25 @@
       "name": "Desktop Hero Video",
       "settings": {}
     },
+    "176167035788a686a3": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_e71e55a_FbmYrq": {
+          "type": "ai_gen_block_e71e55a",
+          "settings": {
+            "video_url": "https://morfurniture.canto.com/direct/video/6s64tpfh4p23h12u0o9emntn6j/Pf6p0LQk62Z4kKemppPJ_rqJt8o/play",
+            "aspect_ratio": "177.78",
+            "background_color": "#000000"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_e71e55a_FbmYrq"
+      ],
+      "name": "Mobile Banner Video",
+      "settings": {}
+    },
     "slideshow_y9E48k": {
       "type": "slideshow",
       "blocks": {
@@ -844,60 +863,6 @@
         "alignment": "center"
       }
     },
-    "image_banner_CxHXe8": {
-      "type": "image-banner",
-      "blocks": {
-        "heading_6wrCbt": {
-          "type": "heading",
-          "settings": {
-            "heading": "Guest Designer Series",
-            "heading_size": "h1"
-          }
-        },
-        "text_jFeiWK": {
-          "type": "text",
-          "settings": {
-            "text": "Discover the latest trends and styles from our local design partners.",
-            "text_style": "body"
-          }
-        },
-        "buttons_EnzFMX": {
-          "type": "buttons",
-          "settings": {
-            "button_label_1": "Read The Blog",
-            "button_link_1": "shopify://pages/store-locator",
-            "button_style_secondary_1": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_6wrCbt",
-        "text_jFeiWK",
-        "buttons_EnzFMX"
-      ],
-      "disabled": true,
-      "settings": {
-        "image": "shopify://shop_images/Designer_Series_67838826-72a8-426f-8ab6-4e932e094a85.jpg",
-        "image_mobile": "shopify://shop_images/designer_series_c586200c-1f12-4b96-9e19-86e3a9cc6a93.jpg",
-        "image_overlay_opacity": 0,
-        "image_height": "adapt",
-        "image_behavior": "none",
-        "desktop_content_position": "middle-center",
-        "desktop_content_alignment": "center",
-        "show_text_box": true,
-        "background_opacity": 0.5,
-        "color_scheme": "scheme-2",
-        "mobile_text_color": "",
-        "mobile_text_container_color": "",
-        "stack_images_on_mobile": true,
-        "mobile_content_alignment": "center",
-        "show_text_below": true,
-        "mobile_container": true
-      }
-    },
     "widget_blog_R7rLQY": {
       "type": "widget-blog",
       "blocks": {
@@ -1410,6 +1375,7 @@
   },
   "order": [
     "176039961886895859",
+    "176167035788a686a3",
     "slideshow_y9E48k",
     "upto_kr79wP",
     "widget_limited_sale_mGt7j4",
@@ -1424,7 +1390,6 @@
     "widget_discover_brands_fUiMXk",
     "widget_multicolumn_8MxtgN",
     "widget_more_options_Uww98C",
-    "image_banner_CxHXe8",
     "widget_blog_R7rLQY",
     "image_banner_FGgaNt",
     "image_banner_gr6KN7",
