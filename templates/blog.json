@@ -30,16 +30,16 @@
             "tag": ""
           }
         },
-        "blog_UWNKJU": {
+        "blog_c6byq3": {
           "type": "blog",
           "settings": {
-            "article": "news/test",
+            "article": "designer-series/what-is-mid-century-modern-furniture",
             "article_image": "shopify://shop_images/29278d029ac6a025f3b6a90b0c9aeb4be8b13d0f.jpg",
-            "subtitle": "Progressively incentivize cooperative systems through technically sound functionalities. The credibly productivate seamless data.",
+            "subtitle": "",
             "tag": ""
           }
         },
-        "blog_c6byq3": {
+        "blog_UWNKJU": {
           "type": "blog",
           "settings": {
             "article": "news/test",
@@ -51,8 +51,8 @@
       },
       "block_order": [
         "blog_WHwbpY",
-        "blog_UWNKJU",
-        "blog_c6byq3"
+        "blog_c6byq3",
+        "blog_UWNKJU"
       ],
       "name": "Latest Blogs",
       "settings": {
