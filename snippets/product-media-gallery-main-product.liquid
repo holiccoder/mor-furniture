@@ -44,6 +44,16 @@
 
   assign selected_variant = product.selected_or_first_available_variant
   assign selected_variant_sku = selected_variant.sku
+  assign product_type = selected_variant_sku.metafields.custom.product_extra_data_vendor_type
+
+  assign product_type = 'CUSTOM ORDER'
+  assign is_custom_order = false
+  assign is_not_custom_order = true
+  if product_type == 'CUSTOM ORDER'
+    assign is_custom_order = true
+    assign is_not_custom_order = false
+  endif
+  
 -%}
 
 <media-gallery
@@ -104,7 +114,14 @@
         {% endif %}
 
         {%- unless media.id == product.selected_or_first_available_variant.featured_media.id -%}
-          {% if  media_sku == selected_variant_sku %}
+          {% liquid
+            if is_not_custom_order and media_sku == selected_variant_sku
+              assign not_custom_order_and_same_sku = true
+            else
+              assign not_custom_order_and_same_sku = false
+            endif
+          %}
+          {% if not_custom_order_and_same_sku or is_custom_order %}
           <li
             id="Slide-{{ section.id }}-{{ media.id }}"
             class="product__media-item grid__item slider__slide{% if single_media_visible %} product__media-item--single{% endif %}{% if product.selected_or_first_available_variant.featured_media == nil and forloop.index == 1 %} is-active{% endif %}{% if media.media_type != 'image' %} product__media-item--full{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}"
@@ -274,7 +291,14 @@
             assign media_alt = media.alt | default: '' 
             assign media_sku = media_alt | split: ':' | first
           %}
-          {%- unless media.id == product.selected_or_first_available_variant.featured_media.id or media_sku != selected_variant_sku -%}
+          {% liquid
+            if is_not_custom_order and media_sku != selected_variant_sku
+              assign not_custom_order_and_different_sku = true
+            else
+              assign not_custom_order_and_different_sku = false
+            endif
+          %}
+          {%- unless media.id == product.selected_or_first_available_variant.featured_media.id or not_custom_order_and_different_sku -%}
             {%- liquid
               capture media_index
                 if media.media_type == 'model'
