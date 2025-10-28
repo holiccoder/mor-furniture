@@ -1,3 +1,8 @@
+{% liquid
+    assign selected_variant = product.selected_or_first_available_variant 
+    assign selected_variant_description = selected_variant.description | default: product.description
+%}
+
 <div class="product-below-media-info">
     <details>
         <summary>
@@ -6,8 +11,8 @@
                 {{ 'icon-caret.svg' | inline_asset_content }}
             </span>
         </summary>
-        <div class="product-below-media-info__content rte">
-          {{ product.description }}
+        <div class="product-below-media-info__content variant-description rte">
+          {{ selected_variant_description }}
         </div>
       </details>
 </div>

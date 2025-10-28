@@ -198,6 +198,17 @@ if (!customElements.get('product-info')) {
         }
       }
 
+      updateDescription(html) {
+        const descriptionSource = html.querySelector('.product__description');
+        const descriptionDestinations = this.querySelectorAll('.product__description');
+
+        descriptionDestinations.forEach((descriptionDestination) => {
+          if (descriptionSource && descriptionDestination) {
+            descriptionDestination.innerHTML = descriptionSource.innerHTML;
+          }
+        });
+      }
+
       handleUpdateProductInfo(productUrl) {
         return (html) => {
           const variant = this.getSelectedVariant(html);
@@ -216,6 +227,7 @@ if (!customElements.get('product-info')) {
           // this.updateMedia(html, variant?.featured_media?.id);
           // filter product media alt via variant sku
           this.updateMediaViaSkuFromAlt(html)
+          this.updateDescription(html);
 
           const updateSourceFromDestination = (id, shouldHide = (source) => false) => {
             const source = html.getElementById(`${id}-${this.sectionId}`);
