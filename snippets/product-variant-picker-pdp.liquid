@@ -34,6 +34,47 @@
     console.log('custom:', customSwatches);
     console.log('inventory:', inventorySwatches);
 
+    function buildCylindoConfig(selectedSwatchesFullData) {
+      const keyMap = {
+        COLOR: "color",
+        ACCENT_COLOR: "accent_color",
+        ACCENT_COLOR2: "accent_color2",
+        FACING: "facing",
+        ARM_STYLE: "arm_style",
+        LEG_STYLE: "leg_style",
+        CUSHION_STYLE: "cushion_style"
+      };
+      let configParts = [];
+      let facingValue = null;
+      selectedSwatchesFullData.forEach(swatch => {
+        const optionName = swatch.OPTION_NAME;
+        const key = keyMap[optionName] || optionName.toLowerCase();
+        let cylindoKey = key
+        
+        if (key == "body_color") {
+          cylindoKey = "color"
+        }
+        if (key == "accent_color") {
+          cylindoKey = "accent_pillow"
+        }
+        
+        // Use CYLINDO_MATERIAL_CD if available, otherwise use OPTN_VAL_EDI_CODE
+        const value = swatch.CYLINDO_MATERIAL_CD || swatch.OPTN_VAL_EDI_CODE;
+        
+        if (value) {
+          configParts.push(`${cylindoKey}:${value}`);
+        }
+        // Capture facing value for frame updates
+        if (optionName === 'FACING') {
+          facingValue = swatch.OPTN_VALUE || swatch.OPTN_VAL_EDI_CODE;
+        }
+      });
+      const configString = configParts.join(",");
+      console.log("Built Cylindo config:", configString);
+      
+      return { configString, facingValue };
+    }
+
     // Função para agrupar swatches por OPTION_NAME
     function groupSwatchesByOption(swatches) {
       const grouped = {};
@@ -314,6 +355,21 @@
           });
 
           console.log('Joaquin, look here:', selectedSwatchesFullData);
+
+          // BUILD CYLINDO CONFIG AND DISPATCH EVENT
+          const { configString, facingValue } = buildCylindoConfig(selectedSwatchesFullData);
+          
+          // Dispatch custom event for product-thumbnail.liquid to listen
+          const event = new CustomEvent('customSwatchesChanged', {
+            detail: {
+              selectedSwatchesFullData,
+              configString,
+              facingValue
+            },
+            bubbles: true
+          });
+          document.dispatchEvent(event);
+          console.log('🚀 Dispatched customSwatchesChanged event with config:', configString);
 
           // Atualizar URL com as seleções
           updateURLWithSelections(selectedOptions);
