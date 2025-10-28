@@ -910,6 +910,15 @@
             "url": ""
           }
         },
+        "item_WKTPVH": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Blog_Banner.jpg",
+            "title": "Designer Series: Lauren Saylor’s Journey to Curated Comfort",
+            "description": "From fashion design to interiors, Lauren Saylor’s creative evolution is a testament to the power of following your passion.",
+            "url": "shopify://blogs/designer-series"
+          }
+        },
         "item_UrAXDL": {
           "type": "item",
           "settings": {
@@ -940,6 +949,7 @@
       },
       "block_order": [
         "item_kTH39R",
+        "item_WKTPVH",
         "item_UrAXDL",
         "item_PRBQFL",
         "item_pRmDUD"
