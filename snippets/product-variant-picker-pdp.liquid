@@ -20,12 +20,36 @@
 
     const customSwatches = [];
     const inventorySwatches = [];
+    const nativeOptionSwatches = {}; // Swatches for native Shopify options
 
+    // First, identify which swatches correspond to native Shopify options
+    if (window.PEAK?.product?.options && window.PEAK?.product?.swatches) {
+      window.PEAK.product.options.forEach(optionName => {
+        // Find swatches with matching OPTION_NAME
+        const matchingSwatches = window.PEAK.product.swatches.filter(swatch => {
+          return swatch.OPTION_NAME &&
+                 swatch.OPTION_NAME.toLowerCase() === optionName.toLowerCase() &&
+                 swatch.VALUE_DISPLAY_TYPE === 'SWATCH';
+        });
+
+        if (matchingSwatches.length > 0) {
+          nativeOptionSwatches[optionName] = matchingSwatches;
+        }
+      });
+    }
+
+    // Now categorize swatches, excluding native options from custom swatches
     if (window.PEAK?.product?.swatches) {
       window.PEAK.product.swatches.forEach(s => {
-        if (s.SKU_TYPE === 'CUSTOM') {
+        // Check if this swatch belongs to a native option
+        const isNativeOption = s.OPTION_NAME && Object.keys(nativeOptionSwatches).some(
+          nativeOption => nativeOption.toLowerCase() === s.OPTION_NAME.toLowerCase()
+        );
+
+        if (s.SKU_TYPE === 'CUSTOM' && !isNativeOption) {
+          // Only add to customSwatches if it's NOT a native option
           customSwatches.push(s);
-        } else {
+        } else if (s.SKU_TYPE !== 'CUSTOM') {
           inventorySwatches.push(s);
         }
       });
@@ -33,6 +57,7 @@
 
     console.log('custom:', customSwatches);
     console.log('inventory:', inventorySwatches);
+    console.log('native option swatches:', nativeOptionSwatches);
 
     // Função para agrupar swatches por OPTION_NAME
     function groupSwatchesByOption(swatches) {
@@ -47,6 +72,68 @@
         }
       });
       return grouped;
+    }
+
+    // Function to get swatch value (OPTN_VALUE or fallback to ATTRIB_VALUE)
+    function getSwatchValue(swatch) {
+      return swatch.OPTN_VALUE || swatch.ATTRIB_VALUE || '';
+    }
+
+    // Function to save current custom swatch selections to sessionStorage
+    function saveCustomSwatchSelections() {
+      const customSwatchesContainer = document.querySelector('.js-custom-swatches');
+      if (!customSwatchesContainer) {
+        console.log('No custom swatches container to save from');
+        return;
+      }
+
+      const selections = {};
+      customSwatchesContainer.querySelectorAll('.swatch-option.selected').forEach(selected => {
+        const optionName = selected.dataset.optionName;
+        const optionValue = selected.dataset.optionValue;
+        const ediCode = selected.dataset.ediCode;
+
+        // Only save if it's actually a custom swatch (not a native option)
+        if (!nativeOptionSwatches[optionName]) {
+          selections[optionName] = {
+            value: optionValue,
+            ediCode: ediCode
+          };
+        }
+      });
+
+      sessionStorage.setItem('customSwatchSelections', JSON.stringify(selections));
+      console.log('Saved custom swatch selections (excluding native options):', selections);
+    }
+
+    // Function to restore custom swatch selections from sessionStorage
+    function restoreCustomSwatchSelections(container) {
+      const saved = sessionStorage.getItem('customSwatchSelections');
+      if (!saved) return false;
+
+      try {
+        const selections = JSON.parse(saved);
+        let foundAny = false;
+
+        Object.keys(selections).forEach(optionName => {
+          const selection = selections[optionName];
+          const button = container.querySelector(
+            `[data-option-name="${optionName}"][data-edi-code="${selection.ediCode}"], ` +
+            `[data-option-name="${optionName}"][data-option-value="${selection.value}"]`
+          );
+
+          if (button) {
+            button.click();
+            foundAny = true;
+          }
+        });
+
+        console.log('Restored custom swatch selections:', selections);
+        return foundAny;
+      } catch (e) {
+        console.error('Error restoring custom swatch selections:', e);
+        return false;
+      }
     }
 
     // Criar tooltip element
@@ -129,11 +216,12 @@
         `;
 
         options.forEach(swatch => {
+          const swatchValue = getSwatchValue(swatch);
           html += `
             <button
               class="swatch-option"
               data-option-name="${swatch.OPTION_NAME}"
-              data-option-value="${swatch.OPTN_VALUE}"
+              data-option-value="${swatchValue}"
               data-edi-code="${swatch.OPTN_VAL_EDI_CODE}"
               style="
                 width: 60px;
@@ -149,7 +237,7 @@
             >
               <img
                 src="${swatch.IMAGE_URL}"
-                alt="${swatch.OPTN_VALUE}"
+                alt="${swatchValue}"
                 style="
                   width: 100%;
                   height: 100%;
@@ -323,6 +411,9 @@
 
           // Atualizar o nome do swatch selecionado no título
           updateSelectedSwatchName(this);
+
+          // Save selections to sessionStorage
+          saveCustomSwatchSelections();
         });
 
         // Tooltip handlers
@@ -494,19 +585,302 @@
       });
     }
 
-    // Renderizar custom swatches
-    const customSwatchesContainer = document.querySelector('.js-custom-swatches');
-    
-    if (customSwatchesContainer && customSwatches.length > 0) {
+    // Function to render native option swatches
+    function renderNativeOptionSwatches(optionName, swatches, fieldset) {
+      if (!swatches || swatches.length === 0) {
+        return;
+      }
+
+      // Check if already rendered
+      if (fieldset.dataset.nativeSwatchesRendered === 'true') {
+        return;
+      }
+
+      // Hide the labels for radio buttons
+      const labels = fieldset.querySelectorAll('label');
+      labels.forEach(label => {
+        label.style.display = 'none';
+      });
+
+      // Create swatch container
+      const swatchContainer = document.createElement('div');
+      swatchContainer.className = 'native-swatch-container';
+      swatchContainer.style.cssText = `
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+        gap: 8px;
+        margin-top: 12px;
+      `;
+
+      // Remove duplicates by keeping only unique values
+      const uniqueSwatches = [];
+      const seenValues = new Set();
+
+      swatches.forEach(swatch => {
+        const swatchValue = getSwatchValue(swatch);
+        if (!seenValues.has(swatchValue)) {
+          seenValues.add(swatchValue);
+          uniqueSwatches.push(swatch);
+        }
+      });
+
+
+      // Sort swatches by VAL_SEQ
+      const sortedSwatches = [...uniqueSwatches].sort((a, b) => {
+        return (parseInt(a.VAL_SEQ) || 0) - (parseInt(b.VAL_SEQ) || 0);
+      });
+
+      sortedSwatches.forEach(swatch => {
+        const swatchValue = getSwatchValue(swatch);
+
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'native-swatch-option';
+        button.dataset.optionName = optionName;
+        button.dataset.optionValue = swatchValue;
+        button.style.cssText = `
+          width: 60px;
+          height: 60px;
+          padding: 0;
+          border: none;
+          background: #f5f5f5;
+          cursor: pointer;
+          transition: all 0.2s ease;
+          position: relative;
+          overflow: hidden;
+        `;
+
+        button.innerHTML = `
+          <img
+            src="${swatch.IMAGE_URL}"
+            alt="${swatchValue}"
+            style="
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              display: block;
+            "
+            loading="lazy"
+          />
+          <div class="swatch-option__overlay" style="
+            position: absolute;
+            inset: 0;
+            border: 3px solid transparent;
+            transition: all 0.2s ease;
+            pointer-events: none;
+          "></div>
+          <div class="swatch-option__check" style="
+            position: absolute;
+            top: 4px;
+            right: 4px;
+            width: 20px;
+            height: 20px;
+            background: #8b4513;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transform: scale(0.5);
+            transition: all 0.2s ease;
+            pointer-events: none;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+          ">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+              <path d="M10 3L4.5 8.5L2 6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        `;
+
+        // Click handler for native variant option - navigate to variant URL
+        button.addEventListener('click', function(e) {
+          e.preventDefault();
+
+          // Save custom swatches selections before navigating
+          saveCustomSwatchSelections();
+
+          // Find the corresponding hidden input to get the variant URL
+          const hiddenInput = fieldset.querySelector(`input[value="${swatchValue}"]`);
+
+          if (hiddenInput) {
+            // Get the variant URL from the data attribute
+            let variantUrl = hiddenInput.dataset.productUrl;
+
+            if (variantUrl) {
+              // Navigate to the variant URL - this will reload the page with the new variant
+              console.log('Navigating to variant:', variantUrl);
+              window.location.href = variantUrl;
+            } else {
+              // Fallback: build URL manually
+              const currentUrl = new URL(window.location.href);
+              const params = new URLSearchParams(currentUrl.search);
+
+              // Get the variant ID from the input's data attribute
+              const variantId = hiddenInput.dataset.optionValueId;
+
+              if (variantId) {
+                // Update or add variant parameter
+                params.set('variant', variantId);
+
+                // Navigate to new URL
+                const newUrl = `${currentUrl.pathname}?${params.toString()}`;
+                console.log('Navigating to:', newUrl);
+                window.location.href = newUrl;
+              } else {
+                console.error('Could not find variant URL or ID');
+              }
+            }
+          }
+        });
+
+        // Tooltip
+        button.addEventListener('mouseenter', function(e) {
+          tooltip.textContent = swatchValue;
+          tooltip.style.opacity = '1';
+          tooltip.style.left = e.clientX + 'px';
+          tooltip.style.top = (e.clientY - 40) + 'px';
+        });
+
+        button.addEventListener('mousemove', function(e) {
+          tooltip.style.left = e.clientX + 'px';
+          tooltip.style.top = (e.clientY - 40) + 'px';
+        });
+
+        button.addEventListener('mouseleave', function() {
+          tooltip.style.opacity = '0';
+        });
+
+        swatchContainer.appendChild(button);
+      });
+
+      // Mark this fieldset as having native swatches rendered BEFORE appending
+      fieldset.dataset.nativeSwatchesRendered = 'true';
+
+      fieldset.appendChild(swatchContainer);
+    }
+
+    // Function to initialize native option swatches
+    function initializeNativeOptionSwatches() {
+      console.log('🟢 === Starting native option swatch rendering ===');
+      console.log('Native options to render:', Object.keys(nativeOptionSwatches));
+
+      if (Object.keys(nativeOptionSwatches).length === 0) {
+        console.log('⚠️ No native option swatches to render');
+        return;
+      }
+
+      Object.keys(nativeOptionSwatches).forEach(optionName => {
+        const fieldsets = document.querySelectorAll('fieldset.product-form__input');
+        console.log(`🔍 Looking for fieldsets for option: "${optionName}", found ${fieldsets.length} fieldsets total`);
+
+        let foundMatch = false;
+
+        fieldsets.forEach((fieldset, index) => {
+          const legend = fieldset.querySelector('legend');
+          if (legend) {
+            const legendText = legend.textContent.trim();
+            const hasNativeContainer = fieldset.querySelector('.native-swatch-container');
+            const renderedFlag = fieldset.dataset.nativeSwatchesRendered;
+
+            console.log(`  Fieldset ${index}:`);
+            console.log(`    - Legend: "${legendText}"`);
+            console.log(`    - Has container: ${!!hasNativeContainer}`);
+            console.log(`    - Rendered flag: ${renderedFlag}`);
+            console.log(`    - Match check: "${legendText.toLowerCase()}" includes "${optionName.toLowerCase()}"?`, legendText.toLowerCase().includes(optionName.toLowerCase()));
+
+            // Check if this fieldset is for the current option
+            if (legendText.toLowerCase().includes(optionName.toLowerCase())) {
+              console.log(`✅ MATCH! Rendering swatches for option: ${optionName}`);
+              renderNativeOptionSwatches(optionName, nativeOptionSwatches[optionName], fieldset);
+              foundMatch = true;
+            }
+          }
+        });
+
+        if (!foundMatch) {
+          console.error(`❌ No matching fieldset found for option: ${optionName}`);
+        }
+      });
+
+      console.log('🟢 === Finished native option swatch rendering ===');
+    }
+
+    // Initialize native option swatches on page load
+    setTimeout(() => {
+      initializeNativeOptionSwatches();
+
+      // Set up global variant change listener on variant-selects element
+      const variantSelectsEl = document.querySelector('variant-selects');
+      if (variantSelectsEl) {
+        console.log('🎯 Setting up global variant change listener...');
+
+        // Listen for ANY change event bubbling up (Shopify may use different events)
+        variantSelectsEl.addEventListener('change', (e) => {
+          console.log('📢 Change event detected on variant-selects');
+          setTimeout(() => {
+            console.log('🔄 Re-initializing native swatches after change event...');
+            // Reset flags and containers
+            document.querySelectorAll('fieldset[data-native-swatches-rendered="true"]').forEach(fs => {
+              fs.dataset.nativeSwatchesRendered = 'false';
+              const container = fs.querySelector('.native-swatch-container');
+              if (container) container.remove();
+            });
+            initializeNativeOptionSwatches();
+          }, 400);
+        }, true); // Use capture phase
+
+        // Also try listening for custom events
+        ['variant:change', 'variantChange', 'VARIANT_CHANGE'].forEach(eventName => {
+          variantSelectsEl.addEventListener(eventName, () => {
+            console.log(`📢 ${eventName} event detected`);
+            setTimeout(() => {
+              console.log('🔄 Re-initializing native swatches after custom event...');
+              document.querySelectorAll('fieldset[data-native-swatches-rendered="true"]').forEach(fs => {
+                fs.dataset.nativeSwatchesRendered = 'false';
+                const container = fs.querySelector('.native-swatch-container');
+                if (container) container.remove();
+              });
+              initializeNativeOptionSwatches();
+            }, 400);
+          });
+        });
+
+        console.log('✅ Global variant change listener setup complete');
+      }
+    }, 200);
+
+    // Function to initialize custom swatches
+    function initializeCustomSwatches() {
+      const customSwatchesContainer = document.querySelector('.js-custom-swatches');
+
+      if (!customSwatchesContainer || customSwatches.length === 0) {
+        return;
+      }
+
+      // Check if already initialized to prevent duplicates
+      if (customSwatchesContainer.dataset.initialized === 'true' && customSwatchesContainer.innerHTML.trim() !== '') {
+        console.log('Custom swatches already initialized, skipping');
+        return;
+      }
+
+      console.log('Initializing custom swatches...');
+      customSwatchesContainer.dataset.initialized = 'true';
+
       renderSwatchGroups(customSwatches, customSwatchesContainer);
 
-      // Restaurar seleções da URL ou selecionar primeira opção de cada grupo
+      // Restaurar seleções: prioridade sessionStorage > URL > defaults
       setTimeout(() => {
-        const hasURLSelections = restoreSelectionsFromURL(customSwatchesContainer);
+        // Try to restore from sessionStorage first (from variant change)
+        const hasSessionSelections = restoreCustomSwatchSelections(customSwatchesContainer);
 
-        // Se não houver seleções na URL, selecionar primeira opção de cada grupo
-        if (!hasURLSelections) {
-          selectDefaultOptions(customSwatchesContainer);
+        if (!hasSessionSelections) {
+          // Try URL parameters
+          const hasURLSelections = restoreSelectionsFromURL(customSwatchesContainer);
+
+          // If neither, select defaults
+          if (!hasURLSelections) {
+            selectDefaultOptions(customSwatchesContainer);
+          }
         }
 
         // Garantir que as propriedades do formulário estejam atualizadas após seleção inicial
@@ -523,12 +897,103 @@
           }
 
           // Scroll para os itens selecionados se houver pré-seleção da URL
-          if (hasURLSelections) {
+          if (hasSessionSelections || hasURLSelections) {
             scrollToSelectedItems(customSwatchesContainer);
           }
         }, 50);
       }, 100);
     }
+
+    // Initialize custom swatches on page load
+    initializeCustomSwatches();
+
+    // Watch for variant changes that might re-render the section
+    const variantSelects = document.querySelector('variant-selects');
+    if (variantSelects) {
+      console.log('Setting up MutationObserver on variant-selects');
+
+      const observer = new MutationObserver((mutations) => {
+        mutations.forEach((mutation) => {
+          // Look for additions/removals that might affect the custom swatches container
+          if (mutation.type === 'childList') {
+            // Check if the variant-selects element itself was replaced
+            mutation.addedNodes.forEach(node => {
+              if (node.nodeType === 1 && (node.classList?.contains('js-custom-swatches') || node.querySelector?.('.js-custom-swatches'))) {
+                console.log('🔄 Custom swatches container was re-added to DOM, re-initializing...');
+                setTimeout(() => {
+                  const container = document.querySelector('.js-custom-swatches');
+                  if (container) {
+                    container.dataset.initialized = 'false';
+                    initializeCustomSwatches();
+                  }
+                }, 100);
+              }
+            });
+
+            // Check if container was removed
+            mutation.removedNodes.forEach(node => {
+              if (node.nodeType === 1 && (node.classList?.contains('js-custom-swatches') || node.querySelector?.('.js-custom-swatches'))) {
+                console.log('⚠️ Custom swatches container was REMOVED from DOM');
+              }
+            });
+          }
+        });
+
+        // Also check if container exists but is empty
+        const container = document.querySelector('.js-custom-swatches');
+        if (container && container.innerHTML.trim() === '' && customSwatches.length > 0) {
+          console.log('🔄 Container exists but is empty, re-initializing...');
+          container.dataset.initialized = 'false';
+          setTimeout(() => {
+            initializeCustomSwatches();
+          }, 100);
+        }
+      });
+
+      observer.observe(variantSelects, {
+        childList: true,
+        subtree: true,
+        attributes: false
+      });
+
+      console.log('MutationObserver setup complete');
+    } else {
+      console.warn('variant-selects element not found');
+    }
+
+    // Also listen for Shopify section:loaded event
+    document.addEventListener('shopify:section:load', () => {
+      console.log('Shopify section loaded, re-initializing swatches...');
+      setTimeout(() => {
+        // Re-initialize custom swatches
+        const container = document.querySelector('.js-custom-swatches');
+        if (container) {
+          container.dataset.initialized = 'false';
+          initializeCustomSwatches();
+        }
+
+        // Re-initialize native option swatches
+        document.querySelectorAll('fieldset.product-form__input[data-native-swatches-rendered="true"]').forEach(fieldset => {
+          fieldset.dataset.nativeSwatchesRendered = 'false';
+          const existingContainer = fieldset.querySelector('.native-swatch-container');
+          if (existingContainer) {
+            existingContainer.remove();
+          }
+        });
+        initializeNativeOptionSwatches();
+      }, 200);
+    });
+
+    // Fallback: Check periodically if custom swatches need re-initialization
+    // This handles cases where AJAX updates happen without triggering observers
+    setInterval(() => {
+      const container = document.querySelector('.js-custom-swatches');
+      if (container && container.innerHTML.trim() === '' && customSwatches.length > 0) {
+        console.log('⚠️ Periodic check: Custom swatches container is empty, re-initializing...');
+        container.dataset.initialized = 'false';
+        initializeCustomSwatches();
+      }
+    }, 500);
 
     // Função para scroll automático até os itens selecionados
     function scrollToSelectedItems(container) {
@@ -566,7 +1031,7 @@
     id="variant-selects-{{ section.id }}"
     data-section="{{ section.id }}"
     {{ block.shopify_attributes }}>
-    <div class="js-custom-swatches" style="padding: 20px; background: #fafafa; border-radius: 8px; margin-bottom: 20px;"></div>
+    <div class="js-custom-swatches" style="margin-bottom: 20px; padding: 0 10px; margin-left: -10px; width: calc(100% + 20px);"></div>
     {%- for option in product.options_with_values -%}
       {%- liquid
         assign front_end_name = option.name

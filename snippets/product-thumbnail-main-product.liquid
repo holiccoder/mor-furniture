@@ -104,12 +104,8 @@
       
       const updateCylindo = () => {
         const variantId = variantInput.value;
-        // Grab your product data (depends how Shopify exposes it)
         const variantData = {{ product.variants | json }}.find(v => v.id == variantId);
-        console.log(variantData)
         const extraData = window.variantExtraData?.[variantId];
-
-        console.log(extraData)
 
         const viewer = document.getElementById("cylindo-viewer");
         const cylindoKeyMap = {
@@ -145,7 +141,7 @@
         }
 
         const configString = configParts.join(",");
-        console.log("Cylindo config:", configString);
+        // console.log("Cylindo config:", configString);
         viewer.setAttribute("configuration", configString);
       };
 
