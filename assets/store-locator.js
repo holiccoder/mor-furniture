@@ -326,7 +326,13 @@ customElements.define('store-locator-drawer', StoreLocatorDrawer);
 class SetMyStoreButton extends HTMLElement {
   constructor() {
     super();
-    this.storeData = this.closest('.store-locator-main__item').querySelector("script[data-store]").textContent;
+    const storeDataScript = this.closest('.store-locator-main__item').querySelector("script[data-store]");
+    if (!storeDataScript) {
+      console.error('Store data script not found');
+      this.storeData = {};
+      return;
+    }
+    this.storeData = storeDataScript.textContent;
     try {
       this.storeData = JSON.parse(this.storeData);
     } catch (e) {
