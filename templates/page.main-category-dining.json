@@ -374,7 +374,7 @@
           "settings": {
             "image": "shopify://shop_images/DiningRoom_HomePage_Desktop_5deb01c5-f967-4afe-9164-419076c264ff.jpg",
             "title": "Dining Benches",
-            "url": "",
+            "url": "shopify://collections/dining-room-dining-benches",
             "title_font_weight": 600
           }
         },
