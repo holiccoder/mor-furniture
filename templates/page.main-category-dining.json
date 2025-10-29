@@ -703,7 +703,7 @@
           "settings": {
             "image": "shopify://shop_images/Meadow_Dining_Table_4_Chairs_Bench_In_Brown_dining.png",
             "title": "6 Seat Dining Sets",
-            "url": ""
+            "url": "shopify://collections/6-seat-dining-sets"
           }
         },
         "column_8BEPKj": {
@@ -712,7 +712,7 @@
           "settings": {
             "image": "shopify://shop_images/17_Single_shot_HARP_MAGNUSSEN_WILLADEENE_dining.png",
             "title": "8 Seat Dining Sets",
-            "url": ""
+            "url": "shopify://collections/8-seat-dining-sets"
           }
         }
       },
