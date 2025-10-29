@@ -356,7 +356,7 @@
           "settings": {
             "image": "shopify://shop_images/diningtables_1.jpg",
             "title": "Dining Tables",
-            "url": "",
+            "url": "shopify://collections/dining-room-dining-tables",
             "title_font_weight": 600
           }
         },
