@@ -42,8 +42,13 @@
             "subheading": "24 hours after your order is placed, enter your customer code below toconfirm or reschedule your delivery or pickup."
           }
         },
+        "schedule_time_iframe_cpPa9V": {
+          "type": "schedule_time_iframe",
+          "settings": {}
+        },
         "input_xtCkQc": {
           "type": "input",
+          "disabled": true,
           "settings": {
             "placeholder": "Enter Customer Code/Phone",
             "font_size": 16
@@ -82,6 +87,7 @@
       "block_order": [
         "heading_wzFq4U",
         "subheading_QWVgWe",
+        "schedule_time_iframe_cpPa9V",
         "input_xtCkQc",
         "button_gL8fMW",
         "button_AaHjEa",

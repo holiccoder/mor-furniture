@@ -549,7 +549,8 @@
       "settings": {
         "title": "Shop Best Sellers",
         "show_shop_all": true,
-        "shop_all_url": "shopify://collections/2607-living-room"
+        "shop_all_url": "shopify://collections/dining-room",
+        "custom_collection": ""
       }
     },
     "collection_image_with_text_RgLyUQ": {
@@ -665,8 +666,8 @@
           "name": "2 seats",
           "settings": {
             "image": "shopify://shop_images/GIA_ROUND_DINING_TABLE_2_STOOLS_NEW_CLASSIC_DARK_BROWN_5_DiningRoom.png",
-            "title": "2 Seats Dining Sets",
-            "url": ""
+            "title": "2 Seat Dining Sets",
+            "url": "shopify://collections/2-seat-dining-sets"
           }
         },
         "column_JTbiGt": {
@@ -675,7 +676,7 @@
           "settings": {
             "image": "shopify://shop_images/BAY_CREEK_DINING_TABLE_4_CHAIRS_MAGNUSSEN_TOASTED_NUTMEG_V-BACK_9_diningroom.png",
             "title": "4 Seat Dining Sets",
-            "url": ""
+            "url": "shopify://collections/4-seat-dining-sets"
           }
         },
         "column_F67p7f": {
@@ -684,7 +685,7 @@
           "settings": {
             "image": "shopify://shop_images/Meadow_Dining_Table_4_Chairs_Bench_In_Brown_dining.png",
             "title": "6 Seat Dining Sets",
-            "url": ""
+            "url": "shopify://collections/6-seat-dining-sets"
           }
         },
         "column_8BEPKj": {
@@ -693,7 +694,7 @@
           "settings": {
             "image": "shopify://shop_images/17_Single_shot_HARP_MAGNUSSEN_WILLADEENE_dining.png",
             "title": "8 Seat Dining Sets",
-            "url": ""
+            "url": "shopify://collections/8-seat-dining-sets"
           }
         }
       },

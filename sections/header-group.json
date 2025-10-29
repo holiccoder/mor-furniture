@@ -48,7 +48,7 @@
           "type": "menu_image",
           "settings": {
             "menu_name": "Living Room",
-            "image": "shopify://shop_images/Sylas_6_Piece_Rec_Chaise_Sect_With_AR_Rec_in_Gray_Chaise_Close_upv4_6479921b-063c-4994-8eac-d0e489887e67.jpg",
+            "image": "shopify://shop_images/Sylas_LivingRoom.jpg",
             "title": "",
             "link": "shopify://products/sylas-6-piece-reclining-chaise-sectional-with-armless-recliner-zsyls",
             "title2": "",
@@ -74,9 +74,9 @@
           "type": "menu_image",
           "settings": {
             "menu_name": "Living Room",
-            "image": "shopify://shop_images/de82558704587226ddea828d61984df463d50bc4.png",
+            "image": "shopify://shop_images/Stratus_livingRoom.jpg",
             "title": "",
-            "link": "",
+            "link": "shopify://products/stratus-5-piece-sectional-kstrs",
             "title2": "",
             "link2": "",
             "title3": "",
@@ -90,6 +90,9 @@
         "menu_image_tk9bHV"
       ],
       "settings": {
+        "guide_help_link": "shopify://pages/faq",
+        "guide_store_link": "shopify://pages/store-locator",
+        "guide_like_link": "",
         "mobile_logo_position": "center",
         "menu": "main-menu",
         "mega_media_type": "list",
@@ -112,8 +115,8 @@
         "collection_zdcWby": {
           "type": "collection",
           "settings": {
-            "collection": "frontpage",
-            "collection_name": "New !"
+            "collection": "new",
+            "collection_name": "New Arrivals"
           }
         },
         "collection_AxqTQ7": {
@@ -157,6 +160,13 @@
             "collection": "accents-lamps-lighting",
             "collection_name": "Lighting & Decor"
           }
+        },
+        "collection_fmheVQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "itm_status-dropped",
+            "collection_name": "Clearance"
+          }
         }
       },
       "block_order": [
@@ -166,7 +176,8 @@
         "collection_g6YCWP",
         "collection_mBwiWT",
         "collection_ambi7Y",
-        "collection_QgCpcz"
+        "collection_QgCpcz",
+        "collection_fmheVQ"
       ],
       "name": "Header Collection",
       "settings": {}
