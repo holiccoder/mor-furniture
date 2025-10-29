@@ -90,6 +90,9 @@
         "menu_image_tk9bHV"
       ],
       "settings": {
+        "guide_help_link": "shopify://pages/faq",
+        "guide_store_link": "shopify://pages/store-locator",
+        "guide_like_link": "",
         "mobile_logo_position": "center",
         "menu": "main-menu",
         "mega_media_type": "list",
