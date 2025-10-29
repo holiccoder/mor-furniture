@@ -354,7 +354,7 @@
           "settings": {
             "title": "Foundations & Bunkie Boards",
             "image": "shopify://shop_images/Vista_Foundation_Bed_in_Charcoal_California_King_Angle_Detail_foundation.png",
-            "url": ""
+            "url": "shopify://collections/mattresses-foundations-and-bunkie-boards"
           }
         },
         "category_FQVLab": {
@@ -411,7 +411,8 @@
       "settings": {
         "title": "Shop Best Sellers",
         "show_shop_all": true,
-        "shop_all_url": "shopify://collections/mattresses-1"
+        "shop_all_url": "shopify://collections/mattresses-1",
+        "custom_collection": ""
       }
     },
     "collection_banner_bBhmFC": {
