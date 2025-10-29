@@ -253,16 +253,6 @@
             "url": "shopify://collections/sleeper-sofas"
           }
         },
-        "category_qhGhR7": {
-          "type": "category",
-          "name": "Living Room Sets",
-          "disabled": true,
-          "settings": {
-            "title": "Living Room Sets",
-            "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
-            "url": "shopify://collections/living-room-sets"
-          }
-        },
         "category_GrFyKx": {
           "type": "category",
           "name": "Reclining Furniture",
@@ -341,7 +331,6 @@
         "category_9L3YDY",
         "category_FQVLab",
         "category_WY8Vht",
-        "category_qhGhR7",
         "category_GrFyKx",
         "category_byPp93",
         "category_xdPzpG",
