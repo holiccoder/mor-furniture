@@ -248,10 +248,9 @@
         "category_9L3YDY": {
           "type": "category",
           "name": "Outdoor Accent Tables",
-          "disabled": true,
           "settings": {
             "title": "Outdoor Accent Tables",
-            "image": "shopify://shop_images/Meadie_Bowl_in_Blue_lighting_decor.png",
+            "image": "shopify://shop_images/OutdoorAccentTable_Outdoor.png",
             "url": "shopify://collections/outdoor-accent-tables"
           }
         },
