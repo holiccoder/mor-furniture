@@ -105,6 +105,15 @@
             "url": "",
             "title_font_weight": 600
           }
+        },
+        "item_WpaQCE": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Accents_Category_Desktop.jpg",
+            "title": "Accents",
+            "url": "",
+            "title_font_weight": 600
+          }
         }
       },
       "block_order": [
@@ -112,7 +121,8 @@
         "item_nyDcKk",
         "item_P7GwUq",
         "item_jGjMxc",
-        "item_pjjrAy"
+        "item_pjjrAy",
+        "item_WpaQCE"
       ],
       "name": "CollectionMore Explore",
       "settings": {
