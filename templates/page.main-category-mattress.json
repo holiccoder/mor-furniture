@@ -162,7 +162,7 @@
           "settings": {
             "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
             "brand_logo": "shopify://shop_images/9_logoSleepMor.png",
-            "url": "shopify://collections/sleepmor-mattresses"
+            "url": "shopify://pages/sleepmor"
           }
         },
         "item_HaQqQG": {
@@ -423,7 +423,8 @@
       "settings": {
         "title": "Shop Best Sellers",
         "show_shop_all": true,
-        "shop_all_url": "shopify://collections/mattresses-1"
+        "shop_all_url": "shopify://collections/mattresses-1",
+        "custom_collection": ""
       }
     },
     "collection_banner_bBhmFC": {
