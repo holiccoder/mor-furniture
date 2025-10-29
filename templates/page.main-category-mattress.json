@@ -398,7 +398,7 @@
           "settings": {
             "title": "Sheets & Pillowcases",
             "image": "shopify://shop_images/SleepMor_Sheets_mattress.png",
-            "url": ""
+            "url": "shopify://collections/mattresses-sheets-pillowcases"
           }
         }
       },
@@ -836,7 +836,7 @@
       "type": "featured-blog",
       "name": "t:sections.featured-blog.presets.name",
       "settings": {
-        "blog": "better-sleep",
+        "blog": "better-sleep-2",
         "post_limit": 3,
         "heading": "Read More About Better Sleep",
         "heading_size": "h1",
