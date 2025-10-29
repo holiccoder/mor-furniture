@@ -173,6 +173,8 @@
           return null;
         }
 
+        console.log('🔍 Building Cylindo config from variant:', variantData)  
+        console.log('🔍 Extra data for variant:', extraData);
         const cylindoKeyMap = {
           COLOR: "color",
           FACING: "facing",
@@ -192,13 +194,17 @@
           );
 
           if (matchedKey) {
-            const cylindoKey = cylindoKeyMap[matchedKey] || matchedKey.toLowerCase();
+            let cylindoKey = cylindoKeyMap[matchedKey] || matchedKey.toLowerCase();
             let value;
 
             if (matchedKey === "COLOR" && extraData.CYLINDO_MATERIAL_CD) {
               value = extraData.CYLINDO_MATERIAL_CD;
             } else {
               value = extraData[matchedKey];
+            }
+
+            if (cylindoKey === "seat_back_comp") {
+              cylindoKey = "seat_comp";
             }
 
             configParts.push(`${cylindoKey}:${value}`);
