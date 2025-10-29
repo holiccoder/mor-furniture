@@ -558,6 +558,7 @@
         },
         "review_nQXqqV": {
           "type": "review",
+          "disabled": true,
           "settings": {
             "stars": "shopify://shop_images/stars.png",
             "title": "\"Sleeping like a baby!\"",
@@ -569,6 +570,7 @@
         },
         "review_9hmzCw": {
           "type": "review",
+          "disabled": true,
           "settings": {
             "stars": "shopify://shop_images/stars.png",
             "title": "\"Sleeping like a baby!\"",
