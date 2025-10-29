@@ -230,7 +230,7 @@
           "settings": {
             "title": "Media Consoles & Hutches",
             "image": "shopify://shop_images/mediastands_office_entertainment.png",
-            "url": "shopify://collections/media-consoles-hutches"
+            "url": "shopify://collections/office-entertainment-media-consoles-hutches"
           }
         },
         "category_FQVLab": {
@@ -418,7 +418,8 @@
       "settings": {
         "title": "Shop Our Best Selling Office & Entertainment",
         "show_shop_all": true,
-        "shop_all_url": "shopify://collections/accents-wall-art"
+        "shop_all_url": "shopify://collections/accents-wall-art",
+        "custom_collection": ""
       }
     },
     "collection_banner_bBhmFC": {
