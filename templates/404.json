@@ -58,6 +58,41 @@
         "padding_bottom": 52
       }
     },
+    "collection_widget_more_explore_FfVrQe": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_XjM7PK": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
+            "title": "Living Room",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_nyDcKk": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Bedroom_Category_Desktop.jpg",
+            "title": "Bedroom",
+            "url": "",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_XjM7PK",
+        "item_nyDcKk"
+      ],
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "MORE EXPLORE BY CATEGORY",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
+      }
+    },
     "widget_recommended_product_zRdkVd": {
       "type": "widget-recommended-product",
       "blocks": {
@@ -115,47 +150,12 @@
         "button_text": "View All",
         "button_url": ""
       }
-    },
-    "collection_widget_more_explore_FfVrQe": {
-      "type": "collection-widget-more-explore",
-      "blocks": {
-        "item_XjM7PK": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
-            "title": "Living Room",
-            "url": "",
-            "title_font_weight": 600
-          }
-        },
-        "item_nyDcKk": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Bedroom_Category_Desktop.jpg",
-            "title": "Bedroom",
-            "url": "",
-            "title_font_weight": 600
-          }
-        }
-      },
-      "block_order": [
-        "item_XjM7PK",
-        "item_nyDcKk"
-      ],
-      "name": "CollectionMore Explore",
-      "settings": {
-        "heading": "MORE EXPLORE BY CATEGORY",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "padding_top_m": 0,
-        "padding_bottom_m": 0
-      }
     }
   },
   "order": [
     "main",
     "rich_text_DYkC8H",
-    "widget_recommended_product_zRdkVd",
-    "collection_widget_more_explore_FfVrQe"
+    "collection_widget_more_explore_FfVrQe",
+    "widget_recommended_product_zRdkVd"
   ]
 }
