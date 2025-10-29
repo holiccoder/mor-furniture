@@ -608,7 +608,7 @@
           "type": "full_width_button",
           "settings": {
             "content": "SHOP ALL SEALY MATTRESSES >>",
-            "button_link": "",
+            "button_link": "shopify://collections/sealy-mattresses",
             "background_color": "#1e4f91",
             "text_color": "#ffffff"
           }
