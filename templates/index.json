@@ -673,7 +673,7 @@
           "settings": {
             "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
             "brand_logo": "shopify://shop_images/9_logoSleepMor.png",
-            "url": "shopify://pages/sleepmor"
+            "url": "shopify://collections/sleepmor-mattresses"
           }
         },
         "item_zBjKcX": {
@@ -725,7 +725,7 @@
         "heading": "Discover Top Mattress Brands",
         "slides_per_view_pc": 4,
         "heading_size": 30,
-        "alignment": "center"
+        "alignment": "left"
       }
     },
     "widget_multicolumn_8MxtgN": {
