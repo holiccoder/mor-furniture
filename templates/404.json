@@ -87,12 +87,32 @@
             "url": "",
             "title_font_weight": 600
           }
+        },
+        "item_jGjMxc": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/DiningRoom_Category_Desktop_c50a95b3-8594-4450-bed3-56b606e605f0.jpg",
+            "title": "Dining Room",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_pjjrAy": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/OfficeandEntertainment_Category_Desktop.jpg",
+            "title": "Office & Entertainment",
+            "url": "",
+            "title_font_weight": 600
+          }
         }
       },
       "block_order": [
         "item_XjM7PK",
         "item_nyDcKk",
-        "item_P7GwUq"
+        "item_P7GwUq",
+        "item_jGjMxc",
+        "item_pjjrAy"
       ],
       "name": "CollectionMore Explore",
       "settings": {
