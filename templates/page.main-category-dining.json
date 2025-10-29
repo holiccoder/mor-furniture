@@ -264,6 +264,22 @@
             "image": "shopify://shop_images/Meadow_Sideboard_In_Gray_Angled_Dining.png",
             "url": "shopify://collections/buffets-hutches-sideboards"
           }
+        },
+        "category_EfcDNy": {
+          "type": "category",
+          "settings": {
+            "title": "Bar Carts",
+            "image": "shopify://shop_images/Camden__Bar_Cart_Chai_Open.jpg",
+            "url": "shopify://collections/dining-room-bar-carts-wine-racks"
+          }
+        },
+        "category_bqCBRU": {
+          "type": "category",
+          "settings": {
+            "title": "Dining Room Decor",
+            "image": "shopify://shop_images/Camden__Bar_Cart_Chai_Open.jpg",
+            "url": "shopify://collections/buffets-hutches-sideboards"
+          }
         }
       },
       "block_order": [
@@ -272,7 +288,9 @@
         "category_FQVLab",
         "category_9L3YDY",
         "category_CmdekK",
-        "category_XhMLUJ"
+        "category_XhMLUJ",
+        "category_EfcDNy",
+        "category_bqCBRU"
       ],
       "name": "Collection Category",
       "settings": {
