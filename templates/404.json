@@ -1,11 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
       "type": "main-404",
+      "disabled": true,
       "settings": {}
+    },
+    "rich_text_DYkC8H": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_z7UFix": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Talk about your brand",
+            "heading_size": "h1"
+          }
+        },
+        "text_JjXTix": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>Sorry, the page you are looking for can't be found.</h1>"
+          }
+        },
+        "button_gjLGw3": {
+          "type": "button",
+          "settings": {
+            "button_label": "Home Page",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "Continue Shopping",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_z7UFix",
+        "text_JjXTix",
+        "button_gjLGw3"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "widget_recommended_product_zRdkVd": {
+      "type": "widget-recommended-product",
+      "blocks": {
+        "item_Nwmxym": {
+          "type": "item",
+          "settings": {
+            "product": "bloom-reversible-sofa-chaise-zblos",
+            "badge_text": "Best Seller",
+            "title": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_Nwmxym"
+      ],
+      "name": "Recommendation products",
+      "settings": {
+        "heading": "You May Also Like",
+        "button_text": "View All",
+        "button_url": ""
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "rich_text_DYkC8H",
+    "widget_recommended_product_zRdkVd"
   ]
 }
