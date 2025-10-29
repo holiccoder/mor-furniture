@@ -34,10 +34,10 @@
         "button_gjLGw3": {
           "type": "button",
           "settings": {
-            "button_label": "Home Page",
-            "button_link": "",
+            "button_label": "Continue Shopping",
+            "button_link": "shopify://collections",
             "button_style_secondary": false,
-            "button_label_2": "Continue Shopping",
+            "button_label_2": "",
             "button_link_2": "",
             "button_style_secondary_2": false
           }
