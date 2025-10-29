@@ -78,11 +78,21 @@
             "url": "",
             "title_font_weight": 600
           }
+        },
+        "item_P7GwUq": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Bedroom_Category_Desktop.jpg",
+            "title": "Bedroom",
+            "url": "",
+            "title_font_weight": 600
+          }
         }
       },
       "block_order": [
         "item_XjM7PK",
-        "item_nyDcKk"
+        "item_nyDcKk",
+        "item_P7GwUq"
       ],
       "name": "CollectionMore Explore",
       "settings": {
