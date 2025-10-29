@@ -836,7 +836,7 @@
       "type": "featured-blog",
       "name": "t:sections.featured-blog.presets.name",
       "settings": {
-        "blog": "better-sleep-2",
+        "blog": "better-sleep",
         "post_limit": 3,
         "heading": "Read More About Better Sleep",
         "heading_size": "h1",
