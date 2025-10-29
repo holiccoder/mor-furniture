@@ -93,7 +93,7 @@
           "settings": {
             "image": "shopify://shop_images/DiningRoom_Category_Desktop_c50a95b3-8594-4450-bed3-56b606e605f0.jpg",
             "title": "Dining Room",
-            "url": "",
+            "url": "shopify://collections/dining-room",
             "title_font_weight": 600
           }
         },
