@@ -84,7 +84,7 @@
           "settings": {
             "image": "shopify://shop_images/Mattresses_Category_Desktop_7b955a4c-d928-41f5-8d42-e54ef8d70f26.jpg",
             "title": "Mattresses",
-            "url": "",
+            "url": "shopify://collections/mattresses-1",
             "title_font_weight": 600
           }
         },
