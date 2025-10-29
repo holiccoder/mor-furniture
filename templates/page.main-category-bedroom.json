@@ -240,7 +240,7 @@
           "settings": {
             "title": "Dressers",
             "image": "shopify://shop_images/Penny_DR_Buff_Cream_Angle_Bedroom.png",
-            "url": "shopify://collections/dressers"
+            "url": "shopify://collections/bedroom-dressers-mirrors"
           }
         },
         "category_Dqindg": {
@@ -445,7 +445,8 @@
       "settings": {
         "title": "Shop Best Sellers",
         "show_shop_all": true,
-        "shop_all_url": "shopify://collections/beds"
+        "shop_all_url": "shopify://collections/beds",
+        "custom_collection": ""
       }
     },
     "collection_banner_bBhmFC": {
