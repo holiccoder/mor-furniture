@@ -82,8 +82,8 @@
         "item_P7GwUq": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Bedroom_Category_Desktop.jpg",
-            "title": "Bedroom",
+            "image": "shopify://shop_images/Mattresses_Category_Desktop_7b955a4c-d928-41f5-8d42-e54ef8d70f26.jpg",
+            "title": "Mattresses",
             "url": "",
             "title_font_weight": 600
           }
@@ -154,6 +154,7 @@
         "item_VxTK9h",
         "item_V6GQe3"
       ],
+      "disabled": true,
       "name": "Recommendation products",
       "settings": {
         "heading": "You May Also Like",
