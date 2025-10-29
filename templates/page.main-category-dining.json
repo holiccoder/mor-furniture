@@ -365,7 +365,7 @@
           "settings": {
             "image": "shopify://shop_images/diningchairs.jpg",
             "title": "Dining Chairs",
-            "url": "",
+            "url": "shopify://collections/dining-room-dining-chairs-and-stools",
             "title_font_weight": 600
           }
         },
