@@ -499,7 +499,8 @@
       "settings": {
         "title": "Shop Best Sellers",
         "show_shop_all": true,
-        "shop_all_url": "shopify://collections/sofas"
+        "shop_all_url": "shopify://collections/sofas",
+        "custom_collection": ""
       }
     },
     "collection_banner_bBhmFC": {
@@ -1161,7 +1162,7 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://collections",
+        "button_url": "shopify://collections/all",
         "link_position": "bottom"
       }
     },
