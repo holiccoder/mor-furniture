@@ -102,7 +102,7 @@
           "settings": {
             "image": "shopify://shop_images/OfficeandEntertainment_Category_Desktop.jpg",
             "title": "Office & Entertainment",
-            "url": "",
+            "url": "shopify://collections/office-entertainment",
             "title_font_weight": 600
           }
         },
@@ -111,7 +111,7 @@
           "settings": {
             "image": "shopify://shop_images/Accents_Category_Desktop.jpg",
             "title": "Accents",
-            "url": "",
+            "url": "shopify://collections/accents",
             "title_font_weight": 600
           }
         }
