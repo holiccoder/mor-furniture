@@ -19,6 +19,13 @@
               margin: 0 auto;
               display: flex;
           " src='https://mor.dispatchtrack.com/track/widget/1b4db13' height='97' width='252' frameborder='0'></iframe>
+        
+        {% when 'schedule_time_iframe' %}
+            <iframe height="97" 
+              src="https://myportal.morfurniture.com" 
+              style="border: 0px; display: block; margin-left: auto; margin-right: auto;" 
+              width="252"
+            ></iframe>
         {% when 'input' %}
           <div class="delivery-confirm__input-wrapper" {{ block.shopify_attributes }}>
             <input
@@ -173,6 +180,11 @@
     {
       "type": "track_iframe",
       "name": "Track Iframe",
+      "limit": 1
+    },
+    {
+      "type": "schedule_time_iframe",
+      "name": "Schedule Time Iframe",
       "limit": 1
     },
     {
