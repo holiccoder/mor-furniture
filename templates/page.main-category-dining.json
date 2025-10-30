@@ -401,7 +401,7 @@
           "settings": {
             "image": "shopify://shop_images/diningdecor.jpg",
             "title": "Dining Decor",
-            "url": "",
+            "url": "shopify://collections/dining-room-decor",
             "title_font_weight": 600
           }
         },
