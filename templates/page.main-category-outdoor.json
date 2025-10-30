@@ -252,13 +252,23 @@
             "image": "shopify://shop_images/Beachcroft_Outdoor_Firepit_Table_in_Beige_Angle_Top_Open_Angle_outdoor.png",
             "url": "shopify://collections/outdoor-firepits"
           }
+        },
+        "category_nkETUP": {
+          "type": "category",
+          "name": "Outdoor Firepits",
+          "settings": {
+            "title": "Outdoor Sectionals",
+            "image": "shopify://shop_images/Skye_2P_Set_Gray_Sofa_Angled.jpg",
+            "url": "shopify://collections/outdoor-sectionals"
+          }
         }
       },
       "block_order": [
         "category_9HzhPT",
         "category_GrFyKx",
         "category_9L3YDY",
-        "category_CmdekK"
+        "category_CmdekK",
+        "category_nkETUP"
       ],
       "name": "Collection Category",
       "settings": {
