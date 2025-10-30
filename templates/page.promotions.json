@@ -69,13 +69,44 @@
         "accessibility_info": "Slideshow about our brand"
       }
     },
+    "rich_text_V4brDP": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_kBcrpg": {
+          "type": "heading",
+          "settings": {
+            "heading": "This weeks featured deals!!!",
+            "heading_size": "h1"
+          }
+        },
+        "text_4B7mAB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_kBcrpg",
+        "text_4B7mAB"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "featured_collection_TefBCx": {
       "type": "featured-collection",
       "name": "Living Room Promotions",
       "settings": {
         "collection": "living-room-promotions",
         "products_to_show": 4,
-        "title": "Living Room - Featured Deals",
+        "title": "Living Room",
         "heading_size": "h1",
         "description": "",
         "show_description": false,
@@ -104,7 +135,7 @@
       "settings": {
         "collection": "bed-room-promotions",
         "products_to_show": 4,
-        "title": "Bedroom - Featured Deals",
+        "title": "Bedroom",
         "heading_size": "h1",
         "description": "",
         "show_description": false,
@@ -133,7 +164,7 @@
       "settings": {
         "collection": "dining-room-promotions",
         "products_to_show": 4,
-        "title": "Dining Room - Featured Deals",
+        "title": "Dining Room",
         "heading_size": "h1",
         "description": "",
         "show_description": false,
@@ -162,7 +193,7 @@
       "settings": {
         "collection": "entertainment-promotions",
         "products_to_show": 4,
-        "title": "Entertainment - Featured Deals",
+        "title": "Entertainment",
         "heading_size": "h1",
         "description": "",
         "show_description": false,
@@ -197,6 +228,7 @@
   },
   "order": [
     "slideshow_HzLde7",
+    "rich_text_V4brDP",
     "featured_collection_TefBCx",
     "featured_collection_Krkccy",
     "featured_collection_PxJHJy",
