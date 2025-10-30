@@ -162,7 +162,7 @@
       {%- endfor -%}
     </ul>
     {% comment %} <div class="slider-buttons quick-add-hidden{% if hide_mobile_slider %} small-hide{% endif %} small-hide"> {% endcomment %}
-    {% unless selected_variant.metafields.custom.extra_data_image360 == "Y" %}
+    {% unless is_360 %}
   <div class="slider-buttons quick-add-hidden small:hide">
     <button
       type="button"
