@@ -57,10 +57,6 @@
 
 {%- if extra_data and extra_data.IMAGE360 == "Y" -%}
 
-  <script>
-  console.log("extra_data:", {{ extra_data | json }});
-</script>
-
 {%- capture cylindo_config -%}
     {%- if extra_data.COLOR -%}color:{{ extra_data.CYLINDO_MATERIAL_CD }}{%- endif -%}
   {%- endcapture -%}
