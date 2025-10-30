@@ -190,15 +190,15 @@
         "collection_VMkgRj": {
           "type": "collection",
           "settings": {
-            "title": "Sofa",
+            "title": "Sofas",
             "collection": "sofas-couches"
           }
         },
         "collection_CtpeJM": {
           "type": "collection",
           "settings": {
-            "title": "Chair",
-            "collection": "chair"
+            "title": "Reclining Chairs",
+            "collection": "recliner-chairs"
           }
         },
         "collection_88fXrp": {
