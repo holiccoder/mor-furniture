@@ -160,7 +160,7 @@
       "type": "featured-collection",
       "name": "Entertainment Featured Promotions",
       "settings": {
-        "collection": "",
+        "collection": "entertainment-promotions",
         "products_to_show": 4,
         "title": "Entertainment",
         "heading_size": "h1",
