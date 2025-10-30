@@ -420,11 +420,11 @@
         },
         "item_VfHKGX": {
           "type": "item",
-          "name": "Coffee & End Tables",
+          "name": "Coffee Tables",
           "settings": {
             "image": "shopify://shop_images/collection_table.jpg",
             "title": "Coffee Tables",
-            "url": "shopify://collections/coffee-tables-1",
+            "url": "shopify://collections/coffee-tables",
             "title_font_weight": 600
           }
         },
