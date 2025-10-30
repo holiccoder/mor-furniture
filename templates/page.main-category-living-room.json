@@ -223,7 +223,7 @@
           "settings": {
             "title": "Sofas & Couches",
             "image": "shopify://shop_images/Stonemeade_Sofa_in_Nutmeg_Frontv10.jpg",
-            "url": "shopify://collections/living-room-sofas-and-couches"
+            "url": "shopify://collections/sofas-couches"
           }
         },
         "category_9L3YDY": {
@@ -232,7 +232,7 @@
           "settings": {
             "title": "Loveseats",
             "image": "shopify://shop_images/Martina_2_Power_Loveseat_in_Dark_Brown_Angled_LivingRoom.png",
-            "url": "shopify://collections/living-room-loveseats"
+            "url": "shopify://collections/loveseats"
           }
         },
         "category_FQVLab": {
@@ -241,7 +241,7 @@
           "settings": {
             "title": "Sectional Couches and Sofas",
             "image": "shopify://shop_images/Ashfield_Tux_Sofa_Chaise_Sectional_in_Ashfield_Granite_Right_Facing_Front_LivingRoom.png",
-            "url": "shopify://collections/living-room-sofas-and-couches"
+            "url": "shopify://collections/sofas-couches"
           }
         },
         "category_WY8Vht": {
@@ -286,7 +286,7 @@
           "settings": {
             "title": "Accent Chairs",
             "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
-            "url": "shopify://collections/chair"
+            "url": "shopify://collections/chairs-accent-chairs"
           }
         },
         "category_xjCyVC": {
@@ -300,11 +300,11 @@
         },
         "category_UrRJRt": {
           "type": "category",
-          "name": "End & Side Tables",
+          "name": "Sofa & End Tables",
           "settings": {
             "title": "Sofa & End Tables",
             "image": "shopify://shop_images/Rencott_End_Table_in_Light_Brown_Angle.jpg",
-            "url": "shopify://collections/end-tables"
+            "url": "shopify://collections/sofa-end-tables"
           }
         },
         "category_qmckBM": {
@@ -838,7 +838,7 @@
           "settings": {
             "image": "shopify://shop_images/Cortez_Power_Recliner_in_Dark_Brown_Angle_LivingRoom.png",
             "title": "Power Reclining",
-            "url": "shopify://collections/power-reclining"
+            "url": "shopify://collections/recliner-chairs"
           }
         },
         "column_F67p7f": {

@@ -270,7 +270,7 @@
           "settings": {
             "title": "Bar Carts",
             "image": "shopify://shop_images/catDiningRoom_BarCartsWineRacks_diningroom.png",
-            "url": "shopify://collections/dining-room-bar-carts-wine-racks"
+            "url": "shopify://collections/bar-carts-wine-racks"
           }
         },
         "category_bqCBRU": {
@@ -392,7 +392,7 @@
           "settings": {
             "image": "shopify://shop_images/DiningRoom_HomePage_Desktop_5deb01c5-f967-4afe-9164-419076c264ff.jpg",
             "title": "Dining Benches",
-            "url": "shopify://collections/dining-room-dining-benches",
+            "url": "shopify://collections/dining-benches",
             "title_font_weight": 600
           }
         },
