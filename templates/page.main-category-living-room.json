@@ -414,7 +414,7 @@
           "settings": {
             "image": "shopify://shop_images/collection_sofa.jpg",
             "title": "Sofas & Couches",
-            "url": "shopify://collections/sofa-couches",
+            "url": "shopify://collections/sofas-couches",
             "title_font_weight": 600
           }
         },
