@@ -232,7 +232,7 @@
           "settings": {
             "title": "Nightstands",
             "image": "shopify://shop_images/MARIANA_NIGHTSTAND_5_Bedroom.png",
-            "url": "shopify://collections/nightstands"
+            "url": "shopify://collections/nightstands-bedside-tables"
           }
         },
         "category_FQVLab": {
@@ -240,7 +240,7 @@
           "settings": {
             "title": "Dressers",
             "image": "shopify://shop_images/Penny_DR_Buff_Cream_Angle_Bedroom.png",
-            "url": "shopify://collections/dressers-mirrors"
+            "url": "shopify://collections/bedroom-dressers-mirrors"
           }
         },
         "category_Dqindg": {
@@ -403,7 +403,7 @@
           "settings": {
             "image": "shopify://shop_images/dress_mirrors_51ac92a8-eb87-437a-8814-18e4b5dc1238.jpg",
             "title": "Dressers",
-            "url": "shopify://collections/dressers-mirrors",
+            "url": "shopify://collections/bedroom-dressers-mirrors",
             "title_font_weight": 600
           }
         },
