@@ -100,6 +100,47 @@
         "padding_bottom": 0
       }
     },
+    "collection_list_MUdgkh": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_wxDPUf": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "sofa-under-500"
+          }
+        },
+        "featured_collection_jxRKXp": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "featured_collection_iAJyFK": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_wxDPUf",
+        "featured_collection_jxRKXp",
+        "featured_collection_iAJyFK"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "Collections",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "featured_collection_TefBCx": {
       "type": "featured-collection",
       "name": "Living Room Promotions",
@@ -224,57 +265,16 @@
         "padding_top": 28,
         "padding_bottom": 28
       }
-    },
-    "collection_list_MUdgkh": {
-      "type": "collection-list",
-      "blocks": {
-        "featured_collection_wxDPUf": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "sofa-under-500"
-          }
-        },
-        "featured_collection_jxRKXp": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": ""
-          }
-        },
-        "featured_collection_iAJyFK": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": ""
-          }
-        }
-      },
-      "block_order": [
-        "featured_collection_wxDPUf",
-        "featured_collection_jxRKXp",
-        "featured_collection_iAJyFK"
-      ],
-      "name": "t:sections.collection-list.presets.name",
-      "settings": {
-        "title": "Collections",
-        "heading_size": "h1",
-        "image_ratio": "square",
-        "columns_desktop": 3,
-        "color_scheme": "",
-        "show_view_all": false,
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
     }
   },
   "order": [
     "slideshow_HzLde7",
     "rich_text_khJVd9",
+    "collection_list_MUdgkh",
     "featured_collection_TefBCx",
     "featured_collection_Krkccy",
     "featured_collection_PxJHJy",
     "featured_collection_dqnd3W",
-    "main",
-    "collection_list_MUdgkh"
+    "main"
   ]
 }
