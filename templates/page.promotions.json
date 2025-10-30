@@ -75,20 +75,13 @@
         "heading_kBcrpg": {
           "type": "heading",
           "settings": {
-            "heading": "This weeks featured deals!!!",
+            "heading": "Luxury Meets Value — Exclusive Furniture Deals for a Limited Time.",
             "heading_size": "h1"
-          }
-        },
-        "text_4B7mAB": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
           }
         }
       },
       "block_order": [
-        "heading_kBcrpg",
-        "text_4B7mAB"
+        "heading_kBcrpg"
       ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
