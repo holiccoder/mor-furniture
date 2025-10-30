@@ -53,11 +53,14 @@
       <div class="more-in-collection__price-wrapper">
         <div class="more-in-collection__price">
           {% comment %} <span>{{ product.price | money }}</span> {% endcomment %}
-          <store-price data-money-format="{{ shop.money_format }}">
+          <store-price 
+            data-money-format="{{ shop.money_format }}"
+            data-default-price="{{ product.custom.product_extra_data_web_prc | default: product.price | money_without_currency }}"
+          >
             {% assign selected_product = product.selected_or_first_available_variant %}
             <script type="application/json" data-store-price>{{ selected_product.metafields.custom.location_info | default: '' }}</script>
-            <div data-store-price-value></div>
-            <div data-store-original-price-value></div>
+            <span data-store-price-value></span>
+            <span data-store-original-price-value></span>
           </store-price>
         </div>
       </div>
