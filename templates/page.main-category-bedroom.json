@@ -331,7 +331,7 @@
           "type": "button",
           "settings": {
             "button_label": "Shop Bedroom Sets",
-            "button_link": "shopify://collections/bed-sets",
+            "button_link": "shopify://collections/bedroom-sets",
             "button_style_secondary": false
           }
         }
