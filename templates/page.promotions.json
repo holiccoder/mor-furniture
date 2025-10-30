@@ -158,11 +158,11 @@
     },
     "featured_collection_dqnd3W": {
       "type": "featured-collection",
-      "name": "t:sections.featured-collection.presets.name",
+      "name": "Entertainment Featured Promotions",
       "settings": {
         "collection": "",
         "products_to_show": 4,
-        "title": "Featured collection",
+        "title": "Entertainment",
         "heading_size": "h1",
         "description": "",
         "show_description": false,
