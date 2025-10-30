@@ -59,6 +59,7 @@
   console.log("is_360 value:", {{ is_360 | json }});
   console.log("is_not_360 value:", {{ is_not_360 | json }});
   console.log("IMAGE360:", {{ selected_variant.metafields.custom.extra_data_image360 | json }});
+  console.log("IMAGE3602:", {{ product.selected_or_first_available_variant.metafields.custom.extra_data.value.IMAGE360 | json }});
 </script>
 
 <media-gallery
