@@ -234,7 +234,7 @@
         "featured_collection_iAJyFK": {
           "type": "featured_collection",
           "settings": {
-            "collection": ""
+            "collection": "mattresses-under-500"
           }
         }
       },
@@ -245,7 +245,7 @@
       ],
       "name": "t:sections.collection-list.presets.name",
       "settings": {
-        "title": "Collections",
+        "title": "Mor Savings",
         "heading_size": "h1",
         "image_ratio": "square",
         "columns_desktop": 3,
