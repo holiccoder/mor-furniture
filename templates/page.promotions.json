@@ -131,7 +131,7 @@
       "type": "featured-collection",
       "name": "Dining Featured Promotions",
       "settings": {
-        "collection": "",
+        "collection": "dining-room-promotions",
         "products_to_show": 4,
         "title": "Dining Room",
         "heading_size": "h1",
