@@ -69,19 +69,26 @@
         "accessibility_info": "Slideshow about our brand"
       }
     },
-    "rich_text_V4brDP": {
+    "rich_text_khJVd9": {
       "type": "rich-text",
       "blocks": {
-        "heading_kBcrpg": {
+        "heading_Ae77MF": {
           "type": "heading",
           "settings": {
-            "heading": "Luxury Meets Value — Exclusive Furniture Deals for a Limited Time.",
+            "heading": "Luxury Meets Value",
             "heading_size": "h1"
+          }
+        },
+        "text_4kgmdH": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Exclusive Furniture Deals for a Limited Time.</p>"
           }
         }
       },
       "block_order": [
-        "heading_kBcrpg"
+        "heading_Ae77MF",
+        "text_4kgmdH"
       ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
@@ -221,7 +228,7 @@
   },
   "order": [
     "slideshow_HzLde7",
-    "rich_text_V4brDP",
+    "rich_text_khJVd9",
     "featured_collection_TefBCx",
     "featured_collection_Krkccy",
     "featured_collection_PxJHJy",
