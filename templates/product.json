@@ -38,12 +38,12 @@
           "type": "stock",
           "settings": {}
         },
-        "bazaarvoice_reviews_photos_reviews_block_DHH8Dm": {
-          "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/reviews-block/766ed9d3-b120-48f3-8444-448f45152f47",
-          "settings": {}
-        },
         "title": {
           "type": "title",
+          "settings": {}
+        },
+        "bazaarvoice_reviews_photos_reviews_block_DHH8Dm": {
+          "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/reviews-block/766ed9d3-b120-48f3-8444-448f45152f47",
           "settings": {}
         },
         "price": {
@@ -87,8 +87,8 @@
       "block_order": [
         "shipping_and_returns_nWF8Fk",
         "stock_z3GCfD",
-        "bazaarvoice_reviews_photos_reviews_block_DHH8Dm",
         "title",
+        "bazaarvoice_reviews_photos_reviews_block_DHH8Dm",
         "price",
         "variant_picker",
         "custom_variant_qg9biM",
