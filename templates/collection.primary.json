@@ -59,7 +59,7 @@
             "image": "shopify://shop_images/Loveseats_1.jpg",
             "image_mobile": "shopify://shop_images/Loveseats_1.jpg",
             "title": "Loveseats",
-            "url": "shopify://collections/living-room-loveseats"
+            "url": "shopify://collections/loveseats"
           }
         },
         "product_ep3mdK": {
@@ -158,9 +158,9 @@
       "name": "Collection Products",
       "settings": {
         "heading": "Loveseats",
-        "collection": "living-room-loveseats",
+        "collection": "loveseats",
         "button_label": "Shop All",
-        "button_url": "shopify://collections/living-room-loveseats",
+        "button_url": "shopify://collections/loveseats",
         "desktop_slides": 4,
         "desktop_slide_gap": 24,
         "medium_slides": 4.2,
