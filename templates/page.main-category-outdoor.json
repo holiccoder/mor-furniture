@@ -963,6 +963,13 @@
             "url": "shopify://collections/beds"
           }
         },
+        "item_iU9Fkz": {
+          "type": "item",
+          "settings": {
+            "text": "Living Room",
+            "url": ""
+          }
+        },
         "item_jxkLHE": {
           "type": "item",
           "settings": {
@@ -1031,6 +1038,7 @@
         "item_Wfeith",
         "item_VLjyKi",
         "item_yyzAD8",
+        "item_iU9Fkz",
         "item_jxkLHE",
         "item_YbkMU4",
         "item_dpTJcR",
