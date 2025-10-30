@@ -3236,10 +3236,12 @@ customElements.define('recently-viewed-products', RecentlyViewedProducts);
 class StorePrice extends HTMLElement {
   constructor() {
     super();
+    this.defaultProductPrice = ''
   }
 
   connectedCallback() {
     const storesPriceDom = this.querySelector('script[data-store-price]');
+    this.defaultProductPrice = this.dataset.defaultPrice || ''
     if (!storesPriceDom) return
 
     const storesPriceString = storesPriceDom.textContent;
@@ -3252,22 +3254,39 @@ class StorePrice extends HTMLElement {
 
     this.getCurrentStoreCode()
     console.log('this.currentStoreCode', this.currentStoreCode)
-    if (this.storesPrice) {
-      this.renderPrice();
-      this.renderOriginalPrice();
-    }
+    this.renderPrice();
   }
 
   formatPrice(value) {
     if (!value) return '';
+    let _price = value.replaceAll(',', '');
     const moneyFormat = this.dataset.moneyFormat || '${{amount}}';
-    return moneyFormat.replace('{{amount}}', value);
+
+    return moneyFormat.replace('{{amount}}', _price);
   }
 
   renderPrice() {
     const priceDom = this.querySelector('[data-store-price-value]');
-    if (priceDom && this.storesPrice[this.currentStoreCode]) {
-      priceDom.textContent = this.formatPrice(this.storesPrice[this.currentStoreCode].price || this.storesPrice[this.currentStoreCode].storePrice);
+    let promPrice = this.storesPrice[this.currentStoreCode]?.promPrice;
+    let webPrice = this.storesPrice[this.currentStoreCode]?.webPrice;
+    let finalPrice = webPrice;
+
+
+    if (promPrice && promPrice < webPrice) {
+      finalPrice = promPrice;
+
+      const comparePriceDom = this.querySelector('[data-store-original-price-value]');
+      if (comparePriceDom) {
+        comparePriceDom.textContent = webPrice;
+      }
+    }
+
+    if (priceDom) {
+      if (this.storesPrice[this.currentStoreCode]) {
+        priceDom.textContent = this.formatPrice(finalPrice);
+      } else {
+        priceDom.textContent = this.formatPrice(this.defaultProductPrice);
+      }
     }
   }
 
@@ -3277,13 +3296,6 @@ class StorePrice extends HTMLElement {
     if (!storeSelectString) return null;
     const storeSelect = JSON.parse(storeSelectString);
     this.currentStoreCode = storeSelect ? storeSelect['store-cd'] : '';
-  }
-
-  renderOriginalPrice() {
-    const originalPriceDom = this.querySelector('[data-store-original-price-value]');
-    if (originalPriceDom && this.storesPrice.original_price) {
-      originalPriceDom.textContent = this.storesPrice.original_price;
-    }
   }
 }
 

@@ -67,7 +67,10 @@
               </span>
               <span>
                 <s class="price-item price-item--regular variant-item__old-price">
-                  <store-price data-money-format="{{ shop.money_format }}">
+                  <store-price 
+                    data-money-format="{{ shop.money_format }}"
+                    data-default-price="{{ product.custom.product_extra_data_web_prc | default: product.price | money_without_currency }}"
+                  >
                     {% assign selected_product = product.selected_or_first_available_variant %}
                     <script type="application/json" data-store-price>{{ selected_product.metafields.custom.location_info | default: '' }}</script>
                     <div data-store-price-value></div>
@@ -87,7 +90,10 @@
         {%- else -%}
           <span class="visually-hidden visually-hidden--inline">{{ 'products.product.price.regular_price' | t }}</span>
           <span class="price-item price-item--regular">
-            <store-price data-money-format="{{ shop.money_format }}">
+            <store-price 
+              data-money-format="{{ shop.money_format }}"
+              data-default-price="{{ product.custom.product_extra_data_web_prc | default: product.price | money_without_currency }}"
+            >
               {% assign selected_product = product.selected_or_first_available_variant %}
               <script type="application/json" data-store-price>{{ selected_product.metafields.custom.location_info | default: '' }}</script>
               <span data-store-price-value></span>
