@@ -49,16 +49,17 @@
   (min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | times: media_width | divided_by: desktop_columns | round }}px, (min-width: 990px) calc({{ media_width | times: 100 | divided_by: desktop_columns }}vw - 10rem), (min-width: 769px) calc((100vw - 11.5rem) / 2), calc(100vw / {{ mobile_columns }} - 4rem)
 {%- endcapture -%}
 
+
 <div
   class="product-media-container media-type-{{ media.media_type }} media-fit-{{ media_fit }} global-media-settings gradient{% if constrain_to_viewport %} constrain-height{% endif %}"
   style="--ratio: {{ media.aspect_ratio | default: 1.0 }}; --preview-ratio: {{ media.preview_image.aspect_ratio | default: 1.0 }};"
 >
-  {%- assign extra_data = product.selected_or_first_available_variant.metafields.custom.extra_data.value -%}
+  {%- assign metafields = product.selected_or_first_available_variant.metafields.custom -%}
 
-{%- if extra_data and extra_data.IMAGE360 == "Y" -%}
+{%- if metafields and metafields.extra_data_image360 == "Y" -%}
 
 {%- capture cylindo_config -%}
-    {%- if extra_data.COLOR -%}color:{{ extra_data.CYLINDO_MATERIAL_CD }}{%- endif -%}
+    {%- if metafields.extra_data_color -%}color:{{ metafields.extra_data_cylindo_material_cd }}{%- endif -%}
   {%- endcapture -%}
   {%- assign cylindo_config = cylindo_config | strip | replace: ' ,', ',' | replace: ', ', ',' -%}
 
@@ -66,7 +67,7 @@
   <cylindo-viewer 
     id="cylindo-viewer"
     customer-id="5057"
-    code="{% if extra_data.CUSTOM_SKU == 'Y' %}{{ extra_data.WEB_PRODUCT_GROUP_STACKED | remove: ' CUSTOM' }}{% else %}{{ extra_data.WEB_PRODUCT_GROUP_STACKED }}{% endif %}"
+    code="{% if metafields.extra_data_custom_sku == 'Y' %}{{ metafields.extra_data_web_product_group_stacked | remove: ' CUSTOM' }}{% else %}{{ metafields.extra_data_web_product_group_stacked }}{% endif %}"
     configuration="{{ cylindo_config }}"
   >
     <cylindo-360></cylindo-360>
@@ -87,7 +88,7 @@
       // Store variant extra data globally
       window.variantExtraData = {
         {% for v in product.variants %}
-          "{{ v.id }}": {{ v.metafields.custom.extra_data.value | json }}{% unless forloop.last %},{% endunless %}
+          "{{ v.id }}": {{ v.metafields.custom | json }}{% unless forloop.last %},{% endunless %}
         {% endfor %}
       };
 
@@ -166,20 +167,21 @@
       
       function buildConfigFromVariant(variantId) {
         const variantData = {{ product.variants | json }}.find(v => v.id == variantId);
-        const extraData = window.variantExtraData?.[variantId];
+        const metafields = window.variantExtraData?.[variantId];
 
-        if (!variantData || !extraData) {
+        if (!variantData || !metafields) {
           console.warn('Variant data not found for ID:', variantId);
           return null;
         }
 
         console.log('🔍 Building Cylindo config from variant:', variantData)  
-        console.log('🔍 Extra data for variant:', extraData);
         const cylindoKeyMap = {
-          COLOR: "color",
-          FACING: "facing",
-          ARM_STYLE: "arm_style",
-          LEG_STYLE: "leg_style"
+          extra_data_color: "COLOR",
+          extra_data_facing: "FACING",
+          extra_data_arm_style: "ARM_STYLE",
+          extra_data_leg_style: "LEG_STYLE",
+          extra_data_seat_comp: "SEAT_COMP",
+          extra_data_seat_back_comp: "SEAT_COMP",
         };
 
         const configParts = [];
@@ -188,23 +190,19 @@
           const optionValue = variantData[`option${i}`];
           if (!optionValue) continue;
 
-          const matchedKey = Object.keys(extraData).find(
-            key => typeof extraData[key] === "string" && 
-                   extraData[key].toUpperCase() === optionValue.toUpperCase()
+          const matchedKey = Object.keys(metafields).find(
+            key => typeof metafields[key] === "string" && 
+                   metafields[key].toUpperCase() === optionValue.toUpperCase()
           );
 
           if (matchedKey) {
-            let cylindoKey = cylindoKeyMap[matchedKey] || matchedKey.toLowerCase();
+            let cylindoKey = cylindoKeyMap[matchedKey];
             let value;
 
-            if (matchedKey === "COLOR" && extraData.CYLINDO_MATERIAL_CD) {
-              value = extraData.CYLINDO_MATERIAL_CD;
+            if (matchedKey === "extra_data_color" && metafields.extra_data_cylindo_material_cd) {
+              value = metafields.extra_data_cylindo_material_cd;
             } else {
-              value = extraData[matchedKey];
-            }
-
-            if (cylindoKey === "seat_back_comp") {
-              cylindoKey = "seat_comp";
+              value = metafields[matchedKey];
             }
 
             configParts.push(`${cylindoKey}:${value}`);
