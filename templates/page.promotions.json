@@ -303,13 +303,23 @@
             "url": "shopify://collections/dining-set-under-500",
             "title_font_weight": 600
           }
+        },
+        "item_9NKPyp": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/decor_lightingbanner.jpg",
+            "title": "Accents Under $50",
+            "url": "shopify://collections/dining-set-under-500",
+            "title_font_weight": 600
+          }
         }
       },
       "block_order": [
         "item_LCwDx7",
         "item_DQhkFY",
         "item_ttE4mq",
-        "item_kn9KRD"
+        "item_kn9KRD",
+        "item_9NKPyp"
       ],
       "name": "CollectionMore Explore",
       "settings": {
