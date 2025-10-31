@@ -285,11 +285,21 @@
             "url": "shopify://collections/mattresses-under-500",
             "title_font_weight": 600
           }
+        },
+        "item_kn9KRD": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Gia_Round_Counter_Height_Dining_Table__4_Stools_in_Gray_Styled_Front.jpg",
+            "title": "Dining Sets Under $500",
+            "url": "shopify://collections/dining-set-under-500",
+            "title_font_weight": 600
+          }
         }
       },
       "block_order": [
         "item_LCwDx7",
-        "item_ttE4mq"
+        "item_ttE4mq",
+        "item_kn9KRD"
       ],
       "name": "CollectionMore Explore",
       "settings": {
