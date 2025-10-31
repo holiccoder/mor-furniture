@@ -219,6 +219,12 @@
     "collection_list_MUdgkh": {
       "type": "collection-list",
       "blocks": {
+        "featured_collection_dKi7Wn": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
         "featured_collection_wxDPUf": {
           "type": "featured_collection",
           "settings": {
@@ -239,10 +245,12 @@
         }
       },
       "block_order": [
+        "featured_collection_dKi7Wn",
         "featured_collection_wxDPUf",
         "featured_collection_jxRKXp",
         "featured_collection_iAJyFK"
       ],
+      "disabled": true,
       "name": "t:sections.collection-list.presets.name",
       "settings": {
         "title": "Mor Savings",
@@ -265,6 +273,26 @@
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "collection_column_7jrpc7": {
+      "type": "collection-column",
+      "blocks": {
+        "column_yhtFKL": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Nav_Mattresses.jpg",
+            "title": "Mattresses Under $500",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_yhtFKL"
+      ],
+      "name": "Collection Column",
+      "settings": {
+        "column_per_row": 5
+      }
     }
   },
   "order": [
@@ -275,6 +303,7 @@
     "featured_collection_PxJHJy",
     "featured_collection_dqnd3W",
     "collection_list_MUdgkh",
-    "main"
+    "main",
+    "collection_column_7jrpc7"
   ]
 }
