@@ -921,9 +921,9 @@
           "type": "item",
           "name": "Living Room",
           "settings": {
-            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
-            "title": "Living Room",
-            "url": "shopify://collections/living-room",
+            "image": "shopify://shop_images/Anastasia_Bed_Dresser_Mirror_Nightstand_in_White_Styled.jpg",
+            "title": "Anastasia",
+            "url": "shopify://collections/anastasia-bedroom",
             "label_text": ""
           }
         },
@@ -931,9 +931,9 @@
           "type": "item",
           "name": "Bedroom",
           "settings": {
-            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
-            "title": "Bedroom",
-            "url": "shopify://collections/bedroom",
+            "image": "shopify://shop_images/meadow_bedroom_brown.jpg",
+            "title": "Meadow",
+            "url": "shopify://collections/meadow-bedroom",
             "label_text": ""
           }
         },
@@ -941,29 +941,29 @@
           "type": "item",
           "name": "Dining Room",
           "settings": {
-            "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
-            "title": "Dining Room",
-            "url": "shopify://collections/dining-room",
+            "image": "shopify://shop_images/Durango_Panel_Bed_Dresser_Mirror_Nightstand_in_Dark_Brown_Styled_f35a73e7-afcc-4f30-ab90-40c125e5c910.jpg",
+            "title": "Durango",
+            "url": "shopify://collections/durango-bedroom",
             "label_text": ""
           }
         },
         "item_eCwt67": {
           "type": "item",
-          "name": "Mattresses",
+          "name": "Bellamy",
           "settings": {
-            "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
-            "title": "Mattresses",
-            "url": "shopify://collections/mattresses",
+            "image": "shopify://shop_images/Bellamy_Sleigh_Bed_Dresser_Mirror_Nightstand_in_White_Eastern_King_Styled.jpg",
+            "title": "Bellamy",
+            "url": "shopify://collections/bellamy-bedroom",
             "label_text": ""
           }
         },
         "item_ymcUxG": {
           "type": "item",
-          "name": "Reclining",
+          "name": "Melbourne",
           "settings": {
-            "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
-            "title": "Reclining",
-            "url": "shopify://collections/living-room-recliners",
+            "image": "shopify://shop_images/Melbourne_Canopy_Bed_Dresser_Mirror_Nightstand_in_Mineral_EK_Styled_def22c5a-6f99-4591-9f4d-90e8597f8842.jpg",
+            "title": "Melbourne",
+            "url": "shopify://collections/melbourne-bedroom",
             "label_text": ""
           }
         },
@@ -971,9 +971,9 @@
           "type": "item",
           "name": "Outdoor",
           "settings": {
-            "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
-            "title": "Outdoor",
-            "url": "shopify://collections/outdoor-furniture",
+            "image": "shopify://shop_images/Adler_Wood_Panel_Bed_Natural_Walnut_Eastern_King_Styled_V2.jpg",
+            "title": "Adler",
+            "url": "shopify://collections/adler-bedroom",
             "label_text": ""
           }
         }
@@ -986,9 +986,9 @@
         "item_ymcUxG",
         "item_iiVAFP"
       ],
-      "name": "Limited Time Sales",
+      "name": "More Options By Collection",
       "settings": {
-        "heading": "More Options By Category",
+        "heading": "More Options By Collection",
         "color_scheme": ""
       }
     },
