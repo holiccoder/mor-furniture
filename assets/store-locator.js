@@ -333,11 +333,22 @@ class SetMyStoreButton extends HTMLElement {
     this.bindSetMyStoreEvent();
   }
 
+  // Cookie helper functions
+  setCookie(name, value, days = 365) {
+    const date = new Date();
+    date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+    const expires = "expires=" + date.toUTCString();
+    document.cookie = name + "=" + encodeURIComponent(value) + ";" + expires + ";path=/";
+  }
+
   bindSetMyStoreEvent() {
     const _this = this
     this.addEventListener('click', (e) => {
       e.preventDefault();
-      localStorage.setItem('myStore', JSON.stringify(this.storeData));
+      this.setCookie('mor_store_code', this.storeData['store-cd'] || '');
+      this.setCookie('mor_store_name', this.storeData['store-name'] || '');
+      this.setCookie('mor_warehouse_code', this.storeData['warehouse-code'] || '');
+      this.setCookie('mor_zipcode', this.storeData['zip-cd'] || '');
       _this.renderCurrentStore()
     });
   }
