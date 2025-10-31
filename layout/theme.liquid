@@ -58,11 +58,14 @@
     {{ content_for_header }}
 
     <script async>
-      function setCookie(name, value, days = 365) {
-        const date = new Date();
-        date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
-        const expires = "expires=" + date.toUTCString();
-        document.cookie = name + "=" + encodeURIComponent(value) + ";" + expires + ";path=/";
+      function setCookie(name, value, days) {
+        let expires = "";
+        if (days) {
+          const date = new Date();
+          date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+          expires = "; expires=" + date.toUTCString();
+        }
+        document.cookie = name + "=" + (value || "") + expires + "; path=/";
       }
 
       fetch('/cart.json').then(res => res.json()).then(data => {
@@ -76,32 +79,37 @@
         let informationAmount = 0;
 
         if (mor_store_code) {
-          setCookie('mor_store_code', mor_store_code, '')
+          setCookie('mor_store_code', mor_store_code)
           informationAmount++
         }
         if (mor_store_name) {
-          setCookie('mor_store_name', mor_store_name, '')
+          setCookie('mor_store_name', mor_store_name)
           informationAmount++
         }
         if (mor_store_name) {
-          setCookie('mor_store_name', mor_store_name, '')
+          setCookie('mor_store_name', mor_store_name)
           informationAmount++
         }
         if (mor_zipcode) {
-          setCookie('mor_zipcode', mor_zipcode, '')
+          setCookie('mor_zipcode', mor_zipcode)
           informationAmount++
         }
 
         if (informationAmount === 4) {
           fetch('/cart/update.js', {
             method: 'POST',
-            attributes: {
-              ...attributes,
-              mor_store_code: null,
-              mor_store_name: null,
-              mor_warehouse_code: null,
-              mor_zipcode: null,
-            }
+            headers: {
+              'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+              attributes: {
+                ...attributes,
+                mor_store_code: "",
+                mor_store_name: "",
+                mor_warehouse_code: "",
+                mor_zipcode: "",
+              }
+            })
           })
         }
       })
