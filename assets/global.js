@@ -3259,7 +3259,8 @@ class StorePrice extends HTMLElement {
 
   formatPrice(value) {
     if (!value) return '';
-    let _price = value.replaceAll(',', '');
+    
+    let _price = value.toString().replaceAll(',', '');
     const moneyFormat = this.dataset.moneyFormat || '${{amount}}';
 
     return moneyFormat.replace('{{amount}}', _price);
@@ -3291,11 +3292,21 @@ class StorePrice extends HTMLElement {
   }
 
   getCurrentStoreCode() {
-    const storeSelectString = localStorage.getItem('myStore')
+    const storeCode = this.getCookie('mor_store_code')
 
-    if (!storeSelectString) return null;
-    const storeSelect = JSON.parse(storeSelectString);
-    this.currentStoreCode = storeSelect ? storeSelect['store-cd'] : '';
+    if (!storeCode) return null;
+    this.currentStoreCode = storeCode;
+  }
+
+  getCookie(name) {
+    const nameEQ = name + "=";
+    const ca = document.cookie.split(';');
+    for (let i = 0; i < ca.length; i++) {
+      let c = ca[i];
+      while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+      if (c.indexOf(nameEQ) === 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
+    }
+    return null;
   }
 }
 
