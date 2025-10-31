@@ -285,6 +285,10 @@
 }
 .store-locator-main__actions set-my-store-button.selected .selected-text {
     display: block;
+    text-decoration: none;
+}
+.store-locator-main__actions set-my-store-button.selected .selected-text span {
+    text-decoration: none;
 }
 .store-locator-main__actions set-my-store-button.selected .unselect-text {
     display: none;
