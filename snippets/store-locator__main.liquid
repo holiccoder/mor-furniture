@@ -1,41 +1,8 @@
 <div class="store-locator-main">
+    <template id="store-locator-item-template">
+        {% render 'store-locator__main__item' %}
+    </template>
     {% for store in store_locators %}
-    <div class="store-locator-main__item">
-        <script type="application/json" data-store>
-            {{ store | json }}
-        </script>
-
-        <div class="store-locator-main__item--header flex justify-between align-center">
-            <h2 class="store-name">{{ store['store-name'] }}</h2>
-            {% if store.distance != blank %}
-                <div class="store-distance">{{ store.distance }} miles</div>
-            {% endif %}
-        </div>
-        <div class="flex justify-between store-locator-main__item--body">
-            <div class="store-info">
-                <div class="store-address">
-                    {{ store.addr1 }}, {{ store.city }}, {{ store.st }}, {{ store['zip-cd'] }}
-                </div>
-                <a href="#" class="store-directions">Directions</a>
-                <div class="store-hours">Open Today | 10am - 9pm</div>
-                <div class="store-phone">{{ store.phone }}</div>
-            </div>
-            <div class="store-rating">
-                {% for star in (1..4) %}
-                    <span class="star">&#9733;</span>
-                {% endfor %}
-                <span class="half-star">
-                    {{ 'icon-half-star.svg' | inline_asset_content }}
-                </span>
-                <span class="review-count">(201)</span>
-            </div>
-        </div>
-        <div class="store-locator-main__actions">
-            <button class="button" type="button">Store Info</button>
-            <set-my-store-button>
-              <span >Set as My Store</span>
-            </set-my-store-button>
-        </div>
-    </div>
+        {% render 'store-locator__main__item', store: store %}
     {% endfor %}
 </div>
