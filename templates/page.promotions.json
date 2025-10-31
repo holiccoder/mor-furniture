@@ -268,17 +268,27 @@
     "collection_widget_more_explore_qHYUTq": {
       "type": "collection-widget-more-explore",
       "blocks": {
+        "item_LCwDx7": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Lucy_Reversible_Sofa_Chs_Splash_Linen_Styledv2_65d2667d-7eab-44e3-bc5e-fc8a2aee8eac.jpg",
+            "title": "Sofas Under $500",
+            "url": "shopify://collections/sofa-under-500",
+            "title_font_weight": 600
+          }
+        },
         "item_ttE4mq": {
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/Mattresses_Category_Desktop_7b955a4c-d928-41f5-8d42-e54ef8d70f26.jpg",
             "title": "Mattresses Under $500",
-            "url": "",
+            "url": "shopify://collections/mattresses-under-500",
             "title_font_weight": 600
           }
         }
       },
       "block_order": [
+        "item_LCwDx7",
         "item_ttE4mq"
       ],
       "name": "CollectionMore Explore",
