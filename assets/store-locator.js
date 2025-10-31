@@ -296,6 +296,15 @@ class StoreLocatorDrawer extends HTMLElement {
         storePhoneDom.textContent = store.phone || '';
       }
 
+      const setMyStoreButton = storeItemDom.querySelector('set-my-store-button');
+      if (setMyStoreButton) {
+        if (store['store-cd'] === this.currentStore['store-cd']) {
+          setMyStoreButton.classList.add('selected');
+        } else {
+          setMyStoreButton.classList.remove('selected');
+        }
+      }
+
       storesDom += storeItemDom.firstElementChild.outerHTML;
     });
 
@@ -365,6 +374,10 @@ class SetMyStoreButton extends HTMLElement {
       this.setCookie('mor_store_name', this.storeData['store-name'] || '');
       this.setCookie('mor_warehouse_code', this.storeData['warehouse-code'] || '');
       this.setCookie('mor_zipcode', this.storeData['zip-cd'] || '');
+      document.querySelectorAll('set-my-store-button').forEach(button => {
+        button.classList.remove('selected');
+      });
+      this.classList.add('selected');
       _this.renderCurrentStore()
     });
   }

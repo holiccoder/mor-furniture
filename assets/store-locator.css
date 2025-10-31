@@ -273,6 +273,22 @@
     color: #999;
 }
 
+.store-locator-main__actions set-my-store-button .selected-text {
+    display: none;
+}
+.store-locator-main__actions set-my-store-button svg {
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+    vertical-align: middle;
+    color: #318c1c;
+}
+.store-locator-main__actions set-my-store-button.selected .selected-text {
+    display: block;
+}
+.store-locator-main__actions set-my-store-button.selected .unselect-text {
+    display: none;
+}
 .store-locator-main__actions set-my-store-button span {
     color: var(--Color, #434341);
     line-height: 32px;

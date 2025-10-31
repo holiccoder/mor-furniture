@@ -2662,9 +2662,10 @@ countdown-timer + .announcement-bar__link {
   margin-bottom: 10px;
 }
 .header-zipcode-locator__result--dropdown form input {
-  height: 36px;
-  outline: none;
-  box-shadow: none;
+    height: 44px;
+    outline: none;
+    box-shadow: none;
+    vertical-align: top;
 }
 .header-zipcode-locator .overlay {
   position: fixed;
