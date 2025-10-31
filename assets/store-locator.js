@@ -7,6 +7,7 @@ class StoreLocatorDrawer extends HTMLElement {
     this.storeListContainer = document.querySelector('.store-locator-main');
     this.zipCodeSearchButton = document.querySelector('.store-locator-side__search--button-zipcode');
     this.allStoresData = []
+    this.storeItemTemplate = document.getElementById('store-locator-item-template');
     try {
       this.allStoresData = JSON.parse(document.querySelector('script[data-stores]').textContent);
     } catch (e) {
@@ -245,51 +246,41 @@ class StoreLocatorDrawer extends HTMLElement {
       this.storeListContainer.innerHTML = '<p class="no-results">No stores found</p>';
       return;
     }
+    
     this.filteredStores.forEach(store => {
-      storesDom += `<div class="store-locator-main__item">
-      <script type="application/json" data-store>
-        ${JSON.stringify(store)}
-      </script>
-        <div class="store-locator-main__item--header flex justify-between align-center">
-            <h2 class="store-name">${store['store-name'] || ''}</h2>
-            ${store.distance ? `<div class="store-distance">${store.distance} miles</div>` : ''}
-        </div>
-        <div class="flex justify-between store-locator-main__item--body">
-            <div class="store-info">
-                <div class="store-address">
-                    ${store.addr1 || ''}, ${store.city || ''}, ${store.st || ''}, ${store['zip-cd'] || ''}
-                </div>
-                <a href="#" class="store-directions">Directions</a>
-                <div class="store-hours">Open Today | 10am - 9pm</div>
-                <div class="store-phone">${store.phone || ''}</div>
-            </div>
-            <div class="store-rating">
-                <span class="star">&#9733;</span>
-                <span class="star">&#9733;</span>
-                <span class="star">&#9733;</span>
-                <span class="star">&#9733;</span>
-                <span class="half-star">
-                  <svg width="16" height="16" viewBox="0 0 24 24">
-                      <defs>
-                      <linearGradient id="half">
-                          <stop offset="50%" stop-color="currentColor"/>
-                          <stop offset="50%" stop-color="#E0E0E0"/>
-                      </linearGradient>
-                      </defs>
-                      <polygon points="12,2 15,8.5 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 9,8.5"
-                      fill="url(#half)" />
-                  </svg>
-                </span>
-                <span class="review-count">(201)</span>
-            </div>
-        </div>
-        <div class="store-locator-main__actions">
-            <button class="button" type="button">Store Info</button>
-            <set-my-store-button>
-              <span >Set as My Store</span>
-            </set-my-store-button>
-        </div>
-    </div>`;
+      let storeItemDom = this.storeItemTemplate.content.cloneNode(true);
+      if (!storeItemDom) return;
+
+      const storeData = storeItemDom.querySelector('[data-store]');
+      if (storeData) {
+        storeData.textContent = JSON.stringify(store);
+      }
+
+      const storeNameDom = storeItemDom.querySelector('.store-name');
+      if (storeNameDom) {
+        storeNameDom.textContent = store['store-name'] || '';
+      }
+
+      const storeDistanceDom = storeItemDom.querySelector('.store-distance');
+      if (storeDistanceDom) {
+        if (store.distance) {
+          storeDistanceDom.textContent = `${store.distance} miles`;
+        } else {
+          storeDistanceDom.remove();
+        }
+      }
+
+      const storeAddressDom = storeItemDom.querySelector('.store-address');
+      if (storeAddressDom) {
+        storeAddressDom.textContent = `${store.addr1 || ''}, ${store.city || ''}, ${store.st || ''}, ${store['zip-cd'] || ''}`;
+      }
+
+      const storePhoneDom = storeItemDom.querySelector('.store-phone');
+      if (storePhoneDom) {
+        storePhoneDom.textContent = store.phone || '';
+      }
+
+      storesDom += storeItemDom.firstElementChild.outerHTML;
     });
 
     this.storeListContainer.innerHTML = storesDom;
