@@ -207,7 +207,7 @@
       "name": "Collection Products",
       "settings": {
         "heading": "Recommended For You",
-        "collection": "accents",
+        "collection": "fall-collection",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
