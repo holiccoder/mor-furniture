@@ -35,11 +35,27 @@ class StoreLocatorDrawer extends HTMLElement {
     this.renderCurrentStore();
   }
 
+  getCookie(name) {
+    const nameEQ = name + "=";
+    const ca = document.cookie.split(';');
+    for (let i = 0; i < ca.length; i++) {
+      let c = ca[i];
+      while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+      if (c.indexOf(nameEQ) === 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
+    }
+    return null;
+  }
+
   getCurrentStore() {
-    const storedStore = localStorage.getItem('myStore');
-    if (storedStore) {
+    const storedStoreCode = this.getCookie('mor_store_code') || ''
+    if (storedStoreCode) {
       try {
-        this.currentStore = JSON.parse(storedStore);
+        this.allStoresData.map(store => {
+          if (store['store-cd'] === storedStoreCode) {
+            this.currentStore = store;
+          }
+        });
+         
       } catch (e) {
         console.error('error parsing stored store', e);
         this.currentStore = {};
