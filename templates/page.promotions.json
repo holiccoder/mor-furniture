@@ -277,6 +277,15 @@
             "title_font_weight": 600
           }
         },
+        "item_DQhkFY": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Naialyn_Bookcase_Bed_e83f617b-a80b-459f-a2fb-06afe7c4c8fe.jpg",
+            "title": "Beds Under $500",
+            "url": "shopify://collections/beds-under-500",
+            "title_font_weight": 600
+          }
+        },
         "item_ttE4mq": {
           "type": "item",
           "settings": {
@@ -298,6 +307,7 @@
       },
       "block_order": [
         "item_LCwDx7",
+        "item_DQhkFY",
         "item_ttE4mq",
         "item_kn9KRD"
       ],
