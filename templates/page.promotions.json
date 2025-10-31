@@ -265,6 +265,31 @@
         "padding_bottom": 36
       }
     },
+    "collection_widget_more_explore_qHYUTq": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_ttE4mq": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Mattresses_Category_Desktop_7b955a4c-d928-41f5-8d42-e54ef8d70f26.jpg",
+            "title": "Mattresses Under $500",
+            "url": "",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_ttE4mq"
+      ],
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "Mor Savings",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
+      }
+    },
     "main": {
       "type": "main-page",
       "disabled": true,
@@ -272,26 +297,6 @@
         "show_title": false,
         "padding_top": 28,
         "padding_bottom": 28
-      }
-    },
-    "collection_column_7jrpc7": {
-      "type": "collection-column",
-      "blocks": {
-        "column_yhtFKL": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/Nav_Mattresses.jpg",
-            "title": "Mattresses Under $500",
-            "url": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_yhtFKL"
-      ],
-      "name": "Collection Column",
-      "settings": {
-        "column_per_row": 5
       }
     }
   },
@@ -303,7 +308,7 @@
     "featured_collection_PxJHJy",
     "featured_collection_dqnd3W",
     "collection_list_MUdgkh",
-    "main",
-    "collection_column_7jrpc7"
+    "collection_widget_more_explore_qHYUTq",
+    "main"
   ]
 }
