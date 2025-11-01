@@ -3249,7 +3249,7 @@ class StorePrice extends HTMLElement {
     try {
       this.storesPrice = JSON.parse(storesPriceString);
     } catch (e) {
-      this.storesPrice = null;
+      this.storesPrice = {};
     }
 
     this.getCurrentStoreCode()
