@@ -4668,3 +4668,10 @@ wyw-modal .wyw-modal__content img {
 wyw-modal.open .wyw-modal-content {
   display: block;
 }
+
+store-price [data-store-original-price-value] {
+  color: #999;
+  font-weight: 400;
+  text-decoration: line-through;
+  font-size: 14px;
+}
