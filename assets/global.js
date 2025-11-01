@@ -3266,29 +3266,63 @@ class StorePrice extends HTMLElement {
     return moneyFormat.replace('{{amount}}', _price);
   }
 
+  getFinalAndComparedPrice (webPrice, promPrice) {
+    const res = {
+      finalPrice: this.formatPrice(this.defaultProductPrice),
+      comparedPrice: ''
+    };
+    
+
+    if (promPrice && webPrice && Number(promPrice) < Number(webPrice)) {
+      res.finalPrice = this.formatPrice(promPrice);
+      res.comparedPrice = this.formatPrice(webPrice);
+
+      return res;
+    } 
+
+    if ((!promPrice || Number(promPrice) >= Number(webPrice)) && webPrice) {
+      res.finalPrice = this.formatPrice(webPrice);
+      return res;
+    }
+
+    return res;
+
+  }
+
   renderPrice() {
     const priceDom = this.querySelector('[data-store-price-value]');
-    let promPrice = this.storesPrice[this.currentStoreCode]?.promPrice;
-    let webPrice = this.storesPrice[this.currentStoreCode]?.webPrice;
+    const comparePriceDom = this.querySelector('[data-store-original-price-value]');
+    const mapPrice = this.storesPrice[this.currentStoreCode]?.mapPrice;
+    const promPrice = this.storesPrice[this.currentStoreCode]?.promPrice;
+    const webPrice = this.storesPrice[this.currentStoreCode]?.webPrice;
     let finalPrice = webPrice;
+    let comparedPrice = ''
 
+    if (mapPrice) {
+      let minPrice = Number(this.defaultProductPrice);
 
-    if (promPrice && promPrice < webPrice) {
-      finalPrice = promPrice;
-
-      const comparePriceDom = this.querySelector('[data-store-original-price-value]');
-      if (comparePriceDom) {
-        comparePriceDom.textContent = webPrice;
+      if (webPrice && Number(webPrice) < minPrice) {
+        minPrice = Number(webPrice);
       }
-    }
+      if (promPrice && Number(promPrice) < minPrice) {
+        minPrice = Number(promPrice);
+      }
 
-    if (priceDom) {
-      if (this.storesPrice[this.currentStoreCode]) {
-        priceDom.textContent = this.formatPrice(finalPrice);
+      if (mapPrice > minPrice) {
+        finalPrice = 'See price in cart'
       } else {
-        priceDom.textContent = this.formatPrice(this.defaultProductPrice);
+        const res = this.getFinalAndComparedPrice(webPrice, promPrice)
+        finalPrice = res.finalPrice
+        comparedPrice = res.comparedPrice
       }
+    } else {
+      const res = this.getFinalAndComparedPrice(webPrice, promPrice)
+      finalPrice = res.finalPrice
+      comparedPrice = res.comparedPrice
     }
+
+    priceDom.textContent = finalPrice;
+    comparePriceDom.textContent = comparedPrice;
   }
 
   getCurrentStoreCode() {

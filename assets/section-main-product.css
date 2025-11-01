@@ -545,19 +545,17 @@ a.product__text {
   align-items: flex-start;
   justify-content: space-between;
 }
-.wyw-product-info_price .jdgm-widget.jdgm-widget,
-.wyw-product-info_price .jdgm-prev-badge[data-average-rating='0.00'] {
-  display: block !important;
-} 
-.wyw-product-info_price .jdgm-prev-badge__text {
-  font-size: 16px;
-  color:  #616161;
+.wyw-product-info_price store-price {
+  display: flex;
+  flex-direction: column;
 }
-.jdgm-preview-badge .jdgm-star {
-  color: #35454E !important;
-}
-.wyw-product-info_price .jdgm-star.jdgm--off:before {
-  font-size: 20px;
+.wyw-product-info_price store-price [data-store-original-price-value] {
+  color: #999;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: line-through;
+  margin-top: 6px;
 }
 
 .product__info-container .mpg-swatch__label-option {
