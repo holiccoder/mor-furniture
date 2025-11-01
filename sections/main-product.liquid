@@ -165,10 +165,10 @@
                 </div>
               {%- when 'title' -%}
                 <div class="product__title" {{ block.shopify_attributes }}>
-                  <h1>{{ product.title | escape }}</h1>
+                  <h1>{{ product.selected_or_first_available_variant.metafields.custom.extra_data_merch_name | default: product.title | escape }}</h1>
                   <a href="{{ product.url }}" class="product__title">
                     <h2 class="h1">
-                      {{ product.title | escape }}
+                      {{ product.selected_or_first_available_variant.metafields.custom.extra_data_merch_name | default: product.title | escape }}
                     </h2>
                   </a>
                 </div>

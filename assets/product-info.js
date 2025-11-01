@@ -209,6 +209,17 @@ if (!customElements.get('product-info')) {
         });
       }
 
+      updateTitle(html) {
+        const titleSource = html.querySelector('.product__title');
+        const titleDestinations = this.querySelectorAll('.product__title');
+
+        titleDestinations.forEach((titleDestination) => {
+          if (titleSource && titleDestination) {
+            titleDestination.innerHTML = titleSource.innerHTML;
+          }
+        });
+      }
+
       handleUpdateProductInfo(productUrl) {
         return (html) => {
           const variant = this.getSelectedVariant(html);
@@ -228,6 +239,7 @@ if (!customElements.get('product-info')) {
           // filter product media alt via variant sku
           this.updateMediaViaSkuFromAlt(html)
           this.updateDescription(html);
+          this.updateTitle(html);
 
           const updateSourceFromDestination = (id, shouldHide = (source) => false) => {
             const source = html.getElementById(`${id}-${this.sectionId}`);
