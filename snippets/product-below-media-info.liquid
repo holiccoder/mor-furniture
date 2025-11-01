@@ -1,6 +1,6 @@
 {% liquid
     assign selected_variant = product.selected_or_first_available_variant 
-    assign selected_variant_description = selected_variant.description | default: product.description
+    assign selected_variant_description = selected_variant.metafields.custom.extra_data_romance_description | default: product.description
 %}
 
 <div class="product-below-media-info">
