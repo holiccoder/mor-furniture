@@ -15,8 +15,8 @@
         "slide_Wh6tt6": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/FD_Desktop_BF.jpg",
-            "image_mobile": "shopify://shop_images/FD_Mobile_BF.jpg",
+            "image": "shopify://shop_images/FD_Desktop_Active_BF25.jpg",
+            "image_mobile": "shopify://shop_images/FD_Mobile_Active_BF25.jpg",
             "text_box_blur": false,
             "image_overlay_opacity": 0,
             "heading": "",
