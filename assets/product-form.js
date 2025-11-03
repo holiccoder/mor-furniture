@@ -31,6 +31,17 @@ if (!customElements.get('product-form')) {
         localStorage.setItem(key, JSON.stringify(recentlyAddedProducts));
       }
 
+      getCookie(name) {
+        const nameEQ = name + "=";
+        const ca = document.cookie.split(';');
+        for (let i = 0; i < ca.length; i++) {
+          let c = ca[i];
+          while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+          if (c.indexOf(nameEQ) === 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
+        }
+        return null;
+      }
+
       onSubmitHandler(evt) {
         evt.preventDefault();
         if (this.submitButton.getAttribute('aria-disabled') === 'true') return;
@@ -53,6 +64,11 @@ if (!customElements.get('product-form')) {
           );
           formData.append('sections_url', window.location.pathname);
           this.cart.setActiveElement(document.activeElement);
+        }
+
+        const storeCode = this.getCookie('mor_store_code');
+        if (storeCode) {
+          formData.append('attributes[store-code]', storeCode);
         }
         config.body = formData;
 
