@@ -199,8 +199,8 @@ if (!customElements.get('product-info')) {
       }
 
       updateDescription(html) {
-        const descriptionSource = html.querySelector('.product__description');
-        const descriptionDestinations = this.querySelectorAll('.product__description');
+        const descriptionSource = html.querySelector('.variant-description');
+        const descriptionDestinations = this.querySelectorAll('.variant-description');
 
         descriptionDestinations.forEach((descriptionDestination) => {
           if (descriptionSource && descriptionDestination) {
