@@ -50,6 +50,7 @@ class StoreLocatorDrawer extends HTMLElement {
     const storedStoreCode = this.getCookie('mor_store_code') || ''
     if (storedStoreCode) {
       try {
+        this.currentStore = {}
         this.allStoresData.map(store => {
           if (store['store-cd'] === storedStoreCode) {
             this.currentStore = store;
