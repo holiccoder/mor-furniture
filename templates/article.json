@@ -89,7 +89,7 @@
         "product_card_style": "style1",
         "hide_on_desktop": false,
         "background_color": "#f1ece2",
-        "button_label": "View All",
+        "button_label": "",
         "button_url": "",
         "desktop_slides": 4,
         "desktop_slide_gap": 5,
