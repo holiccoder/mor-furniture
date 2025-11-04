@@ -100,7 +100,7 @@
       "name": "Designer Series",
       "settings": {
         "blog": "designer-series",
-        "post_limit": 3,
+        "post_limit": 4,
         "heading": "Designer Series",
         "heading_size": "h2",
         "columns_desktop": 4,
