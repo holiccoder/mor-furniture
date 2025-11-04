@@ -47,12 +47,22 @@
             "subtitle": "Progressively incentivize cooperative systems through technically sound functionalities. The credibly productivate seamless data.",
             "tag": ""
           }
+        },
+        "blog_XLTzpF": {
+          "type": "blog",
+          "settings": {
+            "article": "buying-guides/what-is-the-standard-dining-room-table-height",
+            "article_image": "shopify://shop_images/Palm_Springs_Dining_Room_In_Gray.jpg",
+            "subtitle": "Progressively incentivize cooperative systems through technically sound functionalities. The credibly productivate seamless data.",
+            "tag": ""
+          }
         }
       },
       "block_order": [
         "blog_WHwbpY",
         "blog_c6byq3",
-        "blog_UWNKJU"
+        "blog_UWNKJU",
+        "blog_XLTzpF"
       ],
       "name": "Latest Blogs",
       "settings": {
