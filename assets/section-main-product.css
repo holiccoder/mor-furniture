@@ -501,6 +501,13 @@ a.product__text {
   max-width: 276px;
 }
 
+product-info .product .price__container {
+  margin-bottom: 0;
+}
+product-info square-placement {
+  margin-top: -8px !important;
+}
+
 .product__info-wrapper .price__container .price-item--last,
 .product__info-wrapper .price__container .price-item.price-item--regular:not(s) {
   font-size: 34px;

@@ -3294,6 +3294,12 @@ class StorePrice extends HTMLElement {
   renderPrice() {
     const priceDom = this.querySelector('[data-store-price-value]');
     const comparePriceDom = this.querySelector('[data-store-original-price-value]');
+
+    const productInfo = this.closest('product-info');
+    let afterPayDom = null;
+    if (productInfo) {
+      afterPayDom = productInfo.querySelector('square-placement');
+    }
     const mapPrice = this.storesPrice[this.currentStoreCode]?.mapPrice;
     const promPrice = this.storesPrice[this.currentStoreCode]?.promPrice;
     const webPrice = this.storesPrice[this.currentStoreCode]?.webPrice;
@@ -3325,6 +3331,9 @@ class StorePrice extends HTMLElement {
 
     priceDom.textContent = finalPrice;
     comparePriceDom.textContent = comparedPrice;
+    if (afterPayDom) {
+      afterPayDom.setAttribute('data-amount', finalPrice.replaceAll(',', '').replace(/[^\d.]/g, ''));
+    }
   }
 
   getCurrentStoreCode() {

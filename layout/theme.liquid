@@ -443,6 +443,10 @@ body {
         document.documentElement.classList.add('shopify-design-mode');
       }
     </script>
+    {% comment %} After pay {% endcomment %}
+    {% if template.name == 'product' %}
+      <script src="https://js.squarecdn.com/square-marketplace.js"></script>
+    {% endif %}
   </head>
 
   <body class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %} {{ page.handle }}">
