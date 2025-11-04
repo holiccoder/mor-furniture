@@ -898,19 +898,10 @@
         "item_PRBQFL": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/mirror-over-bed.jpg",
-            "title": "Living Room",
-            "description": "14 0utdoor Living Trends to Try in 2025",
-            "url": "shopify://blogs/decorating-design/placing-mirrors-over-beds-pros-cons"
-          }
-        },
-        "item_pRmDUD": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/01c469a659e2ccc5ea0feb187c8a803eeb34c9dd.jpg",
-            "title": "Living Room",
-            "description": "14 0utdoor Living Trends to Try in 2025",
-            "url": ""
+            "image": "shopify://shop_images/a-fusion-of-modern-mexi-cali-charm_desingerseries_banner.jpg",
+            "title": "Designer Series: A Fusion of Modern Mexi-Cali Charm",
+            "description": "We’re excited to feature Celeste Roberts, a talented interior designer with a flair for blending cultural influences and modern aesthetics. Known for her unique \"Modern Mexi-Cali\" style, Celeste brings a fresh, vibrant blend of her Mexican heritage and California upbringing into every space she touches.",
+            "url": "shopify://blogs/designer-series/a-fusion-of-modern-mexi-cali-charm"
           }
         }
       },
@@ -918,8 +909,7 @@
         "item_WKTPVH",
         "item_kTH39R",
         "item_UrAXDL",
-        "item_PRBQFL",
-        "item_pRmDUD"
+        "item_PRBQFL"
       ],
       "name": "Recent Blog",
       "settings": {
