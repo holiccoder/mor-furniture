@@ -115,11 +115,11 @@
     },
     "featured_blog_yabdLy": {
       "type": "featured-blog",
-      "name": "Designer Series",
+      "name": "Furniture Care & Maintenance",
       "settings": {
-        "blog": "designer-series",
+        "blog": "furniture-care-maintenance",
         "post_limit": 4,
-        "heading": "Designer Series",
+        "heading": "Furniture Care & Maintenance",
         "heading_size": "h2",
         "columns_desktop": 4,
         "show_view_all": true,
