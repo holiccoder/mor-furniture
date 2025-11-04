@@ -136,6 +136,13 @@
             "text": "Dining Chairs",
             "url": "shopify://collections/dining-chairs"
           }
+        },
+        "item_qA6qfK": {
+          "type": "item",
+          "settings": {
+            "text": "Consoles",
+            "url": "shopify://collections/media-consoles-hutches"
+          }
         }
       },
       "block_order": [
@@ -146,7 +153,8 @@
         "item_fPEgzq",
         "item_jRFCkf",
         "item_tgxLTi",
-        "item_kAwE8g"
+        "item_kAwE8g",
+        "item_qA6qfK"
       ],
       "name": "More Links",
       "settings": {
