@@ -157,6 +157,13 @@
             "text": "Lamps",
             "url": "shopify://collections/accents-lamps-lighting"
           }
+        },
+        "item_9NCFTY": {
+          "type": "item",
+          "settings": {
+            "text": "Rugs",
+            "url": "shopify://collections/accents-rugs"
+          }
         }
       },
       "block_order": [
@@ -170,7 +177,8 @@
         "item_kAwE8g",
         "item_qA6qfK",
         "item_NpB9kM",
-        "item_MCCbUc"
+        "item_MCCbUc",
+        "item_9NCFTY"
       ],
       "name": "More Links",
       "settings": {
