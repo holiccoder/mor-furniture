@@ -108,13 +108,21 @@
             "text": "Nightstands",
             "url": "shopify://collections/nightstands-bedside-tables"
           }
+        },
+        "item_fPEgzq": {
+          "type": "item",
+          "settings": {
+            "text": "Mattresses",
+            "url": "shopify://collections/mattresses-1"
+          }
         }
       },
       "block_order": [
         "item_GCYwhA",
         "item_xGatVY",
         "item_ppBLQ3",
-        "item_tHL39P"
+        "item_tHL39P",
+        "item_fPEgzq"
       ],
       "name": "More Links",
       "settings": {
