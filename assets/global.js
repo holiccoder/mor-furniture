@@ -2588,16 +2588,18 @@ class Quickview extends HTMLElement {
 
   }
   fetchProduct() {
-    const sectionId = document.querySelector(".main-product-section").dataset.section;
-    const sectionUrl = `${this.dataset.productUrl}?section_id=${sectionId}`;
-
+    let sectionUrl = this.dataset.productUrl;
+    
+    if (!sectionUrl) return;
     fetch(sectionUrl)
       .then((response) => response.text())
       .then((responseText) => {
         const html = new DOMParser().parseFromString(responseText, 'text/html');
+        // console.log('html', html);
         const productElement = html.querySelector('#MainContent > section > product-info');
         if (productElement) {
-          this.drawer.querySelector('.quickview-modal__content').innerHTML = productElement.innerHTML;
+          this.drawer.querySelector('.quickview-modal__content').innerHTML = '';
+          this.drawer.querySelector('.quickview-modal__content').append(productElement.cloneNode(true));
           this.open();
         }
       })

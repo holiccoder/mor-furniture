@@ -224,7 +224,7 @@ if (!customElements.get('product-info')) {
         return (html) => {
           const variant = this.getSelectedVariant(html);
 
-          this.pickupAvailability?.update(variant);
+          this.pickupAvailability.update ? this.pickupAvailability.update(variant) : null;
           this.updateOptionValues(html);
           this.updateURL(productUrl, variant?.id);
           this.updateVariantInputs(variant?.id);
@@ -286,9 +286,11 @@ if (!customElements.get('product-info')) {
       }
 
       updateURL(url, variantId) {
-        this.querySelector('share-button')?.updateUrl(
-          `${window.shopUrl}${url}${variantId ? `?variant=${variantId}` : ''}`
-        );
+        if (this.querySelector('share-button') && this.querySelector('share-button').updateUrl) {
+          this.querySelector('share-button')?.updateUrl(
+            `${window.shopUrl}${url}${variantId ? `?variant=${variantId}` : ''}`
+          );
+        }
 
         if (this.dataset.updateUrl === 'false') return;
         window.history.replaceState({}, '', `${url}${variantId ? `?variant=${variantId}` : ''}`);

@@ -354,7 +354,7 @@
                     style="--animation-order: {{ forloop.index }};"
                   {% endif %}
                 >
-                  {% render 'more-in-collection-card', product: product %}
+                  {% render 'more-in-collection-card', product: product, open_modal: true %}
                 </li>
                 {%- assign skip_card_product_styles = true -%}
               {%- endfor -%}

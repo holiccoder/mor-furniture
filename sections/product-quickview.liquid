@@ -69,3 +69,9 @@
     <div class="quickview-modal__content"></div>
   </div>
 </quickview-modal>
+
+{% unless template.name == 'product' %}
+  <script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+{% endunless %}
+  
