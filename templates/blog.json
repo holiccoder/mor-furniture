@@ -97,9 +97,9 @@
     },
     "featured_blog_hNchg4": {
       "type": "featured-blog",
-      "name": "Furniture Care & Maintenance",
+      "name": "Buying Guides",
       "settings": {
-        "blog": "furniture-care-maintenance",
+        "blog": "buying-guides",
         "post_limit": 4,
         "heading": "Furniture Care & Maintenance",
         "heading_size": "h2",
