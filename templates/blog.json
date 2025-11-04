@@ -47,30 +47,39 @@
             "subtitle": "Progressively incentivize cooperative systems through technically sound functionalities. The credibly productivate seamless data.",
             "tag": ""
           }
-        },
-        "blog_XLTzpF": {
-          "type": "blog",
-          "settings": {
-            "article": "buying-guides/what-is-the-standard-dining-room-table-height",
-            "article_image": "shopify://shop_images/Palm_Springs_Dining_Room_In_Gray.jpg",
-            "subtitle": "Progressively incentivize cooperative systems through technically sound functionalities. The credibly productivate seamless data.",
-            "tag": ""
-          }
         }
       },
       "block_order": [
         "blog_WHwbpY",
         "blog_c6byq3",
-        "blog_UWNKJU",
-        "blog_XLTzpF"
+        "blog_UWNKJU"
       ],
       "name": "Latest Blogs",
       "settings": {
         "title": "Our Lasted Blogs"
       }
     },
+    "featured_blog_dKfHzm": {
+      "type": "featured-blog",
+      "name": "Decorating & Design",
+      "settings": {
+        "blog": "decorating-design",
+        "post_limit": 3,
+        "heading": "Decorating & Design",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": true,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "main": {
       "type": "main-blog",
+      "disabled": true,
       "settings": {
         "layout": "grid",
         "show_image": true,
@@ -85,6 +94,7 @@
   "order": [
     "blog_banner_k79aUM",
     "lasted_blogs_NtM4dn",
+    "featured_blog_dKfHzm",
     "main"
   ]
 }
