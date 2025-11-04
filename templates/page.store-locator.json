@@ -61,6 +61,7 @@
         "item_GRmhEB",
         "item_9T49Dz"
       ],
+      "disabled": true,
       "name": "Recent Blog",
       "settings": {
         "heading": "Get Shopping Help",
@@ -125,6 +126,7 @@
     },
     "widget_recently_added_to_cart_product_KBVacC": {
       "type": "widget-recently-added-to-cart-product",
+      "disabled": true,
       "name": "Recently Added Products",
       "settings": {
         "heading": "Your Shopping Cart History",
