@@ -122,6 +122,13 @@
             "text": "Pillows",
             "url": "shopify://collections/pillows"
           }
+        },
+        "item_tgxLTi": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Tables",
+            "url": "shopify://collections/dining-tables"
+          }
         }
       },
       "block_order": [
@@ -130,7 +137,8 @@
         "item_ppBLQ3",
         "item_tHL39P",
         "item_fPEgzq",
-        "item_jRFCkf"
+        "item_jRFCkf",
+        "item_tgxLTi"
       ],
       "name": "More Links",
       "settings": {
