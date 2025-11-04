@@ -923,7 +923,7 @@
       ],
       "name": "Recent Blog",
       "settings": {
-        "heading": "Inspiration",
+        "heading": "Inspiration for Your Home",
         "hide_on_desktop": false,
         "background_color": "rgba(0,0,0,0)",
         "slides_per_view_pc": 3,
