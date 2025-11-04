@@ -98,15 +98,15 @@
         "item_ppBLQ3": {
           "type": "item",
           "settings": {
-            "text": "Living Room",
-            "url": ""
+            "text": "Beds",
+            "url": "shopify://collections/beds"
           }
         },
         "item_tHL39P": {
           "type": "item",
           "settings": {
-            "text": "Living Room",
-            "url": ""
+            "text": "Nightstands",
+            "url": "shopify://collections/nightstands-bedside-tables"
           }
         }
       },
