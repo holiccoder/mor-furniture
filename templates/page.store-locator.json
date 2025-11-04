@@ -115,6 +115,13 @@
             "text": "Mattresses",
             "url": "shopify://collections/mattresses-1"
           }
+        },
+        "item_jRFCkf": {
+          "type": "item",
+          "settings": {
+            "text": "Pillows",
+            "url": "shopify://collections/pillows"
+          }
         }
       },
       "block_order": [
@@ -122,7 +129,8 @@
         "item_xGatVY",
         "item_ppBLQ3",
         "item_tHL39P",
-        "item_fPEgzq"
+        "item_fPEgzq",
+        "item_jRFCkf"
       ],
       "name": "More Links",
       "settings": {
