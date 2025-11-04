@@ -77,6 +77,24 @@
         "padding_bottom": 36
       }
     },
+    "featured_blog_hNchg4": {
+      "type": "featured-blog",
+      "name": "Furniture Care & Maintenance",
+      "settings": {
+        "blog": "furniture-care-maintenance",
+        "post_limit": 3,
+        "heading": "Furniture Care & Maintenance",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": true,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "main": {
       "type": "main-blog",
       "disabled": true,
@@ -95,6 +113,7 @@
     "blog_banner_k79aUM",
     "lasted_blogs_NtM4dn",
     "featured_blog_dKfHzm",
+    "featured_blog_hNchg4",
     "main"
   ]
 }
