@@ -22,7 +22,7 @@
       "type": "store-locator",
       "name": "Store Locator",
       "settings": {
-        "store_locator_description": "Grand Opening Alert! Join our Friends and Family Event at our new store in Lone Tree, CO. RSVP Now )"
+        "store_locator_description": ""
       }
     },
     "widget_blog_x4KwLc": {
@@ -132,7 +132,7 @@
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
-        "background_color": "transparent",
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "",
         "desktop_slides": 4,
