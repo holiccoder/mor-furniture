@@ -150,6 +150,13 @@
             "text": "Desks",
             "url": "shopify://collections/desks-chairs-file-cabinets"
           }
+        },
+        "item_MCCbUc": {
+          "type": "item",
+          "settings": {
+            "text": "Lamps",
+            "url": "shopify://collections/accents-lamps-lighting"
+          }
         }
       },
       "block_order": [
@@ -162,7 +169,8 @@
         "item_tgxLTi",
         "item_kAwE8g",
         "item_qA6qfK",
-        "item_NpB9kM"
+        "item_NpB9kM",
+        "item_MCCbUc"
       ],
       "name": "More Links",
       "settings": {
