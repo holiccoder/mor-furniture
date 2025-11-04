@@ -129,6 +129,13 @@
             "text": "Dining Tables",
             "url": "shopify://collections/dining-tables"
           }
+        },
+        "item_kAwE8g": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Chairs",
+            "url": "shopify://collections/dining-chairs"
+          }
         }
       },
       "block_order": [
@@ -138,7 +145,8 @@
         "item_tHL39P",
         "item_fPEgzq",
         "item_jRFCkf",
-        "item_tgxLTi"
+        "item_tgxLTi",
+        "item_kAwE8g"
       ],
       "name": "More Links",
       "settings": {
