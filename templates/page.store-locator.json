@@ -217,7 +217,7 @@
       "type": "widget-recently-viewed",
       "name": "Recently Viewed",
       "settings": {
-        "heading": "Your Recently Viewed ltems",
+        "heading": "Recently Viewed",
         "collection": "sofas-with-features",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",

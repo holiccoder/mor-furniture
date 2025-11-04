@@ -189,7 +189,7 @@
       "type": "widget-recently-viewed",
       "name": "Recently Viewed",
       "settings": {
-        "heading": "",
+        "heading": "Recently Viewed",
         "collection": "living-room",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
