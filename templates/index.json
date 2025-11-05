@@ -20,7 +20,7 @@
             "loop": true,
             "muted": true,
             "show_controls": false,
-            "video_fit": "fill",
+            "video_fit": "cover",
             "video_height": 480,
             "background_color": "#ffffff",
             "border_thickness": 0,
