@@ -166,7 +166,7 @@
       "name": "Recommend by Name",
       "settings": {
         "color_scheme": "",
-        "title": "More in Collection",
+        "title": "More in {{ product.metafields.custom.product_extra_data_collection_name.value }} Collection",
         "padding_top": 0,
         "padding_bottom": 0,
         "mobile_padding_top": 0,
@@ -194,7 +194,7 @@
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
-        "background_color": "transparent",
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "",
         "desktop_slides": 4,
