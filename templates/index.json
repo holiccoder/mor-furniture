@@ -21,7 +21,7 @@
             "muted": true,
             "show_controls": false,
             "video_fit": "contain",
-            "video_height": 720,
+            "video_height": 480,
             "background_color": "#000000",
             "border_thickness": 0,
             "border_color": "#000000",
