@@ -17,6 +17,33 @@
   }
 {%- endstyle -%}
 
+{% liquid
+  assign cart_total_price = 0
+  assign store_code = cart.attributes['store-code']
+  
+  for item in cart.items
+    assign store_price_info = item.variant.metafields.custom.location_info.value[store_code]
+
+    assign original_price = item.original_price
+    assign final_price = item.final_price
+
+    if store_price_info != blank
+      if store_price_info.webPrice != blank
+        assign original_price = store_price_info.webPrice | times: 100
+      endif
+      if store_price_info.promPrice != blank
+        assign final_price = store_price_info.promPrice | times: 100
+      else
+        assign final_price = store_price_info.webPrice | times: 100
+      endif
+    endif
+
+    assign original_line_price = original_price | times: item.quantity
+    assign final_line_price = final_price | times: item.quantity
+
+    assign cart_total_price = cart_total_price | plus: final_line_price
+  endfor
+%}
 <div
   class="gradient color-{{ section.settings.color_scheme }}{% if cart == empty %} is-empty{% endif %}"
   id="main-cart-footer"
@@ -60,7 +87,7 @@
 
                 <div class="totals">
                   <h2 class="totals__total">{{ 'sections.cart.estimated_total' | t }}</h2>
-                  <p class="totals__total-value">{{ cart.total_price | money_with_currency }}</p>
+                  <p class="totals__total-value">{{ cart_total_price | money_with_currency }}</p>
                 </div>
 
                 <small class="tax-note caption-large rte">
