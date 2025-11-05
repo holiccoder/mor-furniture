@@ -2330,10 +2330,6 @@ product-form .product-form__submit::before {
   .wyw-product-info_price > .flex.justify-between.align-center{
     height: 40px;
   }
-  .wyw-product-info_price .jdgm-prev-badge__text {
-    color:  #616161;
-    font-size: 14px;
-  }
   .main-product-section .product .price__container {
     margin-bottom: 9px;
   }
