@@ -1238,7 +1238,7 @@
           "type": "content",
           "settings": {
             "title": "",
-            "body": "<p></p>{{ page.content }}"
+            "body": "{{ page.content }}"
           }
         },
         "content_ArDgRc": {
