@@ -110,7 +110,7 @@
           "type": "faq_item",
           "settings": {
             "question": "Where can I find out more about Afterpay?",
-            "answer": "<p> For more information, visit Afterpay’s FAQ page here. If you have a question about your Afterpay account, please contact their team via chat in the Afterpay app or submit a question here.</p>",
+            "answer": "<p> For more information, visit Afterpay’s FAQ page <a href=\"https://help.afterpay.com/hc/en-us/categories/360001002192-I-m-a-Customer\" target=\"_blank\" title=\"https://help.afterpay.com/hc/en-us/categories/360001002192-I-m-a-Customer\">here</a>. If you have a question about your Afterpay account, please contact their team via chat in the Afterpay app or submit a question here.</p>",
             "open_by_default": false
           }
         }
