@@ -1170,7 +1170,7 @@
           "type": "content",
           "settings": {
             "title": "",
-            "body": "<p>Your dining room is the one place where your entire family comes together each day. During a hectic week, sitting down for dinner may be the only chance you get to check in with your family. Our goal is to make this space as beautiful and comforting as the time you spend in it.</p>{{ page.content }}"
+            "body": "{{ page.content }}"
           }
         },
         "content_ArDgRc": {
