@@ -120,6 +120,10 @@
       return swatch.OPTN_VALUE || swatch.ATTRIB_VALUE || '';
     }
 
+    function optimizeSwatchImage(imageUrl) {
+      return `https://image-proxy.production.mor.merce.io/80x0,q80,jpg/${imageUrl}?w=60`;
+    }
+
     // Function to save current custom swatch selections to sessionStorage
     function saveCustomSwatchSelections() {
       const customSwatchesContainer = document.querySelector('.js-custom-swatches');
@@ -277,7 +281,7 @@
               "
             >
               <img
-                src="${swatch.IMAGE_URL}"
+                src="${optimizeSwatchImage(swatch.IMAGE_URL, '60x60')}"
                 alt="${swatchValue}"
                 style="
                   width: 100%;
@@ -708,7 +712,7 @@
 
         button.innerHTML = `
           <img
-            src="${swatch.IMAGE_URL}"
+            src="${optimizeSwatchImage(swatch.IMAGE_URL, '60x60')}"
             alt="${swatchValue}"
             style="
               width: 100%;
