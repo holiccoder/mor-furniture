@@ -262,7 +262,7 @@
           "type": "table",
           "settings": {
             "table_head": "Distance from Warehouse|Surcharges",
-            "table_content": "61 – 75 miles|$50.00,\n76 – 100 miles|$75.00,\n101– 125 miles|$100.00,\n126 – 150 miles|$150.00,\n151 – 175 miles|$200.00,\n176 – 200 miles|$250.00,\n201 – 250 miles|$300.00,\n251 – 300 miles|$350.00,\n301 - 350 miles|$425.00,\n351 - 400 – 75 miles|$500.00,\n401 - 500 miles|$600.00,\n501 – 650 miles|$700.00,"
+            "table_content": "61 – 75 miles|$50.00,\n76 – 100 miles|$75.00,\n101– 125 miles|$100.00,\n126 – 150 miles|$150.00,\n151 – 175 miles|$200.00,\n176 – 200 miles|$250.00,\n201 – 250 miles|$300.00,\n251 – 300 miles|$350.00,\n301 - 350 miles|$425.00,\n351 - 400  miles|$500.00,\n401 - 500 miles|$600.00,\n501 – 650 miles|$700.00,"
           }
         }
       },
