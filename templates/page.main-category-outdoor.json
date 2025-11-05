@@ -1150,7 +1150,7 @@
           "type": "content",
           "settings": {
             "title": "",
-            "body": "<p>It's often the little things that count. Accent pieces in a room are like the jewelry that makes your outfit pop. They add that little something extra that turns a good design into a great design. At Mor Furniture for Less we offer accent decor that transforms your space into a completed room.<br/> </p><p>Art accent pieces, throw pillows, candle holders, clocks, mirrors, area rugs, vases, trays, and wall art add the perfect finishing touch of sparkle, texture, or color. Every room in your home can benefit from the right accent pieces.</p>{{ page.content }}{{ page.content }}"
+            "body": "<p>It's often the little things that count. Accent pieces in a room are like the jewelry that makes your outfit pop. They add that little something extra that turns a good design into a great design. At Mor Furniture for Less we offer accent decor that transforms your space into a completed room.<br/> </p><p>Art accent pieces, throw pillows, candle holders, clocks, mirrors, area rugs, vases, trays, and wall art add the perfect finishing touch of sparkle, texture, or color. Every room in your home can benefit from the right accent pieces.</p>{{ page.content }}{{ page.content }}{{ page.content }}"
           }
         },
         "content_ArDgRc": {
