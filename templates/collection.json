@@ -392,15 +392,14 @@
           "type": "content",
           "settings": {
             "title": "",
-            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.</p>{{ collection.description }}"
+            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.</p><p></p>"
           }
         },
         "content_8nprHr": {
           "type": "content",
-          "disabled": true,
           "settings": {
-            "title": "Mor Home Furniture Store",
-            "body": "<p>When on the hunt for new home furniture, Mor Furniture for Less is the place to shop. Here at Mor Furniture for Less, we bring a sense of family to everything we do. We know what families want most out of a home furniture store: reliability, convenience, and most importantly, affordability.<br/><br/>However, you also want home furniture that is stylish and built to last. You need pieces that will stand up to the wear and tear of frequent use, the many holiday gatherings and get-togethers, family movie nights, slumber parties, and more. You need pieces that match your decor and complement the theme of your living space without feeling stuffy. That's precisely what Mor Furniture for Less provides.</p>"
+            "title": "",
+            "body": "{{ collection.description }}"
           }
         },
         "content_MNFQbK": {
