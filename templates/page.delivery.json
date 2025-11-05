@@ -65,6 +65,7 @@
       "name": "Delivery Banner",
       "settings": {
         "desktop_image": "shopify://shop_images/Delivery_Banner.png",
+        "mobile_image": "shopify://shop_images/Delivery_whiteglove_desktop.jpg",
         "show_overlay": true,
         "show_mobile_overlay": true
       }
