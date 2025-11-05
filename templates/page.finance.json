@@ -62,18 +62,6 @@
       "name": "Delivery Description",
       "settings": {}
     },
-    "image_banner_easy_kyKBPz": {
-      "type": "image-banner-easy",
-      "name": "Image banner(easy)",
-      "settings": {
-        "link_to_sub_nav": "",
-        "image": "shopify://shop_images/22-AP-131-729x90px_PI4_White.jpg",
-        "full_width": false,
-        "desktop_content_position": "middle-center",
-        "desktop_content_alignment": "center",
-        "color_scheme": ""
-      }
-    },
     "finance_credit_cards_section_QWfLqk": {
       "type": "finance-credit-cards-section",
       "blocks": {
@@ -170,7 +158,7 @@
       "name": "Finance Table",
       "settings": {
         "title": "Mor Furniture Credit Card Special Financing Offers",
-        "subtitle": "Offered by Synchrony Bank"
+        "subtitle": "Offered by Synchrony Bank in Stores"
       }
     },
     "finance_credit_cards_with_button_section_AGfNVN": {
@@ -468,7 +456,6 @@
     "main",
     "delivery_banner_b3YTbq",
     "delivery_description_VtnpR3",
-    "image_banner_easy_kyKBPz",
     "finance_credit_cards_section_QWfLqk",
     "finance_widget_multicolumn_MAnrmY",
     "finance_table_PbHXGg",
