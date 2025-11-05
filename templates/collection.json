@@ -391,12 +391,13 @@
         "content_GznB4T": {
           "type": "content",
           "settings": {
-            "title": "Get Mor from Your Home Furniture Store",
-            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.</p>"
+            "title": "",
+            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.</p>{{ collection.description }}"
           }
         },
         "content_8nprHr": {
           "type": "content",
+          "disabled": true,
           "settings": {
             "title": "Mor Home Furniture Store",
             "body": "<p>When on the hunt for new home furniture, Mor Furniture for Less is the place to shop. Here at Mor Furniture for Less, we bring a sense of family to everything we do. We know what families want most out of a home furniture store: reliability, convenience, and most importantly, affordability.<br/><br/>However, you also want home furniture that is stylish and built to last. You need pieces that will stand up to the wear and tear of frequent use, the many holiday gatherings and get-togethers, family movie nights, slumber parties, and more. You need pieces that match your decor and complement the theme of your living space without feeling stuffy. That's precisely what Mor Furniture for Less provides.</p>"
@@ -404,6 +405,7 @@
         },
         "content_MNFQbK": {
           "type": "content",
+          "disabled": true,
           "settings": {
             "title": "Why Shop Mor Home Furniture Store",
             "body": "<p>We find that many casual shoppers become Mor Furniture for Less customers for life after purchasing home furniture from our friendly design associates. That's because here at Mor, we present several undeniable offers. Not only do we offer traditional price matching to ensure that if the sum of your total purchase is offered for less during the 30 days after receiving your merchandise, we will issue you an in-store credit for the difference, but we also feature a Double-the-Difference Guarantee. This guarantee states that should you find an identical piece of home furniture at a local competitor for less within 30 days after receiving your merchandise, we will give you back the difference as a store credit times two. Not many furniture stores can say that.</p>"
@@ -411,6 +413,7 @@
         },
         "content_W4jfdP": {
           "type": "content",
+          "disabled": true,
           "settings": {
             "title": "Mor Furniture Store: Warranties & Protection Plans",
             "body": "<p>Mor Furniture Store: Warranties & Protection Plans</p>"
@@ -418,6 +421,7 @@
         },
         "content_eWN69m": {
           "type": "content",
+          "disabled": true,
           "settings": {
             "title": "Flexible Financing On Your West Coast Furniture",
             "body": "<p>If you're looking into furniture leasing, be sure to check out our flexible financing options for those who qualify. Shop Mor Furniture for Less today, either in-person at one of our beautiful showrooms, outlets, or clearance centers, or browse products online from anywhere. Let's transform your house into a home.</p>"
@@ -425,6 +429,7 @@
         },
         "content_ypDwgb": {
           "type": "content",
+          "disabled": true,
           "settings": {
             "title": "Mor Furniture for Less Delivery & Pickup",
             "body": "<p>We offer three easy ways to get your furniture:</p><ul><li>In-store pickup</li><li>Doorstep delivery</li><li>White-glove delivery</li></ul><p>When you select our white-glove option, you can schedule delivery for a day you'll be home and let us take care of all the work. We'll remove old mattresses for free, haul away packaging, and arrange your new furniture just as you wish. You can also request doorstep delivery, and our drivers will bring your purchase to your home for you to set up at whatever time works best for you.</p>"
@@ -432,6 +437,7 @@
         },
         "content_ykzAxU": {
           "type": "content",
+          "disabled": true,
           "settings": {
             "title": "Find a \"Mor Furniture Store Near Me\"",
             "body": "<p>With nearly 40 locations throughout seven states, it's easy to find West Coast furniture at Mor Furniture for Less using our convenient store locator. Shop warehouses and showrooms in the following states:</p><ul><li>California</li><li>Washington</li><li>Oregon</li><li>Idaho</li><li>Arizona</li><li>Nevada</li><li>New Mexico</li></ul><p>You can also browse our online furniture store and order items for delivery to our covered regions. Pick from the same convenient options, including doorstep or white-glove delivery, to get your new furniture in the way that works for you.</p>"
@@ -439,6 +445,7 @@
         },
         "content_z9wzEz": {
           "type": "content",
+          "disabled": true,
           "settings": {
             "title": "Washington",
             "body": "<p>Mor Furniture for Less is proud to offer rock-bottom prices year-round with our double-the-difference guarantee*. However, that doesn't stop us from regularly running show-stopping doorbuster deals! Find special discounts on holiday weekends, seasonal steals and deals, and a large selection of furniture on sale every day of the week. Beautifying your home shouldn't break the bank; we're here to help you make it happen–without the hassle!</p>"
@@ -446,6 +453,7 @@
         },
         "content_Xw9Trq": {
           "type": "content",
+          "disabled": true,
           "settings": {
             "title": "Shop Mor Furniture for Less Today",
             "body": "<p>Shop Mor Furniture for Less today and see why customers are raving about their experience at our furniture stores! Our Google reviews speak for themselves. People say the Mor staff is \"amazing,\" \"kind,\" and \"welcoming.\" We're known for providing a great variety of items in all shapes, sizes, colors, and styles. Here, you'll find durable, elegant, fashionable furniture for every space.<br/><br/>From the largest homes to the smallest apartments, we have the items you need to complete the look you're going for. With complete furniture sets and the perfect finishing touches, there's nothing we don't have. Shop our line of accessories, including bedding and decorative accents, and make any place feel just like home.</p>"
