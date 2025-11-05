@@ -117,6 +117,13 @@
             "discription_icon": "shopify://shop_images/Group_1321317347.png"
           }
         },
+        "description_qa6cHQ": {
+          "type": "description",
+          "settings": {
+            "text": "<p>Your furniture will arrive in its original packaging and may require assembly. Please be aware some manufacturers do not provide assembly instructions.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317347.png"
+          }
+        },
         "description_JfGVYw": {
           "type": "description",
           "settings": {
@@ -145,6 +152,7 @@
         "heading_44GHym",
         "subtitle_WjD9N7",
         "description_NiY3EC",
+        "description_qa6cHQ",
         "description_JfGVYw",
         "description_YyHE3b",
         "description_hm4RAT"
