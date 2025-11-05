@@ -111,6 +111,7 @@
         "column_bGJzP3": {
           "type": "column",
           "settings": {
+            "image": "shopify://shop_images/tap-and-beep.jpg",
             "title": "Step 1",
             "text": "<p>Make a purchase of your new furntiure from any Mor Furniture Showroom!</p>",
             "link_label": "",
@@ -120,6 +121,7 @@
         "column_9EmhHE": {
           "type": "column",
           "settings": {
+            "image": "shopify://shop_images/hands-hold-up-a-camera-to-take-a-photo.jpg",
             "title": "Step 2",
             "text": "<p>Submit pictures of your used furniture for donation approval to ensure that your furniture is still in good, clean and usable condition.</p>",
             "link_label": "",
@@ -129,6 +131,7 @@
         "column_YVgUxL": {
           "type": "column",
           "settings": {
+            "image": "shopify://shop_images/Delivery_whiteglove_desktop.jpg",
             "title": "Step 3",
             "text": "<p>When approved, schedule the delivery of your new furniture and the pick up of your donated furniture. </p>",
             "link_label": "",
