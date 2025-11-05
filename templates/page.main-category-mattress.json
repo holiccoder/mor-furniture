@@ -1121,7 +1121,7 @@
           "type": "content",
           "settings": {
             "title": "",
-            "body": "<p>Mor Furniture for Less has the best mattresses for sale, backed by our SleepMor experts. We're here to help you decide which size mattress is right for your space, provide information on the dimensions of each standard size, and more. We'll help you learn when it's time to buy a new mattress and how to keep your bed clean and in good shape so you get the most years out of it (saving money in the long run).</p><p>With our unbeatable pricing guarantee, know that your mattress sale gets you the most bang for your buck. In fact, we're so sure that the Mor Furniture for Less mattress store will refund you the difference times two* if you find a better deal at another local retailer.</p>{{ page.content }}"
+            "body": "{{ page.content }}"
           }
         },
         "content_ArDgRc": {
