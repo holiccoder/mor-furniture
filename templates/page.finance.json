@@ -109,8 +109,8 @@
         "faq_item_VdMx7G": {
           "type": "faq_item",
           "settings": {
-            "question": "3. Does My Furniture Come With A Warranty?",
-            "answer": "<p>Warranty information will be provided here.</p>",
+            "question": "Where can I find out more about Afterpay?",
+            "answer": "<p> For more information, visit Afterpay’s FAQ page here. If you have a question about your Afterpay account, please contact their team via chat in the Afterpay app or submit a question here.</p>",
             "open_by_default": false
           }
         }
