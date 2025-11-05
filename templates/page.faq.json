@@ -352,6 +352,15 @@
             "page": ""
           }
         },
+        "collapsible_row_H3WCW7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is AfterPay?",
+            "icon": "check_mark",
+            "row_content": "<p>Afterpay is a service that allows us to offer our customers the ability to make purchases now and pay for them over time. Customers using the pay-in-4 option pay for their purchase total in four interest-free installments over six weeks. Customers get additional time to pay for high value orders when they use the monthly payments option, an installment-based lending product available at select merchants. To learn more, <a href=\"https://www.afterpay.com\" target=\"_blank\" title=\"https://www.afterpay.com\">visit www.afterpay.com</a>.</p>",
+            "page": ""
+          }
+        },
         "collapsible_row_FjQRE3": {
           "type": "collapsible_row",
           "settings": {
@@ -402,6 +411,7 @@
         "collapsible_row_ECLfxE",
         "collapsible_row_pA7cVh",
         "collapsible_row_hAjmnJ",
+        "collapsible_row_H3WCW7",
         "collapsible_row_FjQRE3",
         "collapsible_row_HrdWAh",
         "collapsible_row_9mAG3t",
