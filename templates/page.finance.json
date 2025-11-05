@@ -71,7 +71,7 @@
             "card_image": "shopify://shop_images/assets_035a3d41874344d79b6c7499e2e7a5bc_af40ca16b39442a4b0e15b6d9266a97d.webp",
             "title": "Now Offering Buy Now Pay Later",
             "subtitle": "Appropriate for a wider range of credit scores",
-            "features": "<ul><li>Special financing offers</li><li>Early invitations to special events & sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
+            "features": "<ul><li>Get everything you need now</li><li>Make the first payment upfront and the rest over time</li></ul><p></p>",
             "footer_text": "",
             "button_label": "",
             "button_url": ""
@@ -120,7 +120,7 @@
         "faq_item_kYMF9Y",
         "faq_item_VdMx7G"
       ],
-      "name": "Delivery FAQ",
+      "name": "AfterPay FAQ",
       "settings": {
         "title": ""
       }
