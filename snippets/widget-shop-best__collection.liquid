@@ -53,15 +53,12 @@
                     </div>
                     <h3 class="ellipsis3">{{ card_product.title }}</h3>
                     <div class="shop_best-product_footer">
-                      <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
-                        {{ card_product.metafields.judgeme.badge }}
-                      </div>
                       <div class="flex justify-between">
                         <div class="shop_best-product_price">
                           <store-price data-money-format="{{ shop.money_format }}"
-                            data-default-price="{{ product.custom.product_extra_data_web_prc | default: product.price | money_without_currency }}"
+                            data-default-price="{{ card_product.custom.product_extra_data_web_prc | default: card_product.price | money_without_currency }}"
                           >
-                            {% assign selected_product = product.selected_or_first_available_variant %}
+                            {% assign selected_product = card_product.selected_or_first_available_variant %}
                             <script type="application/json" data-store-price>{{ selected_product.metafields.custom.location_info | default: '' }}</script>
                             <div data-store-price-value></div>
                             <div data-store-original-price-value></div>
