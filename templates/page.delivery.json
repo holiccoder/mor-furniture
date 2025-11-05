@@ -171,7 +171,7 @@
         "subtitle_8Y9nEx": {
           "type": "subtitle",
           "settings": {
-            "title": "ASSEMBLY NOT INCLUDED"
+            "title": ""
           }
         },
         "description_TK8CR8": {
@@ -198,6 +198,7 @@
     },
     "delivery_small_banner_MQjFYT": {
       "type": "delivery-small-banner",
+      "disabled": true,
       "name": "Delivery Small Banner",
       "settings": {
         "title": "CHECK TO SEE IF WE DELIVER TO YOUR LOCATION",
@@ -379,7 +380,7 @@
             "title": "Do you have open orders you want to update?",
             "subtitle": "Schedule/Change Delivery Window",
             "link_text": "Update",
-            "link_url": "/account"
+            "link_url": "/pages/manager-order"
           }
         },
         "card_6UDAbx": {
