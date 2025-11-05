@@ -1185,7 +1185,7 @@
           "type": "content",
           "settings": {
             "title": "",
-            "body": "<p>Having the right bedroom furniture makes all the difference in your personal oasis. At the end of a busy day – or any time you need to retreat from the world - your bedroom should be a beautiful, sense-soothing sanctuary. Mor Furniture for Less can show you hundreds of ways to make your sacred space your own. Whether you're shopping for a complete bedroom set or an armoire, dresser, or nightstand to complement the decor you already love, we offer the style and quality craftsmanship you'll cherish for many years.</p><p>Mor Furniture for Less is the leading bedroom furniture store for West Coast residents. With 22 showrooms and ten warehouses throughout seven states, we're one of the largest furniture chains in the country. We proudly serve our customers with the absolute best prices and premier service, with more than forty years of experience in the industry.</p><p>Keep reading to learn more about why getting the best bedroom furniture is so important, essential items to include in your space, and tips to style your sleep space in a way that's uniquely yours.</p>{{ page.content }}"
+            "body": "{{ page.content }}"
           }
         },
         "content_ArDgRc": {
