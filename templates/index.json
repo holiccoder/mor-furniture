@@ -24,8 +24,8 @@
             "video_height": 480,
             "background_color": "#ffffff",
             "border_thickness": 0,
-            "border_color": "#000000",
-            "border_opacity": 100,
+            "border_color": "#ffffff",
+            "border_opacity": 0,
             "border_radius": 0
           },
           "blocks": {}
