@@ -68,6 +68,69 @@
         "card_VBhqLM": {
           "type": "card",
           "settings": {
+            "card_image": "shopify://shop_images/assets_035a3d41874344d79b6c7499e2e7a5bc_af40ca16b39442a4b0e15b6d9266a97d.webp",
+            "title": "Now Offering Buy Now Pay Later",
+            "subtitle": "Appropriate for a wider range of credit scores",
+            "features": "<ul><li>Special financing offers</li><li>Early invitations to special events & sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
+            "footer_text": "",
+            "button_label": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "card_VBhqLM"
+      ],
+      "name": "Credit Cards Section",
+      "settings": {
+        "is_main_page_width": false,
+        "main_title": ""
+      }
+    },
+    "delivery_faq_aDRgVa": {
+      "type": "delivery-faq",
+      "blocks": {
+        "faq_item_qVPtkx": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What is After Pay?",
+            "answer": "",
+            "open_by_default": true
+          }
+        },
+        "faq_item_kYMF9Y": {
+          "type": "faq_item",
+          "settings": {
+            "question": "2. When Can I Expect A Refund For A Cancelled Item?",
+            "answer": "<p>Refund information will be provided here.</p>",
+            "open_by_default": false
+          }
+        },
+        "faq_item_VdMx7G": {
+          "type": "faq_item",
+          "settings": {
+            "question": "3. Does My Furniture Come With A Warranty?",
+            "answer": "<p>Warranty information will be provided here.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "faq_item_qVPtkx",
+        "faq_item_kYMF9Y",
+        "faq_item_VdMx7G"
+      ],
+      "name": "Delivery FAQ",
+      "settings": {
+        "title": ""
+      }
+    },
+    "finance_credit_cards_section_dgPHiV": {
+      "type": "finance-credit-cards-section",
+      "blocks": {
+        "card_ddNTUJ": {
+          "type": "card",
+          "settings": {
             "card_image": "shopify://shop_images/1_12a1b1b5-6a07-42a8-95e8-57d071e6f773.png",
             "title": "Mor Furniture Synchrony Credit Card",
             "subtitle": "Appropriate for a wider range of credit scores",
@@ -79,7 +142,7 @@
         }
       },
       "block_order": [
-        "card_VBhqLM"
+        "card_ddNTUJ"
       ],
       "name": "Credit Cards Section",
       "settings": {
@@ -457,6 +520,8 @@
     "delivery_banner_b3YTbq",
     "delivery_description_VtnpR3",
     "finance_credit_cards_section_QWfLqk",
+    "delivery_faq_aDRgVa",
+    "finance_credit_cards_section_dgPHiV",
     "finance_widget_multicolumn_MAnrmY",
     "finance_table_PbHXGg",
     "finance_credit_cards_with_button_section_AGfNVN",
