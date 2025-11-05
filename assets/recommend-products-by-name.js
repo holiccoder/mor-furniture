@@ -9,6 +9,9 @@ class RecommendProductsByName extends HTMLElement {
     productItems.forEach(item => {
         // console.log('item', item);
         const itemTitle = item.querySelector('.card__heading a').innerText;
+        if (itemTitle && itemTitle.trim && itemTitle.trim() === this.dataset.productTitle) {
+            return; // skip the current product
+        }
         const price = item.querySelector('.price__container').innerHTML;
 
         const mediaEl = item.querySelector('.card__media .media');
