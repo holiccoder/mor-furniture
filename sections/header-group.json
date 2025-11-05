@@ -18,7 +18,7 @@
           "type": "announcement",
           "settings": {
             "text": "Shop Black Friday Sales | Up To 50% Off",
-            "link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "link": "/pages/promotions"
           }
         }
       },
