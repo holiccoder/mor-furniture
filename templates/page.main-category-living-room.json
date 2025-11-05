@@ -1238,7 +1238,7 @@
           "type": "content",
           "settings": {
             "title": "",
-            "body": "<p>Are you on the lookout for \"new and stylish living room furniture near me?\" Mor Furniture for Less, the West Coast's leading living room furniture store, is your destination. We offer a wide range of home decor and accent pieces for T.V. rooms, dens, and formal seating spaces. Our extensive collection of living room furniture is not only stylish but also diverse, with a variety of styles, colors, and fabrics to cater to every taste and preference, making your furniture shopping experience exciting and enjoyable.</p><p>Welcome family and friends with living room furniture that combines comfort and style with practical functionality. Purchasing a living room set makes choosing your living room décor easy. At Mor Furniture for Less, we offer a variety of living room furniture and sets, so you won't have to worry about whether or not your living room furniture pieces go together.</p>"
+            "body": "<p></p>{{ page.content }}"
           }
         },
         "content_ArDgRc": {
