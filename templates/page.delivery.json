@@ -113,7 +113,7 @@
         "description_NiY3EC": {
           "type": "description",
           "settings": {
-            "text": "<p>Your item(s) will be delivered to your doorstep on the scheduled day<em><strong>. </strong></em><em>Not recommended for larger items.</em></p>",
+            "text": "<p>Your item(s) will be delivered to your curbside, in your driveway, garage, carport or parking space.</p>",
             "discription_icon": "shopify://shop_images/Group_1321317347.png"
           }
         },
