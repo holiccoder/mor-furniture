@@ -23,6 +23,7 @@
       "blocks": {
         "banner_content_MeWG83": {
           "type": "banner_content",
+          "disabled": true,
           "settings": {
             "title": "Delivery Times & Fees",
             "zip_code": "90301",
