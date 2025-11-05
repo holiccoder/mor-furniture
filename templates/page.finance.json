@@ -68,7 +68,7 @@
       "settings": {
         "link_to_sub_nav": "",
         "image": "shopify://shop_images/22-AP-131-729x90px_PI4_White.jpg",
-        "full_width": true,
+        "full_width": false,
         "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
         "color_scheme": ""
