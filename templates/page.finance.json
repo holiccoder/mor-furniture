@@ -94,7 +94,7 @@
           "type": "faq_item",
           "settings": {
             "question": "What is After Pay?",
-            "answer": "<p>Afterpay is a service that allows us to offer our customers the ability to make purchases now and pay for them over time. Customers using the pay-in-4 option pay for their purchase total in four interest-free installments over six weeks. Customers get additional time to pay for high value orders when they use the monthly payments option, an installment-based lending product available at select merchants. To learn more, visit www.afterpay.com.<br/><br/></p>",
+            "answer": "<p>Afterpay is a service that allows us to offer our customers the ability to make purchases now and pay for them over time. Customers using the pay-in-4 option pay for their purchase total in four interest-free installments over six weeks. Customers get additional time to pay for high value orders when they use the monthly payments option, an installment-based lending product available at select merchants. To learn more, visit <a href=\"https://www.afterpay.com\" target=\"_blank\" title=\"https://www.afterpay.com\">www.afterpay.com</a>.<br/><br/></p>",
             "open_by_default": true
           }
         },
