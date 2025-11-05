@@ -35,10 +35,38 @@
       "block_order": [
         "banner_content_MeWG83"
       ],
+      "disabled": true,
       "name": "New Delivery Banner",
       "settings": {
         "image": "shopify://shop_images/Delivery_Banner.png",
         "image_mobile": "shopify://shop_images/Delivery_whiteglove_desktop.jpg"
+      }
+    },
+    "delivery_banner_zegahJ": {
+      "type": "delivery-banner",
+      "blocks": {
+        "heading_Xck8Fc": {
+          "type": "heading",
+          "settings": {
+            "title": "Delivery"
+          }
+        },
+        "subtitle_xJwNJk": {
+          "type": "subtitle",
+          "settings": {
+            "title": "At Mor Furniture, we know you want stylish furniture with convenient, timely, and well-priced delivery options."
+          }
+        }
+      },
+      "block_order": [
+        "heading_Xck8Fc",
+        "subtitle_xJwNJk"
+      ],
+      "name": "Delivery Banner",
+      "settings": {
+        "desktop_image": "shopify://shop_images/Delivery_Banner.png",
+        "show_overlay": true,
+        "show_mobile_overlay": true
       }
     },
     "delivery_image_with_text_caFUkj": {
@@ -452,6 +480,7 @@
   "order": [
     "main",
     "new_delivery_banner_ptUQch",
+    "delivery_banner_zegahJ",
     "delivery_image_with_text_caFUkj",
     "delivery_image_with_text_PLXpGE",
     "delivery_image_with_text_YLHHHM",
