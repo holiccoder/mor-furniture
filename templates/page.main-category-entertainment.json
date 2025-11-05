@@ -1152,7 +1152,7 @@
           "type": "content",
           "settings": {
             "title": "Home Office and Entertainment Furniture",
-            "body": "<p>Tie your entire living room or office together with a Mor Furniture for Less <a href=\"https://www.morfurniture.com/catalog/office-entertainment-entertainment-sets\" target=\"_self\">entertainment center</a>, TV stand, or media cabinet that combines ample storage with handsome good looks. Available in modern, contemporary, industrial, and traditional styles, our media centers and consoles give you the flexibility to use as one large unit, or as separate storage elements throughout a room. Our multipurpose units house TVs of different sizes, include mirrored display space for barware, store books and media, and conveniently hide unsightly wires and cables. Complete the look with a complementary <a href=\"https://www.morfurniture.com/catalog/office-entertainment-desks-chairs-file-cabinets\" target=\"_self\">office desk</a> and chair, TV table, or computer desk and you’ll be ready to focus on the work and play that matters most to you and your family.</p>{{ page.content }}"
+            "body": "{{ page.content }}"
           }
         },
         "content_ArDgRc": {
