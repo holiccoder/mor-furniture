@@ -102,7 +102,7 @@
           "type": "faq_item",
           "settings": {
             "question": "How do I use Afterpay online?",
-            "answer": "<p>Just shop on MorFurniture.com and checkout as usual. At checkout, choose Afterpay as your payment method. Log in or create an account and complete your order—it’s that easy!</p>",
+            "answer": "<p>Just shop on<a href=\"https:// MorFurniture.com\" target=\"_blank\" title=\"https:// MorFurniture.com\"> MorFurniture.com</a> and checkout as usual. At checkout, choose Afterpay as your payment method. Log in or create an account and complete your order—it’s that easy!</p>",
             "open_by_default": false
           }
         },
