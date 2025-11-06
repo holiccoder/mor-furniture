@@ -975,8 +975,8 @@
           "name": "Living Room",
           "settings": {
             "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
-            "title": "Living Room",
-            "url": "shopify://collections/living-room",
+            "title": "Stonemeade",
+            "url": "shopify://collections/stonemeade",
             "label_text": ""
           }
         },
@@ -1041,7 +1041,7 @@
       ],
       "name": "More Options By Collection",
       "settings": {
-        "heading": "More Options By Category",
+        "heading": "More Options By Collection",
         "color_scheme": ""
       }
     },
