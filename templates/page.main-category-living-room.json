@@ -994,7 +994,7 @@
           "type": "item",
           "name": "Dining Room",
           "settings": {
-            "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Kingston_3_Pwr_Sofa_Console_Love_in_Steel_Gray_Styledv2.jpg",
             "title": "Kingston",
             "url": "shopify://collections/kingston-living-room",
             "label_text": ""
@@ -1004,7 +1004,7 @@
           "type": "item",
           "name": "Mattresses",
           "settings": {
-            "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Boyington_2_Power_Sofa_Loveseat_in_Black_Styled_Angled.jpg",
             "title": "Boyington",
             "url": "shopify://collections/boyington-living-room",
             "label_text": ""
@@ -1015,8 +1015,8 @@
           "name": "Reclining",
           "settings": {
             "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
-            "title": "Reclining",
-            "url": "shopify://collections/recliners",
+            "title": "Oslo",
+            "url": "shopify://collections/oslo",
             "label_text": ""
           }
         },
