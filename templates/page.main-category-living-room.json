@@ -985,8 +985,8 @@
           "name": "Bedroom",
           "settings": {
             "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
-            "title": "Bedroom",
-            "url": "shopify://collections/bedroom",
+            "title": "Abinger",
+            "url": "shopify://collections/abinger-living-room",
             "label_text": ""
           }
         },
@@ -995,8 +995,8 @@
           "name": "Dining Room",
           "settings": {
             "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
-            "title": "Dining Room",
-            "url": "shopify://collections/dining-room",
+            "title": "Kingston",
+            "url": "shopify://collections/kingston-living-room",
             "label_text": ""
           }
         },
