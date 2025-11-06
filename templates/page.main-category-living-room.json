@@ -1005,8 +1005,8 @@
           "name": "Mattresses",
           "settings": {
             "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
-            "title": "Mattresses",
-            "url": "shopify://collections/mattresses",
+            "title": "Boyington",
+            "url": "shopify://collections/boyington-living-room",
             "label_text": ""
           }
         },
