@@ -1145,40 +1145,13 @@
         "padding_bottom_m": 0
       }
     },
-    "widget_content_7RtdFF": {
-      "type": "widget-content",
-      "blocks": {
-        "content_eNBT3h": {
-          "type": "content",
-          "disabled": true,
-          "settings": {
-            "title": "Home Office and Entertainment Furniture",
-            "body": "{{ page.content }}"
-          }
-        },
-        "content_ArDgRc": {
-          "type": "content",
-          "disabled": true,
-          "settings": {
-            "title": "The Premier Home Office Furniture Store",
-            "body": "<p>Mor Furniture for Less is the home office furniture store of choice for countless families and individuals on the West Coast. As a family-owned business ourselves, we understand the importance of reliability, dependability, and of course, value. We also know that when you're shopping for office and entertainment furniture that you need pieces that are sure to last for years to come.</p><p>That's why here at Mor Furniture for Less we stock our showrooms with the latest styles at the lowest prices available in the business. In fact, we're so sure that no competitors can beat our prices on home office furniture that we offer the exclusive <em>Double the Difference Guarantee. </em>If you find the identical office and entertainment furniture at a local competitor, we will refund you the difference <em><strong>times two.</strong></em></p><h2>Shop for Home Office & Entertainment Furniture Today</h2><p>Shop Mor Furniture for Less for all your home office and entertainment furniture needs. You can visit one of our showrooms if you would like to browse a home office furniture store in person or shop conveniently online at any time of day or night. We also offer virtual appointments with our friendly design associates if you would like assistance shopping from the privacy and comfort of your own home.</p>"
-          }
-        },
-        "content_Lx3dCt": {
-          "type": "content",
-          "settings": {
-            "title": "",
-            "body": "{{ page.content }}"
-          }
-        }
-      },
-      "block_order": [
-        "content_eNBT3h",
-        "content_ArDgRc",
-        "content_Lx3dCt"
-      ],
-      "name": "SEO Copy",
-      "settings": {}
+    "widget_content_1_K9e9De": {
+      "type": "widget-content-1",
+      "name": "Text Collapsible",
+      "settings": {
+        "title": "",
+        "body": "{{ page.content }}"
+      }
     }
   },
   "order": [
@@ -1205,6 +1178,6 @@
     "widget_limited_sale_4qg3Pd",
     "widget_more_links_NpcQxt",
     "collection_widget_more_explore_BNKreW",
-    "widget_content_7RtdFF"
+    "widget_content_1_K9e9De"
   ]
 }
