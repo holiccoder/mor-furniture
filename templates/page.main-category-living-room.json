@@ -974,7 +974,7 @@
           "type": "item",
           "name": "Living Room",
           "settings": {
-            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Stonemeade_Reversible_Sofa_Chaise_XL_Chair_in_Nutmeg_Styled_Angled.jpg",
             "title": "Stonemeade",
             "url": "shopify://collections/stonemeade",
             "label_text": ""
@@ -984,7 +984,7 @@
           "type": "item",
           "name": "Bedroom",
           "settings": {
-            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Abinger_Sofa_Chaise_Sectional_in_Natural_Left_Facing_Styled_Talent.jpg",
             "title": "Abinger",
             "url": "shopify://collections/abinger-living-room",
             "label_text": ""
@@ -1024,7 +1024,7 @@
           "type": "item",
           "name": "Outdoor",
           "settings": {
-            "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Opal_Reclining_Sofa_Console_Loveseat_in_Dove_Styled_facedadf-ee30-4d64-a5a8-802d501046b4.jpg",
             "title": "Opal",
             "url": "shopify://collections/opal",
             "label_text": ""
