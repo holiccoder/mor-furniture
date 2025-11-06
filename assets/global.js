@@ -3268,22 +3268,22 @@ class StorePrice extends HTMLElement {
     return moneyFormat.replace('{{amount}}', _price);
   }
 
-  getFinalAndComparedPrice (webPrice, promPrice) {
+  getFinalAndComparedPrice (regionPrice, promPrice) {
     const res = {
       finalPrice: this.formatPrice(this.defaultProductPrice),
       comparedPrice: ''
     };
     
 
-    if (promPrice && webPrice && Number(promPrice) < Number(webPrice)) {
+    if (promPrice && regionPrice && Number(promPrice) < Number(regionPrice)) {
       res.finalPrice = this.formatPrice(promPrice);
-      res.comparedPrice = this.formatPrice(webPrice);
+      res.comparedPrice = this.formatPrice(regionPrice);
 
       return res;
     } 
 
-    if ((!promPrice || Number(promPrice) >= Number(webPrice)) && webPrice) {
-      res.finalPrice = this.formatPrice(webPrice);
+    if ((!promPrice || Number(promPrice) >= Number(regionPrice)) && regionPrice) {
+      res.finalPrice = this.formatPrice(regionPrice);
       return res;
     }
 
@@ -3302,15 +3302,15 @@ class StorePrice extends HTMLElement {
     }
     const mapPrice = this.storesPrice[this.currentStoreCode]?.mapPrice;
     const promPrice = this.storesPrice[this.currentStoreCode]?.promPrice;
-    const webPrice = this.storesPrice[this.currentStoreCode]?.webPrice;
-    let finalPrice = webPrice;
+    const regionPrice = this.storesPrice[this.currentStoreCode]?.regionPrice;
+    let finalPrice = regionPrice;
     let comparedPrice = ''
 
     if (mapPrice) {
       let minPrice = Number(this.defaultProductPrice);
 
-      if (webPrice && Number(webPrice) < minPrice) {
-        minPrice = Number(webPrice);
+      if (regionPrice && Number(regionPrice) < minPrice) {
+        minPrice = Number(regionPrice);
       }
       if (promPrice && Number(promPrice) < minPrice) {
         minPrice = Number(promPrice);
@@ -3319,12 +3319,12 @@ class StorePrice extends HTMLElement {
       if (mapPrice > minPrice) {
         finalPrice = 'See price in cart'
       } else {
-        const res = this.getFinalAndComparedPrice(webPrice, promPrice)
+        const res = this.getFinalAndComparedPrice(regionPrice, promPrice)
         finalPrice = res.finalPrice
         comparedPrice = res.comparedPrice
       }
     } else {
-      const res = this.getFinalAndComparedPrice(webPrice, promPrice)
+      const res = this.getFinalAndComparedPrice(regionPrice, promPrice)
       finalPrice = res.finalPrice
       comparedPrice = res.comparedPrice
     }
