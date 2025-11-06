@@ -657,7 +657,6 @@ product-info square-placement {
 .product--no-media .share-button {
   max-width: 100%;
 }
-
 .product--no-media .product-form__quantity,
 .product--no-media .share-button,
 .product--no-media .product__view-details,
@@ -667,6 +666,9 @@ product-info square-placement {
   align-items: center;
   justify-content: center;
   text-align: center;
+}
+pickup-availability {
+  display: none !important;
 }
 
 .product--no-media .product-form {
