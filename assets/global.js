@@ -6,6 +6,17 @@ function getFocusableElements(container) {
   );
 }
 
+function getCookie(name) {
+  const nameEQ = name + "=";
+  const ca = document.cookie.split(';');
+  for (let i = 0; i < ca.length; i++) {
+    let c = ca[i];
+    while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+    if (c.indexOf(nameEQ) === 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
+  }
+  return null;
+}
+
 class SectionId {
   static #separator = "__";
 
@@ -2774,6 +2785,12 @@ class HeaderZipcodeLocator extends HTMLElement {
     this.details.removeAttribute('open');
     document.querySelector('body').classList.remove('disabled-scroll')
   }
+
+  getCurrentStoreCode() {
+    const storeCode = getCookie('mor_store_code');
+    return storeCode || '';
+  }
+
 }
 customElements.define('header-zipcode-locator', HeaderZipcodeLocator);
 

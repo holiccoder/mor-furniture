@@ -143,7 +143,16 @@
                 <div class="product__divider small:hide"></div>
               {%- when 'stock' -%}
                 <div class="product__stock">
-                  {% if product.available %}
+                  <product-stock data-stock="N">
+                    <script type="application/json">
+                      {{ product.selected_or_first_available_variant.metafields.custom.location_info.value | json | default: '' }}
+                    </script>
+                    <div class="in-stock in_stock"></div>
+                    <div class="out-of-stock" style="color: rgb(200, 200, 200); display: none;">
+                      {{- 'products.product.inventory_out_of_stock' | t -}}
+                    </div>
+                  </product-stock>
+                  {% comment %} {% if product.available %}
                     <div class="in_stock">
                       {% comment %}
                         <span class="svg-wrapper">
@@ -161,7 +170,7 @@
                     <div style="color: rgb(200, 200, 200)">
                       {{- 'products.product.inventory_out_of_stock' | t -}}
                     </div>
-                  {%- endif -%}
+                  {%- endif -%} {% endcomment %}
                 </div>
               {%- when 'title' -%}
                 <div class="product__title" {{ block.shopify_attributes }}>

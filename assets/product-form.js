@@ -172,3 +172,57 @@ if (!customElements.get('product-form')) {
     }
   );
 }
+
+if (!customElements.get('product-stock')) {
+  customElements.define('product-stock', class extends HTMLElement {
+    constructor() {
+      super();
+      this.storeCode = document.querySelector('header-zipcode-locator')?.getCurrentStoreCode();
+      this.inStockDom = this.querySelector('.in-stock');
+      this.outOfStockDom = this.querySelector('.out-of-stock');
+      this.webInvMessage = '';
+
+      this.stockStatus = true
+    }
+
+    getLocationInfo() {
+      const locationInfoDom = this.querySelector('script[type="application/json"]');
+      if (!locationInfoDom) {
+        this.locationInfo = {}
+
+        return
+      }
+      this.locationInfoString = locationInfoDom.textContent.trim();
+      try {
+        this.locationInfo = JSON.parse(this.locationInfoString)
+      } catch (e) {
+        this.locationInfo = {}
+      }
+    }
+
+    getCurrentStoreStockStatus() {
+      if (!this.locationInfo || !this.storeCode) return false;
+
+      const locationData = this.locationInfo[this.storeCode];
+      if (!locationData) return false;
+      this.webInvMessage = locationData.webInvMessage || '';
+      
+      return locationData.regionallyAvailable === 'Y';
+    }
+
+    connectedCallback() {
+      this.getLocationInfo();
+      this.stockStatus = this.getCurrentStoreStockStatus();
+      this.updateStockStatus();
+    }
+
+    updateStockStatus() {
+      this.dataset.stock = this.stockStatus ? 'Y' : 'N';
+      if (this.inStockDom && this.outOfStockDom) {
+        this.inStockDom.innerHTML = this.stockStatus ? this.webInvMessage : 'In Stock';
+        this.inStockDom.style.display = this.stockStatus  ? 'block' : 'none';
+        this.outOfStockDom.style.display = !this.stockStatus ? 'block' : 'none';
+      }
+    }
+  });
+}

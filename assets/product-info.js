@@ -260,11 +260,18 @@ if (!customElements.get('product-info')) {
           this.querySelector(`#Quantity-Rules-${this.dataset.section}`)?.classList.remove('hidden');
           this.querySelector(`#Volume-Note-${this.dataset.section}`)?.classList.remove('hidden');
 
-          this.productForm?.toggleSubmitButton(
-            html.getElementById(`ProductSubmitButton-${this.sectionId}`)?.hasAttribute('disabled') ?? true,
-            window.variantStrings.soldOut
-          );
-          console.log('Product information updated', html);
+          // this.productForm?.toggleSubmitButton(
+          //   html.getElementById(`ProductSubmitButton-${this.sectionId}`)?.hasAttribute('disabled') ?? true,
+          //   window.variantStrings.soldOut
+          // );
+          
+          // update variant stock status by variant metafield location info
+          let stockStatus = false
+          if (html.querySelector('product-stock')) {
+            stockStatus = html.querySelector('product-stock')?.getAttribute('data-stock') === 'Y';
+          }
+          this.productForm?.toggleSubmitButton(stockStatus, window.variantStrings.soldOut);
+          
           publish(PUB_SUB_EVENTS.variantChange, {
             data: {
               sectionId: this.sectionId,
