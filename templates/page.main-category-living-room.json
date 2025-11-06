@@ -1325,8 +1325,17 @@
         "content_GVPqQk",
         "content_4kgTrf"
       ],
+      "disabled": true,
       "name": "SEO Content",
       "settings": {}
+    },
+    "widget_content_1_pdeeyB": {
+      "type": "widget-content-1",
+      "name": "Text Collapsible",
+      "settings": {
+        "title": "",
+        "body": "{{ page.content }}"
+      }
     }
   },
   "order": [
@@ -1353,6 +1362,7 @@
     "widget_limited_sale_4qg3Pd",
     "widget_more_links_NpcQxt",
     "collection_widget_more_explore_BNKreW",
-    "widget_content_7RtdFF"
+    "widget_content_7RtdFF",
+    "widget_content_1_pdeeyB"
   ]
 }
