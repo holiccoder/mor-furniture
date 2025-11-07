@@ -703,7 +703,7 @@
           "settings": {
             "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
             "title": "Transitional",
-            "url": "shopify://collections/transitional-style",
+            "url": "shopify://collections/living-room-transitional",
             "label_text": ""
           }
         },
@@ -713,7 +713,7 @@
           "settings": {
             "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
             "title": "Modern Farmhouse",
-            "url": "shopify://collections/modern-farmhouse",
+            "url": "shopify://collections/living-room-farmhouse",
             "label_text": ""
           }
         },
@@ -723,7 +723,7 @@
           "settings": {
             "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
             "title": "Traditional",
-            "url": "shopify://collections/traditional",
+            "url": "shopify://collections/traditional-sofa",
             "label_text": ""
           }
         },
@@ -733,7 +733,7 @@
           "settings": {
             "image": "shopify://shop_images/Casual.jpg",
             "title": "Casual",
-            "url": "shopify://collections/casual",
+            "url": "shopify://collections/living-room-casual",
             "label_text": ""
           }
         },
@@ -743,7 +743,7 @@
           "settings": {
             "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
             "title": "Glam",
-            "url": "shopify://collections/glam",
+            "url": "shopify://collections/living-room-glam",
             "label_text": ""
           }
         },
@@ -753,7 +753,7 @@
           "settings": {
             "image": "shopify://shop_images/Comtemp_Homepage_Desktop.jpg",
             "title": "Contemporary",
-            "url": "shopify://collections/contemporary",
+            "url": "shopify://collections/living-room-contemporary",
             "label_text": ""
           }
         }
