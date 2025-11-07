@@ -306,6 +306,11 @@ class StoreLocatorDrawer extends HTMLElement {
         }
       }
 
+      const storeInfoLink = storeItemDom.querySelector('.store-info-btn');
+      if (storeInfoLink) {
+        storeInfoLink.href = `/pages/store-details?store_code=${store['store-cd']}`;
+      }
+
       storesDom += storeItemDom.firstElementChild.outerHTML;
     });
 

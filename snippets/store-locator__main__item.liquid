@@ -29,7 +29,7 @@
         </div>
     </div>
     <div class="store-locator-main__actions">
-        <button class="button" type="button">Store Info</button>
+        <a href="/pages/store-details?store_code={{ store['store-cd'] }}" class="button store-info-btn" type="button">Store Info</a>
         <set-my-store-button>
             <span class="unselect-text">Set as My Store</span>
             <span class="selected-text"><span>Your Store </span>{{ 'icon-checkmark.svg' | inline_asset_content }}</span>

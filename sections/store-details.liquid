@@ -1,0 +1,88 @@
+{%- liquid
+    # theme-check-disable
+    capture content_for_query_string
+        echo content_for_header
+    endcapture
+  
+    assign page_url = content_for_query_string | split: '"pageurl":"' | last | split: '"' | first | split: '.myshopify.com' | last | replace: '\/', '/' | replace: '%20', ' ' | replace: '\u0026', '&'
+
+    assign page_query_string = page_url | split: '/' | last
+    assign split_string = page_query_string | split: '?'
+    assign parameters = split_string[1] | downcase | split: '&'
+    assign key = 'store_code'
+    assign store_code = ''
+
+    if key
+        assign parameter_found = false
+
+        assign key_downcase = key | downcase
+
+        for parameter in parameters
+            assign parameter_arr = parameter | split: '='
+            assign parameter_property = parameter_arr[0] | downcase
+            if parameter_property == key_downcase and parameter_found == false
+                assign parameter_found = parameter_arr[1]
+            endif
+        endfor
+
+        if parameter_found
+            assign store_code = parameter_found
+        endif
+    
+    endif
+
+    assign store_locators = shop.metafields.custom.stores_data.value
+    assign store = nil
+    
+    for store_item in store_locators
+        assign store_code_downcase = store_item['store-cd'] | downcase
+        if store_code_downcase == store_code
+            assign store = store_item
+        endif
+    endfor
+%}
+
+<div class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+
+    {% if store != blank %}
+        <div class="page-width store-details">
+            <h1 class="store-details__name">{{ store['store-name'] }}</h1>
+            <div class="store-details__address">
+                {{ store.addr1 }}, {{ store.city }}, {{ store.st }}, {{ store['zip-cd'] }}
+            </div>
+            <div class="store-details__phone">Phone: {{ store.phone }}</div>
+            
+            <div class="store-details__map">
+                <h2>Location Map</h2>
+                <div class="map-placeholder">[Map Placeholder]</div>
+            </div>
+        </div>
+
+        <div class="store-details-menu">
+            {% for link in settings.menu.links %}
+                <a href="{{ link.url }}" class="store-details-menu__item">{{ link.title }}</a>
+            {% endfor %}
+        </div>
+    {% else %}
+        <div class="page-width store-details">
+            <h1 class="store-details__name">Store Not Found</h1>
+            <p>The store you are looking for does not exist.</p>
+        </div>
+    {% endif %}
+</div>
+{% schema %}
+ {
+    "name": "Store Details",
+    "class": "section",
+    "settings": [
+        {
+            "type": "link_list",
+            "id": "menu",
+            "label": "Menu"
+        }
+    ],
+    "presets": [
+        {"name": "Store Details"}
+    ],
+ }
+{% endschema %}

@@ -262,7 +262,7 @@
     justify-content: space-between;
 }
 
-.store-locator-main__actions button {
+.store-locator-main__actions .store-info-btn {
     border-radius: 4px;
     --color-button: 83, 112, 117;
     height: 34px;
