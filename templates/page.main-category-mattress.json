@@ -424,7 +424,7 @@
         "title": "Shop Best Sellers",
         "show_shop_all": true,
         "shop_all_url": "shopify://collections/mattresses-1",
-        "custom_collection": ""
+        "custom_collection": "mattresses"
       }
     },
     "collection_banner_bBhmFC": {
@@ -855,11 +855,11 @@
       "blocks": {
         "item_FbjBfC": {
           "type": "item",
-          "name": "Living Room",
+          "name": "Mlily Ego Black",
           "settings": {
             "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
-            "title": "Living Room",
-            "url": "shopify://collections/living-room",
+            "title": "Mlily Ego Black Medium",
+            "url": "shopify://collections/mlily-ego-black-medium-mattresses",
             "label_text": ""
           }
         },
@@ -924,7 +924,7 @@
       ],
       "name": "More Options By Room",
       "settings": {
-        "heading": "More Options By Category",
+        "heading": "More Options By Collection",
         "color_scheme": ""
       }
     },
