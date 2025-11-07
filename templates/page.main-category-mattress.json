@@ -857,7 +857,7 @@
           "type": "item",
           "name": "Mattress",
           "settings": {
-            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Mlily_12_Inch_Ego_Black_Medium_Mattress_Queen_Angle.jpg",
             "title": "Mlily Ego Black Medium",
             "url": "shopify://collections/mlily-ego-black-medium-mattresses",
             "label_text": ""
@@ -867,7 +867,7 @@
           "type": "item",
           "name": "Mattress",
           "settings": {
-            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Mlily_6_inch_Ego_Green_Firm_Mattress_Queen_Angle.jpg",
             "title": "Mlily Ego Green Firm",
             "url": "shopify://collections/mlily-ego-green-firm-mattresses",
             "label_text": ""
@@ -877,8 +877,8 @@
           "type": "item",
           "name": "Mattress",
           "settings": {
-            "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
-            "title": "Mlily Power Cool Medium",
+            "image": "shopify://shop_images/Mlily_11.5_Inch_Powercool_Medium_Hybrid_Mattress_Queen_Angle.jpg",
+            "title": "Mlily Power Cool Medium Hybrid",
             "url": "shopify://collections/mlily-powercool-medium-mattresses",
             "label_text": ""
           }
@@ -887,29 +887,9 @@
           "type": "item",
           "name": "Mattresses",
           "settings": {
-            "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Mlily_11.5_Inch_Powercool_Firm_Hybrid_Mattress_Queen_Angle.jpg",
             "title": "Mlily Power Cool Firm Hybrid",
             "url": "shopify://collections/mlily-powercool-firm-hybrid-mattresses",
-            "label_text": ""
-          }
-        },
-        "item_ymcUxG": {
-          "type": "item",
-          "name": "Mattress",
-          "settings": {
-            "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
-            "title": "Downy",
-            "url": "shopify://collections/downy-mattresses",
-            "label_text": ""
-          }
-        },
-        "item_iiVAFP": {
-          "type": "item",
-          "name": "Mattress",
-          "settings": {
-            "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
-            "title": "Belmont",
-            "url": "shopify://collections/belmont-mattresses",
             "label_text": ""
           }
         }
@@ -918,9 +898,7 @@
         "item_FbjBfC",
         "item_PWwW4E",
         "item_7TYedX",
-        "item_eCwt67",
-        "item_ymcUxG",
-        "item_iiVAFP"
+        "item_eCwt67"
       ],
       "name": "More Options By Room",
       "settings": {
