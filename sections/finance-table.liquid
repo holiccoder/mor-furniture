@@ -21,7 +21,6 @@
   .finance-table {
     width: 100%;
     border-collapse: collapse;
-
   }
   .finance-table-container {
     border-radius: 5px;
@@ -60,13 +59,17 @@
   .finance-table td:first-child {
     border-left: 1px solid #D5D5D5;
     border-radius: 0 0 0 5px;
-
   }
   .finance-table tr:last-child td {
     border-bottom: 1px solid #D5D5D5;
   }
   .finance-table tbody tr:not(:last-child) {
     border-bottom: 1px solid #D5D5D5;
+  }
+  .finance-table .finance-table-details-td {
+    padding: 0;
+    border-left: none !important;
+    border-right: none !important;
   }
   .finance-table-more-btn {
     margin: 0;
@@ -85,6 +88,21 @@
   .finance-table-more-btn.hidden {
     display: none;
   }
+  .finance-table-details {
+    background: #f9f9f9;
+    padding: 15px 3.02vw;
+    border-left: 1px solid #D5D5D5;
+    border-right: 1px solid #D5D5D5;
+    color: var(--Color, #434341);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .finance-table-details a {
+    color: var(--Color, #434341);
+  }
+  .finance-table-details.active {
+    display: block;
+  }
   @media screen and (max-width: 768px) {
     .finance-table-title {
         font-size: 22px;
@@ -98,8 +116,13 @@
     .finance-table td {
         font-size: 14px;
     }
+    .finance-table th:not(:first-child):not(:last-child),
+    .finance-table td:not(:first-child):not(:last-child) {
+      display: none;
+    }
   }
 {% endstyle %}
+
 <div class="finance-table-section">
   <div class="page-width">
     {% if section.settings.title != blank %}
@@ -109,67 +132,67 @@
       <h3 class="finance-table-subtitle">{{ section.settings.subtitle }}</h3>
     {% endif %}
     <div class="finance-table-container">
-      {% for block in section.blocks %}
-        {% if block.type == 'table' %}
-          <table class="left-table-container finance-table">
-            <thead>
+      <table class="left-table-container finance-table">
+        <thead>
+          <tr>
+            {% assign table_head = section.settings.table_head | split: '|' %}
+            {% for head in table_head %}
+              <th>{{ head }}</th>
+            {% endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for block in section.blocks %}
+            {% if block.type == 'table_row' %}
               <tr>
-                {% assign table_head = block.settings.table_head | split: '|' %}
-                {% for head in table_head %}
-                  <th>{{ head }}</th>
+                {% assign cols = block.settings.row_content | split: '|' %}
+                {% for col in cols %}
+                  <td>
+                    {{ col }}
+                    {% if forloop.last and block.settings.show_details_button %}
+                      <p class="finance-table-more-btn" onclick="toggleFinanceDetails(this)">
+                        See More Details
+                      </p>
+                    {% endif %}
+                  </td>
                 {% endfor %}
               </tr>
-            </thead>
-            <tbody>
-            {% assign default_show = 5 %}
-              {% assign rows = block.settings.table_content | split: ',' %}
-              {% assign show_rows = rows | slice: 0, default_show %}
-              {% for row in show_rows %}
-                {% assign row_index = forloop.index %}
-                {% assign cols = row | split: '|' %}
-                <tr>
-                  {% for col in cols %}
-                    {% assign col_index = forloop.index %}
-                    <td>
-                        {{ col }}
-                        {% if row_index == show_rows.size and col_index == 1 and rows.size > default_show %}
-                          <p class="finance-table-more-btn" onclick="toggleFinanceTable(this)">See More Details</p>
-                        {% endif %}
-                    </td>
-                  {% endfor %}
+              {% if block.settings.show_details_button %}
+                <tr class="finance-table-details-row finance-table-hidden">
+                  <td colspan="{{ table_head.size }}" class="finance-table-details-td">
+                    <div class="finance-table-details">
+                      {% if block.settings.details_title != blank %}
+                        <h4>{{ block.settings.details_title }}</h4>
+                      {% endif %}
+                      {% if block.settings.details_content != blank %}
+                        <div>{{ block.settings.details_content }}</div>
+                      {% endif %}
+                    </div>
+                  </td>
                 </tr>
-              {% endfor %}
-              {% comment %} 隐藏的额外行 {% endcomment %}
-              {% if rows.size > default_show %}
-                {% assign hidden_rows = rows | slice: default_show, rows.size %}
-                {% for row in hidden_rows %}
-                  {% assign cols = row | split: '|' %}
-                  <tr class="finance-table-hidden">
-                    {% for col in cols %}
-                      <td>{{ col }}</td>
-                    {% endfor %}
-                  </tr>
-                {% endfor %}
               {% endif %}
-            </tbody>
-          </table>
-        {% endif %}
-      {% endfor %}
+            {% endif %}
+          {% endfor %}
+        </tbody>
+      </table>
     </div>
   </div>
 </div>
 
 <script>
-function toggleFinanceTable(button) {
-  const table = button.closest('table');
-  const hiddenRows = table.querySelectorAll('.finance-table-hidden');
-  
-  // 展开：显示所有行并隐藏按钮
-  hiddenRows.forEach(row => {
-    row.classList.remove('finance-table-hidden');
-  });
-  button.classList.add('hidden');
-}
+  function toggleFinanceDetails(button) {
+    const row = button.closest('tr');
+    const detailsRow = row.nextElementSibling;
+
+    if (detailsRow && detailsRow.classList.contains('finance-table-details-row')) {
+      detailsRow.classList.toggle('finance-table-hidden');
+      if (detailsRow.classList.contains('finance-table-hidden')) {
+        button.innerText = 'See More Details';
+      } else {
+        button.innerText = 'See Less Details';
+      }
+    }
+  }
 </script>
 
 {% schema %}
@@ -188,24 +211,42 @@ function toggleFinanceTable(button) {
       "id": "subtitle",
       "label": "Subtitle",
       "default": "Finance Table"
+    },
+    {
+      "type": "textarea",
+      "id": "table_head",
+      "label": "Table Head",
+      "default": "Plan|Minimum Purchase|Term|Interest|Additional Details"
     }
   ],
   "blocks": [
     {
-      "type": "table",
-      "name": "Table",
+      "type": "table_row",
+      "name": "Table Row",
       "settings": [
         {
           "type": "textarea",
-          "id": "table_head",
-          "label": "Table Head",
-          "default": "Plan|Minimum Purchase|Term|Interest|additional details"
+          "id": "row_content",
+          "label": "Row Content",
+          "default": "6 Months Fixed APR|$300+|6 months|0%|See more"
         },
         {
-          "type": "textarea",
-          "id": "table_content",
-          "label": "Table Content",
-          "default": "6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired.,"
+          "type": "checkbox",
+          "id": "show_details_button",
+          "label": "Show Details Button",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "details_title",
+          "label": "Details Subtitle",
+          "info": "Displayed when 'Show Details Button' is enabled."
+        },
+        {
+          "type": "richtext",
+          "id": "details_content",
+          "label": "Details Content",
+          "info": "Displayed when 'Show Details Button' is enabled."
         }
       ]
     }
