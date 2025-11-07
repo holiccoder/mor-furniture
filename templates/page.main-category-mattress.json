@@ -855,7 +855,7 @@
       "blocks": {
         "item_FbjBfC": {
           "type": "item",
-          "name": "Mlily Ego Black",
+          "name": "Mattress",
           "settings": {
             "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
             "title": "Mlily Ego Black Medium",
@@ -865,21 +865,21 @@
         },
         "item_PWwW4E": {
           "type": "item",
-          "name": "Bedroom",
+          "name": "Mattress",
           "settings": {
             "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
-            "title": "Bedroom",
-            "url": "shopify://collections/bedroom",
+            "title": "Mlily Ego Green Firm",
+            "url": "shopify://collections/mlily-ego-green-firm-mattresses",
             "label_text": ""
           }
         },
         "item_7TYedX": {
           "type": "item",
-          "name": "Dining Room",
+          "name": "Mattress",
           "settings": {
             "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
-            "title": "Dining Room",
-            "url": "shopify://collections/dining-room",
+            "title": "Mlily Power Cool Medium",
+            "url": "shopify://collections/mlily-powercool-medium-mattresses",
             "label_text": ""
           }
         },
@@ -888,28 +888,28 @@
           "name": "Mattresses",
           "settings": {
             "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
-            "title": "Mattresses",
-            "url": "shopify://collections/mattresses",
+            "title": "Mlily Power Cool Firm Hybrid",
+            "url": "shopify://collections/mlily-powercool-firm-hybrid-mattresses",
             "label_text": ""
           }
         },
         "item_ymcUxG": {
           "type": "item",
-          "name": "Reclining",
+          "name": "Mattress",
           "settings": {
             "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
-            "title": "Reclining",
-            "url": "shopify://collections/living-room-recliners",
+            "title": "Downy",
+            "url": "shopify://collections/downy-mattresses",
             "label_text": ""
           }
         },
         "item_iiVAFP": {
           "type": "item",
-          "name": "Outdoor",
+          "name": "Mattress",
           "settings": {
             "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
-            "title": "Outdoor",
-            "url": "shopify://collections/outdoor-furniture",
+            "title": "Belmont",
+            "url": "shopify://collections/belmont-mattresses",
             "label_text": ""
           }
         }
