@@ -56,12 +56,13 @@
                 <h2>Location Map</h2>
                 <div class="map-placeholder">[Map Placeholder]</div>
             </div>
-        </div>
 
-        <div class="store-details-menu">
-            {% for link in settings.menu.links %}
-                <a href="{{ link.url }}" class="store-details-menu__item">{{ link.title }}</a>
-            {% endfor %}
+            <div class="store-details-menu">
+                {% for link in section.settings.menu.links %}
+                    <a href="{{ link.url }}" class="store-details-menu__item">{{ link.title }}</a>
+                {% endfor %}
+            </div>
+            
         </div>
     {% else %}
         <div class="page-width store-details">
