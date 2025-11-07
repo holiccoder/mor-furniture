@@ -209,6 +209,24 @@ if (!customElements.get('product-info')) {
         });
       }
 
+      updataOutsideSection() {
+        const url = window.location.href
+
+        fetch(url)
+          .then((response) => response.text())
+          .then((responseText) => {
+            const html = new DOMParser().parseFromString(responseText, 'text/html');
+
+            // update 'product-addtional-info' section
+            const additionalInfoSource = html.querySelector(`section.section--pdp-additional-info`);
+            const additionalInfoSection = document.querySelector(`section.section--pdp-additional-info`);
+
+            if (additionalInfoSource && additionalInfoSection) {
+              additionalInfoSection.innerHTML = additionalInfoSource.innerHTML;
+            }
+          });
+      }
+
       updateTitle(html) {
         const titleSource = html.querySelector('.product__title');
         const titleDestinations = this.querySelectorAll('.product__title');
@@ -240,6 +258,7 @@ if (!customElements.get('product-info')) {
           this.updateMediaViaSkuFromAlt(html)
           this.updateDescription(html);
           this.updateTitle(html);
+          this.updataOutsideSection()
 
           const updateSourceFromDestination = (id, shouldHide = (source) => false) => {
             const source = html.getElementById(`${id}-${this.sectionId}`);
