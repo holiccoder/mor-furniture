@@ -207,21 +207,34 @@
     "finance_table_PbHXGg": {
       "type": "finance-table",
       "blocks": {
-        "table_gztre9": {
-          "type": "table",
+        "table_row_gEt3DQ": {
+          "type": "table_row",
           "settings": {
-            "table_head": "Plan|Minimum Purchase|Term|Interest|Additional Details",
-            "table_content": "6 Months Fixed APR|$300+|6 months|0%|On purchases of $300 or more made with your Mor Furniture Credit Card. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 6 Months. Minimum monthly payments required.,12 Months Fixed APR|$999.99+|12 months|0%|On purchases of $999.99 or more made with your Mor Furniture Credit Card. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 12 Months. Minimum monthly payments required.,18 Months Fixed APR|$2000+|18 months|0%|On purchases of $2000 or more made with your Mor Furniture Credit Card. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 18 Months. Minimum monthly payments required. ,60 Months Fixed APR|$499+|60 months|9.99%|Pay in full within 6 months.On purchases of $499 or more made with your Mor Furniture Credit Card. Fixed monthly payments required for 60 months.,6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired.,6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired.,6 Months Fixed APR|$300+|6 months|0%|Pay in full within 6 months.Minimum monthly paymentsrequired."
+            "row_content": "6 Months Fixed APR|$300+|6 months|0%|See more",
+            "show_details_button": false,
+            "details_title": "aaa",
+            "details_content": "<p>bbb</p>"
+          }
+        },
+        "table_row_aRwTWY": {
+          "type": "table_row",
+          "settings": {
+            "row_content": "6 Months Fixed APR|$300+|6 months|0%|See more",
+            "show_details_button": false,
+            "details_title": "aaa",
+            "details_content": "<p>bbb</p>"
           }
         }
       },
       "block_order": [
-        "table_gztre9"
+        "table_row_gEt3DQ",
+        "table_row_aRwTWY"
       ],
       "name": "Finance Table",
       "settings": {
         "title": "Mor Furniture Credit Card Special Financing Offers",
-        "subtitle": "Offered by Synchrony Bank in Stores"
+        "subtitle": "Offered by Synchrony Bank in Stores",
+        "table_head": "Plan|Minimum Purchase|Term|Interest|Additional Details"
       }
     },
     "finance_credit_cards_with_button_section_AGfNVN": {
