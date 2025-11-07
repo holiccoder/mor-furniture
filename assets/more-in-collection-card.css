@@ -20,6 +20,7 @@
     width: 100%;
     margin: 0 auto;
     object-fit: cover;
+    vertical-align: top;
   }
 
   .more-in-collection__image-wrapper {
