@@ -972,9 +972,9 @@
       "blocks": {
         "item_FbjBfC": {
           "type": "item",
-          "name": "Living Room",
+          "name": "Stonemeade",
           "settings": {
-            "image": "shopify://shop_images/Stonemeade_Reversible_Sofa_Chaise_XL_Chair_in_Nutmeg_Styled_Angled.jpg",
+            "image": "shopify://shop_images/Stonemeade_Sofa_in_Nutmeg_Angle.jpg",
             "title": "Stonemeade",
             "url": "shopify://collections/stonemeade",
             "label_text": ""
@@ -982,9 +982,9 @@
         },
         "item_PWwW4E": {
           "type": "item",
-          "name": "Bedroom",
+          "name": "Abinger",
           "settings": {
-            "image": "shopify://shop_images/Abinger_Sofa_Chaise_Sectional_in_Natural_Left_Facing_Styled_Talent.jpg",
+            "image": "shopify://shop_images/Abinger_Sofa_in_Natural_Angled_ed9949a4-7502-4122-8939-99a703edb200.jpg",
             "title": "Abinger",
             "url": "shopify://collections/abinger-living-room",
             "label_text": ""
@@ -992,9 +992,9 @@
         },
         "item_7TYedX": {
           "type": "item",
-          "name": "Dining Room",
+          "name": "Kingston",
           "settings": {
-            "image": "shopify://shop_images/Kingston_3_Pwr_Sofa_Console_Love_in_Steel_Gray_Styledv2.jpg",
+            "image": "shopify://shop_images/Kingston_3_Power_Sofa_in_Steel_Gray_Angled_3c1ab400-1574-4d59-abb1-08e9d24073f8.jpg",
             "title": "Kingston",
             "url": "shopify://collections/kingston-living-room",
             "label_text": ""
@@ -1002,9 +1002,9 @@
         },
         "item_eCwt67": {
           "type": "item",
-          "name": "Mattresses",
+          "name": "Boyington",
           "settings": {
-            "image": "shopify://shop_images/Boyington_2_Power_Sofa_Loveseat_in_Black_Styled_Angled.jpg",
+            "image": "shopify://shop_images/Boyington_2_Power_Console_Loveseat_in_Gray_Angled_v2.jpg",
             "title": "Boyington",
             "url": "shopify://collections/boyington-living-room",
             "label_text": ""
@@ -1012,9 +1012,9 @@
         },
         "item_ymcUxG": {
           "type": "item",
-          "name": "Reclining",
+          "name": "Oslo",
           "settings": {
-            "image": "shopify://shop_images/Oslo_3_Power_3_Piece_Sectional_in_Dark_Brown_Styled_Talent.jpg",
+            "image": "shopify://shop_images/Dark_Brown.jpg",
             "title": "Oslo",
             "url": "shopify://collections/oslo",
             "label_text": ""
@@ -1022,9 +1022,9 @@
         },
         "item_iiVAFP": {
           "type": "item",
-          "name": "Outdoor",
+          "name": "Opal",
           "settings": {
-            "image": "shopify://shop_images/Opal_Reclining_Sofa_Console_Loveseat_in_Dove_Styled_facedadf-ee30-4d64-a5a8-802d501046b4.jpg",
+            "image": "shopify://shop_images/Opal_Gliding_Console_Loveseat_in_Dove_Angle.jpg",
             "title": "Opal",
             "url": "shopify://collections/opal",
             "label_text": ""
