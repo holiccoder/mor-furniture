@@ -16,9 +16,17 @@
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "store_details_FARhgK": {
+      "type": "store-details",
+      "name": "Store Details",
+      "settings": {
+        "menu": "store-detail-menu"
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "store_details_FARhgK"
   ]
 }
