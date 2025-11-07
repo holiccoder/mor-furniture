@@ -21,7 +21,6 @@
   .finance-table {
     width: 100%;
     border-collapse: collapse;
-
   }
   .finance-table-container {
     border-radius: 5px;
@@ -60,13 +59,17 @@
   .finance-table td:first-child {
     border-left: 1px solid #D5D5D5;
     border-radius: 0 0 0 5px;
-
   }
   .finance-table tr:last-child td {
     border-bottom: 1px solid #D5D5D5;
   }
   .finance-table tbody tr:not(:last-child) {
     border-bottom: 1px solid #D5D5D5;
+  }
+  .finance-table .finance-table-details-td {
+    padding: 0;
+    border-left: none !important;
+    border-right: none !important;
   }
   .finance-table-more-btn {
     margin: 0;
@@ -156,7 +159,7 @@
               </tr>
               {% if block.settings.show_details_button %}
                 <tr class="finance-table-details-row finance-table-hidden">
-                  <td colspan="{{ table_head.size }}" style="padding: 0; border: none;">
+                  <td colspan="{{ table_head.size }}" class="finance-table-details-td">
                     <div class="finance-table-details">
                       {% if block.settings.details_title != blank %}
                         <h4>{{ block.settings.details_title }}</h4>
