@@ -211,7 +211,7 @@
           "type": "table_row",
           "settings": {
             "row_content": "6 Months Fixed APR|$300+|6 months|0%|See more",
-            "show_details_button": false,
+            "show_details_button": true,
             "details_title": "aaa",
             "details_content": "<p>bbb</p>"
           }
