@@ -834,6 +834,7 @@
     },
     "featured_blog_YjN6eg": {
       "type": "featured-blog",
+      "disabled": true,
       "name": "t:sections.featured-blog.presets.name",
       "settings": {
         "blog": "better-sleep",
@@ -902,7 +903,7 @@
       ],
       "name": "More Options By Room",
       "settings": {
-        "heading": "More Options By Collection",
+        "heading": "Shop By Collection",
         "color_scheme": ""
       }
     },
