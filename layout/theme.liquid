@@ -10,6 +10,31 @@
     <meta name="theme-color" content="">
     <link rel="canonical" href="{{ canonical_url }}">
 
+    {% if content_for_header contains "previewBarInjector.init();" 
+      or request.host contains "-sandbox" 
+      or request.host contains "-dev" 
+      or request.host contains ".dev"
+      or request.host contains "-staging"
+      or request.host contains ".staging"
+      or request.host contains "myshopify.com"
+    %}
+    <!-- Google Tag Manager | Staging gtm.js Script -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://sst.morfurniture.com/gtm.js?id='+i+dl+ '&gtm_auth=wnFLhHKZJQgAD8L8w1qHBg&gtm_preview=env-164&gtm_cookies_win=x';f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-KT8CFFG');</script>
+      <!-- End Google Tag Manager | Staging gtm.js Script -->
+    {% else %}
+      <!-- Google Tag Manager | Production gtm.js Script -->
+      <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://sst.morfurniture.com/gtm.js?id='+i+dl+ '&gtm_auth=pKeeDrLYotttJpziBtmvaA&gtm_preview=env-1&gtm_cookies_win=x';f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-KT8CFFG');</script>
+      <!-- End Google Tag Manager | Production gtm.js Script -->
+    {% endif %}
+
     {%- if settings.favicon != blank -%}
       <link
         rel="icon"
@@ -39,6 +64,71 @@
     {% endif %}
 
     {% render 'meta-tags' %}
+
+    <script>
+      addEventListener('message', (event) => {
+          let customer_event_data = {}; // Declare json_data outside the try-catch block
+      
+          if (JSON.stringify(event.data).includes("shopify_pixel_event")) {
+              try {
+                  customer_event_data = JSON.parse(event.data.json);
+              } catch (SyntaxError) {
+                  console.warn("Failed to parse JSON data:", event.data.json);
+                  customer_event_data = {}; // Set json_data to an empty object if parsing fails
+              }
+          }
+      
+          if (typeof(event.data.event_name) !== 'undefined') {
+            if(event.data.event_name == 'pa_init_config'){
+              window.dataLayer = window.dataLayer || [];
+              window.dataLayer.push({ config_details: null, user_details: null});
+              window.dataLayer.push({
+                event: event.data.event_name,
+                config_details: customer_event_data.event_details,
+                user_details: customer_event_data.user_details
+              });
+            } // end of page_loaded structure
+            else if(event.data.event_name == 'pa_page_loaded'){
+              window.dataLayer = window.dataLayer || [];
+              window.dataLayer.push({ page_details: null, user_details: null});
+              window.dataLayer.push({
+                event: event.data.event_name,
+                page_details: customer_event_data.event_details,
+                user_details: customer_event_data.user_details
+              });
+            } // end of page_loaded structure
+            else if (event.data.event_name == 'shopify_consent_updated' || event.data.event_name == 'shopify_consent_default'){
+              window.dataLayer = window.dataLayer || [];
+              window.dataLayer.push({ consent_data: null });
+              window.dataLayer.push({
+                event: event.data.event_name,
+                consent_data: customer_event_data
+              });
+            } // end of shopify consent events structure
+            else if (event.data.event_name == 'custom_event'){
+              window.dataLayer = window.dataLayer || [];
+              window.dataLayer.push({ custom_event_details: null });
+              window.dataLayer.push({
+                event: event.data.event_name,
+                custom_event_details: customer_event_data
+              });
+            } // end of shopify consent events structure
+            else if (customer_event_data.event_details){
+              window.dataLayer = window.dataLayer || [];
+              window.dataLayer.push({ ecommerce: null, user_details: null});
+              window.dataLayer.push({
+                event: event.data.event_name,
+                ecommerce: {
+                  event_data: customer_event_data.event_data,
+                  event_details: customer_event_data.event_details,
+                  items: customer_event_data.items
+                },
+                user_details: customer_event_data.user_details
+              });
+            } // end of ecommerce events structure
+          }
+      });
+    </script>
 
     <script src="{{ 'constants.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'pubsub.js' | asset_url }}" defer="defer"></script>
@@ -450,6 +540,26 @@ body {
   </head>
 
   <body class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %} {{ page.handle }}">
+    {% if content_for_header contains "previewBarInjector.init();" 
+      or request.host contains "-sandbox" 
+      or request.host contains "-dev" 
+      or request.host contains ".dev"
+      or request.host contains "-staging"
+      or request.host contains ".staging" 
+      or request.host contains "myshopify.com"
+    %}
+      <!-- Google Tag Manager (noscript) | Staging gtm.js Script -->
+      <noscript>
+        <iframe src="<https://sst.morfurniture.com/ns.html?id=GTM-KT8CFFG&gtm_auth=wnFLhHKZJQgAD8L8w1qHBg&gtm_preview=env-164&gtm_cookies_win=x>" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+      </noscript>
+        <!-- End Google Tag Manager (noscript) | Staging gtm.js Script -->
+    {% else %}
+      <!-- Google Tag Manager (noscript) | Production gtm.js Script -->
+      <noscript>
+        <iframe src="<https://sst.morfurniture.com/ns.html?id=GTM-KT8CFFG&gtm_auth=pKeeDrLYotttJpziBtmvaA&gtm_preview=env-1&gtm_cookies_win=x>" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+      </noscript>
+        <!-- End Google Tag Manager (noscript) | Production gtm.js Script -->
+    {% endif %}
     <a class="skip-to-content-link button visually-hidden" href="#MainContent">
       {{ 'accessibility.skip_to_text' | t }}
     </a>
