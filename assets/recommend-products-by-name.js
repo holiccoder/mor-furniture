@@ -25,6 +25,9 @@ class RecommendProductsByName extends HTMLElement {
         }
 
         const link = item.querySelector('.card__heading a').href;
+        imgDom = `<a href="${link}" class="more-in-collection__link">
+                    ${imgDom}
+                </a>`;
         const whishDom = item.querySelector('.wishlist-badge').innerHTML;
         const openModal = this.dataset.openModal === 'true';
         const priceSale = Number(item.querySelector('.price__sale .price-item--last').innerHTML);
