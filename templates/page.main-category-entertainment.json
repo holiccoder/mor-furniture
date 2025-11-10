@@ -416,10 +416,10 @@
       "type": "collection-product-gallery",
       "name": "Shop Best Sellers",
       "settings": {
-        "title": "Shop Our Best Selling Office & Entertainment",
+        "title": "Shop Best Sellers",
         "show_shop_all": true,
-        "shop_all_url": "shopify://collections/accents-wall-art",
-        "custom_collection": ""
+        "shop_all_url": "shopify://collections/office-entertainment",
+        "custom_collection": "office-entertainment"
       }
     },
     "collection_banner_bBhmFC": {
@@ -623,7 +623,7 @@
           "settings": {
             "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
             "title": "Transitional",
-            "url": "shopify://collections/transitional-style",
+            "url": "shopify://collections/office-entertainment-transitional",
             "label_text": ""
           }
         },
@@ -632,7 +632,7 @@
           "settings": {
             "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
             "title": "Modern Farmhouse",
-            "url": "shopify://collections/modern-farmhouse",
+            "url": "shopify://collections/office-entertainment-modern-farmhouse",
             "label_text": ""
           }
         },
@@ -641,7 +641,7 @@
           "settings": {
             "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
             "title": "Traditional",
-            "url": "shopify://collections/traditional",
+            "url": "shopify://collections/office-entertainment-traditional",
             "label_text": ""
           }
         },
@@ -650,7 +650,7 @@
           "settings": {
             "image": "shopify://shop_images/Casual.jpg",
             "title": "Casual",
-            "url": "shopify://collections/casual",
+            "url": "shopify://collections/office-entertainment-casual",
             "label_text": ""
           }
         },
@@ -659,7 +659,7 @@
           "settings": {
             "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
             "title": "Glam",
-            "url": "shopify://collections/glam",
+            "url": "shopify://collections/office-entertainment-glam",
             "label_text": ""
           }
         },
@@ -668,7 +668,7 @@
           "settings": {
             "image": "shopify://shop_images/Comtemp_Homepage_Desktop.jpg",
             "title": "Contemporary",
-            "url": "shopify://collections/contemporary",
+            "url": "shopify://collections/office-entertainment-contemporary",
             "label_text": ""
           }
         }
@@ -683,7 +683,7 @@
       ],
       "name": "More Options by Style",
       "settings": {
-        "heading": "More Options By Style",
+        "heading": "Shop By Style",
         "button_text": "",
         "button_url": "",
         "color_scheme": ""
@@ -955,7 +955,7 @@
       ],
       "name": "Limited Time Sales",
       "settings": {
-        "heading": "More Options By Collection",
+        "heading": "Shop By Collection",
         "color_scheme": ""
       }
     },
