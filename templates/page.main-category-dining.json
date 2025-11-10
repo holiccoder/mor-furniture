@@ -927,8 +927,8 @@
           "name": "Dining Room",
           "settings": {
             "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
-            "title": "Dining Room",
-            "url": "shopify://collections/dining-room",
+            "title": "Barry",
+            "url": "shopify://collections/barry-dining-room",
             "label_text": ""
           }
         },
@@ -937,8 +937,8 @@
           "name": "Mattresses",
           "settings": {
             "image": "shopify://shop_images/Mattresses_HomePage_Desktop_f6d1efbe-3ae0-447e-a9ac-b7e7d5057b1c.jpg",
-            "title": "Mattresses",
-            "url": "shopify://collections/mattresses",
+            "title": "Bay Creek",
+            "url": "shopify://collections/bay-creek-living-room",
             "label_text": ""
           }
         },
@@ -947,8 +947,8 @@
           "name": "Reclining",
           "settings": {
             "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
-            "title": "Reclining",
-            "url": "shopify://collections/living-room-recliners",
+            "title": "Brighton",
+            "url": "shopify://collections/brighton-dining-room",
             "label_text": ""
           }
         },
@@ -957,8 +957,8 @@
           "name": "Outdoor",
           "settings": {
             "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
-            "title": "Outdoor",
-            "url": "shopify://collections/outdoor-furniture",
+            "title": "Aspen",
+            "url": "shopify://collections/aspen-valley-bedroom",
             "label_text": ""
           }
         }
