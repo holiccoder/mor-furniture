@@ -886,61 +886,61 @@
       "blocks": {
         "item_FbjBfC": {
           "type": "item",
-          "name": "Living Room",
+          "name": "Accents",
           "settings": {
             "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
-            "title": "Living Room",
-            "url": "shopify://collections/living-room",
+            "title": "Granada",
+            "url": "shopify://collections/granada-accents",
             "label_text": ""
           }
         },
         "item_PWwW4E": {
           "type": "item",
-          "name": "Bedroom",
+          "name": "Accents",
           "settings": {
             "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
-            "title": "Bedroom",
-            "url": "shopify://collections/bedroom",
+            "title": "Nube",
+            "url": "shopify://collections/nube-accents",
             "label_text": ""
           }
         },
         "item_7TYedX": {
           "type": "item",
-          "name": "Dining Room",
+          "name": "Accents",
           "settings": {
             "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
-            "title": "Dining Room",
-            "url": "shopify://collections/dining-room",
+            "title": "Essentials",
+            "url": "shopify://collections/essentials-accents",
             "label_text": ""
           }
         },
         "item_eCwt67": {
           "type": "item",
-          "name": "Mattresses",
+          "name": "Accents",
           "settings": {
             "image": "shopify://shop_images/Mattresses_HomePage_Desktop_f6d1efbe-3ae0-447e-a9ac-b7e7d5057b1c.jpg",
-            "title": "Mattresses",
-            "url": "shopify://collections/mattresses",
+            "title": "Abington",
+            "url": "shopify://collections/abington-accents",
             "label_text": ""
           }
         },
         "item_ymcUxG": {
           "type": "item",
-          "name": "Reclining",
+          "name": "Accents",
           "settings": {
             "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
-            "title": "Reclining",
-            "url": "shopify://collections/recliners",
+            "title": "Napa",
+            "url": "shopify://collections/napa-accents",
             "label_text": ""
           }
         },
         "item_iiVAFP": {
           "type": "item",
-          "name": "Outdoor",
+          "name": "Accents",
           "settings": {
             "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
-            "title": "Outdoor",
-            "url": "shopify://collections/outdoor",
+            "title": "Sonoma",
+            "url": "shopify://collections/sonoma-accents",
             "label_text": ""
           }
         }
