@@ -4,12 +4,7 @@
       {
         "slidesPerView": "auto",
         "spaceBetween": 10,
-        "ResizeObserverSize": true,
-        "loop": true,
-        "autoplay": {
-          "delay": 3000,
-          "disableOnInteraction": false
-        }
+        "ResizeObserverSize": true
       }
     </script>
     <div class="swiper">
@@ -29,6 +24,10 @@
 {% stylesheet 'scss' %}
   .widget-header-collection{
     margin: 1rem 0;
+
+    .swiper:not(.swiper-initialized) .swiper-slide {
+      margin-right: 10px;
+    }
 
     .swiper-slide{
       width: auto;
