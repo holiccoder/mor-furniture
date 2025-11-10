@@ -656,6 +656,7 @@
         },
         "item_zG8zgU": {
           "type": "item",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
             "title": "Glam",
