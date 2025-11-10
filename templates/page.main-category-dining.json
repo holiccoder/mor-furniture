@@ -906,7 +906,7 @@
           "type": "item",
           "name": "Dining Room",
           "settings": {
-            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Gia_Round_Dining_Table_4_Chairs_in_Gray_Styled.jpg",
             "title": "Gia",
             "url": "shopify://collections/gia-dining-room",
             "label_text": ""
@@ -916,7 +916,7 @@
           "type": "item",
           "name": "Dining",
           "settings": {
-            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Napa_Dining_Table_4_Chairs_in_Gray_Styled.jpg",
             "title": "Napa",
             "url": "shopify://collections/napa-dining-room",
             "label_text": ""
@@ -926,7 +926,7 @@
           "type": "item",
           "name": "Dining Room",
           "settings": {
-            "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Barry_Countr_Tbl_4Chrs_Bench_Lt_Brn_Styled_33b9bb7f-c453-4f8b-a293-102d04d22ed4.jpg",
             "title": "Barry",
             "url": "shopify://collections/barry-dining-room",
             "label_text": ""
@@ -934,9 +934,9 @@
         },
         "item_eCwt67": {
           "type": "item",
-          "name": "Mattresses",
+          "name": "Dining",
           "settings": {
-            "image": "shopify://shop_images/Mattresses_HomePage_Desktop_f6d1efbe-3ae0-447e-a9ac-b7e7d5057b1c.jpg",
+            "image": "shopify://shop_images/Bay_Creek_Extendable_Dining_Table_4_Chairs_in_Graphite_Styled.jpg",
             "title": "Bay Creek",
             "url": "shopify://collections/bay-creek-living-room",
             "label_text": ""
@@ -946,7 +946,7 @@
           "type": "item",
           "name": "Reclining",
           "settings": {
-            "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Brighton_Dining_Table_4_Chairs_in_Gray_Styled.jpg",
             "title": "Brighton",
             "url": "shopify://collections/brighton-dining-room",
             "label_text": ""
@@ -956,7 +956,7 @@
           "type": "item",
           "name": "Outdoor",
           "settings": {
-            "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/aspen.jpg",
             "title": "Aspen",
             "url": "shopify://collections/aspen-valley-bedroom",
             "label_text": ""
