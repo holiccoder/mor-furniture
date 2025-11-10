@@ -106,7 +106,7 @@
             {% assign actual_attr_number = actual_attr_number | plus: 1 %}
             <div class="info-bottom__item">
               <div class="info-bottom__item-title">
-                {% render 'product-info-table-item-title', attr_title: attr_title %} 
+                {% render 'product-info-table-item-title', attr: attr, attr_title: attr_title %} 
               </div>
               <div class="info-bottom__item-value">{{ attr_value }}</div>
             </div>
@@ -134,7 +134,7 @@
             {% assign design_attrs_number = design_attrs_number | plus: 1 %}
             <div class="info-bottom__item">
               <div class="info-bottom__item-title">
-                {% render 'product-info-table-item-title', attr_title: attr_title %} 
+                {% render 'product-info-table-item-title', attr: attr, attr_title: attr_title %} 
               </div>
               <div class="info-bottom__item-value">
                 {% liquid
