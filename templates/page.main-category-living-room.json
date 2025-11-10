@@ -489,7 +489,7 @@
         "title": "Shop Best Sellers",
         "show_shop_all": true,
         "shop_all_url": "shopify://collections/sofas-couches",
-        "custom_collection": "stonemeade"
+        "custom_collection": "best-selling-sofa"
       }
     },
     "collection_banner_bBhmFC": {
@@ -768,7 +768,7 @@
       ],
       "name": "More Options By Style",
       "settings": {
-        "heading": "More Options By Style",
+        "heading": "Shop By Style",
         "button_text": "",
         "button_url": "",
         "color_scheme": ""
@@ -1041,7 +1041,7 @@
       ],
       "name": "More Options By Collection",
       "settings": {
-        "heading": "More Options By Collection",
+        "heading": "Shop By Collection",
         "color_scheme": ""
       }
     },

@@ -718,7 +718,7 @@
       ],
       "name": "Limited Time Sales New",
       "settings": {
-        "heading": "More Options By Style",
+        "heading": "Shop By Style",
         "button_text": "",
         "button_url": "",
         "color_scheme": ""
@@ -988,7 +988,7 @@
       ],
       "name": "More Options By Collection",
       "settings": {
-        "heading": "More Options By Collection",
+        "heading": "Shop By Collection",
         "color_scheme": ""
       }
     },

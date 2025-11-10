@@ -567,7 +567,7 @@
       "settings": {
         "title": "Shop Best Sellers",
         "show_shop_all": true,
-        "shop_all_url": "shopify://collections/2607-living-room",
+        "shop_all_url": "shopify://collections/dining-room",
         "custom_collection": ""
       }
     },
@@ -735,7 +735,7 @@
           "settings": {
             "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
             "title": "Farmhouse",
-            "url": "",
+            "url": "shopify://collections/dining-room-modern-farmhouse",
             "label_text": ""
           }
         },
@@ -744,7 +744,7 @@
           "settings": {
             "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
             "title": "Transitional",
-            "url": "",
+            "url": "shopify://collections/dining-room-transitional",
             "label_text": ""
           }
         },
@@ -753,7 +753,7 @@
           "settings": {
             "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
             "title": "Traditional",
-            "url": "",
+            "url": "shopify://collections/dining-room-traditional",
             "label_text": ""
           }
         },
@@ -762,7 +762,7 @@
           "settings": {
             "image": "shopify://shop_images/Comtemp_Homepage_Desktop.jpg",
             "title": "Contemporary",
-            "url": "",
+            "url": "shopify://collections/dining-room-contemporary",
             "label_text": ""
           }
         },
@@ -771,7 +771,7 @@
           "settings": {
             "image": "shopify://shop_images/Casual.jpg",
             "title": "Casual",
-            "url": "",
+            "url": "shopify://collections/dining-room-casual",
             "label_text": ""
           }
         },
@@ -780,7 +780,7 @@
           "settings": {
             "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
             "title": "Glam",
-            "url": "",
+            "url": "shopify://collections/dining-room-glam",
             "label_text": ""
           }
         }
@@ -795,7 +795,7 @@
       ],
       "name": "Mor Options by Style",
       "settings": {
-        "heading": "More Options By Style",
+        "heading": "Shop By Style",
         "button_text": "",
         "button_url": "",
         "color_scheme": ""
@@ -904,21 +904,21 @@
       "blocks": {
         "item_FbjBfC": {
           "type": "item",
-          "name": "Living Room",
+          "name": "Dining Room",
           "settings": {
             "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
-            "title": "Living Room",
-            "url": "shopify://collections/living-room",
+            "title": "Gia",
+            "url": "shopify://collections/gia-dining-room",
             "label_text": ""
           }
         },
         "item_PWwW4E": {
           "type": "item",
-          "name": "Bedroom",
+          "name": "Dining",
           "settings": {
             "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
-            "title": "Bedroom",
-            "url": "shopify://collections/bedroom",
+            "title": "Napa",
+            "url": "shopify://collections/napa-dining-room",
             "label_text": ""
           }
         },
@@ -927,8 +927,8 @@
           "name": "Dining Room",
           "settings": {
             "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
-            "title": "Dining Room",
-            "url": "shopify://collections/dining-room",
+            "title": "Barry",
+            "url": "shopify://collections/barry-dining-room",
             "label_text": ""
           }
         },
@@ -937,8 +937,8 @@
           "name": "Mattresses",
           "settings": {
             "image": "shopify://shop_images/Mattresses_HomePage_Desktop_f6d1efbe-3ae0-447e-a9ac-b7e7d5057b1c.jpg",
-            "title": "Mattresses",
-            "url": "shopify://collections/mattresses",
+            "title": "Bay Creek",
+            "url": "shopify://collections/bay-creek-living-room",
             "label_text": ""
           }
         },
@@ -947,8 +947,8 @@
           "name": "Reclining",
           "settings": {
             "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
-            "title": "Reclining",
-            "url": "shopify://collections/living-room-recliners",
+            "title": "Brighton",
+            "url": "shopify://collections/brighton-dining-room",
             "label_text": ""
           }
         },
@@ -957,8 +957,8 @@
           "name": "Outdoor",
           "settings": {
             "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
-            "title": "Outdoor",
-            "url": "shopify://collections/outdoor-furniture",
+            "title": "Aspen",
+            "url": "shopify://collections/aspen-valley-bedroom",
             "label_text": ""
           }
         }
@@ -973,7 +973,7 @@
       ],
       "name": "Limited Time Sales",
       "settings": {
-        "heading": "More Options By Category",
+        "heading": "Shop By Collection",
         "color_scheme": ""
       }
     },
