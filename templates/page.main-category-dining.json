@@ -904,21 +904,21 @@
       "blocks": {
         "item_FbjBfC": {
           "type": "item",
-          "name": "Living Room",
+          "name": "Dining Room",
           "settings": {
             "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
-            "title": "Living Room",
-            "url": "shopify://collections/living-room",
+            "title": "Gia",
+            "url": "shopify://collections/gia-dining-room",
             "label_text": ""
           }
         },
         "item_PWwW4E": {
           "type": "item",
-          "name": "Bedroom",
+          "name": "Dining",
           "settings": {
             "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
-            "title": "Bedroom",
-            "url": "shopify://collections/bedroom",
+            "title": "Napa",
+            "url": "shopify://collections/napa-dining-room",
             "label_text": ""
           }
         },
