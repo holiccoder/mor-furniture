@@ -534,8 +534,8 @@ body {
       }
     </script>
     {% comment %} After pay {% endcomment %}
-    {% if template.name == 'product' %}
-      <script src="https://js.squarecdn.com/square-marketplace.js"></script>
+    {% if template.name == 'product' or template.name == 'collection' %}
+      <script src="https://js.squarecdn.com/square-marketplace.js" async></script>
     {% endif %}
   </head>
 
