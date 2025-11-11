@@ -56,6 +56,16 @@
 >
   {%- assign metafields = product.selected_or_first_available_variant.metafields.custom -%}
 
+    {%- liquid
+      assign selected_variant = product.selected_or_first_available_variant
+      assign selected_variant_sku = selected_variant.sku
+      assign custom_content_index = 0
+    -%}
+  <script>
+  // Log product metafields in the browser console
+  console.log("🧩 Product product.media:", {{ product.media | json }});
+</script>
+
 {%- if metafields and metafields.extra_data_image360 == "Y" -%}
 
 {%- capture cylindo_config -%}
@@ -70,6 +80,8 @@
     code="{% if metafields.extra_data_custom_sku == 'Y' %}{{ metafields.extra_data_web_product_group_stacked | remove: ' CUSTOM' }}{% else %}{{ metafields.extra_data_web_product_group_stacked }}{% endif %}"
     configuration="{{ cylindo_config }}"
   >
+
+    
     <cylindo-360></cylindo-360>
     <cylindo-360-frame frame="5"></cylindo-360-frame>
     <cylindo-360-frame frame="29"></cylindo-360-frame>
@@ -77,6 +89,51 @@
     <cylindo-360-frame frame="9"></cylindo-360-frame>
     <cylindo-360-frame frame="25"></cylindo-360-frame>
     <cylindo-360-frame frame="17"></cylindo-360-frame>
+    {%- liquid
+      assign selected_variant = product.selected_or_first_available_variant
+      assign selected_variant_sku = selected_variant.sku
+      assign custom_content_index = 0
+    -%}
+
+    {%- for media_item in product.media -%}
+      {%- liquid
+        assign media_alt = media_item.alt | default: '' 
+        assign media_sku = media_alt | split: ':' | first
+        assign show_media = false
+        if media_sku == selected_variant_sku or media_sku == blank
+          assign show_media = true
+        endif
+      -%}
+
+      {%- if show_media -%}
+        {%- case media_item.media_type -%}
+          
+          {% comment %} {%- when 'image' -%}
+            {%- unless media_item.id == selected_variant.featured_media.id -%}
+              {%- assign custom_content_index = custom_content_index | plus: 1 -%}
+              <cylindo-custom-content slot="Image({{ custom_content_index | prepend: '00' | slice: -2, 2 }})">
+                {{
+                  media_item
+                  | image_url: width: 1946
+                  | image_tag:
+                    loading: 'lazy',
+                    sizes: sizes,
+                    widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946',
+                    style: 'width: 100%; height: 100%; object-fit: contain;',
+                    alt: media_item.alt
+                }}
+              </cylindo-custom-content>
+            {%- endunless -%} {% endcomment %}
+
+            {%- when 'video' -%}
+            {%- assign custom_content_index = custom_content_index | plus: 1 -%}
+            <cylindo-custom-content slot="Video({{ custom_content_index | prepend: '00' | slice: -2, 2 }})">
+              {{ media_item | media_tag: image_size: '2048x', autoplay: false, loop: loop, controls: true, preload: 'metadata', style: 'width: 100%; height: 100%;' }}
+            </cylindo-custom-content>
+
+        {%- endcase -%}
+      {%- endif -%}
+    {%- endfor -%}
 
     <cylindo-thumbnail-bar/>
   </cylindo-viewer>
@@ -208,6 +265,8 @@
             configParts.push(`${cylindoKey}:${value}`);
           }
         }
+
+        console.log("config", configParts)
 
         return configParts.join(",");
       }
