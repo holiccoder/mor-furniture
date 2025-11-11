@@ -219,8 +219,8 @@
         "table_row_aRwTWY": {
           "type": "table_row",
           "settings": {
-            "row_content": "6 Months Fixed APR|$300+|6 months|0%|See more",
-            "show_details_button": false,
+            "row_content": "No Interest if Paid in Full Within 12 Months**|$999.99+|12 months|0%|See more",
+            "show_details_button": true,
             "details_title": "aaa",
             "details_content": "<p>bbb</p>"
           }
