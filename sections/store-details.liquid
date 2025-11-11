@@ -41,26 +41,139 @@
         endif
     endfor
 %}
+<script>
+    const store = {{ store | json }};
+    console.log('Store Details:', store);
+</script>
+{{ 'store-details.css' | asset_url | stylesheet_tag }}
 
 <div class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
-
     {% if store != blank %}
         <div class="page-width store-details">
-            <h1 class="store-details__name">{{ store['store-name'] }}</h1>
-            <div class="store-details__address">
-                {{ store.addr1 }}, {{ store.city }}, {{ store.st }}, {{ store['zip-cd'] }}
+            <h1 class="store-details__name">{{ store['meta-title'] }}</h1>
+            <div class="store-details__ecomm-name">
+                {{ store['ecomm-name'] }}
             </div>
-            <div class="store-details__phone">Phone: {{ store.phone }}</div>
             
-            <div class="store-details__map">
-                <h2>Location Map</h2>
-                <div class="map-placeholder">[Map Placeholder]</div>
-            </div>
+            <div class="store-details__main">
+                <div class="store-details__sidebar">
+                    <div class="store-locator-side__item store-locator-side__search">
+                        <div class="store-locator-side__item--title">Search By Location</div>
+                        <div class="flex relative">
+                            <button class="mobile-filter-button medium:hide button" type="button">
+                                {{ 'icon-filter2.svg' | inline_asset_content }}
+                                Filters
+                            </button>
+                            <input type="text" placeholder="Enter ZIP Code" />
+                            <button class="btn store-locator-side__search--button store-locator-side__search--button-zipcode" type="button">
+                                {{ 'icon-search.svg' | inline_asset_content }}
+                            </button>
+                        </div>
+                    </div>
+                    <a href="/pages/store-locator" class="button change-my-store">Change My Store</a>
+                    <div class="address-info">
+                        <div class="ecomm-name">{{ store['ecomm-name'] }}</div>
+                        <div class="address-details">
+                            <div class="address-line">{{ store['addr1'] }}</div>
+                            {% if store['addr2'] != blank %}
+                                <div class="address-line">{{ store['addr2'] }}</div>
+                            {% endif %}
+                            <div class="city-state-zip">
+                                {{ store['city'] }}, {{ store['state'] }}  {{ store['zip-cd'] }}
+                            </div>
+                            <div>{{ store['phone']}}</div>
+                        </div>
+                        <button type="button" class="button sidebar-button">
+                            Make My Store
+                        </button>
+                    </div>
+                    <div class="store-details__map">
+                        <h2>Location Map</h2>
+                        <div class="store-details__map">
+                            {% if store.latitude and store.longitude %}
+                                <iframe
+                                    width="100%"
+                                    height="300"
+                                    frameborder="0"
+                                    style="border:0"
+                                    src="https://www.google.com/maps?q={{ store.latitude }},{{ store.longitude }}&hl=zh-CN&z=16&output=embed"
+                                    allowfullscreen>
+                                </iframe>
+                            {% else %}
+                                <div class="map-placeholder">Location not available</div>
+                            {% endif %}
+                        </div>
+                    </div>
 
-            <div class="store-details-menu">
-                {% for link in section.settings.menu.links %}
-                    <a href="{{ link.url }}" class="store-details-menu__item">{{ link.title }}</a>
-                {% endfor %}
+                    <div class="store-details__hours">
+                        <div id="store-hours-json" data-json="{{ store['hours'] | escape }}">
+                            <h2>Store Hours</h2>
+                            <div class="store-hours"></div>
+                            <h2>Holiday Hours</h2>
+                            <div class="holiday-hours"></div>
+                        </div>
+                        <script>
+                        const el = document.getElementById('store-hours-json');
+                        const hoursContainer = el.querySelector('.store-hours');
+                        const holidayContainer = el.querySelector('.holiday-hours');
+                        try {
+                            const hours = JSON.parse(el.dataset.json.replaceAll(/&quot;/g,'"'));
+
+                            for(const day in hours.StoreHours) {
+                                console.log(day);
+                                hoursContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.StoreHours[day]}</div>`);
+                            }
+
+                            for(const day in hours.HolidayHours) {
+                                holidayContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.HolidayHours[day]}</div>`);
+                            }
+
+                        } catch(e) {
+                            console.error('Error parsing store hours JSON:', e);
+                        }
+                        </script>
+                    </div>
+                </div>
+
+                <div class="store-details__content">
+                    <div class="actions">
+                        <a href="/" class="button">Shop Now</a>
+                    </div>
+                    <div class="store-details__media">
+                        <common-swiper>
+                            <script type="application/json" data-swiper-config>
+                                {
+                                    "direction": "vertical",
+                                    "slidesPerView": 5,
+                                    "spaceBetween": 10,
+                                    "navigation": {
+                                        "nextEl": ".swiper-button-next",
+                                        "prevEl": ".swiper-button-prev"
+                                    }
+                                }
+                            </script>
+                            <div class="swiper">
+                                <div class="swiper-wrapper">
+                                    {% for image in store['images'] %}
+                                    <div class="swiper-slide">
+                                        <img src="{{ image }}" alt="Store Image" />
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            <div class="swiper-button-next"></div>
+                            <div class="swiper-button-prev"></div>
+                        </common-swiper>
+                        
+                    </div>
+
+                    <div class="store-details-menu">
+                        {% for link in section.settings.menu.links %}
+                            <a href="{{ link.url }}" class="store-details-menu__item">{{ link.title }}</a>
+                        {% endfor %}
+                    </div>
+
+                </div>
             </div>
             
         </div>

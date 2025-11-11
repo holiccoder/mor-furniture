@@ -3311,9 +3311,9 @@ class StorePrice extends HTMLElement {
   renderPrice() {
     const priceDom = this.querySelector('[data-store-price-value]');
     const comparePriceDom = this.querySelector('[data-store-original-price-value]');
+    let afterPayDom = this.querySelector('square-placement');
 
     const productInfo = this.closest('product-info');
-    let afterPayDom = null;
     if (productInfo) {
       afterPayDom = productInfo.querySelector('square-placement');
     }

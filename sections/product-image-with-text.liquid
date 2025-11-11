@@ -97,16 +97,20 @@
     }
   }
 </style>
-{% assign pics = product.metafields.custom.pic1
-  | append: ','
-  | append: product.metafields.custom.pic2
-  | append: ','
-  | append: product.metafields.custom.pic3
+
+<script>
+  console.log({{ product.metafields.custom | json}});
+</script>
+
+{% liquid
+  assign image1 = product.metafields.custom.custom_product_extra_data_web_feature_1_image
+  assign image2 = product.metafields.custom.custom_product_extra_data_web_feature_2_image
+  assign image3 = product.metafields.custom.custom_product_extra_data_web_feature_3_image
 %}
-{% assign _pics = pics | split: ',' %}
-{% if _pics.size > 0 %}
+
+{% if image1 and image2 and image3 %}
   <div
-    class="product-image-with-text mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+    class="product-image-with-text mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
   >
     <div class="page-width">
       {% if section.settings.title != blank %}
@@ -117,9 +121,9 @@
 
       <div class=" image-with-text">
         {% for block in section.blocks %}
-          {% assign feature = 'feature' | append: forloop.index %}
-          {% assign description = 'description' | append: forloop.index %}
-          {% assign image = 'pic' | append: forloop.index %}
+          {% assign feature = 'product_extra_data_web_feature_' | append: forloop.index | append: '_name' %}
+          {% assign description = 'product_extra_data_web_feature_' | append: forloop.index | append: '_des' %}
+          {% assign image = 'custom_product_extra_data_web_feature_' | append: forloop.index | append: '_image' %}
 
           {% if product.metafields.custom[image] != blank
             or product.metafields.custom[feature] != blank

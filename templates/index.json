@@ -292,7 +292,7 @@
           "name": "Sofas Starting at $399",
           "settings": {
             "image": "shopify://shop_images/Group_96.svg",
-            "title": "Sofas Starting at $399",
+            "title": "Sofas Starting at $439.99",
             "description": "Freshen Up Your Living Room With Our Stand-out Sofas.",
             "button_link": "shopify://collections/sofas-couches",
             "button_text": "Shop Sofas"
@@ -303,7 +303,7 @@
           "name": "Bedroom Starting at $175",
           "settings": {
             "image": "shopify://shop_images/Bedstarting_at175.svg",
-            "title": "Beds Starting at $195",
+            "title": "Beds Starting at $199.99",
             "description": "Our Latest Trends In Stylish Bedrooms.",
             "button_link": "shopify://collections/beds",
             "button_text": "Shop Beds"
@@ -314,53 +314,17 @@
           "name": "Dining Starting at $99",
           "settings": {
             "image": "shopify://shop_images/diningstartingat99_f4b525ed-6f70-4e32-a88d-2bf8a878fcbe.svg",
-            "title": "Dining Tables Starting at $99",
+            "title": "Dining Tables Starting at $99.99",
             "description": "Fresh Looks for Modern Dining Spaces.",
             "button_link": "shopify://collections/dining-tables",
             "button_text": "Shop Dining"
-          }
-        },
-        "product_grid_TrBeNa": {
-          "type": "product_grid",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Sofas_starting_at_475c610b-e94c-4b35-8029-0f6ac191b12b.jpg",
-            "title": "Sofas Starting at $399",
-            "description": "Freshen Up Your Living Room With Our Stand-out Sofas.",
-            "button_link": "shopify://collections/living-room-sofas",
-            "button_text": "Shop Sofas"
-          }
-        },
-        "product_grid_TWPAwP": {
-          "type": "product_grid",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Bedrooms_starting_at_0aacaa81-0c9e-4c7b-b42e-390b0d61d951.jpg",
-            "title": "Bedrooms Starting at $299",
-            "description": "Our Latest Trends In Stylish Bedrooms.",
-            "button_link": "shopify://collections/bedroom",
-            "button_text": "Shop Beds"
-          }
-        },
-        "product_grid_TMk4gJ": {
-          "type": "product_grid",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Accents_starting_at_508c5865-fa70-4f30-9b12-33a6de1c6274.jpg",
-            "title": "Accents starting at $19",
-            "description": "Accessorize your home to make it feel more you.",
-            "button_link": "shopify://collections/accents",
-            "button_text": "Shop Accents"
           }
         }
       },
       "block_order": [
         "product_grid_79mRiW",
         "product_grid_erDYdc",
-        "product_grid_PwjThG",
-        "product_grid_TrBeNa",
-        "product_grid_TWPAwP",
-        "product_grid_TMk4gJ"
+        "product_grid_PwjThG"
       ],
       "name": "Shop by Price",
       "settings": {
@@ -963,7 +927,7 @@
       ],
       "settings": {
         "image": "shopify://shop_images/DesingerSeries.svg",
-        "image_mobile": "shopify://shop_images/designerseries_mobile.svg",
+        "image_mobile": "shopify://shop_images/P3820177.jpg",
         "image_overlay_opacity": 60,
         "image_height": "adapt",
         "image_behavior": "none",

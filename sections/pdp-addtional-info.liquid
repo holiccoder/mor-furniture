@@ -134,7 +134,7 @@
                 </div>
                 {% endif %}
             </div>
-            {% assign image = product.selected_or_first_available_variant.metafields.custom.custom_extra_data_dimension_pic %}
+            {% assign image = product.selected_or_first_available_variant.metafields.custom.extra_data_dimension_pic %}
             {% if image != blank %}
             <div class="info-top__right">
                 <img src="{{ image | image_url: width: 900 }}" 
