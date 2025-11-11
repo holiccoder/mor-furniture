@@ -912,16 +912,6 @@
             "label_text": ""
           }
         },
-        "item_PWwW4E": {
-          "type": "item",
-          "name": "Dining",
-          "settings": {
-            "image": "shopify://shop_images/Napa_Dining_Table_4_Chairs_in_Gray_Styled.jpg",
-            "title": "Napa",
-            "url": "shopify://collections/napa-dining-room",
-            "label_text": ""
-          }
-        },
         "item_7TYedX": {
           "type": "item",
           "name": "Dining Room",
@@ -942,16 +932,6 @@
             "label_text": ""
           }
         },
-        "item_ymcUxG": {
-          "type": "item",
-          "name": "Reclining",
-          "settings": {
-            "image": "shopify://shop_images/Brighton_Dining_Table_4_Chairs_in_Gray_Styled.jpg",
-            "title": "Brighton",
-            "url": "shopify://collections/brighton-dining-room",
-            "label_text": ""
-          }
-        },
         "item_iiVAFP": {
           "type": "item",
           "name": "Outdoor",
@@ -961,15 +941,35 @@
             "url": "shopify://collections/aspen-valley-bedroom",
             "label_text": ""
           }
+        },
+        "item_PWwW4E": {
+          "type": "item",
+          "name": "Dining",
+          "settings": {
+            "image": "shopify://shop_images/Napa_Dining_Table_4_Chairs_in_Gray_Styled.jpg",
+            "title": "Napa",
+            "url": "shopify://collections/napa-dining-room",
+            "label_text": ""
+          }
+        },
+        "item_ymcUxG": {
+          "type": "item",
+          "name": "Reclining",
+          "settings": {
+            "image": "shopify://shop_images/Brighton_Dining_Table_4_Chairs_in_Gray_Styled.jpg",
+            "title": "Brighton",
+            "url": "shopify://collections/brighton-dining-room",
+            "label_text": ""
+          }
         }
       },
       "block_order": [
         "item_FbjBfC",
-        "item_PWwW4E",
         "item_7TYedX",
         "item_eCwt67",
-        "item_ymcUxG",
-        "item_iiVAFP"
+        "item_iiVAFP",
+        "item_PWwW4E",
+        "item_ymcUxG"
       ],
       "name": "Limited Time Sales",
       "settings": {
