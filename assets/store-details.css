@@ -1,0 +1,97 @@
+.store-details__main {
+    display: flex;
+    gap: 20px;
+}
+.store-locator-side__item--title {
+    color: var(--Color, #434341);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: normal;
+    margin-bottom: 16px;
+}
+.store-locator-side__search input {
+    width: 100%;
+    border-radius: 4px;
+    background: #f5f5f5;
+    border: none;
+    padding: 9px 16px;
+    font-size: 14px;
+}
+.store-locator-side__search button.store-locator-side__search--button {
+    position: absolute;
+    right: 11px;
+    bottom: 2px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+.store-details .mobile-filter-button {
+    margin-right: 5px;
+    font-size: 14px;
+    --color-button: 83, 112, 117;
+    padding: 0 10px;
+}
+.store-details button.mobile-filter-button svg {
+    --icon-size: 13px;
+    margin-right: 3px;
+    position: relative;
+    top: -0.5px;
+}
+.store-locator-side__search button svg {
+    --icon-size: 20px;
+    width: var(--icon-size);
+    height: var(--icon-size);
+    fill: var(--Color, #434341);
+}
+.sidebar-button,
+.change-my-store {
+    height: 36px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+.address-info {
+    margin-bottom: 20px;
+}
+.address-info .ecomm-name {
+    font-weight: 700;
+    font-size: 16px;
+}
+.store-details .swiper-vertical {
+    max-height: 400px;
+    width: 98px;
+}
+
+.store-details common-swiper {
+    position: relative;
+    padding-top: 32px;
+    adding-bottom: 32px;
+}
+.store-details .swiper-vertical img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.store-details common-swiper .swiper-button-prev {
+    top: 3px;
+    left: 38%;
+    right: auto;
+    transform: rotate(90deg) translate(50%);
+    --swiper-navigation-size: 26px;
+}
+.store-details common-swiper .swiper-button-next {
+    top: calc(100% + 15px);
+    left: 38%;
+    right: auto;
+    transform: rotate(90deg);
+    --swiper-navigation-size: 26px;
+}
+:is(common-swiper .swiper-button-prev,common-swiper .swiper-button-next):after {
+    font-size: 14px;
+}
+@media screen and (max-width: 768px) {
+    .store-details__sidebar {
+        width: 21%;
+        min-width: 280px;
+    }
+
+}
