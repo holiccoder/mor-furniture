@@ -224,11 +224,21 @@
             "details_title": "**Qualifying purchase amount must be on one receipt. No interest will be charged on the promo balance if you pay it off, in full, within the promo period. If you do not, interest will be charged on the promo balance from the purchase date. The required minimum monthly payments may or may not pay off the promo balance before the end of the promo period, depending on purchase amount, promo length and payment allocation. Regular account terms apply to non- promo purchases and, after promo period ends, to the promo balance. New Accounts as of 7/31/25: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
             "details_content": ""
           }
+        },
+        "table_row_ML46dg": {
+          "type": "table_row",
+          "settings": {
+            "row_content": "No Interest if paid in full within 18 months***|$2000+|18 months|0%|On purchases of $2000 or more made with your Mor Furniture Credit Card. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 18 Months. Minimum monthly payments required.",
+            "show_details_button": true,
+            "details_title": "**Qualifying purchase amount must be on one receipt. No interest will be charged on the promo balance if you pay it off, in full, within the promo period. If you do not, interest will be charged on the promo balance from the purchase date. The required minimum monthly payments may or may not pay off the promo balance before the end of the promo period, depending on purchase amount, promo length and payment allocation. Regular account terms apply to non- promo purchases and, after promo period ends, to the promo balance. New Accounts as of 7/31/25: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
         }
       },
       "block_order": [
         "table_row_gEt3DQ",
-        "table_row_aRwTWY"
+        "table_row_aRwTWY",
+        "table_row_ML46dg"
       ],
       "name": "Finance Table",
       "settings": {
