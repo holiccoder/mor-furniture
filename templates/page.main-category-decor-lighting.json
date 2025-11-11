@@ -888,7 +888,7 @@
           "type": "item",
           "name": "Accents",
           "settings": {
-            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Granada_3479_Rug_Styled2.jpg",
             "title": "Granada",
             "url": "shopify://collections/granada-accents",
             "label_text": ""
@@ -898,7 +898,7 @@
           "type": "item",
           "name": "Accents",
           "settings": {
-            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Nube_Rug_96076_in_Forest_Green_Styled.jpg",
             "title": "Nube",
             "url": "shopify://collections/nube-accents",
             "label_text": ""
@@ -908,7 +908,7 @@
           "type": "item",
           "name": "Accents",
           "settings": {
-            "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Essentials_Rug_6457_in_Gray_Styled.jpg",
             "title": "Essentials",
             "url": "shopify://collections/essentials-accents",
             "label_text": ""
@@ -918,7 +918,7 @@
           "type": "item",
           "name": "Accents",
           "settings": {
-            "image": "shopify://shop_images/Mattresses_HomePage_Desktop_f6d1efbe-3ae0-447e-a9ac-b7e7d5057b1c.jpg",
+            "image": "shopify://shop_images/Abington_Rug_in_10123_Gray_Fold_Detail.jpg",
             "title": "Abington",
             "url": "shopify://collections/abington-accents",
             "label_text": ""
@@ -927,6 +927,7 @@
         "item_ymcUxG": {
           "type": "item",
           "name": "Accents",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
             "title": "Napa",
@@ -937,6 +938,7 @@
         "item_iiVAFP": {
           "type": "item",
           "name": "Accents",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
             "title": "Sonoma",

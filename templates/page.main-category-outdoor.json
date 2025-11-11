@@ -707,7 +707,7 @@
           "settings": {
             "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
             "title": "Transitional",
-            "url": "shopify://collections/traditional",
+            "url": "shopify://collections/outdoor-transitional",
             "label_text": ""
           }
         },
@@ -716,7 +716,7 @@
           "settings": {
             "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
             "title": "Modern Farmhouse",
-            "url": "shopify://collections/modern-farmhouse",
+            "url": "shopify://collections/outdoor-modern-farmhouse",
             "label_text": ""
           }
         },
@@ -725,7 +725,7 @@
           "settings": {
             "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
             "title": "Traditional",
-            "url": "shopify://collections/traditional",
+            "url": "shopify://collections/outdoor-traditional",
             "label_text": ""
           }
         },
@@ -734,7 +734,7 @@
           "settings": {
             "image": "shopify://shop_images/Comtemp_Homepage_Desktop.jpg",
             "title": "Contemporary",
-            "url": "shopify://collections/contemporary",
+            "url": "shopify://collections/outdoor-contemporary",
             "label_text": ""
           }
         },
@@ -743,7 +743,7 @@
           "settings": {
             "image": "shopify://shop_images/Casual.jpg",
             "title": "Casual",
-            "url": "shopify://collections/casual",
+            "url": "shopify://collections/outdoor-casual",
             "label_text": ""
           }
         },
@@ -752,7 +752,7 @@
           "settings": {
             "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
             "title": "Glam",
-            "url": "shopify://collections/glam",
+            "url": "shopify://collections/outdoor-glam",
             "label_text": ""
           }
         }
@@ -767,7 +767,7 @@
       ],
       "name": "Mor Options by Style",
       "settings": {
-        "heading": "More Options By Style",
+        "heading": "Shop By Style",
         "button_text": "",
         "button_url": "",
         "color_scheme": ""
@@ -878,29 +878,31 @@
           "type": "item",
           "name": "Living Room",
           "settings": {
-            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
-            "title": "Living Room",
-            "url": "shopify://collections/living-room",
+            "image": "shopify://shop_images/Hillside_Barn_Sofa_Angle.jpg",
+            "title": "Hillside Barn",
+            "url": "shopify://collections/hillside-barn-outdoor",
             "label_text": ""
           }
         },
         "item_PWwW4E": {
           "type": "item",
           "name": "Bedroom",
+          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
-            "title": "Bedroom",
-            "url": "shopify://collections/bedroom",
+            "image": "shopify://shop_images/Beachcroft_Outdoor_Chaise_in_Beige_Angle.jpg",
+            "title": "Beachcroft",
+            "url": "shopify://collections/beachcroft-outdoor",
             "label_text": ""
           }
         },
         "item_7TYedX": {
           "type": "item",
           "name": "Dining Room",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
-            "title": "Dining Room",
-            "url": "shopify://collections/dining-room",
+            "title": "Bolster",
+            "url": "shopify://collections/bolster-outdoor",
             "label_text": ""
           }
         },
@@ -908,9 +910,9 @@
           "type": "item",
           "name": "Mattresses",
           "settings": {
-            "image": "shopify://shop_images/Mattresses_HomePage_Desktop_f6d1efbe-3ae0-447e-a9ac-b7e7d5057b1c.jpg",
-            "title": "Mattresses",
-            "url": "shopify://collections/mattresses",
+            "image": "shopify://shop_images/Ashton_Sofa_Green_Angle.jpg",
+            "title": "Ashton",
+            "url": "shopify://collections/ashton-outdoor",
             "label_text": ""
           }
         },
@@ -918,9 +920,9 @@
           "type": "item",
           "name": "Reclining",
           "settings": {
-            "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
-            "title": "Reclining",
-            "url": "shopify://collections/recliners",
+            "image": "shopify://shop_images/Bungalow_Swvl_Chr_Gray_Angle.jpg",
+            "title": "Bungalow",
+            "url": "shopify://collections/bungalow-outdoor",
             "label_text": ""
           }
         },
@@ -928,9 +930,9 @@
           "type": "item",
           "name": "Outdoor",
           "settings": {
-            "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
-            "title": "Outdoor",
-            "url": "shopify://collections/outdoor",
+            "image": "shopify://shop_images/Moana_Blue_Sofa_Angle.jpg",
+            "title": "Moana",
+            "url": "shopify://collections/moana-outdoor",
             "label_text": ""
           }
         }
@@ -945,7 +947,7 @@
       ],
       "name": "Limited Time Sales",
       "settings": {
-        "heading": "More Options By Collection",
+        "heading": "Shop By Collection",
         "color_scheme": ""
       }
     },
