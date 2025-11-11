@@ -878,7 +878,7 @@
           "type": "item",
           "name": "Living Room",
           "settings": {
-            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Hillside_Barn_Sofa_Angle.jpg",
             "title": "Hillside Barn",
             "url": "shopify://collections/hillside-barn-outdoor",
             "label_text": ""
@@ -887,8 +887,9 @@
         "item_PWwW4E": {
           "type": "item",
           "name": "Bedroom",
+          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Beachcroft_Outdoor_Chaise_in_Beige_Angle.jpg",
             "title": "Beachcroft",
             "url": "shopify://collections/beachcroft-outdoor",
             "label_text": ""
@@ -897,6 +898,7 @@
         "item_7TYedX": {
           "type": "item",
           "name": "Dining Room",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
             "title": "Bolster",
@@ -908,7 +910,7 @@
           "type": "item",
           "name": "Mattresses",
           "settings": {
-            "image": "shopify://shop_images/Mattresses_HomePage_Desktop_f6d1efbe-3ae0-447e-a9ac-b7e7d5057b1c.jpg",
+            "image": "shopify://shop_images/Ashton_Sofa_Green_Angle.jpg",
             "title": "Ashton",
             "url": "shopify://collections/ashton-outdoor",
             "label_text": ""
@@ -918,7 +920,7 @@
           "type": "item",
           "name": "Reclining",
           "settings": {
-            "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Bungalow_Swvl_Chr_Gray_Angle.jpg",
             "title": "Bungalow",
             "url": "shopify://collections/bungalow-outdoor",
             "label_text": ""
@@ -928,7 +930,7 @@
           "type": "item",
           "name": "Outdoor",
           "settings": {
-            "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
+            "image": "shopify://shop_images/Moana_Blue_Sofa_Angle.jpg",
             "title": "Moana",
             "url": "shopify://collections/moana-outdoor",
             "label_text": ""
