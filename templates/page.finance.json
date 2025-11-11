@@ -233,12 +233,22 @@
             "details_title": "**Qualifying purchase amount must be on one receipt. No interest will be charged on the promo balance if you pay it off, in full, within the promo period. If you do not, interest will be charged on the promo balance from the purchase date. The required minimum monthly payments may or may not pay off the promo balance before the end of the promo period, depending on purchase amount, promo length and payment allocation. Regular account terms apply to non- promo purchases and, after promo period ends, to the promo balance. New Accounts as of 7/31/25: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
             "details_content": ""
           }
+        },
+        "table_row_pgPmTY": {
+          "type": "table_row",
+          "settings": {
+            "row_content": "9.99% APR With Fixed Monthly Payments For 60 Months****|$499+|60 Months| 9.99%| On purchases of $499 or more made with your Mor Furniture Credit Card. Fixed monthly payments required for 60 months.",
+            "show_details_button": true,
+            "details_title": "**Qualifying purchase amount must be on one receipt. No interest will be charged on the promo balance if you pay it off, in full, within the promo period. If you do not, interest will be charged on the promo balance from the purchase date. The required minimum monthly payments may or may not pay off the promo balance before the end of the promo period, depending on purchase amount, promo length and payment allocation. Regular account terms apply to non- promo purchases and, after promo period ends, to the promo balance. New Accounts as of 7/31/25: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
         }
       },
       "block_order": [
         "table_row_gEt3DQ",
         "table_row_aRwTWY",
-        "table_row_ML46dg"
+        "table_row_ML46dg",
+        "table_row_pgPmTY"
       ],
       "name": "Finance Table",
       "settings": {
