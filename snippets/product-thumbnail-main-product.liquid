@@ -61,10 +61,6 @@
       assign selected_variant_sku = selected_variant.sku
       assign custom_content_index = 0
     -%}
-  <script>
-  // Log product metafields in the browser console
-  console.log("🧩 Product product.media:", {{ product.media | json }});
-</script>
 
 {%- if metafields and metafields.extra_data_image360 == "Y" -%}
 
@@ -265,8 +261,6 @@
             configParts.push(`${cylindoKey}:${value}`);
           }
         }
-
-        console.log("config", configParts)
 
         return configParts.join(",");
       }
