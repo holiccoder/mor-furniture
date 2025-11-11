@@ -396,21 +396,21 @@
             "title_font_weight": 600
           }
         },
-        "item_azganb": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/diningdecor.jpg",
-            "title": "Dining Decor",
-            "url": "shopify://collections/dining-room-decor",
-            "title_font_weight": 600
-          }
-        },
         "item_LkcwMb": {
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/diningbuffets.jpg",
             "title": "Dining Storage",
             "url": "shopify://collections/buffets-hutches-sideboards",
+            "title_font_weight": 600
+          }
+        },
+        "item_azganb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/diningdecor.jpg",
+            "title": "Dining Decor",
+            "url": "shopify://collections/dining-room-decor",
             "title_font_weight": 600
           }
         }
@@ -420,8 +420,8 @@
         "item_VfHKGX",
         "item_aiBD3Y",
         "item_ExCkiU",
-        "item_azganb",
-        "item_LkcwMb"
+        "item_LkcwMb",
+        "item_azganb"
       ],
       "name": "New More Explore",
       "settings": {
