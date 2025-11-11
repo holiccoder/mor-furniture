@@ -108,10 +108,10 @@
       {%- if show_media -%}
         {%- case media_item.media_type -%}
           
-          {% comment %} {%- when 'image' -%}
+          {%- when 'image' -%}
             {%- unless media_item.id == selected_variant.featured_media.id -%}
               {%- assign custom_content_index = custom_content_index | plus: 1 -%}
-              <cylindo-custom-content slot="Image({{ custom_content_index | prepend: '00' | slice: -2, 2 }})">
+              <cylindo-custom-content slot="Image({{ custom_content_index | prepend: '00' | slice: -2, 2 }})" thumbnail-src="{{ media_item | image_url: width: 1946 }}">
                 {{
                   media_item
                   | image_url: width: 1946
@@ -123,11 +123,11 @@
                     alt: media_item.alt
                 }}
               </cylindo-custom-content>
-            {%- endunless -%} {% endcomment %}
+            {%- endunless -%}
 
             {%- when 'video' -%}
             {%- assign custom_content_index = custom_content_index | plus: 1 -%}
-            <cylindo-custom-content slot="Video({{ custom_content_index | prepend: '00' | slice: -2, 2 }})">
+            <cylindo-custom-content slot="Video({{ custom_content_index | prepend: '00' | slice: -2, 2 }})" thumbnail-src="{{ media_item.preview_image | image_url: width: 1946 }}">
               {{ media_item | media_tag: image_size: '2048x', autoplay: false, loop: loop, controls: true, preload: 'metadata', style: 'width: 100%; height: 100%;' }}
             </cylindo-custom-content>
 
