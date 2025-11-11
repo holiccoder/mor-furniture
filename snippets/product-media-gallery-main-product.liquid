@@ -44,7 +44,7 @@
 
   assign selected_variant = product.selected_or_first_available_variant
   assign selected_variant_sku = selected_variant.sku
-  assign product_360 = product.metafields.custom.product_extra_data_image360.value
+  assign product_360 = selected_variant.metafields.custom.extra_data_image360.value | default: product.metafields.custom.product_extra_data_image360.value 
 
   assign is_360 = false
   assign is_not_360 = true
