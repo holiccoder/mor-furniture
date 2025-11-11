@@ -56,12 +56,6 @@
 >
   {%- assign metafields = product.selected_or_first_available_variant.metafields.custom -%}
 
-    {%- liquid
-      assign selected_variant = product.selected_or_first_available_variant
-      assign selected_variant_sku = selected_variant.sku
-      assign custom_content_index = 0
-    -%}
-
 {%- if metafields and metafields.extra_data_image360 == "Y" -%}
 
 {%- capture cylindo_config -%}
