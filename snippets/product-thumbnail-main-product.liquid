@@ -71,12 +71,7 @@
     configuration="{{ cylindo_config }}"
   >
 
-    {%- liquid
-      assign selected_variant = product.selected_or_first_available_variant
-      assign selected_variant_sku = selected_variant.sku
-      assign custom_content_index = 0
-    -%}
-
+    
     <cylindo-360></cylindo-360>
     <cylindo-360-frame frame="5"></cylindo-360-frame>
     <cylindo-360-frame frame="29"></cylindo-360-frame>
@@ -84,6 +79,11 @@
     <cylindo-360-frame frame="9"></cylindo-360-frame>
     <cylindo-360-frame frame="25"></cylindo-360-frame>
     <cylindo-360-frame frame="17"></cylindo-360-frame>
+    {%- liquid
+      assign selected_variant = product.selected_or_first_available_variant
+      assign selected_variant_sku = selected_variant.sku
+      assign custom_content_index = 0
+    -%}
 
     {%- for media_item in product.media -%}
       {%- liquid
@@ -172,7 +172,17 @@
               src: {{ media_item.src | json }},
               featured_image: {{ media_item | image_url: width: 1946 | json }},
             {% elsif media_item.media_type == 'video' %}
-              sources: {{ media_item.sources | json }},
+              sources: [
+                {%- for source in media_item.sources -%}
+                  {
+                    format: {{ source.format | json }},
+                    height: {{ source.height | json }},
+                    width: {{ source.width | json }},
+                    mime_type: {{ source.mime_type | json }},
+                    url: {{ source.url | json }}
+                  }{% unless forloop.last %},{% endunless %}
+                {%- endfor -%}
+              ],
             {% elsif media_item.media_type == 'external_video' %}
               host: {{ media_item.host | json }},
               external_id: {{ media_item.external_id | json }},
@@ -259,10 +269,10 @@
         const existingContent = viewer.querySelectorAll('cylindo-custom-content');
         existingContent.forEach(content => content.remove());
 
-        // Find cylindo-thumbnail-bar to insert content before it
-        const thumbnailBar = viewer.querySelector('cylindo-thumbnail-bar');
-        if (!thumbnailBar) {
-          console.warn('cylindo-thumbnail-bar element not found');
+        // Find cylindo-360 to insert content before it
+        const cylindo360 = viewer.querySelector('cylindo-360');
+        if (!cylindo360) {
+          console.warn('cylindo-360 element not found');
           return;
         }
 
@@ -344,8 +354,8 @@
               break;
           }
 
-          // Insert before thumbnail bar (after 360)
-          viewer.insertBefore(customContent, thumbnailBar);
+          // Insert before cylindo-360
+          viewer.insertBefore(customContent, cylindo360);
         });
 
         console.log(`✅ Added ${imageIndex} images and ${videoIndex} videos for variant`);
