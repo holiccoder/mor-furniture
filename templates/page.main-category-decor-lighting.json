@@ -709,6 +709,16 @@
         "column_per_row": 4
       }
     },
+    "collection_product_gallery_fXKFrF": {
+      "type": "collection-product-gallery",
+      "name": "Best Sellers",
+      "settings": {
+        "title": "Shop Best Sellers",
+        "show_shop_all": true,
+        "shop_all_url": "shopify://collections/accents",
+        "custom_collection": "accents-best-sellers"
+      }
+    },
     "collection_limited_sale_B8X3Kk": {
       "type": "collection-limited-sale",
       "blocks": {
@@ -1173,6 +1183,7 @@
     "collection_image_with_text_RgLyUQ",
     "collection_banner_UbJzyW",
     "collection_column_CdDNQ3",
+    "collection_product_gallery_fXKFrF",
     "collection_limited_sale_B8X3Kk",
     "collection_image_with_text_MrpWEz",
     "collection_small_card_AhTPBK",
