@@ -22,12 +22,12 @@
       "type": "image-banner-easy",
       "name": "Image banner(easy)",
       "settings": {
-        "link_to_sub_nav": "",
+        "link_to_sub_nav": "TEMPUR Adapt® Collection",
         "image": "shopify://shop_images/Tempur-Pedic_Banner.png",
         "full_width": false,
         "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
-        "color_scheme": ""
+        "color_scheme": "scheme-1"
       }
     },
     "176074030085cc9721": {
