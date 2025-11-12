@@ -113,13 +113,12 @@
                         assign final_price = item.final_price
 
                         if store_price_info != blank
-                          if store_price_info.regionPrice != blank
-                            assign original_price = store_price_info.regionPrice | times: 100
-                          endif
-                          if store_price_info.promPrice != blank and store_price_info.promPrice < store_price_info.regionPrice
-                            assign final_price = store_price_info.promPrice | times: 100
+                          if store_price_info.onSale == 'N'
+                            assign original_price = store_price_info.webPrice | times: 100
+                            assign final_price = store_price_info.webPrice | times: 100
                           else
-                            assign final_price = store_price_info.regionPrice | times: 100
+                            assign original_price = store_price_info.regionPrice | times: 100
+                            assign final_price = store_price_info.webPrice | times: 100
                           endif
                         endif
 
