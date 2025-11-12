@@ -9,16 +9,26 @@
  */
 {
   "sections": {
-    "image_banner_easy_BGztcP": {
+    "image_banner_easy_XjUYjB": {
       "type": "image-banner-easy",
       "name": "Image banner(easy)",
       "settings": {
-        "link_to_sub_nav": "https://www.morfurniture.com/catalog/mattresses-mattresses",
+        "link_to_sub_nav": "",
         "image": "shopify://shop_images/HP_Desktop_BF-Active_Sleepmor.jpg",
         "full_width": true,
         "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
         "color_scheme": ""
+      }
+    },
+    "brand_sleepmor_banner_3pppym": {
+      "type": "brand-sleepmor-banner",
+      "name": "SleepMor Banner",
+      "settings": {
+        "background_image": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
+        "background_image_mobile": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
+        "logo": "shopify://shop_images/20250516152108.png",
+        "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
       }
     },
     "main": {
@@ -28,61 +38,6 @@
         "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
-      }
-    },
-    "brand_page_banner_94iRHK": {
-      "type": "brand-page-banner",
-      "disabled": true,
-      "settings": {
-        "banner_image": "shopify://shop_images/HP_Desktop_BF-Active_Sleepmor.jpg",
-        "mobile_banner_image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less_1.png",
-        "banner_item-background": "#f7f7f7",
-        "banner_item-text-color": ""
-      }
-    },
-    "brand_features_YtbpzR": {
-      "type": "brand-features",
-      "blocks": {
-        "feature_yH7ixD": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/Designer_Series_1.png",
-            "title": "Materials Matter",
-            "description": "<p>From organic, sustainable fibers to innovative naturally derived foams, Sherwood searches the globe for sustainable materials that enhance comfort by eliminating waste and inefficiency in our manufacturing process. </p>"
-          }
-        },
-        "feature_yYXjgN": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less.png",
-            "title": "Leading Edge Technology",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
-          }
-        },
-        "feature_8Lw8pB": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/Designer_Series.png",
-            "title": "Start With Great People",
-            "description": "<p>The executive team at Sherwood has been joined by some of the most experienced business leaders, product designers, manufacturing pros and technologists from both inside and outside the mattress industry.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "feature_yH7ixD",
-        "feature_yYXjgN",
-        "feature_8Lw8pB"
-      ],
-      "disabled": true,
-      "settings": {
-        "card_text_align": "center",
-        "heading": "WELCOME TO SLEEPMOR",
-        "title_font_size": 30,
-        "description": "",
-        "text_color": "#1a1b18",
-        "card_background_color": "#f7f7f7",
-        "columns": 3,
-        "card_padding": 20
       }
     },
     "brand_image_with_text_xGhdUq": {
@@ -317,16 +272,6 @@
         "theme_color": "#000000"
       }
     },
-    "brand_sleepmor_banner_3pppym": {
-      "type": "brand-sleepmor-banner",
-      "name": "SleepMor Banner",
-      "settings": {
-        "background_image": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
-        "background_image_mobile": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
-        "logo": "shopify://shop_images/20250516152108.png",
-        "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
-      }
-    },
     "brand_image_with_text_ywi6MG": {
       "type": "brand-image-with-text",
       "blocks": {
@@ -551,22 +496,46 @@
         "sleep_solution_nQBnA3"
       ],
       "settings": {}
+    },
+    "widget_content_YzzNGY": {
+      "type": "widget-content",
+      "blocks": {
+        "content_7BmGVN": {
+          "type": "content",
+          "settings": {
+            "title": "",
+            "body": "<p>Finding the right \"mattress store near me\" can seem like an endless and overwhelming search–but it doesn't have to be when you shop with the SleepMor experts at Mor Furniture for Less. We carry the top brands of all firmness levels and everything you need to complete your sleep space.</p><p>Let our expert sleep specialists help you find the very best mattress.</p>"
+          }
+        },
+        "content_Kbwrdx": {
+          "type": "content",
+          "settings": {
+            "title": "The Best Mattress Brands Around",
+            "body": "<p>At Mor Furniture for Less, we carry the leading mattress brands at the lowest prices. You'll find reputable, popular brands, including:</p><ul><li>Sealy</li><li>Tempur-Pedic</li><li>Sherwood Sleep Products</li><li>MLILY</li><li>Purple</li><li>Malouf</li><li>SleepMor Exclusive Brand</li></ul><p>Here, we carry options for everyone with all sleep needs and preferences. We stock mattresses in twin, full, queen, kind, and California king sizes. Additionally, pick from soft, medium-soft, medium, medium-fire, and firm. Whether you're looking for more back support, a mattress that removes pressure from your joints, or something to sink into for sweet dreams, at the Mor Furniture for Less \"furniture store near me,\" we have it all.</p><h2>Complete Your Bedroom Set</h2><p>You can find the comfiest mattress at the lowest price, and Mor Furniture for Less has endless products that can complete your bedroom set. We carry full bedroom sets that provide you with matching bed frames, dressers, mirrors, nightstands, ad more.</p><p>You'll also find home accents like bedside lamps and decorative items to place around your room, such as tabletop decor, wall art, organization products, and more.</p><p>And don't forget the bedroom essentials. A new mattress calls for a total refresh of your bedding to bring a crisp and clean feel to your bedroom. Shop our selection of pillows (soft and firm alike), sheets and pillowcases, coverlets, duvets, and throw blankets. With just a few upgrades, you can transform your relaxing oasis and bring a whole new feel to the room.</p><h2>Mattress Foundations</h2><p>The mattress foundation you choose can make or break your sleep experience. We know this and carry options for everyone. Find bunkie boards, laminated flat foundations, flat and low-profile foundations, ergo-smart adjustable locations, and powder-covered steel foundations in various sizes to match your mattress.</p><h2>Mattress Protectors</h2><p>We also offer water-resistant covers to protect your mattress against spills, mattress pads for an additional plush feel, and pillow protectors. Ensure that your new mattress stays in excellent condition for years to come. Big-name brands, including purple, Malouf Sleeptite, and more, have you covered.</p><p>And who doesn't love a nice cool pillow that retains its temperature overnight? With our ice pillow protectors and ice mattress covers, there's no more tossing and turning to find the coolest spot. Stay comfortable all night long and experience the best sleep of your life with relaxing, high-tech products that complete your shot snoozes and overnight slumbers alike.</p><h2>How to Find the Best Mattress for You</h2><p>Buying a mattress is a big deal. The average mattress lasts 5 to 10 years, making it a significant investment. That means you want the <em><strong>perfect </strong></em>mattress for your sleep type, position, and physical needs. One of the best ways to find the best mattress is to visit our showroom and try them out. It's recommended that you lay on the bed for 10 to 15 minutes so that your body can fully settle.</p><h3>Best Mattresses by Sleep Position</h3><p>Back sleepers tend to find memory foam to suit them best, as they sleep with their head, neck, and spine in perfect alignment. For side sleepers, the most popular sleep position, you need a mattress to relieve pressure from your shoulders and hips to align your body. For this sleep style, softer mattresses are often best.</p><p>If you're a stomach sleeper, you may often wake with back or neck pain. For the proper body alignment, we recommend softer mattresses.</p><h3>Best Mattresses for Arthritis and Osteoporosis</h3><p>If you have chronic health conditions like arthritis or osteoporosis, choosing a mattress that will help mitigate the aggravating issues you may experience from poor sleep is essential. Medium or firm mattresses, as well as hybrid mattresses, offer the best support for these conditions. This helps relieve joint pressure, enabling you to wake with fewer aches and pains.</p><p>Of course, every person is different, so trying a mattress out before buying is the best way to go.</p><h3>Best Mattresses for Couples and Flexibility</h3><p>Additionally, lots of people sleep with a partner. Since different people have different preferences, especially regarding sleep, trying various products together is always best. For those who prefer certain positions, choosing the right mattress base can help greatly. We have adjustable side-by-side bases so that each partner can choose their most comfortable head and foot elevation. Then, you can add a different mattress to each side to complete the sleep space with the right firmness and positioning for both people.</p><p>These adjustable mattress bases are also available in twin and full sizes. You can raise your body as you watch television or read before bed without wedging pillows behind your back. When you're done unwinding and ready to enter your bedtime slumber, return the base to the flat position easily.</p><h2>Speak with a SleepMor Expert Today</h2><p>If you're ready to begin shopping at a \"mattress store near me,\" Mor Furniture for Less is the place to go. We have knowledgeable and friendly associates to help you find just the right product. You'll experience the most comfortable sleep experience for many years to come.</p><p>Browse our mattresses yourself, or speak with a SleepMor expert who can recommend options and guide you in the right direction. Shop today and get the Zzzs you need to rise and shine happy and comfy.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_7BmGVN",
+        "content_Kbwrdx"
+      ],
+      "name": "Content",
+      "settings": {}
     }
   },
   "order": [
-    "image_banner_easy_BGztcP",
+    "image_banner_easy_XjUYjB",
+    "brand_sleepmor_banner_3pppym",
     "main",
-    "brand_page_banner_94iRHK",
-    "brand_features_YtbpzR",
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_RMUBRJ",
     "brand_image_with_text_6GhTJa",
     "brand_pay_UPiPbk",
     "brand_product_with_button_X4zje3",
-    "brand_sleepmor_banner_3pppym",
     "brand_image_with_text_ywi6MG",
     "brand_review_slider_7gaFGE",
     "brand_sleepmor_features_FphYmb",
-    "brand_description_TPQ3Hr"
+    "brand_description_TPQ3Hr",
+    "widget_content_YzzNGY"
   ]
 }
