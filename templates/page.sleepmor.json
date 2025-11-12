@@ -9,6 +9,17 @@
  */
 {
   "sections": {
+    "image_banner_easy_BGztcP": {
+      "type": "image-banner-easy",
+      "name": "Image banner(easy)",
+      "settings": {
+        "link_to_sub_nav": "https://www.morfurniture.com/catalog/mattresses-mattresses",
+        "full_width": true,
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": ""
+      }
+    },
     "main": {
       "type": "main-page",
       "disabled": true,
@@ -541,6 +552,7 @@
     }
   },
   "order": [
+    "image_banner_easy_BGztcP",
     "main",
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
