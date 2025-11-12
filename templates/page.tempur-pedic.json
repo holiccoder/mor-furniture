@@ -18,6 +18,18 @@
         "padding_bottom": 28
       }
     },
+    "image_banner_easy_JULjkx": {
+      "type": "image-banner-easy",
+      "name": "Image banner(easy)",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Tempur-Pedic_Banner.png",
+        "full_width": false,
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": ""
+      }
+    },
     "176074030085cc9721": {
       "type": "_blocks",
       "blocks": {
@@ -35,6 +47,7 @@
       "block_order": [
         "ai_gen_block_8bf0eee_4t93TV"
       ],
+      "disabled": true,
       "settings": {}
     },
     "brand_features_YtbpzR": {
@@ -616,6 +629,7 @@
   },
   "order": [
     "main",
+    "image_banner_easy_JULjkx",
     "176074030085cc9721",
     "brand_features_YtbpzR",
     "brand_image_with_text_xGhdUq",
