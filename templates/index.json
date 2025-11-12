@@ -16,13 +16,13 @@
           "type": "ai_gen_block_ae6b005",
           "settings": {
             "video_file": "shopify://files/videos/Desktop_BF_Hero.mp4",
-            "video_url": "",
+            "video_url": "https://morfurniture.canto.com/direct/video/d3512a6jb17u5e1gc1h1hkoe17/hY53rbZI4NS8ilnH6bWUO612oZk/original?content-type=video%2Fmp4&name=Desktop_BF_Active_TestA.mp4",
             "autoplay": true,
             "loop": true,
             "muted": true,
             "show_controls": false,
-            "video_fit": "cover",
-            "video_height": 740,
+            "video_fit": "fill",
+            "video_height": 680,
             "background_color": "#ffffff",
             "border_thickness": 0,
             "border_color": "#ffffff",
@@ -54,7 +54,6 @@
       "block_order": [
         "ai_gen_block_e71e55a_FbmYrq"
       ],
-      "disabled": true,
       "name": "Mobile Hero Video",
       "settings": {}
     },
@@ -945,62 +944,6 @@
         "mobile_container": true
       }
     },
-    "image_banner_gr6KN7": {
-      "type": "image-banner",
-      "blocks": {
-        "heading_yyFthr": {
-          "type": "heading",
-          "disabled": true,
-          "settings": {
-            "heading": "Guest Designer Series",
-            "heading_size": "h1"
-          }
-        },
-        "text_LErUJy": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "text": "Discover the latest trends and styles from our local design partners.",
-            "text_style": "body"
-          }
-        },
-        "buttons_76TG6B": {
-          "type": "buttons",
-          "settings": {
-            "button_label_1": "Read The Blog",
-            "button_link_1": "shopify://pages/sleepmor",
-            "button_style_secondary_1": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_yyFthr",
-        "text_LErUJy",
-        "buttons_76TG6B"
-      ],
-      "disabled": true,
-      "settings": {
-        "image": "shopify://shop_images/sleepmor-banner_070b5d39-15b0-466a-8d70-c1ba5247e362.jpg",
-        "image_mobile": "shopify://shop_images/sleepmor-banner-mobile.jpg",
-        "image_overlay_opacity": 0,
-        "image_height": "adapt",
-        "image_behavior": "none",
-        "desktop_content_position": "middle-center",
-        "desktop_content_alignment": "center",
-        "show_text_box": true,
-        "background_opacity": 0.5,
-        "color_scheme": "",
-        "mobile_text_color": "",
-        "mobile_text_container_color": "",
-        "stack_images_on_mobile": true,
-        "mobile_content_alignment": "center",
-        "show_text_below": true,
-        "mobile_container": true
-      }
-    },
     "widget_discover_top_7iJxp4": {
       "type": "widget-discover-top",
       "blocks": {
@@ -1349,7 +1292,6 @@
     "widget_more_options_Uww98C",
     "widget_blog_R7rLQY",
     "image_banner_FGgaNt",
-    "image_banner_gr6KN7",
     "widget_discover_top_7iJxp4",
     "widget_why_love_cgxjQM",
     "widget_cards_k8PUcH",
