@@ -115,6 +115,11 @@
     align-items: center;
     justify-content: space-between;
   }
+  .more-in-collection__price-wrapper square-placement {
+    margin: 0;
+    --messaging-font-size: 14px;
+    --logo-badge-width: 18px;
+  }
   .more-in-collection__info-inner a {
     text-decoration: none;
   }
