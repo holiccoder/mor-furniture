@@ -15,7 +15,8 @@
         "ai_gen_block_ae6b005_TWMEbb": {
           "type": "ai_gen_block_ae6b005",
           "settings": {
-            "video_url": "https://morfurniture.canto.com/direct/video/svvpbe2ufh0jl04gu7n0jqqm5s/LN0PS5FVY4xr0s88ISOeLFG61P8/play",
+            "video_file": "shopify://files/videos/Desktop_BF_Hero.mp4",
+            "video_url": "",
             "autoplay": true,
             "loop": true,
             "muted": true,
