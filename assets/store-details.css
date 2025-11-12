@@ -160,6 +160,13 @@
     color: #333;
     font-size: 14px;
 }
+.store-description {
+    font-size: 14px;
+    color: #434341;
+}
+.store-description br {
+    display: none;
+}
 
 @media screen and (max-width: 768px) {
 }
