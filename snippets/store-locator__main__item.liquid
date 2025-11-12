@@ -14,7 +14,7 @@
             <div class="store-address">
                 {{ store.addr1 }}, {{ store.city }}, {{ store.st }}, {{ store['zip-cd'] }}
             </div>
-            <a href="#" class="store-directions">Directions</a>
+            <a href="https://www.google.com/maps?saddr=95348&amp;daddr={{ store.addr1 }}, {{ store.city }}, {{ store.st }}, {{ store['zip-cd'] }}" class="store-directions" target="_blank">Directions</a>
             <div class="store-hours">Open Today | 10am - 9pm</div>
             <div class="store-phone">{{ store.phone }}</div>
         </div>

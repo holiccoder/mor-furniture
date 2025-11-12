@@ -323,6 +323,14 @@ class StoreLocatorDrawer extends HTMLElement {
         storeInfoLink.href = `/pages/store-details?store_code=${store['store-cd']}`;
       }
 
+      const storeDirectionsLink = storeItemDom.querySelector('.store-directions');
+      const currentStoreZipcode = this.getCookie('mor_zipcode') || '95348';
+      if (storeDirectionsLink) {
+        const destination = encodeURIComponent(`${store.addr1 || ''}, ${store.city || ''}, ${store.st || ''}, ${store['zip-cd'] || ''}`);
+        storeDirectionsLink.href = `https://www.google.com/maps?saddr=${currentStoreZipcode}&daddr=${destination}`;
+        storeDirectionsLink.target = '_blank';
+      }
+
       storesDom += storeItemDom.firstElementChild.outerHTML;
     });
 
