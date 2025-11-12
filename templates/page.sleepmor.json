@@ -21,6 +21,16 @@
         "color_scheme": ""
       }
     },
+    "brand_sleepmor_banner_3ijt8C": {
+      "type": "brand-sleepmor-banner",
+      "disabled": true,
+      "name": "SleepMor Banner",
+      "settings": {
+        "background_image": "shopify://shop_images/43042-01-SEA_MOR_Furniture_BFE_HP_Banners_Sep25_2912x360_A_0101.jpg",
+        "background_image_mobile": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
+        "content": ""
+      }
+    },
     "brand_sleepmor_banner_3pppym": {
       "type": "brand-sleepmor-banner",
       "name": "SleepMor Banner",
@@ -584,6 +594,7 @@
   },
   "order": [
     "image_banner_easy_XjUYjB",
+    "brand_sleepmor_banner_3ijt8C",
     "brand_sleepmor_banner_3pppym",
     "widget_discover_brands_aDJijH",
     "main",
