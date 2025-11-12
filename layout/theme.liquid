@@ -172,7 +172,6 @@
   function getStoreName(storeCode) {
     try {
       const storeMetafieldsScript = document.querySelector('#store-metafields');
-      console.log("storeMetafieldsScript", storeMetafieldsScript);
       if (!storeMetafieldsScript) {
         console.warn('Store metafields not found');
         return null;
@@ -195,8 +194,6 @@
 
   fetch('/cart.json').then(res => res.json()).then(data => {
     const attributes = data.attributes;
-    console.log("aca", attributes);
-
     const mor_store_code = attributes.mor_store_code || attributes.store_code;
     const mor_warehouse_code = attributes.mor_warehouse_code;
     const mor_zipcode = attributes.mor_zipcode;
