@@ -81,7 +81,12 @@
                             </div>
                             <div>{{ store['phone']}}</div>
                         </div>
-                        <button type="button" class="button sidebar-button">
+                        <button type="button" class="button sidebar-button store-details__make-my-store-button" 
+                            data-store-code="{{ store['store-cd'] }}"
+                            data-store-name="{{ store['store-name'] }}"
+                            data-warehouse-code="{{ store['warehouse-code'] }}"
+                            data-zip-code="{{ store['zip-cd'] }}"
+                        >
                             Make My Store
                         </button>
                     </div>
