@@ -31,7 +31,7 @@
       if store_price_info.regionPrice != blank
         assign original_price = store_price_info.regionPrice | times: 100
       endif
-      if store_price_info.promPrice != blank
+      if store_price_info.promPrice != blank and store_price_info.promPrice < store_price_info.regionPrice
         assign final_price = store_price_info.promPrice | times: 100
       else
         assign final_price = store_price_info.regionPrice | times: 100
