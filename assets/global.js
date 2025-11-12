@@ -3285,27 +3285,32 @@ class StorePrice extends HTMLElement {
     return moneyFormat.replace('{{amount}}', _price);
   }
 
-  getFinalAndComparedPrice (regionPrice, promPrice) {
+  getFinalAndComparedPrice (currentStorePrice) {
     const res = {
       finalPrice: this.formatPrice(this.defaultProductPrice),
       comparedPrice: ''
     };
-    
 
-    if (promPrice && regionPrice && Number(promPrice) < Number(regionPrice)) {
-      res.finalPrice = this.formatPrice(promPrice);
-      res.comparedPrice = this.formatPrice(regionPrice);
-
-      return res;
-    } 
-
-    if ((!promPrice || Number(promPrice) >= Number(regionPrice)) && regionPrice) {
-      res.finalPrice = this.formatPrice(regionPrice);
-      return res;
+    if (currentStorePrice.onSale === 'Y') {
+      res.finalPrice = this.formatPrice(currentStorePrice.webPrice);
+      res.comparedPrice = this.formatPrice(currentStorePrice.originalPrice);
+    } else {
+      res.finalPrice = this.formatPrice(currentStorePrice.regionPrice);
     }
 
-    return res;
+    // if (webPrice && regionPrice && Number(webPrice) < Number(regionPrice)) {
+    //   res.finalPrice = this.formatPrice(webPrice);
+    //   res.comparedPrice = this.formatPrice(regionPrice);
 
+    //   return res;
+    // } 
+
+    // if ((!webPrice || Number(webPrice) >= Number(regionPrice)) && regionPrice) {
+    //   res.finalPrice = this.formatPrice(regionPrice);
+    //   return res;
+    // }
+
+    return res;
   }
 
   renderPrice() {
@@ -3317,31 +3322,17 @@ class StorePrice extends HTMLElement {
     if (productInfo) {
       afterPayDom = productInfo.querySelector('square-placement');
     }
-    const mapPrice = this.storesPrice[this.currentStoreCode]?.mapPrice;
-    const promPrice = this.storesPrice[this.currentStoreCode]?.promPrice;
-    const regionPrice = this.storesPrice[this.currentStoreCode]?.regionPrice;
+    const currentStorePrice = this.storesPrice[this.currentStoreCode];
+    const mapPrice = currentStorePrice?.mapPrice;
+    const webPrice = currentStorePrice?.webPrice;
+    const regionPrice = currentStorePrice?.regionPrice;
     let finalPrice = regionPrice;
     let comparedPrice = ''
 
-    if (mapPrice) {
-      let minPrice = Number(this.defaultProductPrice);
-
-      if (regionPrice && Number(regionPrice) < minPrice) {
-        minPrice = Number(regionPrice);
-      }
-      if (promPrice && Number(promPrice) < minPrice) {
-        minPrice = Number(promPrice);
-      }
-
-      if (mapPrice > minPrice) {
-        finalPrice = 'See price in cart'
-      } else {
-        const res = this.getFinalAndComparedPrice(regionPrice, promPrice)
-        finalPrice = res.finalPrice
-        comparedPrice = res.comparedPrice
-      }
+    if (mapPrice && mapPrice > Number(webPrice)) {
+      finalPrice = 'See price in cart'
     } else {
-      const res = this.getFinalAndComparedPrice(regionPrice, promPrice)
+      const res = this.getFinalAndComparedPrice(currentStorePrice)
       finalPrice = res.finalPrice
       comparedPrice = res.comparedPrice
     }
