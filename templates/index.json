@@ -15,13 +15,12 @@
         "ai_gen_block_ae6b005_TWMEbb": {
           "type": "ai_gen_block_ae6b005",
           "settings": {
-            "video_file": "shopify://files/videos/Desktop_BF_Hero.mp4",
             "video_url": "https://morfurniture.canto.com/direct/video/d3512a6jb17u5e1gc1h1hkoe17/hY53rbZI4NS8ilnH6bWUO612oZk/original?content-type=video%2Fmp4&name=Desktop_BF_Active_TestA.mp4",
             "autoplay": true,
             "loop": true,
             "muted": true,
             "show_controls": false,
-            "video_fit": "fill",
+            "video_fit": "cover",
             "video_height": 680,
             "background_color": "#ffffff",
             "border_thickness": 0,
