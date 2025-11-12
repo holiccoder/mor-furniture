@@ -61,37 +61,74 @@
     width: 98px;
 }
 
-.store-details common-swiper {
+.store-details .store-details__media-slider {
     position: relative;
-    padding-top: 32px;
-    adding-bottom: 32px;
+    padding-top: 18px;
 }
 .store-details .swiper-vertical img{
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
-.store-details common-swiper .swiper-button-prev {
+.store-details .store-details__media-slider .swiper-slide {
+    cursor: pointer;
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+}
+
+.store-details .swiper-slide.swiper-slide-active {
+    opacity: 1;
+}
+.store-details .store-details__media-slider .swiper-button-prev,
+.store-details .store-details__media-slider .swiper-button-next {
+    display: block;
+}
+.store-details .store-details__media-slider .swiper-button-prev {
     top: 3px;
     left: 38%;
     right: auto;
     transform: rotate(90deg) translate(50%);
     --swiper-navigation-size: 26px;
 }
-.store-details common-swiper .swiper-button-next {
+.store-details .store-details__media-slider .swiper-button-next {
     top: calc(100% + 15px);
     left: 38%;
     right: auto;
     transform: rotate(90deg);
     --swiper-navigation-size: 26px;
 }
-:is(common-swiper .swiper-button-prev,common-swiper .swiper-button-next):after {
+
+:is(.store-details__media-slider .swiper-button-prev,.store-details__media-slider .swiper-button-next):after {
     font-size: 14px;
 }
-@media screen and (max-width: 768px) {
-    .store-details__sidebar {
-        width: 21%;
-        min-width: 280px;
-    }
 
+.store-details__media {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 15px;
+}
+.store-details__media-image {
+    flex: 1;
+}
+.store-details__media-image img {
+    width: 100%;
+}
+.store-details__sidebar {
+    width: 21%;
+    min-width: 280px;
+}
+.store-details__content {
+    max-width: calc(100% - 280px);
+}
+
+.store-details img {
+    width: 100%;
+}
+.store-details__additional-images {
+    margin-top: 20px;
+    position: relative;
+}
+
+@media screen and (max-width: 768px) {
 }

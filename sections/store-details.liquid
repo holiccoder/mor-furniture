@@ -70,7 +70,9 @@
                             </button>
                         </div>
                     </div>
+
                     <a href="/pages/store-locator" class="button change-my-store">Change My Store</a>
+                    
                     <div class="address-info">
                         <div class="ecomm-name">{{ store['ecomm-name'] }}</div>
                         <div class="address-details">
@@ -120,7 +122,6 @@
                             const hours = JSON.parse(el.dataset.json.replaceAll(/&quot;/g,'"'));
 
                             for(const day in hours.StoreHours) {
-                                console.log(day);
                                 hoursContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.StoreHours[day]}</div>`);
                             }
 
@@ -139,32 +140,69 @@
                     <div class="actions">
                         <a href="/" class="button">Shop Now</a>
                     </div>
-                    <div class="store-details__media">
-                        <common-swiper>
+                    <div>
+                        
+                        <div class="store-details__media">
+                            <div class="store-details__media-slider">
+                                <div class="swiper">
+                                    <div class="swiper-wrapper">
+                                        {% for image in store['images'] %}
+                                        <div class="swiper-slide">
+                                            <img src="{{ image }}" alt="Store Image" />
+                                        </div>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+
+                                <div class="swiper-button-prev"></div>
+                                <div class="swiper-button-next"></div>
+
+                            </div>
+
+                            <div class="store-details__media-image">
+                                {% if store['images'] and store['images'].size > 0 %}
+                                    <img src="{{ store['images'][0] }}" alt="Store Main Image" />
+                                {% else %}
+                                    <div class="image-placeholder">No Image Available</div>
+                                {% endif %}
+                            </div>
+                            
+                        </div>
+
+                        <common-swiper class="store-details__additional-images">
                             <script type="application/json" data-swiper-config>
                                 {
-                                    "direction": "vertical",
-                                    "slidesPerView": 5,
-                                    "spaceBetween": 10,
+                                    "slidesPerView": 2,
+                                    "spaceBetween": 16,
+                                    "ResizeObserverSize": true,
+                                    "breakpoints": {
+                                        "768": {
+                                            "slidesPerView": 1
+                                        },
+                                        "769": {
+                                            "slidesPerView": 2
+                                        }
+                                    },
                                     "navigation": {
-                                        "nextEl": ".swiper-button-next",
-                                        "prevEl": ".swiper-button-prev"
+                                        "nextEl": ".store-details__additional-images .swiper-button-next",
+                                        "prevEl": ".store-details__additional-images .swiper-button-prev"
                                     }
                                 }
                             </script>
                             <div class="swiper">
+                                {% assign img_url = 'https://cdn.shopify.com/s/files/1/0701/9079/2894/files/store' %}
                                 <div class="swiper-wrapper">
-                                    {% for image in store['images'] %}
+                                    {% for index in (1..3) %}
                                     <div class="swiper-slide">
-                                        <img src="{{ image }}" alt="Store Image" />
+                                        <img src="{{ img_url }}{{ index }}.jpg" alt="Store Image" />
                                     </div>
                                     {% endfor %}
                                 </div>
                             </div>
-                            <div class="swiper-button-next"></div>
+
                             <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
                         </common-swiper>
-                        
                     </div>
 
                     <div class="store-details-menu">
@@ -184,6 +222,9 @@
         </div>
     {% endif %}
 </div>
+
+<script src="{{'store-details.js' | asset_url }}" defer="defer"></script>
+
 {% schema %}
  {
     "name": "Store Details",
