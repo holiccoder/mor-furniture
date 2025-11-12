@@ -147,63 +147,126 @@
 
     {{ content_for_header }}
 
-    <script async>
-      function setCookie(name, value, days) {
-        let expires = "";
-        if (days) {
-          const date = new Date();
-          date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
-          expires = "; expires=" + date.toUTCString();
-        }
-        document.cookie = name + "=" + (value || "") + expires + "; path=/";
+   <script async>
+  function setCookie(name, value, days) {
+    let expires = "";
+    if (days) {
+      const date = new Date();
+      date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+      expires = "; expires=" + date.toUTCString();
+    }
+    document.cookie = name + "=" + (value || "") + expires + "; path=/";
+  }
+
+  function getCookie(name) {
+    const nameEQ = name + "=";
+    const ca = document.cookie.split(';');
+    for (let i = 0; i < ca.length; i++) {
+      let c = ca[i];
+      while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+      if (c.indexOf(nameEQ) === 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
+    }
+    return null;
+  }
+
+  function getStoreName(storeCode) {
+    try {
+      const storeMetafieldsScript = document.querySelector('#store-metafields');
+      console.log("storeMetafieldsScript", storeMetafieldsScript);
+      if (!storeMetafieldsScript) {
+        console.warn('Store metafields not found');
+        return null;
       }
 
-      fetch('/cart.json').then(res => res.json()).then(data => {
-        const attributes = data.attributes;
+      const storeData = JSON.parse(storeMetafieldsScript.textContent);
+      const store = storeData.find(s => s['store-cd'] === storeCode);
 
-        const mor_store_code = attributes.mor_store_code
-        const mor_store_name = attributes.mor_store_name
-        const mor_warehouse_code = attributes.mor_warehouse_code
-        const mor_zipcode = attributes.mor_zipcode
+      if (store && store['store-name']) {
+        return store['store-name'];
+      }
 
-        let informationAmount = 0;
+      console.warn(`Store with code ${storeCode} not found in metafields`);
+      return null;
+    } catch (error) {
+      console.error('Error parsing store metafields:', error);
+      return null;
+    }
+  }
 
-        if (mor_store_code) {
-          setCookie('mor_store_code', mor_store_code)
-          informationAmount++
-        }
-        if (mor_store_name) {
-          setCookie('mor_store_name', mor_store_name)
-          informationAmount++
-        }
-        if (mor_store_name) {
-          setCookie('mor_store_name', mor_store_name)
-          informationAmount++
-        }
-        if (mor_zipcode) {
-          setCookie('mor_zipcode', mor_zipcode)
-          informationAmount++
-        }
+  fetch('/cart.json').then(res => res.json()).then(data => {
+    const attributes = data.attributes;
+    console.log("aca", attributes);
 
-        if (informationAmount === 4) {
-          fetch('/cart/update.js', {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json'
-            },
-            body: JSON.stringify({
-              attributes: {
-                ...attributes,
-                mor_store_code: "",
-                mor_store_name: "",
-                mor_warehouse_code: "",
-                mor_zipcode: "",
-              }
-            })
-          })
-        }
-      })
-    </script>
+    const mor_store_code = attributes.mor_store_code || attributes.store_code;
+    const mor_warehouse_code = attributes.mor_warehouse_code;
+    const mor_zipcode = attributes.mor_zipcode;
+
+    let hasUpdates = false;
+
+    // If we have a store code from checkout, process it
+    if (mor_store_code) {
+      // Get the store name if not provided
+      const storeName = getStoreName(mor_store_code);
+      
+      // Update cookies
+      setCookie('mor_store_code', mor_store_code, 365);
+      if (storeName) {
+        setCookie('mor_store_name', storeName, 365);
+      }
+      if (mor_warehouse_code) {
+        setCookie('mor_warehouse_code', mor_warehouse_code, 365);
+      }
+      if (mor_zipcode) {
+        setCookie('mor_zipcode', mor_zipcode, 365);
+      }
+
+      // Update the display immediately
+      const emptyText = document.querySelector('.header-zipcode-locator__result--empty');
+      if (emptyText && storeName) {
+        emptyText.textContent = storeName;
+      }
+
+      // Update the input field
+      const input = document.querySelector('.header-zipcode-locator__input');
+      if (input && mor_zipcode) {
+        input.value = mor_zipcode;
+      }
+
+      hasUpdates = true;
+
+      console.log('Updated store info from cart attributes:', {
+        storeCode: mor_store_code,
+        storeName: storeName,
+        zipCode: mor_zipcode
+      });
+    }
+
+    // Clear cart attributes after syncing to cookies
+    if (hasUpdates) {
+      fetch('/cart/update.js', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          attributes: {
+            mor_store_code: "",
+            mor_store_name: "",
+            mor_warehouse_code: "",
+            mor_zipcode: "",
+            store_code: "" // Also clear this variant
+          }
+        })
+      }).then(() => {
+        console.log('Cart attributes cleared after sync');
+      }).catch(error => {
+        console.error('Error clearing cart attributes:', error);
+      });
+    }
+  }).catch(error => {
+    console.error('Error fetching cart:', error);
+  });
+</script>
 
     <link
       rel="preconnect"
