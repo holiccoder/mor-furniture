@@ -25,6 +25,18 @@ class StoreLocatorDrawer extends HTMLElement {
       zipcode: ''
     };
 
+    const getZipcodeFromUrl = () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      // fill in input box
+      const inputDom = document.querySelector('.store-locator-side__search input[type="text"]');
+      if (inputDom) {
+        inputDom.value = urlParams.get('zipcode') || '';
+      }
+      return urlParams.get('zipcode') || '';
+    }
+
+    this.filterParams.zipcode = getZipcodeFromUrl();
+
     console.log('this.allStoresData', this.allStoresData)
     this.renderOptions()
     this.bindZipCodeSearch()
