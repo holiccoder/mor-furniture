@@ -31,6 +31,60 @@
         "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
       }
     },
+    "widget_discover_brands_aDJijH": {
+      "type": "widget-discover-brands",
+      "blocks": {
+        "item_HQQFHG": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Sleepmor_Homepage_Desktop_b684fa1c-7109-4145-a766-4357116bd175.jpg",
+            "url": ""
+          }
+        },
+        "item_4LrhRe": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Tempur_Homepage_Desktop_971d3065-84bc-4c4e-9c7d-52eea695da20.jpg",
+            "url": ""
+          }
+        },
+        "item_Nr7bXh": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Mlily_Homepage_Desktop_9adb4aaa-5d5f-4761-9cc9-236e69a19921.jpg",
+            "url": ""
+          }
+        },
+        "item_49CEeT": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Sealy_Homepage_Desktop_6844fd96-6015-45eb-9b54-6af8544664b6.jpg",
+            "url": ""
+          }
+        },
+        "item_ypDNyP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop_cc690f65-d8e1-4a1b-aaaf-740c552141b7.jpg",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_HQQFHG",
+        "item_4LrhRe",
+        "item_Nr7bXh",
+        "item_49CEeT",
+        "item_ypDNyP"
+      ],
+      "name": "Discover Brand",
+      "settings": {
+        "heading": "Shop Mattresses by Brand",
+        "slides_per_view_pc": 4,
+        "heading_size": 30,
+        "alignment": "center"
+      }
+    },
     "main": {
       "type": "main-page",
       "disabled": true,
@@ -526,6 +580,7 @@
   "order": [
     "image_banner_easy_XjUYjB",
     "brand_sleepmor_banner_3pppym",
+    "widget_discover_brands_aDJijH",
     "main",
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_RMUBRJ",
