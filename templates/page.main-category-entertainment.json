@@ -419,7 +419,7 @@
         "title": "Shop Best Sellers",
         "show_shop_all": true,
         "shop_all_url": "shopify://collections/office-entertainment",
-        "custom_collection": "office-entertainment"
+        "custom_collection": "office-entertainment-best-sellers"
       }
     },
     "collection_banner_bBhmFC": {
