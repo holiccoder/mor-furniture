@@ -279,7 +279,8 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         body: JSON.stringify({
           attributes: {
-            'store_code': storeCode
+            'store_code': storeCode,
+            'mor_zipcode': getCookie('mor_zipcode') || ''
           }
         })
       });
@@ -289,7 +290,7 @@ document.addEventListener('DOMContentLoaded', function() {
       }
 
       const cart = await response.json();
-      console.log('Cart updated with store code:', cart.attributes.store_code);
+      console.log('Cart updated with:', cart.attributes);
     } catch (error) {
       console.error('Error updating cart:', error);
     }
