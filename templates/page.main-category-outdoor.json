@@ -277,6 +277,16 @@
         "mobile_per_slide": 5
       }
     },
+    "collection_product_gallery_TXUMUg": {
+      "type": "collection-product-gallery",
+      "name": "Best Sellers",
+      "settings": {
+        "title": "Shop Best Sellers",
+        "show_shop_all": true,
+        "shop_all_url": "",
+        "custom_collection": "outdoor-best-sellers"
+      }
+    },
     "collection_image_with_text_FzXTbK": {
       "type": "collection-image-with-text",
       "blocks": {
@@ -1163,6 +1173,7 @@
     "newsletter_YY9XPQ",
     "collection_banner_gTdtHy",
     "collection_category_4EwbFt",
+    "collection_product_gallery_TXUMUg",
     "collection_image_with_text_FzXTbK",
     "collection_widget_more_explore1_btDyFU",
     "collection_banner_bBhmFC",
