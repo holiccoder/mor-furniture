@@ -127,6 +127,7 @@
         "text_WAg8kT",
         "button_zemgcY"
       ],
+      "disabled": true,
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "custom_class": "brand-page-width",
@@ -187,6 +188,7 @@
         "text_Gw7zAB",
         "button_NKFGUn"
       ],
+      "disabled": true,
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "custom_class": "brand-page-width",
@@ -247,6 +249,7 @@
         "text_MEcfCz",
         "button_zB4FbR"
       ],
+      "disabled": true,
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "custom_class": "brand-page-width",
