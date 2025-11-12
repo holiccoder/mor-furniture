@@ -129,6 +129,19 @@
     margin-top: 20px;
     position: relative;
 }
+.store-details__header {
+    display: flex;
+    gap: 10px;
+}
+.store-details__media {
+    width: calc(100% - 220px);
+}
+.store-details-menu {
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
 
 @media screen and (max-width: 768px) {
 }
