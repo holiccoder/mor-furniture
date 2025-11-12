@@ -18,3 +18,17 @@
         const newSrc = activeSlide.querySelector('img').getAttribute('src');
         mainImage.setAttribute('src', newSrc);
     });
+
+    const zipcodeSearchBtn = document.querySelector('.store-locator-side__search--button-zipcode');
+
+    if (zipcodeSearchBtn) {
+        zipcodeSearchBtn.addEventListener('click', function() {
+            const zipcodeInput = document.querySelector('.store-locator-side__search input[type="text"]');
+            const zipcode = zipcodeInput.value.trim();
+            if (zipcode) {
+                const currentUrl = new URL('/pages/store-locator', window.location.origin);
+                currentUrl.searchParams.set('zipcode', zipcode);
+                window.location.href = currentUrl.toString();
+            }
+        });
+    }
