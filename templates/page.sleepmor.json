@@ -14,6 +14,7 @@
       "name": "Image banner(easy)",
       "settings": {
         "link_to_sub_nav": "https://www.morfurniture.com/catalog/mattresses-mattresses",
+        "image": "shopify://shop_images/HP_Desktop_BF-Active_Sleepmor.jpg",
         "full_width": true,
         "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
@@ -31,6 +32,7 @@
     },
     "brand_page_banner_94iRHK": {
       "type": "brand-page-banner",
+      "disabled": true,
       "settings": {
         "banner_image": "shopify://shop_images/HP_Desktop_BF-Active_Sleepmor.jpg",
         "mobile_banner_image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less_1.png",
