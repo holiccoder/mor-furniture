@@ -465,6 +465,7 @@
         "review_3qxqCA",
         "review_nQXqqV"
       ],
+      "disabled": true,
       "name": "Review Slider",
       "settings": {}
     },
@@ -522,6 +523,7 @@
       "blocks": {
         "full_width_button_Rh7ABV": {
           "type": "full_width_button",
+          "disabled": true,
           "settings": {
             "content": "SHOP ALL Sleepmor MATTRESSES >>",
             "button_link": "shopify://collections/sleepmor-mattresses",
