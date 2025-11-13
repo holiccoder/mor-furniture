@@ -465,8 +465,8 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/beds_16f39511-8f95-4db4-b142-013a589eb9bc.jpg",
-            "title": "Beds",
-            "url": "shopify://collections/beds",
+            "title": "Panel",
+            "url": "shopify://collections/panel",
             "title_font_weight": 600
           }
         },
