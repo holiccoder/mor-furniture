@@ -500,51 +500,56 @@
         "heading": "Beds with a Purpose"
       }
     },
-    "collection_banner_bBhmFC": {
-      "type": "collection-banner",
+    "widget_limited_sale_jzA6AY": {
+      "type": "widget-limited-sale",
       "blocks": {
-        "heading_KxQ6U6": {
-          "type": "heading",
+        "item_jadrwb": {
+          "type": "item",
           "settings": {
-            "heading": "More Than Just a Sofa",
-            "heading_size": 58,
-            "mobile_heading_size": 46
+            "image": "shopify://shop_images/Dallas_Panel_Bed_w_Lights_Dresser_Mirror_Nightstand_in_White_Wash_Queen_Styled.jpg",
+            "title": "Living Room",
+            "url": "",
+            "label_text": ""
           }
         },
-        "subtitle_Vcmex4": {
-          "type": "subtitle",
+        "item_4UWenj": {
+          "type": "item",
           "settings": {
-            "subtitle": "From built-in fridges to wireless charging and immersive sound, everything you need is right at your fingertips.",
-            "subtitle_size": 20,
-            "mobile_subtitle_size": 16,
-            "max_width": 1000,
-            "mobile_max_width": 1000,
-            "text_color": "#ffffff"
+            "image": "shopify://shop_images/Dallas_Panel_Bed_w_Lights_Dresser_Mirror_Nightstand_in_White_Wash_Queen_Styled.jpg",
+            "title": "Living Room",
+            "url": "",
+            "label_text": ""
           }
         },
-        "button_GBKHBA": {
-          "type": "button",
+        "item_QVkAhY": {
+          "type": "item",
           "settings": {
-            "button_text": "Shop Sofas",
-            "button_link": ""
+            "image": "shopify://shop_images/Dallas_Panel_Bed_w_Lights_Dresser_Mirror_Nightstand_in_White_Wash_Queen_Styled.jpg",
+            "title": "Living Room",
+            "url": "",
+            "label_text": ""
+          }
+        },
+        "item_nQCfMT": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Dallas_Panel_Bed_w_Lights_Dresser_Mirror_Nightstand_in_White_Wash_Queen_Styled.jpg",
+            "title": "Living Room",
+            "url": "",
+            "label_text": ""
           }
         }
       },
       "block_order": [
-        "heading_KxQ6U6",
-        "subtitle_Vcmex4",
-        "button_GBKHBA"
+        "item_jadrwb",
+        "item_4UWenj",
+        "item_QVkAhY",
+        "item_nQCfMT"
       ],
-      "disabled": true,
-      "name": "New Collection Banner",
+      "name": "Limited time sales",
       "settings": {
-        "full_width": false,
-        "image": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
-        "image_mobile": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
-        "pc_height": 320,
-        "mobile_height": 540,
-        "show_overlay": false,
-        "background_color": "#35454e"
+        "heading": "limited time sales",
+        "color_scheme": ""
       }
     },
     "collection_card_cwaPUA": {
@@ -1235,7 +1240,7 @@
     "collection_widget_more_explore1_btDyFU",
     "collection_product_gallery_Ji79GT",
     "collection_widget_more_explore1_rdf6BK",
-    "collection_banner_bBhmFC",
+    "widget_limited_sale_jzA6AY",
     "collection_card_cwaPUA",
     "collection_column_MqcnBq",
     "collection_image_with_text_RgLyUQ",
