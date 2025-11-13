@@ -82,6 +82,10 @@ class RecommendProductsByName extends HTMLElement {
     });
 
     this.innerHTML = itemHTML
+
+    if (itemHTML) {
+        this.closest('.shopify-section').classList.remove('hidden');
+    }
   }
 
   init() {
@@ -96,9 +100,9 @@ class RecommendProductsByName extends HTMLElement {
             const doc = parser.parseFromString(html, 'text/html');
             const productItems = doc.querySelectorAll('#MainContent .template-search .template-search__results > ul li');
 
+            console.log('productItems', productItems);
             if (!productItems.length) return;
             this.renderProducts(productItems);
-            console.log(productItems);
         })
         .catch(error => console.error('Error fetching products:', error));
   }
