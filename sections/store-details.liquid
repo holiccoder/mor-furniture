@@ -51,9 +51,9 @@
     {% if store != blank %}
         <div class="page-width store-details">
             <h1 class="store-details__name">{{ store['meta-title'] }}</h1>
-            <div class="store-details__ecomm-name">
+            <h2 class="store-details__ecomm-name">
                 {{ store['ecomm-name'] }}
-            </div>
+            </h2>
             
             <div class="store-details__main">
                 <div class="store-details__sidebar">
@@ -91,7 +91,7 @@
                         </button>
                     </div>
                     <div class="store-details__map">
-                        <h2>Location Map</h2>
+                        <h3>Location Map</h3>
                         <div class="store-details__map">
                             {% if store.latitude and store.longitude %}
                                 <iframe
@@ -110,9 +110,9 @@
 
                     <div class="store-details__hours">
                         <div id="store-hours-json" data-json="{{ store['hours'] | escape }}">
-                            <h2>Store Hours</h2>
+                            <h3>Store Hours</h3>
                             <div class="store-hours"></div>
-                            <h2>Holiday Hours</h2>
+                            <h3>Holiday Hours</h3>
                             <div class="holiday-hours"></div>
                         </div>
                         <script>
