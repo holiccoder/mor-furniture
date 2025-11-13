@@ -474,8 +474,8 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/nightstands.jpg",
-            "title": "Nightstands",
-            "url": "shopify://collections/nightstands-bedside-tables",
+            "title": "Storage",
+            "url": "shopify://collections/storage-beds",
             "title_font_weight": 600
           }
         },
