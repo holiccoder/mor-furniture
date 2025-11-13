@@ -1051,22 +1051,22 @@
         "item_BcK8Ja": {
           "type": "item",
           "settings": {
-            "text": "Sofas",
-            "url": "shopify://collections/sofas-couches"
+            "text": "L-Shaped Sectionals",
+            "url": "shopify://collections/l-shaped-sectionals"
           }
         },
         "item_yyzAD8": {
           "type": "item",
           "settings": {
-            "text": "Recliners",
-            "url": "shopify://collections/recliners"
+            "text": "U-Shaped Sectionals",
+            "url": "shopify://collections/u-shaped-sectionals"
           }
         },
         "item_jxkLHE": {
           "type": "item",
           "settings": {
-            "text": "Beds",
-            "url": "shopify://collections/beds"
+            "text": "Sectional Sleepers",
+            "url": "shopify://collections/sectional-sleepers"
           }
         },
         "item_YbkMU4": {
