@@ -527,8 +527,6 @@
       }}
     </div>
   </product-modal-opener>
-{%- endif -%}
-
   {%- if media.media_type != 'image' -%}
     {%- if media.media_type == 'model' -%}
       <product-model class="deferred-media media media--transparent" data-media-id="{{ media.id }}">
@@ -575,7 +573,7 @@
         endcase
       -%}
     </template>
-
+  
     {%- if media.media_type == 'model' -%}
       </product-model>
       {%- if xr_button -%}
@@ -598,4 +596,5 @@
       </deferred-media>
     {%- endif -%}
   {%- endif -%}
+{%- endif -%}
 </div>
