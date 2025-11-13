@@ -72,11 +72,16 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+    position: absolute;
+    top: 0;
 }
 .store-details .store-details__media-slider .swiper-slide {
     cursor: pointer;
     opacity: 0.5;
     transition: opacity 0.3s ease;
+    height: 0 !important;
+    padding-top: 100%;
+    position: relative;
 }
 
 .store-details .swiper-slide.swiper-slide-active {
