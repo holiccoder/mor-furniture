@@ -16,9 +16,17 @@
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "store_details_6AGp8K": {
+      "type": "store-details",
+      "name": "Store Details",
+      "settings": {
+        "menu": ""
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "store_details_6AGp8K"
   ]
 }
