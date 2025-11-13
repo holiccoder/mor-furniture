@@ -1091,15 +1091,15 @@
         "item_XTQJgF": {
           "type": "item",
           "settings": {
-            "text": "Dining Tables",
-            "url": "shopify://collections/dining-tables"
+            "text": "Storage Beds",
+            "url": "shopify://collections/storage-beds"
           }
         },
         "item_HU3dzJ": {
           "type": "item",
           "settings": {
-            "text": "Dining Chairs",
-            "url": "shopify://collections/dining-chairs"
+            "text": "Bookcase Beds",
+            "url": "shopify://collections/bookcase-beds"
           }
         },
         "item_TwUCLY": {
