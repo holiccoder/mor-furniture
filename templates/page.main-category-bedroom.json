@@ -449,6 +449,57 @@
         "custom_collection": "bedroom-best-sellers"
       }
     },
+    "collection_widget_more_explore1_rdf6BK": {
+      "type": "collection-widget-more-explore1",
+      "blocks": {
+        "item_QfMTH9": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/bedsets_c3fd542f-5b4c-4ba3-b050-19c76f607dd9.jpg",
+            "title": "Upholstered",
+            "url": "shopify://collections/upholstered",
+            "title_font_weight": 600
+          }
+        },
+        "item_7WccYU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/beds_16f39511-8f95-4db4-b142-013a589eb9bc.jpg",
+            "title": "Beds",
+            "url": "shopify://collections/beds",
+            "title_font_weight": 600
+          }
+        },
+        "item_qUENfi": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/nightstands.jpg",
+            "title": "Nightstands",
+            "url": "shopify://collections/nightstands-bedside-tables",
+            "title_font_weight": 600
+          }
+        },
+        "item_P4eGjt": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/dress_mirrors_51ac92a8-eb87-437a-8814-18e4b5dc1238.jpg",
+            "title": "Dressers",
+            "url": "shopify://collections/dressers-mirrors",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_QfMTH9",
+        "item_7WccYU",
+        "item_qUENfi",
+        "item_P4eGjt"
+      ],
+      "name": "Beds with a Purpose",
+      "settings": {
+        "heading": "Beds with a Purpose"
+      }
+    },
     "collection_banner_bBhmFC": {
       "type": "collection-banner",
       "blocks": {
@@ -586,7 +637,7 @@
         "column_mcarTq"
       ],
       "disabled": true,
-      "name": "Collection Column",
+      "name": "Beds with a Purpose",
       "settings": {
         "column_per_row": 4
       }
@@ -1199,6 +1250,7 @@
     "collection_image_with_text_FzXTbK",
     "collection_widget_more_explore1_btDyFU",
     "collection_product_gallery_Ji79GT",
+    "collection_widget_more_explore1_rdf6BK",
     "collection_banner_bBhmFC",
     "collection_card_cwaPUA",
     "collection_column_MqcnBq",
