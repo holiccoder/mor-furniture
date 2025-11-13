@@ -1046,18 +1046,18 @@
     "widget_more_links_NpcQxt": {
       "type": "widget-more-links",
       "blocks": {
-        "item_VLjyKi": {
-          "type": "item",
-          "settings": {
-            "text": "Beds Under $500",
-            "url": "shopify://collections/beds-under-500"
-          }
-        },
         "item_yyzAD8": {
           "type": "item",
           "settings": {
             "text": "Brown Dressers",
             "url": "shopify://collections/brown-dressers"
+          }
+        },
+        "item_VLjyKi": {
+          "type": "item",
+          "settings": {
+            "text": "Beds Under $500",
+            "url": "shopify://collections/beds-under-500"
           }
         },
         "item_jxkLHE": {
@@ -1077,8 +1077,8 @@
         "item_dpTJcR": {
           "type": "item",
           "settings": {
-            "text": "Mattresses",
-            "url": "shopify://collections/mattresses-1"
+            "text": "Vanities",
+            "url": "shopify://collections/vanities-mirrors"
           }
         },
         "item_Y6rCKY": {
@@ -1132,8 +1132,8 @@
         }
       },
       "block_order": [
-        "item_VLjyKi",
         "item_yyzAD8",
+        "item_VLjyKi",
         "item_jxkLHE",
         "item_YbkMU4",
         "item_dpTJcR",
