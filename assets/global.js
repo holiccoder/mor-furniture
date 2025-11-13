@@ -2798,6 +2798,18 @@ class HeaderZipcodeLocator extends HTMLElement {
     return storeCode || '';
   }
 
+  getCurrentStoreZipcode() {
+    const storeZipcode = getCookie('mor_zipcode');
+    return storeZipcode || '';
+  }
+
+  connectedCallback() {
+    const currentZipcode = this.getCurrentStoreZipcode();
+    if (currentZipcode) {
+      this.querySelector('.header-zipcode-locator__input').value = currentZipcode;
+    }
+  }
+
 }
 customElements.define('header-zipcode-locator', HeaderZipcodeLocator);
 
