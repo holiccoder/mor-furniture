@@ -10,25 +10,6 @@
     <meta name="theme-color" content="">
     <link rel="canonical" href="{{ canonical_url }}">
 
-    <script>
-      (function () {
-        // Get current path and normalize a bit
-        var rawPath = window.location.pathname.replace(/\/+$/, '');
-        var decodedPath = decodeURIComponent(rawPath);
-
-        // Inline redirect map from snippet (must be a plain object literal)
-        var redirectMap = {% render 'revcomm-redirects' %} || {};
-
-        var target = redirectMap[decodedPath] || redirectMap[rawPath];
-
-        if (target) {
-          // Do redirect immediately before the rest of the page renders
-          window.location.replace(target);
-        }
-      })();
-    </script>
-
-
     {% if content_for_header contains "previewBarInjector.init();" 
       or request.host contains "-sandbox" 
       or request.host contains "-dev" 
