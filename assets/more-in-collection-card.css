@@ -23,7 +23,8 @@
     vertical-align: top;
   }
 
-  .more-in-collection__image-wrapper {
+  .more-in-collection__image-wrapper,
+  .more-in-collection__link {
     /* height: 12.92vw; */
     /* max-height: 18.9rem; */
     display: flex;
