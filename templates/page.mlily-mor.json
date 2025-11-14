@@ -182,7 +182,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "shopify://collections/mlily-mattresses",
+            "button_link": "shopify://collections/midnight-ice-mattresses",
             "button_style_secondary": false
           }
         }
