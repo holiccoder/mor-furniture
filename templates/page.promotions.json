@@ -135,7 +135,7 @@
         "hide_on_desktop": false,
         "background_color": "transparent",
         "button_label": "View All",
-        "button_url": "shopify://collections/living-room-promotions",
+        "button_url": "shopify://collections/bed-room-promotions",
         "desktop_slides": 4,
         "desktop_slide_gap": 5,
         "medium_slides": 4,
