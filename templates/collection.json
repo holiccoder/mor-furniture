@@ -204,10 +204,11 @@
     },
     "widget_collection_product_n7eV8L": {
       "type": "widget-collection-product",
+      "disabled": true,
       "name": "Collection Products",
       "settings": {
-        "heading": "Recommended For You",
-        "collection": "fall-collection",
+        "heading": "Shop Hot Buys",
+        "collection": "on-sale",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
@@ -326,6 +327,7 @@
         "item_finRGP",
         "item_dwKznf"
       ],
+      "disabled": true,
       "name": "Recommendation products",
       "settings": {
         "heading": "You May Also Like",
