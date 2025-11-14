@@ -4,21 +4,13 @@
 
 <div class="careers-page">
   <div class="careers-container">
-    <!-- 主标题 -->
     <h1 class="careers-title">MOR FURNITURE CAREER OPPORTUNITIES</h1>
 
-    <!-- 描述文本 -->
     <div class="careers-description">
       <p>At Mor Furniture for Less, our employees are our most valuable asset.</p>
       <p>The talent and dedication of our employees provides a quality experience for our customers.</p>
     </div>
 
-    <!-- 查看职位按钮 -->
-    <div class="careers-button-container">
-      <a href="{{ section.settings.url | default: '#' }}" class="careers-button"> See Job Postings </a>
-    </div>
-
-    <!-- 员工推荐计划信息框 -->
     <div class="referral-program-box">
       <h2 class="referral-title">GET UP TO $1000 IN STORE CREDIT WHEN YOU REFER AND WE HIRE AN EMPLOYEE!</h2>
 
@@ -72,7 +64,7 @@
       </div>
 
       <div class="why-work-button-container">
-        <a href="{{ section.settings.url | default: '#' }}" class="why-work-button"> See Job Postings </a>
+        <a href="{{ section.settings.url | default: '#' }}" target="_blank" class="why-work-button"> See Job Postings </a>
       </div>
     </div>
   </div>
@@ -184,7 +176,7 @@
 
   .why-work-button {
     display: inline-block;
-    background-color: #007ea8;
+    background-color: #35454E;
     color: white;
     padding: 10.5px 30px;
     text-decoration: none;
@@ -192,10 +184,11 @@
     transition: background-color 0.3s ease;
     width: 300px;
     box-sizing: border-box;
+    border-radius: 4px;
   }
 
   .why-work-button:hover {
-    background-color: #005982;
+    background-color: #526672ff;
   }
 
   .referral-program-box {
