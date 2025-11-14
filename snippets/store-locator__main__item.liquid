@@ -18,7 +18,7 @@
             <div class="store-hours">Open Today | 10am - 9pm</div>
             <div class="store-phone">{{ store.phone }}</div>
         </div>
-        <div class="store-rating">
+        {% comment %} <div class="store-rating">
             {% for star in (1..4) %}
                 <span class="star">&#9733;</span>
             {% endfor %}
@@ -26,7 +26,7 @@
                 {{ 'icon-half-star.svg' | inline_asset_content }}
             </span>
             <span class="review-count">(201)</span>
-        </div>
+        </div> {% endcomment %}
     </div>
     <div class="store-locator-main__actions">
         <a href="/pages/store-details?store_code={{ store['store-cd'] }}" class="button store-info-btn" type="button">Store Info</a>

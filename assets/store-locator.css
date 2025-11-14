@@ -244,7 +244,7 @@
     height: calc(var(--rating-size) + 2px);
 }
 .store-locator-main .store-info {
-    width: 50%;
+    /* width: 50%; */
     font-size: 14px;
 }
 .store-locator-main .store-directions {
