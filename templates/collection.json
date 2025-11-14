@@ -92,6 +92,55 @@
         "padding_bottom": 36
       }
     },
+    "widget_collection_product_n7eV8L": {
+      "type": "widget-collection-product",
+      "disabled": true,
+      "name": "Collection Products",
+      "settings": {
+        "heading": "Shop Hot Buys",
+        "collection": "on-sale",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "",
+        "button_url": "",
+        "desktop_slides": 5.5,
+        "desktop_slide_gap": 5,
+        "medium_slides": 5.5,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4.5,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 3.5,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 2.5,
+        "mobile_slide_gap": 5
+      }
+    },
+    "widget_recently_viewed_Kcwytq": {
+      "type": "widget-recently-viewed",
+      "name": "Recently Viewed",
+      "settings": {
+        "heading": "Recently Viewed",
+        "collection": "living-room",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
+    },
     "widget_more_links_rj69gj": {
       "type": "widget-more-links",
       "blocks": {
@@ -200,55 +249,6 @@
         "button_text": "View More Furniture",
         "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
         "link_position": "bottom"
-      }
-    },
-    "widget_collection_product_n7eV8L": {
-      "type": "widget-collection-product",
-      "disabled": true,
-      "name": "Collection Products",
-      "settings": {
-        "heading": "Shop Hot Buys",
-        "collection": "on-sale",
-        "is_mobile_swipe": "true",
-        "product_card_style": "style1",
-        "hide_on_desktop": false,
-        "background_color": "rgba(0,0,0,0)",
-        "button_label": "",
-        "button_url": "",
-        "desktop_slides": 5.5,
-        "desktop_slide_gap": 5,
-        "medium_slides": 5.5,
-        "medium_slide_gap": 5,
-        "notebook_slides": 4.5,
-        "notebook_slide_gap": 5,
-        "tablet_slides": 3.5,
-        "tablet_slide_gap": 5,
-        "mobile_slides": 2.5,
-        "mobile_slide_gap": 5
-      }
-    },
-    "widget_recently_viewed_Kcwytq": {
-      "type": "widget-recently-viewed",
-      "name": "Recently Viewed",
-      "settings": {
-        "heading": "Recently Viewed",
-        "collection": "living-room",
-        "is_mobile_swipe": "true",
-        "product_card_style": "style1",
-        "hide_on_desktop": false,
-        "background_color": "transparent",
-        "button_label": "View All",
-        "button_url": "",
-        "desktop_slides": 4,
-        "desktop_slide_gap": 5,
-        "medium_slides": 4,
-        "medium_slide_gap": 5,
-        "notebook_slides": 4,
-        "notebook_slide_gap": 5,
-        "tablet_slides": 4,
-        "tablet_slide_gap": 5,
-        "mobile_slides": 1.5,
-        "mobile_slide_gap": 5
       }
     },
     "widget_recommended_product_fBGaJL": {
@@ -478,9 +478,9 @@
     "banner",
     "product-grid",
     "main_collection_product_grid_new1_3mRN86",
-    "widget_more_links_rj69gj",
     "widget_collection_product_n7eV8L",
     "widget_recently_viewed_Kcwytq",
+    "widget_more_links_rj69gj",
     "widget_recommended_product_fBGaJL",
     "collection_widget_more_explore_PMmB8C",
     "widget_content_N8zNCV",
