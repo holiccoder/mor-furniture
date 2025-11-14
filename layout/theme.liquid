@@ -66,6 +66,29 @@
     {% render 'meta-tags' %}
 
     <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var rawPath = window.location.pathname.replace(/\/+$/, '');
+        var decodedPath = decodeURIComponent(rawPath);
+
+        fetch('{{ "revcomm-redirects.json" | asset_url }}', { cache: 'no-store' })
+          .then(function (res) {
+            if (!res.ok) throw new Error('Failed to load revcomm redirect map');
+            return res.json();
+          })
+          .then(function (redirectMap) {
+            var target = redirectMap[decodedPath] || redirectMap[rawPath];
+
+            if (target) {
+              window.location.replace(target);
+            }
+          })
+          .catch(function (err) {
+            console.warn('RevComm metafield redirect error:', err);
+          });
+      });
+    </script>
+
+    <script>
       addEventListener('message', (event) => {
           let customer_event_data = {}; // Declare json_data outside the try-catch block
       
