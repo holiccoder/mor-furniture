@@ -57,6 +57,7 @@
         "slide_Wh6tt6",
         "slide_GxzjYq"
       ],
+      "disabled": true,
       "name": "t:sections.slideshow.presets.name",
       "settings": {
         "layout": "full_bleed",
@@ -90,6 +91,7 @@
         "heading_Ae77MF",
         "text_4kgmdH"
       ],
+      "disabled": true,
       "name": "t:sections.rich-text.presets.name",
       "settings": {
         "desktop_content_position": "center",
@@ -98,6 +100,30 @@
         "full_width": true,
         "padding_top": 0,
         "padding_bottom": 0
+      }
+    },
+    "image_banner_easy_mAQhYG": {
+      "type": "image-banner-easy",
+      "name": "Image banner(easy)",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/FD_Desktop_Active_BF25.jpg",
+        "full_width": true,
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": ""
+      }
+    },
+    "image_banner_easy_3ibfqj": {
+      "type": "image-banner-easy",
+      "name": "Image banner(easy)",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/7.10.25_Financing_HP_Desktop.jpg",
+        "full_width": true,
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": ""
       }
     },
     "widget_collection_product_ELy8Ga": {
@@ -109,7 +135,7 @@
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
-        "background_color": "transparent",
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "shopify://collections/living-room-promotions",
         "desktop_slides": 4,
@@ -133,7 +159,7 @@
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
-        "background_color": "transparent",
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "shopify://collections/bed-room-promotions",
         "desktop_slides": 4,
@@ -157,7 +183,7 @@
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
-        "background_color": "transparent",
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "shopify://collections/bed-room-promotions",
         "desktop_slides": 4,
@@ -181,7 +207,7 @@
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
         "hide_on_desktop": false,
-        "background_color": "transparent",
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "shopify://collections/bed-room-promotions",
         "desktop_slides": 4,
@@ -323,6 +349,8 @@
   "order": [
     "slideshow_HzLde7",
     "rich_text_khJVd9",
+    "image_banner_easy_mAQhYG",
+    "image_banner_easy_3ibfqj",
     "widget_collection_product_ELy8Ga",
     "widget_collection_product_jwtPDp",
     "widget_collection_product_8JXV6d",
