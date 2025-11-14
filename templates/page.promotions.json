@@ -128,7 +128,7 @@
       "type": "widget-collection-product",
       "name": "Collection Products",
       "settings": {
-        "heading": "Shop Living Room Deals",
+        "heading": "Shop Bedroom Deals",
         "collection": "bed-room-promotions",
         "is_mobile_swipe": "true",
         "product_card_style": "style1",
