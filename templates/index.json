@@ -28,26 +28,6 @@
         "padding_bottom": 0
       }
     },
-    "176167035788a686a3": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_e71e55a_FbmYrq": {
-          "type": "ai_gen_block_e71e55a",
-          "settings": {
-            "video_url": "https://morfurniture.canto.com/direct/video/vdia1ja42h4eh5ro1tqadqbl66/6UoAvJXowux1KfK5-gRMQp-p4K0/original?content-type=video%2Fmp4&name=Mobile_BF_Active_TestA.mp4",
-            "aspect_ratio": "100",
-            "background_color": "#000000"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_e71e55a_FbmYrq"
-      ],
-      "disabled": true,
-      "name": "Mobile Hero Video",
-      "settings": {}
-    },
     "slideshow_y9E48k": {
       "type": "slideshow",
       "blocks": {
@@ -1266,7 +1246,6 @@
   },
   "order": [
     "video_VDR3c4",
-    "176167035788a686a3",
     "slideshow_y9E48k",
     "upto_kr79wP",
     "widget_limited_sale_mGt7j4",
