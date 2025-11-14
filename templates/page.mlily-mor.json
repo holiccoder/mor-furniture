@@ -417,15 +417,6 @@
             "text_style": "body"
           }
         },
-        "button_w3h8mH": {
-          "type": "button",
-          "disabled": true,
-          "settings": {
-            "button_label": "learn more",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        },
         "button_MnX8iP": {
           "type": "button",
           "settings": {
@@ -438,7 +429,6 @@
       "block_order": [
         "heading_MPe6Eh",
         "text_XMgmz3",
-        "button_w3h8mH",
         "button_MnX8iP"
       ],
       "name": "t:sections.image-with-text.presets.name",
