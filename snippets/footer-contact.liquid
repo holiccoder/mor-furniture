@@ -5,7 +5,7 @@
           <img src="{{ 'icon-fly.svg' | asset_url }}" alt="fly icon" 
             class="sign-up__icon medium:hide large:hide" width="24" height="24"
           />
-          <span>Sign up and get $50 off Af your first purchase!</span>
+          <span>{{ block.settings.subscription_text }}</span>
         </div>
         {% form 'customer', class: 'newsletter-form' %}
             <input type="hidden" name="contact[tags]" value="newsletter">
