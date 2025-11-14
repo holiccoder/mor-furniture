@@ -997,10 +997,14 @@ class DeferredMedia extends HTMLElement {
     const poster = this.querySelector('[id^="Deferred-Poster-"]');
     if (!poster) return;
     poster.addEventListener("click", this.loadContent.bind(this));
+
+    if (this.getAttribute("autoplay") === "true") {
+      this.loadContent(false);
+    }
   }
 
   loadContent(focus = true) {
-    window.pauseAllMedia();
+    // window.pauseAllMedia();
     if (!this.getAttribute("loaded")) {
       const content = document.createElement("div");
       content.appendChild(
