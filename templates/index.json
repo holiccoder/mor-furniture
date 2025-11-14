@@ -13,7 +13,7 @@
       "type": "video",
       "name": "t:sections.video.presets.name",
       "settings": {
-        "link_to": "",
+        "link_to": "shopify://pages/promotions",
         "heading": "",
         "heading_size": "h1",
         "enable_video_looping": false,
@@ -44,6 +44,7 @@
       "block_order": [
         "ai_gen_block_e71e55a_FbmYrq"
       ],
+      "disabled": true,
       "name": "Mobile Hero Video",
       "settings": {}
     },
