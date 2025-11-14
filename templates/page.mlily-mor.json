@@ -603,7 +603,7 @@
           "type": "full_width_button",
           "settings": {
             "content": "SHOP ALL MLILY MATTRESSES >>",
-            "button_link": "",
+            "button_link": "shopify://collections/mlily-mattresses",
             "background_color": "#004194",
             "text_color": "#ffffff"
           }
