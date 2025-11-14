@@ -27,7 +27,7 @@
             "button_style_secondary": false,
             "show_text_box": false,
             "box_align": "middle-center",
-            "text_alignment": "center",
+            "text_alignment": "right",
             "text_alignment_mobile": "center",
             "color_scheme": ""
           }
@@ -148,33 +148,28 @@
         "mobile_slide_gap": 5
       }
     },
-    "featured_collection_Krkccy": {
-      "type": "featured-collection",
-      "name": "Bedroom Featured Promotions",
+    "widget_collection_product_8JXV6d": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
       "settings": {
-        "collection": "bed-room-promotions",
-        "products_to_show": 5,
-        "title": "Shop Bedroom Deals",
-        "heading_size": "h1",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "columns_desktop": 5,
-        "enable_desktop_slider": true,
-        "full_width": true,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "color_scheme": "",
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "heading": "Shop Dining Room Deals",
+        "collection": "dining-room-promotions",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "transparent",
+        "button_label": "View All",
+        "button_url": "shopify://collections/bed-room-promotions",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
       }
     },
     "featured_collection_PxJHJy": {
@@ -364,7 +359,7 @@
     "rich_text_khJVd9",
     "widget_collection_product_ELy8Ga",
     "widget_collection_product_jwtPDp",
-    "featured_collection_Krkccy",
+    "widget_collection_product_8JXV6d",
     "featured_collection_PxJHJy",
     "featured_collection_dqnd3W",
     "collection_list_MUdgkh",
