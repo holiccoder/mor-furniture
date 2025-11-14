@@ -10,6 +10,25 @@
     <meta name="theme-color" content="">
     <link rel="canonical" href="{{ canonical_url }}">
 
+    <script>
+      (function () {
+        // Get current path and normalize a bit
+        var rawPath = window.location.pathname.replace(/\/+$/, '');
+        var decodedPath = decodeURIComponent(rawPath);
+
+        // Inline redirect map from snippet (must be a plain object literal)
+        var redirectMap = {% render 'revcomm-redirects' %} || {};
+
+        var target = redirectMap[decodedPath] || redirectMap[rawPath];
+
+        if (target) {
+          // Do redirect immediately before the rest of the page renders
+          window.location.replace(target);
+        }
+      })();
+    </script>
+
+
     {% if content_for_header contains "previewBarInjector.init();" 
       or request.host contains "-sandbox" 
       or request.host contains "-dev" 
@@ -64,29 +83,6 @@
     {% endif %}
 
     {% render 'meta-tags' %}
-
-    <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        var rawPath = window.location.pathname.replace(/\/+$/, '');
-        var decodedPath = decodeURIComponent(rawPath);
-
-        fetch('{{ "revcomm-redirects.json" | asset_url }}', { cache: 'no-store' })
-          .then(function (res) {
-            if (!res.ok) throw new Error('Failed to load revcomm redirect map');
-            return res.json();
-          })
-          .then(function (redirectMap) {
-            var target = redirectMap[decodedPath] || redirectMap[rawPath];
-
-            if (target) {
-              window.location.replace(target);
-            }
-          })
-          .catch(function (err) {
-            console.warn('RevComm metafield redirect error:', err);
-          });
-      });
-    </script>
 
     <script>
       addEventListener('message', (event) => {
