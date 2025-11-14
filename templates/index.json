@@ -9,33 +9,24 @@
  */
 {
   "sections": {
-    "176039961886895859": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_ae6b005_TWMEbb": {
-          "type": "ai_gen_block_ae6b005",
-          "settings": {
-            "video_url": "https://morfurniture.canto.com/direct/video/d3512a6jb17u5e1gc1h1hkoe17/hY53rbZI4NS8ilnH6bWUO612oZk/original?content-type=video%2Fmp4&name=Desktop_BF_Active_TestA.mp4",
-            "autoplay": true,
-            "loop": true,
-            "muted": true,
-            "show_controls": false,
-            "video_fit": "cover",
-            "video_height": 700,
-            "background_color": "#ffffff",
-            "border_thickness": 0,
-            "border_color": "#ffffff",
-            "border_opacity": 0,
-            "border_radius": 0
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_ae6b005_TWMEbb"
-      ],
-      "name": "Desktop Hero Video",
-      "settings": {}
+    "video_VDR3c4": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "link_to": "",
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "autoplay": true,
+        "video": "shopify://files/videos/513575260-5102d027-eebf-474f-8b38-2765e7134fe0.mp4",
+        "video_mobile": "shopify://files/videos/513575259-275cc920-43bf-4d56-a487-1ee1c3b80da9.mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "description": "",
+        "full_width": true,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     },
     "176167035788a686a3": {
       "type": "_blocks",
@@ -1273,7 +1264,7 @@
     }
   },
   "order": [
-    "176039961886895859",
+    "video_VDR3c4",
     "176167035788a686a3",
     "slideshow_y9E48k",
     "upto_kr79wP",
