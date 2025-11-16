@@ -42,8 +42,8 @@
           "type": "title",
           "settings": {}
         },
-        "bazaarvoice_reviews_photos_reviews_block_DHH8Dm": {
-          "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/reviews-block/766ed9d3-b120-48f3-8444-448f45152f47",
+        "bazaarvoice_reviews_photos_rating_summary_block_z8WGek": {
+          "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/rating-summary-block/766ed9d3-b120-48f3-8444-448f45152f47",
           "settings": {}
         },
         "price": {
@@ -88,7 +88,7 @@
         "shipping_and_returns_nWF8Fk",
         "stock_z3GCfD",
         "title",
-        "bazaarvoice_reviews_photos_reviews_block_DHH8Dm",
+        "bazaarvoice_reviews_photos_rating_summary_block_z8WGek",
         "price",
         "variant_picker",
         "custom_variant_qg9biM",
@@ -322,18 +322,10 @@
             "tab_title": "Customer Reviews",
             "tab_id": "customer_reviews"
           }
-        },
-        "tab_9aYtGA": {
-          "type": "tab",
-          "settings": {
-            "tab_title": "Q&A",
-            "tab_id": "Q_A"
-          }
         }
       },
       "block_order": [
-        "tab_mfzpkh",
-        "tab_9aYtGA"
+        "tab_mfzpkh"
       ],
       "name": "tabs",
       "settings": {
@@ -355,24 +347,7 @@
       ],
       "settings": {
         "link_to_sub_nav": "",
-        "link_to_tab": "customer_reviews",
-        "include_margins": true
-      }
-    },
-    "1753324125ea42a863": {
-      "type": "apps",
-      "blocks": {
-        "bazaarvoice_reviews_photos_questions_and_answers_block_QCLHAe": {
-          "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/questions_and_answers_block/766ed9d3-b120-48f3-8444-448f45152f47",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "bazaarvoice_reviews_photos_questions_and_answers_block_QCLHAe"
-      ],
-      "settings": {
-        "link_to_sub_nav": "",
-        "link_to_tab": "Q_A",
+        "link_to_tab": "",
         "include_margins": true
       }
     },
@@ -482,14 +457,6 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
-    },
-    "1761569135e64cc98a": {
-      "type": "apps",
-      "settings": {
-        "link_to_sub_nav": "",
-        "link_to_tab": "",
-        "include_margins": true
-      }
     }
   },
   "order": [
@@ -503,9 +470,7 @@
     "product_picture_wall_m9tCAE",
     "tabs_VmegzB",
     "17528194369031857f",
-    "1753324125ea42a863",
     "scroll_to_bar_YGrNpA",
-    "collapsible_content_xzMPx3",
-    "1761569135e64cc98a"
+    "collapsible_content_xzMPx3"
   ]
 }
