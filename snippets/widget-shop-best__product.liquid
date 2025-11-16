@@ -73,6 +73,7 @@
                     {% assign image = block.settings.image | default: card_product.featured_image %}
                     <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: image.aspect_ratio }}%;">
                       <img src="{{ image | image_url: width: 460 }}" alt="{{ block.settings.title | default: card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
+                      <a href="{{ card_product.url }}" class="shop_best-product_link"></a>
                     </div>
                     <h3 class="ellipsis3">{{ block.settings.title | default: card_product.title }}</h3>
                     <div class="shop_best-product_footer">

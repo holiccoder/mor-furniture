@@ -19,7 +19,12 @@ if (!customElements.get('product-form')) {
 
       saveAddedToCartProductToLocalStorage() {
         const key = '__recently_added_products';
-        const productDataString = document.querySelector('script#product-recently-viewed-data').textContent;
+        const dataDom = this.querySelector('script[product-added-cart-data]');
+        if (!dataDom) {
+          console.warn('No product-added-cart-data script tag found.');
+          return
+        }
+        const productDataString = this.querySelector('script[product-added-cart-data]').textContent;
         const productData = JSON.parse(productDataString);
         let recentlyAddedProducts = JSON.parse(localStorage.getItem(key)) || [];
 

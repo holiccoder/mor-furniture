@@ -154,6 +154,17 @@
           </div>
         </div>
       {%- endform -%}
+      
+      <script type="application/json" product-added-cart-data>
+        {
+          "id": "{{ product.id }}",
+          "handle": "{{ product.handle }}",
+          "price": "{{ product.price | money }}",
+          "compare_at_price": "{{ product.compare_at_price | money }}",
+          "title": "{{ product.title | escape }}",
+          "image": "{{ product.featured_image | img_url: 'master' }}"
+        }
+      </script>
     </product-form>
   {%- else -%}
     <div class="product-form">
