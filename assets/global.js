@@ -1127,6 +1127,10 @@ class SliderComponent extends HTMLElement {
   }
 
   isSlideVisible(element, offset = 0) {
+    if (!element) {
+      console.warn("Element is not defined in isSlideVisible");
+      return false;
+    }
     const lastVisibleSlide =
       this.slider.clientWidth + this.slider.scrollLeft - offset;
     return (
