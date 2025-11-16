@@ -74,7 +74,7 @@
                           {% for slide_index in (1..3) %}
                             {% liquid
                               assign slide_image_key = 'image'
-                              assign slide_url_key = 'url'
+                              assign slide_url_key = 'link'
                               assign slide_title_key = 'title'
                               if slide_index > 1
                                 assign slide_image_key = slide_image_key | append: slide_index
