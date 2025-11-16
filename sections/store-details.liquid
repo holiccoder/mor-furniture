@@ -73,9 +73,6 @@
                         <div class="ecomm-name">{{ store['ecomm-name'] }}</div>
                         <div class="address-details">
                             <div class="address-line">{{ store['addr1'] }}</div>
-                            {% if store['addr2'] != blank %}
-                                <div class="address-line">{{ store['addr2'] }}</div>
-                            {% endif %}
                             <div class="city-state-zip">
                                 {{ store['city'] }}, {{ store['state'] }}  {{ store['zip-cd'] }}
                             </div>
@@ -99,7 +96,7 @@
                                     height="300"
                                     frameborder="0"
                                     style="border:0"
-                                    src="https://www.google.com/maps?q={{ store.latitude }},{{ store.longitude }}&hl=zh-CN&z=16&output=embed"
+                                    src="https://www.google.com/maps?q={{ store.latitude }},{{ store.longitude }}&hl=en&z=16&output=embed"
                                     allowfullscreen>
                                 </iframe>
                             {% else %}
@@ -138,9 +135,6 @@
                 </div>
 
                 <div class="store-details__content">
-                    <div class="actions">
-                        <a href="/" class="button">Shop Now</a>
-                    </div>
                     <div class="store-details__header">
                         <div class="store-details__media">
                             <div class="store-details__media-slider">
