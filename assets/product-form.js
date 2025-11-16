@@ -228,6 +228,12 @@ if (!customElements.get('product-stock')) {
         this.inStockDom.style.display = this.stockStatus  ? 'block' : 'none';
         this.outOfStockDom.style.display = !this.stockStatus ? 'block' : 'none';
       }
+
+      this.productForm?.toggleSubmitButton(!this.stockStatus, window.variantStrings.soldOut);
+    }
+
+    get productForm() {
+      return this.closest('.product__info-container').querySelector(`product-form`);
     }
   });
 }

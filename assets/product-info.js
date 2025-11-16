@@ -107,7 +107,7 @@ if (!customElements.get('product-info')) {
 
       resetProductFormState() {
         const productForm = this.productForm;
-        productForm?.toggleSubmitButton(true);
+        // productForm?.toggleSubmitButton(true);
         productForm?.handleErrorMessage();
       }
 
@@ -209,6 +209,15 @@ if (!customElements.get('product-info')) {
         });
       }
 
+      updateStockMessage(html) {
+        const stockMessageSource = html.querySelector('product-stock');
+        const stockMessageDestination = this.querySelector('product-stock');
+
+        if (stockMessageSource && stockMessageDestination) {
+          stockMessageDestination.outerHTML = stockMessageSource.outerHTML;
+        }
+      }
+
       updataOutsideSection() {
         const url = window.location.href
 
@@ -285,11 +294,13 @@ if (!customElements.get('product-info')) {
           // );
           
           // update variant stock status by variant metafield location info
-          let stockStatus = false
-          if (html.querySelector('product-stock')) {
-            stockStatus = html.querySelector('product-stock')?.getAttribute('data-stock') === 'Y';
-          }
-          this.productForm?.toggleSubmitButton(stockStatus, window.variantStrings.soldOut);
+          // It's done by stock component in product-form.js
+          // let stockStatus = false
+          // if (html.querySelector('product-stock')) {
+          //   stockStatus = html.querySelector('product-stock')?.getAttribute('data-stock') === 'Y';
+          // }
+          // this.productForm?.toggleSubmitButton(!stockStatus, window.variantStrings.soldOut);
+          this.updateStockMessage(html)
           
           publish(PUB_SUB_EVENTS.variantChange, {
             data: {
