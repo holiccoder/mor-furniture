@@ -213,6 +213,10 @@
         height: unset;
         box-shadow: unset;
     }
+    .store-details .swiper-vertical {
+        max-height: 300px;
+        width: 70px;
+    }
 }
 
 @media screen and (max-width: 768px) {

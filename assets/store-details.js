@@ -10,6 +10,14 @@
         "navigation": {
             "nextEl": ".store-details__media-slider .swiper-button-next",
             "prevEl": ".store-details__media-slider .swiper-button-prev"
+        },
+        "breakpoints": {
+            "320": {
+                "slidesPerView": 3
+            },
+            "768": {
+                "slidesPerView": 5
+            }
         }
     }
     const swiper = new Swiper('.store-details__media-slider .swiper', config);
