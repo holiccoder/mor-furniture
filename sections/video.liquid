@@ -111,7 +111,7 @@
               image_size: '1100x',
               autoplay: true,
               loop: section.settings.enable_video_looping,
-              controls: true,
+              controls: false,
               muted: true
           }}
         {%- endif -%}
@@ -173,7 +173,7 @@
               image_size: '1100x',
               autoplay: true,
               loop: section.settings.enable_video_looping,
-              controls: true,
+              controls: section.settings.controls,
               muted: true
           }}
         {%- endif -%}
@@ -240,6 +240,12 @@
       "type": "checkbox",
       "id": "autoplay",
       "label": "Autoplay Video",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "controls",
+      "label": "Show Video Controls",
       "default": true
     },
     {
