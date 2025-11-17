@@ -20,6 +20,13 @@ product-info {
 
 .product__media-wrapper {
   padding-left: 0;
+  position: relative;
+}
+
+.product__media-wrapper .online-only-badge {
+  top: 15px;
+  left: 10px;
+  z-index: 3;
 }
 
 .product__media-wrapper .slide-count {
@@ -77,6 +84,9 @@ product-info {
 }
 
 @media screen and (min-width: 990px) {
+  .product__media-wrapper .online-only-badge {
+    left: 110px;
+  }
   .product__media-wrapper.thumbnail_layout_left media-gallery.product__column-sticky {
     display: flex;
     flex-wrap: wrap;

@@ -115,6 +115,11 @@
         </div>
       {% endcomment %}
       <div class="grid__item product__media-wrapper thumbnail_layout_{{ section.settings.thumbnail_layout }}">
+        {% if product.metafields.custom.product_extra_data_vendor_type == 'ENDLESS AISLE' or  product.metafields.custom.product_extra_data_vendor_type == 'ENDLESS AISLE MANUAL' %}
+          <div class="online-only-badge">
+            Online Only
+          </div>
+        {% endif %}
         {% assign guarantee_block = section.blocks | where: 'type', 'guarantee' | first %}
         {% render 'product-media-gallery-main-product', variant_images: variant_images, guarantee: guarantee_block %}
         <div class="product-breadcrmb medium-hide large-up-hide">

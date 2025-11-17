@@ -4675,3 +4675,16 @@ store-price [data-store-original-price-value] {
   text-decoration: line-through;
   font-size: 14px;
 }
+
+.online-only-badge {
+  background-color: #537075;
+  font-family: Figtree;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1em;
+  color: #fff;
+  position: absolute;
+  top: 0;
+  border-radius: 4px;
+  padding: 10px 15px;
+}

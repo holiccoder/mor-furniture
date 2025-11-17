@@ -49,6 +49,11 @@
     <div class="wishlist-badge more-in-collection__wishlist">
       {% render 'wishlist-button-intermediate', id: product.id %}
     </div>
+    {% if product.metafields.custom.product_extra_data_vendor_type == 'ENDLESS AISLE' or  product.metafields.custom.product_extra_data_vendor_type == 'ENDLESS AISLE MANUAL' %}
+      <div class="online-only-badge">
+        Online Only
+      </div>
+    {% endif %}
   </div>
 
   <div class="more-in-collection__info">
