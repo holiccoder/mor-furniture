@@ -104,7 +104,19 @@
   >
     <div class="more-in-collection__inner page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
       <div class="section-heading">
-        <h2>{{ section.settings.title | escape }}</h2>
+        {% liquid
+          assign section_title = section.settings.title | escape | downcase
+          assign section_title_array = section_title | split: ' '
+        %}
+        <h2>
+          {% for word in section_title_array %}
+            {% if word == 'in' %}
+              {{ word }}
+            {% else %}
+              {{ word | capitalize }} 
+            {% endif %}
+          {% endfor %}
+        </h2>
       </div>
       <div class="recommended-products__wrapper">
         <recommend-products-by-name 
