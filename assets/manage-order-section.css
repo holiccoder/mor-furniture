@@ -21,7 +21,6 @@
     text-align: center;
   }
   .delivery-confirm {
-    padding: 100px 0;
     position: relative;
   }
   .delivery-confirm__container {
@@ -131,9 +130,6 @@
   @media screen and (max-width: 749px) {
     .delivery-confirm__text {
         margin-right: 5px;
-    }
-    .delivery-confirm {
-      padding: 60px 0;
     }
 
     .delivery-confirm__container:after {

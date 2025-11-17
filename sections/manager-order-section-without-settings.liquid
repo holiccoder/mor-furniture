@@ -1,0 +1,166 @@
+{{ 'manage-order-section.css' | asset_url | stylesheet_tag }}
+<div
+  class="delivery-confirm page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+  id="delivery-confirm-{{ section.id }}"
+>
+  <div class="delivery-confirm__container">
+    
+      
+          <h2 class="delivery-confirm__heading">
+            Confirm/Adjust Your Delivery Time
+          </h2>
+        
+    
+      
+          <p class="delivery-confirm__subheading">
+            24 hours after your order is placed, enter your customer code below toconfirm or reschedule your delivery or pickup.
+          </p>
+        
+    
+      
+            <iframe height="97" src="https://myportal.morfurniture.com" style="border: 0px; display: block; margin-left: auto; margin-right: auto;" width="252"></iframe>
+        
+    
+      
+    
+      
+    
+      
+          <div class="delivery-confirm__text-wrapper">
+            <span class="delivery-confirm__text">Can't find your customer code?</span>
+            
+            
+              <style>
+                #delivery-confirm-template--19549256417470__manager_order_section_LyCNtG  {
+                  position: relative;
+                  z-index: 2;
+                }
+              </style>
+              <wyw-modal-opener>
+                <div class="delivery-confirm__link" data-modal-open="" data-modal="#popup-template--19549256417470__manager_order_section_LyCNtG">
+                  View Example
+                </div>
+                <div class="wyw-modal-content">
+                    
+                      <img src="//mor-furniture.myshopify.com/cdn/shop/files/1_d93cee34-6fe1-47b1-a1ee-692ea1a9883c.png?v=1759725526" alt="Popup Image Desktop" class="wyw-popup__image--desktop small:hide" width="100%" height="auto">
+                    
+                    
+                      <img src="//mor-furniture.myshopify.com/cdn/shop/files/2_1.png?v=1759725534" alt="Popup Image Mobile" class="wyw-popup__image--mobile medium:hide" width="100%" height="auto">
+                    
+                </div>
+              </wyw-modal-opener>
+            
+          </div>
+      
+    
+  </div>
+
+  <div class="delivery-confirm__container">
+          <h2 class="delivery-confirm__heading">
+            Track Your Delivery
+          </h2>
+
+          <p class="delivery-confirm__subheading">
+            On the day of your furniture delivery, enter your information below to track the location of your delivery truck and estimated time of arrival.
+          </p>
+        
+    
+      
+          <iframe id="track_widget_frame" style="
+              margin: 0 auto;
+              display: flex;
+          " src="https://mor.dispatchtrack.com/track/widget/1b4db13" height="97" width="252" frameborder="0"></iframe>
+      
+          <div class="delivery-confirm__text-wrapper">
+            <span class="delivery-confirm__text"></span>
+            
+              <span class="delivery-confirm__text">For more information,&nbsp;TEXT&nbsp;customer service at&nbsp;866-466-7435.</span>
+            
+            
+          </div>
+      
+    
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Manager Order",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#f4f4f4"
+    },
+    {
+      "type": "color",
+      "id": "mobile_background_color",
+      "label": "Mobile Background Color",
+      "default": "#f4f4f4"
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "label": "Mobile Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "label": "Mobile Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 80
+    }
+  ],
+  "presets": [
+    {
+      "name": "Manager Order"
+    }
+  ]
+}
+{% endschema %}
+
+
+<style>
+  .delivery-confirm {
+    display: flex;
+    gap: 20px;
+    padding-top: 100px !important;
+    padding-bottom: 100px !important;
+  }
+  #delivery-confirm-{{ section.id }} .delivery-confirm__container{
+    background: {{ section.settings.background_color }};
+  }
+  .delivery-confirm__container:after {
+    content: unset;
+  }
+
+
+  @media screen and (max-width: 990px) {
+    .delivery-confirm { 
+      flex-direction: column;
+      padding-top: 60px !important;
+      padding-bottom: 60px !important;
+    }
+    .delivery-confirm__container {
+      width: 100%;
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    #delivery-confirm-{{ section.id }} .delivery-confirm__container{
+      padding-top: {{ section.settings.mobile_padding_top}}px;
+      padding-bottom: {{ section.settings.mobile_padding_bottom}}px;
+      background: {{ section.settings.mobile_background_color }};
+    }
+  }
+</style>
