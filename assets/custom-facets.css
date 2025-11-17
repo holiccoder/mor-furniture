@@ -369,6 +369,7 @@
         font-size: 12px !important;
         color: var(--Color, #434341) !important;
         white-space: nowrap;
+        height: unset;
     }
 
     .main-collection-product-grid-new1 .mobile-facets__wrapper .show-filter {
