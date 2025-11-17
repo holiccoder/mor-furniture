@@ -65,7 +65,7 @@
           "settings": {
             "image": "shopify://shop_images/Mlily_Homepage_Desktop_9adb4aaa-5d5f-4761-9cc9-236e69a19921.jpg",
             "brand_logo": "shopify://shop_images/9_logoMlily_05b2148a-230a-4c50-8289-54f844b59517.png",
-            "url": ""
+            "url": "shopify://collections/mlily-mattresses"
           }
         },
         "item_49CEeT": {
@@ -73,14 +73,15 @@
           "settings": {
             "image": "shopify://shop_images/Sealy_Homepage_Desktop_6844fd96-6015-45eb-9b54-6af8544664b6.jpg",
             "brand_logo": "shopify://shop_images/9_logoSealy.png",
-            "url": ""
+            "url": "shopify://collections/sealy-mattresses"
           }
         },
         "item_ypDNyP": {
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop_cc690f65-d8e1-4a1b-aaaf-740c552141b7.jpg",
-            "url": ""
+            "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
+            "url": "shopify://collections/stearns-foster-mattresses"
           }
         }
       },
