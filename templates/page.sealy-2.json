@@ -27,6 +27,7 @@
       "blocks": {
         "banner_item_7qNgjF": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/banner-item-icon1.png",
             "title": "90-Night Trial",
@@ -35,6 +36,7 @@
         },
         "banner_item_PbjMyA": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/banner-item-icon2.png",
             "title": "Free Delivery",
@@ -43,6 +45,7 @@
         },
         "banner_item_FA4MhK": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/banner-item-icon3.png",
             "title": "10-Year Warranty",
@@ -51,6 +54,7 @@
         },
         "banner_item_HWQWn7": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/banner-item-icon4.png",
             "title": "America's #1 Mattress Brand*",
@@ -65,8 +69,8 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "banner_image": "shopify://shop_images/42367-01-SEA_PP_EVG_2025_BetterSleep_Ban_Home_1920x890_A_03_10_15_2025_6_18_08_PM.jpg",
-        "mobile_banner_image": "shopify://shop_images/42367-01-SEA_PP_EVG_2025_BetterSleep_Ban_Home_1920x890_A_03_10_15_2025_6_18_08_PM.jpg",
+        "banner_image": "shopify://shop_images/43042-01-SEA_MOR_Furniture_BFE_HP_Banners_Sep25_1800x750_A_0101.jpg",
+        "mobile_banner_image": "shopify://shop_images/43042-01-SEA_MOR_Furniture_BFE_HP_Banners_Sep25_1800x750_A_0101.jpg",
         "banner_item-background": "",
         "banner_item-text-color": ""
       }
