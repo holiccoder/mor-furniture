@@ -56,13 +56,15 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/Tempur_Homepage_Desktop_971d3065-84bc-4c4e-9c7d-52eea695da20.jpg",
-            "url": ""
+            "brand_logo": "shopify://shop_images/tempur_bw_logo_3b3e0bc0-808c-4993-af25-b30bae408e14.svg",
+            "url": "shopify://collections/tempur-mattresses"
           }
         },
         "item_Nr7bXh": {
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/Mlily_Homepage_Desktop_9adb4aaa-5d5f-4761-9cc9-236e69a19921.jpg",
+            "brand_logo": "shopify://shop_images/9_logoMlily_05b2148a-230a-4c50-8289-54f844b59517.png",
             "url": ""
           }
         },
@@ -70,6 +72,7 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/Sealy_Homepage_Desktop_6844fd96-6015-45eb-9b54-6af8544664b6.jpg",
+            "brand_logo": "shopify://shop_images/9_logoSealy.png",
             "url": ""
           }
         },
