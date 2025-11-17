@@ -11,23 +11,14 @@
   "sections": {
     "main": {
       "type": "main-page",
-      "disabled": true,
       "settings": {
         "show_title": false,
         "padding_top": 28,
         "padding_bottom": 28
       }
-    },
-    "store_details_6AGp8K": {
-      "type": "store-details",
-      "name": "Store Details",
-      "settings": {
-        "menu": "store-detail-menu"
-      }
     }
   },
   "order": [
-    "main",
-    "store_details_6AGp8K"
+    "main"
   ]
 }
