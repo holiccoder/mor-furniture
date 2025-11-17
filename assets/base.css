@@ -2486,9 +2486,8 @@ countdown-timer + .announcement-bar__link {
   text-align: center;
   padding: 0.7rem 0;
   margin: 0;
-  font-size: 1.1rem;
+  font-size: 14px;
   letter-spacing: 0.1rem;
-  min-height: 3.8rem;
 }
 
 @media screen and (min-width: 769px) {
@@ -2713,6 +2712,7 @@ countdown-timer + .announcement-bar__link {
   .svg-icon {
     font-size: 2.6rem;
     line-height: 0;
+    color: rgb(43, 43, 43)
   }
 
   .field__input {
