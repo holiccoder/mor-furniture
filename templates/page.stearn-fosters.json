@@ -23,6 +23,7 @@
       "blocks": {
         "banner_item_7qNgjF": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/banner-item-icon1.png",
             "title": "90-Night Trial",
@@ -31,6 +32,7 @@
         },
         "banner_item_PbjMyA": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/banner-item-icon2.png",
             "title": "Free Delivery",
@@ -39,6 +41,7 @@
         },
         "banner_item_FA4MhK": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/banner-item-icon3.png",
             "title": "10-Year Warranty",
@@ -47,6 +50,7 @@
         },
         "banner_item_HWQWn7": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/banner-item-icon4.png",
             "title": "America's #1 Mattress Brand*",
