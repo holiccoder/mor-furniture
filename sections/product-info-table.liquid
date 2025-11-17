@@ -121,8 +121,7 @@
         {% endif %}
       </div>
 
-      <div class="info-bottom__title">Design & Functionality</div>
-      <div class="info-bottom">
+      {% capture design_dom %}
         {% for attr in design_attrs_array %}
           {% liquid
             assign attr_handle = attr | handleize
@@ -152,14 +151,21 @@
             </div>
           {% endif %}
         {% endfor %}
-        {% assign design_attrs_number_modulo = design_attrs_number | modulo: 2 %}
-        {% if design_attrs_number > 0 and design_attrs_number_modulo > 0 %}
-          <div class="info-bottom__item small:hide">
-            <div class="info-bottom__item-title">&nbsp;</div>
-            <div class="info-bottom__item-value">&nbsp;</div>
-          </div>
-        {% endif %}
-      </div>
+      {% endcapture %}
+      
+      {% if design_attrs_number > 0 %}
+        <div class="info-bottom__title">Design & Functionality</div>
+        <div class="info-bottom">
+          {{ design_dom }}
+          {% assign design_attrs_number_modulo = design_attrs_number | modulo: 2 %}
+          {% if design_attrs_number > 0 and design_attrs_number_modulo > 0 %}
+            <div class="info-bottom__item small:hide">
+              <div class="info-bottom__item-title">&nbsp;</div>
+              <div class="info-bottom__item-value">&nbsp;</div>
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
     </div>
   </div>
 </div>
