@@ -70,7 +70,7 @@
         "slides_per_view_pc": 3,
         "heading_size": 30,
         "alignment": "center",
-        "view_all_url": "shopify://blogs/aaa",
+        "view_all_url": "shopify://blogs/home",
         "is_mobile_swipe": "false",
         "image_ratio_mobile": "customize",
         "custom_ratio": 2.3,
