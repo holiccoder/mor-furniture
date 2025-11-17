@@ -41,63 +41,124 @@
         "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
       }
     },
-    "widget_discover_brands_aDJijH": {
-      "type": "widget-discover-brands",
+    "brand_image_with_text_6GhTJa": {
+      "type": "brand-image-with-text",
       "blocks": {
-        "item_HQQFHG": {
-          "type": "item",
+        "heading_y7hGww": {
+          "type": "heading",
           "settings": {
-            "image": "shopify://shop_images/Sleepmor_Homepage_Desktop_b684fa1c-7109-4145-a766-4357116bd175.jpg",
-            "brand_logo": "shopify://shop_images/9_logoSleepMor_4d707d7e-f570-418e-9f7e-7b0a26390df7.png",
-            "url": "shopify://collections/sleepmor-mattresses"
+            "heading": "SleepMor 2 Inch Lavender Infused Mattress Topper",
+            "heading_family": "Experience a relaxing night’s sleep with the SleepMor 2 Inch Lavender Infused Mattress Topper, Queen. This mattress topper is infused with lavender, known for its calming properties, to help you unwind and enjoy a restful sleep. The two-inch thickness adds plush comfort and the breathable design ensures cool airflow, making this the perfect upgrade for any queen mattress.",
+            "heading_font_size": 50,
+            "heading_size": "h1"
           }
         },
-        "item_4LrhRe": {
-          "type": "item",
+        "text_MEcfCz": {
+          "type": "text",
           "settings": {
-            "image": "shopify://shop_images/Tempur_Homepage_Desktop_971d3065-84bc-4c4e-9c7d-52eea695da20.jpg",
-            "brand_logo": "shopify://shop_images/tempur_bw_logo_3b3e0bc0-808c-4993-af25-b30bae408e14.svg",
-            "url": "shopify://collections/tempur-mattresses"
+            "text": "<p>Experience a relaxing night’s sleep with the SleepMor 2 Inch Lavender Infused Mattress Topper, Queen. This mattress topper is infused with lavender, known for its calming properties, to help you unwind and enjoy a restful sleep. The two-inch thickness adds plush comfort and the breathable design ensures cool airflow, making this the perfect upgrade for any queen mattress.</p>",
+            "text_style": "body"
           }
         },
-        "item_Nr7bXh": {
-          "type": "item",
+        "button_zB4FbR": {
+          "type": "button",
           "settings": {
-            "image": "shopify://shop_images/Mlily_Homepage_Desktop_9adb4aaa-5d5f-4761-9cc9-236e69a19921.jpg",
-            "brand_logo": "shopify://shop_images/9_logoMlily_05b2148a-230a-4c50-8289-54f844b59517.png",
-            "url": "shopify://collections/mlily-mattresses"
-          }
-        },
-        "item_49CEeT": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Sealy_Homepage_Desktop_6844fd96-6015-45eb-9b54-6af8544664b6.jpg",
-            "brand_logo": "shopify://shop_images/9_logoSealy.png",
-            "url": "shopify://collections/sealy-mattresses"
-          }
-        },
-        "item_ypDNyP": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop_cc690f65-d8e1-4a1b-aaaf-740c552141b7.jpg",
-            "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
-            "url": "shopify://collections/stearns-foster-mattresses"
+            "button_label": "shop now",
+            "button_link": "shopify://products/sleepmor-lavender-infused-mattress-cover-mlavn",
+            "button_style_secondary": false
           }
         }
       },
       "block_order": [
-        "item_HQQFHG",
-        "item_4LrhRe",
-        "item_Nr7bXh",
-        "item_49CEeT",
-        "item_ypDNyP"
+        "heading_y7hGww",
+        "text_MEcfCz",
+        "button_zB4FbR"
       ],
-      "name": "Discover Brand",
+      "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "heading": "Shop All Mattresses by Brand",
-        "slides_per_view_pc": 4,
-        "heading_size": 30,
-        "alignment": "center"
+        "custom_class": "brand-page-width",
+        "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Mlily_2_Inch_Lavender_Infused_Mattress_Cover_Queen_Angle_sleepmor.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_xGhdUq": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_arFmMJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "SleepMor 12 Inch Hybrid Cool Medium Mattress",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
+            "heading_size": "h1"
+          }
+        },
+        "text_WAg8kT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Escape the nighttime heat and get ready to embrace deep slumber with the SleepMor 12 Inch Hybrid Cool Medium Mattress, Queen. This mattress is ideal for those who toss and turn through the night due to problems with temperature regulation. The innovative hybrid design combines the pressure-relieving comfort of memory foam with the cooling breathability of gel and the supportive bounce of innerspring, creating a medium-firm haven for perfect rest.<br/></p>",
+            "text_style": "body"
+          }
+        },
+        "button_zemgcY": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "shopify://products/sleepmor-12-inch-hybrid-cool-medium-mattress-amh12",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_arFmMJ",
+        "text_WAg8kT",
+        "button_zemgcY"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "brand-page-width",
+        "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/SleepMor_Hybrid_Cool_Mattress_Full_Medium_12_Inch_Angled_SleepMor.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
       }
     },
     "brand_mlily_product_cards_jgeehQ": {
@@ -159,65 +220,122 @@
         "padding_bottom": 28
       }
     },
-    "brand_image_with_text_xGhdUq": {
-      "type": "brand-image-with-text",
+    "brand_review_slider_7gaFGE": {
+      "type": "brand-review-slider",
       "blocks": {
-        "heading_arFmMJ": {
+        "heading_DW7irX": {
           "type": "heading",
           "settings": {
-            "heading": "SleepMor 12 Inch Hybrid Cool Medium Mattress",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1"
+            "heading": "Why Customers Love SleepMor"
           }
         },
-        "text_WAg8kT": {
-          "type": "text",
+        "sub_heading_iHprnt": {
+          "type": "sub_heading",
           "settings": {
-            "text": "<p>Escape the nighttime heat and get ready to embrace deep slumber with the SleepMor 12 Inch Hybrid Cool Medium Mattress, Queen. This mattress is ideal for those who toss and turn through the night due to problems with temperature regulation. The innovative hybrid design combines the pressure-relieving comfort of memory foam with the cooling breathability of gel and the supportive bounce of innerspring, creating a medium-firm haven for perfect rest.<br/></p>",
-            "text_style": "body"
+            "heading": "Read our five-star reviews and see why customers love SleepMor"
           }
         },
-        "button_zemgcY": {
-          "type": "button",
+        "review_9hmzCw": {
+          "type": "review",
           "settings": {
-            "button_label": "shop now",
-            "button_link": "shopify://products/sleepmor-12-inch-hybrid-cool-medium-mattress-amh12",
-            "button_style_secondary": false
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
+            "title": "Great Mattress",
+            "content": "\"I really like this mattress and have had it for several years and it is still pretty comfy especially since the cost is so budget friendly.\"",
+            "author": "- Robert",
+            "card_background_color": "",
+            "text_color": ""
+          }
+        },
+        "review_3qxqCA": {
+          "type": "review",
+          "settings": {
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
+            "title": "Breath of Fresh Air",
+            "content": "\"I love my new lavender topper. It's very soft and smells good every time I get into bed. I was worried about it shifting because it does not have any straps but I have not had any problems. It comes compressed in a box so it's easy to transport. I let it expand for 2 days and let it sit out an extra two days to let the initial smell dissipate. I couldn't be happier.\"",
+            "author": "-Mshell",
+            "card_background_color": "",
+            "text_color": ""
+          }
+        },
+        "review_nQXqqV": {
+          "type": "review",
+          "settings": {
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
+            "title": "Cool Night",
+            "content": "\"This mattress is awesome, since I'm a hot sleeper, it keeps me cool at night.\"",
+            "author": "-Oscar",
+            "card_background_color": "",
+            "text_color": ""
           }
         }
       },
       "block_order": [
-        "heading_arFmMJ",
-        "text_WAg8kT",
-        "button_zemgcY"
+        "heading_DW7irX",
+        "sub_heading_iHprnt",
+        "review_9hmzCw",
+        "review_3qxqCA",
+        "review_nQXqqV"
       ],
-      "disabled": true,
-      "name": "t:sections.image-with-text.presets.name",
+      "name": "Review Slider",
+      "settings": {}
+    },
+    "widget_discover_brands_aDJijH": {
+      "type": "widget-discover-brands",
+      "blocks": {
+        "item_HQQFHG": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Sleepmor_Homepage_Desktop_b684fa1c-7109-4145-a766-4357116bd175.jpg",
+            "brand_logo": "shopify://shop_images/9_logoSleepMor_4d707d7e-f570-418e-9f7e-7b0a26390df7.png",
+            "url": "shopify://collections/sleepmor-mattresses"
+          }
+        },
+        "item_4LrhRe": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Tempur_Homepage_Desktop_971d3065-84bc-4c4e-9c7d-52eea695da20.jpg",
+            "brand_logo": "shopify://shop_images/tempur_bw_logo_3b3e0bc0-808c-4993-af25-b30bae408e14.svg",
+            "url": "shopify://collections/tempur-mattresses"
+          }
+        },
+        "item_Nr7bXh": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Mlily_Homepage_Desktop_9adb4aaa-5d5f-4761-9cc9-236e69a19921.jpg",
+            "brand_logo": "shopify://shop_images/9_logoMlily_05b2148a-230a-4c50-8289-54f844b59517.png",
+            "url": "shopify://collections/mlily-mattresses"
+          }
+        },
+        "item_49CEeT": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Sealy_Homepage_Desktop_6844fd96-6015-45eb-9b54-6af8544664b6.jpg",
+            "brand_logo": "shopify://shop_images/9_logoSealy.png",
+            "url": "shopify://collections/sealy-mattresses"
+          }
+        },
+        "item_ypDNyP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop_cc690f65-d8e1-4a1b-aaaf-740c552141b7.jpg",
+            "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
+            "url": "shopify://collections/stearns-foster-mattresses"
+          }
+        }
+      },
+      "block_order": [
+        "item_HQQFHG",
+        "item_4LrhRe",
+        "item_Nr7bXh",
+        "item_49CEeT",
+        "item_ypDNyP"
+      ],
+      "name": "Discover Brand",
       "settings": {
-        "custom_class": "brand-page-width",
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/SleepMor_Hybrid_Cool_Mattress_Full_Medium_12_Inch_Angled_SleepMor.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
+        "heading": "Shop All Mattresses by Brand",
+        "slides_per_view_pc": 4,
+        "heading_size": 30,
+        "alignment": "center"
       }
     },
     "brand_image_with_text_RMUBRJ": {
@@ -281,67 +399,6 @@
         "inline_padding_m": false
       }
     },
-    "brand_image_with_text_6GhTJa": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_y7hGww": {
-          "type": "heading",
-          "settings": {
-            "heading": "SleepMor 2 Inch Lavender Infused Mattress Topper",
-            "heading_family": "Experience a relaxing night’s sleep with the SleepMor 2 Inch Lavender Infused Mattress Topper, Queen. This mattress topper is infused with lavender, known for its calming properties, to help you unwind and enjoy a restful sleep. The two-inch thickness adds plush comfort and the breathable design ensures cool airflow, making this the perfect upgrade for any queen mattress.",
-            "heading_font_size": 50,
-            "heading_size": "h1"
-          }
-        },
-        "text_MEcfCz": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Experience a relaxing night’s sleep with the SleepMor 2 Inch Lavender Infused Mattress Topper, Queen. This mattress topper is infused with lavender, known for its calming properties, to help you unwind and enjoy a restful sleep. The two-inch thickness adds plush comfort and the breathable design ensures cool airflow, making this the perfect upgrade for any queen mattress.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_zB4FbR": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "shopify://products/sleepmor-lavender-infused-mattress-cover-mlavn",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_y7hGww",
-        "text_MEcfCz",
-        "button_zB4FbR"
-      ],
-      "disabled": true,
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "custom_class": "brand-page-width",
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/Mlily_2_Inch_Lavender_Infused_Mattress_Cover_Queen_Angle_sleepmor.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
       "disabled": true,
@@ -387,7 +444,6 @@
         "product_card_iMm6Y9",
         "product_card_njh4JT"
       ],
-      "disabled": true,
       "settings": {
         "heading": "Customize your sleep",
         "subheading": "",
@@ -476,66 +532,6 @@
         "padding_bottom_m": 20,
         "inline_padding_m": false
       }
-    },
-    "brand_review_slider_7gaFGE": {
-      "type": "brand-review-slider",
-      "blocks": {
-        "heading_DW7irX": {
-          "type": "heading",
-          "settings": {
-            "heading": "Why Customers Love SleepMor"
-          }
-        },
-        "sub_heading_iHprnt": {
-          "type": "sub_heading",
-          "settings": {
-            "heading": "Read our five-star reviews and see why customers love SleepMor"
-          }
-        },
-        "review_9hmzCw": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Great Mattress",
-            "content": "\"I really like this mattress and have had it for several years and it is still pretty comfy especially since the cost is so budget friendly.\"",
-            "author": "- Robert",
-            "card_background_color": "",
-            "text_color": ""
-          }
-        },
-        "review_3qxqCA": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Breath of Fresh Air",
-            "content": "\"I love my new lavender topper. It's very soft and smells good every time I get into bed. I was worried about it shifting because it does not have any straps but I have not had any problems. It comes compressed in a box so it's easy to transport. I let it expand for 2 days and let it sit out an extra two days to let the initial smell dissipate. I couldn't be happier.\"",
-            "author": "-Mshell",
-            "card_background_color": "",
-            "text_color": ""
-          }
-        },
-        "review_nQXqqV": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Cool Night",
-            "content": "\"This mattress is awesome, since I'm a hot sleeper, it keeps me cool at night.\"",
-            "author": "-Oscar",
-            "card_background_color": "",
-            "text_color": ""
-          }
-        }
-      },
-      "block_order": [
-        "heading_DW7irX",
-        "sub_heading_iHprnt",
-        "review_9hmzCw",
-        "review_3qxqCA",
-        "review_nQXqqV"
-      ],
-      "disabled": true,
-      "name": "Review Slider",
-      "settings": {}
     },
     "brand_sleepmor_features_FphYmb": {
       "type": "brand-sleepmor-features",
@@ -651,16 +647,16 @@
     "image_banner_easy_XjUYjB",
     "brand_sleepmor_banner_3ijt8C",
     "brand_sleepmor_banner_3pppym",
-    "widget_discover_brands_aDJijH",
+    "brand_image_with_text_6GhTJa",
+    "brand_image_with_text_xGhdUq",
     "brand_mlily_product_cards_jgeehQ",
     "main",
-    "brand_image_with_text_xGhdUq",
+    "brand_review_slider_7gaFGE",
+    "widget_discover_brands_aDJijH",
     "brand_image_with_text_RMUBRJ",
-    "brand_image_with_text_6GhTJa",
     "brand_pay_UPiPbk",
     "brand_product_with_button_X4zje3",
     "brand_image_with_text_ywi6MG",
-    "brand_review_slider_7gaFGE",
     "brand_sleepmor_features_FphYmb",
     "brand_description_TPQ3Hr",
     "widget_content_YzzNGY"
