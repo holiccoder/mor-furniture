@@ -98,17 +98,13 @@
   }
 </style>
 
-<script>
-  console.log({{ product.metafields.custom | json}});
-</script>
-
 {% liquid
   assign image1 = product.metafields.custom.custom_product_extra_data_web_feature_1_image
   assign image2 = product.metafields.custom.custom_product_extra_data_web_feature_2_image
   assign image3 = product.metafields.custom.custom_product_extra_data_web_feature_3_image
 %}
 
-{% if image1 and image2 and image3 %}
+{% if image1 or image2 or image3 %}
   <div
     class="product-image-with-text mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
   >
@@ -126,8 +122,8 @@
           {% assign image = 'custom_product_extra_data_web_feature_' | append: forloop.index | append: '_image' %}
 
           {% if product.metafields.custom[image] != blank
-            or product.metafields.custom[feature] != blank
-            or product.metafields.custom[description] != blank
+            and product.metafields.custom[feature] != blank
+            and product.metafields.custom[description] != blank
           %}
             <div class="image-with-text__grid {% if block.settings.image_position == "right" %}image-with-text__grid--reverse{% endif %}">
               {%- if product.metafields.custom[image] != blank -%}
