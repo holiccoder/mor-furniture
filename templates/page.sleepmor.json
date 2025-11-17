@@ -21,6 +21,15 @@
         "color_scheme": ""
       }
     },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
     "brand_sleepmor_banner_3ijt8C": {
       "type": "brand-sleepmor-banner",
       "disabled": true,
@@ -209,15 +218,6 @@
         "sub_title": "",
         "background_image": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
         "button_background": "#5a6e72"
-      }
-    },
-    "main": {
-      "type": "main-page",
-      "disabled": true,
-      "settings": {
-        "show_title": true,
-        "padding_top": 28,
-        "padding_bottom": 28
       }
     },
     "brand_review_slider_7gaFGE": {
@@ -645,12 +645,12 @@
   },
   "order": [
     "image_banner_easy_XjUYjB",
+    "main",
     "brand_sleepmor_banner_3ijt8C",
     "brand_sleepmor_banner_3pppym",
     "brand_image_with_text_6GhTJa",
     "brand_image_with_text_xGhdUq",
     "brand_mlily_product_cards_jgeehQ",
-    "main",
     "brand_review_slider_7gaFGE",
     "widget_discover_brands_aDJijH",
     "brand_image_with_text_RMUBRJ",
