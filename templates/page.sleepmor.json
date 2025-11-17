@@ -50,6 +50,66 @@
         "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
       }
     },
+    "brand_image_with_text_RMUBRJ": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_9UXJHK": {
+          "type": "heading",
+          "settings": {
+            "heading": "SleepMor 12 Inch Copper Infused Medium Mattress",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
+            "heading_size": "h1"
+          }
+        },
+        "text_Gw7zAB": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Wake up feeling like a brand new you thanks to the tranquil embrace of the SleepMor 12 Inch Copper Infused Medium Mattress, Queen. This mattress is ideal for anyone who craves a sleep sanctuary that’s as luxurious as it is supportive. Combining the pressure-relieving bliss of memory foam with the restorative power of copper-infused technology, this queen-sized mattress offers a medium-firm comfort level that’s perfect for a wide range of sleepers.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_NKFGUn": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "shopify://products/sleepmor-12-inch-copper-infused-medium-mattress-amcop",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_9UXJHK",
+        "text_Gw7zAB",
+        "button_NKFGUn"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "brand-page-width",
+        "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/SleepMor_Copper_Infused_Mattress_Queen_Medium_12_Inch_Angled_Sleepmor.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
     "brand_image_with_text_6GhTJa": {
       "type": "brand-image-with-text",
       "blocks": {
@@ -91,7 +151,7 @@
         "image": "shopify://shop_images/Mlily_2_Inch_Lavender_Infused_Mattress_Cover_Queen_Angle_sleepmor.png",
         "height": "adapt",
         "desktop_image_width": "medium",
-        "layout": "text_first",
+        "layout": "image_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
         "desktop_content_position": "middle",
@@ -168,6 +228,49 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
+      }
+    },
+    "brand_product_with_button_X4zje3": {
+      "type": "brand-product-with-button",
+      "blocks": {
+        "product_card_9Yd4ee": {
+          "type": "product_card",
+          "settings": {
+            "image": "shopify://shop_images/SleepMor_1.png",
+            "title": "Premier Individualized Support",
+            "desc": "1000 Density Pocketed Coile Technology conforms to alldistinct shapes, providing individualized support from headto toe while separating movements between sleepers-sothey both rest undisturbed.",
+            "button_text": ""
+          }
+        },
+        "product_card_iMm6Y9": {
+          "type": "product_card",
+          "settings": {
+            "image": "shopify://shop_images/SleepMor.png",
+            "title": "Responsive Pressure Relief",
+            "desc": "World Class Relief\" High Density Foam responds to bodytemperature for remarkable pressure relief, while\nBeautyrest ActiveResponse\" MAX Memory Foam providescontouring comfort designed to help alleviate aches andpains.",
+            "button_text": ""
+          }
+        },
+        "product_card_njh4JT": {
+          "type": "product_card",
+          "settings": {
+            "image": "shopify://shop_images/SleepMor_Soft_Cool_Gel_Sleeper_Mattress_Queen.png",
+            "title": "Temperature Management",
+            "desc": "InfiniCool® MAX Technology\" features a cool-to-the-touchsleep surface designed to help move excess heat awayfrom the sleeper and natural lux fibers for added surfacebreathability.\n*Available in Quilted innerspring models only",
+            "button_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "product_card_9Yd4ee",
+        "product_card_iMm6Y9",
+        "product_card_njh4JT"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Customize your sleep",
+        "subheading": "",
+        "theme_color": "#000000"
       }
     },
     "brand_mlily_product_cards_jgeehQ": {
@@ -336,118 +439,6 @@
         "slides_per_view_pc": 4,
         "heading_size": 30,
         "alignment": "center"
-      }
-    },
-    "brand_image_with_text_RMUBRJ": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_9UXJHK": {
-          "type": "heading",
-          "settings": {
-            "heading": "SleepMor 12 Inch Copper Infused Medium Mattress",
-            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
-            "heading_font_size": 50,
-            "heading_size": "h1"
-          }
-        },
-        "text_Gw7zAB": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Wake up feeling like a brand new you thanks to the tranquil embrace of the SleepMor 12 Inch Copper Infused Medium Mattress, Queen. This mattress is ideal for anyone who craves a sleep sanctuary that’s as luxurious as it is supportive. Combining the pressure-relieving bliss of memory foam with the restorative power of copper-infused technology, this queen-sized mattress offers a medium-firm comfort level that’s perfect for a wide range of sleepers.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_NKFGUn": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "shopify://products/sleepmor-12-inch-copper-infused-medium-mattress-amcop",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_9UXJHK",
-        "text_Gw7zAB",
-        "button_NKFGUn"
-      ],
-      "disabled": true,
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "custom_class": "brand-page-width",
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/SleepMor_Copper_Infused_Mattress_Queen_Medium_12_Inch_Angled_Sleepmor.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_pay_UPiPbk": {
-      "type": "brand-pay",
-      "disabled": true,
-      "settings": {
-        "url": "",
-        "image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png",
-        "mobile_image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png"
-      }
-    },
-    "brand_product_with_button_X4zje3": {
-      "type": "brand-product-with-button",
-      "blocks": {
-        "product_card_9Yd4ee": {
-          "type": "product_card",
-          "settings": {
-            "image": "shopify://shop_images/SleepMor_1.png",
-            "title": "Premier Individualized Support",
-            "desc": "1000 Density Pocketed Coile Technology conforms to alldistinct shapes, providing individualized support from headto toe while separating movements between sleepers-sothey both rest undisturbed.",
-            "button_text": ""
-          }
-        },
-        "product_card_iMm6Y9": {
-          "type": "product_card",
-          "settings": {
-            "image": "shopify://shop_images/SleepMor.png",
-            "title": "Responsive Pressure Relief",
-            "desc": "World Class Relief\" High Density Foam responds to bodytemperature for remarkable pressure relief, while\nBeautyrest ActiveResponse\" MAX Memory Foam providescontouring comfort designed to help alleviate aches andpains.",
-            "button_text": ""
-          }
-        },
-        "product_card_njh4JT": {
-          "type": "product_card",
-          "settings": {
-            "image": "shopify://shop_images/SleepMor_Soft_Cool_Gel_Sleeper_Mattress_Queen.png",
-            "title": "Temperature Management",
-            "desc": "InfiniCool® MAX Technology\" features a cool-to-the-touchsleep surface designed to help move excess heat awayfrom the sleeper and natural lux fibers for added surfacebreathability.\n*Available in Quilted innerspring models only",
-            "button_text": ""
-          }
-        }
-      },
-      "block_order": [
-        "product_card_9Yd4ee",
-        "product_card_iMm6Y9",
-        "product_card_njh4JT"
-      ],
-      "settings": {
-        "heading": "Customize your sleep",
-        "subheading": "",
-        "theme_color": "#000000"
       }
     },
     "brand_image_with_text_ywi6MG": {
@@ -648,14 +639,13 @@
     "main",
     "brand_sleepmor_banner_3ijt8C",
     "brand_sleepmor_banner_3pppym",
+    "brand_image_with_text_RMUBRJ",
     "brand_image_with_text_6GhTJa",
     "brand_image_with_text_xGhdUq",
+    "brand_product_with_button_X4zje3",
     "brand_mlily_product_cards_jgeehQ",
     "brand_review_slider_7gaFGE",
     "widget_discover_brands_aDJijH",
-    "brand_image_with_text_RMUBRJ",
-    "brand_pay_UPiPbk",
-    "brand_product_with_button_X4zje3",
     "brand_image_with_text_ywi6MG",
     "brand_sleepmor_features_FphYmb",
     "brand_description_TPQ3Hr",
