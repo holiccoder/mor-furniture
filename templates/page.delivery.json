@@ -102,7 +102,7 @@
         "description_F8VJFr": {
           "type": "description",
           "settings": {
-            "text": "<p>We’ll remove all packaging after assembly, and if you order a mattress, we’ll take away your old one at no extra charge.</p>",
+            "text": "<p>We’ll remove all packaging after assembly, and if you order a mattress, we’ll take away your old one at no extra charge. <em>Please note, for health and safety reasons, drivers are prohibited from collecting mattresses that are wet and/or heavily soiled from any residence. Mattress removal will be conducted on a one-for-one basis, meaning one mattress may be collected for each new mattress delivered.</em></p>",
             "discription_icon": "shopify://shop_images/Group_1321317349.png"
           }
         }
