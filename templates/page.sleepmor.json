@@ -211,7 +211,7 @@
         "image": "shopify://shop_images/SleepMor_Hybrid_Cool_Mattress_Full_Medium_12_Inch_Angled_SleepMor.png",
         "height": "adapt",
         "desktop_image_width": "medium",
-        "layout": "image_first",
+        "layout": "text_first",
         "image_behavior": "none",
         "content_layout": "no-overlap",
         "desktop_content_position": "middle",
