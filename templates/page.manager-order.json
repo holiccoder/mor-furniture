@@ -27,151 +27,20 @@
         "margin_inline": 70
       }
     },
-    "manager_order_section_LyCNtG": {
-      "type": "manager-order-section",
-      "blocks": {
-        "heading_wzFq4U": {
-          "type": "heading",
-          "settings": {
-            "heading": "Confirm/Adjust Your Delivery Time"
-          }
-        },
-        "subheading_QWVgWe": {
-          "type": "subheading",
-          "settings": {
-            "subheading": "24 hours after your order is placed, enter your customer code below toconfirm or reschedule your delivery or pickup."
-          }
-        },
-        "schedule_time_iframe_cpPa9V": {
-          "type": "schedule_time_iframe",
-          "settings": {}
-        },
-        "input_xtCkQc": {
-          "type": "input",
-          "disabled": true,
-          "settings": {
-            "placeholder": "Enter Customer Code/Phone",
-            "font_size": 16
-          }
-        },
-        "button_gL8fMW": {
-          "type": "button",
-          "settings": {
-            "text": "Confirm Now",
-            "url": "",
-            "style": "primary",
-            "font_size": 16
-          }
-        },
-        "button_AaHjEa": {
-          "type": "button",
-          "settings": {
-            "text": "Adjust Time",
-            "url": "",
-            "style": "primary",
-            "font_size": 16
-          }
-        },
-        "text_M4Vdz8": {
-          "type": "text",
-          "settings": {
-            "text": "Can't find your customer code?",
-            "text1": "",
-            "link_text": "View Example",
-            "popup_image_desktop": "shopify://shop_images/1_d93cee34-6fe1-47b1-a1ee-692ea1a9883c.png",
-            "popup_image_mobile": "shopify://shop_images/2_1.png",
-            "font_size": 14
-          }
-        }
-      },
-      "block_order": [
-        "heading_wzFq4U",
-        "subheading_QWVgWe",
-        "schedule_time_iframe_cpPa9V",
-        "input_xtCkQc",
-        "button_gL8fMW",
-        "button_AaHjEa",
-        "text_M4Vdz8"
-      ],
-      "name": "Delivery Confirm",
+    "manager_order_section_without_settings_MgtF4G": {
+      "type": "manager-order-section-without-settings",
+      "name": "Manager Order",
       "settings": {
         "background_color": "#f1ece2",
         "mobile_background_color": "#f1ece2",
-        "padding_top": 80,
-        "padding_bottom": 80,
-        "mobile_padding_top": 68,
-        "mobile_padding_bottom": 68
-      }
-    },
-    "manager_order_section_hXjwYN": {
-      "type": "manager-order-section",
-      "blocks": {
-        "heading_b97YVF": {
-          "type": "heading",
-          "settings": {
-            "heading": "Track Your Delivery"
-          }
-        },
-        "subheading_qncypC": {
-          "type": "subheading",
-          "settings": {
-            "subheading": "On the day of your furniture delivery, enter your information below to track the location of your delivery truck and estimated time of arrival."
-          }
-        },
-        "track_iframe_zeHH8a": {
-          "type": "track_iframe",
-          "settings": {}
-        },
-        "input_MR4dy6": {
-          "type": "input",
-          "disabled": true,
-          "settings": {
-            "placeholder": "Enter Customer Code/Phone",
-            "font_size": 16
-          }
-        },
-        "button_grYiBU": {
-          "type": "button",
-          "settings": {
-            "text": "Track Now",
-            "url": "",
-            "style": "primary",
-            "font_size": 16
-          }
-        },
-        "text_tLrrgQ": {
-          "type": "text",
-          "settings": {
-            "text": "",
-            "text1": "For more information, TEXT customer service at 866-466-7435.",
-            "link_text": "",
-            "font_size": 14
-          }
-        }
-      },
-      "block_order": [
-        "heading_b97YVF",
-        "subheading_qncypC",
-        "track_iframe_zeHH8a",
-        "input_MR4dy6",
-        "button_grYiBU",
-        "text_tLrrgQ"
-      ],
-      "name": "Delivery Confirm",
-      "settings": {
-        "background_color": "#f1ece2",
-        "mobile_background_color": "#f1ece2",
-        "padding_top": 80,
-        "padding_bottom": 80,
-        "mobile_padding_top": 68,
-        "mobile_padding_bottom": 68
+        "mobile_padding_top": 80,
+        "mobile_padding_bottom": 80
       }
     }
   },
   "order": [
     "main",
     "widget_breadcrumb_Q3kHjx",
-    "manager_order_section_LyCNtG",
-    "manager_order_section_hXjwYN"
+    "manager_order_section_without_settings_MgtF4G"
   ]
 }
