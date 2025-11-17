@@ -23,7 +23,7 @@
       "name": "Image banner(easy)",
       "settings": {
         "link_to_sub_nav": "TEMPUR Adapt® Collection",
-        "image": "shopify://shop_images/Tempur-Pedic_Banner.png",
+        "image": "shopify://shop_images/43041-01-TEM_MOR_Furniture_BFE_HP_Banners_1800x750_A_02.jpg",
         "full_width": false,
         "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
@@ -625,6 +625,18 @@
         "description_qG6RGN"
       ],
       "settings": {}
+    },
+    "widget_collection_banner_Et39DF": {
+      "type": "widget-collection-banner",
+      "name": "Collection Banner",
+      "settings": {
+        "title": "",
+        "title_font_size": 40,
+        "description": "",
+        "content_position": "middle",
+        "text_color": "#FFFFFC",
+        "show_title_wrapper": false
+      }
     }
   },
   "order": [
@@ -642,6 +654,7 @@
     "brand_tempur_pedic_difference_dLwWTr",
     "brand_review_slider_7gaFGE",
     "brand_tempur_mattress_awards_wHNDTW",
-    "brand_description_TPQ3Hr"
+    "brand_description_TPQ3Hr",
+    "widget_collection_banner_Et39DF"
   ]
 }
