@@ -53,7 +53,7 @@
             <div class="swiper-slide">
               {% assign card_product = section.settings.collection.products.first %}
               {% if section.settings.product_card_style == 'style1' %}
-                {% render 'more-in-collection-card', product: card_product, open_modal: false %}
+                {% render 'more-in-collection-card', product: card_product, open_modal: true %}
               {% else %}
                 {% render 'product-card-style2', product: card_product, open_modal: false %}
               {% endif %}
