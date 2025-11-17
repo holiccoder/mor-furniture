@@ -144,9 +144,10 @@
       ],
       "name": "Mlily Product Cards",
       "settings": {
-        "title": "Featuring our latest cool",
-        "sub_title": "Featuring our latest cool",
-        "button_background": "#0066CC"
+        "title": "Shop Sleepmor Favorites",
+        "sub_title": "",
+        "background_image": "shopify://shop_images/Playa_Black_Swatch_370127512.jpg",
+        "button_background": "#5a6e72"
       }
     },
     "main": {
