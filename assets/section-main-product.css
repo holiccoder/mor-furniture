@@ -750,7 +750,8 @@ pickup-availability {
   background: #F3F3F3;
   width: 59px;
   height: 59px;
-  display: flex;
+  /* display: flex; */
+  display: none !important;
   justify-content: center;
   align-items: center;
   border-radius: 4px;
