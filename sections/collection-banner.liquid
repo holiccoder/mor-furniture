@@ -69,6 +69,15 @@
     font-weight: 600;
     text-decoration: none;
   }
+  .collection-banner__link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    display: block !important;
+  }
   @media screen and (max-width: 768px) {
       .collection-banner {
           border-radius: 0px;
@@ -145,6 +154,10 @@
       | image_tag: class: 'collection-banner__image medium:hide', sizes: '100vw', widths: '375, 550, 750'
     }}
   {% endif %}
+
+  {% if section.settings.banner_link %}
+    <a href="{{ section.settings.banner_link }}" class="collection-banner__link"></a>
+  {% endif %}
 </div>
 
 {% schema %}
@@ -167,6 +180,11 @@
       "type": "image_picker",
       "id": "image_mobile",
       "label": "Mobile Image"
+    },
+    {
+      "type": "url",
+      "id": "banner_link",
+      "label": "Banner Link"
     },
     {
       "type": "range",
