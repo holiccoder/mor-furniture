@@ -247,7 +247,7 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://collections/living-room",
+        "button_url": "shopify://collections/bedroom",
         "link_position": "bottom"
       }
     },
