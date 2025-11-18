@@ -117,7 +117,8 @@ footer-menu {
 }
 
 product-collect {
-  display: inline-block;
+  /* display: inline-block; */
+  display: none !important;
   font-size: 0px;
   cursor: pointer;
 
