@@ -4,6 +4,21 @@
     flex-wrap: wrap;
     gap: 2.7rem;
   }
+  .collection-category__grid.small\:hide {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2.7rem;
+  }
+  .collection-category__grid.small\:hide  .collection-category__item-image {
+    width: 100%;
+    height: unset;
+    padding-top: 100%;
+  }
+  @media screen and (min-width: 769px) and (max-width: 1200px) {
+    .collection-category__grid.small\:hide {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
   .collection-category__grid.justify-center {
     justify-content: center;
   }
