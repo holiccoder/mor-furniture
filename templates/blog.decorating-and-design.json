@@ -13,7 +13,7 @@
       "type": "blog-banner",
       "name": "Blog Banner",
       "settings": {
-        "blog_banner_image": "shopify://shop_images/Bedroom_Banner_Desktop.png",
+        "blog_banner_image": "shopify://shop_images/category_2_top_banner.jpg",
         "blog_banner_title": "Decorating and Design",
         "blog_banner_subtitle": "Designing Homes That Feel as Good as They Look"
       }
