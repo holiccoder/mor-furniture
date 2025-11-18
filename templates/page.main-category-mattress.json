@@ -137,6 +137,7 @@
         "full_width": true,
         "image": "shopify://shop_images/bedroom_desktopbanner_2.jpg",
         "image_mobile": "shopify://shop_images/mattresses_banner_mobile.jpg",
+        "banner_link": "",
         "pc_height": 465,
         "mobile_height": 300,
         "show_overlay": true,
@@ -459,6 +460,7 @@
         "full_width": false,
         "image": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
         "image_mobile": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
+        "banner_link": "",
         "pc_height": 320,
         "mobile_height": 540,
         "show_overlay": false,
@@ -660,6 +662,7 @@
         "full_width": false,
         "image": "shopify://shop_images/MattressBanner_Desktop.jpg",
         "image_mobile": "shopify://shop_images/Boyington_2_Power_Sofa_in_Black_Styled_Angled_1.jpg",
+        "banner_link": "",
         "pc_height": 320,
         "mobile_height": 540,
         "show_overlay": true,
@@ -1014,7 +1017,7 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://collections/all",
+        "button_url": "shopify://collections/mattresses",
         "link_position": "bottom"
       }
     },
