@@ -334,7 +334,7 @@
           "type": "button",
           "settings": {
             "button_label": "Shop Custom",
-            "button_link": "shopify://collections/custom-sofas",
+            "button_link": "shopify://collections/custom-furniture",
             "button_style_secondary": false
           }
         }
