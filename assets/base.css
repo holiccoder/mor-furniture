@@ -4690,3 +4690,13 @@ store-price [data-store-original-price-value] {
   border-radius: 4px;
   padding: 10px 15px;
 }
+
+@media screen and (max-width: 768px) {
+  .online-only-badge {
+    font-size: 12px;
+    padding: 6px 8px;
+    top: -10px;
+    left: -6px;
+  }
+  
+}
