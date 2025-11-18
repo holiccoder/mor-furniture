@@ -141,30 +141,38 @@ class StoreLocatorDrawer extends HTMLElement {
   // Sort stores by zipcode geolocation
   async sortStoresByZipcode(zipCode) {
     try {
-      // Use geocoding API to get the latitude and longitude of the zipcode
-      const response = await fetch(`https://api.zippopotam.us/us/${zipCode}`);
+      // Use Google Maps Geocoding API to get the latitude and longitude of the zipcode
+      const apiKey = 'AIzaSyB_h9bBOlHQR88ImOmzdZJk3DuD94ngFZY';
+      const response = await fetch(`https://maps.googleapis.com/maps/api/geocode/json?address=${zipCode}&key=${apiKey}`);
+      
       if (response.ok) {
         const data = await response.json();
-        const userLat = parseFloat(data.places[0].latitude);
-        const userLng = parseFloat(data.places[0].longitude);
         
-        // Calculate the distance from each store to the zipcode location
-        this.allStoresData.forEach(store => {
-          if (store.latitude && store.longitude) {
-            store.distance = this.calcGeoDistance(userLat, userLng, store.latitude, store.longitude);
-          } else {
-            store.distance = null;
-          }
-        });
+        if (data.status === 'OK' && data.results.length > 0) {
+          const location = data.results[0].geometry.location;
+          const userLat = location.lat;
+          const userLng = location.lng;
+          
+          // Calculate the distance from each store to the zipcode location
+          this.allStoresData.forEach(store => {
+            if (store.latitude && store.longitude) {
+              store.distance = this.calcGeoDistance(userLat, userLng, store.latitude, store.longitude);
+            } else {
+              store.distance = null;
+            }
+          });
 
-        // Sort stores by distance
-        this.allStoresData.sort((a, b) => {
-          if (a.distance === null) return 1;
-          if (b.distance === null) return -1;
-          return a.distance - b.distance;
-        });
+          // Sort stores by distance
+          this.allStoresData.sort((a, b) => {
+            if (a.distance === null) return 1;
+            if (b.distance === null) return -1;
+            return a.distance - b.distance;
+          });
+        } else {
+          console.warn('Cannot get zipcode geolocation from Google Maps API:', data.status);
+        }
       } else {
-        console.warn('Cannot get zipcode geolocation, using default sorting');
+        console.warn('Google Maps API request failed:', response.status);
       }
     } catch (error) {
       console.error('Failed to get zipcode geolocation:', error);
