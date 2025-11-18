@@ -1,13 +1,13 @@
 <div class="footer-block__contact-info {{ class }}">
     <h2 class="small:hide">Contact Us</h2>
     <div>
-        <div class="sign-up__title">
+        {% comment %} <div class="sign-up__title">
           <img src="{{ 'icon-fly.svg' | asset_url }}" alt="fly icon" 
             class="sign-up__icon medium:hide large:hide" width="24" height="24"
           />
           <span>{{ block.settings.subscription_text }}</span>
-        </div>
-        {% form 'customer', class: 'newsletter-form' %}
+        </div> {% endcomment %}
+        {% comment %} {% form 'customer', class: 'newsletter-form' %}
             <input type="hidden" name="contact[tags]" value="newsletter">
             <div class="newsletter-form__field-wrapper">
               <div class="field">
@@ -73,7 +73,9 @@
                 {{- 'newsletter.success' | t }}
               </h3>
             {%- endif -%}
-          {% endform %}
+          {% endform %} {% endcomment %}
+
+          <div class="klaviyo-form-VkaQnJ"></div>
     </div>
 
     {%- if block.settings.show_social -%}
