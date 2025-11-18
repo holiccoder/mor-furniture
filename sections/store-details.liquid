@@ -107,24 +107,49 @@
 
                     <div class="store-details__hours">
                         <div id="store-hours-json" data-json="{{ store['hours'] | escape }}">
-                            <h3>Store Hours</h3>
-                            <div class="store-hours"></div>
-                            <h3>Holiday Hours</h3>
-                            <div class="holiday-hours"></div>
+                            <div class="store-hours-container">
+                                <h3>Store Hours</h3>
+                                <div class="store-hours"></div>
+                            </div>
+                            <div class="holiday-hours-container">
+                                <h3>Holiday Hours</h3>
+                                <div class="holiday-hours"></div>
+                            </div>
+                            <div class="pickup-hours-container">
+                                <h3>Pickup hours</h3>
+                                <div class="pickup-hours"></div>
+                            </div>
                         </div>
                         <script>
                         const el = document.getElementById('store-hours-json');
                         const hoursContainer = el.querySelector('.store-hours');
                         const holidayContainer = el.querySelector('.holiday-hours');
+                        const pickupContainer = el.querySelector('.pickup-hours');
                         try {
                             const hours = JSON.parse(el.dataset.json.replaceAll(/&quot;/g,'"'));
 
-                            for(const day in hours.StoreHours) {
-                                hoursContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.StoreHours[day]}</div>`);
+                            if (!hours.StoreHours || Object.keys(hours.StoreHours).length === 0) {
+                                hoursContainer.parentElement.style.display = 'none';
+                            } else {
+                                for(const day in hours.StoreHours) {
+                                    hoursContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.StoreHours[day]}</div>`);
+                                }
                             }
 
-                            for(const day in hours.HolidayHours) {
-                                holidayContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.HolidayHours[day]}</div>`);
+                            if (!hours.HolidayHours || hours.HolidayHours.length === 0) {
+                                holidayContainer.parentElement.style.display = 'none';
+                            } else {
+                                for(const day in hours.HolidayHours) {
+                                    holidayContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.HolidayHours[day]}</div>`);
+                                }
+                            }
+
+                            if (!hours.PickupHours || Object.keys(hours.PickupHours).length === 0) {
+                                pickupContainer.parentElement.style.display = 'none';
+                            } else {
+                                for(const day in hours.PickupHours) {
+                                    pickupContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.PickupHours[day]}</div>`);
+                                }
                             }
 
                         } catch(e) {
