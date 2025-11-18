@@ -594,6 +594,16 @@ body {
     {% if template.name == 'product' or template.name == 'collection' %}
       <script src="https://js.squarecdn.com/square-marketplace.js" async></script>
     {% endif %}
+
+    <style>
+      .onetrust-pc-dark-filter {
+        background: transparent !important;
+        pointer-events: none !important;
+        position: static !important;
+        width: auto !important;
+        height: auto !important;
+      }
+    </style>
   </head>
 
   <body class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %} {{ page.handle }}">
