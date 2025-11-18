@@ -103,6 +103,11 @@
   .finance-table-details.active {
     display: block;
   }
+
+    .finance-table th:not(:first-child):not(:last-child),
+    .finance-table td:not(:first-child):not(:last-child) {
+      display: none;
+    }
   @media screen and (max-width: 768px) {
     .finance-table-title {
         font-size: 22px;
@@ -115,10 +120,6 @@
     .finance-table th,
     .finance-table td {
         font-size: 14px;
-    }
-    .finance-table th:not(:first-child):not(:last-child),
-    .finance-table td:not(:first-child):not(:last-child) {
-      display: none;
     }
   }
 {% endstyle %}
