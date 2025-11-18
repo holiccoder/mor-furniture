@@ -154,6 +154,7 @@
 }
 .store-details-menu__item {
     display: flex;
+    text-align: center;
     justify-content: center;
     align-items: center;
     box-shadow: 0 0 8px 2px #d3d3d3;
