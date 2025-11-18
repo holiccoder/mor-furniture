@@ -14,8 +14,8 @@
       "name": "Blog Banner",
       "settings": {
         "blog_banner_image": "shopify://shop_images/Bedroom_Banner_Desktop.png",
-        "blog_banner_title": "Mor Furniture Blog",
-        "blog_banner_subtitle": "From design to buying tips, Mor Furniture help you design, decorate, clean,and maximize functionality in every room."
+        "blog_banner_title": "Desinger Series",
+        "blog_banner_subtitle": "Exploring the Artistry Behind Elevated Interiors"
       }
     },
     "lasted_blogs_NtM4dn": {
@@ -54,6 +54,7 @@
         "blog_c6byq3",
         "blog_UWNKJU"
       ],
+      "disabled": true,
       "name": "Latest Blogs",
       "settings": {
         "title": "Our Lasted Blogs"
@@ -61,6 +62,7 @@
     },
     "featured_blog_hNchg4": {
       "type": "featured-blog",
+      "disabled": true,
       "name": "Buying Guides",
       "settings": {
         "blog": "buying-guides",
@@ -79,6 +81,7 @@
     },
     "featured_blog_dKfHzm": {
       "type": "featured-blog",
+      "disabled": true,
       "name": "Decorating & Design",
       "settings": {
         "blog": "decorating-design",
@@ -115,6 +118,7 @@
     },
     "featured_blog_yabdLy": {
       "type": "featured-blog",
+      "disabled": true,
       "name": "Furniture Care & Maintenance",
       "settings": {
         "blog": "furniture-care-maintenance",
