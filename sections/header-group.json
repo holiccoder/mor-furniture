@@ -109,17 +109,6 @@
         "padding_bottom": 0
       }
     },
-    "image_banner_easy_AMyKgQ": {
-      "type": "image-banner-easy",
-      "name": "Image banner(easy)",
-      "settings": {
-        "link_to_sub_nav": "",
-        "full_width": true,
-        "desktop_content_position": "middle-center",
-        "desktop_content_alignment": "center",
-        "color_scheme": ""
-      }
-    },
     "widget_header_collection_mn9a3R": {
       "type": "widget-header-collection",
       "blocks": {
@@ -197,7 +186,6 @@
   "order": [
     "announcement-bar",
     "header",
-    "image_banner_easy_AMyKgQ",
     "widget_header_collection_mn9a3R"
   ]
 }
