@@ -3321,7 +3321,7 @@ class StorePrice extends HTMLElement {
     if (currentStorePrice) {
       if (currentStorePrice.onSale === 'Y') {
         res.finalPrice = this.formatPrice(currentStorePrice.webPrice);
-        res.comparedPrice = this.formatPrice(currentStorePrice.originalPrice);
+        res.comparedPrice = this.formatPrice(currentStorePrice.regionPrice);
       } else {
         res.finalPrice = this.formatPrice(currentStorePrice.regionPrice);
       }
