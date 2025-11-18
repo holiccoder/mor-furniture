@@ -14,49 +14,8 @@
       "name": "Blog Banner",
       "settings": {
         "blog_banner_image": "shopify://shop_images/Bedroom_Banner_Desktop.png",
-        "blog_banner_title": "Mor Furniture Blog",
-        "blog_banner_subtitle": "From design to buying tips, Mor Furniture help you design, decorate, clean,and maximize functionality in every room."
-      }
-    },
-    "lasted_blogs_NtM4dn": {
-      "type": "lasted-blogs",
-      "blocks": {
-        "blog_WHwbpY": {
-          "type": "blog",
-          "settings": {
-            "article": "designer-series/saylor-styles-mor",
-            "article_image": "shopify://shop_images/Blog_Banner.jpg",
-            "subtitle": "",
-            "tag": ""
-          }
-        },
-        "blog_c6byq3": {
-          "type": "blog",
-          "settings": {
-            "article": "buying-guides/counter-height-vs-bar-height-explained",
-            "article_image": "shopify://shop_images/Stone_Stools_in_Light_Gray_Slat_Angled.jpg",
-            "subtitle": "",
-            "tag": ""
-          }
-        },
-        "blog_UWNKJU": {
-          "type": "blog",
-          "settings": {
-            "article": "decorating-design/placing-mirrors-over-beds-pros-cons",
-            "article_image": "shopify://shop_images/mirror-over-bed.jpg",
-            "subtitle": "Progressively incentivize cooperative systems through technically sound functionalities. The credibly productivate seamless data.",
-            "tag": ""
-          }
-        }
-      },
-      "block_order": [
-        "blog_WHwbpY",
-        "blog_c6byq3",
-        "blog_UWNKJU"
-      ],
-      "name": "Latest Blogs",
-      "settings": {
-        "title": "Our Lasted Blogs"
+        "blog_banner_title": "Buying Guides",
+        "blog_banner_subtitle": ""
       }
     },
     "featured_blog_hNchg4": {
@@ -68,7 +27,7 @@
         "heading": "Buying Guides",
         "heading_size": "h2",
         "columns_desktop": 4,
-        "show_view_all": true,
+        "show_view_all": false,
         "show_image": true,
         "show_date": false,
         "show_author": false,
@@ -79,6 +38,7 @@
     },
     "featured_blog_dKfHzm": {
       "type": "featured-blog",
+      "disabled": true,
       "name": "Decorating & Design",
       "settings": {
         "blog": "decorating-design",
@@ -97,6 +57,7 @@
     },
     "featured_blog_9F48Ph": {
       "type": "featured-blog",
+      "disabled": true,
       "name": "Designer Series",
       "settings": {
         "blog": "designer-series",
@@ -115,6 +76,7 @@
     },
     "featured_blog_yabdLy": {
       "type": "featured-blog",
+      "disabled": true,
       "name": "Furniture Care & Maintenance",
       "settings": {
         "blog": "furniture-care-maintenance",
@@ -147,7 +109,6 @@
   },
   "order": [
     "blog_banner_k79aUM",
-    "lasted_blogs_NtM4dn",
     "featured_blog_hNchg4",
     "featured_blog_dKfHzm",
     "featured_blog_9F48Ph",
