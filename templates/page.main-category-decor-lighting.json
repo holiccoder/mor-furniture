@@ -208,6 +208,7 @@
         "full_width": true,
         "image": "shopify://shop_images/decor_lightingbanner.jpg",
         "image_mobile": "shopify://shop_images/decor_lightingbanner.jpg",
+        "banner_link": "",
         "pc_height": 565,
         "mobile_height": 300,
         "show_overlay": true,
@@ -451,6 +452,7 @@
         "full_width": false,
         "image": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
         "image_mobile": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
+        "banner_link": "",
         "pc_height": 320,
         "mobile_height": 540,
         "show_overlay": false,
@@ -651,6 +653,7 @@
         "full_width": false,
         "image": "shopify://shop_images/Mariana_Tbl_8_Chrs_Vintage_Mocha_Styled_1.jpg",
         "image_mobile": "shopify://shop_images/f3288dd62b626b3f8b594539141d88db1dc19a20_1.png",
+        "banner_link": "",
         "pc_height": 320,
         "mobile_height": 540,
         "show_overlay": true,
@@ -1077,7 +1080,7 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://collections/all",
+        "button_url": "shopify://collections/accents",
         "link_position": "bottom"
       }
     },
