@@ -128,8 +128,49 @@ class StoreLocatorDrawer extends HTMLElement {
       const zipCodeInput = document.querySelector('.store-locator-side__search input');
       const zipCode = zipCodeInput.value.trim();
       this.filterParams.zipcode = zipCode;
-      this.filterStores();
+      
+      // If a zipcode is entered, get geolocation by zipcode and sort stores
+      if (zipCode) {
+        this.sortStoresByZipcode(zipCode);
+      } else {
+        this.filterStores();
+      }
     });
+  }
+
+  // Sort stores by zipcode geolocation
+  async sortStoresByZipcode(zipCode) {
+    try {
+      // Use geocoding API to get the latitude and longitude of the zipcode
+      const response = await fetch(`https://api.zippopotam.us/us/${zipCode}`);
+      if (response.ok) {
+        const data = await response.json();
+        const userLat = parseFloat(data.places[0].latitude);
+        const userLng = parseFloat(data.places[0].longitude);
+        
+        // Calculate the distance from each store to the zipcode location
+        this.allStoresData.forEach(store => {
+          if (store.latitude && store.longitude) {
+            store.distance = this.calcGeoDistance(userLat, userLng, store.latitude, store.longitude);
+          } else {
+            store.distance = null;
+          }
+        });
+
+        // Sort stores by distance
+        this.allStoresData.sort((a, b) => {
+          if (a.distance === null) return 1;
+          if (b.distance === null) return -1;
+          return a.distance - b.distance;
+        });
+      } else {
+        console.warn('Cannot get zipcode geolocation, using default sorting');
+      }
+    } catch (error) {
+      console.error('Failed to get zipcode geolocation:', error);
+    } finally {
+      this.filterStores();
+    }
   }
 
   bindDrawerEvent() {
@@ -246,7 +287,7 @@ class StoreLocatorDrawer extends HTMLElement {
     // Simulate loading
     setTimeout(() => {
       this.filteredStores = this.allStoresData.filter(store => {
-        const zipcode = store['zip-cd'].toString();
+        // const zipcode = store['zip-cd'].toString();
         const matchFeatures = this.filterParams.features.length === 0 
           || this.filterParams.features.some(feature => {
             if (feature === 'Showroom') {
@@ -258,7 +299,8 @@ class StoreLocatorDrawer extends HTMLElement {
             return store['store-name'] && store['store-name'].toLowerCase().includes(feature.toLowerCase());
           });
         const matchLocations = this.filterParams.locations.length === 0 || this.filterParams.locations.includes(store.st);
-        const matchZipcode = this.filterParams.zipcode === '' || zipcode.match(this.filterParams.zipcode);
+        // const matchZipcode = this.filterParams.zipcode === '' || zipcode.match(this.filterParams.zipcode);
+        const matchZipcode = true
 
         return matchFeatures && matchLocations && matchZipcode;
       });

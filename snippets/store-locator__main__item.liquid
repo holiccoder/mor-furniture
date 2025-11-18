@@ -5,9 +5,8 @@
 
     <div class="store-locator-main__item--header flex justify-between align-center">
         <h2 class="store-name">{{ store['store-name'] }}</h2>
-        {% if store.distance != blank %}
-            <div class="store-distance">{{ store.distance }} miles</div>
-        {% endif %}
+        <div class="store-distance">{{ store.distance }} miles</div>
+        
     </div>
     <div class="flex justify-between store-locator-main__item--body">
         <div class="store-info">
