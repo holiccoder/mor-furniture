@@ -527,5 +527,10 @@
         }
       }
     }
+  },
+  "platform_customizations": {
+    "custom_css": [
+      "/* OneTrust overlay fix */.onetrust-pc-dark-filter {background: transparent !important; pointer-events: none !important; position: static !important; width: auto !important; height: auto !important;}"
+    ]
   }
 }
