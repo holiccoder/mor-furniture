@@ -208,6 +208,7 @@
         "full_width": true,
         "image": "shopify://shop_images/bedroom_desktopbanner.jpg",
         "image_mobile": "shopify://shop_images/bedroom_mobile_1.jpg",
+        "banner_link": "",
         "pc_height": 465,
         "mobile_height": 300,
         "show_overlay": true,
@@ -547,8 +548,7 @@
         "item_QVkAhY",
         "item_nQCfMT"
       ],
-      "disabled": true,
-      "name": "Limited time sales",
+      "name": "Beds with a Purpose",
       "settings": {
         "heading": "Beds with a Purpose",
         "color_scheme": ""
@@ -815,6 +815,7 @@
         "full_width": false,
         "image": "shopify://shop_images/Easton_Uph_Bed_Styled_1.jpg",
         "image_mobile": "shopify://shop_images/Boyington_2_Power_Sofa_in_Black_Styled_Angled_1.jpg",
+        "banner_link": "",
         "pc_height": 320,
         "mobile_height": 540,
         "show_overlay": true,
