@@ -303,6 +303,7 @@
         "item_finRGP",
         "item_dwKznf"
       ],
+      "disabled": true,
       "name": "Recommendation products",
       "settings": {
         "heading": "You May Also Like",
