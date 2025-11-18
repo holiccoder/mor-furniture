@@ -673,7 +673,7 @@
           "settings": {
             "image": "shopify://shop_images/Vector_Stroke.svg",
             "title": "Mor Credit",
-            "text": "<p>Get a decision in seconds with no impact </p><p>to your credit score.<br/></p>",
+            "text": "<p>Get a decision in seconds with no impact to your credit score<br/></p>",
             "link_label": "Apply Now",
             "link": "shopify://pages/finance"
           }
@@ -693,7 +693,7 @@
           "settings": {
             "image": "shopify://shop_images/Vector_Stroke_3.svg",
             "title": "Furniture Protection",
-            "text": "<p>Life happens. Protect your investment<br/>with SafeGuard<br/></p>",
+            "text": "<p>Life happens. Protect your investment with SafeGuard<br/></p>",
             "link_label": "See What's Covered",
             "link": "shopify://pages/safeguard"
           }
@@ -703,7 +703,7 @@
           "settings": {
             "image": "shopify://shop_images/Vector_Stroke_2.svg",
             "title": "Customer Service",
-            "text": "<p>In-house design professionals turn your<br/>house into your dream home</p>",
+            "text": "<p>In-house design professionals turn your house into your dream home</p>",
             "link_label": "Contact Us",
             "link": "shopify://pages/connect"
           }
