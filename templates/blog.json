@@ -68,7 +68,7 @@
         "heading": "Buying Guides",
         "heading_size": "h2",
         "columns_desktop": 4,
-        "show_view_all": false,
+        "show_view_all": true,
         "show_image": true,
         "show_date": false,
         "show_author": false,
