@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
@@ -20,7 +21,9 @@
     "careers_page_cFCRXM": {
       "type": "careers-page",
       "name": "Careers Page",
-      "settings": {}
+      "settings": {
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/All/d79413f7-2bd7-4ba8-b89a-5fe8f55b8a20/Mor-Furniture-For-Less-Inc"
+      }
     }
   },
   "order": [
