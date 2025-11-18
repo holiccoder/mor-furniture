@@ -247,7 +247,7 @@
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://collections/office-entertainment",
+        "button_url": "shopify://collections/accents",
         "link_position": "bottom"
       }
     },
