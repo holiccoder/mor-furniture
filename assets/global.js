@@ -3261,6 +3261,11 @@ class RecentlyViewedProducts extends HTMLElement {
     const productTemplate = this.querySelector('template.recently-viewed--item-template');
     if (!productTemplate) return;
 
+    if (this.recentlyViewedProducts.length === 0) {
+      // hide the section if no products
+      this.closest('.shopify-section').style.display = 'none';
+      return
+    }
     this.recentlyViewedProducts.forEach(product => {
         const productElement = productTemplate.content.cloneNode(true);
         const productLink = `/products/${product.handle}`;
