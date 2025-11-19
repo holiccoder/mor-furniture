@@ -57,7 +57,7 @@
         "nav_DFdJ8n": {
           "type": "nav",
           "settings": {
-            "nav_id": "",
+            "nav_id": "Shipping& Delivery",
             "nav_title": "Shipping& Delivery",
             "nav_icon": "shopify://shop_images/Vector_Stroke_a23fee48-0176-4782-b0a9-a5c1e66bc62b.png"
           }
@@ -527,7 +527,7 @@
       "settings": {
         "link_to_sub_nav": "",
         "link_to_tab": "",
-        "faq_nav_id": "",
+        "faq_nav_id": "Shipping& Delivery",
         "caption": "",
         "heading": "Delivery and Pick-up",
         "heading_size": "h1",
