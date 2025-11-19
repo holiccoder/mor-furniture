@@ -57,7 +57,7 @@
         "nav_DFdJ8n": {
           "type": "nav",
           "settings": {
-            "nav_id": "Delivery",
+            "nav_id": "shipping-delivery",
             "nav_title": "Shipping& Delivery",
             "nav_icon": "shopify://shop_images/Vector_Stroke_a23fee48-0176-4782-b0a9-a5c1e66bc62b.png"
           }
@@ -288,6 +288,15 @@
             "row_content": "<p>· Yes you can! You must notify Mor Furniture within 48 hours of receiving your item(s) to begin the exchange process.  Beyond the initial 48 hours Mor will not accommodate an exchange. </p><p>· If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p><p>· If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p>",
             "page": ""
           }
+        },
+        "collapsible_row_8mRahC": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
         }
       },
       "block_order": [
@@ -301,7 +310,8 @@
         "collapsible_row_cDF6eH",
         "collapsible_row_Bm63Rr",
         "collapsible_row_VdHagM",
-        "collapsible_row_FYtaTH"
+        "collapsible_row_FYtaTH",
+        "collapsible_row_8mRahC"
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
@@ -527,7 +537,7 @@
       "settings": {
         "link_to_sub_nav": "",
         "link_to_tab": "",
-        "faq_nav_id": "Delivery",
+        "faq_nav_id": "shipping-delivery",
         "caption": "",
         "heading": "Delivery and Pick-up",
         "heading_size": "h1",
