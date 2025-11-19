@@ -104,7 +104,15 @@
                         <p class="caption-with-letter-spacing">{{ item.product.vendor }}</p>
                       {%- endif -%}
 
-                      <a href="{{ item.url }}" class="cart-item__name h4 break">{{ item.product.title | escape }}</a>
+                      {% liquid
+                        assign tag = 'a'
+                        assign product_handle = item.product.handle
+                        #safeguard-protection-plan
+                        if product_handle == 'safeguard-protection-plan'
+                          assign tag = 'span'
+                        endif
+                      %}
+                      <{{ tag }} href="{{ item.url }}" class="cart-item__name h4 break">{{ item.product.title | escape }}</{{ tag }}>
 
                       {% liquid
                         assign store_price_info = item.variant.metafields.custom.location_info.value[store_code]
