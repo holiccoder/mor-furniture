@@ -75,7 +75,7 @@
       "type": "main-collection-product-grid_new1",
       "name": "Intermediate Collection",
       "settings": {
-        "products_per_page": 18,
+        "products_per_page": 48,
         "columns_desktop": 4,
         "columns_mobile": "2",
         "color_scheme": "",
