@@ -5,7 +5,13 @@
         </div>
         <ul>
             {% for block in section.blocks %}
-                <li class="faq-nav-item" data-nav-id="{{ block.settings.nav_id }}">
+                <li class="faq-nav-item"
+                    {% if block.settings.nav_link != blank %}
+                        onclick="location.href='{{ block.settings.nav_link }}';"
+                    {% else %}
+                        data-nav-id="{{ block.settings.nav_id }}"
+                    {% endif %}
+                >
                     <span class="nav-icon-wrapper">
                         <img src="{{ block.settings.nav_icon | img_url: 'master' }}" 
                             alt="{{ block.settings.nav_title }}" 
@@ -43,6 +49,11 @@
                 "id": "nav_title",
                 "label": "Nav Title",
                 "default": "Popular Topics"
+            },{
+                "type": "url",
+                "id": "nav_link",
+                "label": "Nav Link",
+                "info": "If you want to link the nav item, add the URL here. The 'nav id' will be ignored."
             },{
                 "type": "image_picker",
                 "id": "nav_icon",
