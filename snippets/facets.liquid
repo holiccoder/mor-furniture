@@ -48,16 +48,18 @@
               class="facets__wrapper"
             {% endif %}
           >
+            <span class="unx-selected-facet-container"></span>
+            <span class="unx-facet-container"></span>
             {% comment %} {%- if filter_type == 'horizontal' and results.filters != empty -%}
               <h2 class="facets__heading caption-large text-body" id="verticalTitle" tabindex="-1">
                 {{ 'products.facets.filter_by_label' | t }}
               </h2>
             {%- endif -%} {% endcomment %}
             {% comment %} Pills are right below the title for filter type vertical {% endcomment %}
-            {%- if filter_type == 'vertical' -%}
+            {% comment %} {%- if filter_type == 'vertical' -%}
               <div class="active-facets active-facets-desktop">
                 <div class="active-facets-vertical-filter">
-                  {% comment %} {%- unless results.filters == empty -%}
+                  {%- unless results.filters == empty -%}
                     <h2
                       class="facets__heading facets__heading--vertical caption-large text-body"
                       id="verticalTitle"
@@ -65,7 +67,7 @@
                     >
                       {{ 'products.facets.filter_by_label' | t }}
                     </h2>
-                  {%- endunless -%} {% endcomment %}
+                  {%- endunless -%}
                   <facet-remove class="active-facets__button-wrapper">
                     <a href="{{ results_url }}" class="active-facets__button-remove underlined-link">
                       <span>{{ 'products.facets.clear_all' | t }}</span>
@@ -108,7 +110,6 @@
             {%- endif -%}
 
             <script src="{{ 'show-more.js' | asset_url }}" defer="defer"></script>
-            {% comment %} Filters for both horizontal and vertical filter {% endcomment %}
             {%- for filter in results.filters -%}
               {% liquid
                 assign total_active_values = total_active_values | plus: filter.active_values.size
@@ -340,7 +341,7 @@
                     </div>
                   </details>
               {% endcase %}
-            {%- endfor -%}
+            {%- endfor -%} {% endcomment %}
           </div>
           {% comment %} Pills after filtes on filter type horizontal {% endcomment %}
           {%- if filter_type == 'horizontal' -%}
@@ -514,7 +515,9 @@
               id="FacetsWrapperMobile"
               class="mobile-facets__main has-submenu gradient"
             >
-              {%- if enable_filtering -%}
+              <span class="unx-mobile-facet-container"></span>
+              <span class="unx-mobile-sort-container"></span>
+              {% comment %} {%- if enable_filtering -%}
                 {%- for filter in results.filters -%}
                   {% liquid
                     assign presentation = filter.presentation | default: default_presentation
@@ -757,12 +760,12 @@
                     </div>
                   </div>
                 </div>
-              {%- endif -%}
+              {%- endif -%} {% endcomment %}
 
               <div class="mobile-facets__footer">
-                <facet-remove class="mobile-facets__clear-wrapper">
-                  <a href="{{ results_url }}" class="mobile-facets__clear underlined-link">
-                    {{- 'products.facets.clear_all' | t -}}
+                <facet-remove class="mobile-facets__clear-wrapper unbxd-remove-all-btn">
+                  <a href="" class="mobile-facets__clear underlined-link">
+                    Remove all
                   </a>
                 </facet-remove>
                 <button
@@ -770,7 +773,7 @@
                   class="button button--primary"
                   onclick="this.closest('.mobile-facets__wrapper').querySelector('summary').click()"
                 >
-                  {{ 'products.facets.apply' | t }}
+                  Apply
                 </button>
               </div>
             </div>

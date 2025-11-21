@@ -5,7 +5,7 @@
 
 {%- if section.settings.enable_filtering or section.settings.enable_sorting -%}
   {{ 'component-facets.css' | asset_url | stylesheet_tag }}
-  <script src="{{ 'facets.js' | asset_url }}" defer="defer"></script>
+  {% comment %} <script src="{{ 'facets.js' | asset_url }}" defer="defer"></script> {% endcomment %}
 {%- endif -%}
 
 {% if section.settings.image_shape == 'blob' %}
@@ -13,6 +13,8 @@
 {%- endif -%}
 
 <script src="{{ 'main-search.js' | asset_url }}" defer="defer"></script>
+
+ {%- render 'unbxd-search' -%}
 
 <style>
   .template-search__header {
@@ -154,7 +156,7 @@
           <form class="facets-vertical-form" id="FacetSortForm">
             <div class="facet-filters sorting caption">
               <div class="facet-filters__field">
-                <h2 class="facet-filters__label caption-large text-body">
+                {% comment %} <h2 class="facet-filters__label caption-large text-body">
                   <label for="SortBy">{{ 'products.facets.sort_by_label' | t }}</label>
                 </h2>
                 <div class="select">
@@ -179,13 +181,13 @@
                   <span class="svg-wrapper">
                     {{- 'icon-caret.svg' | inline_asset_content -}}
                   </span>
-                </div>
+                </div> {% endcomment %}
               </div>
             </div>
 
             <div class="product-count-vertical light" role="status">
               <h2 class="product-count__text text-body">
-                <span id="ProductCountDesktop">
+                {% comment %} <span id="ProductCountDesktop">
                   {%- if search.results_count -%}
                     {{ 'templates.search.results_with_count' | t: terms: search.terms, count: search.results_count }}
                   {%- elsif search.products_count == search.all_products_count -%}
@@ -196,7 +198,7 @@
                       | t: product_count: search.products_count, count: search.all_products_count
                     }}
                   {%- endif -%}
-                </span>
+                </span> {% endcomment %}
               </h2>
               {%- render 'loading-spinner' -%}
             </div>
@@ -256,7 +258,7 @@
                 class="grid product-grid  grid--{{ section.settings.columns_mobile }}-col-tablet-down grid--{{ section.settings.columns_desktop }}-col-desktop"
                 role="list"
               >
-                {%- assign skip_card_product_styles = false -%}
+                {% comment %} {%- assign skip_card_product_styles = false -%}
                 {%- for item in search.results -%}
                   {% assign lazy_load = false %}
                   {%- if forloop.index > 2 -%}
@@ -317,11 +319,17 @@
                         </div>
                     {%- endcase -%}
                   </li>
-                {%- endfor -%}
+                {%- endfor -%} {% endcomment %}
               </ul>
-              {%- if paginate.pages > 1 -%}
+              {% comment %} {%- if paginate.pages > 1 -%}
                 {% render 'pagination', paginate: paginate %}
-              {%- endif -%}
+              {%- endif -%} {% endcomment %}
+              {{ 'component-pagination.css' | asset_url | stylesheet_tag }}
+              <div class="pagination-wrapper" data-page="">
+                <nav class="pagination" role="navigation" aria-label="">
+                  <ul class="pagination__list list-unstyled" role="list"></ul>
+                </nav>
+              </div>
             </div>
           {%- endif -%}
         </div>

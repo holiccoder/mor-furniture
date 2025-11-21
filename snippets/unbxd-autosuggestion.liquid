@@ -1,0 +1,422 @@
+<link
+  rel="stylesheet"
+  href="https://libraries.unbxdapi.com/unbxdAutosuggest_v1.css"
+>
+<script
+  src="https://code.jquery.com/jquery-3.7.1.min.js"
+></script>
+<script
+  src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.8/handlebars.min.js"
+></script>
+<script
+  src="https://libraries.unbxdapi.com/unbxdAutosuggest_v1.8.js"
+></script>
+
+<style>
+   .predictive-search {
+    display: none !important;
+  }
+  .unbxd-as-extra-right .unbxd-as-sidecontent{
+    display: flex;
+    flex-direction: column;
+  }
+  .unbxd-as-extra-right .unbxd-as-sidecontent,
+  .unbxd-as-extra-right .unbxd-as-maincontent  {
+    padding-bottom: 50px;
+  }
+  .unbxd-as-wrapper ul li.unbxd-as-popular-product-grid {
+    width: 100% !important;
+  }
+  .unbxd-as-popular-product-info {
+    display: grid;
+    grid-template-columns: 5rem 1fr;
+    grid-column-gap: 2rem;
+    grid-template-areas: "product-image product-content";
+    color: inherit !important;
+    text-decoration: none;
+  }
+  .unbxd-as-wrapper ul li{
+    padding: 1rem 2rem;
+  }
+
+  .unbxd-as-header {
+    border-bottom: .1rem solid rgba(43, 43, 43, .08);
+    margin: 0 2rem;
+    padding: 1.5rem 0 .75rem !important;
+    color: rgba(43, 43, 43, .7) !important;
+    font-size: 1rem !important;
+    text-transform: uppercase;
+    letter-spacing: .13rem;
+  }
+  .unbxd-as-extra-right .unbxd-as-sidecontent {
+    border-left: none !important;
+    background-color: unset !important;
+  }
+  .unbxd-as-maincontent .unxViewMoreBtn {
+    display: none !important;
+  }
+  .unxViewMoreBtn {
+    position: absolute;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    border-top: .1rem solid rgba(43, 43, 43, .08);
+  }
+  .unbxd-as-wrapper .unbxd-as-keysuggestion:hover, .unbxd-as-wrapper .unbxd-as-popular-product:hover {
+    text-decoration: underline;
+  }
+  .unbxd-as-wrapper .unbxd-as-header:hover {
+    background-color: unset;
+  }
+  .unbxd-as-wrapper.unbxd-as-wrapper-default.unbxd-as-overall-autosuggest.unbxd-as-extra-right {
+    display: flex;
+  }
+  .unbxd-as-wrapper ul li.unbxd-as-popular-product-grid .unbxd-as-popular-product-name {
+    padding: 0px;
+  }
+  @media only screen and (max-width: 768px) {
+      .unbxd-as-wrapper {
+          width: 100% !important;
+          left: unset !important;
+      }
+      .unbxd-as-wrapper .unbxd-as-maincontent {
+          width: 100% !important;
+      }
+      .unbxd-as-wrapper ul li.unbxd-as-popular-product-grid .unbxd-as-popular-product-image-container img {
+          width: unset !important;
+      }
+      .unbxd-as-wrapper ul li .unbxd-as-popular-product-image-container img {
+          margin: 0 !important;
+          display: unset !important;
+      }
+      .unbxd-as-wrapper .unbxd-as-keysuggestion {
+          font-size: 1.2rem !important;
+      }
+      .unbxd-as-maincontent .unxViewMoreBtn {
+        display: block !important;
+      }
+      .unxViewMoreBtn {
+        position: unset !important;
+        width: unset !important;
+        left: unset !important;
+        bottom: unset !important;
+        border-top: .1rem solid rgba(43, 43, 43, .08);
+      }
+      .unbxd-as-mobile-view {
+        max-height: unset !important;
+      }
+  }
+  @media only screen and (orientation: landscape) {
+  .unbxd-as-wrapper ul.unbxd-as-mobile-view li.unbxd-as-popular-product-grid .unbxd-as-popular-product-info {
+    display: flex;
+  }
+}
+</style>
+
+<script type="text/javascript">
+  (function () {
+    const defaultImageUrl = 'https://libraries.unbxdapi.com/sdk-assets/defaultImage.svg';
+    let isMobile = {
+      Android: function () {
+        return navigator.userAgent.match(/Android/i);
+      },
+      BlackBerry: function () {
+        return navigator.userAgent.match(/BlackBerry/i);
+      },
+      iOS: function () {
+        return navigator.userAgent.match(/iPhone|iPad|iPod/i);
+      },
+      Opera: function () {
+        return navigator.userAgent.match(/Opera Mini/i);
+      },
+      Windows: function () {
+        return navigator.userAgent.match(/IEMobile/i);
+      },
+      any: function () {
+        return isMobile.Android() || isMobile.BlackBerry() || isMobile.iOS() || isMobile.Opera() || isMobile.Windows();
+      },
+    };
+
+    let inputSeacrhEl = '.header__search-wrapper .field .search__input.unx-desktop';
+    let inputSearchBtn = '.header__search-wrapper .field .search__button';
+    let changeASLayoutToMobile = false;
+    if (window.innerWidth <= 768) {
+      changeASLayoutToMobile = true;
+    }
+    if (changeASLayoutToMobile) {
+      inputSeacrhEl = '.header__search-wrapper .field .search__input.unx-mobile';
+    }
+
+    const getUnbxdASConfig = () => {
+      const config = {
+        siteName: 'ss-unbxd-aus-shopify-morfurniture-com811551761318384',
+        APIKey: '9fb669917c94af22dab7c999739128bd',
+        minChars: 1,
+        loadingClass: 'unbxd-as-loading',
+        resultsClass: 'unbxd-as-wrapper unbxd-as-wrapper-default',
+        sideContentOn: 'right',
+        zIndex: 1000000,
+        position: 'absolute',
+        sideContentOn: 'right',
+        cartType: 'separate',
+        sanitizeQueryString: function (q) {
+          return q.trim();
+        },
+        onItemSelect: function (data, original) {
+          window.location = window.location.origin + '/search?q=' + encodeURIComponent(data.value);
+        },
+        theme: '#666666',
+        mobile: {
+          template: '1column',
+          mainTpl: ['promotedSuggestions', 'topQueries', 'keywordSuggestions', 'inFields', 'popularProducts'],
+          popularProducts: {
+            count: 4,
+          },
+        },
+        topQueries: {
+          count: 2,
+          header: '',
+          name: '',
+        },
+        keywordSuggestions: {
+          count: 7,
+          header: '',
+        },
+        promotedSuggestions: {
+          count: 1,
+        },
+        inFields: {
+          count: 0,
+          fields: { categoryPath1: 3 },
+          header: '',
+        },
+        suggestionsHeader: 'Suggestions',
+        popularProducts: {
+          price: true,
+          priceFunctionOrKey: 'price',
+          image: true,
+          imageUrlOrFunction: 'imageUrl',
+          currency: '$',
+          header: 'Products',
+          name: true,
+          nameFunctionOrKey: 'title',
+          view: 'grid',
+          fields: ['doctype', 'autosuggest', 'price', 'imageUrl', 'title', 'productUrl', 'compareAtPrice', 'tags'],
+          tpl: [
+            `<a class="unbxd-as-popular-product-info" href="\{\{_original.productUrl\}\}">
+                    <div class="unbxd-as-popular-product-image-container">
+                    <img
+                        src="\{\{getImageUrl _original\}\}"
+                        alt="\{\{_original.title\}\}"
+                        width="50" height="33"
+                    />
+                    </div>
+                    <div>
+                    <div class="unbxd-as-popular-product-name popular-title">
+                        \{\{_original.title\}\}
+                    </div>
+                    </div>
+                </a>`,
+          ].join(''),
+          viewMore: {
+            enabled: true,
+            tpl: `<div class="unxViewMoreBtn">
+                    <a href="" class="\{\{screenSizeClass\}\} viewMoreResult predictive-search__item predictive-search__item--term link link--text h5 animate-arrow" tabindex="-1" role="option" aria-selected="false">
+                        <span class="search-text"></span>
+                        <span class="svg-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10">
+                            <path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path>
+                        </svg>
+                        </span>
+                    </a>
+                </div>`,
+            redirect: function () {},
+          },
+        },
+        hbsHelpers: function () {
+          Handlebars.registerHelper('screenSizeClass', function () {
+            let className = 'desktop-view-all';
+            if (screen.width <= 768) {
+              className = 'mobile-view-all';
+            }
+            return className;
+          });
+          Handlebars.registerHelper('getImageUrl', function (product) {
+            return product.imageUrl != undefined ? product.imageUrl : defaultImageUrl;
+          });
+          Handlebars.registerHelper('getPriceUI', function (product) {
+            const { price, compareAtPrice, uniqueId, tags } = product;
+            let priceUI;
+            let hidePrice = '';
+            const getNormalPriceHTML = (price, uniqueId) => {
+              return `<span class="visually-hidden">Regular price</span>${currency}${price.toFixed(2)}`;
+            };
+
+            if ((price == 0 || price == undefined) && (compareAtPrice == 0 || compareAtPrice == undefined)) {
+              /* price & compareAtPrice both doesn't exists */
+              priceUI = getNormalPriceHTML(0, uniqueId);
+            } else if ((price == 0 || price == undefined) && compareAtPrice != 0 && compareAtPrice != undefined) {
+              /* price doesn't exists; compareAtPrice exists */
+              priceUI = getNormalPriceHTML(compareAtPrice, uniqueId);
+            } else if ((compareAtPrice == 0 || compareAtPrice == undefined) && price != 0 && price != undefined) {
+              /* compareAtPrice doesn't exists; price exists */
+              priceUI = getNormalPriceHTML(price, uniqueId);
+            } else if (price == compareAtPrice) {
+              /* both prices exists and are equal */
+              priceUI = getNormalPriceHTML(price, uniqueId);
+            } else {
+              /* both prices exists but not equal */
+              priceUI = `<span class="visually-hidden">Sale price</span>${currency}${price.toFixed(2)}
+            <span class="visually-hidden">Regular price</span>
+            <s class="grid-link__sale_price">${currency}${compareAtPrice.toFixed(2)}</s>`;
+            }
+            let unxTags = tags || [];
+            const loginUser = window.CF?.environment?.shopifyCustomer?.tags || [];
+
+            if (loginUser && (loginUser.includes('trade') || loginUser.includes('Trade'))) {
+              hidePrice = priceUI;
+            } else if (unxTags && (unxTags.includes('trade') || unxTags.includes('Trade'))) {
+              hidePrice = '';
+            } else {
+              hidePrice = priceUI;
+            }
+
+            return hidePrice;
+          });
+        },
+        removeDuplicates: true,
+        platform: 'io',
+        hideOnResize: false,
+        removeOnBackButton: false,
+        extraParams: {
+          fallback: true,
+          "keywordSuggestions.sort": "frequency_unbxd_double desc",
+        },
+        searchEndPoint: 'https://search.unbxd.io',
+        onSimpleEnter: function (e) {
+          e.preventDefault();
+          const data = $(this.input).val().trim();
+          if (data.length > 0) {
+            window.location = window.location.origin + '/search?q=' + encodeURIComponent(data);
+          }
+          e.stopPropagation();
+        },
+      };
+
+      if (window.innerWidth < 768 || isMobile.any()) {
+        config.filtered = false;
+        config.template = '1column';
+        config.zIndex = 999999;
+        config.mainTpl = ['promotedSuggestions', 'topQueries', 'keywordSuggestions', 'popularProducts'];
+        config.popularProducts.count = 4;
+        config.popularProducts.rowCount = 2;
+      } else {
+        config.filtered = false;
+        config.template = '2column';
+        config.mainTpl = ['promotedSuggestions', 'topQueries', 'keywordSuggestions'];
+        config.sideTpl = ['popularProducts'];
+        config.popularProducts.count = 4;
+        config.popularProducts.rowCount = 4;
+      }
+
+      return config;
+    };
+
+    const initUnbxdAs = () => {
+      unbxdAutoSuggestFunction(jQuery, Handlebars);
+      const unbxd_as_config = getUnbxdASConfig();
+      $(inputSeacrhEl).unbxdautocomplete(unbxd_as_config);
+    };
+
+    let checkASInterval = setInterval(() => {
+      let searchBar = document.querySelector(inputSeacrhEl);
+      if (searchBar) {
+        clearInterval(checkASInterval);
+        initUnbxdAs();
+        setupMtOb();
+      }
+    }, 100);
+
+    const setupMtOb = () => {
+      const unbxdAsWrapper = document.querySelector('.unbxd-as-wrapper.unbxd-as-overall-autosuggest');
+
+      const unbxdAsMtObConfig = { childList: true, attributes: true };
+      let unbxdAsObserver = new MutationObserver(async function (mutationsList, unbxdAsObserver) {
+        unbxdAsObserver.disconnect();
+        for (let mutation of mutationsList) {
+          if (mutation.type === 'childList') {
+            appendResultMoreHtml();
+            const unbxdAsMainContent = document.querySelector(`.unbxd-as-maincontent`);
+            const unbxdAsSideContent = document.querySelector(`.unbxd-as-sidecontent`);
+
+            if (window.innerWidth <= 1023 || isMobile.any()) {
+              if (unbxdAsMainContent != null) {
+                unbxdAsMainContent.style.setProperty('width', jQuery(inputSeacrhEl).outerWidth() * 1.6 + 'px');
+              }
+            } else {
+              if (unbxdAsMainContent != null && unbxdAsSideContent != null) {
+                unbxdAsMainContent.style.setProperty('width', jQuery(inputSeacrhEl).outerWidth() * 0.5 + 'px');
+
+                unbxdAsSideContent.style.setProperty('width', jQuery(inputSeacrhEl).outerWidth() * 0.8 + 'px');
+              }
+
+              if (!unbxdAsMainContent && unbxdAsSideContent != null) {
+                unbxdAsSideContent.style.setProperty('width', jQuery(inputSeacrhEl).outerWidth() * 0.8 + 'px');
+              }
+
+              if (!unbxdAsSideContent && unbxdAsMainContent != null) {
+                unbxdAsMainContent.style.setProperty('width', jQuery(inputSeacrhEl).outerWidth() + 'px');
+              }
+            }
+          }
+          if (mutation.type === "attributes") {
+                const mainContent = document.querySelector(".unbxd-as-maincontent");
+                const wrapper = document.querySelector(".unbxd-as-wrapper");
+                if (mainContent && wrapper) {
+                    const hasContent = mainContent.children.length > 0;
+                    if (!hasContent) {
+                        wrapper.style.display = "none";
+                    }
+                }
+            }
+        }
+        unbxdAsObserver.observe(unbxdAsWrapper, unbxdAsMtObConfig);
+      });
+      unbxdAsObserver.observe(unbxdAsWrapper, unbxdAsMtObConfig);
+    };
+    function searchInputValue() {
+      let inputElement = document.querySelector(inputSeacrhEl);
+      if (inputElement) {
+        const textFromInput = inputElement.value;
+        window.location.href = `/search?q=${encodeURIComponent(textFromInput)}`;
+      }
+    }
+    document.addEventListener('click', function (event) {
+      let target = event.target;
+      if (target.closest('.unxViewMoreBtn')) {
+        event.preventDefault();
+        event.stopPropagation();
+        searchInputValue();
+      }
+    });
+    const appendResultMoreHtml = () => {
+      let searchQueryContainer = document.querySelector('.unbxd-as-sidecontent .unxViewMoreBtn .search-text');
+      if (changeASLayoutToMobile) {
+        searchQueryContainer = document.querySelector('.unbxd-as-maincontent .unxViewMoreBtn .search-text');
+      }
+      let inputASQuery = document.querySelector(inputSeacrhEl).value;
+      if (searchQueryContainer != null) {
+        searchQueryContainer.innerHTML = `Search for '${inputASQuery}'`;
+      }
+    };
+    document.addEventListener("DOMContentLoaded", () => {
+
+        const searchInput = document.querySelector(inputSeacrhEl);
+        console.log("searchInput", searchInput)
+        searchInput.addEventListener('input', (event) => {
+            const currentValue = event.target.value;
+            event.target.value = currentValue.replace(/[<>]/g, '');
+        });
+    });
+  })();
+</script>

@@ -1,0 +1,959 @@
+<style>
+  .UNX-search-results-block {
+    display: contents;
+  }
+  .facets-vertical-sort .UNX-sort-item {
+    padding: 0.6rem 2.5rem !important;
+  }
+  .pointer-event-none {
+    pointer-events: none;
+  }
+  .UNX-facets-results-block .UNX-facets-item li,
+  .UNX-selected-facet-btn {
+    cursor: pointer;
+  }
+  .UNX-clear-facet,
+  .UNX-facet-clear {
+    all: unset;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  .UNX-change-facet {
+    height: unset !important;
+    white-space: unset !important;
+    padding: 0 !important;
+  }
+  .UNX-facets-item {
+    max-height: unset !important;
+    overflow: hidden !important;
+  }
+  .UNX-view-more {
+    height: unset !important;
+  }
+  .UNX-view-more > li:nth-child(n + 6) {
+    display: none;
+  }
+  .UNX-view-less > li {
+    display: list-item;
+  }
+  .scroll-trigger.animate--fade-in,
+  .scroll-trigger.animate--slide-in {
+    opacity: 1;
+  }
+  .UNX-facet-item-d {
+    margin-top: 5px;
+  }
+</style>
+<script
+  src="https://libraries.unbxdapi.com/sdk-clients/ss-unbxd-aus-shopify-morfurniture-com811551761318384/ua/ua.js"
+  defer="defer"
+></script>
+<script
+  src="https://libraries.unbxdapi.com/search-sdk/v2.1.10/vanillaSearch.min.js"
+  defer="defer"
+></script>
+<script type="text/javascript">
+  (function () {
+   function getCookie(name) {
+  const value = `; ${document.cookie}`;
+  const parts = value.split(`; ${name}=`);
+  if (parts.length === 2) return parts.pop().split(";").shift();
+}
+let regionallyAvailable = getCookie("mor_store_code") || "00";
+
+const facetDisplayNames = {};
+const pageTypeKeys = {
+  search: "SEARCH",
+};
+let isMobileContainer = false;
+let inputSeacrhBarEl = ".header__search-wrapper .field .search__input";
+let inputSearchBarBtn = ".header__search-wrapper .field .search__button";
+if (screen.width < 750) {
+  isMobileContainer = true;
+}
+
+const getUnbxdConfig = (pageType) => {
+  const config = {
+    siteKey: "ss-unbxd-aus-shopify-morfurniture-com811551761318384",
+    apiKey: "9fb669917c94af22dab7c999739128bd",
+    searchBoxEl: document.querySelector(inputSeacrhBarEl),
+    searchButtonEl: document.querySelector(inputSearchBarBtn),
+    variants: {
+      enabled: true,
+      count: 50,
+      attributes: ["v_meta_location_info_pricing_only"],
+      mapping: {
+        metaLocationInfoPrice: "v_meta_location_info_pricing_only",
+      },
+    },
+    products: {
+      productType: pageType,
+      el: document.querySelector(".product-grid"),
+      productAttributes: [
+        "title",
+        "uniqueId",
+        "productUrl",
+        "imageUrl",
+        "price",
+        "variantCount",
+        "variants",
+        "meta_on_sale",
+      ],
+      template: function template(
+        product,
+        idx,
+        swatchUI,
+        productViewType,
+        products
+      ) {
+        const {
+          title,
+          uniqueId,
+          productUrl,
+          imageUrl,
+          price,
+          variantCount,
+          variants,
+          meta_on_sale,
+        } = product;
+        const { productItemClass, defaultImage } = products;
+        const imgUrl =
+          Array.isArray(imageUrl) && imageUrl.length > 0
+            ? imageUrl[0]
+            : defaultImage;
+
+        const productImageSizes = [165, 360, 533, 720, 940, 1066, 1067];
+        let imgSrcSet = `${createImage(imgUrl, title, productImageSizes)}`;
+
+        let metaLocationPrice = variants?.[0]?.metaLocationInfoPrice;
+        let priceToDisplay = "";
+        if (metaLocationPrice) {
+          const pricingData = JSON.parse(metaLocationPrice);
+          const storeCode = getCookie("mor_store_code") || "00";
+          const matchedData = pricingData[storeCode] || null;
+          const { webPrice, storePrice, promPrice, regionPrice, mapPrice } =
+            matchedData;
+          const onSale = meta_on_sale == true;
+
+          if (mapPrice > webPrice) {
+            priceToDisplay = `<span data-store-price-value="">See Price in Cart</span>`;
+          } else if (onSale && webPrice < regionPrice) {
+            priceToDisplay = `<span data-store-price-value="">$${webPrice} </span><span data-store-original-price-value="">$${regionPrice}</span>`;
+          } else if (onSale && webPrice >= regionPrice) {
+            priceToDisplay = `<span data-store-price-value="">$${webPrice}</span>`;
+          } else {
+            priceToDisplay = `<span data-store-price-value="">$${webPrice}</span>`;
+          }
+        }
+
+        return `<li class="grid__item scroll-trigger animate--slide-in scroll-trigger--offscreen ${productItemClass}" data-cascade="" data-id="${uniqueId}" data-prank="${idx}">
+                    <div class="card-wrapper product-card-wrapper underline-links-hover">
+                        <div class="card card--standard card--media" style="--ratio-percent: 76.92307692307693%">
+                            <div class="wishlist-badge">
+                                <product-collect class="wishlist-wrapper" product-id="${uniqueId}">
+                                  <span>
+                                    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 200 200" width="20" height="20">
+                                    <path stroke="#2b2b2b" fill="none" stroke-width="4" d="M142.4,23.4c-18.5,0-34.6,9.4-42.4,23.2c-7.8-13.7-23.9-23.2-42.4-23.2c-28.1,0-44.9,24.2-44.9,47.5
+                                      c0,55.3,81.2,103.1,84.7,105.1c0.8,0.5,1.7,0.7,2.6,0.7c0.9,0,1.8-0.2,2.6-0.7c3.5-2,84.7-49.8,84.7-105.1
+                                      C187.2,47.5,170.5,23.4,142.4,23.4z"></path>
+                                    </svg>
+                                    </span>
+                                      <span><svg viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" width="20" height="20"><path d="M729.068827 119.55798c-94.686523 0-176.905082 48.314379-217.069851 118.640074-40.163745-70.325695-122.382305-118.640074-217.044268-118.640074-143.767358 0-229.665727 123.660414-229.665727 243.219417 0 283.128359 415.870616 527.841803 433.576883 538.126031 4.062526 2.363837 8.584516 3.538593 13.132088 3.538593 4.547573 0 9.070586-1.174756 13.132088-3.538593 17.706267-10.283204 433.576883-254.997672 433.576883-538.126031C958.708971 243.218394 872.811626 119.55798 729.068827 119.55798z" fill="#2b2b2b"></path></svg></span>
+                                </product-collect>
+                            </div>
+                            <div class="card__inner color-scheme-2 gradient ratio" style="--ratio-percent: 76.92307692307693%">
+                                <div class="card__media">
+                                    <div class="media media--transparent media--hover-effect">
+                                        ${imgSrcSet}
+                                    </div>
+                                </div>
+                                <div class="card__content">
+                                    <div class="card__information">
+                                        <h3 class="card__heading">
+                                            <a href="${productUrl}" id="" class="full-unstyled-link" aria-labelledby="">
+                                                ${title}
+                                            </a>
+                                        </h3>
+                                    </div>
+                                    <div class="top left"></div>
+                                </div>
+                            </div>
+                            <div class="card__content">
+                                <div class="card__information">
+                                    <h3 class="card__heading h5" id="">
+                                        <a href="${productUrl}" id="" class="full-unstyled-link" aria-labelledby="">
+                                            ${title}
+                                        </a>
+                                    </h3>
+                                    <div class="card-information">
+                                        <span class="caption-large light"></span>
+                                        <div class="price">
+                                            <div class="price__container">
+                                                <div class="price__regular">
+                                                    <span class="visually-hidden visually-hidden--inline">Regular price</span>
+                                                    <span class="price-item price-item--regular">
+                                                        <store-price data-money-format="$" data-default-price="">
+                                                            ${priceToDisplay}
+                                                        </store-price>
+                                                    </span>
+                                                </div>
+                                                <div class="price__sale">
+                                                    <span class="visually-hidden visually-hidden--inline">Sale price</span>
+                                                    <span class="price-item price-item--sale price-item--last"></span>
+                                                    <span class="visually-hidden visually-hidden--inline">Regular price</span>
+                                                    <span><s class="price-item price-item--regular"> </s></span>
+                                                </div>
+                                                <small class="unit-price caption hidden">
+                                                    <span class="visually-hidden">Unit price</span>
+                                                    <span class="price-item price-item--last">
+                                                        <span></span>
+                                                        <span aria-hidden="true">/</span>
+                                                        <span class="visually-hidden">&nbsp;per&nbsp;</span>
+                                                        <span> </span>
+                                                    </span>
+                                                </small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>`;
+      },
+    },
+    extraParams: {
+      filter: `v_regionallyAvailable_${regionallyAvailable}:"Y"`,
+      fallback: true,
+      "fallback.method": "maxAllowedFilters=1",
+    },
+    sort: {
+      el: document.querySelector(".facet-filters__field"),
+      selectedSortClass: "UNX-selected-sort",
+      sortClass: "UNX-sort-item",
+      options: [
+        {
+          value: "",
+          text: "Relevance",
+        },
+        {
+          value: `maxPrice_${regionallyAvailable} desc`,
+          text: "Price, High to Low",
+        },
+        {
+          value: `minPrice_${regionallyAvailable} asc`,
+          text: "Price, Low to High",
+        },
+      ],
+      action: "change",
+      template: function (selectedSort, sortConfig) {
+        let optionsUI = "";
+        const { options, sortClass, selectedSortClass } = sortConfig;
+        const { UNX_unbxdSorter } = this.testIds;
+        options.forEach((item) => {
+          const { value, text } = item;
+          if (value == selectedSort) {
+            optionsUI += `<option value="${value}" class="${selectedSortClass}" selected>${text}</option>`;
+          } else {
+            optionsUI += `<option value="${value}">${text}</option>`;
+          }
+        });
+        return [
+          `<h2 class="facet-filters__label caption-large text-body">
+                  <label>Sort by:</label>
+                </h2>
+                <div class="select">
+                    <select data-test-id="${UNX_unbxdSorter}" data-action="changeSort" id="unbxdSorter" class="${sortClass} facet-filters__sort select__select caption-large">
+                        ${optionsUI}
+                    </select>
+                    <span class="svg-wrapper">
+                        <svg class="icon icon-caret" viewBox="0 0 10 6">
+                            <path fill="currentColor" fill-rule="evenodd" d="M9.354.646a.5.5 0 0 0-.708 0L5 4.293 1.354.646a.5.5 0 0 0-.708.708l4 4a.5.5 0 0 0 .708 0l4-4a.5.5 0 0 0 0-.708" clip-rule="evenodd"></path>
+                        </svg>
+                    </span>
+                </div>`,
+        ].join("");
+      },
+      htmlAttributes: {
+        class: "UNX-sort-block-lb facet-filters__field",
+      },
+    },
+    spellCheck: {
+      enabled: true,
+      el: document.querySelector(
+        ".product-count-vertical .product-count__text"
+      ),
+      selectorClass: "UNX-suggestion",
+      template: function (query, suggestion, pages) {
+        const { start, productsLn, numberOfProducts } = pages;
+        const { selectorClass } = this.options.spellCheck;
+        const { productType } = this.options;
+        let newQuery = query;
+        if (productType !== "SEARCH") {
+          const catId = this.getCategoryId() || "";
+          const cId = decodeURIComponent(catId).split(">");
+          newQuery = cId[cId.length - 1] || cId[0];
+        }
+        const { UNX_spellCheck } = this.testIds;
+        const noUi = suggestion
+          ? ``
+          : ``;
+        let qUi = ``;
+        let countUi = ``;
+        if (numberOfProducts > 0) {
+          countUi = `<span class="UNX-result-info">${numberOfProducts} results</span>`;
+        }
+        if (pageType == "SEARCH") {
+          document.title = `Search: ${numberOfProducts} results found for "${query}" – Mor Furniture`;
+        }
+        if (pages && newQuery) {
+          qUi = `${countUi}`;
+        }
+        return [`${noUi} ${qUi}`].join("");
+      },
+    },
+    noResults: {
+      el: document.querySelector(".template-search__header p"),
+      template: function template(query) {
+        if (query) {
+          return `<p class="unbxd-no-result">No results found for "${query}". Check the spelling or use a different word or phrase.</p>`;
+        }
+      },
+    },
+    pagesize: {
+      pageSize: 50,
+      options: [50],
+    },
+    pagination: {
+      enabled: true,
+      el: document.querySelector(".pagination-wrapper .pagination__list"),
+
+      template: function (paginationData, pagination) {
+        if (!paginationData) {
+          return ``;
+        }
+        const {
+          currentPage,
+          isNext,
+          isPrev,
+          noOfPages,
+          productsLn,
+          numberOfProducts,
+          rows,
+        } = paginationData;
+
+        const { pageClass, selectedPageClass, pageLimit } = pagination;
+        const { UNX_pageNumber } = this.testIds;
+        if (numberOfProducts <= productsLn) {
+          return ``;
+        }
+
+        let nextBtn = `<li class="">
+                        <a class="pagination__item pagination__item--prev pagination__item-arrow link motion-reduce UNX-next-btn UNX-page-next ${pageClass}" href="javascript:void()" data-page-action="next">
+                          <svg aria-hidden="true" focusable="false" class="icon icon-caret pointer-event-none" viewBox="0 0 10 6">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"></path>
+                          </svg>
+                        </a>
+                      </li>`;
+        let prevBtn = `<li class="">
+                          <a class="pagination__item pagination__item--next pagination__item-arrow link motion-reduce UNX-prev-btn UNX-page-prev ${pageClass}" href="javascript:void()" data-page-action="prev">
+                            <svg aria-hidden="true" focusable="false" class="icon icon-caret pointer-event-none" viewBox="0 0 10 6">
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"></path>
+                            </svg>
+                          </a>
+                        </li>`;
+
+        let pageNumbers = ``;
+        let ellipsis = `<li><span class="pagination__item">…</span></li>`;
+        // Calculate the number of pages to display
+        let pagesToDisplay = noOfPages < pageLimit ? noOfPages : pageLimit;
+        let startPoint = 1;
+        let endPoint = pagesToDisplay;
+        // If current page is towards the end
+        if (noOfPages <= pageLimit) {
+          startPoint = 1;
+          endPoint = noOfPages;
+        } else if (
+          currentPage > Math.floor(pageLimit / 2) &&
+          currentPage + Math.floor(pageLimit / 2) <= noOfPages
+        ) {
+          startPoint = currentPage - Math.floor(pageLimit / 2);
+          endPoint = currentPage + Math.floor(pageLimit / 2);
+        } else if (currentPage + Math.floor(pageLimit / 2) > noOfPages) {
+          startPoint = noOfPages - pageLimit + 2;
+          endPoint = noOfPages;
+        }
+        let counter = 0;
+        for (let i = startPoint; i <= endPoint; i++) {
+          counter++;
+          if (
+            (currentPage === 1 && counter > 3) ||
+            (currentPage === noOfPages && counter < 1)
+          ) {
+            continue;
+          }
+
+          const tId = `${UNX_pageNumber}${i}`;
+          const pageClassSelected = i === currentPage ? selectedPageClass : "";
+          let addHref = ``;
+          if (!pageClassSelected) {
+            addHref = `href="javascript:void()"`;
+          }
+
+          pageNumbers += `<li class=""><a ${addHref} data-test-id="${tId}" data-page-action="paginate" data-page-no="${
+            (i - 1) * rows
+          }" class="pagination__item link UNX-page-button ${pageClass} ${pageClassSelected}">${i}</a></li>`;
+        }
+        if (startPoint > 1) {
+          let firstPageLink = `<li class=""><a href="javascript:void()" data-test-id="${UNX_pageNumber}1" data-page-action="paginate" data-page-no="0" class="pagination__item link UNX-page-button ${pageClass}">1</a></li>`;
+
+          let firstEllipsis = "";
+          if (noOfPages > 5 && currentPage - 3 > 1) {
+            firstEllipsis = ellipsis;
+          }
+          pageNumbers = `${firstPageLink}${firstEllipsis}${pageNumbers}`;
+        }
+        if (endPoint < noOfPages) {
+          let lastPageLink = `<li class=""><a href="javascript:void()" data-test-id="${UNX_pageNumber}${noOfPages}" data-page-action="paginate" data-page-no="${
+            (noOfPages - 1) * rows
+          }" class="pagination__item link UNX-page-button ${pageClass}">${noOfPages}</a></li>`;
+
+          let lastEllipsis = "";
+          if (noOfPages > 5 && currentPage + 3 < noOfPages) {
+            lastEllipsis = ellipsis;
+          }
+          pageNumbers = `${pageNumbers}${lastEllipsis}${lastPageLink}`;
+        }
+
+        if (!isNext) {
+          nextBtn = ``;
+        }
+        if (!isPrev) {
+          prevBtn = ``;
+        }
+        return [prevBtn, pageNumbers, nextBtn].join("");
+      },
+      pageClass: "UNX-page-items",
+      selectedPageClass: "pagination__item--current light",
+      type: "FIXED_PAGINATION",
+      action: "click",
+      pageLimit: 4,
+      htmlAttributes: {
+        class: "UNX-pagination-size-block pagination__list list-unstyled",
+      },
+      tagName: "ul",
+    },
+    facet: {
+      facetsEl: document.querySelector(".unx-facet-container"),
+      actionBtnClass: "UNX-action-item",
+      actionChangeClass: "UNX-action-change",
+      facetTemplate: function (
+        facetObj,
+        children,
+        isExpanded,
+        facetSearchTxt,
+        facet
+      ) {
+        const {
+          displayName,
+          facetName,
+          multiLevelField,
+          facetType,
+          values,
+          isSelected,
+        } = facetObj;
+        const {
+          facetClass,
+          applyMultipleFilters,
+          isCollapsible,
+          isSearchable,
+          searchPlaceHolder,
+          textFacetWrapper,
+          enableViewMore,
+          viewMoreText,
+          viewMoreLimit,
+          applyButtonText,
+          clearButtonText,
+          actionBtnClass,
+          actionChangeClass,
+        } = facet;
+        const { openBtn, closeBtn } = this.cssList;
+        var name = facetObj.displayName;
+        facetDisplayNames[facetObj.facetName] = name;
+        let viewMoreUi = ``;
+        let viewMoreCss = ``;
+        const selected = this.getSelectedFacets()[facetName];
+        const isFtr = selected && selected.length > 0 ? true : false;
+        if (
+          enableViewMore &&
+          facetType === "text" &&
+          values.length > viewMoreLimit
+        ) {
+          viewMoreCss = "UNX-view-more";
+          viewMoreUi = `<div class="UNX-view-more-btn"><button class="${actionBtnClass} button-show-more link underlined-link" data-facet-name="${facetName}" data-action="viewMore" data-id="${viewMoreText[0]}">${viewMoreText[0]}</button></div>`;
+        }
+        let clearUI = ``;
+        let applyBtn = ``;
+        if (isFtr) {
+          clearUI = `<button class="UNX-facet-clear ${facetClass} "data-facet-action="deleteFacet" data-facet-name="${facetName}">${clearButtonText}</button>`;
+        }
+        if (applyMultipleFilters && isFtr) {
+          applyBtn = `<button class="UNX-facet-primary ${facetClass} "data-facet-action="applyFacets" >${applyButtonText}</button>`;
+        }
+        let selectedFacetCount = "";
+        let openAttribute = "";
+        if (isSelected) {
+          selectedFacetCount = `<span class="checkNumber">${selected.length}</span>`;
+          openAttribute = "open";
+        }
+        const openAttributeFirst = isExpanded  ? "open" : "";
+       
+        return [
+          `<details id="" class="facets__disclosure-vertical js-filter" data-index="" ${openAttribute} ${openAttributeFirst}>
+            <summary class="facets__summary caption-large focus-offset" aria-label="" role="button" aria-expanded="" aria-controls="">
+                <div>
+                    <span class="facets__summary-label">${displayName}
+                        <span class="facets__selected ${isSelected ? "" : "hidden"}"> (${selectedFacetCount})</span>
+                    </span>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 10 10">
+                        <path fill="currentColor" fill-rule="evenodd" d="M1 4.51a.5.5 0 0 0 0 1h3.5l.01 3.5a.5.5 0 0 0 1-.01V5.5l3.5-.01a.5.5 0 0 0-.01-1H5.5L5.49.99a.5.5 0 0 0-1 .01v3.5l-3.5.01z" clip-rule="evenodd"></path>
+                    </svg>
+                </div>
+            </summary>
+              <div id="" class="parent-display facets__display-vertical">
+                  <fieldset class="facets-wrap parent-wrap facets-wrap-vertical">
+                      <legend class="visually-hidden">${displayName}</legend>
+                      <ul class="facets-layout facets-layout-list facets-layout-list--text facets__list--vertical list-unstyled ${textFacetWrapper} ${viewMoreCss}" >
+                        ${children}
+                      </ul>
+                  </fieldset>
+                  ${viewMoreUi}
+              </div>
+        </details>`,
+        ].join("");
+      },
+      facetItemTemplate: function (facet, value, facetSearchTxt) {
+        const { facetName, isSelected } = facet;
+        const { name, count, dataId } = value;
+        let { facetClass, selectedFacetClass } = this.options.facet;
+        const { UNX_uFilter } = this.testIds;
+        if (facetSearchTxt && facetSearchTxt.length > 0) {
+          if (name.toUpperCase().indexOf(facetSearchTxt.toUpperCase()) < 0) {
+            facetClass += " UNX-search-hidden";
+          }
+        }
+        let action = "changeFacet";
+        let checkedFacet = "";
+        if (isSelected) {
+          facetClass += ` ${selectedFacetClass}`;
+          action = "deleteFacetValue";
+          checkedFacet = "checked";
+        }
+        return [
+          `<li class=" facets__item UNX-change-facet ${facetClass}" data-test-id="${UNX_uFilter}" data-facet-name="${facetName}" data-facet-action="${action}" data-id="${dataId}">
+                    <label for="" class="facets__label facet-checkbox pointer-event-none">
+                        <input type="checkbox" name="${facetName}" value="${name}" id="" ${checkedFacet}/>
+                        <svg width="16px" height="16px" viewBox="0 0 16 16">
+                            <rect width="16" height="16" fill="none" stroke="currentColor"></rect>
+                        </svg>
+                        <div class="svg-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-checkmark" viewBox="0 0 12 9">
+                                <path fill="currentColor" fill-rule="evenodd" d="M11.35.643a.5.5 0 0 1 .006.707l-6.77 6.886a.5.5 0 0 1-.719-.006L.638 4.845a.5.5 0 1 1 .724-.69l2.872 3.011 6.41-6.517a.5.5 0 0 1 .707-.006z" clip-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <span class="facet-checkbox__text" aria-hidden="true">
+                            <span class="facet-checkbox__text-label">${name}</span> (${count})
+                        </span>
+                        <span class="visually-hidden">${name} (${count} items) </span>
+                    </label>
+                </li>`,
+        ].join("");
+      },
+      selectedFacetTemplate: function selectedFacetTemplate(
+        selections,
+        facet,
+        selectedFacetsConfig
+      ) {
+        const { clearAllText, clearFacetsSelectorClass } = facet;
+        const selectedFClass = this.selectedFacetClass
+          ? this.selectedFacetClass
+          : selectedFacetsConfig.selectedFacetClass;
+
+        if (selections.length > 0) {
+          return `<div class="active-facets-vertical-filter">
+                  <facet-remove class="active-facets__button-wrapper">
+                      <button type="button" class="active-facets__button-remove underlined-link ${clearFacetsSelectorClass} ${selectedFClass}" 
+                      data-facet-action="clearAllFacets">${clearAllText}</button>
+                  </facet-remove>
+                </div>
+                ${selections}`;
+        } else {
+          return ``;
+        }
+      },
+      selectedFacetItemTemplate: function selectedFacetItemTemplateUI(
+        selectedFacet,
+        selectedFacetItem
+      ) {
+        const { facetName, facetType } = selectedFacet;
+        const { name, count, dataId } = selectedFacetItem;
+        const { facetClass, selectedFacetClass, removeFacetsSelectorClass } =
+          this.options.facet;
+        const { UNX_uFilter } = this.testIds;
+        let action = "deleteSelectedFacetValue";
+        let displayValue = "";
+        if (facetType === "range") {
+          action = "deleteSelectedRange";
+          const [min, max] = name.replace(/[^\w\s]/gi, "").split(" TO ");
+          displayValue = `${getCurrency(min)} TO ${getCurrency(max)}`;
+        } else {
+          displayValue = name;
+        }
+        var facetTitleName = "";
+
+        facetTitleName = `${facetDisplayNames[facetName]}`;
+
+        const css = `${facetClass} ${selectedFacetClass}`;
+        return [
+          `<facet-remove class="UNX-selected-facet-btn UNX-change-facet ${removeFacetsSelectorClass} ${css}"  data-id="${dataId}" data-facet-action="${action}" data-facet-name="${facetName}">
+                      <a href="" class="active-facets__button active-facets__button--light pointer-event-none" role="button">
+                        <span class="active-facets__button-inner button button--tertiary">
+                          ${facetTitleName}: ${displayValue}
+                          <span class="svg-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-close-small" viewBox="0 0 12 13">
+                              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M8.486 9.33 2.828 3.67M2.885 9.385l5.544-5.77"></path>
+                            </svg>
+                          </span>
+                          <span class="visually-hidden">Remove filter</span>
+                        </span>
+                      </a>
+                    </facet-remove>`,
+        ].join("");
+      },
+      facetMultiSelect: true,
+      facetClass: "UNX-facets-block",
+      facetAction: "click",
+      selectedFacetClass: "UNX-selected-facet-btn",
+      selectedFacetsEl: document.querySelector(".unx-selected-facet-container"),
+      selectedFacetConfig: {
+        tagName: "DIV",
+        htmlAttributes: {
+          class: "UNX-selected-facet-lb",
+        },
+        events: {},
+      },
+      clearAllText: "Remove all",
+      facetMultilevel: false,
+      facetMultilevelName: "Category",
+      multiLevelFacetSelectorClass: "UNX-multilevel-facet",
+      facetDepth: 4,
+      clearFacetsSelectorClass: "UNX-clear-facet",
+      removeFacetsSelectorClass: "UNX-remove-facet",
+      applyMultipleFilters: false,
+      applyButtonText: "Apply",
+      clearButtonText: "Clear",
+      isCollapsible: true,
+      defaultOpen: "FIRST",
+      isSearchable: true,
+      searchPlaceHolder: "Search Filter",
+      enableViewMore: true,
+      viewMoreText: ["+ Show more", "- Show less"],
+      viewMoreLimit: 5,
+      htmlAttributes: {
+        class: "UNX-facets-results-block",
+      },
+      tagName: "DIV",
+    },
+    onEvent: function (instance, type, state) {
+      if (type === "AFTER_RENDER") {
+        sortClickEvent();
+        addClearAllClickListener();
+      }
+    },
+  };
+  return config;
+};
+
+const callSearchPage = () => {
+  const unbxdConfig = getUnbxdConfig(pageTypeKeys.search);
+  window.unbxdSearch = new UnbxdSearch(unbxdConfig);
+  if (isMobileContainer) {
+    unbxdMobileConfig();
+  }
+};
+
+const getPageType = () => {
+  if (document.querySelector(".layout-search")) {
+    return "SEARCH";
+  }
+  return null;
+};
+
+document.addEventListener("DOMContentLoaded", () => {
+  const pageType = getPageType();
+  if (pageType === "SEARCH") {
+    callSearchPage();
+  }
+});
+
+function createImageDataSrcSet(image, sizes) {
+  // These sizes were defined by Shopify, this can be extended
+  let srcSet = [];
+
+  for (var size of sizes) {
+    let url = image.includes("?")
+      ? `${image}&width=${size}`
+      : `${image}?width=${size}`;
+
+    srcSet.push(`${url} ${size}w`);
+  }
+  return srcSet.join(",");
+}
+
+function createImage(imageUrl, title, sizes) {
+  let srcSet = createImageDataSrcSet(imageUrl, sizes);
+  return `<img srcset="${srcSet}" src="${imageUrl}" sizes="(min-width: 1600px) 367px, (min-width: 990px) calc((100vw - 130px) / 4), (min-width: 769px) calc((100vw - 120px) / 3), calc((100vw - 35px) / 2)"
+        alt="${title}" class="lazyautosizes lazyloaded motion-reduce" data-aspectratio=\"1.0\" data-sizes=\"auto\" width="" height=""/>`;
+}
+
+function sortClickEvent() {
+    const sorter = document.querySelector("#unbxdSorter");
+    if (sorter) {
+        sorter.addEventListener("change", (e) => {
+            e.preventDefault(); 
+        });
+    }
+}
+document.addEventListener("click", function (e) {
+  const target = e.target.closest(".UNX-view-more-btn, .mobile-facets__clear-wrapper, .UNX-facet-primary");
+  if (target) {
+    e.preventDefault();
+  }
+});
+
+function unbxdMobileConfig() {
+  unbxdSearch.updateConfig({
+    spellCheck: {
+      el: document.querySelector(".product-count .product-count__text"),
+      selectorClass: "UNX-suggestion",
+      template: function (query, suggestion, pages) {
+        const { start, productsLn, numberOfProducts } = pages;
+        const { selectorClass } = this.options.spellCheck;
+        const { productType } = this.options;
+        let newQuery = query;
+        if (productType !== "SEARCH") {
+          const catId = this.getCategoryId() || "";
+          const cId = decodeURIComponent(catId).split(">");
+          newQuery = cId[cId.length - 1] || cId[0];
+        }
+        const { UNX_spellCheck } = this.testIds;
+        const noUi = suggestion
+          ? ``
+          : ``;
+        let qUi = ``;
+        let countUi = ``;
+        if (numberOfProducts > 0) {
+          countUi = `<span class="UNX-result-info">${numberOfProducts} results</span>`;
+        }
+        const modalProductCount = document.querySelector('.mobile-facets__header .mobile-facets__count');
+        if(modalProductCount){
+          modalProductCount.innerHTML = countUi;
+        }
+        if (pages && newQuery) {
+          qUi = `${countUi}`;
+        }
+        return [`${noUi} ${qUi}`].join("");
+      },
+    },
+    facet: {
+      facetsEl: document.querySelector(".unx-mobile-facet-container"),
+      facetTemplate: function (
+        facetObj,
+        children,
+        isExpanded,
+        facetSearchTxt,
+        facet
+      ) {
+        const {
+          displayName,
+          facetName,
+          multiLevelField,
+          facetType,
+          values,
+          isSelected,
+        } = facetObj;
+        const {
+          facetClass,
+          applyMultipleFilters,
+          isCollapsible,
+          isSearchable,
+          searchPlaceHolder,
+          textFacetWrapper,
+          enableViewMore,
+          viewMoreText,
+          viewMoreLimit,
+          applyButtonText,
+          clearButtonText,
+          actionBtnClass,
+          actionChangeClass
+        } = facet;
+        const { openBtn, closeBtn } = this.cssList;
+        var name = facetObj.displayName;
+        facetDisplayNames[facetObj.facetName] = name;
+        let viewMoreUi = ``;
+        let viewMoreCss = ``;
+        const selected = this.getSelectedFacets()[facetName];
+        const isFtr = selected && selected.length > 0 ? true : false;
+
+        return [
+          `<details id="" class="mobile-facets__details js-filter" data-index="mobile-1">
+            <summary class="mobile-facets__summary focus-inset" role="button" aria-expanded="false" aria-controls="">
+              <div>
+                <span>${displayName}</span>
+                <span class="mobile-facets__arrow">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10">
+                    <path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path>
+                  </svg>
+                </span>
+              </div>
+            </summary>
+            <div id="" class="mobile-facets__submenu gradient">
+              <button class="mobile-facets__close-button link link--text focus-inset" aria-expanded="true" type="button">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-arrow" viewBox="0 0 14 10">
+                  <path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"></path>
+                </svg>
+                <span>${displayName}</span>
+              </button>
+              <ul class="facets-layout facets-layout-list facets-layout-list--text mobile-facets__list list-unstyled" role="list">
+                ${children}
+              </ul>
+              <div class="mobile-facets__footer gradient">
+                <facet-remove class="mobile-facets__clear-wrapper">
+                  <button class="UNX-facet-clear ${facetClass} mobile-facets__clear underlined-link" data-facet-action="deleteFacet" data-facet-name="${facetName}">${clearButtonText}</button>
+                </facet-remove>
+                <button class="UNX-facet-primary ${facetClass} button button--primary unbxd-apply-button" data-facet-action="applyFacets" >${applyButtonText}</button>
+              </div>
+            </div> 
+          </details>`,
+        ].join("");
+      },
+      facetItemTemplate: function (facet, value, facetSearchTxt) {
+        const { facetName, isSelected } = facet;
+        const { name, count, dataId } = value;
+        let { facetClass, selectedFacetClass } = this.options.facet;
+        const { UNX_uFilter } = this.testIds;
+        if (facetSearchTxt && facetSearchTxt.length > 0) {
+          if (name.toUpperCase().indexOf(facetSearchTxt.toUpperCase()) < 0) {
+            facetClass += " UNX-search-hidden";
+          }
+        }
+        let action = "changeFacet";
+        let checkedFacet = "";
+        if (isSelected) {
+          facetClass += ` ${selectedFacetClass}`;
+          action = "deleteFacetValue";
+          checkedFacet = "checked";
+        }
+        return [`<li class="mobile-facets__item list-menu__item UNX-change-facet ${facetClass}" data-test-id="${UNX_uFilter}" data-facet-name="${facetName}" data-facet-action="${action}" data-id="${dataId}">
+                  <label for="" class="facets__label mobile-facets__label pointer-event-none">
+                    <input class="mobile-facets__checkbox" type="checkbox" name="${facetName}" value="${name}" id=""  ${checkedFacet}/>
+                    <span class="mobile-facets__highlight"></span>
+                    <svg width="16px" height="16px" viewBox="0 0 16 16">
+                      <rect width="16" height="16" fill="none" stroke="currentColor"></rect>
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-checkmark" viewBox="0 0 12 9">
+                      <path fill="currentColor" fill-rule="evenodd" d="M11.35.643a.5.5 0 0 1 .006.707l-6.77 6.886a.5.5 0 0 1-.719-.006L.638 4.845a.5.5 0 1 1 .724-.69l2.872 3.011 6.41-6.517a.5.5 0 0 1 .707-.006z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="facet-checkbox__text" aria-hidden="true">
+                      <span class="facet-checkbox__text-label">${name}</span> (${count})
+                    </span>
+                    <span class="visually-hidden">${name} (${count} items) </span>
+                  </label>
+                </li>`,
+        ].join("");
+      },
+      selectedFacetsEl: document.querySelector(
+        ".facets-container .active-facets-mobile"
+      ),
+    },
+    sort: {
+      el: document.querySelector(".unx-mobile-sort-container"),
+      template: function (selectedSort, sortConfig) {
+        let optionsUI = "";
+        const { options, sortClass, selectedSortClass } = sortConfig;
+        const { UNX_unbxdSorter } = this.testIds;
+        options.forEach((item) => {
+          const { value, text } = item;
+          if (value == selectedSort) {
+            optionsUI += `<option value="${value}" class="${selectedSortClass}" selected>${text}</option>`;
+          } else {
+            optionsUI += `<option value="${value}">${text}</option>`;
+          }
+        });
+        return [`<div id="" class="mobile-facets__details js-filter" data-index="mobile-">
+                  <div class="mobile-facets__summary">
+                    <div class="mobile-facets__sort">
+                      <label for="">Sort by:</label>
+                      <div class="select">
+                        <select name="" class="${sortClass} select__select" data-test-id="${UNX_unbxdSorter}" data-action="changeSort" id="unbxdSorter" >
+                          ${optionsUI}
+                        </select>
+                        <span class="svg-wrapper">
+                          <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-plus" viewBox="0 0 10 10">
+                            <path fill="currentColor" fill-rule="evenodd" d="M1 4.51a.5.5 0 0 0 0 1h3.5l.01 3.5a.5.5 0 0 0 1-.01V5.5l3.5-.01a.5.5 0 0 0-.01-1H5.5L5.49.99a.5.5 0 0 0-1 .01v3.5l-3.5.01z" clip-rule="evenodd"></path>
+                          </svg>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>`,
+        ].join("");
+      },
+      htmlAttributes: {
+        class: "UNX-sort-block-lb",
+      },
+    },
+  });
+}
+document.addEventListener("click", function (e) {
+  // close button first (handle close before open)
+  const closeBtn = e.target.closest(".mobile-facets__close-button");
+  if (closeBtn) {
+    e.preventDefault();
+    const details = closeBtn.closest("details");
+    if (details) {
+      details.classList.remove("menu-opening");
+      details.removeAttribute("open");
+    }
+    return;
+  }
+
+  // open facet
+  const facetItem = e.target.closest(".UNX-facet-item-d .mobile-facets__summary");
+  if (facetItem) {
+    e.preventDefault();
+    const details = facetItem.closest("details");
+    if (details) {
+      details.classList.add("menu-opening");
+      details.setAttribute("open", "");
+    }
+  }
+});
+
+function addClearAllClickListener() {
+  const clearAllBtn = document.querySelector(
+    ".mobile-facets__footer .unbxd-remove-all-btn"
+  );
+
+  if (clearAllBtn) {
+    clearAllBtn.addEventListener("click", function (event) {
+      event.preventDefault();
+      const clearFacetButton = document.querySelector(".UNX-clear-facet");
+      if (clearFacetButton) {
+        clearFacetButton.click();
+      }
+    });
+  }
+}
+  })();
+</script>
