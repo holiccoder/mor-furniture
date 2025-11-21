@@ -94,6 +94,13 @@
     min-width: 258px;
 }
 
+@media screen and (min-width: 769px) {
+    .main-collection-product-grid-new1 .filter-aside {
+        position: sticky;
+        top: 0;
+    }
+}
+
 .main-collection-product-grid-new1 .filter-aside::-webkit-scrollbar-button {
     background: red;
     display: none;
