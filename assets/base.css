@@ -117,8 +117,8 @@ footer-menu {
 }
 
 product-collect {
-  /* display: inline-block; */
-  display: none !important;
+  display: inline-block;
+  /* display: none !important; */
   font-size: 0px;
   cursor: pointer;
 
@@ -4210,7 +4210,7 @@ common-swiper {
 }
 
 .wishlist-badge {
-  display: none !important;
+  /* display: none !important; */
   position: absolute;
   z-index: 11;
   top: 1.6rem;

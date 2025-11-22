@@ -2399,15 +2399,19 @@ customElements.define(
   "product-collect",
   class ProductCollect extends HTMLElement {
     static key = "__product_collect__";
+    static maxLength = 20;
 
     constructor() {
       super();
-      this.productId = this.getAttribute("product-id");
-      if (!this.productId) return;
+      // this.productId = this.getAttribute("product-id");
+      this.productHandle = this.getAttribute("product-handle");
+
+      if (!this.productHandle) return;
+      // if (!this.productId) return;
       this.collectList = JSON.parse(
         localStorage.getItem(ProductCollect.key) || "[]"
       );
-      this.collect = this.collectList.includes(this.productId);
+      this.collect = this.collectList.includes(this.productHandle);
       if (this.collect) {
         this.setAttribute("collect", "");
       } else {
@@ -2428,11 +2432,14 @@ customElements.define(
     addCollect() {
       this.collect = true;
       this.setAttribute("collect", "");
-      if (this.collectList.includes(this.productId)) return;
+      if (this.collectList.includes(this.productHandle)) return;
       this.collectList = JSON.parse(
         localStorage.getItem(ProductCollect.key) || "[]"
       );
-      this.collectList.push(this.productId);
+      if (this.collectList.length >= ProductCollect.maxLength) {
+        this.collectList.shift();
+      }
+      this.collectList.push(this.productHandle);
       localStorage.setItem(
         ProductCollect.key,
         JSON.stringify(this.collectList)
@@ -2446,7 +2453,7 @@ customElements.define(
         localStorage.getItem(ProductCollect.key) || "[]"
       );
       this.collectList = this.collectList.filter(
-        (item) => item !== this.productId
+        (item) => item !== this.productHandle
       );
       localStorage.setItem(
         ProductCollect.key,

@@ -1,0 +1,151 @@
+#MainContent {
+    background: #FAF9F5;
+}
+.like-list {
+    color: #434341;
+    margin-bottom: 80px;
+}
+.like-list .no-data__subtitle {
+    font-weight: 700;
+    line-height: 100%;
+    text-transform: capitalize;
+    font-size: 14px;
+}
+.like-list .no-data__subtitle {
+    font-size: 20px;
+}
+.like-list .no-data__text {
+    margin-top: 8px;
+}
+.like-list__item-image {
+    width: 100px;
+    height: auto;
+}
+.like-list__item,
+.like-list .item-info {
+    display: flex;
+}
+.like-list .item-info {
+    gap: 20px;
+}
+.like-list__item {
+    gap: 20px;
+    justify-content: space-between;
+}
+.like-list__item-title a {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #434341;
+    text-decoration: none;
+}
+.like-list__item-sku {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    margin-top: 6px;
+}
+
+.like-list .item-qty__summary {
+    border: 1px solid #5D5D5D;
+    width: 90px;
+    height: 48px;
+    opacity: 1;
+    border-radius: 4px;
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    padding: 0 12px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.like-list svg {
+    width: 16px;
+    height: 16px;
+}
+.like-list svg path {
+    fill: #434341;
+}
+
+
+.like-list.loading {
+    position: relative;
+}
+
+.like-list.loading >.loading__spinner {
+    display: block !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 10;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+.like-list.loading > .loading__spinner svg {
+    position: absolute;
+    top: 100px;
+    left: 50%;
+}
+
+.like-list__item--wrapper {
+    padding: 25px 0;
+}
+
+.like-list__item--wrapper {
+    border-bottom: 1px solid #5D5D5D;
+}
+
+.like-list__item-actions {
+    display: flex;
+    gap: 50px;
+    justify-content: flex-end;
+}
+
+.item-qty__details {
+    position: relative;
+}
+.qty-options {
+    position: absolute;
+    width: 100%;
+    z-index: 2;
+    background: #FFF;
+    font-size: 16px;
+    font-weight: 500;
+}
+.qty-options .qty-options__button {
+    padding: 6px 17px;
+}
+.qty-options .qty-options__button:hover,
+.qty-options .qty-options__button.selected {
+    color: #fff;
+    background: #537075;
+    cursor: pointer;
+}
+.like-list__item-actions button {
+    padding: 0;
+    background: transparent;
+}
+.like-list__item-actions button::after{
+    content: unset;
+}
+.like-list__item-actions button svg {
+    width: 25px;
+    height: 25px;
+    margin-right: 12px;
+}
+.like-list__item-actions button .add-to-cart-message {
+    display: flex;
+    align-items: center;
+}
+
+.like-list__wrapper--actions {
+    text-align: right;
+    margin-top: 68px;
+}

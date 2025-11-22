@@ -147,7 +147,7 @@
             {{ form | payment_button }}
           {%- endif -%}
           <div class="product__wishlist-wrapper">
-            <product-collect class="wishlist-wrapper" product-id="{{ product.id }}">
+            <product-collect class="wishlist-wrapper" product-handle="{{ product.handle }}">
               <span>{{ 'icon-heart.svg' | inline_asset_content }}</span>
               <span>{{ 'icon-wishlist-active.svg' | inline_asset_content }}</span>
             </product-collect>
