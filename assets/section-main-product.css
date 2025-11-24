@@ -516,6 +516,12 @@ product-info .product .price__container {
 }
 product-info square-placement {
   margin-top: -8px !important;
+  --messaging-font-size: 14px;
+  --logo-badge-width: 71px;
+  font-family: ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+}
+product-info shopify-payment-terms {
+  font-size: 14px;
 }
 
 .product__info-wrapper .price__container .price-item--last,
