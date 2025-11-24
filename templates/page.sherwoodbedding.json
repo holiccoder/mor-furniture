@@ -23,6 +23,7 @@
       "blocks": {
         "banner_item_7qNgjF": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_3.png",
             "title": "90-Night Trial",
@@ -31,6 +32,7 @@
         },
         "banner_item_PbjMyA": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_2.png",
             "title": "Free Delivery",
@@ -39,6 +41,7 @@
         },
         "banner_item_FA4MhK": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
             "title": "10-Year Warranty",
@@ -47,6 +50,7 @@
         },
         "banner_item_HWQWn7": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_82c92f17-781a-4b06-abdf-5ac17d01e6a1.png",
             "title": "America's #1 Mattress Brand*",
@@ -61,9 +65,9 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "brand_logo_image": "shopify://shop_images/sherwood-logo_10_9_2025_3_27_50_PM.jpg",
         "banner_image": "shopify://shop_images/Sherwood_Bedding.png",
         "mobile_banner_image": "shopify://shop_images/Sherwood_Bedding.png",
+        "banner_link": "",
         "banner_item-background": "",
         "banner_item-text-color": ""
       }
@@ -405,6 +409,7 @@
         "heading_WykPft",
         "sub_heading_xFe3Xz"
       ],
+      "disabled": true,
       "name": "Review Slider",
       "settings": {}
     },
