@@ -2398,7 +2398,7 @@ customElements.define(
 customElements.define(
   "product-collect",
   class ProductCollect extends HTMLElement {
-    static key = "__product_collect__";
+    static key = "__product_wishlist__";
     static maxLength = 20;
 
     constructor() {
@@ -2411,7 +2411,7 @@ customElements.define(
       this.collectList = JSON.parse(
         localStorage.getItem(ProductCollect.key) || "[]"
       );
-      this.collect = this.collectList.includes(this.productHandle);
+      this.collect = this.collectList.some(item => item.handle === this.productHandle);
       if (this.collect) {
         this.setAttribute("collect", "");
       } else {
@@ -2427,6 +2427,8 @@ customElements.define(
       } else {
         this.addCollect();
       }
+
+      window.dispatchEvent(new Event("wishlist:change"));
     }
 
     addCollect() {
@@ -2439,7 +2441,10 @@ customElements.define(
       if (this.collectList.length >= ProductCollect.maxLength) {
         this.collectList.shift();
       }
-      this.collectList.push(this.productHandle);
+      this.collectList.push({
+        handle: this.productHandle,
+        qty: 1
+      })
       localStorage.setItem(
         ProductCollect.key,
         JSON.stringify(this.collectList)
@@ -2453,7 +2458,7 @@ customElements.define(
         localStorage.getItem(ProductCollect.key) || "[]"
       );
       this.collectList = this.collectList.filter(
-        (item) => item !== this.productHandle
+        (item) => item.handle !== this.productHandle
       );
       localStorage.setItem(
         ProductCollect.key,
@@ -2462,6 +2467,35 @@ customElements.define(
     }
   }
 );
+
+class WishlistCountBubble extends HTMLElement {
+  constructor() {
+    super();
+
+    this.wishlistKey = '__product_wishlist__'
+  }
+
+  connectedCallback() {
+    this.updateCount();
+    window.addEventListener("wishlist:change", (event) => {
+      this.updateCount();
+    });
+  }
+
+  updateCount() {
+    const collectList = JSON.parse(
+      localStorage.getItem(this.wishlistKey) || "[]"
+    );
+    const countSummary = collectList.reduce((sum, item) => sum + (item.qty || 1), 0);
+    if (countSummary > 0) {
+      this.textContent = countSummary;
+    } else {
+      this.textContent = "";
+    }
+  }
+}
+
+customElements.define("wishlist-count-bubble", WishlistCountBubble);
 
 class FAQAccordion extends HTMLElement {
   constructor() {

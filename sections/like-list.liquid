@@ -75,7 +75,8 @@
                                 </div>
                             </div>
                         </div>
-                        <like-qty class="item-qty">
+                        {% comment %} 
+                         <like-qty-select class="item-qty">
                             <details class="item-qty__details">
                                 <summary class="item-qty__summary">
                                     <span class="qty-count">1</span>
@@ -87,7 +88,42 @@
                                     {% endfor %}
                                 </div>
                             </details>
-                        </like-qty>
+                        </like-qty-select> 
+                        {% endcomment %}
+                        <like-qty-input class="quantity" data-product-handle="{{ product.handle }}">
+                            <button class="quantity__button" name="minus" type="button">
+                            <span class="visually-hidden">
+                                {{- 'products.product.quantity.decrease' | t: product: product.title | escape -}}
+                            </span>
+                            <span class="svg-wrapper">
+                                {{- 'icon-minus.svg' | inline_asset_content -}}
+                            </span>
+                            </button>
+                            <input
+                                class="quantity__input"
+                                type="number"
+                                name="quantity"
+                                id="Quantity-{{ section.id }}"
+                                data-cart-quantity="{{ cart_qty }}"
+                                data-min="{{ product.selected_or_first_available_variant.quantity_rule.min }}"
+                                min="{{ product.selected_or_first_available_variant.quantity_rule.min }}"
+                                {% if product.selected_or_first_available_variant.quantity_rule.max != null %}
+                                    data-max="{{ product.selected_or_first_available_variant.quantity_rule.max }}"
+                                    max="{{ product.selected_or_first_available_variant.quantity_rule.max }}"
+                                {% endif %}
+                                step="{{ product.selected_or_first_available_variant.quantity_rule.increment }}"
+                                value="{{ product.selected_or_first_available_variant.quantity_rule.min }}"
+                                form="{{ product_form_id }}"
+                            >
+                            <button class="quantity__button" name="plus" type="button">
+                            <span class="visually-hidden">
+                                {{- 'products.product.quantity.increase' | t: product: product.title | escape -}}
+                            </span>
+                            <span class="svg-wrapper">
+                                {{- 'icon-plus.svg' | inline_asset_content -}}
+                            </span>
+                            </button>
+                        </like-qty-input>
                     </div>
                     <div class="like-list__item-actions">
                         <like-remove data-product-handle="{{ product.handle }}">

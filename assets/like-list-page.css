@@ -111,6 +111,9 @@
 .item-qty__details {
     position: relative;
 }
+like-qty-input {
+    height: 44px;
+}
 .qty-options {
     position: absolute;
     width: 100%;

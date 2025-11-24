@@ -1,6 +1,9 @@
 class LikeList extends HTMLElement {
+
     constructor() {
         super();
+
+        this.wishlistKey = '__product_wishlist__';
 
         this.productTemplate = this.querySelector('[data-like-product-template]');
         this.productsContainer = this.querySelector('.like-list__items');
@@ -12,14 +15,14 @@ class LikeList extends HTMLElement {
 
 
     getCookie(name) {
-    const nameEQ = name + "=";
-    const ca = document.cookie.split(';');
-    for (let i = 0; i < ca.length; i++) {
-        let c = ca[i];
-        while (c.charAt(0) === ' ') c = c.substring(1, c.length);
-        if (c.indexOf(nameEQ) === 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
-    }
-    return null;
+        const nameEQ = name + "=";
+        const ca = document.cookie.split(';');
+        for (let i = 0; i < ca.length; i++) {
+            let c = ca[i];
+            while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+            if (c.indexOf(nameEQ) === 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
+        }
+        return null;
     }
 
     addAllToCart() {
@@ -97,9 +100,11 @@ class LikeList extends HTMLElement {
     }
 
     getLikedProducts() {
-        this.products = this.collectList = JSON.parse(
-            localStorage.getItem('__product_collect__') || "[]"
+        this.collectList = JSON.parse(
+            localStorage.getItem(this.wishlistKey) || "[]"
         );
+
+        this.products = this.collectList.map(item => item.handle);
 
         if (this.products.length > 0) {
             this.getProductsData(this.products)
@@ -108,6 +113,29 @@ class LikeList extends HTMLElement {
             this.noDataDom ? this.noDataDom.style.display = 'block' : null;
             this.productsContainer ? this.productsContainer.style.display = 'none' : null;
         }
+    }
+
+    updateProductQuantityByHandle() {
+        let likedProducts = JSON.parse(localStorage.getItem(this.wishlistKey) || "[]");
+        const qtyDoms = this.querySelectorAll('like-qty-input');
+
+        qtyDoms.forEach(qtyDom => {
+            const handle = qtyDom.getAttribute('data-product-handle');
+            const inputDom = qtyDom.querySelector('input.quantity__input');
+            const addToCartForm = qtyDom.closest('.like-list__item--wrapper').querySelector('form');
+            let formQtyInput = null;
+            if (addToCartForm) {
+                formQtyInput = addToCartForm.querySelector('input[name="quantity"]');
+            }
+            const index = likedProducts.findIndex(item => item.handle === handle);
+
+            if (index !== -1) {
+                inputDom.value = likedProducts[index].qty || 1;
+                if (formQtyInput) {
+                    formQtyInput.value = likedProducts[index].qty || 1;
+                }
+            }
+        })
     }
 
     async getProductsData(productHandles) {
@@ -127,6 +155,8 @@ class LikeList extends HTMLElement {
                 this.productsContainer.innerHTML = productElements.innerHTML;
                 this.noDataDom ? this.noDataDom.style.display = 'none' : null;
                 this.productsContainer ? this.productsContainer.style.display = 'block' : null;
+                this.updateProductQuantityByHandle()
+                
             } else {
                 this.noDataDom ? this.noDataDom.style.display = 'block' : null;
                 this.productsContainer ? this.productsContainer.style.display = 'none' : null;
@@ -160,52 +190,124 @@ class LikeList extends HTMLElement {
 
 customElements.define('like-list', LikeList);
 
-class LikeQty extends HTMLElement {
+// class LikeQtySelect extends HTMLElement {
+//     constructor() {
+//         super();
+//         this.qtyCount = this.querySelector('.qty-count');
+//         this.qtyDetails = this.querySelector('.item-qty__details');
+//     }
+
+//     bindOptionsClick() {
+//         this.options.forEach(option => {
+//             option.addEventListener('click', () => {
+//                 const selectedQty = option.getAttribute('data-qty');
+//                 this.options.forEach(opt => opt.classList.remove('selected'));
+//                 option.classList.add('selected');
+//                 this.qtyCount.textContent = selectedQty;
+//                 this.formQtyInput ? this.formQtyInput.value = selectedQty : null;
+//                 this.qtyDetails.removeAttribute('open');
+//             });
+//         });
+//     }
+
+//     connectedCallback() {
+//         this.qtyCount.textContent = '1';
+//         this.options = this.qtyDetails.querySelectorAll('.qty-options__button');
+//         this.addToCartForm = this.closest('.like-list__item--wrapper').querySelector('form');
+//         if (this.addToCartForm) {
+//             this.formQtyInput = this.addToCartForm.querySelector('input[name="quantity"]');
+//         }
+//         this.bindOptionsClick();
+        
+//     }
+// }
+
+// customElements.define('like-qty-select', LikeQtySelect);
+
+
+class LikeQtyInput extends HTMLElement {
     constructor() {
         super();
-        this.qtyCount = this.querySelector('.qty-count');
-        this.qtyDetails = this.querySelector('.item-qty__details');
+        this.input = this.querySelector('input.quantity__input');
+        this.decreaseButton = this.querySelector('button[name="minus"]');
+        this.increaseButton = this.querySelector('button[name="plus"]');
+        this.wishlistKey = '__product_wishlist__';
     }
 
-    bindOptionsClick() {
-        this.options.forEach(option => {
-            option.addEventListener('click', () => {
-                const selectedQty = option.getAttribute('data-qty');
-                this.options.forEach(opt => opt.classList.remove('selected'));
-                option.classList.add('selected');
-                this.qtyCount.textContent = selectedQty;
-                this.formQtyInput ? this.formQtyInput.value = selectedQty : null;
-                this.qtyDetails.removeAttribute('open');
-            });
+    bindEvents() {
+        this.decreaseButton.addEventListener('click', () => {
+            let currentValue = parseInt(this.input.value) || 1;
+            if (currentValue > 1) {
+                this.input.value = currentValue - 1;
+            }
+
+            this.updateQuantity();
+        });
+
+        this.increaseButton.addEventListener('click', () => {
+            let currentValue = parseInt(this.input.value) || 1;
+            this.input.value = currentValue + 1;
+
+            this.updateQuantity();
+        });
+
+        this.input.addEventListener('change', () => {
+            let currentValue = parseInt(this.input.value) || 1;
+            if (currentValue < 1) {
+                currentValue = 1;
+            }
+
+            this.input.value = currentValue;
+
+            this.updateQuantity();
         });
     }
 
+    updateQuantity() {
+        if (this.formQtyInput) {
+            this.formQtyInput.value = this.input.value;
+        }
+        this.updateStorageQuantity();
+    }
+
+    updateStorageQuantity() {
+        const productHandle = this.getAttribute('data-product-handle');
+        let likedProducts = JSON.parse(localStorage.getItem(this.wishlistKey) || "[]");
+        const productIndex = likedProducts.findIndex(item => item.handle === productHandle);
+        if (productIndex !== -1) {
+            likedProducts[productIndex].qty = parseInt(this.input.value) || 1;
+            localStorage.setItem(this.wishlistKey, JSON.stringify(likedProducts));
+
+            window.dispatchEvent(new Event("wishlist:change"));
+        }
+    }
+
     connectedCallback() {
-        this.qtyCount.textContent = '1';
-        this.options = this.qtyDetails.querySelectorAll('.qty-options__button');
         this.addToCartForm = this.closest('.like-list__item--wrapper').querySelector('form');
         if (this.addToCartForm) {
             this.formQtyInput = this.addToCartForm.querySelector('input[name="quantity"]');
         }
-        this.bindOptionsClick();
-        
+        this.bindEvents();
     }
 }
 
-customElements.define('like-qty', LikeQty);
+customElements.define('like-qty-input', LikeQtyInput);
 
 class LikeRemove extends HTMLElement {
+
     constructor() {
         super();
+
+        this.wishlistKey = '__product_wishlist__';
         this.removeButton = this.querySelector('.like-list__item-remove');
     }
 
     bindRemoveClick() {
         this.removeButton.addEventListener('click', () => {
             const productHandle = this.getAttribute('data-product-handle');
-            let likedProducts = JSON.parse(localStorage.getItem('__product_collect__') || "[]");
+            let likedProducts = JSON.parse(localStorage.getItem(this.wishlistKey) || "[]");
             likedProducts = likedProducts.filter(handle => handle !== productHandle);
-            localStorage.setItem('__product_collect__', JSON.stringify(likedProducts));
+            localStorage.setItem(this.wishlistKey, JSON.stringify(likedProducts));
             this.closest('.like-list__item--wrapper').remove();
         });
     }
