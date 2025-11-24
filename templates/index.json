@@ -69,17 +69,9 @@
         "accessibility_info": "Slideshow about our brand"
       }
     },
-    "upto_kr79wP": {
-      "type": "upto",
-      "name": "Up to",
-      "settings": {
-        "title": "UP TO 50% OFF BLACK FRIDAY DEALS",
-        "link": "shopify://pages/promotions",
-        "link_text": "Shop Black Friday"
-      }
-    },
     "image_banner_9R6kBx": {
       "type": "image-banner",
+      "disabled": true,
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/FinanceBanner_61mo_Desktop_fc85ada1-953e-423f-85b8-e0bb0fafc3b0.jpg",
@@ -98,6 +90,15 @@
         "mobile_content_alignment": "center",
         "show_text_below": true,
         "mobile_container": true
+      }
+    },
+    "upto_kr79wP": {
+      "type": "upto",
+      "name": "Up to",
+      "settings": {
+        "title": "UP TO 50% OFF BLACK FRIDAY DEALS",
+        "link": "shopify://pages/promotions",
+        "link_text": "Shop Black Friday"
       }
     },
     "widget_limited_sale_mGt7j4": {
