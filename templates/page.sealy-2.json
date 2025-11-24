@@ -71,6 +71,7 @@
       "settings": {
         "banner_image": "shopify://shop_images/43042-01-SEA_MOR_Furniture_BFE_HP_Banners_Sep25_1800x750_A_0101.jpg",
         "mobile_banner_image": "shopify://shop_images/43042-01-SEA_MOR_Furniture_BFE_HP_Banners_Sep25_1800x750_A_0101.jpg",
+        "banner_link": "shopify://collections/sealy-mattresses",
         "banner_item-background": "",
         "banner_item-text-color": ""
       }
