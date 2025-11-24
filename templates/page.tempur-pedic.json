@@ -18,8 +18,19 @@
         "padding_bottom": 28
       }
     },
+    "brand_page_banner_zCQDmi": {
+      "type": "brand-page-banner",
+      "name": "Brand Page Banner",
+      "settings": {
+        "banner_image": "shopify://shop_images/43041-01-TEM_MOR_Furniture_BFE_HP_Banners_1800x750_A_02.jpg",
+        "banner_link": "shopify://collections/tempur-mattresses",
+        "banner_item-background": "",
+        "banner_item-text-color": ""
+      }
+    },
     "image_banner_easy_JULjkx": {
       "type": "image-banner-easy",
+      "disabled": true,
       "name": "Image banner(easy)",
       "settings": {
         "link_to_sub_nav": "TEMPUR Adapt® Collection",
@@ -634,13 +645,14 @@
         "title_font_size": 40,
         "description": "",
         "content_position": "middle",
-        "text_color": "#FFFFFC",
+        "text_color": "#fffffc",
         "show_title_wrapper": false
       }
     }
   },
   "order": [
     "main",
+    "brand_page_banner_zCQDmi",
     "image_banner_easy_JULjkx",
     "176074030085cc9721",
     "brand_features_YtbpzR",
