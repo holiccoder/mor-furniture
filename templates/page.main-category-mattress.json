@@ -147,16 +147,6 @@
     "widget_discover_brands_xzQzxy": {
       "type": "widget-discover-brands",
       "blocks": {
-        "item_WWgKVm": {
-          "type": "item",
-          "name": "Sherwood",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Sherwood.jpg",
-            "brand_logo": "shopify://shop_images/sherwood-logo_10_9_2025_3_27_50_PM.jpg",
-            "url": ""
-          }
-        },
         "item_9w6HFN": {
           "type": "item",
           "name": "Sleep Mor",
@@ -201,15 +191,24 @@
             "brand_logo": "shopify://shop_images/stearns_bw_logo.svg",
             "url": "shopify://pages/stearns-and-foster-mattresses"
           }
+        },
+        "item_WWgKVm": {
+          "type": "item",
+          "name": "Sherwood",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_27.jpg",
+            "brand_logo": "shopify://shop_images/d12b1c_ea5ba1bf51bf42229d3889c024f91d04_mv2.png",
+            "url": "shopify://collections/sherwood-mattresses"
+          }
         }
       },
       "block_order": [
-        "item_WWgKVm",
         "item_9w6HFN",
         "item_HaQqQG",
         "item_gYUmMD",
         "item_fNtzGg",
-        "item_H9Rgnh"
+        "item_H9Rgnh",
+        "item_WWgKVm"
       ],
       "custom_css": [],
       "name": "Discover Brand",
