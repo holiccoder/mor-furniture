@@ -78,6 +78,28 @@
         "link_text": "Shop Black Friday"
       }
     },
+    "image_banner_9R6kBx": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/FinanceBanner_61mo_Desktop_fc85ada1-953e-423f-85b8-e0bb0fafc3b0.jpg",
+        "image_mobile": "shopify://shop_images/FinanceBanner_61mo_Mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
     "widget_limited_sale_mGt7j4": {
       "type": "widget-limited-sale",
       "blocks": {
@@ -1248,6 +1270,7 @@
   "order": [
     "video_VDR3c4",
     "slideshow_y9E48k",
+    "image_banner_9R6kBx",
     "upto_kr79wP",
     "widget_limited_sale_mGt7j4",
     "widget_shop_best_w3KDym",
