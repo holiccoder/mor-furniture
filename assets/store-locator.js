@@ -27,21 +27,28 @@ class StoreLocatorDrawer extends HTMLElement {
 
     const getZipcodeFromUrl = () => {
       const urlParams = new URLSearchParams(window.location.search);
-      // fill in input box
-      const inputDom = document.querySelector('.store-locator-side__search input[type="text"]');
-      if (inputDom) {
-        inputDom.value = urlParams.get('zipcode') || '';
-      }
       return urlParams.get('zipcode') || '';
     }
 
-    this.filterParams.zipcode = getZipcodeFromUrl();
+    this.filterParams.zipcode = getZipcodeFromUrl() || this.getCookie('mor_zipcode') || '';
+
+
+    // fill in input box
+    const zipcodeInputDom = document.querySelector('.store-locator-side__search input[type="text"]');
+    if (zipcodeInputDom) {
+      zipcodeInputDom.value = this.filterParams.zipcode;
+    }
 
     console.log('this.allStoresData', this.allStoresData)
     this.renderOptions()
     this.bindZipCodeSearch()
     this.bindDrawerEvent.bind(this)();
-    this.getCurrentPosition();
+
+    if (this.filterParams.zipcode) {
+      this.sortStoresByZipcode(this.filterParams.zipcode);
+    } else {
+      this.getCurrentPosition();
+    }
 
     this.getCurrentStore();
     this.renderCurrentStore();
