@@ -309,6 +309,13 @@ class LikeRemove extends HTMLElement {
             likedProducts = likedProducts.filter(product => product.handle !== productHandle);
             localStorage.setItem(this.wishlistKey, JSON.stringify(likedProducts));
             this.closest('.like-list__item--wrapper').remove();
+            if (likedProducts.length === 0) {
+                const likeList = document.querySelector('like-list');
+                if (likeList) {
+                    likeList.noDataDom ? likeList.noDataDom.style.display = 'block' : null;
+                    likeList.productsContainer ? likeList.productsContainer.style.display = 'none' : null;
+                }
+            }
             window.dispatchEvent(new Event("wishlist:change"));
         });
     }
