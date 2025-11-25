@@ -44,7 +44,7 @@
         <div class="no-data__subtitle">
             You have no items in your wish list
         </div>
-        <div class="no-data__text">Click here to add items to your wishlist</div>
+        <div class="no-data__text">Click <a href="{{ section.settings.empty_link | default: '/' }}">here</a> to add items to your wishlist</div>
     </div>
     <div class="like-list__items" style="display: none">
         {% for product_handle in product_handles_array %}
@@ -222,9 +222,9 @@
       "label": "Title"
     },
     {
-      "type": "product_list",
-      "id": "products",
-      "label": "Products"
+      "type": "url",
+      "id": "empty_link",
+      "label": "Link to products page when wishlist is empty",
     }
   ],
   "presets": [{

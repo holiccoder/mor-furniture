@@ -17,6 +17,11 @@
 .like-list .no-data__text {
     margin-top: 8px;
 }
+
+.like-list .no-data__text a {
+    color: #537075;
+    font-weight: 500;
+}
 .like-list__item-image {
     width: 100px;
     height: auto;
