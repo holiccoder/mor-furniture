@@ -306,9 +306,10 @@ class LikeRemove extends HTMLElement {
         this.removeButton.addEventListener('click', () => {
             const productHandle = this.getAttribute('data-product-handle');
             let likedProducts = JSON.parse(localStorage.getItem(this.wishlistKey) || "[]");
-            likedProducts = likedProducts.filter(handle => handle !== productHandle);
+            likedProducts = likedProducts.filter(product => product.handle !== productHandle);
             localStorage.setItem(this.wishlistKey, JSON.stringify(likedProducts));
             this.closest('.like-list__item--wrapper').remove();
+            window.dispatchEvent(new Event("wishlist:change"));
         });
     }
 

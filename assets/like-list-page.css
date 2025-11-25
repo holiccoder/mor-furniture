@@ -20,6 +20,7 @@
 .like-list__item-image {
     width: 100px;
     height: auto;
+    align-self: flex-start;
 }
 .like-list__item,
 .like-list .item-info {
@@ -113,6 +114,7 @@
 }
 like-qty-input {
     height: 44px;
+    min-width: 100px;
 }
 .qty-options {
     position: absolute;
@@ -151,4 +153,10 @@ like-qty-input {
 .like-list__wrapper--actions {
     text-align: right;
     margin-top: 68px;
+}
+
+@media screen and (max-width: 767px) {
+    .like-list__item-image {
+        width: 70px;
+    }
 }
