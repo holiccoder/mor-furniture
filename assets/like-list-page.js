@@ -11,6 +11,7 @@ class LikeList extends HTMLElement {
         this.noDataDom = this.querySelector('.no-data');
         this.sectionId = this.closest('.shopify-section').id;
         this.loadingSpinner = document.querySelector('.like-list > .loading__spinner');
+        this.loadTimes = 0
     }
 
 
@@ -141,15 +142,22 @@ class LikeList extends HTMLElement {
     async getProductsData(productHandles) {
         try {
             const handles = '' + productHandles.join(',');
-            
-            const response = await fetch(`${window.location.origin}${window.location.pathname}?product_handles=${handles}`);
+            const fetchUrl = `${window.location.origin}${window.location.pathname}?product_handles=${handles}`;
+            console.log('fetchUrl', fetchUrl)
+            this.loadTimes += 1
+            console.log('loadTimes', this.loadTimes)
+            const response = await fetch(fetchUrl);
             const html = await response.text();
-            
             const parser = new DOMParser();
             const doc = parser.parseFromString(html, 'text/html');
             const productElements = doc.querySelector('.like-list__items');
 
             // console.log('productElements', productElements)
+
+            if (this.loadTimes < 10 && productElements.querySelectorAll('.like-list__item--wrapper').length === 0) {
+                this.getProductsData(productHandles);
+                return;
+            }
 
             if (productElements && productElements.innerHTML.trim() !== '') {
                 this.productsContainer.innerHTML = productElements.innerHTML;
