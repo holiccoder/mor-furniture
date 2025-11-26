@@ -47,7 +47,7 @@
       {% paginate collection.products by 12 %}
         <div class="collection-product-gallery__grid">
           {% for product in collection.products %}
-            {% render 'more-in-collection-card', product: product, open_modal: false %}
+            {% render 'more-in-collection-card', product: product, open_modal: true %}
           {% endfor %}
         </div>
         {% render 'pagination', paginate: paginate, anchor: '', class: 'custom-pagination' %}
