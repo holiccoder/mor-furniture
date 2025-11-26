@@ -56,7 +56,7 @@
     {% elsif section.settings.custom_collection %}
       <div class="collection-product-gallery__grid">
         {% for product in section.settings.custom_collection.products limit: 12 %}
-          {% render 'more-in-collection-card', product: product, open_modal: false %}
+          {% render 'more-in-collection-card', product: product, open_modal: true %}
         {% endfor %}
       </div>
     {% endif %}
