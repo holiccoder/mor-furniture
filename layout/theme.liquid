@@ -707,4 +707,168 @@ body {
       <script src="{{ 'cart-drawer.js' | asset_url }}" defer="defer"></script>
     {%- endif -%}
   </body>
+  <script>
+/**
+ * Decode region_id → warehouse code
+ */
+const decodeRegionId = (regionId) => {
+  if (!regionId || regionId.length !== 7 || !/^\d{7}$/.test(regionId)) {
+    return null;
+  }
+
+  const firstAscii = regionId.slice(1, 4);
+  const secondAscii = regionId.slice(4, 7);
+
+  const firstChar = String.fromCharCode(Number(firstAscii));
+  const secondChar = String.fromCharCode(Number(secondAscii));
+
+  return firstChar + secondChar;
+};
+
+/**
+ * Read region_id from URL
+ */
+const getRegionIdFromUrl = () => {
+  const urlParams = new URLSearchParams(window.location.search);
+  return urlParams.get('region_id');
+};
+
+/**
+ * Decode warehouse code from URL
+ */
+const getWarehouseCodeFromUrl = () => {
+  const regionId = getRegionIdFromUrl();
+  if (!regionId) return null;
+
+  const warehouseCode = decodeRegionId(regionId);
+  return warehouseCode;
+};
+
+// ==================================================================
+// NEW: Fetch zipcode from Strapi and call submitZipCode(zip)
+// ==================================================================
+
+async function fetchZipFromWarehouse(warehouseCode) {
+  try {
+    const url = `https://strapi.production.mor.merce.io/locations?legacyStoreId=${warehouseCode}`;
+    const res = await fetch(url);
+
+    if (!res.ok) throw new Error("Strapi request failed");
+
+    const locations = await res.json();
+
+    if (!Array.isArray(locations) || locations.length === 0) {
+      console.warn("No locations found for warehouse:", warehouseCode);
+      return null;
+    }
+
+    // Expecting something like: { zipcode: "12345" }
+    const zipcode = locations[0]?.zip;
+
+    if (!zipcode) {
+      console.warn("Location found but missing zipcode");
+      return null;
+    }
+
+    return zipcode;
+  } catch (err) {
+    console.error("Error fetching Strapi location:", err);
+    return null;
+  }
+}
+
+// ==================================================================
+// After warehouseCode is detected → fetch zipcode → submitZipCode
+// ==================================================================
+
+async function processWarehouseFlow(warehouseCode) {
+  console.log("Warehouse detected:", warehouseCode);
+
+  // 1. Fetch zipcode from Strapi
+  const zipcode = await fetchZipFromWarehouse(warehouseCode);
+
+  if (!zipcode) {
+    console.warn("No zipcode resolved from warehouse → stopping flow");
+    return;
+  }
+
+  console.log("Zipcode resolved:", zipcode);
+
+  // 2. Execute submitZipCode(zip)
+  await submitZipCode(zipcode);
+}
+
+// ==================================================================
+// Your existing submitZipCode() remains unchanged
+// ==================================================================
+
+async function submitZipCode(zipCode) {
+  if (!zipCode) return;
+
+  try {
+    console.log('Submitting geolocated zip code:', zipCode);
+    const response = await fetch('https://gers.production.mor.merce.io/store/locate', {
+      method: 'POST',
+      headers: {
+        'Accept': 'application/json, text/plain, */*',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        storeOrZipCode: zipCode
+      })
+    });
+
+    if (!response.ok) {
+      throw new Error('API request failed');
+    }
+
+    const data = await response.json();
+
+    if (data.errorCode === "200" && data.storeCode) {
+      const storeName = getStoreName(data.storeCode);
+
+      setCookie('mor_zipcode', data.zipCode);
+      setCookie('mor_store_code', data.storeCode);
+      setCookie('mor_warehouse_code', data.warehouseCode);
+      setCookie('mor_store_name', storeName);
+
+      console.log('Store code saved from geolocation:', data.storeCode);
+    } else {
+      console.log('Geolocated zip code is outside delivery area');
+    }
+  } catch (error) {
+    console.error('Error submitting geolocated zip code:', error);
+  }
+}
+
+// ==================================================================
+// DOM INIT
+// ==================================================================
+
+document.addEventListener('DOMContentLoaded', async () => {
+  const warehouseCode = getWarehouseCodeFromUrl();
+
+  if (warehouseCode) {
+    // Keep old behavior (CSS class, session storage)
+    document.body.classList.add(`warehouse-${warehouseCode.toLowerCase()}`);
+    sessionStorage.setItem('warehouse_code', warehouseCode);
+
+    // NEW BEHAVIOR: fetch zipcode → submitZipCode
+    await processWarehouseFlow(warehouseCode);
+  }
+});
+
+// Persist region_id in product links
+const persistWarehouseInLinks = () => {
+  const regionId = getRegionIdFromUrl();
+  if (!regionId) return;
+
+  document.querySelectorAll('a[href*="/products/"]').forEach(link => {
+    const url = new URL(link.href);
+    url.searchParams.set('region_id', regionId);
+    link.href = url.toString();
+  });
+};
+
+</script>
 </html>
