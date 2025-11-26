@@ -5,6 +5,9 @@
     color: #434341;
     margin-bottom: 80px;
 }
+.like-list h1 {
+    color: #434341;
+}
 .like-list .no-data__subtitle {
     font-weight: 700;
     line-height: 100%;
