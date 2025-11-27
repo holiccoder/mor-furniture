@@ -2,6 +2,7 @@
 {{ 'component-card.css' | asset_url | stylesheet_tag }}
 {{ 'component-price.css' | asset_url | stylesheet_tag }}
 {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+{{ 'promotional-product-card.css' | asset_url | stylesheet_tag }}
 {{ 'custom-pagination.css' | asset_url | stylesheet_tag }}
 
 {% if section.settings.image_shape == 'blob' %}
@@ -133,7 +134,10 @@
 {%- endstyle -%}
 {{ 'custom-facets.css' | asset_url | stylesheet_tag }}
 
-<div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }} main-collection-product-grid-new1">
+<div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }} main-collection-product-grid-new1
+   product-style__{{ section.settings.product_card_style }}
+  "
+>
   <div class="page-width collection-name">{{ collection.title }}</div>
   {% assign customized_product = collection.metafields.custom.customized_product %}
   {% if customized_product != blank %}
@@ -398,7 +402,12 @@
                     style="--animation-order: {{ forloop.index }};"
                   {% endif %}
                 >
-                  {% render 'more-in-collection-card', product: product, open_modal: true %}
+                  {% assign product_card_style = section.settings.product_card_style %}
+                  {% if product_card_style == 'normal' %}
+                    {% render 'more-in-collection-card', product: product, open_modal: true %}
+                  {% elsif product_card_style == 'promotional' %}
+                    {% render 'promotional-product-card', product: product, open_modal: true %}
+                  {% endif %}
                 </li>
                 {%- assign skip_card_product_styles = true -%}
               {%- endfor -%}
@@ -434,6 +443,22 @@
   "name": "Intermediate Collection",
   "class": "section",
   "settings": [
+    {
+      "type": "select",
+      "id": "product_card_style",
+      "options": [
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "promotional",
+          "label": "Promotional"
+        }
+      ],
+      "default": "normal",
+      "label": "Product Card Style"
+    },
     {
       "type": "range",
       "id": "products_per_page",

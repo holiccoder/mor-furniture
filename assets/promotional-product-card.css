@@ -1,0 +1,52 @@
+.more-in-collection__card.promotional-product-card .more-in-collection__price [data-store-price-value] {
+    color: #C32F2E;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: normal;
+}
+.promotional-product-card .tags-wrapper {
+    margin-bottom: 12px;
+    gap: 6px;
+}
+.promotional-product-card .badge {
+    font-size: 12px;
+    padding: 5px 10px;
+    display: inline-block;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 4px;
+}
+.promotional-product-card .online-only-badge {
+    position: static;
+}
+.promotional-product-card .bestseller-badge {
+    background: #C32F2E;
+}
+
+@media screen and (max-width: 769px) {
+    .main-collection-product-grid-new1.product-style__promotional .product-grid {
+        display: flex;
+    }
+    .main-collection-product-grid-new1.product-style__promotional .promotional-product-card {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+    }
+    .main-collection-product-grid-new1.product-style__promotional .more-in-collection__image-wrapper {
+        width: 55%;
+    }
+    .more-in-collection__card.product-style__promotional .more-in-collection__title-link {
+        font-size: 12px;
+    }
+    .more-in-collection__card.promotional-product-card .more-in-collection__price [data-store-price-value] {
+        font-size: 14px;
+    }
+    .promotional-product-card .more-in-collection__price-wrapper square-placement {
+        --messaging-font-size: 11px;
+        --logo-badge-width: 15px;
+    }
+    .promotional-product-card .more-in-collection__quicklook {
+            font-size: 11px;
+    }
+}
