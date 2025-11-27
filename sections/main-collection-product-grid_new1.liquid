@@ -262,6 +262,50 @@
           data-cascade
         {% endif %}
       >
+        {% assign collection_filter_links = section.blocks | where: "type", "item" %}
+        {% assign collection_promotion_banner = section.blocks | where: "type", "promotion_banner" %}
+        {% if collection_filter_links.size > 0 %}
+          {{ 'collection-custom-filter-link.css' | asset_url | stylesheet_tag }}
+          <div class="collection-custom-filter-link-items">
+            {% for block in collection_filter_links %}
+              <div class="custom-filter-link-item">
+                {% if block.settings.filter_item_image != blank %}
+                  <img
+                    src="{{ block.settings.filter_item_image | img_url: 'origin' }}"
+                    alt="{{ block.settings.filter_item_text }}"
+                    class="custom-filter-link-item__image"
+                    width="50"
+                    height="auto"
+                  >
+                {% endif %}
+                <span class="custom-filter-link-item__text">{{ block.settings.filter_item_text }}</span>
+                {% if block.settings.filter_item_link != blank %}
+                  <a href="{{ block.settings.filter_item_link }}" class="custom-filter-link-item__link"></a>
+                {% endif %}
+              </div>
+            {% endfor %}
+          </div>
+        {% endif %}
+
+        {% if collection_promotion_banner.size > 0 %}
+          {{ 'collection-custom-filter-link.css' | asset_url | stylesheet_tag }}
+          <div class="collection-promotion-banners">
+            {% for block in collection_promotion_banner %}
+              <div class="promotion-banner-item">
+                {% if block.settings.banner_small_text != blank %}
+                  <div class="promotion-banner-item__small-text">{{ block.settings.banner_small_text }}</div>
+                {% endif %}
+                {% if block.settings.banner_text != blank %}
+                  <div class="promotion-banner-item__text">{{ block.settings.banner_text }}</div>
+                {% endif %}
+                {% if block.settings.banner_link != blank %}
+                  <a href="{{ block.settings.banner_link }}" class="promotion-banner-item__link"></a>
+                {% endif %}
+              </div>
+            {% endfor %}
+          </div>
+        {% endif %}
+
         <facet-filters-form-intermediate class="facets">
           {%- if section.settings.filter_type == 'vertical' -%}
             <div class="active-facets active-facets-desktop">
@@ -596,6 +640,45 @@
       "default": 36
     }
   ],
+  "blocks": [
+    {
+      "type": "promotion_banner",
+      "name": "Promotion Banner",
+      "settings": [{
+        "type": "text",
+        "id": "banner_text",
+        "label": "Banner Text",
+        "default": "Up to 50% off"
+      },
+      {
+        "type": "text",
+        "id": "banner_small_text",
+        "label": "Banner Small Text",
+        "default": "BLACK FRIDAY SALE"
+      },
+      {
+        "type": "url",
+        "id": "banner_link",
+        "label": "Banner Link"
+      }]
+    },
+    {
+    "type": "item",
+    "name": "Filter Item",
+    "settings": [{
+      "type": "text",
+      "id": "filter_item_text",
+      "label": "Filter Item Text"
+    }, {
+      "type": "url",
+      "id": "filter_item_link",
+      "label": "Filter Item Link"
+    }, {
+      "type": "image_picker",
+      "id": "filter_item_image",
+      "label": "Filter Item Image"
+    }]
+  }],
   "presets": [
     {
       "name": "Intermediate Collection"
