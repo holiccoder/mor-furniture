@@ -57,6 +57,7 @@
   </div>
 
   <div class="product-card-3__info">
+    <div>
     <discount-tag 
       data-money-format="{{ shop.money_format }}"
       data-default-price="{{ product.custom.product_extra_data_web_prc | default: product.price | money_without_currency }}"
@@ -68,6 +69,7 @@
     <a href="{{ product.url }}" class="product-card-3__title-link">
       {{ title | default: product.title }}
     </a>
+    </div>
     <div class="product-card-3__info-inner">
       <div class="product-card-3__price-wrapper">
         <div class="product-card-3__price">
