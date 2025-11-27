@@ -106,6 +106,55 @@
     },
     "main_collection_product_grid_new1_3mRN86": {
       "type": "main-collection-product-grid_new1",
+      "blocks": {
+        "promotion_banner_V6xcBt": {
+          "type": "promotion_banner",
+          "settings": {
+            "banner_text": "Up to 50% off",
+            "banner_small_text": "BLACK FRIDAY SALE",
+            "banner_link": ""
+          }
+        },
+        "item_yHXJGA": {
+          "type": "item",
+          "settings": {
+            "filter_item_text": "Sofa",
+            "filter_item_link": "shopify://products/105014-london-rug-slone",
+            "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
+          }
+        },
+        "item_X73cay": {
+          "type": "item",
+          "settings": {
+            "filter_item_text": "Sofa",
+            "filter_item_link": "shopify://products/105014-london-rug-slone",
+            "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
+          }
+        },
+        "item_eGztjt": {
+          "type": "item",
+          "settings": {
+            "filter_item_text": "Sofa",
+            "filter_item_link": "shopify://products/105014-london-rug-slone",
+            "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
+          }
+        },
+        "item_EEWWm6": {
+          "type": "item",
+          "settings": {
+            "filter_item_text": "Sofa",
+            "filter_item_link": "shopify://products/105014-london-rug-slone",
+            "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
+          }
+        }
+      },
+      "block_order": [
+        "promotion_banner_V6xcBt",
+        "item_yHXJGA",
+        "item_X73cay",
+        "item_eGztjt",
+        "item_EEWWm6"
+      ],
       "name": "Intermediate Collection",
       "settings": {
         "products_per_page": 48,
