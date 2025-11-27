@@ -1,0 +1,490 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "widget_breadcrumb_nkMQT9": {
+      "type": "widget-breadcrumb",
+      "name": "Breadcrumbs",
+      "settings": {
+        "text": "Breadcrumbs",
+        "background_color": "#ffffff",
+        "margin_inline": 0
+      }
+    },
+    "image_banner_w66Xty": {
+      "type": "image-banner",
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Picture4_2x_dcb1539d-e8e2-4495-b983-aba6894f2e55.png",
+        "image_mobile": "shopify://shop_images/Picture4_2x_1.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "main_collection_product_grid_new1_3mRN86": {
+      "type": "main-collection-product-grid_new1",
+      "name": "Intermediate Collection",
+      "settings": {
+        "products_per_page": 48,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "widget_collection_product_n7eV8L": {
+      "type": "widget-collection-product",
+      "disabled": true,
+      "name": "Collection Products",
+      "settings": {
+        "heading": "Shop Hot Buys",
+        "collection": "on-sale",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "",
+        "button_url": "",
+        "desktop_slides": 5.5,
+        "desktop_slide_gap": 5,
+        "medium_slides": 5.5,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4.5,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 3.5,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 2.5,
+        "mobile_slide_gap": 5
+      }
+    },
+    "widget_recently_viewed_Kcwytq": {
+      "type": "widget-recently-viewed",
+      "name": "Recently Viewed",
+      "settings": {
+        "heading": "Recently Viewed",
+        "collection": "living-room",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
+    },
+    "widget_more_links_rj69gj": {
+      "type": "widget-more-links",
+      "blocks": {
+        "item_zaWAaW": {
+          "type": "item",
+          "settings": {
+            "text": "Sofas",
+            "url": "shopify://collections/sofas-couches"
+          }
+        },
+        "item_i3E6tw": {
+          "type": "item",
+          "settings": {
+            "text": "Recliners",
+            "url": "shopify://collections/recliners"
+          }
+        },
+        "item_GfxtEQ": {
+          "type": "item",
+          "settings": {
+            "text": "Beds",
+            "url": "shopify://collections/beds"
+          }
+        },
+        "item_iTBBnU": {
+          "type": "item",
+          "settings": {
+            "text": "Nightstands",
+            "url": "shopify://collections/nightstands-bedside-tables"
+          }
+        },
+        "item_XfRnag": {
+          "type": "item",
+          "settings": {
+            "text": "Mattresses",
+            "url": "shopify://collections/twin-mattresses"
+          }
+        },
+        "item_8qXNK6": {
+          "type": "item",
+          "settings": {
+            "text": "Pillows",
+            "url": "shopify://collections/pillows"
+          }
+        },
+        "item_TkRbQx": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Tables",
+            "url": "shopify://collections/dining-tables"
+          }
+        },
+        "item_fMpiY6": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Chairs",
+            "url": "shopify://collections/dining-chairs"
+          }
+        },
+        "item_YpA6RD": {
+          "type": "item",
+          "settings": {
+            "text": "Consoles",
+            "url": "shopify://collections/media-consoles-hutches"
+          }
+        },
+        "item_aD3a7g": {
+          "type": "item",
+          "settings": {
+            "text": "Desks",
+            "url": "shopify://collections/desks-chairs-file-cabinets"
+          }
+        },
+        "item_r838WR": {
+          "type": "item",
+          "settings": {
+            "text": "Lamps",
+            "url": "shopify://collections/lamps-lighting"
+          }
+        },
+        "item_UUjaUM": {
+          "type": "item",
+          "settings": {
+            "text": "Rugs",
+            "url": "shopify://collections/accents-rugs"
+          }
+        }
+      },
+      "block_order": [
+        "item_zaWAaW",
+        "item_i3E6tw",
+        "item_GfxtEQ",
+        "item_iTBBnU",
+        "item_XfRnag",
+        "item_8qXNK6",
+        "item_TkRbQx",
+        "item_fMpiY6",
+        "item_YpA6RD",
+        "item_aD3a7g",
+        "item_r838WR",
+        "item_UUjaUM"
+      ],
+      "disabled": true,
+      "name": "More Links",
+      "settings": {
+        "heading": "More Furniture Links",
+        "button_text": "View More Furniture",
+        "button_url": "shopify://collections/outdoor",
+        "link_position": "bottom"
+      }
+    },
+    "widget_recommended_product_fBGaJL": {
+      "type": "widget-recommended-product",
+      "blocks": {
+        "item_CCkkK7": {
+          "type": "item",
+          "settings": {
+            "product": "bloom-reversible-sofa-chaise-zblos",
+            "image": "shopify://shop_images/Bloom_Rev_Sofa_Chaise_in_Gray_Front.jpg",
+            "badge_text": "",
+            "title": "Bloom Reversible Sofa Chaise"
+          }
+        },
+        "item_knU4Cy": {
+          "type": "item",
+          "settings": {
+            "product": "forestmin-accent-table-afore",
+            "image": "shopify://shop_images/a4000049-sw-ko.jpg",
+            "badge_text": "",
+            "title": "Forestmin Accent Table"
+          }
+        },
+        "item_Hbn7GY": {
+          "type": "item",
+          "settings": {
+            "product": "alastor-2-power-recliner-nalas",
+            "image": "shopify://shop_images/Alastor_2_Pwr_Recliner_in_Dark_Gray_Angle.jpg",
+            "badge_text": "Best Seller",
+            "title": "Alastor 2 Power Recliner"
+          }
+        },
+        "item_gLaeiF": {
+          "type": "item",
+          "settings": {
+            "product": "stelsie-dresser-asteb",
+            "image": "shopify://shop_images/B2589-31-HEAD-ON-SW_f3a8ae0e-3b33-4c36-8319-74752ca511a6.jpg",
+            "badge_text": "",
+            "title": "Stelsie Dresser"
+          }
+        },
+        "item_na7GRh": {
+          "type": "item",
+          "settings": {
+            "product": "ella-side-chair-uellt",
+            "image": "shopify://shop_images/6710074011_ella_mocha_dng_chr_a.jpg",
+            "badge_text": "",
+            "title": "Ella Side Chair"
+          }
+        },
+        "item_finRGP": {
+          "type": "item",
+          "settings": {
+            "product": "mlily-12-inch-matrix-dream-mattress-mmatm",
+            "image": "shopify://shop_images/Mlily_12_Inch_Ego_Black_Medium_Mattress_Queen_Angle_mattress.png",
+            "badge_text": "",
+            "title": "Mlily 12 Inch Matrix Dream Mattress"
+          }
+        },
+        "item_dwKznf": {
+          "type": "item",
+          "settings": {
+            "product": "shavon-lamp-ashav",
+            "image": "shopify://shop_images/L100724-SW.jpg",
+            "badge_text": "",
+            "title": "Shavon Table Lamp"
+          }
+        }
+      },
+      "block_order": [
+        "item_CCkkK7",
+        "item_knU4Cy",
+        "item_Hbn7GY",
+        "item_gLaeiF",
+        "item_na7GRh",
+        "item_finRGP",
+        "item_dwKznf"
+      ],
+      "disabled": true,
+      "name": "Recommendation products",
+      "settings": {
+        "heading": "You May Also Like",
+        "button_text": "View All",
+        "button_url": ""
+      }
+    },
+    "collection_widget_more_explore_PMmB8C": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_PqhHab": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_4.png",
+            "title": "Sofas",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_YhVTTw": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
+            "title": "Table",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_Gcacqn": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
+            "title": "Lamps",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_aDy7rj": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
+            "title": "Sleeper",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_aM4DcW": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
+            "title": "Sofa & Loveseat Sets",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_tmMEgV": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
+            "title": "Sofa and Couches",
+            "url": "",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_PqhHab",
+        "item_YhVTTw",
+        "item_Gcacqn",
+        "item_aDy7rj",
+        "item_aM4DcW",
+        "item_tmMEgV"
+      ],
+      "disabled": true,
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "Discover Your Perfect Living Room",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
+      }
+    },
+    "widget_content_N8zNCV": {
+      "type": "widget-content",
+      "blocks": {
+        "content_GznB4T": {
+          "type": "content",
+          "settings": {
+            "title": "",
+            "body": "<p>Shop Mor's impressive showrooms and online furniture store today to get the best furniture for less. We are a West Coast furniture industry leader with decades of experience bringing customers the pieces they love. If you are looking for a furniture store near you that offers big savings, and never any hassle, we are the retailer to trust. With superior customer service, SafeGuard Mor protection plans to keep your furniture looking new for years, and our exclusive double-the-difference guarantee*, we can't be beaten. See why countless West Coast furniture shoppers turn to Mor each year and instantly elevate the look of your home with timeless, stylish, stunning items.</p>"
+          }
+        },
+        "content_8nprHr": {
+          "type": "content",
+          "settings": {
+            "title": "",
+            "body": "{{ collection.description }}"
+          }
+        }
+      },
+      "block_order": [
+        "content_GznB4T",
+        "content_8nprHr"
+      ],
+      "name": "SEO Copy",
+      "settings": {}
+    },
+    "newsletter_kmjmYY": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_tdEqxe": {
+          "type": "heading",
+          "settings": {
+            "heading": "Subscribe to our emails",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_9PnDYQ": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+          }
+        },
+        "email_form_rXhGQ7": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_tdEqxe",
+        "paragraph_9PnDYQ",
+        "email_form_rXhGQ7"
+      ],
+      "disabled": true,
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "widget_breadcrumb_nkMQT9",
+    "image_banner_w66Xty",
+    "banner",
+    "product-grid",
+    "main_collection_product_grid_new1_3mRN86",
+    "widget_collection_product_n7eV8L",
+    "widget_recently_viewed_Kcwytq",
+    "widget_more_links_rj69gj",
+    "widget_recommended_product_fBGaJL",
+    "collection_widget_more_explore_PMmB8C",
+    "widget_content_N8zNCV",
+    "newsletter_kmjmYY"
+  ]
+}
