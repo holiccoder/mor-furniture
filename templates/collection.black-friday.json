@@ -18,6 +18,18 @@
         "margin_inline": 0
       }
     },
+    "promotion_banner_FBUNKF": {
+      "type": "promotion-banner",
+      "name": "Promotion Banner",
+      "settings": {
+        "promotion_text": "Order Early to Ensure On-Time Deliveny",
+        "promotion_title": "BLACK FRIDAY",
+        "promotion_subtitle": "Starts Now",
+        "label_text": "Enjoy 60-day price protection",
+        "banner_link": "",
+        "background_image": "shopify://shop_images/black-firday-banner-bg.png"
+      }
+    },
     "image_banner_w66Xty": {
       "type": "image-banner",
       "disabled": true,
@@ -475,6 +487,7 @@
   },
   "order": [
     "widget_breadcrumb_nkMQT9",
+    "promotion_banner_FBUNKF",
     "image_banner_w66Xty",
     "banner",
     "product-grid",
