@@ -45,7 +45,7 @@
         "medium_slide_gap": 5,
         "notebook_slides": 4,
         "notebook_slide_gap": 5,
-        "tablet_slides": 4,
+        "tablet_slides": 2.4,
         "tablet_slide_gap": 5,
         "mobile_slides": 1.5,
         "mobile_slide_gap": 5
