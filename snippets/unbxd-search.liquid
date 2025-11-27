@@ -133,8 +133,7 @@ const getUnbxdConfig = (pageType) => {
           const matchedData = pricingData[storeCode] || null;
           const { webPrice, storePrice, promPrice, regionPrice, mapPrice } =
             matchedData;
-          const onSale = meta_on_sale == true;
-
+          const onSale = Boolean(meta_on_sale);
           if (mapPrice > webPrice) {
             priceToDisplay = `<span data-store-price-value="">See Price in Cart</span>`;
           } else if (onSale && webPrice < regionPrice) {
