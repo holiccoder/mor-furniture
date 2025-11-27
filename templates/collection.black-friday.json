@@ -34,7 +34,7 @@
       "type": "black-firday-promotion-product-list",
       "name": "Black Friday Product List",
       "settings": {
-        "heading": "",
+        "heading": "Black Friday Clearance",
         "collection": "abinger-living-room",
         "is_mobile_swipe": "true",
         "button_label": "View All",
