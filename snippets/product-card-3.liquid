@@ -1,0 +1,108 @@
+{% comment %}
+  {% render 'product-card-3', product: product, open_modal: true %}
+{% endcomment %}
+ 
+<div class="product-card-3">
+  <div class="product-card-3__image-wrapper">
+    {% if product.compare_at_price > product.price %}
+      <span class="product-card-3__discount">
+        {{-
+          product.compare_at_price
+          | minus: product.price
+          | times: 100.0
+          | divided_by: product.compare_at_price
+          | round
+        -}}
+        % OFF</span
+      >
+    {% endif %}
+    <a href="{{ product.url }}" class="product-card-3__link">
+    {% if image != blank or product.featured_image != blank %}
+      <img
+        src="{{ image | default: product.featured_image | image_url: width: 500 }}"
+        sizes="
+          (min-width: 1200px) 19vw,
+          (min-width: 750px) 33vw,
+          77vw
+        "
+        alt="{{ image.alt | default: product.featured_image.alt | escape }}"
+        class="product-card-3__image"
+        width="{{ image.width | default: product.featured_image.width }}"
+        height="{{ image.height | default: product.featured_image.height }}"
+        loading="lazy"
+      >
+    {% else %}
+      <img
+        src=""
+        sizes="
+          (min-width: 1200px) 19vw,
+          (min-width: 750px) 33vw,
+          77vw
+        "
+        class="product-card-3__image"
+        width="100%"
+        height="auto"
+        loading="lazy"
+      >
+    {% endif %}
+    </a>
+    <div class="wishlist-badge product-card-3__wishlist">
+      {% render 'wishlist-button-intermediate', id: product.id %}
+    </div>
+    {% if product.metafields.custom.product_extra_data_vendor_type == 'ENDLESS AISLE' or  product.metafields.custom.product_extra_data_vendor_type == 'ENDLESS AISLE MANUAL' %}
+      <div class="online-only-badge">
+        Online Only
+      </div>
+    {% endif %}
+  </div>
+
+  <div class="product-card-3__info">
+    <discount-tag 
+      data-money-format="{{ shop.money_format }}"
+      data-default-price="{{ product.custom.product_extra_data_web_prc | default: product.price | money_without_currency }}"
+    >
+      {% assign selected_product = product.selected_or_first_available_variant %}
+      <script type="application/json" data-store-price>{{ selected_product.metafields.custom.location_info | default: '' }}</script>
+      <span data-discount-tag-value></span>
+    </discount-tag>
+    <a href="{{ product.url }}" class="product-card-3__title-link">
+      {{ title | default: product.title }}
+    </a>
+    <div class="product-card-3__info-inner">
+      <div class="product-card-3__price-wrapper">
+        <div class="product-card-3__price">
+          {% comment %} <span>{{ product.price | money }}</span> {% endcomment %}
+          <store-price 
+            data-money-format="{{ shop.money_format }}"
+            data-default-price="{{ product.custom.product_extra_data_web_prc | default: product.price | money_without_currency }}"
+          >
+            {% assign selected_product = product.selected_or_first_available_variant %}
+            <script type="application/json" data-store-price>{{ selected_product.metafields.custom.location_info | default: '' }}</script>
+            <span data-store-price-value></span>
+            <span data-store-original-price-value></span>
+          
+            {% comment %} <square-placement
+              data-mpid="9c3d8da6-1251-43d6-b4c4-2167decb9973"
+              data-placement-id="9215c826-299f-49b1-a2f3-aec127db6629"
+              data-page-type="product"
+              data-amount=""
+              data-currency="{{ shop.currency }}"
+              data-consumer-locale="{{ shop.locale | replace: '_', '-' }}"
+              data-item-skus="{{ selected_product.sku }}"
+              data-item-categories="{{ product.collections | map: 'title' | join: ',' }}"
+              data-is-eligible="true"
+              >
+            </square-placement> {% endcomment %}
+          </store-price>
+        </div>
+      </div>
+      {% if open_modal %}
+        <quick-view data-product-url="{{ product.url }}">
+          <button class="product-card-3__quicklook">Quicklook</button>
+        </quick-view>
+      {% else %}
+        <a href="{{ product.url }}" class="product-card-3__quicklook">Quicklook</a>
+      {% endif %}
+    </div>
+  </div>
+</div>

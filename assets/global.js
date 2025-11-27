@@ -3304,7 +3304,7 @@ class StorePrice extends HTMLElement {
     }
 
     this.getCurrentStoreCode()
-    console.log('this.currentStoreCode', this.currentStoreCode)
+    // console.log('this.currentStoreCode', this.currentStoreCode)
     this.renderPrice();
   }
 
@@ -3371,8 +3371,8 @@ class StorePrice extends HTMLElement {
       comparedPrice = res.comparedPrice
     }
 
-    priceDom.textContent = finalPrice;
-    comparePriceDom.textContent = comparedPrice;
+    priceDom ? priceDom.textContent = finalPrice : null;
+    comparePriceDom ? comparePriceDom.textContent = comparedPrice : null;
     if (afterPayDom) {
       afterPayDom.setAttribute('data-amount', finalPrice.replaceAll(',', '').replace(/[^\d.]/g, ''));
     }
