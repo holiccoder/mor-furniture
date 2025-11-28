@@ -23,7 +23,6 @@
         assign show_dynamic_checkout = true
       endif
     -%}
-
     <product-form
       class="product-form"
       data-hide-errors="{{ gift_card_recipient_feature_active }}"
@@ -63,6 +62,16 @@
           {%- render 'gift-card-recipient-form', product: product, form: form, section: section -%}
         {%- endif -%}
 
+        <product-stock data-stock="N">
+          <script type="application/json">
+            {{ product.selected_or_first_available_variant.metafields.custom.location_info.value | json | default: '' }}
+          </script>
+          <div class="in-stock in_stock"></div>
+          <div class="out-of-stock" style="color: rgb(200, 200, 200); display: none;">
+            {{- 'products.product.inventory_out_of_stock' | t -}}
+          </div>
+        </product-stock>
+        
         <div class="product-form__buttons">
           {% render 'qty' %}
           {%- liquid

@@ -437,7 +437,12 @@ product-info {
 }
 
 /* Product info */
-
+.product__info-container .product__stock .estimated-availability {
+  display: none;
+}
+.product__info-container form product-stock:not(.estimated-availability) {
+  display: none;
+}
 .product__info-container > * + * {
   margin: 1.8rem 0;
 }
@@ -1927,7 +1932,7 @@ modal-opener .product__media-icon {
   }
 }
 
-.product__stock {
+product-stock {
   font-weight: 700;
   font-size: 14px;
   line-height: 1;

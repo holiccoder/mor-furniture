@@ -225,6 +225,12 @@ if (!customElements.get('product-stock')) {
       this.dataset.stock = this.stockStatus ? 'Y' : 'N';
       if (this.inStockDom && this.outOfStockDom) {
         this.inStockDom.innerHTML = this.stockStatus ? this.webInvMessage : 'In Stock';
+
+        if (this.stockStatus && this.webInvMessage === 'Estimated Product Availability in 2 week(s)') {
+          this.classList.add('estimated-availability');
+        } else {
+          this.classList.remove('estimated-availability');
+        }
         this.inStockDom.style.display = this.stockStatus  ? 'block' : 'none';
         this.outOfStockDom.style.display = !this.stockStatus ? 'block' : 'none';
       }
