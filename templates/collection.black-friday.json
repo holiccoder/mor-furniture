@@ -34,8 +34,8 @@
       "type": "black-firday-promotion-product-list",
       "name": "Black Friday Product List",
       "settings": {
-        "heading": "Black Friday Clearance",
-        "collection": "clearance",
+        "heading": "Shop Biggest Discounts",
+        "collection": "shop-biggest-discounts",
         "is_mobile_swipe": "true",
         "button_label": "View All",
         "button_url": "shopify://collections/clearance",
