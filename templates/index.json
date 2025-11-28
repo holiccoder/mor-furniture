@@ -518,9 +518,9 @@
       ],
       "name": "About Mor Widget",
       "settings": {
-        "background_color": "#f1ece2",
+        "background_color": "#f1decd",
         "icon_bg_color": "",
-        "button_bg_color": "",
+        "button_bg_color": "#c32f2e",
         "image": "shopify://shop_images/Rectangle_13.png",
         "title": "Shop SleepMor",
         "subtitle": "Unlock better sleep with unbeatable prices on top mattresses. Shop online or visit our showrooms today!",
