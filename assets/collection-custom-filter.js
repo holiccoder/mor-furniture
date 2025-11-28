@@ -19,6 +19,7 @@ class CollectionCustomFilter extends HTMLElement {
         if (!link || link === '#') {
             return;
         }
+        this.loading(true);
         fetch(link, {
             method: 'GET',
             headers: {
@@ -37,6 +38,9 @@ class CollectionCustomFilter extends HTMLElement {
 
             if (newProducts && currentProducts) {
                 currentProducts.innerHTML = newProducts.innerHTML;
+
+                // Update the browser URL without reloading the page
+                window.history.pushState({}, '', link);
             }
             if (newAsideFilter && currentAsideFilter) {
                 currentAsideFilter.innerHTML = newAsideFilter.innerHTML;
@@ -44,10 +48,9 @@ class CollectionCustomFilter extends HTMLElement {
         })
         .catch((error) => {
             console.error('Error fetching filtered products:', error);
+        }).finally(() => {
+            this.loading(false);
         });
-
-
-
     }
 
     loading(isLoading) {
@@ -55,11 +58,14 @@ class CollectionCustomFilter extends HTMLElement {
         let loadingDom = document.querySelector(`.${loadingClass}`);
         const bodyDom = document.querySelector('body');
 
-        if (isLoading && !loadingDom) {
-            loadingDom = document.createElement('div');
-            loadingDom.className = loadingClass;
-            loadingDom.innerHTML = '<div class="spinner"></div>';
-            bodyDom.appendChild(loadingDom);
+        if (isLoading) {
+            if (!loadingDom) {
+                loadingDom = document.createElement('div');
+                loadingDom.className = loadingClass;
+                loadingDom.innerHTML = '<div class="spinner loading__spinner"><svg xmlns="http://www.w3.org/2000/svg" class="spinner" viewBox="0 0 66 66" width="16" height="16"><circle stroke-width="6" cx="33" cy="33" r="30" fill="none" class="path"/></svg></div>';
+                bodyDom.appendChild(loadingDom);
+            }
+            
             loadingDom.classList.add('active');
         } else if (!isLoading && loadingDom) {
             loadingDom.classList.remove('active');

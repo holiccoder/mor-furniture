@@ -270,25 +270,29 @@
         {% assign collection_promotion_banner = section.blocks | where: "type", "promotion_banner" %}
         {% if collection_filter_links.size > 0 %}
           {{ 'collection-custom-filter-link.css' | asset_url | stylesheet_tag }}
-          <div class="collection-custom-filter-link-items">
-            {% for block in collection_filter_links %}
-              <div class="custom-filter-link-item">
-                {% if block.settings.filter_item_image != blank %}
-                  <img
-                    src="{{ block.settings.filter_item_image | img_url: 'origin' }}"
-                    alt="{{ block.settings.filter_item_text }}"
-                    class="custom-filter-link-item__image"
-                    width="50"
-                    height="auto"
-                  >
-                {% endif %}
-                <span class="custom-filter-link-item__text">{{ block.settings.filter_item_text }}</span>
-                {% if block.settings.filter_item_link != blank %}
-                  <a href="{{ block.settings.filter_item_link }}" class="custom-filter-link-item__link"></a>
-                {% endif %}
-              </div>
-            {% endfor %}
-          </div>
+          <collection-custom-filter>
+            <div class="collection-custom-filter-link-items">
+              {% for block in collection_filter_links %}
+                <div class="custom-filter-link-item">
+                  {% if block.settings.filter_item_image != blank %}
+                    <img
+                      src="{{ block.settings.filter_item_image | img_url: 'origin' }}"
+                      alt="{{ block.settings.filter_item_text }}"
+                      class="custom-filter-link-item__image"
+                      width="50"
+                      height="auto"
+                    >
+                  {% endif %}
+                  <span class="custom-filter-link-item__text">{{ block.settings.filter_item_text }}</span>
+                  {% if block.settings.filter_item_link != blank %}
+                    <a href="{{ block.settings.filter_item_link }}" class="custom-filter-link-item__link"></a>
+                  {% endif %}
+                </div>
+              {% endfor %}
+            </div>
+          </collection-custom-filter>
+
+          <script src="{{ 'collection-custom-filter.js' | asset_url }}" defer></script>
         {% endif %}
 
         {% if collection_promotion_banner.size > 0 %}
