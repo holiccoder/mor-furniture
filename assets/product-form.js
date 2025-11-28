@@ -239,7 +239,7 @@ if (!customElements.get('product-stock')) {
     }
 
     get productForm() {
-      return this.closest('.product__info-container').querySelector(`product-form`);
+      return this.closest('.product__info-container')?.querySelector(`product-form`);
     }
   });
 }
