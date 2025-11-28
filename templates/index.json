@@ -233,7 +233,7 @@
       ],
       "settings": {
         "heading": "Shop Bestsellers",
-        "price_color": "#537075",
+        "price_color": "#c32f2e",
         "heading_size": 34,
         "button_label": "View All",
         "button_url": "shopify://collections/bestselling-sofas"
