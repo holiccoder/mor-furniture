@@ -74,7 +74,7 @@
       "name": "Up to",
       "settings": {
         "title": "Get an additional 10%OFF!with minimum purchase of $1,499",
-        "link": "shopify://collections/happy-thanksgiving",
+        "link": "shopify://collections",
         "link_text": "Shop Thanksgiving Offers"
       }
     },
