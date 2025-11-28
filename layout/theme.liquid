@@ -238,29 +238,6 @@
         zipCode: mor_zipcode
       });
     }
-
-    // Clear cart attributes after syncing to cookies
-    if (hasUpdates) {
-          fetch('/cart/update.js', {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json'
-            },
-            body: JSON.stringify({
-              attributes: {
-                mor_store_code: "",
-                mor_store_name: "",
-                mor_warehouse_code: "",
-                mor_zipcode: "",
-            store_code: "" // Also clear this variant
-              }
-            })
-      }).then(() => {
-        console.log('Cart attributes cleared after sync');
-      }).catch(error => {
-        console.error('Error clearing cart attributes:', error);
-      });
-        }
   }).catch(error => {
     console.error('Error fetching cart:', error);
   });
