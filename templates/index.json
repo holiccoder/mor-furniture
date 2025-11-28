@@ -38,6 +38,27 @@
         "link_text": "Shop Thanksgiving Offers"
       }
     },
+    "biggest_discount_PLHPVC": {
+      "type": "biggest-discount",
+      "name": "Shop Biggest Discount",
+      "settings": {
+        "heading": "Shop Biggest Discount",
+        "collection": "shop-biggest-discounts",
+        "is_mobile_swipe": "true",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
+    },
     "widget_limited_sale_mGt7j4": {
       "type": "widget-limited-sale",
       "blocks": {
@@ -906,6 +927,7 @@
   "order": [
     "video_VDR3c4",
     "upto_kr79wP",
+    "biggest_discount_PLHPVC",
     "widget_limited_sale_mGt7j4",
     "widget_shop_best_w3KDym",
     "widget_arrivals_zKXiGb",
