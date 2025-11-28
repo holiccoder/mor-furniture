@@ -81,7 +81,7 @@
 
   .widget-arrivals .arrivals-button {
     border-radius: 4px;
-    background: var(--2, #35454E);
+    background: {{ section.settings.button_bg_color | default: '#35454E' }};
   }
   @media screen and (max-width: 767px) {
     .widget-arrivals .arrivals-button {
@@ -227,6 +227,12 @@
         "type": "text", 
         "id": "heading", 
         "label": "Heading" 
+      },
+      {
+        "type": "color",
+        "id": "button_bg_color",
+        "label": "Button background color",
+        "default": "#35454E"
       }
     ],
     "blocks": [
