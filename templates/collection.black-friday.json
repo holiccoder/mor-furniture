@@ -118,32 +118,72 @@
         "item_yHXJGA": {
           "type": "item",
           "settings": {
-            "filter_item_text": "Sofa",
-            "filter_item_link": "shopify://products/105014-london-rug-slone",
+            "filter_item_text": "Sofas",
+            "filter_item_link": "shopify://collections/sofa-on-sale",
             "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
           }
         },
         "item_X73cay": {
           "type": "item",
           "settings": {
-            "filter_item_text": "Sofa",
-            "filter_item_link": "shopify://products/105014-london-rug-slone",
+            "filter_item_text": "Sectionals",
+            "filter_item_link": "shopify://collections/sectional-on-sale",
             "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
           }
         },
         "item_eGztjt": {
           "type": "item",
           "settings": {
-            "filter_item_text": "Sofa",
-            "filter_item_link": "shopify://products/105014-london-rug-slone",
+            "filter_item_text": "Recliners",
+            "filter_item_link": "shopify://collections/recliner-on-sale",
             "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
           }
         },
         "item_EEWWm6": {
           "type": "item",
           "settings": {
-            "filter_item_text": "Sofa",
-            "filter_item_link": "shopify://products/105014-london-rug-slone",
+            "filter_item_text": "Beds",
+            "filter_item_link": "shopify://collections/bed-on-sale",
+            "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
+          }
+        },
+        "item_T6tWM4": {
+          "type": "item",
+          "settings": {
+            "filter_item_text": "Mattresses",
+            "filter_item_link": "shopify://collections/mattress-on-sale",
+            "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
+          }
+        },
+        "item_4cndtA": {
+          "type": "item",
+          "settings": {
+            "filter_item_text": "Dressers",
+            "filter_item_link": "shopify://collections/dresser-on-sale",
+            "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
+          }
+        },
+        "item_dJpDeg": {
+          "type": "item",
+          "settings": {
+            "filter_item_text": "Nightstands",
+            "filter_item_link": "shopify://collections/nightstand-on-sale",
+            "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
+          }
+        },
+        "item_bbfVDA": {
+          "type": "item",
+          "settings": {
+            "filter_item_text": "Tables",
+            "filter_item_link": "shopify://collections/table-on-sale",
+            "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
+          }
+        },
+        "item_BYmCQq": {
+          "type": "item",
+          "settings": {
+            "filter_item_text": "Chairs",
+            "filter_item_link": "shopify://collections/chair-on-sale",
             "filter_item_image": "shopify://shop_images/789338269Stonemeade_Sofa_Angle_1_1.png"
           }
         }
@@ -153,7 +193,12 @@
         "item_yHXJGA",
         "item_X73cay",
         "item_eGztjt",
-        "item_EEWWm6"
+        "item_EEWWm6",
+        "item_T6tWM4",
+        "item_4cndtA",
+        "item_dJpDeg",
+        "item_bbfVDA",
+        "item_BYmCQq"
       ],
       "name": "Intermediate Collection",
       "settings": {
