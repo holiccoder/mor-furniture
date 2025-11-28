@@ -170,7 +170,7 @@
     display: flex;
     align-content: center;
     flex-wrap: wrap;
-    color: var(--2-2, #537075);
+    color: {{ section.settings.price_color }};
     font-size: 22px;
     font-weight: 700;
     line-height: normal;
@@ -296,6 +296,12 @@
         "type": "text", 
         "id": "heading", 
         "label": "Heading" 
+      },
+      {
+        "type": "color",
+        "id": "price_color",
+        "label": "Price Color",
+        "default": "#537075"
       },
       {
         "type": "range",
