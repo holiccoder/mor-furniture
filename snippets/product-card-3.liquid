@@ -47,7 +47,7 @@
     {% endif %}
     </a>
     <div class="wishlist-badge product-card-3__wishlist">
-      {% render 'wishlist-button-intermediate', id: product.id %}
+      {% render 'wishlist-button-intermediate', id: product.id, product: product %}
     </div>
     {% if product.metafields.custom.product_extra_data_vendor_type == 'ENDLESS AISLE' or  product.metafields.custom.product_extra_data_vendor_type == 'ENDLESS AISLE MANUAL' %}
       <div class="online-only-badge">
