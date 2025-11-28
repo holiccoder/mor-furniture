@@ -20,15 +20,14 @@
     },
     "promotion_banner_FBUNKF": {
       "type": "promotion-banner",
-      "disabled": true,
       "name": "Promotion Banner",
       "settings": {
-        "promotion_text": "Order Early to Ensure On-Time Deliveny",
+        "promotion_text": "UP TO 50% OFF BLACK FRIDAY DEALS",
         "promotion_title": "BLACK FRIDAY",
         "promotion_subtitle": "Starts Now",
-        "label_text": "Enjoy 60-day price protection",
+        "label_text": "FREE WHITE GLOVE DELIVERY",
         "banner_link": "",
-        "background_image": "shopify://shop_images/black-firday-banner-bg.png"
+        "background_image": "shopify://shop_images/istockphoto-1148635445-612x612.jpg"
       }
     },
     "black_firday_promotion_product_list_ycPJHW": {
