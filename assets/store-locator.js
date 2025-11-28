@@ -377,7 +377,7 @@ class StoreLocatorDrawer extends HTMLElement {
 
       const storeInfoLink = storeItemDom.querySelector('.store-info-btn');
       if (storeInfoLink) {
-        storeInfoLink.href = `/pages/store-details?store_code=${store['store-cd']}`;
+        storeInfoLink.href = `/pages/store-details?store_code=${store['store-cd']}#erid54687405`;
       }
 
       const storeDirectionsLink = storeItemDom.querySelector('.store-directions');
