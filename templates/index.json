@@ -73,9 +73,9 @@
       "type": "upto",
       "name": "Up to",
       "settings": {
-        "title": "UP TO 50% OFF BLACK FRIDAY DEALS",
+        "title": "Get an additional 10%OFF!with minimum purchase of $1,499",
         "link": "shopify://pages/promotions",
-        "link_text": "Shop Black Friday"
+        "link_text": "Shop Thanksgiving Offers"
       }
     },
     "image_banner_9R6kBx": {
@@ -176,7 +176,8 @@
       "name": "Shop by Room",
       "settings": {
         "heading": "Shop by Room",
-        "color_scheme": ""
+        "color_scheme": "",
+        "label_bg_color": "#434341"
       }
     },
     "widget_shop_best_w3KDym": {
@@ -274,6 +275,7 @@
       ],
       "settings": {
         "heading": "Shop Bestsellers",
+        "price_color": "#537075",
         "heading_size": 34,
         "button_label": "View All",
         "button_url": "shopify://collections/bestselling-sofas"
@@ -323,7 +325,8 @@
       ],
       "name": "Shop by Price",
       "settings": {
-        "heading": ""
+        "heading": "",
+        "button_bg_color": "#35454e"
       }
     },
     "widget_credit_wix33V": {
@@ -617,6 +620,9 @@
       ],
       "name": "About Mor Widget",
       "settings": {
+        "background_color": "#f1ece2",
+        "icon_bg_color": "",
+        "button_bg_color": "",
         "image": "shopify://shop_images/Rectangle_13.png",
         "title": "Shop SleepMor",
         "subtitle": "Unlock better sleep with unbeatable prices on top mattresses. Shop online or visit our showrooms today!",
