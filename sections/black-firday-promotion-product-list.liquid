@@ -9,6 +9,15 @@
   .widget-black-friday-product-list .swiper:not(.swiper-horizontal) .swiper-slide {
     width: 25%;
   }
+  .widget-black-friday-product-list .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .widget-black-friday-product-list .section-heading a {
+    color: var(--2-2, #537075);
+    font-size: 16px;
+  }
 </style>
 <div class="section-{{ section.id }} widget-black-friday-product-list recently-viewed-products 
   {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}
@@ -21,7 +30,7 @@
       <div class="section-heading">
         <h2>{{ section.settings.heading }}</h2>
         {% if section.settings.collection %}
-          {% comment %} <a href="{{ section.settings.collection.url }}" class="view-all">{{ section.settings.button_label }}</a> {% endcomment %}
+          <a href="{{ section.settings.collection.url }}" class="view-all">{{ section.settings.button_label }}</a>
         {% endif %}
       </div>
     {% endif %}
