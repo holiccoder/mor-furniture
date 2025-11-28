@@ -29,46 +29,6 @@
         "padding_bottom": 0
       }
     },
-    "slideshow_y9E48k": {
-      "type": "slideshow",
-      "blocks": {
-        "slide_cGnrJh": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/banner_1.png",
-            "image_mobile": "shopify://shop_images/banner.jpg",
-            "text_box_blur": true,
-            "image_overlay_opacity": 40,
-            "heading": "High-Quality Furniture JustFor You",
-            "heading_size": "h1",
-            "subheading": "Our furniture is made from selected and best quality materials that are suitable for your dream home",
-            "button_label": "Shop Now",
-            "link": "shopify://pages/faq",
-            "button_style_secondary": false,
-            "show_text_box": true,
-            "box_align": "middle-left",
-            "text_alignment": "left",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-7ab25dfc-6b08-4b4f-bb56-69496909b16d"
-          }
-        }
-      },
-      "block_order": [
-        "slide_cGnrJh"
-      ],
-      "disabled": true,
-      "name": "Hero Image",
-      "settings": {
-        "layout": "full_bleed",
-        "slide_height": "medium",
-        "slider_visual": "counter",
-        "auto_rotate": false,
-        "change_slides_speed": 5,
-        "image_behavior": "none",
-        "show_text_below": false,
-        "accessibility_info": "Slideshow about our brand"
-      }
-    },
     "upto_kr79wP": {
       "type": "upto",
       "name": "Up to",
@@ -76,29 +36,6 @@
         "title": "Get an additional 10%OFF!with minimum purchase of $1,499",
         "link": "shopify://collections/all-products",
         "link_text": "Shop Thanksgiving Offers"
-      }
-    },
-    "image_banner_9R6kBx": {
-      "type": "image-banner",
-      "disabled": true,
-      "name": "Finance Promo Banner",
-      "settings": {
-        "image": "shopify://shop_images/FinanceBanner_61mo_Desktop_fc85ada1-953e-423f-85b8-e0bb0fafc3b0.jpg",
-        "image_mobile": "shopify://shop_images/FinanceBanner_61mo_Mobile.jpg",
-        "image_overlay_opacity": 0,
-        "image_height": "adapt",
-        "image_behavior": "none",
-        "desktop_content_position": "middle-center",
-        "desktop_content_alignment": "center",
-        "show_text_box": true,
-        "background_opacity": 1,
-        "color_scheme": "",
-        "mobile_text_color": "",
-        "mobile_text_container_color": "",
-        "stack_images_on_mobile": true,
-        "mobile_content_alignment": "center",
-        "show_text_below": true,
-        "mobile_container": true
       }
     },
     "widget_limited_sale_mGt7j4": {
@@ -534,66 +471,6 @@
         "heading": "More to Explore"
       }
     },
-    "widget_home_with_mor_image_VBiBMj": {
-      "type": "widget-home-with-mor-image",
-      "blocks": {
-        "image_bketh8": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "title": "Shopping Basics",
-            "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
-          }
-        },
-        "image_j3bbEn": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "title": "Shopping Basics",
-            "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
-          }
-        },
-        "image_eyryg6": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "title": "Shopping Basics",
-            "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
-          }
-        },
-        "image_TkrNhX": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "title": "Shopping Basics",
-            "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
-          }
-        },
-        "image_nng66G": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/ff238b1505889f3eb54948de01281a735279566c.png",
-            "title": "Shopping Basics",
-            "description": "I like this lace chair cover very much. lt lookssuper beautiful when placed outdoors."
-          }
-        }
-      },
-      "block_order": [
-        "image_bketh8",
-        "image_j3bbEn",
-        "image_eyryg6",
-        "image_TkrNhX",
-        "image_nng66G"
-      ],
-      "disabled": true,
-      "name": "Home with Mor Image",
-      "settings": {
-        "heading": "At Home with Mor Furniture",
-        "heading_size": 30,
-        "button_label": "View All",
-        "button_url": ""
-      }
-    },
     "widget_about_mor_GaqGpB": {
       "type": "widget-about-mor",
       "blocks": {
@@ -945,220 +822,6 @@
         "mobile_container": true
       }
     },
-    "widget_discover_top_7iJxp4": {
-      "type": "widget-discover-top",
-      "blocks": {
-        "item_ykB8qg": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/MLILY.jpg",
-            "url": "shopify://pages/mlily-mattresses"
-          }
-        },
-        "item_74dGpV": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Sealy.jpg",
-            "url": "shopify://pages/sealy-mattresses"
-          }
-        },
-        "item_3P7pwE": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Stearns_Foster.jpg",
-            "url": "shopify://pages/stearns-and-foster-mattresses"
-          }
-        },
-        "item_rWbUQF": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Tempur_Pedic.jpg",
-            "url": "shopify://pages/tempur-pedic-mattresses"
-          }
-        },
-        "item_Ldkffw": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/sleepmor.jpg",
-            "url": "shopify://pages/sleepmor"
-          }
-        },
-        "item_YmimxU": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Sherwood.jpg",
-            "url": "shopify://pages/sherwood-mattresses"
-          }
-        }
-      },
-      "block_order": [
-        "item_ykB8qg",
-        "item_74dGpV",
-        "item_3P7pwE",
-        "item_rWbUQF",
-        "item_Ldkffw",
-        "item_YmimxU"
-      ],
-      "disabled": true,
-      "settings": {
-        "heading": "DISCOVER TOP MATTRESS BRANDS",
-        "heading_size": 34,
-        "alignment": "center"
-      }
-    },
-    "widget_why_love_cgxjQM": {
-      "type": "widget-why-love",
-      "blocks": {
-        "item_YTmQAU": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/M4QL1QWJ4GVV2_2x_260a748a-072a-4040-814d-2b5539e2e9fe.png",
-            "title": "\"A rug that's as gorgeous as it is practical.\"",
-            "button_label": "SHOP THE MELROSE",
-            "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
-          }
-        },
-        "item_TWEENM": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Lexington_Atwood_Chair_2x_dcc2fdee-def2-42f5-804b-b2a018120b81.png",
-            "title": "\"A rug that's as gorgeous as it is practical.\"",
-            "button_label": "SHOP THE MELROSE",
-            "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
-          }
-        },
-        "item_AGGrCX": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/West_Coast_Home_Furniture_Stores_Mor_Furniture_for_Less_2x_b2809d46-8c30-44d1-903e-8ddcc7598bb0.png",
-            "title": "\"A rug that's as gorgeous as it is practical.\"",
-            "button_label": "SHOP THE MELROSE",
-            "button_url": "shopify://products/brazil-sofa"
-          }
-        },
-        "item_MzfU6h": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/West_Coast_Home_Furniture_Stores_Mor_Furniture_for_Less_2x_b2809d46-8c30-44d1-903e-8ddcc7598bb0.png",
-            "title": "\"A rug that's as gorgeous as it is practical.\"",
-            "button_label": "SHOP THE MELROSE",
-            "button_url": "shopify://products/brazil-sofa"
-          }
-        }
-      },
-      "block_order": [
-        "item_YTmQAU",
-        "item_TWEENM",
-        "item_AGGrCX",
-        "item_MzfU6h"
-      ],
-      "disabled": true,
-      "settings": {
-        "heading": "Why Love Us",
-        "description": "Read our five-star reviews and see why customers love us!",
-        "button_label": "Shop Now",
-        "button_url": "shopify://pages/find-store",
-        "alignment": "center"
-      }
-    },
-    "widget_cards_k8PUcH": {
-      "type": "widget-cards",
-      "blocks": {
-        "card_TExC3L": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/451545197_505217988618229_2564267096209359392_n_2x_2822a171-e41f-47a7-b59f-2352ebabdcae.png",
-            "title": "Photo by @thewallcasdc",
-            "link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
-          }
-        },
-        "card_L4kkEx": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/453061455_404820202053863_6072242019271671217_n_2x_75e1fe4b-afe2-4ed6-9ed7-9a3d5df1600b.png",
-            "title": "Photo by @thewallcasdc",
-            "link": "shopify://products/mia-reclining-sofa"
-          }
-        },
-        "card_hNmRVz": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/454847697_1510749592876894_3524762423033332717_n_2x_de6992cf-8a9c-4200-b354-62ac96cd7a81.png",
-            "title": "Photo by @thewallcasdc",
-            "link": "shopify://pages/find-store"
-          }
-        }
-      },
-      "block_order": [
-        "card_TExC3L",
-        "card_L4kkEx",
-        "card_hNmRVz"
-      ],
-      "disabled": true,
-      "settings": {
-        "header": "More collection cards",
-        "heading_size": 34,
-        "description": "<p>Share Your Photos, Get Inspired <a href=\"/products/bellamy-sleigh-bed-in-light-gray-queen-copy\" title=\"Bellamy Sleigh Bed in Light Gray, Queen (Copy)\">#MorFurniture</a></p>",
-        "button_label": "Get Insprised",
-        "button_link": ""
-      }
-    },
-    "image_with_text_HadY3A": {
-      "type": "image-with-text",
-      "blocks": {
-        "heading_BPVb6r": {
-          "type": "heading",
-          "settings": {
-            "heading": "Give Mor",
-            "heading_size": "h1"
-          }
-        },
-        "text_wrLLef": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Mor Gives Back to the Community. Giving the opportunity to rise in our local communities through better sleep and comfort for all.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_bchgkC": {
-          "type": "button",
-          "settings": {
-            "button_label": "Learn More",
-            "button_link": "shopify://collections",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_BPVb6r",
-        "text_wrLLef",
-        "button_bchgkC"
-      ],
-      "disabled": true,
-      "settings": {
-        "link_to_sub_nav": "",
-        "image": "shopify://shop_images/20241218174510_2x_c38924cf-833f-4a76-b5d8-0a83b7d230a6.png",
-        "height": "adapt",
-        "desktop_image_width": "large",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "center",
-        "section_color_scheme": "",
-        "color_scheme": "scheme-2",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": true,
-        "padding_top_m": 0,
-        "padding_bottom_m": 0,
-        "inline_padding_m": true
-      }
-    },
     "widget_content_N8zNCV": {
       "type": "widget-content",
       "blocks": {
@@ -1238,47 +901,11 @@
         "content_Xw9Trq"
       ],
       "settings": {}
-    },
-    "newsletter_xQJdqf": {
-      "type": "newsletter",
-      "blocks": {
-        "heading_Knj693": {
-          "type": "heading",
-          "settings": {
-            "heading": "SAVE $20",
-            "heading_size": "h1"
-          }
-        },
-        "paragraph_bp9hD9": {
-          "type": "paragraph",
-          "settings": {
-            "text": "<p>Subscribe to our newsletter and get $20 off your first purchase</p>"
-          }
-        },
-        "email_form_feM4TB": {
-          "type": "email_form",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "heading_Knj693",
-        "paragraph_bp9hD9",
-        "email_form_feM4TB"
-      ],
-      "disabled": true,
-      "settings": {
-        "color_scheme": "scheme-2",
-        "full_width": true,
-        "padding_top": 72,
-        "padding_bottom": 68
-      }
     }
   },
   "order": [
     "video_VDR3c4",
-    "slideshow_y9E48k",
     "upto_kr79wP",
-    "image_banner_9R6kBx",
     "widget_limited_sale_mGt7j4",
     "widget_shop_best_w3KDym",
     "widget_arrivals_zKXiGb",
@@ -1286,18 +913,12 @@
     "image_with_text_eQ4Lix",
     "image_with_text_rkBQX8",
     "widget_more_explore_LMP7qJ",
-    "widget_home_with_mor_image_VBiBMj",
     "widget_about_mor_GaqGpB",
     "widget_discover_brands_fUiMXk",
     "widget_multicolumn_8MxtgN",
     "widget_more_options_Uww98C",
     "widget_blog_R7rLQY",
     "image_banner_FGgaNt",
-    "widget_discover_top_7iJxp4",
-    "widget_why_love_cgxjQM",
-    "widget_cards_k8PUcH",
-    "image_with_text_HadY3A",
-    "widget_content_N8zNCV",
-    "newsletter_xQJdqf"
+    "widget_content_N8zNCV"
   ]
 }
