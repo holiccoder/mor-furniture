@@ -32,9 +32,14 @@ class CollectionCustomFilter extends HTMLElement {
             const doc = parser.parseFromString(responseText, 'text/html');
             const newProducts = doc.querySelector('main product-list');
             const currentProducts = document.querySelector('main product-list');
+            const newAsideFilter = doc.querySelector('.filter-aside');
+            const currentAsideFilter = document.querySelector('.filter-aside');
 
             if (newProducts && currentProducts) {
                 currentProducts.innerHTML = newProducts.innerHTML;
+            }
+            if (newAsideFilter && currentAsideFilter) {
+                currentAsideFilter.innerHTML = newAsideFilter.innerHTML;
             }
         })
         .catch((error) => {
@@ -43,6 +48,23 @@ class CollectionCustomFilter extends HTMLElement {
 
 
 
+    }
+
+    loading(isLoading) {
+        const loadingClass = 'collection-custom-filter-loading';
+        let loadingDom = document.querySelector(`.${loadingClass}`);
+        const bodyDom = document.querySelector('body');
+
+        if (isLoading && !loadingDom) {
+            loadingDom = document.createElement('div');
+            loadingDom.className = loadingClass;
+            loadingDom.innerHTML = '<div class="spinner"></div>';
+            bodyDom.appendChild(loadingDom);
+            loadingDom.classList.add('active');
+        } else if (!isLoading && loadingDom) {
+            loadingDom.classList.remove('active');
+        }
+        
     }
 
 }
