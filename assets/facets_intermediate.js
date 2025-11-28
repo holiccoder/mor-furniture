@@ -177,9 +177,14 @@ class FacetFiltersFormIntermediate extends HTMLElement {
   }
 
   static renderProductGridContainer(html) {
-    document.getElementById("ProductGridContainer").innerHTML = new DOMParser()
-      .parseFromString(html, "text/html")
-      .getElementById("ProductGridContainer").innerHTML;
+    const newHtml = new DOMParser().parseFromString(html, "text/html");
+
+    document.querySelector("facet-filters-form-intermediate").innerHTML = newHtml.querySelector("facet-filters-form-intermediate").innerHTML;
+    document.querySelector("product-list").innerHTML = newHtml.querySelector("product-list").innerHTML;
+
+    // document.getElementById("ProductGridContainer").innerHTML = new DOMParser()
+    //   .parseFromString(html, "text/html")
+    //   .getElementById("ProductGridContainer").innerHTML;
 
     document
       .getElementById("ProductGridContainer")

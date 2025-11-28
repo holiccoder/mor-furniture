@@ -27,6 +27,12 @@
     .main-collection-product-grid-new1.product-style__promotional .product-grid {
         display: flex;
     }
+
+    .main-collection-product-grid-new1.product-style__promotional .product-grid .more-in-collection__card {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+    }
     .main-collection-product-grid-new1.product-style__promotional .promotional-product-card {
         display: flex;
         flex-direction: row;
