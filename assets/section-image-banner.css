@@ -556,7 +556,7 @@
   position: relative;
 }
 .image-banner-no-space .image-banner__link {
-  display: none;
+  display: block;
   position: absolute;
   top: 0;
   left: 0;
