@@ -47,7 +47,7 @@
                     <div class="item-title">{{ block.settings.title }}</div>
                   {%- endif -%}
                   {%- if block.settings.label_text -%}
-                    <div class="widget-limited__label-text">{{ block.settings.label_text }}</div>
+                    <div class="widget-limited__label-text" style="background: {{ section.settings.label_bg_color }};">{{ block.settings.label_text }}</div>
                   {%endif %}
                 </div>
               </div>
@@ -161,6 +161,12 @@
         "id": "color_scheme",
         "label": "Color Schema",
         "default": "scheme-1"
+      },
+      {
+        "type": "color",
+        "id": "label_bg_color",
+        "label": "Label background color",
+        "default": "#434341"
       }
     ],
     "blocks": [
