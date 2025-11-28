@@ -362,11 +362,15 @@ body:has(.section-header .drawer-menu) .announcement-bar-section .page-width {
   z-index: 0;
 }
 
-.section + .section {
+.section + .section,
+.image-banner-no-space + .section {
   margin-top: var(--spacing-sections-mobile);
 }
 
+
+
 @media screen and (min-width: 769px) {
+  .image-banner-no-space + .section,
   .section + .section {
     margin-top: var(--spacing-sections-desktop);
   }
