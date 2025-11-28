@@ -184,6 +184,10 @@
     </div>
   </div>
   {% endif %}
+
+  {% if section.settings.link != blank %}
+    <a href="{{ section.settings.link }}" class="image-banner__link"></a>
+  {% endif %}
 </div>
 
 {% schema %}
@@ -194,6 +198,11 @@
     "groups": ["header", "footer"]
   },
   "settings": [
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Image Jump URL"
+    },
     {
       "type": "image_picker",
       "id": "image",
