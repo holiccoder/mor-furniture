@@ -1,0 +1,222 @@
+{{ 'product-card-3.css' | asset_url | stylesheet_tag }}
+<style>
+  .widget-black-friday-product-list .swiper-slide {
+    height: auto;
+  }
+  .widget-black-friday-product-list .swiper:not(.swiper-horizontal) .swiper-wrapper {
+    gap: 5px;
+  }
+  .widget-black-friday-product-list .swiper:not(.swiper-horizontal) .swiper-slide {
+    width: 25%;
+  }
+</style>
+<div class="section-{{ section.id }} widget-black-friday-product-list recently-viewed-products 
+  {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}
+  {% if section.settings.hide_on_desktop %}hide_on_desktop{% endif %}
+  "
+  style="background-color: {{ section.settings.background_color }}"
+>
+  <div class="page-width">
+    {% if section.settings.heading != blank %}
+      <div class="section-heading">
+        <h2>{{ section.settings.heading }}</h2>
+        {% if section.settings.collection %}
+          {% comment %} <a href="{{ section.settings.collection.url }}" class="view-all">{{ section.settings.button_label }}</a> {% endcomment %}
+        {% endif %}
+      </div>
+    {% endif %}
+    {% if section.settings.collection != blank and section.settings.collection.products.size > 0 %}
+      <common-swiper class="swiper-father">
+        <script type="application/json" data-swiper-config>
+          {
+            "ResizeObserverSize": true,
+            "breakpoints": {
+              "375": {
+                "slidesPerView": {{ section.settings.mobile_slides }},
+                "spaceBetween": {{ section.settings.mobile_slide_gap }}
+              },
+              "768": {
+                "slidesPerView": {{ section.settings.tablet_slides }},
+                "spaceBetween": {{ section.settings.tablet_slide_gap }}
+              },
+              "1080": {
+                "slidesPerView": {{ section.settings.notebook_slides }},
+                "spaceBetween": {{ section.settings.notebook_slide_gap }}
+              },
+              "1440": {
+                "slidesPerView": {{ section.settings.medium_slides }},
+                "spaceBetween": {{ section.settings.medium_slide_gap }}
+              },
+              "1680": {
+                "slidesPerView": {{ section.settings.desktop_slides }},
+                "spaceBetween": {{ section.settings.desktop_slide_gap }}
+              }
+            },
+            "scrollbar": {
+              "el": ".swiper-scrollbar",
+              "draggable": true
+            }
+          }
+        </script>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            {% for product in section.settings.collection.products %}
+              <div class="swiper-slide">
+                {% render 'product-card-biggest-discount', product: product, open_modal: true %}
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+        <div class="swiper-scrollbar"></div>
+      </common-swiper>
+    {% endif %}
+  </div>
+</div>
+
+<script src="{{ 'discount-amount-tag.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Shop Biggest Discount",
+  "class": "section black-friday-product-list biggest-discount",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "select",
+      "id": "is_mobile_swipe",
+      "label": "Enable Mobile Swipe",
+      "options": [
+        { "value": "true", "label": "Yes" },
+        { "value": "false", "label": "No" }
+      ],
+      "default": "true"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button Label",
+      "default": "View All"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button URL"
+    },
+    {
+      "type": "range",
+      "id": "desktop_slides",
+      "label": "Desktop Slides",
+      "min": 1,
+      "max": 10,
+      "step": 0.1,
+      "default": 4,
+      "info": "When the screen width is greater than 1680px"
+    },
+    {
+      "type": "range",
+      "id": "desktop_slide_gap",
+      "label": "Desktop Slide Gap",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 5,
+      "unit": "PX",
+      "info": "When the screen width is greater than 1680px"
+    },
+    {
+      "type": "range",
+      "id": "medium_slides",
+      "label": "Medium Slides",
+      "min": 1,
+      "max": 10,
+      "step": 0.1,
+      "default": 4,
+      "info": "When the screen width is greater than 1440px"
+    },
+    {
+      "type": "range",
+      "id": "medium_slide_gap",
+      "label": "Medium Slide Gap",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 5,
+      "unit": "PX",
+      "info": "When the screen width is greater than 1440px"
+    },
+    {
+      "type": "range",
+      "id": "notebook_slides",
+      "label": "Notebook Slides",
+      "min": 1,
+      "max": 10,
+      "step": 0.1,
+      "default": 4,
+      "info": "When the screen width is greater than 1080px"
+    },
+    {
+      "type": "range",
+      "id": "notebook_slide_gap",
+      "label": "Notebook Slide Gap",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 5,
+      "unit": "PX",
+      "info": "When the screen width is greater than 1080px"
+    },
+    {
+      "type": "range",
+      "id": "tablet_slides",
+      "label": "Tablet Slides",
+      "min": 1,
+      "max": 10,
+      "step": 0.1,
+      "default": 4,
+      "info": "When the screen width is greater than 768px"
+    },
+    {
+      "type": "range",
+      "id": "tablet_slide_gap",
+      "label": "Tablet Slide Gap",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 5,
+      "unit": "PX",
+      "info": "When the screen width is greater than 768px"
+    },
+    {
+      "type": "range",
+      "id": "mobile_slides",
+      "label": "Mobile Slides",
+      "min": 1,
+      "max": 3,
+      "step": 0.1,
+      "default": 1.5,
+      "info": "When the screen is below 768px"
+    },
+    {
+      "type": "range",
+      "id": "mobile_slide_gap",
+      "label": "Mobile Slide Gap",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 5,
+      "unit": "PX",
+      "info": "When the screen is below 768px"
+    }
+  ],
+  "presets": [{ "name": "Shop Biggest Discount" }]
+}
+{% endschema %}

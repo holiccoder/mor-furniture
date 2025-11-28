@@ -61,9 +61,11 @@
     flex: 1;
   }
 
+.product-card-3 discount-amount-tag [data-discount-amount-tag-value]:empty,
 .product-card-3 discount-tag [data-discount-tag-value]:empty {
   display: none !important;
 }
+.product-card-3 discount-amount-tag [data-discount-amount-tag-value],
 .product-card-3 discount-tag [data-discount-tag-value] {
   display: inline-block;
   color: #FFF;
@@ -165,6 +167,31 @@
     justify-content: center;
     border-radius: 2px;
     height: 30px;
+  }
+
+  .product-card-3__badges {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .product-card-3__badges .doorbusters-badge {
+    background-color: #C32F2E;
+    color: #FFFFFF;
+    font-size: 9px;
+    font-weight: 600;
+    line-height: normal;
+    padding: 4px 8px;
+    border-radius: 2px;
+    position: static;
+  }
+
+  .product-card-3__badges .online-only-badge {
+    position: static;
   }
   @media screen and (max-width: 768px) {
     .product-card-3__quicklook {
