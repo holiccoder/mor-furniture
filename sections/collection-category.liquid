@@ -1,37 +1,27 @@
 {% style %}
   .collection-category__grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2.7rem;
-  }
-  .collection-category__grid.small\:hide {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
-    gap: 2.7rem;
+    gap: 4%;
   }
-  .collection-category__grid.small\:hide  .collection-category__item-image {
+  .collection-category__grid .collection-category__item-image {
     width: 100%;
-    height: unset;
     padding-top: 100%;
   }
   @media screen and (min-width: 769px) and (max-width: 1200px) {
-    .collection-category__grid.small\:hide {
+    .collection-category__grid {
       grid-template-columns: repeat(4, 1fr);
     }
   }
   .collection-category__grid.justify-center {
     justify-content: center;
   }
-  .collection-category__item {
-    flex: 1;
-    max-width: 24.4rem;
-  }
   .collection-category__item a {
     text-decoration: none;
   }
   .collection-category__item-image {
-    height: 24.4rem;
-    width: 24.4rem;
+    width: 100%;
+    padding-top: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -41,7 +31,7 @@
     position: relative;
   }
   .collection-category__item-image img {
-    width: 78%;
+    width: 83%;
     height: auto;
     position: absolute;
     top: 50%;
@@ -57,6 +47,9 @@
     width: 100%;
   }
   @media screen and (max-width: 768px) {
+    .collection-category__grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
     .collection-category .section-heading {
       margin-bottom: 54px;
       margin-top: 0;
@@ -65,16 +58,9 @@
       gap: 4.5rem;
       justify-content: space-between;
     }
-    .collection-category__item {
-      max-width: fit-content;
-    }
     .collection-category__item-image {
-      height: 38.4vw;
-      width: 38.4vw;
       padding-top: 100%;
       position: relative;
-    }
-    .collection-category__item-image img {
     }
     .collection-category__grid .swiper-slide {
       display: grid;
@@ -115,6 +101,13 @@
     }
     .collection-category__grid .swiper-navigation .swiper-button-next {
       background: var(--2-2, #537075);
+    }
+  }
+
+  @media screen and (max-width: 425px) {
+    .collection-category__grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3.2rem;
     }
   }
 {% endstyle %}
