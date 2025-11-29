@@ -18,27 +18,27 @@
         "margin_inline": 0
       }
     },
-    "promotion_banner_FBUNKF": {
+    "promotion_banner_AVrVVq": {
       "type": "promotion-banner",
       "name": "Promotion Banner",
       "settings": {
-        "promotion_text": "Get an additional 10%OFF!with minimum purchase of $1,499",
-        "promotion_title": "Happy Thanksgiving!",
+        "promotion_text": "UP TO 50% OFF BLACK FRIDAY DEALS",
+        "promotion_title": "BLACK FRIDAY",
         "promotion_subtitle": "Starts Now",
         "label_text": "FREE WHITE GLOVE DELIVERY",
         "banner_link": "",
-        "background_image": "shopify://shop_images/screenshot-20251128-125201.png"
+        "background_image": "shopify://shop_images/istockphoto-1148635445-612x612.jpg"
       }
     },
-    "black_firday_promotion_product_list_ycPJHW": {
+    "black_firday_promotion_product_list_J6VjTR": {
       "type": "black-firday-promotion-product-list",
       "name": "Black Friday Product List",
       "settings": {
-        "heading": "Shop Thanksgiving Offers",
-        "collection": "happy-thanksgiving",
+        "heading": "Shop Biggest Discounts",
+        "collection": "shop-biggest-discounts",
         "is_mobile_swipe": "true",
         "button_label": "View All",
-        "button_url": "shopify://collections/happy-thanksgiving",
+        "button_url": "shopify://collections/clearance",
         "desktop_slides": 4,
         "desktop_slide_gap": 5,
         "medium_slides": 4,
@@ -603,8 +603,8 @@
   },
   "order": [
     "widget_breadcrumb_nkMQT9",
-    "promotion_banner_FBUNKF",
-    "black_firday_promotion_product_list_ycPJHW",
+    "promotion_banner_AVrVVq",
+    "black_firday_promotion_product_list_J6VjTR",
     "image_banner_w66Xty",
     "banner",
     "product-grid",
