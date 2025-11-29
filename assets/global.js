@@ -2400,11 +2400,23 @@ customElements.define(
   class ProductCollect extends HTMLElement {
     static key = "__product_wishlist__";
     static maxLength = 20;
+    static wishlistVersion = '1.2'
 
     constructor() {
       super();
+
+      const getwishlistVersion = localStorage.getItem('__product_wishlist_version__');
+      if (getwishlistVersion !== ProductCollect.wishlistVersion) {
+        localStorage.removeItem(ProductCollect.key);
+        localStorage.setItem('__product_wishlist_version__', ProductCollect.wishlistVersion);
+      }
       // this.productId = this.getAttribute("product-id");
       this.productHandle = this.getAttribute("product-handle");
+      this.productTitle = this.getAttribute("product-title");
+      this.productImage = this.getAttribute("product-img");
+      this.productUrl = this.getAttribute("product-url");
+      this.productSku = this.getAttribute("product-sku");
+      this.productVariantId = this.getAttribute("product-variant-id");
 
       if (!this.productHandle) return;
       // if (!this.productId) return;
@@ -2443,6 +2455,11 @@ customElements.define(
       }
       this.collectList.push({
         handle: this.productHandle,
+        img: this.productImage || '',
+        title: this.productTitle || '',
+        sku: this.productSku || '',
+        variantId: this.productVariantId || '',
+        url: this.productUrl || '',
         qty: 1
       })
       localStorage.setItem(
