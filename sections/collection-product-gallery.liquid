@@ -40,7 +40,7 @@
     <div class="section-heading">
       <h2>{{ section.settings.title }}</h2>
       {% if section.settings.show_shop_all %}
-        <a href="{{ section.settings.shop_all_url }}" class="collection-product-gallery__shop-all">Shop All</a>
+        <a href="{{ section.settings.shop_all_url }}" class="collection-product-gallery__shop-all small:hide">Shop All</a>
       {% endif %}
     </div>
     {% if template.name == 'collection' %}
@@ -59,6 +59,14 @@
           {% render 'more-in-collection-card', product: product, open_modal: true %}
         {% endfor %}
       </div>
+    {% endif %}
+
+    {% if section.settings.show_shop_all %}
+    <div class="text-center medium:hide">
+      <a class="collection-product-gallery__shop-all button" href="{{ section.settings.shop_all_url }}">
+        View More
+      </a>
+    </div>
     {% endif %}
   </div>
 </div>
