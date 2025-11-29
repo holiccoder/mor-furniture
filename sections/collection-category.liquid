@@ -63,7 +63,7 @@
     }
     .collection-category__grid {
       gap: 4.5rem;
-      justify-content: center;
+      justify-content: space-between;
     }
     .collection-category__item {
       max-width: fit-content;
@@ -123,7 +123,7 @@
     <div class="section-heading">
       <h2>{{ section.settings.title }}</h2>
     </div>
-    <div class="collection-category__grid {% if section.settings.content_align == 'center' %} justify-center {% endif %} small:hide">
+    <div class="collection-category__grid {% if section.settings.content_align == 'center' %} justify-center {% endif %}">
       {% for block in section.blocks %}
         <div class="collection-category__item">
           {% if block.settings.url != blank %}
@@ -141,7 +141,7 @@
         </div>
       {% endfor %}
     </div>
-    <div class="collection-category__grid {% if section.settings.content_align == 'center' %} justify-center {% endif %} mobile medium:hide">
+    {% comment %} <div class="collection-category__grid {% if section.settings.content_align == 'center' %} justify-center {% endif %} mobile medium:hide">
       <common-swiper class="swiper-father">
         <script type="application/json" data-swiper-config>
           {
@@ -200,7 +200,7 @@
           </div>
         {% endif %}
       </common-swiper>
-    </div>
+    </div> {% endcomment %}
   </div>
 </div>
 {% schema %}
