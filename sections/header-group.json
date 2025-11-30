@@ -17,7 +17,7 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Open Black Friday 9AM-9PM",
+            "text": "Shop Black Friday Deals All Weekend",
             "link": "/pages/promotions"
           }
         }
