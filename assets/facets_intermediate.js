@@ -178,9 +178,16 @@ class FacetFiltersFormIntermediate extends HTMLElement {
 
   static renderProductGridContainer(html) {
     const newHtml = new DOMParser().parseFromString(html, "text/html");
-
-    document.querySelector("facet-filters-form-intermediate").innerHTML = newHtml.querySelector("facet-filters-form-intermediate").innerHTML;
+    const container = document.querySelector("facet-filters-form-intermediate");
+    container.innerHTML = newHtml.querySelector("facet-filters-form-intermediate").innerHTML;
+  
     document.querySelector("product-list").innerHTML = newHtml.querySelector("product-list").innerHTML;
+
+    const facetForm = container.querySelector("form");
+    if (facetForm) {
+      const instance = container;
+      facetForm.addEventListener("input", instance.debouncedOnSubmit.bind(instance));
+    }
 
     // document.getElementById("ProductGridContainer").innerHTML = new DOMParser()
     //   .parseFromString(html, "text/html")
