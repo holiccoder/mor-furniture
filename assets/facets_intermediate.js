@@ -202,6 +202,10 @@ class FacetFiltersFormIntermediate extends HTMLElement {
           ".facets-container .loading__spinner, facet-filters-form-intermediate .loading__spinner"
         );
         loadingSpinners.forEach((spinner) => spinner.classList.add("hidden"));
+        document
+          ?.getElementById("ProductGridContainer")
+          ?.querySelector(".collection")
+          ?.classList.remove("loading");
         return
       } 
     const count = new DOMParser()
