@@ -42,7 +42,7 @@
       "type": "biggest-discount",
       "name": "Shop Biggest Discount",
       "settings": {
-        "heading": "Shop Our Biggest Discount",
+        "heading": "Shop Our Biggest Discounts",
         "collection": "shop-biggest-discounts",
         "is_mobile_swipe": "true",
         "button_label": "View All",
