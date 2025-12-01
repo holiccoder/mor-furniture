@@ -47,6 +47,27 @@
 </script>
 
 <script>
+/**
+ * Check for region_id in URL and process it
+ */
+function checkRegionIdFromUrl() {
+  const urlParams = new URLSearchParams(window.location.search);
+  const regionId = urlParams.get('region_id');
+  
+  if (!regionId) {
+    return null;
+  }
+  
+  const zipcode = window.REGION_ZIPCODES[regionId];
+  
+  if (zipcode) {
+    console.log('Region ID detected:', regionId, '→ Zipcode:', zipcode);
+    return zipcode;
+  } else {
+    console.warn('Unknown region_id:', regionId);
+    return null;
+  }
+}
 document.addEventListener('DOMContentLoaded', function() {
   const zipcodeLocator = document.querySelector('header-zipcode-locator');
 
@@ -84,13 +105,22 @@ document.addEventListener('DOMContentLoaded', function() {
   const storedStoreCode = getCookie('mor_store_code');
   const storedStoreName = getCookie('mor_store_name');
 
-  if (storedZipCode && storedStoreCode) {
-    // Display store name if available, otherwise zip code
-    emptyText.textContent = storedStoreName || storedZipCode;
-    input.value = storedZipCode;
+  const regionZipcode = checkRegionIdFromUrl();
+  
+  if (regionZipcode) {
+    // Region ID found - use it
+    console.log('Using zipcode from region_id:', regionZipcode);
+    input.value = regionZipcode;
+    submitZipCode(regionZipcode);
   } else {
-    // No stored zip code, attempt geolocation
-    getUserLocation();
+    if (storedZipCode && storedStoreCode) {
+      // Display store name if available, otherwise zip code
+      emptyText.textContent = storedStoreName || storedZipCode;
+      input.value = storedZipCode;
+    } else {
+      // No stored zip code, attempt geolocation
+      getUserLocation();
+    }
   }
 
   // Geolocation functions
