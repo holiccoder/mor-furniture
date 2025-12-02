@@ -599,6 +599,14 @@
             "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
             "url": "shopify://collections/stearns-foster-mattresses"
           }
+        },
+        "item_8tikqM": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_27_1.jpg",
+            "brand_logo": "shopify://shop_images/d12b1c_ea5ba1bf51bf42229d3889c024f91d04_mv2.png",
+            "url": "shopify://collections/sherwood-mattresses"
+          }
         }
       },
       "block_order": [
@@ -606,7 +614,8 @@
         "item_zBjKcX",
         "item_8KxtDA",
         "item_w3nNmC",
-        "item_fm6RXh"
+        "item_fm6RXh",
+        "item_8tikqM"
       ],
       "name": "Discover Brand",
       "settings": {
