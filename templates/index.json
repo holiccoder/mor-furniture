@@ -293,7 +293,7 @@
       "settings": {
         "link": "https://etail.mysynchrony.com/eapply/eapply.action?uniqueId=95581C3A0067916B2EBB4CCD03C8E9D964DFBFA9D48729A5&client=Mor%20Furniture",
         "image": "shopify://shop_images/mor-credit-image_7551c705-ed3b-484a-b203-65a6708cfda4.png",
-        "image_mobile": "shopify://shop_images/image-banner-mobile_bb21cdd6-7d4f-4737-8f40-58f46ec4533e.png",
+        "image_mobile": "shopify://shop_images/mobile_morcredit.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
