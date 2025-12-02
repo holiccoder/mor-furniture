@@ -102,19 +102,6 @@
         "padding_bottom": 0
       }
     },
-    "image_banner_easy_mAQhYG": {
-      "type": "image-banner-easy",
-      "disabled": true,
-      "name": "Image banner(easy)",
-      "settings": {
-        "link_to_sub_nav": "",
-        "image": "shopify://shop_images/Promotions_Desktop_BF_LastChance_12.1.jpg",
-        "full_width": true,
-        "desktop_content_position": "middle-center",
-        "desktop_content_alignment": "center",
-        "color_scheme": ""
-      }
-    },
     "image_banner_no_sapce_6ajCpw": {
       "type": "image-banner-no-sapce",
       "name": "Image banner no space",
@@ -374,7 +361,6 @@
   "order": [
     "slideshow_HzLde7",
     "rich_text_khJVd9",
-    "image_banner_easy_mAQhYG",
     "image_banner_no_sapce_6ajCpw",
     "image_banner_easy_3ibfqj",
     "widget_collection_product_ELy8Ga",
