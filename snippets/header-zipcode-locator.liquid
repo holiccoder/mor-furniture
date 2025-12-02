@@ -220,6 +220,9 @@ document.addEventListener('DOMContentLoaded', function() {
         // Update cart with store code attribute
         await updateCartAttribute(data.storeCode);
 
+        // Trigger price update after cookies are set
+        updateStorePrices();
+
         console.log('Store code saved from geolocation:', data.storeCode);
       } else {
         console.log('Geolocated zip code is outside delivery area');
@@ -298,6 +301,26 @@ document.addEventListener('DOMContentLoaded', function() {
       console.error('Error parsing store metafields:', error);
       return 'Out of delivery area';
     }
+  }
+
+  function updateStorePrices() {
+    console.log('Updating store prices...');
+    
+    // Find all store-price elements on the page
+    const storePriceElements = document.querySelectorAll('store-price');
+    
+    if (storePriceElements.length === 0) {
+      console.log('No store-price elements found on page');
+      return;
+    }
+    
+    // Trigger price update for each element
+    storePriceElements.forEach(element => {
+      // Re-run the store code detection and price rendering
+      element.getCurrentStoreCode();
+      element.renderPrice();
+      console.log('Price updated for element:', element);
+    });
   }
 
   async function updateCartAttribute(storeCode) {
