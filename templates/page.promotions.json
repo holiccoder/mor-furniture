@@ -104,6 +104,7 @@
     },
     "image_banner_easy_mAQhYG": {
       "type": "image-banner-easy",
+      "disabled": true,
       "name": "Image banner(easy)",
       "settings": {
         "link_to_sub_nav": "",
@@ -112,6 +113,29 @@
         "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
         "color_scheme": ""
+      }
+    },
+    "image_banner_no_sapce_6ajCpw": {
+      "type": "image-banner-no-sapce",
+      "name": "Image banner no space",
+      "settings": {
+        "link": "shopify://pages/finance",
+        "image": "shopify://shop_images/Promotions_Desktop_BF_LastChance_12.1.jpg",
+        "image_mobile": "shopify://shop_images/Promotions_Mobile_BF_LastChance_12.1.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
       }
     },
     "image_banner_easy_3ibfqj": {
@@ -351,6 +375,7 @@
     "slideshow_HzLde7",
     "rich_text_khJVd9",
     "image_banner_easy_mAQhYG",
+    "image_banner_no_sapce_6ajCpw",
     "image_banner_easy_3ibfqj",
     "widget_collection_product_ELy8Ga",
     "widget_collection_product_jwtPDp",
