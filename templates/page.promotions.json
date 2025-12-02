@@ -107,7 +107,7 @@
       "name": "Image banner(easy)",
       "settings": {
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/FD_Desktop_Active_BF25.jpg",
+        "image": "shopify://shop_images/Promotions_Desktop_BF_LastChance_12.1.jpg",
         "full_width": true,
         "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
@@ -116,6 +116,7 @@
     },
     "image_banner_easy_3ibfqj": {
       "type": "image-banner-easy",
+      "disabled": true,
       "name": "Image banner(easy)",
       "settings": {
         "link_to_sub_nav": "https://www.morfurniture.com/pages/finance",
