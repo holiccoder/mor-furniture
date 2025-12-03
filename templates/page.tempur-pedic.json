@@ -20,9 +20,10 @@
     },
     "brand_page_banner_zCQDmi": {
       "type": "brand-page-banner",
+      "disabled": true,
       "name": "Brand Page Banner",
       "settings": {
-        "banner_image": "shopify://shop_images/43041-01-TEM_MOR_Furniture_BFE_HP_Banners_1800x750_A_02.jpg",
+        "banner_image": "shopify://shop_images/Tempur-Pedic_Banner.png",
         "banner_link": "shopify://collections/tempur-mattresses",
         "banner_item-background": "",
         "banner_item-text-color": ""
@@ -60,6 +61,28 @@
       ],
       "disabled": true,
       "settings": {}
+    },
+    "image_banner_no_sapce_cWiApP": {
+      "type": "image-banner-no-sapce",
+      "name": "Image banner no space",
+      "settings": {
+        "link": "shopify://collections/tempur-mattresses",
+        "image": "shopify://shop_images/Tempur-Pedic_Banner.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
     },
     "brand_features_YtbpzR": {
       "type": "brand-features",
@@ -655,6 +678,7 @@
     "brand_page_banner_zCQDmi",
     "image_banner_easy_JULjkx",
     "176074030085cc9721",
+    "image_banner_no_sapce_cWiApP",
     "brand_features_YtbpzR",
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_k6F8rt",
