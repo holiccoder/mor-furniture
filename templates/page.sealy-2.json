@@ -26,8 +26,9 @@
       "type": "image-banner-no-sapce",
       "name": "Image banner no space",
       "settings": {
-        "link": "",
+        "link": "shopify://collections/sealy-mattresses",
         "image": "shopify://shop_images/2x_4bf0e70b-00bd-4b95-bdb2-77b860f28cf1.png",
+        "image_mobile": "shopify://shop_images/2x_4bf0e70b-00bd-4b95-bdb2-77b860f28cf1.png",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
