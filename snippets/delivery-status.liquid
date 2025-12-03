@@ -1,0 +1,46 @@
+<script>
+    const deliveryZipcodeList = {{ shop.metafields.custom.delivery_zipcode_list.value | json}};
+
+    function getCurrentStoreZipcode() {
+        const storeZipcode = getCookie('mor_zipcode');
+        return storeZipcode || '';
+    }
+
+    function deliveryStatus() {
+        const storeZipcode = getCurrentStoreZipcode();
+        window.dataLayer = window.dataLayer || [];
+
+        if (!storeZipcode) {
+            console.error('Store zipcode not found');
+            window.dataLayer.push({
+                event_name: 'delivery_area_check',
+                delivery_status: 'out',
+                store_zipcode: 'No zipcode in cookie'
+            });
+            return ''
+        }
+
+        if (!deliveryZipcodeList) {
+            return '';
+        }
+        if (deliveryZipcodeList.includes(storeZipcode)) {
+            window.dataLayer.push({
+                event_name: 'delivery_area_check',
+                delivery_status: 'in',
+                store_zipcode: storeZipcode
+            });
+            return storeZipcode;
+        } else {
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event_name: 'delivery_area_check',
+                delivery_status: 'out',
+                store_zipcode: storeZipcode
+            });
+            console.info('Delivery not available for this zipcode');
+            return '';
+        }
+    }
+
+    deliveryStatus()
+</script>
