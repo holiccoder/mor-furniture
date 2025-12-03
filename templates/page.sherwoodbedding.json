@@ -65,9 +65,10 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
+        "brand_logo_image": "shopify://shop_images/d12b1c_ea5ba1bf51bf42229d3889c024f91d04_mv2.png",
         "banner_image": "shopify://shop_images/Sherwood_Bedding.png",
         "mobile_banner_image": "shopify://shop_images/Sherwood_Bedding.png",
-        "banner_link": "",
+        "banner_link": "shopify://collections/sherwood-mattresses",
         "banner_item-background": "",
         "banner_item-text-color": ""
       }
