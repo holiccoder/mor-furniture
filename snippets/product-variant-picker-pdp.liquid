@@ -112,7 +112,33 @@
           grouped[optionName].push(swatch);
         }
       });
-      return grouped;
+      
+      // Define the desired order of option names
+      const orderPriority = {
+        'BODY_COLOR': 1,
+        'ACCENT_COLOR': 2,
+        'ACCENT_COLOR2': 3,
+        'COLOR': 4,
+        'FACING': 5,
+        'ARM_STYLE': 6,
+        'LEG_STYLE': 7,
+        'CUSHION_STYLE': 8
+      };
+      
+      // Sort the grouped object keys based on priority
+      const sortedGrouped = {};
+      const sortedKeys = Object.keys(grouped).sort((a, b) => {
+        const priorityA = orderPriority[a] || 999;
+        const priorityB = orderPriority[b] || 999;
+        return priorityA - priorityB;
+      });
+      
+      // Rebuild the object in the correct order
+      sortedKeys.forEach(key => {
+        sortedGrouped[key] = grouped[key];
+      });
+      
+      return sortedGrouped;
     }
 
     // Function to get swatch value (OPTN_VALUE or fallback to ATTRIB_VALUE)
