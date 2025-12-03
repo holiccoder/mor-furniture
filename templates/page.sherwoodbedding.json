@@ -421,7 +421,7 @@
           "type": "full_width_button",
           "settings": {
             "content": "SHOP ALL SHERWOOD BEDDING MATTRESSES >>",
-            "button_link": "shopify://collections/vendor-sherwood",
+            "button_link": "shopify://collections/sherwood-mattresses",
             "background_color": "#1a293a",
             "text_color": "#ffffff"
           }
