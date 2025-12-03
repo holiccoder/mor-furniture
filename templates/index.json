@@ -11,7 +11,7 @@
   "sections": {
     "video_VDR3c4": {
       "type": "video",
-      "name": "t:sections.video.presets.name",
+      "name": "Hero Video",
       "settings": {
         "link_to": "shopify://pages/promotions",
         "heading": "",
@@ -27,6 +27,30 @@
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
+      }
+    },
+    "image_banner_no_sapce_6hnn3p": {
+      "type": "image-banner-no-sapce",
+      "disabled": true,
+      "name": "New Year Hero",
+      "settings": {
+        "link": "",
+        "image": "shopify://shop_images/HP_Desktop_NewYear2025.jpg",
+        "image_mobile": "shopify://shop_images/HP_Mobile_NewYear2025.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
       }
     },
     "upto_kr79wP": {
@@ -960,6 +984,7 @@
   },
   "order": [
     "video_VDR3c4",
+    "image_banner_no_sapce_6hnn3p",
     "upto_kr79wP",
     "biggest_discount_PLHPVC",
     "widget_limited_sale_mGt7j4",
