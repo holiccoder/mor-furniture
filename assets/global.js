@@ -3311,6 +3311,7 @@ class RecentlyViewedProducts extends HTMLElement {
         const productElement = productTemplate.content.cloneNode(true);
         const productLink = `/products/${product.handle}`;
 
+        productElement.querySelector('product-collect').setAttribute('product-handle', product.handle);
         productElement.querySelector('.more-in-collection__title-link').innerHTML = product.title;
         productElement.querySelector('.more-in-collection__price').textContent = product.price;
         productElement.querySelector('.more-in-collection__image-wrapper img').src = product.image;
