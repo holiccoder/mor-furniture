@@ -14,27 +14,7 @@
       position: relative;
       overflow: hidden;
     }
-
-    .recommended-products__wrapper:after {
-      position: absolute;
-      right: 0;
-      top: 0;
-      bottom: 50px;
-      height: calc(100% - 50px);
-      content: "";
-      width: 16.4rem;
-      z-index: 2;
-      opacity: 1;
-      pointer-events: none;
-      transition: .3s;
-      background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, #fff 100%);
-    }
-    .recommended-products__wrapper:hover:after{
-      opacity: 0;
-    }
-    .recommended-products__wrapper .more-in-collection__grid:after {
-      content: none !important;
-    }
+    
     @media screen and (min-width: 1400px) {
       .more-in-collection__grid {
         grid-auto-columns: calc((100% - 10px) / 5);
@@ -63,9 +43,6 @@
       .more-in-collection__grid {
         grid-auto-flow: row;
         grid-template-columns: repeat(2, auto);
-      }
-      .recommended-products__wrapper:after {
-        content: none;
       }
     }
     @media screen and (max-width: 376px) {

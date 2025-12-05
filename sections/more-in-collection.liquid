@@ -10,23 +10,7 @@
       -webkit-overflow-scrolling: touch;
     }
 
-    .more-in-collection__grid:after {
-      position: absolute;
-      right: 0;
-      top: 0;
-      bottom: 25px;
-      height: calc(100% - 25px);
-      content: "";
-      width: 16.4rem;
-      z-index: 2;
-      opacity: 1;
-      pointer-events: none;
-      transition: .3s;
-      background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, #fff 100%);
-    }
-    .more-in-collection__grid:hover:after{
-      opacity: 0;
-    }
+    
     @media screen and (min-width: 1400px) {
       .more-in-collection__grid {
         grid-auto-columns: calc((100% - 10px) / 5);
@@ -55,9 +39,6 @@
       .more-in-collection__grid {
         grid-auto-flow: row;
         grid-template-columns: repeat(2, auto);
-      }
-      .more-in-collection__grid:after {
-        content: none;
       }
     }
     @media screen and (max-width: 376px) {
