@@ -29,7 +29,7 @@
         const matchingSwatches = window.PEAK.product.swatches.filter(swatch => {
           return swatch.OPTION_NAME &&
                  swatch.OPTION_NAME.toLowerCase() === optionName.toLowerCase() &&
-                 swatch.VALUE_DISPLAY_TYPE === 'SWATCH';
+                 (swatch.VALUE_DISPLAY_TYPE === 'SWATCH' || swatch.VALUE_DISPLAY_TYPE === 'SWATCHES');
         });
 
         if (matchingSwatches.length > 0) {
@@ -104,7 +104,7 @@
     function groupSwatchesByOption(swatches) {
       const grouped = {};
       swatches.forEach(swatch => {
-        if (swatch.VALUE_DISPLAY_TYPE === 'SWATCH') {
+        if (swatch.VALUE_DISPLAY_TYPE === 'SWATCH' || swatch.VALUE_DISPLAY_TYPE === 'SWATCHES') {
           const optionName = swatch.OPTION_NAME;
           if (!grouped[optionName]) {
             grouped[optionName] = [];
