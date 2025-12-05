@@ -34,9 +34,9 @@
       "disabled": true,
       "name": "New Years Hero",
       "settings": {
-        "link": "",
+        "link": "shopify://pages/promotions",
         "image": "shopify://shop_images/HP_Desktop_NewYear2025.jpg",
-        "image_mobile": "shopify://shop_images/HP_Mobile_NewYear2025.jpg",
+        "image_mobile": "shopify://shop_images/HP_Mobile_NewYear2025_1.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
