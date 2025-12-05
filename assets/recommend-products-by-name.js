@@ -83,16 +83,7 @@ class RecommendProductsByName extends HTMLElement {
                             height="auto" loading="lazy"
                         />
                     </a>
-                    <div class="wishlist-badge more-in-collection__wishlist">
-                        <style data-shopify="">
-                            .wishlist-wrapper-intermediate svg {
-                            fill: none;
-                            width: 30px !important;
-                            height: 30px !important;
-                        }
-                        </style>
-                        
-                    </div>
+                    
                 </div>
 
                 <div class="more-in-collection__info">
