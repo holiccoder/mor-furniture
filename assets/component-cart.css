@@ -220,3 +220,7 @@ cart-items {
     gap: 1rem;
   }
 }
+
+.mw-stack__item.mw-fee__mobile-descriptrion {
+  display: none;
+}
