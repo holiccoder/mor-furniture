@@ -10,6 +10,11 @@ class StoreLocatorDrawer extends HTMLElement {
     this.storeItemTemplate = document.getElementById('store-locator-item-template');
     try {
       this.allStoresData = JSON.parse(document.querySelector('script[data-stores]').textContent);
+      // Remove WEB Showroom, WEB Warehouse, and Corporate Office
+      this.allStoresData = this.allStoresData.filter(store => {
+        const storeName = store['store-name'] ? store['store-name'].toLowerCase() : '';
+        return !['web showroom', 'web warehouse', 'corporate office'].includes(storeName);
+      });
     } catch (e) {
       console.error('error', e)
     }
