@@ -3294,6 +3294,8 @@ customElements.define('wyw-modal-opener', WywModalOpener);
 
 
 class RecentlyViewedProducts extends HTMLElement {
+  static version = '1.0.0';
+
   constructor() {
     super();
     this.recentlyViewedProducts = [];
@@ -3301,6 +3303,11 @@ class RecentlyViewedProducts extends HTMLElement {
   }
 
   connectedCallback() {
+    const storedVersion = localStorage.getItem('__recently_viewed_products_version__');
+    if (storedVersion !== RecentlyViewedProducts.version) {
+      localStorage.removeItem(this.localStorageKey);
+      localStorage.setItem('__recently_viewed_products_version__', RecentlyViewedProducts.version);
+    }
     this.loadRecentlyViewedProducts();
   }
 
