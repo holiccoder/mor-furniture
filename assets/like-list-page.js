@@ -1,19 +1,10 @@
 class LikeList extends HTMLElement {
+    static wishlistVersion = '1.2'
 
     constructor() {
         super();
-
         this.wishlistKey = '__product_wishlist__';
-
-        this.productTemplate = this.querySelector('[data-like-product-template]');
-        this.productsContainer = this.querySelector('.like-list__items');
-        this.products = [];
-        this.noDataDom = this.querySelector('.no-data');
-        this.sectionId = this.closest('.shopify-section').id;
-        this.loadingSpinner = document.querySelector('.like-list > .loading__spinner');
-        this.loadTimes = 0
     }
-
 
     getCookie(name) {
         const nameEQ = name + "=";
@@ -105,10 +96,11 @@ class LikeList extends HTMLElement {
             localStorage.getItem(this.wishlistKey) || "[]"
         );
 
-        this.products = this.collectList.map(item => item.handle);
+        if (this.collectList.length > 0) {
+            this.renderProducts();
 
-        if (this.products.length > 0) {
-            this.getProductsData(this.products)
+            this.noDataDom ? this.noDataDom.style.display = 'none' : null;
+            this.productsContainer ? this.productsContainer.style.display = 'block' : null;
         } else {
             this.loading(false);
             this.noDataDom ? this.noDataDom.style.display = 'block' : null;
@@ -139,43 +131,46 @@ class LikeList extends HTMLElement {
         })
     }
 
-    async getProductsData(productHandles) {
-        try {
-            const handles = '' + productHandles.join(',');
-            const fetchUrl = `${window.location.origin}${window.location.pathname}?product_handles=${handles}`;
-            console.log('fetchUrl', fetchUrl)
-            this.loadTimes += 1
-            console.log('loadTimes', this.loadTimes)
-            const response = await fetch(fetchUrl);
-            const html = await response.text();
-            const parser = new DOMParser();
-            const doc = parser.parseFromString(html, 'text/html');
-            const productElements = doc.querySelector('.like-list__items');
+    getRandomIntByTimestamp() {
+        const timestamp = Date.now().toString();
+        const randomInt = parseInt(timestamp.slice(-6));
 
-            // console.log('productElements', productElements)
+        return randomInt;
+    }
 
-            if (this.loadTimes < 10 && productElements.querySelectorAll('.like-list__item--wrapper').length === 0) {
-                this.getProductsData(productHandles);
-                return;
-            }
+    renderProducts() {
+        this.productItemTemplate = this.querySelector('template[data-like-item]').content;
+        console.log('this.productItemTemplate', this.productItemTemplate);
+        const renderedProductContainer = this.querySelector('.product-list__container');
+        
+        this.collectList.forEach(product => {
+            const sectionId = this.getRandomIntByTimestamp();
+            const productClone = this.productItemTemplate.cloneNode(true);
+            const productHtml = productClone.querySelector('.like-list__item--wrapper');
+            const imageDom = productHtml.querySelector('.item-info img');
+            const titleDom = productHtml.querySelector('.like-list__item-title a');
+            const skuDom = productHtml.querySelector('.like-list__item-sku span');
+            const likeQtyInputDom = productHtml.querySelector('like-qty-input');
+            const qtyDom = productHtml.querySelector('like-qty-input input[name="quantity"]');
+            const formQtyInputDom = productHtml.querySelector('product-form input[name="quantity"]');
+            const removeDom = productHtml.querySelector('like-remove');
+            const productFormDom = productHtml.querySelector('product-form');
+            const productFormIdInputDom = productFormDom ? productFormDom.querySelector('input[name="id"]') : null;
 
-            if (productElements && productElements.innerHTML.trim() !== '') {
-                this.productsContainer.innerHTML = productElements.innerHTML;
-                this.noDataDom ? this.noDataDom.style.display = 'none' : null;
-                this.productsContainer ? this.productsContainer.style.display = 'block' : null;
-                this.updateProductQuantityByHandle()
-                
-            } else {
-                this.noDataDom ? this.noDataDom.style.display = 'block' : null;
-                this.productsContainer ? this.productsContainer.style.display = 'none' : null;
-            }
-            
-            console.log('Parsed HTML document:', doc);
-        } catch (error) {
-            console.error('Error fetching product data:', error);
-        } finally {
-            this.loading(false);
-        }
+            imageDom ? imageDom.src = product.img : null;
+            titleDom ? titleDom.textContent = product.title : null;
+            titleDom ? titleDom.href = product.url : null;
+            skuDom ? skuDom.textContent = product.sku : null;
+            likeQtyInputDom ? likeQtyInputDom.setAttribute('data-product-handle', product.handle) : null;
+            qtyDom ? qtyDom.value = product.qty : null;
+            qtyDom ? qtyDom.setAttribute('id', 'Quantity-' + sectionId) : null;
+            formQtyInputDom ? formQtyInputDom.value = product.qty : null;
+            removeDom ? removeDom.setAttribute('data-product-handle', product.handle) : null;
+            productFormDom ? productFormDom.setAttribute('data-section-id', sectionId) : null;
+            productFormIdInputDom ? productFormIdInputDom.value = product.variantId : null;
+
+            renderedProductContainer.appendChild(productHtml);
+        });
     }
 
     loading(isLoading) {
@@ -187,12 +182,25 @@ class LikeList extends HTMLElement {
         addLoadingWrapper.classList.remove('loading');
         }
     }
+
+    checkVersion() {
+        const getwishlistVersion = localStorage.getItem('__product_wishlist_version__');
+        if (getwishlistVersion !== LikeList.wishlistVersion) {
+            localStorage.removeItem(this.wishlistKey);
+            localStorage.setItem('__product_wishlist_version__', LikeList.wishlistVersion);
+        }
+    }
     
     connectedCallback() {
-        this.loading(true);
+        // this.loading(true);
+        this.checkVersion();
+        this.productTemplate = this.querySelector('[data-like-product-template]');
+        this.productsContainer = this.querySelector('.like-list__items');
+        this.noDataDom = this.querySelector('.no-data');
+        this.sectionId = this.closest('.shopify-section').id;
+        this.loadingSpinner = document.querySelector('.like-list > .loading__spinner');
+        
         this.getLikedProducts();
-
-        console.log('Liked products:', this.products);
     }
 }
 

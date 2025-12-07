@@ -86,7 +86,14 @@
                       </div>
                       
                     </div>
-                    <product-collect class="wishlist-wrapper" product-handle="{{ card_product.handle }}">
+                    <product-collect class="wishlist-wrapper" 
+                      product-handle="{{ card_product.handle }}"
+                      product-img="{{ card_product.featured_image | img_url: 'small' }}"
+                      product-title="{{ card_product.title }}"
+                      product-sku="{{ card_product.selected_or_first_available_variant.sku }}"
+                      product-variant-id="{{ card_product.selected_or_first_available_variant.id }}"
+                      product-url="{{ card_product.url }}"
+                    >
                       <span>{{ 'icon-heart.svg' | inline_asset_content }}</span>
                       <span>{{ 'icon-wishlist-active.svg' | inline_asset_content }}</span>
                     </product-collect>

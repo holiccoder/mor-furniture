@@ -10,6 +10,11 @@ class StoreLocatorDrawer extends HTMLElement {
     this.storeItemTemplate = document.getElementById('store-locator-item-template');
     try {
       this.allStoresData = JSON.parse(document.querySelector('script[data-stores]').textContent);
+      // Remove WEB Showroom, WEB Warehouse, and Corporate Office
+      this.allStoresData = this.allStoresData.filter(store => {
+        const storeName = store['store-name'] ? store['store-name'].toLowerCase() : '';
+        return !['web showroom', 'web warehouse', 'corporate office'].includes(storeName);
+      });
     } catch (e) {
       console.error('error', e)
     }
@@ -441,6 +446,16 @@ class SetMyStoreButton extends HTMLElement {
     this.bindSetMyStoreEvent();
   }
 
+  loading(isLoading) {
+    const addLoadingWrapper = document.querySelector('.store-locator__content');
+
+    if (isLoading) {
+      addLoadingWrapper.classList.add('loading');
+    } else {
+      addLoadingWrapper.classList.remove('loading');
+    }
+  }
+
   // Cookie helper functions
   setCookie(name, value, days = 365) {
     const date = new Date();
@@ -451,7 +466,7 @@ class SetMyStoreButton extends HTMLElement {
 
   bindSetMyStoreEvent() {
     const _this = this
-    this.addEventListener('click', (e) => {
+    this.addEventListener('click', async (e) => {
       e.preventDefault();
       this.setCookie('mor_store_code', this.storeData['store-cd'] || '');
       this.setCookie('mor_store_name', this.storeData['store-name'] || '');
@@ -460,9 +475,88 @@ class SetMyStoreButton extends HTMLElement {
       document.querySelectorAll('set-my-store-button').forEach(button => {
         button.classList.remove('selected');
       });
+      await _this.submitZipCode(this.storeData['zip-cd'] || '');
       this.classList.add('selected');
       _this.renderCurrentStore()
     });
+  }
+
+  async submitZipCode(zipCode) {
+    if (!zipCode) return;
+
+    try {
+      this.loading(true);
+      // Call the locate API
+      const response = await fetch('https://gers.production.mor.merce.io/store/locate', {
+        method: 'POST',
+        headers: {
+          'Accept': 'application/json, text/plain, */*',
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          storeOrZipCode: zipCode
+        })
+      });
+
+      if (!response.ok) {
+        throw new Error('API request failed');
+      }
+
+      const data = await response.json();
+
+      // Check if the response is successful
+      if (data.errorCode === "200" && data.storeCode) {
+        // Get store name based on store code
+        const storeName = getStoreName(data.storeCode);
+
+        // Store the data in cookies
+        setCookie('mor_zipcode', data.zipCode);
+        setCookie('mor_store_code', data.storeCode);
+        setCookie('mor_warehouse_code', data.warehouseCode);
+        setCookie('mor_store_name', storeName);
+
+        // Update cart with store code attribute
+        await this.updateCartAttribute(data.storeCode);
+
+        console.log('Store code saved from geolocation:', data.storeCode);
+      } else {
+        console.log('Geolocated zip code is outside delivery area');
+      }
+    } catch (error) {
+      console.error('Error submitting geolocated zip code:', error);
+    } finally {
+      this.loading(false);
+    }
+  }
+
+  async updateCartAttribute(storeCode) {
+    try {
+      this.loading(true);
+      const response = await fetch('/cart/update.js', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          attributes: {
+            'mor_store_code': storeCode,
+            'store_code': storeCode,
+            'mor_zipcode': getCookie('mor_zipcode') || ''
+          }
+        })
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to update cart');
+      }
+
+      const cart = await response.json();
+      console.log('Cart updated with:', cart.attributes);
+    } catch (error) {
+      console.error('Error updating cart:', error);
+    } finally {
+      this.loading(false);
+    }
   }
 
   renderCurrentStore() {
