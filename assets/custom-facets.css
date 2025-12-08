@@ -334,8 +334,8 @@
 
 @media screen and (max-width: 769px) {
     .main-collection-product-grid-new1 .product-grid {
-        grid-template-columns: repeat(2, 50%);
-        gap: 18px;
+        grid-template-columns: repeat(2, calc(50% - 4.5px));
+        gap: 9px;
     }
 
     .main-collection-product-grid-new1 .product-grid-container {

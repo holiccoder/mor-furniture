@@ -136,6 +136,7 @@
 
 <div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }} main-collection-product-grid-new1
    product-style__{{ section.settings.product_card_style }}
+   promotional-product-card-mobile-column-{{ section.settings.promotional_style_column_mobile }}
   "
 >
   <div class="page-width collection-name">{{ section.settings.page_title }}</div>
@@ -468,6 +469,22 @@
       ],
       "default": "normal",
       "label": "Product Card Style"
+    },
+    {
+      "type": "select",
+      "id": "promotional_style_column_mobile",
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        }
+      ],
+      "default": "1",
+      "label": "Promotional style column on mobile"
     },
     {
       "type": "range",
