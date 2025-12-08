@@ -10,7 +10,7 @@
 {
   "sections": {
     "main": {
-      "type": "main-product",
+      "type": "main-product-cabinet",
       "blocks": {
         "shipping_and_returns_nWF8Fk": {
           "type": "shipping_and_returns",
