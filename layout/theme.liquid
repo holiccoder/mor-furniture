@@ -585,6 +585,7 @@ body {
   </head>
 
   <body class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %} {{ page.handle }}">
+    <script src="https://libraries.unbxdapi.com/sdk-clients/ss-unbxd-aus-shopify-morfurniture-com811551761318384/ua/ua.js" defer="defer"></script>
     {%- render 'unbxd-autosuggestion' -%}
 
     {% if content_for_header contains "previewBarInjector.init();" 
