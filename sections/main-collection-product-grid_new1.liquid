@@ -138,7 +138,7 @@
    product-style__{{ section.settings.product_card_style }}
   "
 >
-  <div class="page-width collection-name">{{ collection.title }}</div>
+  <div class="page-width collection-name">{{ section.settings.page_title }}</div>
   {% assign customized_product = collection.metafields.custom.customized_product %}
   {% if customized_product != blank %}
     <div class="page-width customized-product">
@@ -447,6 +447,12 @@
   "name": "Intermediate Collection",
   "class": "section",
   "settings": [
+    {
+      "type": "text",
+      "id": "page_title",
+      "label": "Page Title",
+      "default": "{{ collection.title }}"
+    },
     {
       "type": "select",
       "id": "product_card_style",
