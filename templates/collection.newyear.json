@@ -203,7 +203,9 @@
       ],
       "name": "Intermediate Collection",
       "settings": {
+        "page_title": "{{ collection.title }}",
         "product_card_style": "promotional",
+        "promotional_style_column_mobile": "2",
         "products_per_page": 48,
         "columns_desktop": 4,
         "columns_mobile": "2",
