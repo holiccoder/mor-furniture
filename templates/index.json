@@ -67,9 +67,9 @@
       "disabled": true,
       "name": "Finance Banner",
       "settings": {
-        "link": "",
-        "image": "shopify://shop_images/7.10.25_Financing_HP_Desktop_025a60c9-d379-4d7c-ba22-60019bceecd6.jpg",
-        "image_mobile": "shopify://shop_images/7.10.25_Financing_HP_Mobile.jpg",
+        "link": "shopify://pages/finance",
+        "image": "shopify://shop_images/Desktop_FinanceOnly.jpg",
+        "image_mobile": "shopify://shop_images/Mobile_FinanceOnly.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
