@@ -22,12 +22,12 @@
       "type": "promotion-banner",
       "name": "Promotion Banner",
       "settings": {
-        "promotion_text": "UP TO 50% OFF NEW YEAR DEALS",
-        "promotion_title": "BLACK FRIDAY",
-        "promotion_subtitle": "shop before it's over",
+        "promotion_text": "GET IT BEFORE THE HOLIDAYS:ORDER BY DEC 18",
+        "promotion_title": "",
+        "promotion_subtitle": "New Year Sale",
         "label_text": "FREE WHITE GLOVE DELIVERY ON ORDERS $999+",
         "banner_link": "",
-        "background_image": "shopify://shop_images/istockphoto-1148635445-612x612.jpg"
+        "background_image": "shopify://shop_images/NewYear2025_DigDisplay_horiz.jpg"
       }
     },
     "black_firday_promotion_product_list_J6VjTR": {
