@@ -46,10 +46,18 @@
   .list-menu > li {
     padding: 0 17px;
   }
-
   .list-menu--inline {
     display: inline-flex;
     flex-wrap: wrap;
+  }
+
+  @media screen and (max-width: 1185px) and (min-width: 990px) {
+    .list-menu > li {
+      padding: 0;
+    }
+    .list-menu--inline {
+      justify-content: space-around;
+    }
   }
 
   .list-menu__item {
