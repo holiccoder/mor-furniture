@@ -315,6 +315,10 @@ body:has(.section-header .drawer-menu) .announcement-bar-section .page-width {
     padding-right: 3.2rem;
   }
 
+  .header.page-width{
+    margin-bottom: 6px;
+  }
+
   .page-width--narrow {
     padding: 0 9rem;
   }
@@ -2615,7 +2619,7 @@ countdown-timer + .announcement-bar__link {
   align-items: center;
 }
 .header-zipcode-locator {
-  width: 193px;
+  width: 246px;
   margin-left: 30px;
 }
 .header-zipcode-locator__title {
@@ -2839,7 +2843,7 @@ countdown-timer + .announcement-bar__link {
 }
 @media screen and (max-width: 1440px) {
   .header__heading-logo {
-    width: 150px;
+    width: 110px;
   }
 }
 

@@ -20,6 +20,22 @@
   top: 11px;
 }
 
+@media screen and (max-width: 1440px) and (min-width: 769px) {
+  .header__search-wrapper.small\:hide .search__input.field__input {
+    height: 45px;
+  }
+  .header__search-wrapper.small\:hide .field__label {
+    font-size: 15px;
+    top: 12px;
+  }
+  .search__button {
+    top: 6px;
+  }
+  .search__button .svg-wrapper, .search__button .icon {
+    --icon-size: 21px !important;
+  }
+}
+
 @media screen and (max-width: 767px) {
   .search__button {
     top: 0;
