@@ -104,8 +104,10 @@
     },
     "image_banner_no_sapce_6ajCpw": {
       "type": "image-banner-no-sapce",
+      "disabled": true,
       "name": "BFCM Banner",
       "settings": {
+        "section_width": "w-full",
         "link": "shopify://pages/finance",
         "image": "shopify://shop_images/Promotions_Desktop_BF_LastChance_12.1.jpg",
         "image_mobile": "shopify://shop_images/Promotions_Mobile_BF_LastChance_12.1.jpg",
@@ -127,9 +129,9 @@
     },
     "image_banner_no_sapce_e4jB3P": {
       "type": "image-banner-no-sapce",
-      "disabled": true,
       "name": "New Years Banner",
       "settings": {
+        "section_width": "w-full",
         "link": "shopify://pages/finance",
         "image": "shopify://shop_images/Desktop_PromotionsPage_NewYear2025_2.jpg",
         "image_mobile": "shopify://shop_images/Mobile_PromotionsPage_NewYear2025.jpg",

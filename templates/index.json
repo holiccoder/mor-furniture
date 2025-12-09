@@ -11,6 +11,7 @@
   "sections": {
     "video_VDR3c4": {
       "type": "video",
+      "disabled": true,
       "name": "Hero Video",
       "settings": {
         "link_to": "shopify://pages/promotions",
@@ -31,9 +32,9 @@
     },
     "image_banner_no_sapce_6hnn3p": {
       "type": "image-banner-no-sapce",
-      "disabled": true,
       "name": "New Years Hero",
       "settings": {
+        "section_width": "w-full",
         "link": "shopify://pages/promotions",
         "image": "shopify://shop_images/HP_Desktop_NewYear2025.jpg",
         "image_mobile": "shopify://shop_images/HP_Mobile_NewYear2025_1.jpg",
@@ -55,6 +56,7 @@
     },
     "upto_kr79wP": {
       "type": "upto",
+      "disabled": true,
       "name": "Up to",
       "settings": {
         "title": "Up to 50% OFF Black Friday Deals",
@@ -64,9 +66,9 @@
     },
     "image_banner_no_sapce_9yE7f7": {
       "type": "image-banner-no-sapce",
-      "disabled": true,
       "name": "Finance Banner",
       "settings": {
+        "section_width": "w-full",
         "link": "shopify://pages/finance",
         "image": "shopify://shop_images/Desktop_FinanceOnly.jpg",
         "image_mobile": "shopify://shop_images/Mobile_FinanceOnly.jpg",
@@ -339,6 +341,7 @@
       "type": "image-banner-no-sapce",
       "name": "Image banner no space",
       "settings": {
+        "section_width": "w-full",
         "link": "shopify://pages/finance",
         "image": "shopify://shop_images/mor-credit-image_7551c705-ed3b-484a-b203-65a6708cfda4.png",
         "image_mobile": "shopify://shop_images/mobile_morcredit.jpg",
