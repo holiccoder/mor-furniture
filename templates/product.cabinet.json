@@ -123,16 +123,6 @@
         "custom_collection": "accent-cabinets"
       }
     },
-    "pdp_addtional_info_Cq9Jjb": {
-      "type": "pdp-addtional-info",
-      "name": "PDP addtional info",
-      "settings": {
-        "link_to_sub_nav": "",
-        "color_schema": "scheme-2",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "product_image_with_text_QLiM63": {
       "type": "product-image-with-text",
       "blocks": {
@@ -164,18 +154,6 @@
       "settings": {
         "color_scheme": "scheme-2",
         "title": "Why You'll Love It",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "mobile_padding_top": 0,
-        "mobile_padding_bottom": 0
-      }
-    },
-    "recommend_products_by_name_HYfKJJ": {
-      "type": "recommend-products-by-name",
-      "name": "Recommend by Name",
-      "settings": {
-        "color_scheme": "",
-        "title": "More in {{ product.metafields.custom.product_extra_data_collection_name.value }} Collection",
         "padding_top": 0,
         "padding_bottom": 0,
         "mobile_padding_top": 0,
@@ -216,15 +194,6 @@
         "tablet_slide_gap": 5,
         "mobile_slides": 1.5,
         "mobile_slide_gap": 5
-      }
-    },
-    "product_info_table_Ber7je": {
-      "type": "product-info-table",
-      "name": "Product Info Table",
-      "settings": {
-        "color_schema": "scheme-2",
-        "padding_top": 0,
-        "padding_bottom": 0
       }
     },
     "product_picture_wall_m9tCAE": {
@@ -472,12 +441,9 @@
   "order": [
     "main",
     "collection_product_gallery_kUqWxN",
-    "pdp_addtional_info_Cq9Jjb",
     "product_image_with_text_QLiM63",
-    "recommend_products_by_name_HYfKJJ",
     "more_in_collection_mcjTRy",
     "widget_recently_viewed_9XAwMq",
-    "product_info_table_Ber7je",
     "product_picture_wall_m9tCAE",
     "tabs_VmegzB",
     "17528194369031857f",
