@@ -14,7 +14,7 @@
       "name": "Image banner no space",
       "settings": {
         "section_width": "w-full",
-        "link": "shopify://collections/mattresses",
+        "link": "shopify://collections/sleepmor-mattresses",
         "image": "shopify://shop_images/HP_Sleepmor_generic.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
