@@ -113,6 +113,16 @@
         "padding_bottom": 12
       }
     },
+    "collection_product_gallery_kUqWxN": {
+      "type": "collection-product-gallery",
+      "name": "Product Gallery",
+      "settings": {
+        "title": "",
+        "show_shop_all": false,
+        "shop_all_url": "",
+        "custom_collection": "accent-cabinets"
+      }
+    },
     "pdp_addtional_info_Cq9Jjb": {
       "type": "pdp-addtional-info",
       "name": "PDP addtional info",
@@ -461,6 +471,7 @@
   },
   "order": [
     "main",
+    "collection_product_gallery_kUqWxN",
     "pdp_addtional_info_Cq9Jjb",
     "product_image_with_text_QLiM63",
     "recommend_products_by_name_HYfKJJ",
