@@ -2837,10 +2837,15 @@ countdown-timer + .announcement-bar__link {
   max-width: 100%;
   width: 177px;
 }
+@media screen and (max-width: 1440px) {
+  .header__heading-logo {
+    width: 150px;
+  }
+}
 
 .header__heading-logo-wrapper {
   width: 100%;
-  display: inline-block;
+  display: flex;
   transition: width 0.3s cubic-bezier(0.52, 0, 0.61, 0.99);
 }
 
