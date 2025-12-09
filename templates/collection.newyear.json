@@ -18,6 +18,30 @@
         "margin_inline": 0
       }
     },
+    "image_banner_no_sapce_NzLk36": {
+      "type": "image-banner-no-sapce",
+      "disabled": true,
+      "name": "Image banner no space",
+      "settings": {
+        "link": "shopify://collections/4-seat-dining-sets",
+        "image": "shopify://shop_images/Desktop_PromotionsPage_NewYear2025_2.jpg",
+        "image_mobile": "shopify://shop_images/Mobile_PromotionsPage_NewYear2025.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
     "promotion_banner_AVrVVq": {
       "type": "promotion-banner",
       "name": "Promotion Banner",
@@ -605,6 +629,7 @@
   },
   "order": [
     "widget_breadcrumb_nkMQT9",
+    "image_banner_no_sapce_NzLk36",
     "promotion_banner_AVrVVq",
     "black_firday_promotion_product_list_J6VjTR",
     "image_banner_w66Xty",
