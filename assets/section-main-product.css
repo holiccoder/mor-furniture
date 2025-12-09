@@ -1941,6 +1941,9 @@ product-stock {
     color: var(--main-color);
   }
 }
+.scroll-to-bar product-stock .in_stock {
+  margin-bottom: 15px;
+}
 .product__divider:empty {
   display: block;
 }
