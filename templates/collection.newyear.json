@@ -203,12 +203,11 @@
       ],
       "name": "Intermediate Collection",
       "settings": {
-        "page_title": "{{ collection.title }}",
+        "page_title": "Shop Our Best Deals",
         "product_card_style": "promotional",
         "promotional_style_column_mobile": "2",
         "products_per_page": 48,
         "columns_desktop": 4,
-        "columns_mobile": "2",
         "color_scheme": "",
         "image_ratio": "adapt",
         "image_shape": "default",
