@@ -18,12 +18,25 @@
         "margin_inline": 0
       }
     },
+    "promotion_banner_AVrVVq": {
+      "type": "promotion-banner",
+      "disabled": true,
+      "name": "Promotion Banner",
+      "settings": {
+        "promotion_text": "GET IT BEFORE THE HOLIDAYS:ORDER BY DEC 18",
+        "promotion_title": "",
+        "promotion_subtitle": "New Year Sale",
+        "label_text": "FREE WHITE GLOVE DELIVERY ON ORDERS $999+",
+        "banner_link": "",
+        "background_image": "shopify://shop_images/NewYear2025_DigDisplay_horiz.jpg"
+      }
+    },
     "image_banner_no_sapce_NzLk36": {
       "type": "image-banner-no-sapce",
-      "disabled": true,
       "name": "Image banner no space",
       "settings": {
-        "link": "shopify://collections/4-seat-dining-sets",
+        "section_width": "w-full",
+        "link": "",
         "image": "shopify://shop_images/Desktop_PromotionsPage_NewYear2025_2.jpg",
         "image_mobile": "shopify://shop_images/Mobile_PromotionsPage_NewYear2025.jpg",
         "image_overlay_opacity": 0,
@@ -40,18 +53,6 @@
         "mobile_content_alignment": "center",
         "show_text_below": true,
         "mobile_container": true
-      }
-    },
-    "promotion_banner_AVrVVq": {
-      "type": "promotion-banner",
-      "name": "Promotion Banner",
-      "settings": {
-        "promotion_text": "GET IT BEFORE THE HOLIDAYS:ORDER BY DEC 18",
-        "promotion_title": "",
-        "promotion_subtitle": "New Year Sale",
-        "label_text": "FREE WHITE GLOVE DELIVERY ON ORDERS $999+",
-        "banner_link": "",
-        "background_image": "shopify://shop_images/NewYear2025_DigDisplay_horiz.jpg"
       }
     },
     "black_firday_promotion_product_list_J6VjTR": {
@@ -629,8 +630,8 @@
   },
   "order": [
     "widget_breadcrumb_nkMQT9",
-    "image_banner_no_sapce_NzLk36",
     "promotion_banner_AVrVVq",
+    "image_banner_no_sapce_NzLk36",
     "black_firday_promotion_product_list_J6VjTR",
     "image_banner_w66Xty",
     "banner",
