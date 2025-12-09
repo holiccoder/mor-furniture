@@ -38,7 +38,7 @@
       "settings": {
         "section_width": "w-full",
         "link": "https://www.morfurniture.com/pages/finance",
-        "image": "shopify://shop_images/Desktop_PromotionsPage_NewYear2025_2.jpg",
+        "image": "shopify://shop_images/Desktop_PromoPage_NY24_instock.jpg",
         "image_mobile": "shopify://shop_images/Mobile_PromotionsPage_NewYear2025.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
@@ -138,9 +138,9 @@
           "settings": {
             "banner_text": "",
             "banner_small_text": "",
-            "banner_image_pc": "shopify://shop_images/Criteo_300x54_NY25_1_9c9a912d-22b6-41ac-9f36-b88864f58a68.jpg",
-            "banner_image_mobile": "shopify://shop_images/Criteo_300x54_NY25_1_9c9a912d-22b6-41ac-9f36-b88864f58a68.jpg",
-            "banner_link": ""
+            "banner_image_pc": "shopify://shop_images/Desktop_FinanceOnly_1.jpg",
+            "banner_image_mobile": "shopify://shop_images/Mobile_FinanceOnly_1.jpg",
+            "banner_link": "shopify://pages/finance"
           }
         },
         "item_yHXJGA": {
