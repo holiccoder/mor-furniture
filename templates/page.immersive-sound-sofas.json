@@ -11,14 +11,129 @@
   "sections": {
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
         "show_title": false,
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "image_banner_AYdmjK": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_zXK8qa": {
+          "type": "heading",
+          "settings": {
+            "heading": "Immersive Sound Sofas",
+            "heading_size": "h1"
+          }
+        },
+        "text_Jzkbpn": {
+          "type": "text",
+          "settings": {
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text_style": "body"
+          }
+        },
+        "buttons_jw6rWC": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_zXK8qa",
+        "text_Jzkbpn",
+        "buttons_jw6rWC"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Cam_6_Piece_2_Power_Theater_Sectional_w_2_Power_Armless_Recliner_in_Ajax_Smoke_Leather.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "top-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "multirow_xdQDQf": {
+      "type": "multirow",
+      "blocks": {
+        "row_766YE7": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/Cannes_3P_Thtr_Sofa_Maze_Tan_Front_CANNES010.jpg",
+            "caption": "Caption",
+            "heading": "Row",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        },
+        "row_3k7qBF": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/Echo_3_Power_Console_Loveseat_in_Storm_Angle_ECHO00002.jpg",
+            "caption": "Caption",
+            "heading": "Row",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        },
+        "row_nqXer3": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/Kingston_3_Power_Sofa_in_Ocean_Blue_Angled_KINGSTON1.jpg",
+            "caption": "Caption",
+            "heading": "Row",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_766YE7",
+        "row_3k7qBF",
+        "row_nqXer3"
+      ],
+      "name": "t:sections.multirow.presets.name",
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "image_layout": "alternate-left",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "image_banner_AYdmjK",
+    "multirow_xdQDQf"
   ]
 }
