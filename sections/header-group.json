@@ -14,6 +14,13 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
+        "announcement_Y7JWVH": {
+          "type": "announcement",
+          "settings": {
+            "text": "Free White Glove Delivery on $999+",
+            "link": "shopify://pages/promotions"
+          }
+        },
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
@@ -23,10 +30,11 @@
         }
       },
       "block_order": [
+        "announcement_Y7JWVH",
         "announcement-bar-0"
       ],
       "settings": {
-        "auto_rotate": false,
+        "auto_rotate": true,
         "change_slides_speed": 5,
         "color_scheme": "scheme-4",
         "guide_help_link": "shopify://pages/faq",
