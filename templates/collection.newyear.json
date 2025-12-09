@@ -11,6 +11,7 @@
   "sections": {
     "widget_breadcrumb_nkMQT9": {
       "type": "widget-breadcrumb",
+      "disabled": true,
       "name": "Breadcrumbs",
       "settings": {
         "text": "Breadcrumbs",
@@ -36,7 +37,7 @@
       "name": "Image banner no space",
       "settings": {
         "section_width": "w-full",
-        "link": "",
+        "link": "https://www.morfurniture.com/pages/finance",
         "image": "shopify://shop_images/Desktop_PromotionsPage_NewYear2025_2.jpg",
         "image_mobile": "shopify://shop_images/Mobile_PromotionsPage_NewYear2025.jpg",
         "image_overlay_opacity": 0,
@@ -57,7 +58,6 @@
     },
     "black_firday_promotion_product_list_J6VjTR": {
       "type": "black-firday-promotion-product-list",
-      "disabled": true,
       "name": "Black Friday Product List",
       "settings": {
         "heading": "Shop Biggest Discounts",
@@ -138,7 +138,7 @@
           "settings": {
             "banner_text": "",
             "banner_small_text": "",
-            "banner_image_pc": "shopify://shop_images/ESQ_728x90_NY25.jpg",
+            "banner_image_pc": "shopify://shop_images/Criteo_300x54_NY25_1_9c9a912d-22b6-41ac-9f36-b88864f58a68.jpg",
             "banner_image_mobile": "shopify://shop_images/Criteo_300x54_NY25_1_9c9a912d-22b6-41ac-9f36-b88864f58a68.jpg",
             "banner_link": ""
           }
