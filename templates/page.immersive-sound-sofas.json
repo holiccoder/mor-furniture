@@ -55,7 +55,7 @@
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/Cam_6_Piece_2_Power_Theater_Sectional_w_2_Power_Armless_Recliner_in_Ajax_Smoke_Leather.jpg",
-        "image_overlay_opacity": 30,
+        "image_overlay_opacity": 50,
         "image_height": "small",
         "image_behavior": "none",
         "desktop_content_position": "middle-center",
@@ -79,9 +79,9 @@
           "settings": {
             "image": "shopify://shop_images/Cannes_3P_Thtr_Sofa_Maze_Tan_Front_CANNES010.jpg",
             "caption": "Caption",
-            "heading": "Row",
+            "heading": "Cannes 3 Power Sofa",
             "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "button_label": "Button label",
+            "button_label": "Shop Now",
             "button_link": ""
           }
         },
