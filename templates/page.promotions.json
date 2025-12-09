@@ -134,7 +134,7 @@
         "section_width": "w-full",
         "link": "shopify://pages/finance",
         "image": "shopify://shop_images/Desktop_PromoPage_NY24_instock.jpg",
-        "image_mobile": "shopify://shop_images/Mobile_PromotionsPage_NewYear2025.jpg",
+        "image_mobile": "shopify://shop_images/Mobile_PromoPage_NY24_instock.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
