@@ -18,51 +18,51 @@
         "padding_bottom": 28
       }
     },
-    "image_banner_AYdmjK": {
+    "image_banner_LCcDca": {
       "type": "image-banner",
       "blocks": {
-        "heading_zXK8qa": {
+        "heading_Hmg8UC": {
           "type": "heading",
           "settings": {
             "heading": "Immersive Sound Sofas",
             "heading_size": "h1"
           }
         },
-        "text_Jzkbpn": {
+        "text_DbHwcN": {
           "type": "text",
           "settings": {
-            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text": "",
             "text_style": "body"
           }
         },
-        "buttons_jw6rWC": {
+        "buttons_BFQR8V": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Button label",
+            "button_label_1": "",
             "button_link_1": "",
             "button_style_secondary_1": false,
-            "button_label_2": "Button label",
+            "button_label_2": "",
             "button_link_2": "",
             "button_style_secondary_2": false
           }
         }
       },
       "block_order": [
-        "heading_zXK8qa",
-        "text_Jzkbpn",
-        "buttons_jw6rWC"
+        "heading_Hmg8UC",
+        "text_DbHwcN",
+        "buttons_BFQR8V"
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/Cam_6_Piece_2_Power_Theater_Sectional_w_2_Power_Armless_Recliner_in_Ajax_Smoke_Leather.jpg",
-        "image_overlay_opacity": 0,
-        "image_height": "medium",
+        "image_overlay_opacity": 30,
+        "image_height": "small",
         "image_behavior": "none",
-        "desktop_content_position": "top-center",
+        "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
         "show_text_box": false,
-        "background_opacity": 1,
-        "color_scheme": "",
+        "background_opacity": 0,
+        "color_scheme": "scheme-fd5291c2-04c2-425d-96f0-3163fbbd6d90",
         "mobile_text_color": "",
         "mobile_text_container_color": "",
         "stack_images_on_mobile": true,
@@ -133,7 +133,7 @@
   },
   "order": [
     "main",
-    "image_banner_AYdmjK",
+    "image_banner_LCcDca",
     "multirow_xdQDQf"
   ]
 }
