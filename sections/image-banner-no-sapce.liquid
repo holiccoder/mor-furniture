@@ -7,7 +7,9 @@
   {%- if section.settings.image_mobile != blank -%}
     {% assign aspect_ratio = section.settings.image_mobile.aspect_ratio %}
   {%- endif -%}
-
+    #Banner-{{ section.id }}.page-width .banner__media{
+      position: relative;
+    }
     @media screen and (min-width: 769px) {
       #Banner-{{ section.id }}::before,
       #Banner-{{ section.id }} .banner__media::before,
@@ -80,7 +82,8 @@
 
 <div
   id="Banner-{{ section.id }}"
-  class="banner{% if section.settings.mobile_container %} banner--mobile-background{% endif %}{% if section.settings.show_text_below %} banner--mobile-bottom{% endif %} banner--content-align-{{ section.settings.desktop_content_alignment }} banner--content-align-mobile-{{ section.settings.mobile_content_alignment }} banner--{{ section.settings.image_height }}{% if section.settings.image_height == 'adapt' and section.settings.image != blank %} banner--adapt{% endif %}{% if section.settings.show_text_box == false %} banner--desktop-transparent{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}"
+  class="banner{% if section.settings.mobile_container %} banner--mobile-background{% endif %}{% if section.settings.show_text_below %} banner--mobile-bottom{% endif %} banner--content-align-{{ section.settings.desktop_content_alignment }} banner--content-align-mobile-{{ section.settings.mobile_content_alignment }} banner--{{ section.settings.image_height }}{% if section.settings.image_height == 'adapt' and section.settings.image != blank %} banner--adapt{% endif %}{% if section.settings.show_text_box == false %} banner--desktop-transparent{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}
+    {{ section.settings.section_width }}"
 >
   {%- if section.settings.image != blank -%}
     <div class="banner__media media{% if section.settings.image_mobile != blank %} small:hide{% endif %}{% if section.settings.image == blank %} placeholder{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
@@ -198,6 +201,22 @@
     "groups": ["header", "footer"]
   },
   "settings": [
+    {
+      "type": "select",
+      "id": "section_width",
+      "options": [
+        {
+          "value": "w-full",
+          "label": "Full screen",
+        },
+        {
+          "value": "page-width",
+          "label": "Boxed",
+        }
+      ],
+      "default": "w-full",
+      "label": "Section width"
+    },
     {
       "type": "url",
       "id": "link",
