@@ -11,6 +11,7 @@
   "sections": {
     "widget_breadcrumb_nkMQT9": {
       "type": "widget-breadcrumb",
+      "disabled": true,
       "name": "Breadcrumbs",
       "settings": {
         "text": "Breadcrumbs",
