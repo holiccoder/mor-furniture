@@ -55,6 +55,7 @@
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/Cam_6_Piece_2_Power_Theater_Sectional_w_2_Power_Armless_Recliner_in_Ajax_Smoke_Leather.jpg",
+        "image_mobile": "shopify://shop_images/Cam_6_Piece_2_Power_Theater_Sectional_w_2_Power_Armless_Recliner_in_Ajax_Smoke_Leather.jpg",
         "image_overlay_opacity": 50,
         "image_height": "small",
         "image_behavior": "none",
