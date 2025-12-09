@@ -9,8 +9,32 @@
  */
 {
   "sections": {
+    "image_banner_no_sapce_hMwBXa": {
+      "type": "image-banner-no-sapce",
+      "name": "Image banner no space",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://collections/mattresses",
+        "image": "shopify://shop_images/HP_Sleepmor_generic.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
     "image_banner_easy_XjUYjB": {
       "type": "image-banner-easy",
+      "disabled": true,
       "name": "Image banner(easy)",
       "settings": {
         "link_to_sub_nav": "https://www.morfurniture.com/collections/mattresses",
@@ -635,6 +659,7 @@
     }
   },
   "order": [
+    "image_banner_no_sapce_hMwBXa",
     "image_banner_easy_XjUYjB",
     "main",
     "brand_sleepmor_banner_3ijt8C",
