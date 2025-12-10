@@ -350,9 +350,7 @@
         --main-color-rgb: {{ settings.main_color.red }}, 
         {{ settings.main_color.green }}, 
         {{ settings.main_color.blue }};
-        --font-body-family: "Figtree", 
-        {{ settings.type_body_font.family }}, 
-        {{ settings.type_body_font.fallback_families }};
+        --font-body-family: {{ settings.type_body_font.family }}, {{ settings.type_body_font.fallback_families }};
         --font-body-style: {{ settings.type_body_font.style }};
         --font-body-weight: {{ settings.type_body_font.weight }};
         --font-body-weight-bold: {{ settings.type_body_font.weight | plus: 300 | at_most: 1000 }};
