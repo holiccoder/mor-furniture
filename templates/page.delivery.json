@@ -462,7 +462,7 @@
           "type": "faq_item",
           "settings": {
             "question": "3. Does My Furniture Come With A Warranty?",
-            "answer": "<p>Yes, for more information on Mor Furniture Warranty </p>",
+            "answer": "<p>Yes, for more information on Mor Furniture Warranty <a href=\"/pages/warranty\" title=\"Warranty\">click here.</a></p>",
             "open_by_default": false
           }
         }
