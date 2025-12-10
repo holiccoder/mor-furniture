@@ -37,7 +37,7 @@
       "name": "Image banner no space",
       "settings": {
         "section_width": "w-full",
-        "link": "https://www.morfurniture.com/pages/finance",
+        "link": "",
         "image": "shopify://shop_images/Desktop_PromoPage_NY24_instock_1.jpg",
         "image_mobile": "shopify://shop_images/Mobile_PromoPage_NY24_instock_1.jpg",
         "image_overlay_opacity": 0,
