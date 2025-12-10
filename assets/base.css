@@ -4219,6 +4219,9 @@ common-swiper {
     width: 2.8rem;
     height: 2.8rem;
   }
+  .svg-wrapper path {
+    fill: #fff;
+  }
 }
 
 .wishlist-badge {
