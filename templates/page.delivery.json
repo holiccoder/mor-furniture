@@ -454,7 +454,7 @@
           "type": "faq_item",
           "settings": {
             "question": "2. When Can I Expect A Refund For A Cancelled Item?",
-            "answer": "<p>Deposits being returned take approximately 10 working days to process. </p>",
+            "answer": "<p>Deposits being returned can take approximately 10 working days to process to the original form of payment. </p>",
             "open_by_default": false
           }
         },
