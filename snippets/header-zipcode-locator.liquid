@@ -221,9 +221,9 @@ document.addEventListener('DOMContentLoaded', function() {
         await updateCartAttribute(data.storeCode);
 
         // Trigger price update after cookies are set
-        {% comment %} updateStorePrices(); {% endcomment %}
+        updateStorePrices();
 
-        window.location.reload();
+        {% comment %} window.location.reload(); {% endcomment %}
 
         console.log('Store code saved from geolocation:', data.storeCode);
       } else {
