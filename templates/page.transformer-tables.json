@@ -24,7 +24,7 @@
         "heading_Hmg8UC": {
           "type": "heading",
           "settings": {
-            "heading": "Immersive Sound Sofas",
+            "heading": "Transformer Tables",
             "heading_size": "h1"
           }
         },
@@ -34,23 +34,11 @@
             "text": "",
             "text_style": "body"
           }
-        },
-        "buttons_BFQR8V": {
-          "type": "buttons",
-          "settings": {
-            "button_label_1": "",
-            "button_link_1": "",
-            "button_style_secondary_1": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
         }
       },
       "block_order": [
         "heading_Hmg8UC",
-        "text_DbHwcN",
-        "buttons_BFQR8V"
+        "text_DbHwcN"
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
@@ -70,6 +58,62 @@
         "mobile_content_alignment": "center",
         "show_text_below": true,
         "mobile_container": true
+      }
+    },
+    "image_with_text_ACz3pA": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_UgJR8K": {
+          "type": "heading",
+          "settings": {
+            "heading": "Discover Transformer Dining Sets",
+            "heading_size": "h1"
+          }
+        },
+        "text_emF9td": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The perfect space-saving solution designed to adapt effortlessly to your lifestyle and living space. Each table is expertly crafted from responsibly sourced, solid hardwood, ensuring long-lasting quality and timeless durability.<br/><br/></p>",
+            "text_style": "body"
+          }
+        },
+        "button_jGwXN6": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop All Transformer Dining Sets",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_UgJR8K",
+        "text_emF9td",
+        "button_jGwXN6"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Transformer-table-scandinavian-oak-table-bench-4-chairs-panels.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "middle",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
       }
     },
     "multirow_xdQDQf": {
@@ -135,6 +179,7 @@
   "order": [
     "main",
     "image_banner_LCcDca",
+    "image_with_text_ACz3pA",
     "multirow_xdQDQf"
   ]
 }
