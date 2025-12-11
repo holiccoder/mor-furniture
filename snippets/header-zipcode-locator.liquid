@@ -221,9 +221,18 @@ document.addEventListener('DOMContentLoaded', function() {
         await updateCartAttribute(data.storeCode);
 
         // Trigger price update after cookies are set
-        updateStorePrices();
+        try {
+          updateStorePrices();
+        } catch (error) {
+          console.error('Error updating store prices:', error);
+        }
 
-        {% comment %} window.location.reload(); {% endcomment %}
+        // Trigger product stock status update after cookies are set
+        try {
+          updateProductStockStatus();
+        } catch (error) {
+          console.error('Error updating product stock status:', error);
+        }
 
         console.log('Store code saved from geolocation:', data.storeCode);
       } else {
@@ -322,6 +331,25 @@ document.addEventListener('DOMContentLoaded', function() {
       element.getCurrentStoreCode();
       element.renderPrice();
       console.log('Price updated for element:', element);
+    });
+  }
+
+  function updateProductStockStatus() {
+    console.log('Updating product stock status...');
+
+    // Find all product-form elements on the page
+    const productFormElements = document.querySelectorAll('product-stock');
+
+    if (productFormElements.length === 0) {
+      console.log('No product-form elements found on page');
+      return;
+    }
+
+    // Trigger stock status update for each element
+    productFormElements.forEach(element => {
+      element.storeCode = getCookie('mor_store_code') || '';
+      element.stockStatus = element.getCurrentStoreStockStatus();
+      element.updateStockStatus();
     });
   }
 

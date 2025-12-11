@@ -3354,6 +3354,7 @@ class StorePrice extends HTMLElement {
   constructor() {
     super();
     this.defaultProductPrice = ''
+    this.storesPrice = {};
   }
 
   connectedCallback() {
