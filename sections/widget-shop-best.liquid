@@ -232,11 +232,20 @@
   }
   
   @media screen and (max-width: 767px) {
+
+    .widget-shop-best {
+      padding: calc(({{ settings.spacing_sections }}px - 10px)/2) 0 calc({{ settings.spacing_sections }}px / 2);
+    }
+
+    .widget-shop-best h3 {
+      margin-top: 20px;
+    }
+
     .widget-shop-best .swiper-father {
       padding: 0;
     }
     .widget-shop-best__tab {
-      margin-bottom: 49px;
+      margin-bottom: 25px;
       font-size: 15px;
     }
     .widget-shop-best__collection {
