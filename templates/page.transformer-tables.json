@@ -20,6 +20,7 @@
     },
     "image_banner_no_sapce_gPzFCR": {
       "type": "image-banner-no-sapce",
+      "disabled": true,
       "name": "Image banner no space",
       "settings": {
         "section_width": "page-width",
@@ -64,11 +65,10 @@
         "heading_Hmg8UC",
         "text_DbHwcN"
       ],
-      "disabled": true,
       "name": "t:sections.image-banner.presets.name",
       "settings": {
-        "image": "shopify://shop_images/Transformer-table-scandinavian-oak-table-bench-6-chairs-lifestyle_36488776-0c0f-4eed-aef2-671b0d1fd696.jpg",
-        "image_mobile": "shopify://shop_images/Transformer-table-scandinavian-oak-table-bench-6-chairs-lifestyle_36488776-0c0f-4eed-aef2-671b0d1fd696.jpg",
+        "image": "shopify://shop_images/Transformer_Desktop_Banner.jpg",
+        "image_mobile": "shopify://shop_images/Mobile_Transformer_Banner.jpg",
         "image_overlay_opacity": 50,
         "image_height": "small",
         "image_behavior": "none",
@@ -76,8 +76,8 @@
         "desktop_content_alignment": "center",
         "show_text_box": false,
         "background_opacity": 0,
-        "color_scheme": "scheme-4",
-        "mobile_text_color": "",
+        "color_scheme": "scheme-7ab25dfc-6b08-4b4f-bb56-69496909b16d",
+        "mobile_text_color": "#35454e",
         "mobile_text_container_color": "",
         "stack_images_on_mobile": true,
         "mobile_content_alignment": "center",
