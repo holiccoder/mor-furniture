@@ -40,6 +40,7 @@
         "heading_Hmg8UC",
         "text_DbHwcN"
       ],
+      "disabled": true,
       "name": "Banner",
       "settings": {
         "image": "shopify://shop_images/Transformer_Desktop_Banner.jpg",
@@ -60,6 +61,86 @@
         "mobile_container": true
       }
     },
+    "brand_video_with_text_6xQywK": {
+      "type": "brand-video-with-text",
+      "blocks": {
+        "heading_Hb48Va": {
+          "type": "heading",
+          "settings": {
+            "heading": "Discover Transformer Dining Sets",
+            "heading_size": "h1"
+          }
+        },
+        "text_bJjQnV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The perfect space-saving solution designed to adapt effortlessly to your lifestyle and living space. Each table is expertly crafted from responsibly sourced, solid hardwood, ensuring long-lasting quality and timeless durability.</p>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_MxdfHL": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Hb48Va",
+        "text_bJjQnV",
+        "button_MxdfHL"
+      ],
+      "disabled": true,
+      "name": "Video with text",
+      "settings": {
+        "theme_color": "#35454e",
+        "video": "shopify://files/videos/Transformer-dining-collection-product-details-table-bench-chairs-coffee-table-no-text.mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "cover_image": "shopify://shop_images/Transformer-table-american-walnut-table-bench-4-chairs-coffee-table-panel.jpg",
+        "description": "",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "video_DhtwJ7": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "link_to": "",
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": true,
+        "autoplay": true,
+        "controls": true,
+        "video": "shopify://files/videos/Transformer-dining-collection-product-details-table-bench-chairs-coffee-table-no-text.mp4",
+        "video_mobile": "shopify://files/videos/Transformer-dining-collection-product-details-table-bench-chairs-coffee-table-no-text.mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "description": "",
+        "full_width": true,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "image_with_text_ACz3pA": {
       "type": "image-with-text",
       "blocks": {
@@ -73,7 +154,7 @@
         "text_emF9td": {
           "type": "text",
           "settings": {
-            "text": "<p>The perfect space-saving solution designed to adapt effortlessly to your lifestyle and living space. Each table is expertly crafted from responsibly sourced, solid hardwood, ensuring long-lasting quality and timeless durability.<br/><br/></p>",
+            "text": "<p>The perfect space-saving solution designed to adapt effortlessly to your lifestyle and living space. Each table is expertly crafted from responsibly sourced, solid hardwood, ensuring long-lasting quality and timeless durability.</p>",
             "text_style": "body"
           }
         },
@@ -174,6 +255,8 @@
   "order": [
     "main",
     "image_banner_LCcDca",
+    "brand_video_with_text_6xQywK",
+    "video_DhtwJ7",
     "image_with_text_ACz3pA",
     "multicolumn_pbbczi"
   ]
