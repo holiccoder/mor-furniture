@@ -226,7 +226,8 @@ if (!customElements.get('product-stock')) {
       if (this.inStockDom && this.outOfStockDom) {
         this.inStockDom.innerHTML = this.stockStatus ? this.webInvMessage : 'In Stock';
 
-        if (this.stockStatus && this.webInvMessage === 'Estimated Product Availability in 2 week(s)') {
+        const matchedMessage = this.webInvMessage.match('Estimated Product Availability in');
+        if (this.stockStatus && matchedMessage) {
           this.classList.add('estimated-availability');
         } else {
           this.classList.remove('estimated-availability');
