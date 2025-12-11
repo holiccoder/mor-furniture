@@ -120,14 +120,6 @@
     "widget_header_collection_mn9a3R": {
       "type": "widget-header-collection",
       "blocks": {
-        "collection_dQwHXz": {
-          "type": "collection",
-          "disabled": true,
-          "settings": {
-            "collection": "cabinets",
-            "collection_name": "Cabinets"
-          }
-        },
         "collection_zdcWby": {
           "type": "collection",
           "settings": {
@@ -183,10 +175,17 @@
             "collection": "outdoor",
             "collection_name": "Outdoor"
           }
+        },
+        "collection_dQwHXz": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "cabinets",
+            "collection_name": "Cabinets"
+          }
         }
       },
       "block_order": [
-        "collection_dQwHXz",
         "collection_zdcWby",
         "collection_AxqTQ7",
         "collection_GC9HKb",
@@ -194,7 +193,8 @@
         "collection_mBwiWT",
         "collection_ambi7Y",
         "collection_QgCpcz",
-        "collection_AwWKkE"
+        "collection_AwWKkE",
+        "collection_dQwHXz"
       ],
       "name": "Header Collection",
       "settings": {}
