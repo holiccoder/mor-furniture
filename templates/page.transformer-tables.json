@@ -40,7 +40,7 @@
         "heading_Hmg8UC",
         "text_DbHwcN"
       ],
-      "name": "t:sections.image-banner.presets.name",
+      "name": "Banner",
       "settings": {
         "image": "shopify://shop_images/Transformer_Desktop_Banner.jpg",
         "image_mobile": "shopify://shop_images/Mobile_Transformer_Banner.jpg",
