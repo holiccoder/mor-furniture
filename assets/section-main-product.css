@@ -103,7 +103,7 @@ product-info {
     position: absolute;
     max-width: calc(var(--thumbnail-height) + 110px);
     left: 41px;
-    top: -63px;
+    top: -57px;
     overflow: hidden;
   }
   .product__media-wrapper.thumbnail_layout_left media-gallery.product__column-sticky slider-component.thumbnail-slider ul {
