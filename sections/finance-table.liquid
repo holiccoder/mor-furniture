@@ -149,7 +149,10 @@
                 {% assign cols = block.settings.row_content | split: '|' %}
                 {% for col in cols %}
                   <td>
-                    {{ col }}
+                    {% assign split_col = col | split: '[br]' %}
+                    {% for line in split_col %}
+                      <p>{{ line }}</p>
+                    {% endfor %}
                     {% if forloop.last and block.settings.show_details_button %}
                       <p class="finance-table-more-btn" onclick="toggleFinanceDetails(this)">
                         See More Details
@@ -229,7 +232,8 @@
           "type": "textarea",
           "id": "row_content",
           "label": "Row Content",
-          "default": "6 Months Fixed APR|$300+|6 months|0%|See more"
+          "default": "6 Months Fixed APR|$300+|6 months|0%|See more",
+          "info": "Use '|' to separate columns and '[br]' for line breaks within a column."
         },
         {
           "type": "checkbox",
