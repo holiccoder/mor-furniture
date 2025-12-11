@@ -212,7 +212,7 @@
   }
 
   .image-with-text__content {
-    padding: 3rem 2.5rem;
+    padding: 3rem 0 0;
     line-height: 1.5;
   }
 }
