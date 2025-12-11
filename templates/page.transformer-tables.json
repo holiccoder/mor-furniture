@@ -18,6 +18,28 @@
         "padding_bottom": 28
       }
     },
+    "image_banner_no_sapce_gPzFCR": {
+      "type": "image-banner-no-sapce",
+      "name": "Image banner no space",
+      "settings": {
+        "section_width": "w-full",
+        "link": "",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
     "image_banner_LCcDca": {
       "type": "image-banner",
       "blocks": {
@@ -40,6 +62,7 @@
         "heading_Hmg8UC",
         "text_DbHwcN"
       ],
+      "disabled": true,
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/Transformer-table-scandinavian-oak-table-bench-6-chairs-lifestyle_36488776-0c0f-4eed-aef2-671b0d1fd696.jpg",
@@ -115,71 +138,12 @@
         "padding_bottom_m": 20,
         "inline_padding_m": false
       }
-    },
-    "multirow_xdQDQf": {
-      "type": "multirow",
-      "blocks": {
-        "row_766YE7": {
-          "type": "row",
-          "settings": {
-            "image": "shopify://shop_images/Cannes_3P_Thtr_Sofa_Maze_Tan_Front_CANNES010.jpg",
-            "caption": "Immersive Audio, Massage, & Heat",
-            "heading": "Cannes 3 Power Sofa",
-            "text": "<p>Enjoy next-level convenience with built-in USB ports, wireless charging, and cup holders, plus indulgent extras like immersive audio, 3-zone heat, air massage, and a Zero Gravity reclining mechanism that melts away stress at the touch of a button. <br/></p>",
-            "button_label": "Shop Now",
-            "button_link": ""
-          }
-        },
-        "row_3k7qBF": {
-          "type": "row",
-          "settings": {
-            "image": "shopify://shop_images/Echo_3_Power_Console_Loveseat_in_Storm_Angle_ECHO00002.jpg",
-            "caption": "",
-            "heading": "Echo 3 Power Console Loveseat",
-            "text": "<p>The Echo 3 Power Console Loveseat blends luxury and functionality for a next-level lounging experience. Featuring dual triple-power reclining seats, this loveseat allows you to adjust your headrest, footrest, and lumbar support for personalized comfort. The center console includes built-in storage and cupholders. With its USB charging ports, it is an ideal addition to any home theater or living space.</p>",
-            "button_label": "Shop Now",
-            "button_link": "shopify://products/echo-3-power-console-loveseat-m810s"
-          }
-        },
-        "row_nqXer3": {
-          "type": "row",
-          "settings": {
-            "image": "shopify://shop_images/Kingston_3_Power_Sofa_in_Ocean_Blue_Angled_KINGSTON1.jpg",
-            "caption": "Caption",
-            "heading": "Row",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "button_label": "Button label",
-            "button_link": ""
-          }
-        }
-      },
-      "block_order": [
-        "row_766YE7",
-        "row_3k7qBF",
-        "row_nqXer3"
-      ],
-      "name": "t:sections.multirow.presets.name",
-      "settings": {
-        "image_height": "medium",
-        "desktop_image_width": "medium",
-        "image_layout": "alternate-left",
-        "heading_size": "h1",
-        "text_style": "body",
-        "button_style": "secondary",
-        "desktop_content_position": "middle",
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "row_color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
     }
   },
   "order": [
     "main",
+    "image_banner_no_sapce_gPzFCR",
     "image_banner_LCcDca",
-    "image_with_text_ACz3pA",
-    "multirow_xdQDQf"
+    "image_with_text_ACz3pA"
   ]
 }
