@@ -22,10 +22,12 @@
       "type": "image-banner-no-sapce",
       "name": "Image banner no space",
       "settings": {
-        "section_width": "w-full",
+        "section_width": "page-width",
         "link": "",
+        "image": "shopify://shop_images/Transformer_Desktop_Banner.jpg",
+        "image_mobile": "shopify://shop_images/Mobile_Transformer_Banner.jpg",
         "image_overlay_opacity": 0,
-        "image_height": "medium",
+        "image_height": "adapt",
         "image_behavior": "none",
         "desktop_content_position": "middle-center",
         "desktop_content_alignment": "center",
@@ -114,7 +116,7 @@
         "text_emF9td",
         "button_jGwXN6"
       ],
-      "name": "t:sections.image-with-text.presets.name",
+      "name": "Discover Transformer Dining",
       "settings": {
         "link_to_sub_nav": "",
         "image": "shopify://shop_images/Transformer-table-scandinavian-oak-table-bench-4-chairs-panels.jpg",
@@ -175,7 +177,7 @@
         "column_QHAyEL",
         "column_XLNaDa"
       ],
-      "name": "t:sections.multicolumn.presets.name",
+      "name": "How It Works",
       "settings": {
         "title": "",
         "heading_size": "h2",
