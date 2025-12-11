@@ -138,12 +138,67 @@
         "padding_bottom_m": 20,
         "inline_padding_m": false
       }
+    },
+    "multicolumn_pbbczi": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_xGd7p7": {
+          "type": "column",
+          "settings": {
+            "title": "How It Works",
+            "text": "<p>Extend your dining set in seconds, no tools, no heavy lifting. Just slide, add the lightweight panels, and lock into place.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_QHAyEL": {
+          "type": "column",
+          "settings": {
+            "title": "Quality Materails",
+            "text": "<p>Transformer Table is made with solid wood, engineered hardwood and steel mechanisms.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_XLNaDa": {
+          "type": "column",
+          "settings": {
+            "title": "Easy to Clean",
+            "text": "<p>It’s crucial that dining furniture be easy to clean - all you need is a damp cloth and gentle cleaner.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_xGd7p7",
+        "column_QHAyEL",
+        "column_XLNaDa"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "Button label",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
     "main",
     "image_banner_no_sapce_gPzFCR",
     "image_banner_LCcDca",
-    "image_with_text_ACz3pA"
+    "image_with_text_ACz3pA",
+    "multicolumn_pbbczi"
   ]
 }
