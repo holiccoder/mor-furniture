@@ -445,7 +445,7 @@
             </ul>
 
             {%- if paginate.pages > 1 -%}
-              {% render 'pagination', paginate: paginate, anchor: '', class: 'custom-pagination' %}
+              {% render 'pagination-collection-ajax', paginate: paginate, anchor: '', class: 'custom-pagination' %}
               {% comment %}
                 <div class="product-list-footer">
                   <div
