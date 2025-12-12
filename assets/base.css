@@ -4625,6 +4625,10 @@ common-swiper {
   cursor: pointer;
   z-index: 100;
 }
+.footer-scroll-top-top img {
+  width: 60px;
+  height: auto;
+}
 .footer-scroll-top-top.visible {
   visibility: visible;
   opacity: 1;
@@ -4634,7 +4638,11 @@ common-swiper {
   margin-bottom: 3.2rem;
   margin-top: 3.2rem;
 }
-
+@media screen and (max-width: 768px) {
+  .footer-scroll-top-top img {
+    width: 40px;
+  }
+}
 
 
 wyw-modal {
