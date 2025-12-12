@@ -62,14 +62,6 @@
           <div class="swiper">
             <div class="swiper-wrapper">
               {% comment %} copy product item here by js {% endcomment %}
-              <div class="swiper-slide">
-                {% assign card_product = section.settings.collection.products.first %}
-                {% if section.settings.product_card_style == 'style1' %}
-                  {% render 'more-in-collection-card', product: card_product, open_modal: false %}
-                {% else %}
-                  {% render 'product-card-style2', product: card_product, open_modal: false %}
-                {% endif %}
-              </div>
             </div>
           </div>
           <div class="swiper-scrollbar"></div>

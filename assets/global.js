@@ -3340,8 +3340,9 @@ class RecentlyViewedProducts extends HTMLElement {
         productElement.querySelector('.more-in-collection__price').textContent = product.price;
         productElement.querySelector('.more-in-collection__image-wrapper img').src = product.image;
         productElement.querySelector('product-collect').setAttribute('product-id', product.id);
-        productElement.querySelector('.more-in-collection__quicklook').href = productLink;
-        productElement.querySelector('.more-in-collection__title-link').href = productLink;
+        productElement.querySelector('.more-in-collection__quicklook')?.href = productLink;
+        productElement.querySelector('.more-in-collection__title-link')?.href = productLink;
+        productElement.querySelector('.more-in-collection__link')?.href = productLink;
 
         container.appendChild(productElement);
     });
