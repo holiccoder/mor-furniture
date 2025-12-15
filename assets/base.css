@@ -3453,6 +3453,15 @@ header-menu .mega-menu__link {
 .header__inline-menu .list-menu__item {
   color: #434341;
   font-weight: 500;
+  padding-left: 17px;
+  padding-right: 17px;
+}
+
+@media screen and (min-width: 990px) and (max-width: 1230px) {
+  .header__inline-menu .list-menu__item {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
 }
 
 .mega-menu__wrapper {
@@ -3560,12 +3569,6 @@ header-menu .mega-menu__link {
 
 .header__inline-menu .list-menu--inline > li {
   padding: 0;
-}
-
-
-.header__inline-menu .list-menu__item {
-  padding-left: 17px;
-  padding-right: 17px;
 }
 
 @keyframes animateMenuOpen {
