@@ -13,7 +13,7 @@
         if (!storeZipcode) {
             console.error('Store zipcode not found');
             window.dataLayer.push({
-                event_name: 'out_delivery_user',
+                event: 'out_delivery_user',
                 delivery_status: 'out',
                 store_zipcode: 'No zipcode in cookie'
             });
@@ -25,7 +25,7 @@
         }
         if (deliveryZipcodeList.includes(storeZipcode)) {
             window.dataLayer.push({
-                event_name: 'in_delivery_user',
+                event: 'in_delivery_user',
                 delivery_status: 'in',
                 store_zipcode: storeZipcode
             });
@@ -33,7 +33,7 @@
         } else {
             window.dataLayer = window.dataLayer || [];
             window.dataLayer.push({
-                event_name: 'out_delivery_user',
+                event: 'out_delivery_user',
                 delivery_status: 'out',
                 store_zipcode: storeZipcode
             });
