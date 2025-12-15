@@ -100,7 +100,7 @@
       "settings": {
         "guide_help_link": "shopify://pages/faq",
         "guide_store_link": "shopify://pages/store-locator",
-        "guide_like_link": "",
+        "guide_like_link": "shopify://pages/wishlist",
         "mobile_logo_position": "center",
         "menu": "main-menu",
         "mega_media_type": "list",
