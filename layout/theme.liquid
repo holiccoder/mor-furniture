@@ -196,7 +196,7 @@
 
       fetch('/cart.json').then(res => res.json()).then(data => {
         const attributes = data.attributes;
-    const mor_store_code = attributes.mor_store_code || attributes.store_code;
+    const mor_store_code = attributes.mor_store_code;
     const mor_warehouse_code = attributes.mor_warehouse_code;
     const mor_zipcode = attributes.mor_zipcode;
 

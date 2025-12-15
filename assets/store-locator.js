@@ -540,7 +540,6 @@ class SetMyStoreButton extends HTMLElement {
         body: JSON.stringify({
           attributes: {
             'mor_store_code': storeCode,
-            'store_code': storeCode,
             'mor_zipcode': getCookie('mor_zipcode') || ''
           }
         })

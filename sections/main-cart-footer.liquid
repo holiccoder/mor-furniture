@@ -19,11 +19,11 @@
 
 {% liquid
   assign cart_total_price = 0
-  assign store_code = cart.attributes['store-code']
+  assign mor_store_code = cart.attributes['mor_store_code']
   
   for item in cart.items
-    assign store_price_info = item.variant.metafields.custom.location_info.value[store_code]
-
+    assign store_price_info = item.variant.metafields.custom.location_info.value[mor_store_code]
+    
     assign original_price = item.original_price
     assign final_price = item.final_price
 

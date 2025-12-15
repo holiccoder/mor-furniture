@@ -73,7 +73,7 @@ if (!customElements.get('product-form')) {
 
         const storeCode = this.getCookie('mor_store_code');
         if (storeCode) {
-          formData.append('attributes[store-code]', storeCode);
+          formData.append('attributes[mor_store_code]', storeCode);
         }
         config.body = formData;
 
