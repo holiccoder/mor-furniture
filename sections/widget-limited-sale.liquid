@@ -6,7 +6,7 @@
       </div>
     </div>
     <div class="limited-container">
-      <common-swiper class="limited-wrapper">
+      <common-swiper class="limited-wrapper" mobile-free-mode>
         <script type="application/json" data-swiper-config>
           {
             "slidesPerView": 2.3,
@@ -71,7 +71,7 @@
     font-style: normal;
     font-weight: 600;
     line-height: 140%;
-    padding: 22px;
+    padding: 22px 5px;
     text-decoration-line: underline;
   }
   .widget-limited__label-text {
@@ -95,6 +95,13 @@
   .widget-limited .swiper:not(.swiper-initialized) .swiper-slide {
     width: calc(25% - 16px);
     margin-right: 16px;
+  }
+
+  @media screen and (max-width: 768px) {
+    .widget-limited [mobile-free-mode] .swiper:not(.swiper-initialized) .swiper-slide {
+      width: 43%;
+      margin-right: 8px;
+    }
   }
 
   @media screen and (max-width: 424px) {

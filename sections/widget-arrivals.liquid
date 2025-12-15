@@ -4,7 +4,7 @@
       <h2>{{ section.settings.heading }}</h2>
     </div>
     <div class="arrivals-container">
-      <common-swiper class="swiper-father">
+      <common-swiper class="swiper-father" mobile-free-mode>
         <script type="application/json" data-swiper-config>
           {
             "slidesPerView": 1.3,
@@ -91,6 +91,13 @@
       width: auto;
       height: auto;
       {% comment %} min-height: 51px; {% endcomment %}
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .widget-arrivals [mobile-free-mode] .swiper:not(.swiper-initialized) .swiper-slide {
+      width: 80%;
+      margin-right: 8px;
     }
   }
 </style>

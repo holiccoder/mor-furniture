@@ -4514,6 +4514,57 @@ common-swiper {
   }
 }
 
+@media screen and (max-width: 768px) {
+
+  common-swiper[mobile-free-mode] .swiper-wrapper {
+    cursor: grab;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 16px;
+  }
+  /* for iOS */
+  @supports (-webkit-touch-callout: none) {
+    common-swiper[mobile-free-mode] .swiper-wrapper {
+      padding-bottom: 0;
+    }
+    common-swiper[mobile-free-mode] .swiper-wrapper::-webkit-scrollbar {
+      display: none !important;
+      width: 0 !important;
+      height: 0 !important;
+      background: transparent !important;
+    }
+  }
+  common-swiper[mobile-free-mode] .swiper-wrapper::-webkit-scrollbar {
+    height: 3px;
+    background: #d9d9d9;
+    border-radius: 10px;
+  }
+  common-swiper[mobile-free-mode] .swiper-wrapper::-webkit-scrollbar-thumb {
+    background: #35454E;
+    border-radius: 10px;
+    transition: background 0.2s;
+  }
+  common-swiper[mobile-free-mode] .swiper-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #35454E;
+  }
+  common-swiper[mobile-free-mode] .swiper-wrapper::-webkit-scrollbar-corner {
+    background: #d9d9d9;
+  }
+  /* Firefox */
+  common-swiper[mobile-free-mode] .swiper-wrapper * {
+    scrollbar-width: thin;
+    scrollbar-color: #35454E #d9d9d9;
+  }
+
+  common-swiper[mobile-free-mode] .swiper-button-prev,
+  common-swiper[mobile-free-mode] .swiper-button-next,
+  common-swiper[mobile-free-mode] .swiper-scrollbar {
+    display: none;
+  }
+}
+
 .brand-page-width {
   max-width: 1760px;
   margin: 0 auto;

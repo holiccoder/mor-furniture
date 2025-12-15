@@ -10,7 +10,7 @@
     </div>
   </div>
   <div class="page-width options-container">
-    <common-swiper class="options-wrapper swiper-father">
+    <common-swiper class="options-wrapper swiper-father" mobile-free-mode>
       <script type="application/json" data-swiper-config>
         {
           "slidesPerView": 1.6,
@@ -60,9 +60,9 @@
         </div>
       </div>
       
-      <div class="swiper-button-prev"></div>
-      <div class="swiper-button-next"></div>
-      <div class="swiper-scrollbar"></div>
+      <div class="swiper-button-prev small:hide"></div>
+      <div class="swiper-button-next small:hide"></div>
+      <div class="swiper-scrollbar small:hide"></div>
     </common-swiper>
   </div>
 </div>
@@ -140,6 +140,13 @@
       --ratio: {{ 100 | divided_by: section.settings.custom_ratio }}% !important;
     }
     {% endif %}
+  }
+
+  @media screen and (max-width: 768px) {
+    .widget-blog [mobile-free-mode] .swiper:not(.swiper-initialized) .swiper-slide {
+      width: 60%;
+      margin-right: 8px;
+    }
   }
 </style>
 {% stylesheet 'scss' %}

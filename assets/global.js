@@ -1815,14 +1815,23 @@ customElements.define(
       super();
 
       this.only_mobile = this.hasAttribute("only-mobile");
+      this.swiper = null;
     }
-    connectedCallback() {
-      if (this.only_mobile && window.innerWidth > 768) return;
-      this.container = this.querySelector(".swiper");
-      if (!this.container) return;
-      if (!this.querySelectorAll(".swiper-slide")?.length) return;
-      this.initSwiper();
+
+    checkAndInitSwiper() {
+      const needCancel = this.hasAttribute("mobile-free-mode") && window.innerWidth <= 768;
+      if (needCancel) {
+        if (this.swiper) {
+          this.swiper.destroy(true, true);
+          this.swiper = null;
+        }
+      } else {
+        if (!this.swiper) {
+          this.initSwiper();
+        }
+      }
     }
+
     initSwiper() {
       this.config = this.getConfig();
       this.swiper = new Swiper(this.container, this.config);
@@ -1862,6 +1871,28 @@ customElements.define(
         delete config.pagination;
       }
       return config;
+    }
+
+    connectedCallback() {
+      if (this.only_mobile && window.innerWidth > 768) return;
+      this.container = this.querySelector(".swiper");
+      if (!this.container) return;
+      if (!this.querySelectorAll(".swiper-slide")?.length) return;
+
+      this.checkAndInitSwiper();
+      if (this.hasAttribute("mobile-free-mode")) {
+        window.addEventListener("resize", this.checkAndInitSwiper.bind(this));
+      }
+    }
+
+    disconnectedCallback() {
+      if (this.hasAttribute("mobile-free-mode")) {
+        window.removeEventListener("resize", this.checkAndInitSwiper.bind(this));
+      }
+      if (this.swiper) {
+        this.swiper.destroy(true, true);
+        this.swiper = null;
+      }
     }
   }
 );

@@ -5,7 +5,7 @@
     </div>
   </div>
   <div class="page-width options-container">
-    <common-swiper class="options-wrapper swiper-father">
+    <common-swiper class="options-wrapper swiper-father" mobile-free-mode>
       <script type="application/json" data-swiper-config>
         {
           "slidesPerView": 1.6,
@@ -95,6 +95,13 @@
       padding: 16px 0;
     }
     
+  }
+
+  @media screen and (max-width: 768px) {
+    .widget-discover-brand [mobile-free-mode] .swiper:not(.swiper-initialized) .swiper-slide {
+      width: 60%;
+      margin-right: 8px;
+    }
   }
 </style>
 
