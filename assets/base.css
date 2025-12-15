@@ -3558,6 +3558,16 @@ header-menu .mega-menu__link {
   z-index: 1;
 }
 
+.header__inline-menu .list-menu--inline > li {
+  padding: 0;
+}
+
+
+.header__inline-menu .list-menu__item {
+  padding-left: 17px;
+  padding-right: 17px;
+}
+
 @keyframes animateMenuOpen {
   0% {
     opacity: 0;
