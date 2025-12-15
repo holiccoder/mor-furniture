@@ -23,6 +23,18 @@
     object-fit: cover;
     vertical-align: top;
   }
+  .product-card-3__image-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .product-card-3__link:hover .product-card-3__image-hover {
+    opacity: 1;
+  }
 
   .product-card-3__image-wrapper,
   .product-card-3__link {
@@ -171,6 +183,7 @@
 
   .product-card-3__badges {
     position: absolute;
+    z-index: 2;
     top: 0;
     left: 0;
     display: flex;
