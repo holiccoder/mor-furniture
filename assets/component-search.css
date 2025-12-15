@@ -1,5 +1,6 @@
 .search__input.field__input {
   padding-right: 9.8rem;
+  font-size: 16px;
 }
 .header__search-wrapper.small\:hide .search__input.field__input {
   height: 58px;
