@@ -211,75 +211,12 @@
             "title": "Sectionals",
             "collection": "sectionals-best-sellers"
           }
-        },
-        "product_cXrbF9": {
-          "type": "product",
-          "settings": {
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Bloom Reversible Sofa Chaise in Gray",
-            "image": "shopify://shop_images/1_2x_09b540d5-7a7f-408b-8301-264f6bc28e60.png"
-          }
-        },
-        "product_KQYxni": {
-          "type": "product",
-          "settings": {
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Cora Recliners in Midnight, Set of 2",
-            "image": "shopify://shop_images/3_2x_4bdaf460-fa41-4461-a8d4-26518c11ccb8.png"
-          }
-        },
-        "product_HCFaKk": {
-          "type": "product",
-          "settings": {
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Stelsie Dresser in Dark Charcoal",
-            "image": "shopify://shop_images/4_2x_1.png"
-          }
-        },
-        "product_6cmAap": {
-          "type": "product",
-          "settings": {
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Gia Round Counter Height DiningTable & 4 Stools in Gray",
-            "image": "shopify://shop_images/5_2x_5d6e71b6-6a68-4df6-9e13-3d7352ccf4a3.png"
-          }
-        },
-        "product_hJdXWx": {
-          "type": "product",
-          "settings": {
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Naialyn Nightstand in Gray",
-            "image": "shopify://shop_images/6_2x_acde3b94-152b-4ca0-8a79-b664cfbafc53.png"
-          }
-        },
-        "product_FKK4Wr": {
-          "type": "product",
-          "settings": {
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Mlily 12 Inch Matrix Dream Mattress, Queen",
-            "image": "shopify://shop_images/20241218142322_2x_662f71aa-c2e4-4968-94ee-051570795762.png"
-          }
-        },
-        "product_xYnBKj": {
-          "type": "product",
-          "settings": {
-            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
-            "title": "Mlily 12 Inch Matrix Dream Mattress, Queen",
-            "image": "shopify://shop_images/20241218142322_2x_662f71aa-c2e4-4968-94ee-051570795762.png"
-          }
         }
       },
       "block_order": [
         "collection_VMkgRj",
         "collection_CtpeJM",
-        "collection_88fXrp",
-        "product_cXrbF9",
-        "product_KQYxni",
-        "product_HCFaKk",
-        "product_6cmAap",
-        "product_hJdXWx",
-        "product_FKK4Wr",
-        "product_xYnBKj"
+        "collection_88fXrp"
       ],
       "settings": {
         "heading": "Shop Bestsellers",
