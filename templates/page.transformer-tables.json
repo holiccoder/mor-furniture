@@ -162,7 +162,7 @@
           "type": "button",
           "settings": {
             "button_label": "Shop All Transformer Dining Sets",
-            "button_link": "",
+            "button_link": "shopify://collections/transformer-dining-sets",
             "button_style_secondary": false
           }
         }
