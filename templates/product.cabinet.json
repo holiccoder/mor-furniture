@@ -117,7 +117,7 @@
       "type": "collection-product-gallery",
       "name": "Product Gallery",
       "settings": {
-        "title": "View More Styles",
+        "title": "View More Cabinets",
         "show_shop_all": false,
         "shop_all_url": "",
         "custom_collection": "cabinets"
