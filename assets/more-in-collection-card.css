@@ -169,6 +169,9 @@
   }
 
   @media screen and (max-width: 768px) {
+    .more-in-collection__image--hover {
+      display: none;
+    }
     .more-in-collection__quicklook {
       height: 34px;
     }
