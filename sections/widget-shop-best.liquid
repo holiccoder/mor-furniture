@@ -179,6 +179,16 @@
     margin-right: auto;  
   }
 
+  .widget-shop-best .skeleton-image .image-hover {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    z-index: 1;
+  }
+
+  .widget-shop-best .skeleton-image:hover .image-hover {
+    opacity: 1;
+  }
+
   @media screen and (min-width: 768px) {
     .widget-shop-best .page-width {
       max-width: 1440px;

@@ -49,6 +49,21 @@
                     <div class="skeleton-image" style="--ratio: 76%;">
                       {% if image %}
                         <img src="{{ image | image_url: width: 460 }}" alt="{{ card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
+                        {% comment %} second image {% endcomment %}
+                        {% if card_product.images[1] != blank %}
+                          <img src="{{ card_product.images[1] | image_url: width: 460 }}" 
+                            sizes="
+                              (min-width: 1200px) 19vw,
+                              (min-width: 750px) 33vw,
+                              77vw
+                            "
+                            alt="{{ card_product.images[1].alt | escape }}"
+                            class="image-hover"
+                            width="230" 
+                            height="{{ 230 | divided_by: image.aspect_ratio }}"
+                            loading="lazy"
+                          >
+                        {% endif %}
                       {% endif %}
                       <a href="{{ card_product.url }}" class="shop_best-product_link"></a>
                     </div>
