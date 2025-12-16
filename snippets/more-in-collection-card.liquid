@@ -1,5 +1,6 @@
 {% comment %}
-  {% render 'more-in-collection-card', product: product, open_modal: true %}
+  {% render 'more-in-collection-card', product: product, open_modal: true, show_second_image: true %}
+   @show_second_image - default is false
 {% endcomment %}
  
 <div class="more-in-collection__card">
@@ -31,6 +32,24 @@
         height="{{ image.height | default: product.featured_image.height }}"
         loading="lazy"
       >
+
+      {% comment %} second image {% endcomment %}
+      {% if product.images[1] != blank and show_second_image %}
+        <img
+          src="{{ product.images[1] | image_url: width: 500 }}"
+          sizes="
+            (min-width: 1200px) 19vw,
+            (min-width: 750px) 33vw,
+            77vw
+          "
+          alt="{{ product.images[1].alt | escape }}"
+          class="more-in-collection__image more-in-collection__image--hover"
+          width="{{ product.images[1].width }}"
+          height="{{ product.images[1].height }}"
+          loading="lazy"
+        >
+      {% endif %}
+
     {% else %}
       <img
         src=""

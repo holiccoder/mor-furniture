@@ -1,4 +1,4 @@
-.more-in-collection__card:hover {
+  .more-in-collection__card:hover {
     transition: box-shadow 0.3s ease;
     box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.15);
     z-index: 6;
@@ -152,6 +152,22 @@
     border-radius: 2px;
     height: 30px;
   }
+
+  .more-in-collection__image--hover {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+  }
+
+  .more-in-collection__link:hover .more-in-collection__image--hover {
+    opacity: 1;
+  }
+
   @media screen and (max-width: 768px) {
     .more-in-collection__quicklook {
       height: 34px;

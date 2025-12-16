@@ -4944,6 +4944,7 @@ store-price [data-store-original-price-value] {
   color: #fff;
   position: absolute;
   top: 0;
+  z-index: 2;
   border-radius: 4px;
   padding: 10px 15px;
 }

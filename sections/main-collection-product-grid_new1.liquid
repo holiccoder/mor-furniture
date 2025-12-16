@@ -435,7 +435,7 @@
                 >
                   {% assign product_card_style = section.settings.product_card_style %}
                   {% if product_card_style == 'normal' %}
-                    {% render 'more-in-collection-card', product: product, open_modal: true %}
+                    {% render 'more-in-collection-card', product: product, open_modal: true, show_second_image: true %}
                   {% elsif product_card_style == 'promotional' %}
                     {% render 'promotional-product-card', product: product, open_modal: true %}
                   {% endif %}
