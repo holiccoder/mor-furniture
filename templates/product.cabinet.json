@@ -117,10 +117,10 @@
       "type": "collection-product-gallery",
       "name": "Product Gallery",
       "settings": {
-        "title": "",
+        "title": "View More Styles",
         "show_shop_all": false,
         "shop_all_url": "",
-        "custom_collection": "accent-cabinets"
+        "custom_collection": "cabinets"
       }
     },
     "product_image_with_text_QLiM63": {
