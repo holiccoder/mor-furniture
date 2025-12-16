@@ -207,6 +207,9 @@
     position: static;
   }
   @media screen and (max-width: 768px) {
+    .product-card-3__image-hover {
+      display: none;
+    }
     .product-card-3__quicklook {
       height: 34px;
     }
