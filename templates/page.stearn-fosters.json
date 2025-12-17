@@ -18,6 +18,30 @@
         "padding_bottom": 28
       }
     },
+    "image_banner_no_sapce_Rifn6Q": {
+      "type": "image-banner-no-sapce",
+      "name": "Image banner no space",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://collections/stearns-foster-mattresses",
+        "image": "shopify://shop_images/43375-01-SF_MOR_Furniture_NYE_HP_Banners_Oct25_Homepage_1800x750_A_01.jpg",
+        "image_mobile": "shopify://shop_images/43375-01-SF_MOR_Furniture_NYE_HP_Banners_Oct25_Homepage_1800x750_A_01.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
     "brand_page_banner_94iRHK": {
       "type": "brand-page-banner",
       "blocks": {
@@ -64,6 +88,7 @@
         "banner_item_FA4MhK",
         "banner_item_HWQWn7"
       ],
+      "disabled": true,
       "settings": {
         "banner_image": "shopify://shop_images/42289-02-SF_EVG_Refresh_In_Market_Campaign_Static_HP_Banners_1440x500_Alt_A_05.jpg",
         "mobile_banner_image": "shopify://shop_images/42289-02-SF_EVG_Refresh_In_Market_Campaign_Static_HP_Banners_1440x500_Alt_A_05.jpg",
@@ -300,6 +325,7 @@
   },
   "order": [
     "main",
+    "image_banner_no_sapce_Rifn6Q",
     "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
     "1761242301564e935a",
