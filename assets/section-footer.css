@@ -189,6 +189,10 @@
       height: 16px;
       vertical-align: middle;
     }
+    svg.ng-star-inserted {
+      margin-right: 3px;
+      width: 18px;
+    }
     img {
       vertical-align: bottom;
       width: 20px;
@@ -808,6 +812,13 @@
     align-items: center;
     color: #fff;
     text-decoration: none;
+
+    .accessibilityWidget {
+      cursor: pointer;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
 
     .svg-wrapper .icon {
       width: 2.4rem;

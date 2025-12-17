@@ -92,7 +92,10 @@
         <a href="tel:{{ block.settings.phone }}">{{ block.settings.phone_text | replace: "[phone]", block.settings.phone }}</a>
       </div>
       <div class="contact-item">
-        <span class="accessibilityWidget" tabindex="0">Click for Accessibility</span>
+        <span class="accessibilityWidget" tabindex="0">
+          <span class="svg-wrapper">{{ 'icon-userway.svg' | inline_asset_content }}</span>
+          Click for Accessibility
+        </span>
       </div>
     </div>
 
