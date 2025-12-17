@@ -4,7 +4,7 @@
       display: grid;
       grid-auto-flow: column;
       grid-auto-columns: calc((100% - 20px) / 5);
-      gap: 0.5rem;
+      gap: 5px;
       overflow-x: auto;
       scroll-snap-type: x mandatory;
       -webkit-overflow-scrolling: touch;
@@ -52,23 +52,23 @@
       }
     }
     /* 横向滚动条样式 */
-  recommend-products-by-name.more-in-collection__grid {
+  .recommended-products__wrapper.more-in-collection__grid {
     scrollbar-width: thin;
     scrollbar-color: #35454E transparent;
     padding-bottom: 40px;
   }
 
   /* Webkit 浏览器自定义滚动条 */
-  recommend-products-by-name.more-in-collection__grid::-webkit-scrollbar {
+  .recommended-products__wrapper.more-in-collection__grid::-webkit-scrollbar {
     height: 8px;
     background: transparent;
     border-radius: 4px;
   }
-  recommend-products-by-name.more-in-collection__grid::-webkit-scrollbar-thumb {
+  .recommended-products__wrapper.more-in-collection__grid::-webkit-scrollbar-thumb {
     background: #35454E;
     border-radius: 4px;
   }
-  recommend-products-by-name.more-in-collection__grid::-webkit-scrollbar-track {
+  .recommended-products__wrapper.more-in-collection__grid::-webkit-scrollbar-track {
     background: transparent;
     border-radius: 4px;
   }
@@ -95,15 +95,18 @@
           {% endfor %}
         </h2>
       </div>
-      <div class="recommended-products__wrapper">
+      <div >
         <recommend-products-by-name 
           data-product-title="{{ product.title | escape }}" 
-          class="more-in-collection__grid slider"
-          data-open-modal="true"
+          class=""
+          data-open-modal="false"
+          data-show-quick-add="true"
         >
-        
-          {% render 'more-in-collection-card', product: product, open_modal: true %}
-            
+          <template data-recommendation-template>
+            {% render 'more-in-collection-card', product: product, open_modal: true, show_quick_add: false %}
+          </template>
+
+          <div class="recommended-products__wrapper more-in-collection__grid slider"></div>
         </recommend-products-by-name>
       </div>
     </div>

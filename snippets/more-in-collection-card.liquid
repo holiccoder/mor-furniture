@@ -1,22 +1,12 @@
 {% comment %}
   {% render 'more-in-collection-card', product: product, open_modal: true, show_second_image: true %}
    @show_second_image - default is false
+   @show_quick_add - default is false
+   @open_modal - default is false, if true, shows quick view button
 {% endcomment %}
  
 <div class="more-in-collection__card">
   <div class="more-in-collection__image-wrapper">
-    {% if product.compare_at_price > product.price %}
-      <span class="more-in-collection__discount">
-        {{-
-          product.compare_at_price
-          | minus: product.price
-          | times: 100.0
-          | divided_by: product.compare_at_price
-          | round
-        -}}
-        % OFF</span
-      >
-    {% endif %}
     <a href="{{ product.url }}" class="more-in-collection__link">
     {% if image != blank or product.featured_image != blank %}
       <img
@@ -107,13 +97,65 @@
           </store-price>
         </div>
       </div>
-      {% if open_modal %}
-        <quick-view data-product-url="{{ product.url }}">
-          <button class="more-in-collection__quicklook">Quicklook</button>
-        </quick-view>
-      {% else %}
-        <a href="{{ product.url }}" class="more-in-collection__quicklook">Quicklook</a>
-      {% endif %}
+      <div class="more-in-collection__actions">
+        {% if open_modal %}
+          <quick-view data-product-url="{{ product.url }}">
+            <button class="more-in-collection__action more-in-collection__quicklook">Quicklook</button>
+          </quick-view>
+        {% endif %}
+
+        {% if show_quick_add %}
+        <product-form data-section-id="{{ section.id }}">
+          {%- form 'product',
+            product,
+            id: product_form_id,
+            class: 'form',
+            novalidate: 'novalidate',
+            data-type: 'add-to-cart-form'
+          -%}
+            <input
+              type="hidden"
+              name="id"
+              value="{{ product.selected_or_first_available_variant.id }}"
+              class="product-variant-id"
+              {% if product.selected_or_first_available_variant.available == false %}
+                disabled
+              {% endif %}
+            >
+            <button
+              id="{{ product_form_id }}-submit"
+              type="submit"
+              name="add"
+              class="quick-add__submit more-in-collection__action more-in-collection__addtocart {% if horizontal_quick_add %} card--horizontal__quick-add{% endif %}"
+              aria-haspopup="dialog"
+              aria-labelledby="{{ product_form_id }}-submit title-{{ section_id }}-{{ product.id }}"
+              aria-live="polite"
+              data-sold-out-message="true"
+              {% if product.selected_or_first_available_variant.available == false %}
+                disabled
+              {% endif %}
+            >
+              <span>
+                {%- if product.selected_or_first_available_variant.available -%}
+                  {{ 'products.product.add_to_cart' | t }}
+                {%- else -%}
+                  {{ 'products.product.sold_out' | t }}
+                {%- endif -%}
+              </span>
+              <span class="sold-out-message hidden">
+                {{ 'products.product.sold_out' | t }}
+              </span>
+              {%- if horizontal_quick_add -%}
+                <span class="icon-wrap">
+                  {{- 'icon-plus.svg' | inline_asset_content -}}
+                </span>
+              {%- endif -%}
+              {%- render 'loading-spinner' -%}
+            </button>
+          {%- endform -%}
+        </product-form>
+        {% endif %}
+      </div>
     </div>
   </div>
 </div>

@@ -89,15 +89,22 @@
     --letter-spacing: 0;
   }
 
+  .more-in-collection__actions {
+    margin-top: 30px;
+    gap: 9px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .more-in-collection__action,
   .more-in-collection__quicklook {
     display: block;
     width: 100%;
-    margin-top: 30px;
     text-align: center;
     background: #f3f3f3;
     border: none;
     cursor: pointer;
-    height: 39px;
+    height: 30px;
     border-radius: 4px;
     display: flex;
     align-items: center;
@@ -105,8 +112,12 @@
     font-size: 14px;
     color: #434341;
   }
-  .more-in-collection__quicklook:hover {
+  .more-in-collection__action:hover {
     text-decoration: underline;
+  }
+  .more-in-collection__addtocart {
+    background: #537075;
+    color: #fff;
   }
   .more-in-collection .rating-star {
     display: inline-block;
@@ -137,20 +148,6 @@
   }
   .more-in-collection__card .jdgm-preview-badge .jdgm-star {
     color: ;
-  }
-  .more-in-collection__discount {
-    display: inline-flex;
-    position: absolute;
-    top: 10px;
-    left: 10px;
-    background: #537075;
-    color: white;
-    width: 100px;
-    font-size: 14px;
-    align-items: center;
-    justify-content: center;
-    border-radius: 2px;
-    height: 30px;
   }
 
   .more-in-collection__image--hover {

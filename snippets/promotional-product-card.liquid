@@ -4,18 +4,6 @@
  
 <div class="more-in-collection__card promotional-product-card">
   <div class="more-in-collection__image-wrapper">
-    {% if product.compare_at_price > product.price %}
-      <span class="more-in-collection__discount">
-        {{-
-          product.compare_at_price
-          | minus: product.price
-          | times: 100.0
-          | divided_by: product.compare_at_price
-          | round
-        -}}
-        % OFF</span
-      >
-    {% endif %}
     <a href="{{ product.url }}" class="more-in-collection__link">
     {% if image != blank or product.featured_image != blank %}
       <img

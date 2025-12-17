@@ -9,20 +9,23 @@ class RecommendProductsByName extends HTMLElement {
   }
 
   renderProducts(productItems) {
-    let itemHTML = ''
     productItems.forEach(item => {
         // console.log('item', item);
         const itemTitle = item.title;
         if (itemTitle && itemTitle.trim && itemTitle.trim() === this.dataset.productTitle) {
             return; // skip the current product
         }
-        const price = item.price;
+        const productTemplate = this.productCardTemplate.cloneNode(true);
 
-        const link = item.productUrl;
-        const openModal = this.dataset.openModal === 'true';
+        productTemplate.querySelector('.more-in-collection__title-link').textContent = itemTitle;
 
-        let priceSale = Number(item.price);
-        let priceRegular = Number(item.price);
+        if (!item.productUrl) return;
+        productTemplate.querySelector('.more-in-collection__link').setAttribute('href', item.productUrl);
+        productTemplate.querySelector('.more-in-collection__title-link').setAttribute('href', item.productUrl);
+
+        if(!item.imageUrl[0]) return;
+        productTemplate.querySelector('.more-in-collection__image').setAttribute('src', item.imageUrl[0]);
+
         const storesPriceString = item.variants && item.variants[0] && item.variants[0].v_meta_location_info_pricing_only;
         const storesPrice = storesPriceString ? JSON.parse(storesPriceString) : null;
         
@@ -44,68 +47,41 @@ class RecommendProductsByName extends HTMLElement {
         } else {
             priceToDisplay = `<span data-store-price-value="">$${webPrice}</span>`;
         }
+        productTemplate.querySelector('.more-in-collection__price').innerHTML = priceToDisplay;
 
-        const actionDom =
-            openModal ? `
-                <quick-view data-product-url="${link}">
-                    <button class="more-in-collection__quicklook">Quicklook</button>
-                </quick-view>`
-            : `
-                <a href="${link}" class="more-in-collection__quicklook">Quicklook</a>
-            `;
-        let discountDom = '';
-        
-        if (isNaN(priceRegular) && isNaN(priceSale)) {
-            if (priceRegular > priceSale) {
-                const discount = Math.round((priceRegular - priceSale) / priceRegular * 100);
-                discountDom = `
-                    <span class="more-in-collection__discount">
-                        ${discount}% OFF
-                    </span>
-                `;
+        const productForm = productTemplate.querySelector('product-form');
+        if(productForm) {
+             if (item.variants && item.variants[0] && item.variants[0].uniqueId) {
+                productForm.querySelector('input[name="product-id"]').value = item.uniqueId;
+                productForm.querySelector('input[name="id"]').value = item.variants && item.variants[0] && item.variants[0].uniqueId;
+            } else {
+                productForm.remove();
             }
         }
 
-        itemHTML += `
-            <div class="more-in-collection__card">
-                ${discountDom}
-                
-                <div class="more-in-collection__image-wrapper">
-                    <a href="${item.productUrl}" class="more-in-collection__link" data-uw-rm-brl="PR" data-uw-original-href="${item.productUrl}">
-                        <img src="${item.imageUrl[0]}" 
-                            sizes="
-                                (min-width: 1200px) 19vw,
-                                (min-width: 750px) 33vw,
-                                77vw
-                            "
-                            class="more-in-collection__image" 
-                            width="100%" 
-                            height="auto" loading="lazy"
-                        />
-                    </a>
-                    
-                </div>
+        const productCollection = productTemplate.querySelector('product-collect');
+        if (productCollection) {
+            if (item.handle && item.imageUrl && item.imageUrl[0] && item.variants && item.variants[0] && item.variants[0].uniqueId) {
+                productCollection.setAttribute('product-handle', item.handle);
+                productCollection.setAttribute('product-img', item.imageUrl[0] || '');
+                productCollection.setAttribute('product-title', item.title);
+                productCollection.setAttribute('product-variant-id', item.variants && item.variants[0] && item.variants[0].uniqueId);
+                productCollection.setAttribute('product-url', item.productUrl);
+            } else {
+                productCollection.remove();
+            }
+        }
 
-                <div class="more-in-collection__info">
-                    <a href="${link}" class="more-in-collection__title-link">
-                        ${itemTitle}
-                    </a>
-                    <div class="more-in-collection__info-inner">
-                        <div class="more-in-collection__price-wrapper">
-                            <div class="more-in-collection__price">
-                                <store-price>${priceToDisplay}</store-price>
-                            </div>
-                        </div>
-                        ${actionDom}
-                    </div>
-                </div>
-            </div>
-        `
+        const quickViewBtuuon = productTemplate.querySelector('quick-view');
+        if (quickViewBtuuon) {
+            quickViewBtuuon.setAttribute('data-product-url', item.productUrl);
+        }
+
+        this.querySelector('.recommended-products__wrapper').appendChild(productTemplate);
     });
 
-    this.innerHTML = itemHTML
 
-    if (itemHTML) {
+    if (this.querySelector('.recommended-products__wrapper').children.length > 0) {
         this.closest('.shopify-section').classList.remove('hidden');
     }
   }
@@ -114,6 +90,7 @@ class RecommendProductsByName extends HTMLElement {
     const productTitle = this.dataset.productTitle;
     if (!productTitle) return;
     const firstWord = productTitle.split(' ')[0].toLowerCase();
+    this.productCardTemplate = this.querySelector('template[data-recommendation-template]').content;
 
     fetch(`https://search.unbxd.io/9fb669917c94af22dab7c999739128bd/ss-unbxd-aus-shopify-morfurniture-com811551761318384/search?q=${firstWord}&facet.multiselect=true&variants=true&variants.fields=v_meta_location_info_pricing_only&variants.count=50&fields=title,uniqueId,productUrl,imageUrl,price,variantCount,variants,meta_on_sale&spellcheck=true&rows=50&start=0&version=V2&filter=v_regionallyAvailable_XX:%22Y%22&fallback=true&fallback.method=maxAllowedFilters=1&facet.version=V2`)
         .then(response => response.text())
