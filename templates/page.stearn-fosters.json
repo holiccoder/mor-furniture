@@ -42,61 +42,6 @@
         "mobile_container": true
       }
     },
-    "brand_page_banner_94iRHK": {
-      "type": "brand-page-banner",
-      "blocks": {
-        "banner_item_7qNgjF": {
-          "type": "banner_item",
-          "disabled": true,
-          "settings": {
-            "item_icon": "shopify://shop_images/banner-item-icon1.png",
-            "title": "90-Night Trial",
-            "item_subtitle": "<p>Our risk-free<br/>promise</p>"
-          }
-        },
-        "banner_item_PbjMyA": {
-          "type": "banner_item",
-          "disabled": true,
-          "settings": {
-            "item_icon": "shopify://shop_images/banner-item-icon2.png",
-            "title": "Free Delivery",
-            "item_subtitle": "<p>Relax with our free<br/>in-home setup</p>"
-          }
-        },
-        "banner_item_FA4MhK": {
-          "type": "banner_item",
-          "disabled": true,
-          "settings": {
-            "item_icon": "shopify://shop_images/banner-item-icon3.png",
-            "title": "10-Year Warranty",
-            "item_subtitle": "<p>Sleep worry-free for<br/>a full decade</p>"
-          }
-        },
-        "banner_item_HWQWn7": {
-          "type": "banner_item",
-          "disabled": true,
-          "settings": {
-            "item_icon": "shopify://shop_images/banner-item-icon4.png",
-            "title": "America's #1 Mattress Brand*",
-            "item_subtitle": "<p>Quality you can trust</p>"
-          }
-        }
-      },
-      "block_order": [
-        "banner_item_7qNgjF",
-        "banner_item_PbjMyA",
-        "banner_item_FA4MhK",
-        "banner_item_HWQWn7"
-      ],
-      "disabled": true,
-      "settings": {
-        "banner_image": "shopify://shop_images/42289-02-SF_EVG_Refresh_In_Market_Campaign_Static_HP_Banners_1440x500_Alt_A_05.jpg",
-        "mobile_banner_image": "shopify://shop_images/42289-02-SF_EVG_Refresh_In_Market_Campaign_Static_HP_Banners_1440x500_Alt_A_05.jpg",
-        "banner_link": "shopify://collections/stearns-foster-mattresses",
-        "banner_item-background": "",
-        "banner_item-text-color": ""
-      }
-    },
     "brand_features_YtbpzR": {
       "type": "brand-features",
       "blocks": {
@@ -326,7 +271,6 @@
   "order": [
     "main",
     "image_banner_no_sapce_Rifn6Q",
-    "brand_page_banner_94iRHK",
     "brand_features_YtbpzR",
     "1761242301564e935a",
     "brand_image_with_text_bjJHrY",
