@@ -327,6 +327,7 @@
       "block_order": [
         "tab_mfzpkh"
       ],
+      "disabled": true,
       "name": "tabs",
       "settings": {
         "color_schema": "scheme-2",
@@ -337,12 +338,23 @@
     "17528194369031857f": {
       "type": "apps",
       "blocks": {
+        "judge_me_reviews_review_widget_66pmmx": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        },
         "bazaarvoice_reviews_photos_reviews_block_KEPbB3": {
           "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/reviews-block/766ed9d3-b120-48f3-8444-448f45152f47",
+          "disabled": true,
           "settings": {}
         }
       },
       "block_order": [
+        "judge_me_reviews_review_widget_66pmmx",
         "bazaarvoice_reviews_photos_reviews_block_KEPbB3"
       ],
       "settings": {
