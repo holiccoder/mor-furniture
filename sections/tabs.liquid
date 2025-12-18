@@ -86,6 +86,8 @@ customElements.define("custom-tab", class extends HTMLElement {
       this.tabs.forEach(tab => tab.classList.remove('active'));
       tab.classList.add('active');
       const tabId = tab.getAttribute('data-tab-id');
+
+      if (!tabId) return;
       
       const content = document.querySelector(`[data-tab-target=${tabId}].tab-section-target`);
       // console.log('content', content,`.tab-section-target[data-tab-target=${tabId}]`)
