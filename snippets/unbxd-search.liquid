@@ -220,7 +220,7 @@ const getUnbxdConfig = (pageType) => {
     extraParams: {
       filter: `v_regionallyAvailable_${regionallyAvailable}:"Y"`,
       fallback: true,
-      "fallback.method": "maxAllowedFilters=1",
+      fallback: "fallback.maxAllowedFilters=1",
     },
     sort: {
       el: document.querySelector(".facet-filters__field"),

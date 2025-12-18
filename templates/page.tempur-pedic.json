@@ -66,8 +66,10 @@
       "type": "image-banner-no-sapce",
       "name": "Image banner no space",
       "settings": {
+        "section_width": "w-full",
         "link": "shopify://collections/tempur-mattresses",
-        "image": "shopify://shop_images/Tempur-Pedic_Banner.png",
+        "image": "shopify://shop_images/43373-01-TEM_MOR_Furniture_NYE_HP_Banners_1800x750_A_01_01.jpg",
+        "image_mobile": "shopify://shop_images/43373-01-TEM_MOR_Furniture_NYE_HP_Banners_1800x750_A_01_01.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
