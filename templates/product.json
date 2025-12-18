@@ -319,28 +319,6 @@
         "mobile_padding_bottom": 0
       }
     },
-    "tabs_VmegzB": {
-      "type": "tabs",
-      "blocks": {
-        "tab_mfzpkh": {
-          "type": "tab",
-          "settings": {
-            "tab_title": "Customer Reviews",
-            "tab_id": "customer_reviews"
-          }
-        }
-      },
-      "block_order": [
-        "tab_mfzpkh"
-      ],
-      "disabled": true,
-      "name": "tabs",
-      "settings": {
-        "color_schema": "scheme-2",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "17528194369031857f": {
       "type": "apps",
       "blocks": {
@@ -480,7 +458,6 @@
     "widget_recently_viewed_9XAwMq",
     "product_info_table_Ber7je",
     "product_picture_wall_m9tCAE",
-    "tabs_VmegzB",
     "17528194369031857f",
     "scroll_to_bar_YGrNpA",
     "collapsible_content_xzMPx3"
