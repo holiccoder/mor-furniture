@@ -75,6 +75,7 @@
         "heading_CdHcjk",
         "subtitle_QezajN"
       ],
+      "disabled": true,
       "name": "New Collection Banner",
       "settings": {
         "full_width": true,
