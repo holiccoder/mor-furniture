@@ -25,14 +25,11 @@
 
   .more-in-collection__image-wrapper,
   .more-in-collection__link {
-    /* height: 12.92vw; */
-    /* max-height: 18.9rem; */
     width: 100%;
     display: flex;
     background: #f8f8f8;
     align-items: center;
     position: relative;
-    min-height: 106px;
     aspect-ratio: 4 / 3;
   }
 

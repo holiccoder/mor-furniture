@@ -1,10 +1,19 @@
 {% comment %}
+  Usage:
   {% render 'more-in-collection-card', product: product, open_modal: true, show_second_image: true %}
-   @show_second_image - default is false
-   @show_quick_add - default is false
-   @open_modal - default is false, if true, shows quick view button
+  
+  @show_second_image - default is false
+  @show_quick_add - default is false
+  @open_modal - default is false, if true, shows quick view button
+  @show_after_pay - default is true
 {% endcomment %}
- 
+
+{% if show_after_pay == false %}
+  {% assign show_after_pay = false %}
+{% else %}
+  {% assign show_after_pay = true %}
+{% endif %}
+
 <div class="more-in-collection__card">
   <div class="more-in-collection__image-wrapper">
     <a href="{{ product.url }}" class="more-in-collection__link">
@@ -82,6 +91,7 @@
             <span data-store-price-value></span>
             <span data-store-original-price-value></span>
           
+            {% if show_after_pay %}
             <square-placement
               data-mpid="9c3d8da6-1251-43d6-b4c4-2167decb9973"
               data-placement-id="9215c826-299f-49b1-a2f3-aec127db6629"
@@ -94,6 +104,7 @@
               data-is-eligible="true"
               >
             </square-placement>
+            {% endif %}
           </store-price>
         </div>
       </div>

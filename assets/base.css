@@ -5009,3 +5009,7 @@ store-price [data-store-original-price-value] {
   }
   
 }
+
+.swiper-slide {
+  box-sizing: border-box;
+}

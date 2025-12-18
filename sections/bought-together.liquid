@@ -1,0 +1,59 @@
+<div
+  class="product-recommendations page-width"
+  data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit=10&intent=related"
+>
+  {%- if recommendations.performed? and recommendations.products_count > 0 -%}
+    <div class="section-heading">
+        {% if recommendations.intent == 'related' %}
+        <h2>Frequently Bought Together</h2>
+        {% elsif recommendations.intent == 'complementary' %}
+        <h2>Pair it with</h2>
+        {% endif %}
+    </div>
+
+    <div class="recommended-products__wrapper more-in-collection__grid slider">
+        {%- for product in recommendations.products -%}
+            {% assign card_product = all_products[product.handle] %}
+            {% render 'more-in-collection-card', product: card_product, show_quick_add: true, show_after_pay: false %}
+        {%- endfor -%}
+    </div>
+  {%- endif -%}
+</div>
+
+<script>
+  const handleIntersection = (entries, observer) => {
+    console.log('执行了', entries)
+    {% comment %} if (!entries[0].isIntersecting) return; {% endcomment %}
+
+    observer.unobserve(productRecommendationsSection);
+
+    const url = productRecommendationsSection.dataset.url;
+
+    fetch(url)
+      .then(response => response.text())
+      .then(text => {
+        const html = document.createElement('div');
+        html.innerHTML = text;
+        const recommendations = html.querySelector('.product-recommendations');
+
+        if (recommendations && recommendations.innerHTML.trim().length) {
+          productRecommendationsSection.innerHTML = recommendations.innerHTML;
+        }
+      })
+      .catch(e => {
+        console.error(e);
+      });
+  };
+
+  const productRecommendationsSection = document.querySelector('.product-recommendations');
+  const observer = new IntersectionObserver(handleIntersection, {rootMargin: '0px 0px 200px 0px'});
+
+  observer.observe(productRecommendationsSection);
+</script>
+{% schema %}
+  {
+    "name": "Product recommendations",
+    "class": "section",
+    "settings": []
+  }
+{% endschema %}
