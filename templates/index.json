@@ -54,6 +54,31 @@
         "mobile_container": true
       }
     },
+    "image_banner_no_sapce_GcpqHB": {
+      "type": "image-banner-no-sapce",
+      "disabled": true,
+      "name": "Updated New Years Hero",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://pages/promotions",
+        "image": "shopify://shop_images/HP_Desktop_NewYear-pt2.jpg",
+        "image_mobile": "shopify://shop_images/HP_Mobile_NewYear-pt2.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
     "upto_kr79wP": {
       "type": "upto",
       "disabled": true,
@@ -949,6 +974,7 @@
   "order": [
     "video_VDR3c4",
     "image_banner_no_sapce_6hnn3p",
+    "image_banner_no_sapce_GcpqHB",
     "upto_kr79wP",
     "image_banner_no_sapce_9yE7f7",
     "biggest_discount_PLHPVC",
