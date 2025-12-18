@@ -42,8 +42,13 @@
           "type": "title",
           "settings": {}
         },
+        "judge_me_reviews_preview_badge_x66KGm": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
         "bazaarvoice_reviews_photos_rating_summary_block_z8WGek": {
           "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/rating-summary-block/766ed9d3-b120-48f3-8444-448f45152f47",
+          "disabled": true,
           "settings": {}
         },
         "price": {
@@ -88,6 +93,7 @@
         "shipping_and_returns_nWF8Fk",
         "stock_z3GCfD",
         "title",
+        "judge_me_reviews_preview_badge_x66KGm",
         "bazaarvoice_reviews_photos_rating_summary_block_z8WGek",
         "price",
         "variant_picker",
