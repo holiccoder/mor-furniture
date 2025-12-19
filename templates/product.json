@@ -48,6 +48,7 @@
         },
         "bazaarvoice_reviews_photos_rating_summary_block_z8WGek": {
           "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/rating-summary-block/766ed9d3-b120-48f3-8444-448f45152f47",
+          "disabled": true,
           "settings": {}
         },
         "price": {
@@ -171,6 +172,8 @@
       "settings": {
         "color_scheme": "",
         "title": "More in {{ product.metafields.custom.product_extra_data_collection_name.value }} Collection",
+        "show_quick_view": true,
+        "show_quick_add": true,
         "padding_top": 0,
         "padding_bottom": 0,
         "mobile_padding_top": 0,
@@ -332,6 +335,7 @@
       "block_order": [
         "tab_JzizJC"
       ],
+      "disabled": true,
       "name": "tabs",
       "settings": {
         "color_schema": "scheme-1",
@@ -344,6 +348,7 @@
       "blocks": {
         "bazaarvoice_reviews_photos_reviews_block_yitTA9": {
           "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/reviews-block/766ed9d3-b120-48f3-8444-448f45152f47",
+          "disabled": true,
           "settings": {}
         },
         "judge_me_reviews_review_widget_66pmmx": {
