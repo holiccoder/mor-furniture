@@ -1,5 +1,5 @@
 {% if template.name != 'product' %}
-{{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+  {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
 {% endif %}
 
 <div class="section-{{ section.id }} widget-collection-product recently-viewed-products 
@@ -12,65 +12,63 @@
     {% if section.settings.heading != blank %}
       <div class="section-heading">
         <h2>{{ section.settings.heading }}</h2>
-        {% if section.settings.collection %}
-          {% comment %} <a href="{{ section.settings.collection.url }}" class="view-all">{{ section.settings.button_label }}</a> {% endcomment %}
-        {% endif %}
       </div>
     {% endif %}
-    {% if section.settings.collection != blank and section.settings.collection.products.size > 0 %}
-      <recently-viewed-products>
-        <common-swiper class="swiper-father">
-          <script type="application/json" data-swiper-config>
-            {
-              "ResizeObserverSize": true,
-              "breakpoints": {
-                "375": {
-                  "slidesPerView": {{ section.settings.mobile_slides }},
-                  "spaceBetween": {{ section.settings.mobile_slide_gap }}
-                },
-                "768": {
-                  "slidesPerView": {{ section.settings.tablet_slides }},
-                  "spaceBetween": {{ section.settings.tablet_slide_gap }}
-                },
-                "1080": {
-                  "slidesPerView": {{ section.settings.notebook_slides }},
-                  "spaceBetween": {{ section.settings.notebook_slide_gap }}
-                },
-                "1440": {
-                  "slidesPerView": {{ section.settings.medium_slides }},
-                  "spaceBetween": {{ section.settings.medium_slide_gap }}
-                },
-                "1680": {
-                  "slidesPerView": {{ section.settings.desktop_slides }},
-                  "spaceBetween": {{ section.settings.desktop_slide_gap }}
-                }
+
+    <recently-viewed-products>
+      <common-swiper class="swiper-father">
+        <script type="application/json" data-swiper-config>
+          {
+            "ResizeObserverSize": true,
+            "breakpoints": {
+              "375": {
+                "slidesPerView": {{ section.settings.mobile_slides }},
+                "spaceBetween": {{ section.settings.mobile_slide_gap }}
               },
-              "scrollbar": {
-                "el": ".swiper-scrollbar",
-                "draggable": true
+              "768": {
+                "slidesPerView": {{ section.settings.tablet_slides }},
+                "spaceBetween": {{ section.settings.tablet_slide_gap }}
+              },
+              "1080": {
+                "slidesPerView": {{ section.settings.notebook_slides }},
+                "spaceBetween": {{ section.settings.notebook_slide_gap }}
+              },
+              "1440": {
+                "slidesPerView": {{ section.settings.medium_slides }},
+                "spaceBetween": {{ section.settings.medium_slide_gap }}
+              },
+              "1680": {
+                "slidesPerView": {{ section.settings.desktop_slides }},
+                "spaceBetween": {{ section.settings.desktop_slide_gap }}
               }
+            },
+            "scrollbar": {
+              "el": ".swiper-scrollbar",
+              "draggable": true
             }
-          </script>
-          <template class="recently-viewed--item-template">
-            <div class="swiper-slide">
-              {% assign card_product = section.settings.collection.products.first %}
-              {% if section.settings.product_card_style == 'style1' %}
-                {% render 'more-in-collection-card', product: card_product, open_modal: true %}
-              {% else %}
-                {% render 'product-card-style2', product: card_product, open_modal: false %}
-              {% endif %}
-            </div>
-          </template>
-          <div class="swiper">
-            <div class="swiper-wrapper">
-               <div class="swiper-slide"></div>
-              {% comment %} copy product item here by js {% endcomment %}
-            </div>
+          }
+        </script>
+        <template class="recently-viewed--item-template">
+          <div class="swiper-slide">
+            {% assign card_product = collections.all.products.first %}
+            
+            {% if section.settings.product_card_style == 'style1' %}
+              {% render 'more-in-collection-card', product: card_product, open_modal: section.settings.show_quick_view, show_quick_add: section.settings.show_add_to_cart %}
+            {% else %}
+              {% render 'product-card-style2', product: card_product, open_modal: false %}
+            {% endif %}
           </div>
-          <div class="swiper-scrollbar"></div>
-        </common-swiper>
-      </recently-viewed-products>
-    {% endif %}
+        </template>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+              <div class="swiper-slide"></div>
+            {% comment %} copy product item here by js {% endcomment %}
+          </div>
+        </div>
+        <div class="swiper-scrollbar"></div>
+      </common-swiper>
+    </recently-viewed-products>
+
   </div>
 </div>
 
@@ -93,11 +91,6 @@
       "label": "Heading"
     },
     {
-      "type": "collection",
-      "id": "collection",
-      "label": "Collection"
-    },
-    {
       "type": "select",
       "id": "is_mobile_swipe",
       "label": "Enable Mobile Swipe",
@@ -106,6 +99,18 @@
         { "value": "false", "label": "No" }
       ],
       "default": "true"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_add_to_cart",
+      "label": "Show add to cart button",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_quick_view",
+      "label": "Show quick view",
+      "default": true
     },
     {
       "type": "select",

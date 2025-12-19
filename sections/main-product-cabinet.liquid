@@ -811,9 +811,9 @@
   <script type="application/json" id="product-recently-viewed-data">
     {
       "id": "{{ product.id }}",
+      "variantId": "{{ product.selected_or_first_available_variant.id }}",
       "handle": "{{ product.handle }}",
-      "price": "{{ product.price | money }}",
-      "compare_at_price": "{{ product.compare_at_price | money }}",
+      "storePrice": {{ product.selected_or_first_available_variant.metafields.custom.location_info.value | json }},
       "title": "{{ product.title | escape }}",
       "image": "{{ product.featured_image | img_url: 'master' }}",
       "hoverImage": "{% if product.images.size > 1 %}{{ product.images[1] | img_url: 'master' }}{% else %}{{ product.featured_image | img_url: 'master' }}{% endif %}"

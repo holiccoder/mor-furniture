@@ -3325,7 +3325,7 @@ customElements.define('wyw-modal-opener', WywModalOpener);
 
 
 class RecentlyViewedProducts extends HTMLElement {
-  static version = '1.0.1';
+  static version = '1.0.2';
 
   constructor() {
     super();
@@ -3375,12 +3375,58 @@ class RecentlyViewedProducts extends HTMLElement {
           }
         }
 
+        const productFormDom = productElement.querySelector('product-form')
+        if (productFormDom) {
+          if (product.variantId && product.id && productFormDom.querySelector('input[name="id"]') && productFormDom.querySelector('input[name="product-id"]')) {
+            productFormDom.querySelector('input[name="id"]').value = product.variantId;
+            productFormDom.querySelector('input[name="product-id"]').value = product.id;
+          } else {
+            productFormDom.remove();
+          }
+        }
+
+        const quickViewDom = productElement.querySelector('quick-view');
+        if (quickViewDom) {
+          quickViewDom.setAttribute('data-product-url', productLink);
+        }
+
+        const currentStoreCode = getCookie('mor_store_code');
+        const priceDom = productElement.querySelector('.more-in-collection__price')
+        if (priceDom) {
+          if (currentStoreCode && product.storePrice) {
+            const priceInfo = product.storePrice[currentStoreCode]
+
+            if (priceInfo) {
+              const { webPrice, regionPrice, mapPrice, onSale } = priceInfo;
+              let priceToDisplay = ''
+              if (mapPrice > webPrice) {
+                  priceToDisplay = `<span data-store-price-value="">See Price in Cart</span>`;
+              } else if (onSale && webPrice < regionPrice) {
+                  priceToDisplay = `<span data-store-price-value="">$${webPrice} </span><span data-store-original-price-value="">$${regionPrice}</span>`;
+              } else if (onSale && webPrice >= regionPrice) {
+                  priceToDisplay = `<span data-store-price-value="">$${webPrice}</span>`;
+              } else {
+                  priceToDisplay = `<span data-store-price-value="">$${webPrice}</span>`;
+              }
+
+              priceDom.innerHTML = priceToDisplay
+            } else {
+              priceDom.remove()
+            }
+          } else {
+            priceDom.remove()
+          }
+        }
+
+        const quickLookDom = productElement.querySelector('.more-in-collection__quicklook')
+        if (quickLookDom) {
+          productElement.querySelector('.more-in-collection__quicklook').href = productLink;
+        }
+
         productElement.querySelector('product-collect').setAttribute('product-handle', product.handle);
         productElement.querySelector('.more-in-collection__title-link').innerHTML = product.title;
-        productElement.querySelector('.more-in-collection__price').textContent = product.price;
         productElement.querySelector('.more-in-collection__image-wrapper img').src = product.image + '&width=400';
         productElement.querySelector('product-collect').setAttribute('product-id', product.id);
-        productElement.querySelector('.more-in-collection__quicklook').href = productLink;
         productElement.querySelector('.more-in-collection__title-link').href = productLink;
         productElement.querySelector('.more-in-collection__link').href = productLink;
 
