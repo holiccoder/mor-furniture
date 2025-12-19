@@ -396,14 +396,14 @@
         "heading_WrMDbK": {
           "type": "heading",
           "settings": {
-            "heading": "Shop In-Stock & Ready to Deliver",
+            "heading": "Gather Around the Table That Transforms",
             "heading_size": "h1"
           }
         },
         "text_bnhCf6": {
           "type": "text",
           "settings": {
-            "text": "<p>Refresh your space for holiday gatherings—order in-stock items by December 18 to get them in time.</p>",
+            "text": "<p>Designed for growing guest lists and modern living, our transformer tables save space day-to-day and expand effortlessly when you need more room—perfect for hosting without the hassle.</p>",
             "text_style": "body"
           }
         },
@@ -411,7 +411,7 @@
           "type": "button",
           "settings": {
             "button_label": "Shop Now",
-            "button_link": "shopify://collections/ready-in-stock",
+            "button_link": "shopify://collections/transformer-dining-sets",
             "button_style_secondary": false
           }
         }
@@ -424,7 +424,7 @@
       "name": "Seasonal Section",
       "settings": {
         "link_to_sub_nav": "",
-        "image": "shopify://shop_images/In-Stock_Banner_OrderbyDec18.jpg",
+        "image": "shopify://shop_images/Pause_GIF_Scandinavian_Oak_Gallery_TRANSFM05.gif",
         "height": "adapt",
         "desktop_image_width": "large",
         "layout": "text_first",
