@@ -51,9 +51,9 @@ class RecommendProductsByName extends HTMLElement {
 
         const productForm = productTemplate.querySelector('product-form');
         if(productForm) {
-             if (item.variants && item.variants[0] && item.variants[0].uniqueId) {
+             if (item.variants && item.variants[0] && item.variants[0].variantId) {
                 productForm.querySelector('input[name="product-id"]').value = item.uniqueId;
-                productForm.querySelector('input[name="id"]').value = item.variants && item.variants[0] && item.variants[0].uniqueId;
+                productForm.querySelector('input[name="id"]').value = item.variants && item.variants[0] && item.variants[0].variantId;
             } else {
                 productForm.remove();
             }
@@ -61,11 +61,11 @@ class RecommendProductsByName extends HTMLElement {
 
         const productCollection = productTemplate.querySelector('product-collect');
         if (productCollection) {
-            if (item.handle && item.imageUrl && item.imageUrl[0] && item.variants && item.variants[0] && item.variants[0].uniqueId) {
+            if (item.handle && item.imageUrl && item.imageUrl[0] && item.variants && item.variants[0] && item.variants[0].variantId) {
                 productCollection.setAttribute('product-handle', item.handle);
                 productCollection.setAttribute('product-img', item.imageUrl[0] || '');
                 productCollection.setAttribute('product-title', item.title);
-                productCollection.setAttribute('product-variant-id', item.variants && item.variants[0] && item.variants[0].uniqueId);
+                productCollection.setAttribute('product-variant-id', item.variants && item.variants[0] && item.variants[0].variantId);
                 productCollection.setAttribute('product-url', item.productUrl);
             } else {
                 productCollection.remove();
@@ -92,7 +92,7 @@ class RecommendProductsByName extends HTMLElement {
     const firstWord = productTitle.split(' ')[0].toLowerCase();
     this.productCardTemplate = this.querySelector('template[data-recommendation-template]').content;
 
-    fetch(`https://search.unbxd.io/9fb669917c94af22dab7c999739128bd/ss-unbxd-aus-shopify-morfurniture-com811551761318384/search?q=${firstWord}&facet.multiselect=true&variants=true&variants.fields=v_meta_location_info_pricing_only&variants.count=50&fields=title,uniqueId,productUrl,imageUrl,price,variantCount,variants,meta_on_sale&spellcheck=true&rows=50&start=0&version=V2&filter=v_regionallyAvailable_XX:%22Y%22&fallback=true&fallback.method=maxAllowedFilters=1&facet.version=V2`)
+    fetch(`https://search.unbxd.io/9fb669917c94af22dab7c999739128bd/ss-unbxd-aus-shopify-morfurniture-com811551761318384/search?q=${firstWord}&facet.multiselect=true&variants=true&variants.fields=v_meta_location_info_pricing_only&variants.fields=variantId&variants.count=50&fields=title,uniqueId,productUrl,handle,imageUrl,price,variantCount,variants,meta_on_sale&spellcheck=true&rows=50&start=0&version=V2&filter=v_regionallyAvailable_XX:%22Y%22&fallback=true&fallback.method=maxAllowedFilters=1&facet.version=V2`)
         .then(response => response.text())
         .then(result => {
             const parseredResult = JSON.parse(result);

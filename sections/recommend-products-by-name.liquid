@@ -14,6 +14,13 @@
       position: relative;
       overflow: hidden;
     }
+
+    [data-store-original-price-value] {
+      color: #999;
+      font-weight: 400;
+      text-decoration: line-through;
+      font-size: 14px;
+    }
     
     @media screen and (min-width: 1400px) {
       .more-in-collection__grid {
@@ -73,8 +80,6 @@
     border-radius: 4px;
   }
 {% endstyle %}
-{{ 'component-rating.css' | asset_url | stylesheet_tag }}
-{{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
 
   <div
     class="more-in-collection mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
@@ -97,13 +102,10 @@
       </div>
       <div >
         <recommend-products-by-name 
-          data-product-title="{{ product.title | escape }}" 
-          class=""
-          data-open-modal="false"
-          data-show-quick-add="true"
+          data-product-title="{{ product.title | escape }}"
         >
           <template data-recommendation-template>
-            {% render 'more-in-collection-card', product: product, open_modal: true, show_quick_add: false %}
+            {% render 'more-in-collection-card', product: product, open_modal: section.settings.show_quick_view, show_quick_add: section.settings.show_quick_add %}
           </template>
 
           <div class="recommended-products__wrapper more-in-collection__grid slider"></div>
@@ -118,6 +120,9 @@
 {
   "name": "Recommend by Name",
   "class": "section hidden",
+  "enabled_on": {
+    "templates": ["product"]
+  },
   "settings": [
     {
       "type": "color_scheme",
@@ -130,6 +135,18 @@
       "id": "title",
       "label": "Title",
       "default": "More in Collection"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_quick_view",
+      "label": "Show Quick View Button",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_quick_add",
+      "label": "Show Quick Add Button",
+      "default": true
     },
     {
       "type": "range",
