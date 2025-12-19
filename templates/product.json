@@ -166,18 +166,31 @@
         "mobile_padding_bottom": 0
       }
     },
+    "bought_together_qd4Lzw": {
+      "type": "bought-together",
+      "name": "Bought Together",
+      "settings": {
+        "mobile_list_style": "carousel",
+        "mobile_slides": 2,
+        "tablet_slides": 2.5,
+        "notebook_slides": 3.5,
+        "medium_slides": 4.5,
+        "desktop_slides": 5.5
+      }
+    },
     "recommend_products_by_name_HYfKJJ": {
       "type": "recommend-products-by-name",
       "name": "Recommend by Name",
       "settings": {
-        "color_scheme": "",
         "title": "More in {{ product.metafields.custom.product_extra_data_collection_name.value }} Collection",
         "show_quick_view": true,
         "show_quick_add": true,
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "mobile_padding_top": 0,
-        "mobile_padding_bottom": 0
+        "mobile_list_style": "carousel",
+        "mobile_slides": 1.5,
+        "tablet_slides": 2.5,
+        "notebook_slides": 3.5,
+        "medium_slides": 4.5,
+        "desktop_slides": 5.5
       }
     },
     "more_in_collection_mcjTRy": {
@@ -483,6 +496,7 @@
     "main",
     "pdp_addtional_info_Cq9Jjb",
     "product_image_with_text_QLiM63",
+    "bought_together_qd4Lzw",
     "recommend_products_by_name_HYfKJJ",
     "more_in_collection_mcjTRy",
     "widget_recently_viewed_9XAwMq",
