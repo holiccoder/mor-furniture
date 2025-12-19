@@ -72,11 +72,13 @@
       </script>
       <div class="swiper">
         <div class="swiper-wrapper">
-          {%- for product in recommendations.products -%}
-              {% assign card_product = all_products[product.handle] %}
+          {%- for r_product in recommendations.products -%}
+            {% if r_product.id != '8619064066238' or r_product.id != '8618879058110' %}
+              {% assign card_product = all_products[r_product.handle] %}
               <div class="swiper-slide">
                 {% render 'more-in-collection-card', product: card_product, show_quick_add: true, show_after_pay: false %}
               </div>
+            {% endif %}
           {%- endfor -%}
         </div>
       </div>
