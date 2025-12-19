@@ -3325,7 +3325,7 @@ customElements.define('wyw-modal-opener', WywModalOpener);
 
 
 class RecentlyViewedProducts extends HTMLElement {
-  static version = '1.0.0';
+  static version = '1.0.1';
 
   constructor() {
     super();
@@ -3366,10 +3366,19 @@ class RecentlyViewedProducts extends HTMLElement {
         const productElement = productTemplate.content.cloneNode(true);
         const productLink = `/products/${product.handle}`;
 
+        const hoverImage = productElement.querySelector('.more-in-collection__image--hover');
+        if (hoverImage) {
+          if (product.hoverImage) {
+            hoverImage.src = product.hoverImage + '&width=400';
+          } else {
+            hoverImage.remove();
+          }
+        }
+
         productElement.querySelector('product-collect').setAttribute('product-handle', product.handle);
         productElement.querySelector('.more-in-collection__title-link').innerHTML = product.title;
         productElement.querySelector('.more-in-collection__price').textContent = product.price;
-        productElement.querySelector('.more-in-collection__image-wrapper img').src = product.image;
+        productElement.querySelector('.more-in-collection__image-wrapper img').src = product.image + '&width=400';
         productElement.querySelector('product-collect').setAttribute('product-id', product.id);
         productElement.querySelector('.more-in-collection__quicklook').href = productLink;
         productElement.querySelector('.more-in-collection__title-link').href = productLink;

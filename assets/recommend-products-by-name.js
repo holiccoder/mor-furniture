@@ -25,6 +25,15 @@ class RecommendProductsByName extends HTMLElement {
 
         if(!item.imageUrl[0]) return;
         productTemplate.querySelector('.more-in-collection__image').setAttribute('src', item.imageUrl[0]);
+        
+        const hoverImageDom = productTemplate.querySelector('.more-in-collection__image--hover');
+        if (hoverImageDom) {
+            if (item.imageUrl[1]) {
+                hoverImageDom.setAttribute('src', item.imageUrl[1]);
+            } else {
+                hoverImageDom.remove();
+            }
+        }
 
         const storesPriceString = item.variants && item.variants[0] && item.variants[0].v_meta_location_info_pricing_only;
         const storesPrice = storesPriceString ? JSON.parse(storesPriceString) : null;

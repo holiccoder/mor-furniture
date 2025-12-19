@@ -845,7 +845,8 @@
       "price": "{{ product.price | money }}",
       "compare_at_price": "{{ product.compare_at_price | money }}",
       "title": "{{ product.title | escape }}",
-      "image": "{{ product.featured_image | img_url: 'master' }}"
+      "image": "{{ product.featured_image | img_url: 'master' }}",
+      "hoverImage": "{% if product.images.size > 1 %}{{ product.images[1] | img_url: 'master' }}{% else %}{{ product.featured_image | img_url: 'master' }}{% endif %}"
     }
   </script>
 </product-info>

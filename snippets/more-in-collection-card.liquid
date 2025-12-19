@@ -14,6 +14,12 @@
   {% assign show_after_pay = true %}
 {% endif %}
 
+{% if show_second_image == false %}
+  {% assign show_second_image = false %}
+{% else %}
+  {% assign show_second_image = true %}
+{% endif %}
+
 <div class="more-in-collection__card">
   <div class="more-in-collection__image-wrapper">
     <a href="{{ product.url }}" class="more-in-collection__link">
