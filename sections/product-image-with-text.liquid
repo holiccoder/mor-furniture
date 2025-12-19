@@ -155,11 +155,20 @@
       </div>
     </div>
   </div>
+{% else %}
+  <style>
+    .product-image-with-text-section {
+      display: none;
+    }
+  </style>
 {% endif %}
 {% schema %}
 {
   "name": "Product Image With Text",
-  "class": "section",
+  "class": "section product-image-with-text-section",
+  "enabled_on": {
+    "templates": ["product"]
+  },
   "settings": [
     {
       "type": "color_scheme",

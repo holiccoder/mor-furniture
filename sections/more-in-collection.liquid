@@ -1,55 +1,3 @@
-{% style %}
-    .more-in-collection__grid {
-      position: relative;
-      display: grid;
-      grid-auto-flow: column;
-      grid-auto-columns: calc((100% - 20px) / 5);
-      gap: 0.5rem;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    
-    @media screen and (min-width: 1400px) {
-      .more-in-collection__grid {
-        grid-auto-columns: calc((100% - 10px) / 5);
-      }
-    }
-    @media screen and (min-width: 990px) and (max-width: 1399px) {
-      .more-in-collection__grid {
-        grid-auto-columns: calc((100% - 10px) / 4);
-      }
-    }
-    @media screen and (max-width: 989px) {
-      .more-in-collection__grid {
-        grid-auto-columns: calc((100% - 10px) / 3);
-      }
-      .more-in-collection {
-        padding-bottom: 4rem ;
-      }
-      .more-in-collection.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
-        padding-top: {{ section.settings.mobile_padding_top }}px !important;
-      }
-      .more-in-collection.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
-        padding-bottom: {{ section.settings.mobile_padding_bottom }}px !important;
-      }
-    }
-    @media screen and (max-width: 768px) {
-      .more-in-collection__grid {
-        grid-auto-flow: row;
-        grid-template-columns: repeat(2, auto);
-      }
-    }
-    @media screen and (max-width: 376px) {
-      .more-in-collection__grid {
-        grid-auto-flow: row;
-        grid-template-columns: repeat(1, auto);
-      }
-    }
-{% endstyle %}
-{{ 'component-rating.css' | asset_url | stylesheet_tag }}
-{{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
 {% assign currentCollection = product.metafields.custom.collections.value %}
 {% if currentCollection != blank %}
   <div
@@ -130,6 +78,9 @@
 {
   "name": "More in Collection",
   "class": "section",
+  "enabled_on": {
+    "templates": ["product"]
+  },
   "settings": [
     {
       "type": "color_scheme",

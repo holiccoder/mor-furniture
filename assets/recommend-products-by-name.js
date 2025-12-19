@@ -9,6 +9,7 @@ class RecommendProductsByName extends HTMLElement {
   }
 
   renderProducts(productItems) {
+    this.querySelector('.recommended-products__wrapper').innerHTML = '';
     productItems.forEach(item => {
         // console.log('item', item);
         const itemTitle = item.title;

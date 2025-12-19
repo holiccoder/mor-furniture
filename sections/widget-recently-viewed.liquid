@@ -1,4 +1,6 @@
+{% if template.name != 'product' %}
 {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+{% endif %}
 
 <div class="section-{{ section.id }} widget-collection-product recently-viewed-products 
   {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}
@@ -61,6 +63,7 @@
           </template>
           <div class="swiper">
             <div class="swiper-wrapper">
+               <div class="swiper-slide"></div>
               {% comment %} copy product item here by js {% endcomment %}
             </div>
           </div>

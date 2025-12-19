@@ -511,6 +511,10 @@ body {
     {% endstyle %}
 
     {{ 'base.css' | asset_url | stylesheet_tag }}
+    {% if template.name == 'product' %}
+      {{ 'pdp.css' | asset_url | stylesheet_tag }}
+      {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+    {% endif %}
     <link
       rel="stylesheet"
       href="{{ 'component-cart-items.css' | asset_url }}"

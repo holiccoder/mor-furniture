@@ -4499,7 +4499,7 @@ common-swiper {
   width: 100%;
   left: 0;
   position: relative;
-  height: 5px;
+  height: 4px;
   cursor: pointer;
   margin-top: 40px;
 }
@@ -4516,7 +4516,7 @@ common-swiper {
 
 @media screen and (max-width: 768px) {
 
-  common-swiper[mobile-free-mode] .swiper-wrapper {
+  common-swiper[mobile-free-mode]:not([mobile-grid]) .swiper-wrapper {
     cursor: grab;
     -webkit-overflow-scrolling: touch;
     scroll-snap-type: x mandatory;
@@ -4537,7 +4537,7 @@ common-swiper {
     }
   }
   common-swiper[mobile-free-mode] .swiper-wrapper::-webkit-scrollbar {
-    height: 3px;
+    height: 4px;
     background: #d9d9d9;
     border-radius: 10px;
   }
@@ -4562,6 +4562,14 @@ common-swiper {
   common-swiper[mobile-free-mode] .swiper-button-next,
   common-swiper[mobile-free-mode] .swiper-scrollbar {
     display: none;
+  }
+
+  common-swiper[mobile-grid] .swiper-wrapper {
+    flex-wrap: wrap;
+
+  }
+  common-swiper[mobile-grid] .swiper-slide {
+    width: calc(50% - 2.5px) !important;
   }
 }
 

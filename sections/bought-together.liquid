@@ -1,8 +1,39 @@
 <div
-  class="product-recommendations page-width"
+  class="product-recommendations page-width section-{{ section.id }}"
   data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit=10&intent=related"
 >
   {%- if recommendations.performed? and recommendations.products_count > 0 -%}
+    <style>
+      .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-wrapper {
+        gap: 5px;
+      }
+      {% if section.settings.mobile_list_style == 'carousel' %}
+      .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-slide {
+        width: calc((100% / {{ section.settings.mobile_slides }}) - (5px * ({{ section.settings.mobile_slides }} - 1) / {{ section.settings.mobile_slides }}));
+      }
+      {% endif %}
+
+      @media screen and (min-width: 768px) {
+        .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-slide {
+          width: calc((100% / {{ section.settings.tablet_slides }}) - (5px * ({{ section.settings.tablet_slides }} - 1) / {{ section.settings.tablet_slides }}));
+        }
+      }
+      @media screen and (min-width: 1080px) {
+        .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-slide {
+          width: calc((100% / {{ section.settings.notebook_slides }}) - (5px * ({{ section.settings.notebook_slides }} - 1) / {{ section.settings.notebook_slides }}));
+        }
+      }
+      @media screen and (min-width: 1440px) {
+        .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-slide {
+          width: calc((100% / {{ section.settings.medium_slides }}) - (5px * ({{ section.settings.medium_slides }} - 1) / {{ section.settings.medium_slides }}));
+        }
+      }
+      @media screen and (min-width: 1680px) {
+        .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-slide {
+          width: calc((100% / {{ section.settings.desktop_slides }}) - (5px * ({{ section.settings.desktop_slides }} - 1) / {{ section.settings.desktop_slides }}));
+        }
+      }
+    </style>
     <div class="section-heading">
         {% if recommendations.intent == 'related' %}
         <h2>Frequently Bought Together</h2>
@@ -11,18 +42,57 @@
         {% endif %}
     </div>
 
-    <div class="recommended-products__wrapper more-in-collection__grid slider">
-        {%- for product in recommendations.products -%}
-            {% assign card_product = all_products[product.handle] %}
-            {% render 'more-in-collection-card', product: card_product, show_quick_add: true, show_after_pay: false %}
-        {%- endfor -%}
-    </div>
+    <common-swiper class="swiper-father" mobile-free-mode {% if section.settings.mobile_list_style == 'grid' %}mobile-grid{% endif %}>
+      <script type="application/json" data-swiper-config>
+          {
+            "ResizeObserverSize": true,
+            "spaceBetween": 5,
+            "breakpoints": {
+              "375": {
+                "slidesPerView": {{ section.settings.mobile_slides }}
+              },
+              "768": {
+                "slidesPerView": {{ section.settings.tablet_slides }}
+              },
+              "1080": {
+                "slidesPerView": {{ section.settings.notebook_slides }}
+              },
+              "1440": {
+                "slidesPerView": {{ section.settings.medium_slides }}
+              },
+              "1680": {
+                "slidesPerView": {{ section.settings.desktop_slides }}
+              }
+            },
+            "scrollbar": {
+              "el": ".swiper-scrollbar",
+              "draggable": true
+            }
+          }
+      </script>
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          {%- for product in recommendations.products -%}
+              {% assign card_product = all_products[product.handle] %}
+              <div class="swiper-slide">
+                {% render 'more-in-collection-card', product: card_product, show_quick_add: true, show_after_pay: false %}
+              </div>
+          {%- endfor -%}
+        </div>
+      </div>
+      <div class="swiper-scrollbar"></div>
+    </common-swiper>
+  {% else %}
+    <style>
+      .bought-together-section {
+        display: none;
+      }
+    </style>
   {%- endif -%}
 </div>
 
 <script>
   const handleIntersection = (entries, observer) => {
-    console.log('执行了', entries)
     {% comment %} if (!entries[0].isIntersecting) return; {% endcomment %}
 
     observer.unobserve(productRecommendationsSection);
@@ -53,11 +123,79 @@
 {% schema %}
   {
     "name": "Bought Together",
-    "class": "section",
+    "class": "section bought-together-section",
     "enabled_on": {
       "templates": ["product"]
     },
-    "settings": [],
+    "settings": [
+      {
+        "type": "select",
+        "id": "mobile_list_style",
+        "label": "Mobile list style",
+        "info": "Select the style of product list on mobile devices.",
+        "options": [
+          {
+            "value": "carousel",
+            "label": "Carousel"
+          },
+          {
+            "value": "grid",
+            "label": "Grid"
+          }
+        ],
+        "default": "carousel"
+      },
+      {
+        "type": "range",
+        "id": "mobile_slides",
+        "label": "Mobile Slides",
+        "min": 1,
+        "max": 3,
+        "step": 0.1,
+        "default": 1.5,
+        "info": "When the screen is below 768px"
+      },
+      {
+        "type": "range",
+        "id": "tablet_slides",
+        "label": "Tablet Slides",
+        "min": 1,
+        "max": 4,
+        "step": 0.1,
+        "default": 2.5,
+        "info": "When the screen is between 768px and 1080px"
+      },
+      {
+        "type": "range",
+        "id": "notebook_slides",
+        "label": "Notebook Slides",
+        "min": 1,
+        "max": 5,
+        "step": 0.1,
+        "default": 3.5,
+        "info": "When the screen is between 1080px and 1440px"
+      },
+      {
+        "type": "range",
+        "id": "medium_slides",
+        "label": "Medium Desktop Slides",
+        "min": 1,
+        "max": 6,
+        "step": 0.1,
+        "default": 4.5,
+        "info": "When the screen is between 1440px and 1680px"
+      },
+      {
+        "type": "range",
+        "id": "desktop_slides",
+        "label": "Desktop Slides",
+        "min": 1,
+        "max": 7,
+        "step": 0.1,
+        "default": 5.5,
+        "info": "When the screen is above 1680px"
+      }
+    ],
     "presets": [
       {
         "name": "Bought Together"

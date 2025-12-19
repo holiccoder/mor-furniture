@@ -7,7 +7,7 @@
   .more-in-collection__card {
     position: relative;
     scroll-snap-align: start;
-    padding: 2rem;
+    padding: 15px;
     background: white;
     width: 100%;
     display: flex;
@@ -75,6 +75,7 @@
     font-weight: 700;
     color: #5b6e72;
     font-size: 20px;
+    margin-top: 12px;
   }
 
   .more-in-collection__rating {
@@ -87,7 +88,7 @@
   }
 
   .more-in-collection__actions {
-    margin-top: 30px;
+    margin-top: 12px;
     gap: 9px;
     display: flex;
     flex-direction: column;
@@ -166,11 +167,8 @@
     .more-in-collection__image--hover {
       display: none;
     }
-    .more-in-collection__quicklook {
-      height: 34px;
-    }
     .more-in-collection__card {
-      padding: 20px;
+      padding: 10px;
     }
     .more-in-collection__card .more-in-collection__title-link {
       margin-bottom: 0;

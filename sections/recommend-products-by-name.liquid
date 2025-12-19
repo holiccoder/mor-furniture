@@ -1,89 +1,36 @@
-{% style %}
-    .more-in-collection__grid {
-      position: relative;
-      display: grid;
-      grid-auto-flow: column;
-      grid-auto-columns: calc((100% - 20px) / 5);
+<style>
+    .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-wrapper {
       gap: 5px;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      -webkit-overflow-scrolling: touch;
     }
+    {% if section.settings.mobile_list_style == 'carousel' %}
+    .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-slide {
+      width: calc((100% / {{ section.settings.mobile_slides }}) - (5px * ({{ section.settings.mobile_slides }} - 1) / {{ section.settings.mobile_slides }}));
+    }
+    {% endif %}
 
-    .recommended-products__wrapper {
-      position: relative;
-      overflow: hidden;
+    @media screen and (min-width: 768px) {
+      .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-slide {
+        width: calc((100% / {{ section.settings.tablet_slides }}) - (5px * ({{ section.settings.tablet_slides }} - 1) / {{ section.settings.tablet_slides }}));
+      }
     }
+    @media screen and (min-width: 1080px) {
+      .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-slide {
+        width: calc((100% / {{ section.settings.notebook_slides }}) - (5px * ({{ section.settings.notebook_slides }} - 1) / {{ section.settings.notebook_slides }}));
+      }
+    }
+    @media screen and (min-width: 1440px) {
+      .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-slide {
+        width: calc((100% / {{ section.settings.medium_slides }}) - (5px * ({{ section.settings.medium_slides }} - 1) / {{ section.settings.medium_slides }}));
+      }
+    }
+    @media screen and (min-width: 1680px) {
+      .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-slide {
+        width: calc((100% / {{ section.settings.desktop_slides }}) - (5px * ({{ section.settings.desktop_slides }} - 1) / {{ section.settings.desktop_slides }}));
+      }
+    }
+</style>
 
-    [data-store-original-price-value] {
-      color: #999;
-      font-weight: 400;
-      text-decoration: line-through;
-      font-size: 14px;
-    }
-    
-    @media screen and (min-width: 1400px) {
-      .more-in-collection__grid {
-        grid-auto-columns: calc((100% - 10px) / 5);
-      }
-    }
-    @media screen and (min-width: 990px) and (max-width: 1399px) {
-      .more-in-collection__grid {
-        grid-auto-columns: calc((100% - 10px) / 4);
-      }
-    }
-    @media screen and (max-width: 989px) {
-      .more-in-collection__grid {
-        grid-auto-columns: calc((100% - 10px) / 3);
-      }
-      .more-in-collection {
-        padding-bottom: 4rem ;
-      }
-      .more-in-collection.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
-        padding-top: {{ section.settings.mobile_padding_top }}px !important;
-      }
-      .more-in-collection.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
-        padding-bottom: {{ section.settings.mobile_padding_bottom }}px !important;
-      }
-    }
-    @media screen and (max-width: 768px) {
-      .more-in-collection__grid {
-        grid-auto-flow: row;
-        grid-template-columns: repeat(2, auto);
-      }
-    }
-    @media screen and (max-width: 376px) {
-      .more-in-collection__grid {
-        grid-auto-flow: row;
-        grid-template-columns: repeat(1, auto);
-      }
-    }
-    /* 横向滚动条样式 */
-  .recommended-products__wrapper.more-in-collection__grid {
-    scrollbar-width: thin;
-    scrollbar-color: #35454E transparent;
-    padding-bottom: 40px;
-  }
-
-  /* Webkit 浏览器自定义滚动条 */
-  .recommended-products__wrapper.more-in-collection__grid::-webkit-scrollbar {
-    height: 8px;
-    background: transparent;
-    border-radius: 4px;
-  }
-  .recommended-products__wrapper.more-in-collection__grid::-webkit-scrollbar-thumb {
-    background: #35454E;
-    border-radius: 4px;
-  }
-  .recommended-products__wrapper.more-in-collection__grid::-webkit-scrollbar-track {
-    background: transparent;
-    border-radius: 4px;
-  }
-{% endstyle %}
-
-  <div
-    class="more-in-collection mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
-  >
+  <div class="more-in-collection section-{{ section.id }}">
     <div class="more-in-collection__inner page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
       <div class="section-heading">
         {% liquid
@@ -100,17 +47,54 @@
           {% endfor %}
         </h2>
       </div>
-      <div >
-        <recommend-products-by-name 
-          data-product-title="{{ product.title | escape }}"
-        >
-          <template data-recommendation-template>
-            {% render 'more-in-collection-card', product: product, open_modal: section.settings.show_quick_view, show_quick_add: section.settings.show_quick_add %}
-          </template>
 
-          <div class="recommended-products__wrapper more-in-collection__grid slider"></div>
-        </recommend-products-by-name>
-      </div>
+      <recommend-products-by-name 
+        data-product-title="{{ product.title | escape }}"
+      >
+        <template data-recommendation-template>
+          <div class="swiper-slide">
+            {% render 'more-in-collection-card', product: product, open_modal: section.settings.show_quick_view, show_quick_add: section.settings.show_quick_add %}
+          </div>
+        </template>
+
+        <common-swiper class="swiper-father" mobile-free-mode {% if section.settings.mobile_list_style == 'grid' %}mobile-grid{% endif %}>
+          <script type="application/json" data-swiper-config>
+              {
+                "ResizeObserverSize": true,
+                "spaceBetween": 5,
+                "breakpoints": {
+                  "375": {
+                    "slidesPerView": {{ section.settings.mobile_slides }}
+                  },
+                  "768": {
+                    "slidesPerView": {{ section.settings.tablet_slides }}
+                  },
+                  "1080": {
+                    "slidesPerView": {{ section.settings.notebook_slides }}
+                  },
+                  "1440": {
+                    "slidesPerView": {{ section.settings.medium_slides }}
+                  },
+                  "1680": {
+                    "slidesPerView": {{ section.settings.desktop_slides }}
+                  }
+                },
+                "scrollbar": {
+                  "el": ".swiper-scrollbar",
+                  "draggable": true
+                }
+              }
+          </script>
+          <div class="swiper">
+            <div class="swiper-wrapper recommended-products__wrapper">
+              <div class="swiper-slide"></div>
+            </div>
+          </div>
+
+          <div class="swiper-scrollbar"></div>
+        </common-swiper>
+      </recommend-products-by-name>
+
     </div>
   </div>
 
@@ -124,12 +108,6 @@
     "templates": ["product"]
   },
   "settings": [
-    {
-      "type": "color_scheme",
-      "id": "color_scheme",
-      "label": "t:sections.all.colors.label",
-      "default": "scheme-1"
-    },
     {
       "type": "text",
       "id": "title",
@@ -149,45 +127,73 @@
       "default": true
     },
     {
-      "type": "range",
-      "id": "padding_top",
-      "label": "Padding Top",
-      "min": 0,
-      "max": 100,
-      "step": 1,
-      "unit": "px",
-      "default": 0
+      "type": "select",
+      "id": "mobile_list_style",
+      "label": "Mobile list style",
+      "info": "Select the style of product list on mobile devices.",
+      "options": [
+        {
+          "value": "carousel",
+          "label": "Carousel"
+        },
+        {
+          "value": "grid",
+          "label": "Grid"
+        }
+      ],
+      "default": "carousel"
     },
     {
       "type": "range",
-      "id": "padding_bottom",
-      "label": "Padding Bottom",
-      "min": 0,
-      "max": 100,
-      "step": 1,
-      "unit": "px",
-      "default": 0
+      "id": "mobile_slides",
+      "label": "Mobile Slides",
+      "min": 1,
+      "max": 3,
+      "step": 0.1,
+      "default": 1.5,
+      "info": "When the screen is below 768px"
     },
     {
       "type": "range",
-      "id": "mobile_padding_top",
-      "label": "Mobile Padding Top",
-      "min": 0,
-      "max": 100,
-      "step": 1,
-      "unit": "px",
-      "default": 0
+      "id": "tablet_slides",
+      "label": "Tablet Slides",
+      "min": 1,
+      "max": 4,
+      "step": 0.1,
+      "default": 2.5,
+      "info": "When the screen is between 768px and 1080px"
     },
     {
       "type": "range",
-      "id": "mobile_padding_bottom",
-      "label": "Mobile Padding Bottom",
-      "min": 0,
-      "max": 100,
-      "step": 1,
-      "unit": "px",
-      "default": 0
+      "id": "notebook_slides",
+      "label": "Notebook Slides",
+      "min": 1,
+      "max": 5,
+      "step": 0.1,
+      "default": 3.5,
+      "info": "When the screen is between 1080px and 1440px"
+    },
+    {
+      "type": "range",
+      "id": "medium_slides",
+      "label": "Medium Desktop Slides",
+      "min": 1,
+      "max": 6,
+      "step": 0.1,
+      "default": 4.5,
+      "info": "When the screen is between 1440px and 1680px"
+    },
+    {
+      "type": "range",
+      "id": "desktop_slides",
+      "label": "Desktop Slides",
+      "min": 1,
+      "max": 7,
+      "step": 0.1,
+      "default": 5.5,
+      "info": "When the screen is above 1680px"
     }
+  
   ],
   "presets": [
     {
