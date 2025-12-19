@@ -23,6 +23,7 @@
         },
         "announcement-bar-0": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "Order In-Stock Items Before Dec. 18 - Get It Before the Holidays",
             "link": "shopify://collections/ready-in-stock"
