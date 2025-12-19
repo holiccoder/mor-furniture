@@ -52,8 +52,16 @@
 </script>
 {% schema %}
   {
-    "name": "Product recommendations",
+    "name": "Bought Together",
     "class": "section",
-    "settings": []
+    "enabled_on": {
+      "templates": ["product"]
+    },
+    "settings": [],
+    "presets": [
+      {
+        "name": "Bought Together"
+      }
+    ]
   }
 {% endschema %}
