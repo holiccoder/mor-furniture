@@ -205,6 +205,18 @@
         "mobile_padding_bottom": 0
       }
     },
+    "you_may_also_like_PiyVkB": {
+      "type": "you-may-also-like",
+      "name": "You May Also Like",
+      "settings": {
+        "mobile_list_style": "carousel",
+        "mobile_slides": 1.5,
+        "tablet_slides": 2.5,
+        "notebook_slides": 3.5,
+        "medium_slides": 4.5,
+        "desktop_slides": 5.5
+      }
+    },
     "widget_recently_viewed_9XAwMq": {
       "type": "widget-recently-viewed",
       "name": "Recently Viewed",
@@ -225,7 +237,7 @@
         "notebook_slide_gap": 5,
         "tablet_slides": 4,
         "tablet_slide_gap": 5,
-        "mobile_slides": 1.5,
+        "mobile_slides": 2,
         "mobile_slide_gap": 5
       }
     },
@@ -499,6 +511,7 @@
     "recommend_products_by_name_HYfKJJ",
     "bought_together_qd4Lzw",
     "more_in_collection_mcjTRy",
+    "you_may_also_like_PiyVkB",
     "widget_recently_viewed_9XAwMq",
     "product_info_table_Ber7je",
     "product_picture_wall_m9tCAE",
