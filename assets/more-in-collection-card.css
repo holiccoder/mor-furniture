@@ -190,3 +190,10 @@
     height: 22px;
     margin-right: 8px;
   }
+  .custom-after-pay {
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .custom-after-pay:hover {
+    text-decoration: underline;
+  }

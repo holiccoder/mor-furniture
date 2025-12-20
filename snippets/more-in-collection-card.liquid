@@ -100,18 +100,7 @@
             <span data-store-original-price-value></span>
           
             {% if show_after_pay %}
-            <square-placement
-              data-mpid="9c3d8da6-1251-43d6-b4c4-2167decb9973"
-              data-placement-id="9215c826-299f-49b1-a2f3-aec127db6629"
-              data-page-type="product"
-              data-amount=""
-              data-currency="{{ shop.currency }}"
-              data-consumer-locale="{{ shop.locale | replace: '_', '-' }}"
-              data-item-skus="{{ selected_product.sku }}"
-              data-item-categories="{{ product.collections | map: 'title' | join: ',' }}"
-              data-is-eligible="true"
-              >
-            </square-placement>
+            <div class="custom-after-pay">or from $<span class="price-value"></span>/mo. with Afterpay</div>
             {% endif %}
           </store-price>
         </div>

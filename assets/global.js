@@ -3460,6 +3460,17 @@ class StorePrice extends HTMLElement {
     this.getCurrentStoreCode()
     // console.log('this.currentStoreCode', this.currentStoreCode)
     this.renderPrice();
+    this.bindCustomAfterpayEvent()
+  }
+
+  bindCustomAfterpayEvent() {
+    const customAfterpayDom = this.querySelector('.custom-after-pay')
+    if (customAfterpayDom) {
+      customAfterpayDom.addEventListener('click', () => {
+        const afterpayModalDom = document.querySelector('custom-afterpay-modal')
+        if (afterpayModalDom) afterpayModalDom.open()
+      })
+    }
   }
 
   formatPrice(value) {
@@ -3486,18 +3497,6 @@ class StorePrice extends HTMLElement {
       }
     }
 
-    // if (webPrice && regionPrice && Number(webPrice) < Number(regionPrice)) {
-    //   res.finalPrice = this.formatPrice(webPrice);
-    //   res.comparedPrice = this.formatPrice(regionPrice);
-
-    //   return res;
-    // } 
-
-    // if ((!webPrice || Number(webPrice) >= Number(regionPrice)) && regionPrice) {
-    //   res.finalPrice = this.formatPrice(regionPrice);
-    //   return res;
-    // }
-
     return res;
   }
 
@@ -3505,6 +3504,7 @@ class StorePrice extends HTMLElement {
     const priceDom = this.querySelector('[data-store-price-value]');
     const comparePriceDom = this.querySelector('[data-store-original-price-value]');
     let afterPayDom = this.querySelector('square-placement');
+    const customAfterpayDom = this.querySelector('.custom-after-pay')
 
     const productInfo = this.closest('product-info');
     if (productInfo) {
@@ -3527,8 +3527,17 @@ class StorePrice extends HTMLElement {
 
     priceDom ? priceDom.textContent = finalPrice : null;
     comparePriceDom ? comparePriceDom.textContent = comparedPrice : null;
-    if (afterPayDom) {
+    if (afterPayDom && finalPrice !== 'See price in cart') {
       afterPayDom.setAttribute('data-amount', finalPrice.replaceAll(',', '').replace(/[^\d.]/g, ''));
+    }
+    if (customAfterpayDom) {
+      if (finalPrice === 'See price in cart') {
+        customAfterpayDom.style.display = 'none';
+      } else {
+        const afterpayAmountString = finalPrice.replaceAll(',', '').replace(/[^\d.]/g, '');
+        const afterpayAmount = Math.floor(Number(afterpayAmountString) / 22.33 * 100) / 100;
+        customAfterpayDom.querySelector('.price-value').textContent = afterpayAmount;
+      }
     }
   }
 
@@ -3553,7 +3562,7 @@ class StorePrice extends HTMLElement {
 
 customElements.define('store-price', StorePrice);
 
-class AfterPayModal extends HTMLElement {
+class CustomAfterPayModal extends HTMLElement {
     constructor() {
       super();
       this.closeBtn = this.querySelector('.afterpay-close-button');
@@ -3579,4 +3588,4 @@ class AfterPayModal extends HTMLElement {
     }
   }
 
-customElements.define('afterpay-modal', AfterPayModal);
+customElements.define('custom-afterpay-modal', CustomAfterPayModal);
