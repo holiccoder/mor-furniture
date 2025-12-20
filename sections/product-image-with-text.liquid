@@ -102,6 +102,7 @@
   assign image1 = product.metafields.custom.custom_product_extra_data_web_feature_1_image
   assign image2 = product.metafields.custom.custom_product_extra_data_web_feature_2_image
   assign image3 = product.metafields.custom.custom_product_extra_data_web_feature_3_image
+  assign block_output_count = 0
 %}
 
 {% if image1 or image2 or image3 %}
@@ -125,6 +126,7 @@
             and product.metafields.custom[feature] != blank
             and product.metafields.custom[description] != blank
           %}
+            {% assign block_output_count = block_output_count | plus: 1 %}
             <div class="image-with-text__grid {% if block.settings.image_position == "right" %}image-with-text__grid--reverse{% endif %}">
               {%- if product.metafields.custom[image] != blank -%}
                 <div class="image-with-text__media">
@@ -155,6 +157,14 @@
       </div>
     </div>
   </div>
+
+  {% if block_output_count == 0 %}
+    <style>
+      .product-image-with-text-section {
+        display: none;
+      }
+    </style>
+  {% endif %}
 {% else %}
   <style>
     .product-image-with-text-section {
