@@ -3552,3 +3552,31 @@ class StorePrice extends HTMLElement {
 }
 
 customElements.define('store-price', StorePrice);
+
+class AfterPayModal extends HTMLElement {
+    constructor() {
+      super();
+      this.closeBtn = this.querySelector('.afterpay-close-button');
+      this.overlaybg = this.querySelector('.modal-overlay');
+    }
+
+    open() {
+        this.classList.add('active');
+      }
+
+      close() {
+        this.classList.remove('active');
+      }
+
+    connectedCallback() {
+      if (this.closeBtn) {
+        this.closeBtn.addEventListener('click', this.close.bind(this));
+      }
+      
+      if (this.overlaybg) {
+        this.overlaybg.addEventListener('click', this.close.bind(this));
+      }
+    }
+  }
+
+customElements.define('afterpay-modal', AfterPayModal);
