@@ -13,7 +13,7 @@ if (!customElements.get('discount-amount-tag')) {
             console.log('DiscountTag renderPrice called');
             const currentStorePrice = this.storesPrice[this.currentStoreCode];
 
-            if (currentStorePrice.onSale === 'Y') {
+            if (currentStorePrice && currentStorePrice.onSale === 'Y') {
                 const diff = (currentStorePrice?.regionPrice - currentStorePrice?.webPrice).toFixed(2);
 
                 if (diff > 0) {
