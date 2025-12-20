@@ -514,6 +514,8 @@ body {
     {% if template.name == 'product' %}
       {{ 'pdp.css' | asset_url | stylesheet_tag }}
       {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+    {% elsif template.name == 'collection' %}
+      {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
     {% endif %}
     <link
       rel="stylesheet"

@@ -1,4 +1,4 @@
-{% if template.name != 'product' %}
+{% if template.name != 'product' and template.name != 'collection' %}
   {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
 {% endif %}
 
