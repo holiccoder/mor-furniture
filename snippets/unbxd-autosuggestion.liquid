@@ -413,7 +413,6 @@
     document.addEventListener("DOMContentLoaded", () => {
 
         const searchInput = document.querySelector(inputSeacrhEl);
-        console.log("searchInput", searchInput)
         searchInput.addEventListener('input', (event) => {
             const currentValue = event.target.value;
             event.target.value = currentValue.replace(/[<>]/g, '');
