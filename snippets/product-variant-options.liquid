@@ -30,6 +30,10 @@
   {%- assign option_data = product.metafields.custom.preference.value -%}
 {% endif %}
 
+{% if option.name == "COLOR" and picker_type == 'custom_swatch' %}
+  {%- assign option_data = product.metafields.custom.custom_color_swatch.value -%}
+{% endif %}
+
 {%- for value in option.values -%}
   {%- liquid
     assign swatch_focal_point = null

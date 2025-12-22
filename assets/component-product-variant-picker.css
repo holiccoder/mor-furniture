@@ -154,37 +154,28 @@ variant-selects {
 }
 
 .product-form__input--swatch.swatch__image .swatch-input__input + .swatch-input__label {
-  --swatch-input--size: 12rem;
-  margin-right: 3.6rem;
+  --swatch-input--size: 40px;
+  margin-right: 10px;
+  line-height: 0.7;
 }
 
-@media screen and (min-width: 769px) {
-  .product-form__input--swatch.swatch__image .swatch-input__input + .swatch-input__label {
-    --swatch-input--size: 8vw;
-    margin-right: 3rem;
-  }
-}
-
-@media screen and (min-width: 1440px) {
-  .product-form__input--swatch.swatch__image .swatch-input__input + .swatch-input__label {
-    --swatch-input--size: 10vw;
-  }
-}
 /* End custom styles for Swatch display type */
 
 .swatch__image .swatch {
   display: inline-flex;
   row-gap: 2rem;
-  padding: 2rem 3rem 0;
   align-items: center;
   justify-content: center;
   flex-direction: column;
+  overflow: hidden;
 }
 
 .swatch-option-image {
   width: 100%;
 }
-
+.swatch-option-image + .swatch-option-name {
+  display: none;
+}
 .swatch-option-name {
   font-weight: 500;
   font-size: 15px;

@@ -1145,6 +1145,8 @@
 
       {% if option.name == "Preference" %}
         {% assign picker_type = 'custom_swatch' %}
+      {% elsif option.name == "COLOR" and product.metafields.custom.custom_color_swatch.value %}
+        {% assign picker_type = 'custom_swatch' %}
       {% endif %}
 
       {%- if picker_type == 'swatch' -%}
