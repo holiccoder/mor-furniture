@@ -131,7 +131,7 @@
       data-modal="#ProductMediasModal-{{ modal_id }}"
       onclick="document.querySelector('#ProductMediasModal-{{ modal_id }}').open()"
     >
-      <div class="product__media media media--transparent" id="static-image-content">
+      <div class="product__media media media--transparent">
         {{
           media.preview_image
           | image_url: width: 1946
@@ -257,28 +257,8 @@
         {%- endfor -%}
       ];
 
-      // Store variant data for SKU lookup with featured media
-      window.productVariantsData = [
-        {% for variant in product.variants %}
-          {
-            id: {{ variant.id | json }},
-            title: {{ variant.title | json }},
-            sku: {{ variant.sku | json }},
-            option1: {{ variant.option1 | json }},
-            option2: {{ variant.option2 | json }},
-            option3: {{ variant.option3 | json }},
-            featured_media: {% if variant.featured_media %}
-              {
-                id: {{ variant.featured_media.id | json }},
-                src: {{ variant.featured_media | image_url: width: 1946 | json }},
-                alt: {{ variant.featured_media.alt | json }}
-              }
-            {% else %}
-              null
-            {% endif %}
-          }{% unless forloop.last %},{% endunless %}
-        {% endfor %}
-      ];
+      // Store variant data for SKU lookup
+      window.productVariantsData = {{ product.variants | json }};
 
       // State management
       let customConfigString = null;
@@ -307,94 +287,9 @@
         } else {
           cylindoContainer.style.display = 'none';
           staticContainer.style.display = 'block';
-          // Update static image to show the correct variant's featured media
-          updateStaticImage(variantId);
         }
         
         return shouldShowCylindo;
-      }
-
-      // ===== UPDATE STATIC IMAGE =====
-      
-      function updateStaticImage(variantId) {
-        const variantData = window.productVariantsData.find(v => v.id == variantId);
-        
-        if (!variantData) {
-          console.warn('Variant data not found for ID:', variantId);
-          return;
-        }
-        
-        let imageData = null;
-        
-        // First, try to use variant's featured media
-        if (variantData.featured_media) {
-          imageData = variantData.featured_media;
-        } 
-        // If no featured media, find first image matching the variant SKU
-        else {
-          const matchingMedia = window.productMediaData.find(media => {
-            return media.type === 'image' && 
-                   (media.sku === variantData.sku || media.sku === '');
-          });
-          
-          if (matchingMedia) {
-            imageData = {
-              src: matchingMedia.featured_image,
-              alt: matchingMedia.alt
-            };
-          } else {
-            // Fall back to first product image
-            const firstImage = window.productMediaData.find(media => media.type === 'image');
-            if (firstImage) {
-              imageData = {
-                src: firstImage.featured_image,
-                alt: firstImage.alt
-              };
-            }
-          }
-        }
-
-        if (!imageData) {
-          console.warn('No image data found for variant:', variantId);
-          return;
-        }
-
-        const staticImageContent = document.getElementById('static-image-content');
-        if (!staticImageContent) {
-          console.warn('Static image content container not found');
-          return;
-        }
-
-        // Get the base URL
-        const baseUrl = imageData.src;
-        const widths = [246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946];
-        
-        // Create srcset
-        const srcsetParts = widths.map(width => {
-          // If URL already has width parameter, replace it; otherwise add it
-          let url;
-          if (baseUrl.includes('width=')) {
-            url = baseUrl.replace(/width=\d+/, `width=${width}`);
-          } else if (baseUrl.includes('?')) {
-            url = `${baseUrl}&width=${width}`;
-          } else {
-            url = `${baseUrl}?width=${width}`;
-          }
-          return `${url} ${width}w`;
-        });
-
-        // Create new image element
-        const imgElement = document.createElement('img');
-        imgElement.src = baseUrl;
-        imgElement.alt = imageData.alt || variantData.title || '';
-        imgElement.loading = 'lazy';
-        imgElement.className = '{{ image_class }}';
-        imgElement.srcset = srcsetParts.join(', ');
-        imgElement.sizes = '{{ sizes }}';
-
-        // Replace content
-        staticImageContent.innerHTML = '';
-        staticImageContent.appendChild(imgElement);
       }
 
       // ===== CYLINDO UPDATE FUNCTIONS =====
