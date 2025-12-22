@@ -900,3 +900,8 @@
     }
   }
 }
+
+[data-testid="form-row"]:nth-child(2) .needsclick.kl-private-reset-css-Xuajs1[data-testid="form-component"] span {
+  font-weight: 400 !important;
+  font-size: 12.5px !important;
+}
