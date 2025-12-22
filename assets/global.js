@@ -6,6 +6,24 @@ function getFocusableElements(container) {
   );
 }
 
+function getCookie(name) {
+  const nameEQ = name + "=";
+  const ca = document.cookie.split(';');
+  for (let i = 0; i < ca.length; i++) {
+    let c = ca[i];
+    while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+    if (c.indexOf(nameEQ) === 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
+  }
+  return null;
+}
+
+function setCookie(name, value, days = 365) {
+  const date = new Date();
+  date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+  const expires = "expires=" + date.toUTCString();
+  document.cookie = name + "=" + encodeURIComponent(value) + ";" + expires + ";path=/";
+}
+
 class SectionId {
   static #separator = "__";
 
@@ -979,10 +997,14 @@ class DeferredMedia extends HTMLElement {
     const poster = this.querySelector('[id^="Deferred-Poster-"]');
     if (!poster) return;
     poster.addEventListener("click", this.loadContent.bind(this));
+
+    if (this.getAttribute("autoplay") === "true") {
+      this.loadContent(false);
+    }
   }
 
   loadContent(focus = true) {
-    window.pauseAllMedia();
+    // window.pauseAllMedia();
     if (!this.getAttribute("loaded")) {
       const content = document.createElement("div");
       content.appendChild(
@@ -1105,6 +1127,10 @@ class SliderComponent extends HTMLElement {
   }
 
   isSlideVisible(element, offset = 0) {
+    if (!element) {
+      console.warn("Element is not defined in isSlideVisible");
+      return false;
+    }
     const lastVisibleSlide =
       this.slider.clientWidth + this.slider.scrollLeft - offset;
     return (
@@ -1789,14 +1815,23 @@ customElements.define(
       super();
 
       this.only_mobile = this.hasAttribute("only-mobile");
+      this.swiper = null;
     }
-    connectedCallback() {
-      if (this.only_mobile && window.innerWidth > 768) return;
-      this.container = this.querySelector(".swiper");
-      if (!this.container) return;
-      if (!this.querySelectorAll(".swiper-slide")?.length) return;
-      this.initSwiper();
+
+    checkAndInitSwiper() {
+      const needCancel = this.hasAttribute("mobile-free-mode") && window.innerWidth <= 768;
+      if (needCancel) {
+        if (this.swiper) {
+          this.swiper.destroy(true, true);
+          this.swiper = null;
+        }
+      } else {
+        if (!this.swiper) {
+          this.initSwiper();
+        }
+      }
     }
+
     initSwiper() {
       this.config = this.getConfig();
       this.swiper = new Swiper(this.container, this.config);
@@ -1836,6 +1871,28 @@ customElements.define(
         delete config.pagination;
       }
       return config;
+    }
+
+    connectedCallback() {
+      if (this.only_mobile && window.innerWidth > 768) return;
+      this.container = this.querySelector(".swiper");
+      if (!this.container) return;
+      if (!this.querySelectorAll(".swiper-slide")?.length) return;
+
+      this.checkAndInitSwiper();
+      if (this.hasAttribute("mobile-free-mode")) {
+        window.addEventListener("resize", this.checkAndInitSwiper.bind(this));
+      }
+    }
+
+    disconnectedCallback() {
+      if (this.hasAttribute("mobile-free-mode")) {
+        window.removeEventListener("resize", this.checkAndInitSwiper.bind(this));
+      }
+      if (this.swiper) {
+        this.swiper.destroy(true, true);
+        this.swiper = null;
+      }
     }
   }
 );
@@ -2299,11 +2356,14 @@ customElements.define(
       const menuHeaders = this.querySelectorAll(".footer-block__menu-header");
       menuHeaders.forEach((item) => {
         item.addEventListener("click", (e) => {
-          e.preventDefault();
-          if (e.target.hasAttribute("open")) {
-            e.target.removeAttribute("open");
+          let openItem = e.target
+          if (e.target.tagName !== "DIV") {
+            openItem = e.target.closest("div");
+          }
+          if (openItem.hasAttribute("open")) {
+            openItem.removeAttribute("open");
           } else {
-            e.target.setAttribute("open", "");
+            openItem.setAttribute("open", "");
           }
         });
       });
@@ -2369,16 +2429,32 @@ customElements.define(
 customElements.define(
   "product-collect",
   class ProductCollect extends HTMLElement {
-    static key = "__product_collect__";
+    static key = "__product_wishlist__";
+    static maxLength = 20;
+    static wishlistVersion = '1.2'
 
     constructor() {
       super();
-      this.productId = this.getAttribute("product-id");
-      if (!this.productId) return;
+
+      const getwishlistVersion = localStorage.getItem('__product_wishlist_version__');
+      if (getwishlistVersion !== ProductCollect.wishlistVersion) {
+        localStorage.removeItem(ProductCollect.key);
+        localStorage.setItem('__product_wishlist_version__', ProductCollect.wishlistVersion);
+      }
+      // this.productId = this.getAttribute("product-id");
+      this.productHandle = this.getAttribute("product-handle");
+      this.productTitle = this.getAttribute("product-title");
+      this.productImage = this.getAttribute("product-img");
+      this.productUrl = this.getAttribute("product-url");
+      this.productSku = this.getAttribute("product-sku");
+      this.productVariantId = this.getAttribute("product-variant-id");
+
+      if (!this.productHandle) return;
+      // if (!this.productId) return;
       this.collectList = JSON.parse(
         localStorage.getItem(ProductCollect.key) || "[]"
       );
-      this.collect = this.collectList.includes(this.productId);
+      this.collect = this.collectList.some(item => item.handle === this.productHandle);
       if (this.collect) {
         this.setAttribute("collect", "");
       } else {
@@ -2394,16 +2470,29 @@ customElements.define(
       } else {
         this.addCollect();
       }
+
+      window.dispatchEvent(new Event("wishlist:change"));
     }
 
     addCollect() {
       this.collect = true;
       this.setAttribute("collect", "");
-      if (this.collectList.includes(this.productId)) return;
+      if (this.collectList.includes(this.productHandle)) return;
       this.collectList = JSON.parse(
         localStorage.getItem(ProductCollect.key) || "[]"
       );
-      this.collectList.push(this.productId);
+      if (this.collectList.length >= ProductCollect.maxLength) {
+        this.collectList.shift();
+      }
+      this.collectList.push({
+        handle: this.productHandle,
+        img: this.productImage || '',
+        title: this.productTitle || '',
+        sku: this.productSku || '',
+        variantId: this.productVariantId || '',
+        url: this.productUrl || '',
+        qty: 1
+      })
       localStorage.setItem(
         ProductCollect.key,
         JSON.stringify(this.collectList)
@@ -2417,7 +2506,7 @@ customElements.define(
         localStorage.getItem(ProductCollect.key) || "[]"
       );
       this.collectList = this.collectList.filter(
-        (item) => item !== this.productId
+        (item) => item.handle !== this.productHandle
       );
       localStorage.setItem(
         ProductCollect.key,
@@ -2426,6 +2515,35 @@ customElements.define(
     }
   }
 );
+
+class WishlistCountBubble extends HTMLElement {
+  constructor() {
+    super();
+
+    this.wishlistKey = '__product_wishlist__'
+  }
+
+  connectedCallback() {
+    this.updateCount();
+    window.addEventListener("wishlist:change", (event) => {
+      this.updateCount();
+    });
+  }
+
+  updateCount() {
+    const collectList = JSON.parse(
+      localStorage.getItem(this.wishlistKey) || "[]"
+    );
+    const countSummary = collectList.reduce((sum, item) => sum + (item.qty || 1), 0);
+    if (countSummary > 0) {
+      this.textContent = countSummary;
+    } else {
+      this.textContent = "";
+    }
+  }
+}
+
+customElements.define("wishlist-count-bubble", WishlistCountBubble);
 
 class FAQAccordion extends HTMLElement {
   constructor() {
@@ -2585,15 +2703,20 @@ class Quickview extends HTMLElement {
 
   }
   fetchProduct() {
-    const sectionId = document.querySelector(".main-product-section").dataset.section;
-    const sectionUrl = `${this.dataset.productUrl}?section_id=${sectionId}`;
-
+    let sectionUrl = this.dataset.productUrl;
+    
+    if (!sectionUrl) return;
     fetch(sectionUrl)
       .then((response) => response.text())
       .then((responseText) => {
-        // const productElement = new DOMParser().parseFromString(responseText, 'text/html').querySelector(this.selector);
-        this.drawer.querySelector('.quickview-modal__content').innerHTML = responseText;
-        this.open();
+        const html = new DOMParser().parseFromString(responseText, 'text/html');
+        // console.log('html', html);
+        const productElement = html.querySelector('#MainContent > section > product-info');
+        if (productElement) {
+          this.drawer.querySelector('.quickview-modal__content').innerHTML = '';
+          this.drawer.querySelector('.quickview-modal__content').append(productElement.cloneNode(true));
+          this.open();
+        }
       })
       .catch((error) => {
         console.info('Error fetching or parsing product content:', error);
@@ -2699,6 +2822,7 @@ class ProductModalOpener extends HTMLElement {
   constructor() {
     super();
     this.button = this.querySelector('button');
+    if (!this.button) return;
     this.button.addEventListener('click', this.onClick.bind(this));
   }
 
@@ -2711,7 +2835,7 @@ class ProductModalOpener extends HTMLElement {
 customElements.define('product-modal-opener', ProductModalOpener);
 
 const headerMenuPc = document.querySelector('header .header__inline-menu')
-if(headerMenuPc) {
+if (headerMenuPc) {
   const menuItems = headerMenuPc.querySelectorAll('details')
 
   menuItems.forEach(item => {
@@ -2728,14 +2852,14 @@ if(headerMenuPc) {
       const itemRect = item.getBoundingClientRect();
       const headerRect = document.querySelector('.header-wrapper').getBoundingClientRect();
       // console.log('itemRect', itemRect)
-      if (itemRect.left > 900) {
-        item.querySelector('.mega-menu__content').style.left = 'auto';
-        item.querySelector('.mega-menu__content').style.right = `calc(100vw - ${itemRect.right}px)`;
-      } else {
-        item.querySelector('.mega-menu__content').style.left = '0';
-        item.querySelector('.mega-menu__content').style.right = 'auto';
-      }
-      item.querySelector('.mega-menu__content').style.top = (itemRect.top - headerRect.top) + itemRect.height - 1   + 'px';
+      // if (itemRect.left > 900) {
+      //   item.querySelector('.mega-menu__content').style.left = 'auto';
+      //   item.querySelector('.mega-menu__content').style.right = `calc(100vw - ${itemRect.right}px)`;
+      // } else {
+      //   item.querySelector('.mega-menu__content').style.left = '0';
+      //   item.querySelector('.mega-menu__content').style.right = 'auto';
+      // }
+      // item.querySelector('.mega-menu__content').style.top = (itemRect.top - headerRect.top) + itemRect.height - 1 + 'px';
     });
     item.addEventListener('mouseleave', () => {
       item.removeAttribute('open')
@@ -2765,93 +2889,703 @@ class HeaderZipcodeLocator extends HTMLElement {
     this.details.removeAttribute('open');
     document.querySelector('body').classList.remove('disabled-scroll')
   }
+
+  getCurrentStoreCode() {
+    const storeCode = getCookie('mor_store_code');
+    return storeCode || '';
+  }
+
+  getCurrentStoreZipcode() {
+    const storeZipcode = getCookie('mor_zipcode');
+    return storeZipcode || '';
+  }
+
+  connectedCallback() {
+    const currentZipcode = this.getCurrentStoreZipcode();
+    if (currentZipcode) {
+      this.querySelector('.header-zipcode-locator__input').value = currentZipcode;
+    }
+  }
+
 }
 customElements.define('header-zipcode-locator', HeaderZipcodeLocator);
 
 
-// 新的筛选器
-class CollectionFilter extends HTMLElement {
+// 自定义下拉框组件
+class CustomSelect extends HTMLElement {
   constructor() {
     super();
-    //  show filter按钮
-    this.headerTriggerButton = this.querySelector('.collection-filter-trigger-header-button');
-    this.headerTriggerButton.addEventListener('click', this.headerTriggerButtonClick.bind(this));
-
-    // in stock按钮
-    this.inStockButton = this.querySelector('button[data-filter-params-name="filter.v.availability"]');
-    this.inStockButton.addEventListener('click', this.inStockButtonClick.bind(this));
-
-    // 排序
-    this.selects = this.querySelectorAll('select[data-filter-params]');
-    this.selects.forEach(select => {
-      select.addEventListener('change', this.selectChange.bind(this));
-    });
-
-    // 筛选
-    this.checkboxs = this.querySelectorAll('input[data-filter-params]');
-    this.checkboxs.forEach(checkbox => {
-      checkbox.addEventListener('change', this.selectChange.bind(this));
-    });
-    // show more按钮
-    this.showMoreButton = this.querySelectorAll('.show-more-button');
-    this.showMoreButton.forEach(button => {
-      button.addEventListener('click', this.showMoreButtonClick.bind(this));
-    });
+    this.options = [];
+    this.selectedValue = '';
+    this.selectedText = '';
   }
 
-  showMoreButtonClick (event) {
-    const parentNode = event.target.parentNode;
-    const filterContentWrap = parentNode.querySelector(".filter-item-content");
-    filterContentWrap.querySelectorAll('.filter-item-content-item').forEach(item => {
-      if (item.classList.contains('more')) {
-        item.classList.toggle('hidden');
-      }
-    });
-    event.target.classList.toggle('less');
+  static get observedAttributes() {
+    return ['value', 'options', 'placeholder'];
   }
 
-  // 获取form下所有的筛选项的值
-  getFormData () {
-    let paramsData = {};
-    this.filterForms.forEach(form => {
-      const formData = new FormData(form);
-      const data = Object.fromEntries(formData.entries());
-      paramsData = { ...paramsData, ...data };
-      for(let key of Object.keys(paramsData)) {
-        if(paramsData[key] === '') {
-          delete paramsData[key];
-        }
-      }
-    });
-    return paramsData;
+  connectedCallback() {
+    this.initializeFromAttributes();
+    this.createHiddenSelect();
+    this.render();
+    this.setupEventListeners();
   }
 
-  headerTriggerButtonClick() {
-    this.headerTriggerButton.classList.toggle('collapsed');
-    this.querySelector('.filter-aside').classList.toggle('show');
-  }
-
-  inStockButtonClick () {
-    this.inStockButton.classList.toggle('active');
-    this.inStockButton.querySelector("input").value = this.inStockButton.classList.contains('active') ? '1' : '0';
-    this.submitForm(this.inStockButton.querySelector("[data-filter-params]").name, this.inStockButton.querySelector("input").value);
-  }
-  selectChange(event) {
-    this.submitForm(event.target.name, event.target.value);
-  }
-  submitForm(paramsName, paramsValue) {
-    let searchStr = window.location.search;
-    const params = new URLSearchParams(searchStr);
-    if (searchStr === '') {
-      searchStr = '?' + paramsName + '=' + paramsValue;
-    } else if (params.get(paramsName)) {
-      params.set(paramsName, paramsValue);
-      searchStr = "?" + params.toString();
-    } else {
-      searchStr = searchStr + '&' + paramsName + '=' + paramsValue;
+  attributeChangedCallback(name, oldValue, newValue) {
+    if (oldValue !== newValue) {
+      this.render();
+      this.setupEventListeners();
     }
-    window.location.href = window.location.href.split('?')[0] + searchStr;
+  }
+
+  initializeFromAttributes() {
+    const optionsAttr = this.getAttribute('options');
+    if (optionsAttr) {
+      try {
+        this.options = JSON.parse(optionsAttr);
+      } catch (e) {
+        console.error('Invalid options JSON:', optionsAttr);
+      }
+    }
+
+    const valueAttr = this.getAttribute('value');
+    if (valueAttr) {
+      this.selectedValue = valueAttr;
+      const selectedOption = this.options.find(opt => opt.value === valueAttr);
+      if (selectedOption) {
+        this.selectedText = selectedOption.text;
+      }
+    }
+  }
+
+  createHiddenSelect() {
+    // 创建隐藏的select元素在外部DOM中
+    this.hiddenSelect = document.createElement('select');
+    this.hiddenSelect.style.display = 'none';
+    this.hiddenSelect.name = this.getAttribute('name') || '';
+    this.hiddenSelect.id = this.getAttribute('id') || '';
+    
+    // 复制所有属性到隐藏的select
+    Array.from(this.attributes).forEach(attr => {
+      if (attr.name !== 'options' && attr.name !== 'value') {
+        this.hiddenSelect.setAttribute(attr.name, attr.value);
+      }
+    });
+
+    // 添加选项到隐藏的select
+    this.options.forEach(option => {
+      const optionElement = document.createElement('option');
+      optionElement.value = option.value;
+      optionElement.textContent = option.text;
+      if (option.value === this.selectedValue) {
+        optionElement.selected = true;
+      }
+      this.hiddenSelect.appendChild(optionElement);
+    });
+
+    // 将隐藏的select插入到custom-select元素之后
+    this.parentNode.insertBefore(this.hiddenSelect, this.nextSibling);
+  }
+
+  render() {
+    this.ensureStyles();
+    this.innerHTML = `
+      <div class="custom-select-wrapper">
+        <div class="custom-select">
+          <div class="custom-select__trigger">
+            <span class="custom-select__value">${this.selectedText || this.getAttribute('placeholder') || '请选择'}</span>
+            <div class="custom-select__arrow">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none">
+                <path d="M13 1L7 7L1 0.999999" stroke="#616161" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="custom-select__options">
+            ${this.options.map(option => `
+              <div class="custom-select__option ${option.value === this.selectedValue ? 'active' : ''}" data-value="${option.value}">
+                <span>${option.text}</span>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  ensureStyles() {
+    // 检查样式是否已经添加
+    if (document.getElementById('custom-select-styles')) {
+      return;
+    }
+
+    const style = document.createElement('style');
+    style.id = 'custom-select-styles';
+    style.textContent = `
+      /* 自定义下拉框样式 */
+      .custom-select-wrapper {
+        position: relative;
+        width: 100%;
+      }
+      
+      .custom-select {
+        position: relative;
+        width: 100%;
+      }
+      
+      .custom-select__trigger {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 500;
+        color: #434341;
+        min-height: 44px;
+        margin-left: 8px;
+        text-decoration: underline;
+      }
+      
+      .custom-select__arrow {
+        margin-left: 11px;
+        transition: transform 0.3s ease;
+      }
+      
+      .custom-select.open .custom-select__arrow {
+        transform: rotate(180deg);
+      }
+      
+      .custom-select__options {
+        position: absolute;
+        top: 100%;
+        left: auto;
+        right: 0;
+        background: white;
+        border-radius: 4px;
+        box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.10);
+        z-index: 1000;
+        display: none;
+        overflow: hidden;
+        overflow-y: auto;
+        max-height: 500px;
+        min-width: 200px;
+        border: 1px solid #D5D5D5;
+        padding: 6px;
+        margin-top: 4px;
+      }
+      
+      .custom-select.open .custom-select__options {
+        display: block;
+      }
+      
+      .custom-select__option {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 9px;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 500;
+        color: #434341;
+        transition: background-color 0.2s ease;
+        border-radius: 4px;
+        margin-bottom: 9px;
+      }
+      
+      .custom-select__option:last-child {
+        border-bottom: none;
+      }
+      
+      .custom-select__option:hover {
+        background-color: #F8F8F8;
+      }
+      
+      .custom-select__option.active {
+        background-color: #E6F2F2;
+        color: #537075;
+      }
+      
+      .custom-select__option .check-icon {
+        width: 16px;
+        height: 16px;
+        color: #537075;
+        opacity: 0;
+        transition: opacity 0.2s ease;
+      }
+      
+      .custom-select__option.active .check-icon {
+        opacity: 1;
+      }
+    `;
+    
+    document.head.appendChild(style);
+  }
+
+  setupEventListeners() {
+    const customSelect = this.querySelector('.custom-select');
+    const trigger = this.querySelector('.custom-select__trigger');
+    const options = this.querySelectorAll('.custom-select__option');
+    const valueSpan = this.querySelector('.custom-select__value');
+
+    // 点击触发器打开/关闭下拉框
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      customSelect.classList.toggle('open');
+    });
+
+    // 点击选项
+    options.forEach(option => {
+      option.addEventListener('click', () => {
+        const value = option.getAttribute('data-value');
+        const text = option.querySelector('span').textContent;
+
+        // 更新显示的值
+        valueSpan.textContent = text;
+
+        // 更新active状态
+        options.forEach(opt => opt.classList.remove('active'));
+        option.classList.add('active');
+
+        // 更新外部DOM中的隐藏select
+        this.hiddenSelect.value = value;
+
+        // 更新内部状态
+        this.selectedValue = value;
+        this.selectedText = text;
+
+        // 关闭下拉框
+        customSelect.classList.remove('open');
+
+        // 触发外部DOM中隐藏select的原生change事件
+        const changeEvent = new Event('change', { bubbles: true });
+        this.hiddenSelect.dispatchEvent(changeEvent);
+        
+        // 触发input事件（用于form提交）
+        const inputEvent = new Event('input', { bubbles: true });
+        this.hiddenSelect.dispatchEvent(inputEvent);
+
+        // 触发自定义change事件
+        this.dispatchEvent(new CustomEvent('change', {
+          detail: { value, text },
+          bubbles: true
+        }));
+      });
+    });
+
+    // 点击外部关闭下拉框
+    document.addEventListener('click', () => {
+      customSelect.classList.remove('open');
+    });
+
+    // 防止下拉框内部点击事件冒泡
+    customSelect.addEventListener('click', (e) => {
+      e.stopPropagation();
+    });
+  }
+
+  // 公共方法
+  getValue() {
+    return this.selectedValue;
+  }
+
+  setValue(value) {
+    const option = this.options.find(opt => opt.value === value);
+    if (option) {
+      this.selectedValue = value;
+      this.selectedText = option.text;
+      this.setAttribute('value', value);
+      
+      // 更新外部DOM中的隐藏select
+      if (this.hiddenSelect) {
+        this.hiddenSelect.value = value;
+      }
+      
+      this.render();
+      this.setupEventListeners();
+    }
+  }
+
+  getOptions() {
+    return this.options;
+  }
+
+  setOptions(options) {
+    this.options = options;
+    this.setAttribute('options', JSON.stringify(options));
+    this.render();
+    this.setupEventListeners();
+  }
+
+  disconnectedCallback() {
+    // 清理外部DOM中的隐藏select
+    if (this.hiddenSelect && this.hiddenSelect.parentNode) {
+      this.hiddenSelect.parentNode.removeChild(this.hiddenSelect);
+    }
   }
 }
 
-customElements.define("collection-filter", CollectionFilter);
+customElements.define('custom-select', CustomSelect);
+
+class ScrollToTop extends HTMLElement {
+  constructor() {
+    super();
+    this.addEventListener('click', this.scrollToTop.bind(this));
+    window.addEventListener('scroll', this.toggleVisibility.bind(this));
+  }
+  
+  scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  toggleVisibility() {
+    if (window.scrollY > 300) {
+      this.classList.add('visible');
+    }else {
+      this.classList.remove('visible');
+    }
+  }
+}
+
+customElements.define('scroll-to-top', ScrollToTop);
+
+class WywModal extends HTMLElement {
+  constructor() {
+    super();
+    this.init();
+  }
+
+  init() {
+    this.closeButton = this.querySelector('.wyw-modal__close');
+    this.overlay = this.querySelector('.wyw-modal__overlay');
+    this.closeButton ? this.closeButton.addEventListener('click', this.close.bind(this)) : null;
+    this.overlay ? this.overlay.addEventListener('click', this.close.bind(this)) : null;
+  }
+
+  open() {
+    this.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  close() {
+    this.classList.remove('open');
+    document.body.style.overflow = 'auto';
+  }
+
+  connectedCallback() {
+    this.init()
+    
+  }
+}
+
+customElements.define('wyw-modal', WywModal);
+
+class WywModalOpener extends HTMLElement {
+  constructor() {
+    super();
+    this.button = this.querySelector('[data-modal-open]');
+    this.button.addEventListener('click', this.onClick.bind(this));
+    this.modalContent = this.querySelector('.wyw-modal-content');
+  }
+
+  onClick(event) {
+    event.preventDefault();
+    const modal = document.querySelector(this.button.getAttribute('data-modal'));
+    console.log('modal', modal, this);
+    if (modal) {
+      modal.open();
+    } else {
+      // create modal
+      const modalId = this.button.getAttribute('data-modal').replace('#', '');
+      let modal = document.createElement('wyw-modal');
+      modal.id = modalId;
+      modal.classList.add('wyw-modal');
+      modal.innerHTML = `
+        <div class="wyw-modal__overlay"></div>
+        <button class="wyw-modal__close" aria-label="Close modal">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M1 1L15 15M15 1L1 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="wyw-modal__content">
+          <div class="wyw-modal__body"></div>
+        `;
+      document.body.appendChild(modal);
+      modal.querySelector('.wyw-modal__body').innerHTML = this.modalContent.innerHTML;
+      setTimeout(() => {
+        modal.open();
+      }, 200);
+    }
+  }
+}
+customElements.define('wyw-modal-opener', WywModalOpener);
+
+
+class RecentlyViewedProducts extends HTMLElement {
+  static version = '1.0.2';
+
+  constructor() {
+    super();
+    this.recentlyViewedProducts = [];
+    this.localStorageKey = this.dataset.localStorageKey || '__recently_viewed_products__';
+  }
+
+  connectedCallback() {
+    const storedVersion = localStorage.getItem('__recently_viewed_products_version__');
+    if (storedVersion !== RecentlyViewedProducts.version) {
+      localStorage.removeItem(this.localStorageKey);
+      localStorage.setItem('__recently_viewed_products_version__', RecentlyViewedProducts.version);
+    }
+    this.loadRecentlyViewedProducts();
+  }
+
+  loadRecentlyViewedProducts() {
+    const storedProducts = JSON.parse(localStorage.getItem(this.localStorageKey)) || [];
+    this.recentlyViewedProducts = storedProducts;
+    this.renderProducts();
+  }
+
+  renderProducts() {
+    const container = this.querySelector('.recently-viewed-products .swiper-wrapper');
+    if (!container) return;
+
+    container.innerHTML = '';
+
+    const productTemplate = this.querySelector('template.recently-viewed--item-template');
+    if (!productTemplate) return;
+
+    if (this.recentlyViewedProducts.length === 0) {
+      // hide the section if no products
+      this.closest('.shopify-section').style.display = 'none';
+      return
+    }
+    this.recentlyViewedProducts.forEach(product => {
+        const productElement = productTemplate.content.cloneNode(true);
+        const productLink = `/products/${product.handle}`;
+
+        const hoverImage = productElement.querySelector('.more-in-collection__image--hover');
+        if (hoverImage) {
+          if (product.hoverImage) {
+            hoverImage.src = product.hoverImage + '&width=400';
+          } else {
+            hoverImage.remove();
+          }
+        }
+
+        const productFormDom = productElement.querySelector('product-form')
+        if (productFormDom) {
+          if (product.variantId && product.id && productFormDom.querySelector('input[name="id"]') && productFormDom.querySelector('input[name="product-id"]')) {
+            productFormDom.querySelector('input[name="id"]').value = product.variantId;
+            productFormDom.querySelector('input[name="product-id"]').value = product.id;
+          } else {
+            productFormDom.remove();
+          }
+        }
+
+        const quickViewDom = productElement.querySelector('quick-view');
+        if (quickViewDom) {
+          quickViewDom.setAttribute('data-product-url', productLink);
+        }
+
+        const currentStoreCode = getCookie('mor_store_code');
+        const priceDom = productElement.querySelector('.more-in-collection__price')
+        if (priceDom) {
+          if (currentStoreCode && product.storePrice) {
+            const priceInfo = product.storePrice[currentStoreCode]
+
+            if (priceInfo) {
+              const { webPrice, regionPrice, mapPrice, onSale } = priceInfo;
+              let priceToDisplay = ''
+              if (mapPrice > webPrice) {
+                  priceToDisplay = `<span data-store-price-value="">See Price in Cart</span>`;
+              } else if (onSale && webPrice < regionPrice) {
+                  priceToDisplay = `<span data-store-price-value="">$${webPrice} </span><span data-store-original-price-value="">$${regionPrice}</span>`;
+              } else if (onSale && webPrice >= regionPrice) {
+                  priceToDisplay = `<span data-store-price-value="">$${webPrice}</span>`;
+              } else {
+                  priceToDisplay = `<span data-store-price-value="">$${webPrice}</span>`;
+              }
+
+              priceDom.innerHTML = priceToDisplay
+            } else {
+              priceDom.remove()
+            }
+          } else {
+            priceDom.remove()
+          }
+        }
+
+        const quickLookDom = productElement.querySelector('.more-in-collection__quicklook')
+        if (quickLookDom) {
+          productElement.querySelector('.more-in-collection__quicklook').href = productLink;
+        }
+
+        productElement.querySelector('product-collect').setAttribute('product-handle', product.handle);
+        productElement.querySelector('.more-in-collection__title-link').innerHTML = product.title;
+        productElement.querySelector('.more-in-collection__image-wrapper img').src = product.image + '&width=400';
+        productElement.querySelector('product-collect').setAttribute('product-id', product.id);
+        productElement.querySelector('.more-in-collection__title-link').href = productLink;
+        productElement.querySelector('.more-in-collection__link').href = productLink;
+
+        container.appendChild(productElement);
+    });
+  }
+}
+
+customElements.define('recently-viewed-products', RecentlyViewedProducts);
+
+class StorePrice extends HTMLElement {
+  constructor() {
+    super();
+    this.defaultProductPrice = ''
+    this.storesPrice = {};
+  }
+
+  connectedCallback() {
+    const storesPriceDom = this.querySelector('script[data-store-price]');
+    this.defaultProductPrice = this.dataset.defaultPrice || ''
+    if (!storesPriceDom) return
+
+    const storesPriceString = storesPriceDom.textContent;
+    // console.log('storesPriceString', storesPriceString)
+    try {
+      this.storesPrice = JSON.parse(storesPriceString);
+    } catch (e) {
+      this.storesPrice = {};
+    }
+
+    this.getCurrentStoreCode()
+    // console.log('this.currentStoreCode', this.currentStoreCode)
+    this.renderPrice();
+    this.bindCustomAfterpayEvent()
+  }
+
+  bindCustomAfterpayEvent() {
+    const customAfterpayDom = this.querySelector('.custom-after-pay')
+    if (customAfterpayDom) {
+      customAfterpayDom.addEventListener('click', () => {
+        const afterpayModalDom = document.querySelector('custom-afterpay-modal')
+        if (afterpayModalDom) afterpayModalDom.open()
+      })
+    }
+  }
+
+  formatPrice(value) {
+    if (!value) return '';
+    
+    let _price = value.toString().replaceAll(',', '');
+    const moneyFormat = this.dataset.moneyFormat || '${{amount}}';
+
+    return moneyFormat.replace('{{amount}}', _price);
+  }
+
+  getFinalAndComparedPrice (currentStorePrice) {
+    const res = {
+      finalPrice: this.formatPrice(this.defaultProductPrice),
+      comparedPrice: ''
+    };
+
+    if (currentStorePrice) {
+      if (currentStorePrice.onSale === 'Y') {
+        res.finalPrice = this.formatPrice(currentStorePrice.webPrice);
+        res.comparedPrice = this.formatPrice(currentStorePrice.regionPrice);
+      } else {
+        res.finalPrice = this.formatPrice(currentStorePrice.regionPrice);
+      }
+    }
+
+    return res;
+  }
+
+  renderPrice() {
+    const priceDom = this.querySelector('[data-store-price-value]');
+    const comparePriceDom = this.querySelector('[data-store-original-price-value]');
+    let afterPayDom = this.querySelector('square-placement');
+    const customAfterpayDom = this.querySelector('.custom-after-pay')
+
+    const productInfo = this.closest('product-info');
+    if (productInfo) {
+      afterPayDom = productInfo.querySelector('square-placement');
+    }
+    const currentStorePrice = this.storesPrice[this.currentStoreCode];
+    const mapPrice = currentStorePrice?.mapPrice;
+    const webPrice = currentStorePrice?.webPrice;
+    const regionPrice = currentStorePrice?.regionPrice;
+    let finalPrice = regionPrice;
+    let comparedPrice = ''
+
+    if (mapPrice && mapPrice > Number(webPrice)) {
+      finalPrice = 'See price in cart'
+    } else {
+      const res = this.getFinalAndComparedPrice(currentStorePrice)
+      finalPrice = res.finalPrice
+      comparedPrice = res.comparedPrice
+    }
+
+    priceDom ? priceDom.textContent = finalPrice : null;
+    comparePriceDom ? comparePriceDom.textContent = comparedPrice : null;
+    if (afterPayDom && finalPrice !== 'See price in cart') {
+      afterPayDom.setAttribute('data-amount', finalPrice.replaceAll(',', '').replace(/[^\d.]/g, ''));
+    }
+    if (customAfterpayDom) {
+      if (finalPrice === 'See price in cart') {
+        customAfterpayDom.style.display = 'none';
+      } else {
+        const afterpayAmountString = finalPrice.replaceAll(',', '').replace(/[^\d.]/g, '');
+        const afterpayAmount = Math.floor(Number(afterpayAmountString) / 22.33 * 100) / 100;
+        customAfterpayDom.querySelector('.price-value').textContent = afterpayAmount;
+      }
+    }
+  }
+
+  getCurrentStoreCode() {
+    const storeCode = this.getCookie('mor_store_code')
+
+    if (!storeCode) return null;
+    this.currentStoreCode = storeCode;
+  }
+
+  getCookie(name) {
+    const nameEQ = name + "=";
+    const ca = document.cookie.split(';');
+    for (let i = 0; i < ca.length; i++) {
+      let c = ca[i];
+      while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+      if (c.indexOf(nameEQ) === 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
+    }
+    return null;
+  }
+}
+
+customElements.define('store-price', StorePrice);
+
+class CustomAfterPayModal extends HTMLElement {
+    constructor() {
+      super();
+      this.closeBtn = this.querySelector('.afterpay-close-button');
+      this.overlaybg = this.querySelector('.modal-overlay');
+    }
+
+    open() {
+        this.classList.add('active');
+      }
+
+      close() {
+        this.classList.remove('active');
+      }
+
+    connectedCallback() {
+      if (this.closeBtn) {
+        this.closeBtn.addEventListener('click', this.close.bind(this));
+      }
+      
+      if (this.overlaybg) {
+        this.overlaybg.addEventListener('click', this.close.bind(this));
+      }
+    }
+  }
+
+customElements.define('custom-afterpay-modal', CustomAfterPayModal);

@@ -1,0 +1,194 @@
+<div class="{{ section.id }} padding-top-{{ section.settings.padding_top }} padding-bottom-{{ section.settings.padding_bottom }} padding-top-m-{{ section.settings.padding_top_m }} padding-bottom-m-{{ section.settings.padding_bottom_m }}">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+    <div class="explore-container">
+      <div class="explore-wrapper">
+        {% for block in section.blocks %}
+          <div class="explore-item">
+            <div class="explore-inner">
+              <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                {% if block.settings.image != blank %}
+                  <img src="{{ block.settings.image | image_url: width: 748 }}" alt="{{ block.settings.title }}" width="374" height="{{ 374 | divided_by: block.settings.image.aspect_ratio }}">
+                {% endif %}
+              </div>
+              {% if block.settings.title != blank %}
+                <div class="widget-explore__link--wrapper">
+                  <a href="{{ block.settings.url }}" class="title full-link" style="font-weight: {{ block.settings.title_font_weight }}">{{ block.settings.title }}</a>
+                </div>
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% stylesheet 'scss' %}
+  .collection-widget-explore {
+    &:last-of-type {
+      margin-bottom: 100px;
+    }
+    & + .image-with-text-wyw {
+      padding-top: 0;
+    }
+
+    .widget-explore__link--wrapper {
+      text-align: center;
+      padding: 22px 0;
+    }
+
+    .explore-wrapper{
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 27.2px;
+      img {
+        border-radius: 4px;
+      }
+    }
+
+    .explore-item{
+      position: relative;
+      text-align: center;
+    }
+    .skeleton-image {
+      aspect-ratio: 1;
+      padding-top: 100%;
+    }
+    .title{
+      display: inline-block;
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0;
+      line-height: 1.4;
+      text-decoration: none;
+      color: #434341;
+      border-bottom: 1px solid #434341;
+
+      &:hover{
+        color: var(--main-color);
+        border-bottom-color: var(--main-color);
+      }
+    }
+  }
+
+  @media screen and (max-width: 1280px) {
+    .collection-widget-explore .explore-wrapper{
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 27.2px;
+    }
+  }
+
+  @media screen and (max-width: 751px) {
+    .collection-widget-explore {
+      .explore-wrapper{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+      .widget-explore__link--wrapper {
+        text-align: left;
+        padding-left: 18px;
+      }
+    }
+  }
+
+  @media screen and (min-width: 1920px) {
+    .collection-widget-explore {
+
+      .widget-explore__link--wrapper {
+        padding: 22px 18px;
+      }
+    }
+  }
+
+{% endstylesheet %}
+{% schema %}
+  {
+    "name": "CollectionMore Explore",
+    "class": "collection-widget-explore section",
+    "settings": [
+      { 
+        "type": "text", 
+        "id": "heading", 
+        "label": "Heading",
+        "default": "MORE EXPLORE BY CATEGORY"
+      },
+      {
+        "type": "range",
+        "id": "padding_top",
+        "label": "Padding Top",
+        "default": 0,
+        "min": 0,
+        "max": 200,
+        "step": 10,
+      },
+      {
+        "type": "range",
+        "id": "padding_bottom",
+        "label": "Padding Bottom",
+        "default": 0,
+        "min": 0,
+        "max": 200,
+        "step": 10,
+      },
+      {
+        "type": "range",
+        "id": "padding_top_m",
+        "label": "Padding Top Mobile",
+        "default": 0,
+        "min": 0,
+        "max": 200,
+        "step": 10,
+      },
+      {
+        "type": "range",
+        "id": "padding_bottom_m",
+        "label": "Padding Bottom Mobile",
+        "default": 0,
+        "min": 0,
+        "max": 200,
+        "step": 10,
+      }
+    ],
+    "blocks": [
+      { 
+        "type": "item", 
+        "name": "Item",
+        "limit": 6,
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "textarea",
+            "id": "title",
+            "label": "Title",
+            "default": "Living Room"
+          },
+          {
+            "type": "url",
+            "id": "url",
+            "label": "URL"
+          },
+          {
+            "type": "range",
+            "id": "title_font_weight",
+            "label": "Title font weight",
+            "default": 600,
+            "min": 400,
+            "max": 700,
+            "step": 100,
+          }
+        ]
+      }
+    ],
+    "presets": [
+      { "name": "CollectionMore Explore" }
+    ]
+  }
+{% endschema %}

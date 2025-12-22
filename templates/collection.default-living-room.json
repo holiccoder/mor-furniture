@@ -1,0 +1,1361 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "widget_breadcrumb_hLDm3K": {
+      "type": "widget-breadcrumb",
+      "name": "Breadcrumbs",
+      "settings": {
+        "text": "Breadcrumbs",
+        "background_color": "#f5f5f5",
+        "margin_inline": 70
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection_customized_product_pUC8r6": {
+      "type": "collection-customized-product",
+      "blocks": {
+        "text_wqTCFA": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_6pUMcT": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_ygqzYy": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_E4yMmN": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_CJ9rDW": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_GCY9Lg": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_CUwcKd": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "text_wqTCFA",
+        "title_6pUMcT",
+        "price_ygqzYy",
+        "variant_picker_E4yMmN",
+        "quantity_selector_CJ9rDW",
+        "buy_buttons_GCY9Lg",
+        "share_CUwcKd"
+      ],
+      "disabled": true,
+      "name": "Customized product",
+      "settings": {
+        "product": "",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "main_collection_product_grid_new1_yhAcpX": {
+      "type": "main-collection-product-grid_new1",
+      "disabled": true,
+      "name": "Intermediate Collection",
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "newsletter_YY9XPQ": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_nXhjqY": {
+          "type": "heading",
+          "settings": {
+            "heading": "Subscribe to our emails",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_FVb3GX": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+          }
+        },
+        "email_form_cCQQUC": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_nXhjqY",
+        "paragraph_FVb3GX",
+        "email_form_cCQQUC"
+      ],
+      "disabled": true,
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "collection_banner_gTdtHy": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_CdHcjk": {
+          "type": "heading",
+          "settings": {
+            "heading": "Living Room",
+            "heading_size": 58,
+            "mobile_heading_size": 46
+          }
+        },
+        "subtitle_QezajN": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "Step into your living room, where comfort meets style.",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 16,
+            "max_width": 1000,
+            "mobile_max_width": 1000,
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "heading_CdHcjk",
+        "subtitle_QezajN"
+      ],
+      "name": "Living Room Banner",
+      "settings": {
+        "full_width": true,
+        "image": "shopify://shop_images/livingroom_collectionbanner_desktop.jpg",
+        "image_mobile": "shopify://shop_images/LivingRoom_CollectionBanner_Mobile.jpg",
+        "pc_height": 465,
+        "mobile_height": 300,
+        "show_overlay": true,
+        "background_color": ""
+      }
+    },
+    "collection_category_4EwbFt": {
+      "type": "collection-category",
+      "blocks": {
+        "category_F4zWXT": {
+          "type": "category",
+          "name": "Sofas & Couches",
+          "settings": {
+            "title": "Sofas & Couches",
+            "image": "shopify://shop_images/Stonemeade_Sofa_in_Nutmeg_Frontv10.jpg",
+            "url": "shopify://collections/sofa-couches"
+          }
+        },
+        "category_9L3YDY": {
+          "type": "category",
+          "name": "Loveseats",
+          "settings": {
+            "title": "Loveseats",
+            "image": "shopify://shop_images/Martina_2_Power_Loveseat_in_Dark_Brown_Angled_LivingRoom.png",
+            "url": "shopify://collections/loveseat"
+          }
+        },
+        "category_FQVLab": {
+          "type": "category",
+          "name": "Sectional Couches and Sofas",
+          "settings": {
+            "title": "Sectional Couches and Sofas",
+            "image": "shopify://shop_images/Ashfield_Tux_Sofa_Chaise_Sectional_in_Ashfield_Granite_Right_Facing_Front_LivingRoom.png",
+            "url": "shopify://collections/sectional-sofas-couches"
+          }
+        },
+        "category_WY8Vht": {
+          "type": "category",
+          "name": "Sleeper Sofas",
+          "settings": {
+            "title": "Sleeper Sofas & Futons",
+            "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
+            "url": "shopify://collections/sleeper-sofas"
+          }
+        },
+        "category_qhGhR7": {
+          "type": "category",
+          "name": "Living Room Sets",
+          "disabled": true,
+          "settings": {
+            "title": "Living Room Sets",
+            "image": "shopify://shop_images/Waitsfield_Full_Pullout_Sofa_Chaise_in_Gray_Right_Facing_Front_Livingroom.png",
+            "url": "shopify://collections/living-room-sets"
+          }
+        },
+        "category_GrFyKx": {
+          "type": "category",
+          "name": "Reclining Furniture",
+          "settings": {
+            "title": "Reclining Sofas",
+            "image": "shopify://shop_images/Boyington_2_Power_Console_Loveseat_in_Gray_Detailed_Open_v30_f6771f7d-b386-4b60-95f5-997f369f73db.jpg",
+            "url": "shopify://collections/reclining-sofa"
+          }
+        },
+        "category_byPp93": {
+          "type": "category",
+          "name": "Recliners",
+          "settings": {
+            "title": "Recliners & Lift Chairs",
+            "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
+            "url": "shopify://collections/recliner-lift-chairs"
+          }
+        },
+        "category_xdPzpG": {
+          "type": "category",
+          "name": "Ottomans",
+          "settings": {
+            "title": "Ottomans",
+            "image": "shopify://shop_images/York_Ottoman_in_York_Chestnut_Angle_LivingRoom.png",
+            "url": "shopify://collections/ottomans"
+          }
+        },
+        "category_XhMLUJ": {
+          "type": "category",
+          "name": "Chair and Accent Chairs",
+          "settings": {
+            "title": "Accent Chairs",
+            "image": "shopify://shop_images/Jersonlow_chair_green_angle_livingroom.png",
+            "url": "shopify://collections/chair"
+          }
+        },
+        "category_xjCyVC": {
+          "type": "category",
+          "name": "Coffee Tables",
+          "settings": {
+            "title": "Coffee Tables",
+            "image": "shopify://shop_images/Icon_Round_Coffee_Table_in_White_Front.jpg",
+            "url": "shopify://collections/coffee-tables-1"
+          }
+        },
+        "category_UrRJRt": {
+          "type": "category",
+          "name": "End & Side Tables",
+          "settings": {
+            "title": "End & Side Tables",
+            "image": "shopify://shop_images/Rencott_End_Table_in_Light_Brown_Angle.jpg",
+            "url": "shopify://collections/end-side-tables"
+          }
+        },
+        "category_qmckBM": {
+          "type": "category",
+          "name": "TV Stands & Media Storage",
+          "settings": {
+            "title": "TV Stands & Media Storage",
+            "image": "shopify://shop_images/375-60-front.jpg",
+            "url": "shopify://collections/tv-stands-media-storage"
+          }
+        },
+        "category_yG6TzV": {
+          "type": "category",
+          "name": "Accent Cabinets",
+          "settings": {
+            "title": "Accent Cabinets",
+            "image": "shopify://shop_images/Astral_3_Door_Accent_Cabinet_in_Natural_Angled_35418033-8c41-48fe-b910-89374f1625eb.jpg",
+            "url": "shopify://collections/accent-cabinets"
+          }
+        }
+      },
+      "block_order": [
+        "category_F4zWXT",
+        "category_9L3YDY",
+        "category_FQVLab",
+        "category_WY8Vht",
+        "category_qhGhR7",
+        "category_GrFyKx",
+        "category_byPp93",
+        "category_xdPzpG",
+        "category_XhMLUJ",
+        "category_xjCyVC",
+        "category_UrRJRt",
+        "category_qmckBM",
+        "category_yG6TzV"
+      ],
+      "name": "Shop by Living Room Category",
+      "settings": {
+        "title": "Shop by Category",
+        "content_align": "left",
+        "mobile_per_slide": 2
+      }
+    },
+    "collection_image_with_text_FzXTbK": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_3qPpYK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Style That Can Handle Anything",
+            "heading_size": "h1"
+          }
+        },
+        "text_reJA3m": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From pets to parties Crypton fabric keeps your furniture looking fresh and flawless with stain resistant, odor resistant and easy to clean surfaces. </p>",
+            "text_style": "body"
+          }
+        },
+        "button_nJGNiK": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Crypton",
+            "button_link": "shopify://collections/crypton-fabric",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_3qPpYK",
+        "text_reJA3m",
+        "button_nJGNiK"
+      ],
+      "name": "Shop Crypton ",
+      "settings": {
+        "full_width": false,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/P3520153_d.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_bottom",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "collection_widget_more_explore1_btDyFU": {
+      "type": "collection-widget-more-explore1",
+      "blocks": {
+        "item_4ezdWn": {
+          "type": "item",
+          "name": "Sofas",
+          "settings": {
+            "image": "shopify://shop_images/collection_sofa.jpg",
+            "title": "Sofas & Couches",
+            "url": "shopify://collections/sofa-couches",
+            "title_font_weight": 600
+          }
+        },
+        "item_VfHKGX": {
+          "type": "item",
+          "name": "Coffee & End Tables",
+          "settings": {
+            "image": "shopify://shop_images/collection_table.jpg",
+            "title": "Coffee Tables",
+            "url": "shopify://collections/coffee-tables-1",
+            "title_font_weight": 600
+          }
+        },
+        "item_aiBD3Y": {
+          "type": "item",
+          "name": "Lighting & Decor",
+          "settings": {
+            "image": "shopify://shop_images/collection_lamp.jpg",
+            "title": "Lighting & Decor",
+            "url": "shopify://collections/living-room-decor",
+            "title_font_weight": 600
+          }
+        },
+        "item_azganb": {
+          "type": "item",
+          "name": "Sleeper Sofas",
+          "settings": {
+            "image": "shopify://shop_images/collection_sleeper.jpg",
+            "title": "Sleeper Sofas",
+            "url": "shopify://collections/sleeper-sofas",
+            "title_font_weight": 600
+          }
+        },
+        "item_ExCkiU": {
+          "type": "item",
+          "name": "Sectionals",
+          "settings": {
+            "image": "shopify://shop_images/collection_sectionals.jpg",
+            "title": "Sectionals",
+            "url": "shopify://collections/sectional-sofas",
+            "title_font_weight": 600
+          }
+        },
+        "item_LkcwMb": {
+          "type": "item",
+          "name": "Sofa & Loveseat Sets",
+          "settings": {
+            "image": "shopify://shop_images/collection_sofa_loveseat.jpg",
+            "title": "Sofa & Loveseat Sets",
+            "url": "shopify://collections/sofa-loveseat-sets",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_4ezdWn",
+        "item_VfHKGX",
+        "item_aiBD3Y",
+        "item_azganb",
+        "item_ExCkiU",
+        "item_LkcwMb"
+      ],
+      "name": "Shop Your Perfect Living Room",
+      "settings": {
+        "heading": "Shop Your Perfect Living Room"
+      }
+    },
+    "collection_product_gallery_Ji79GT": {
+      "type": "collection-product-gallery",
+      "name": "Shop Best Sellers",
+      "settings": {
+        "title": "Shop Best Sellers",
+        "show_shop_all": true,
+        "shop_all_url": "shopify://collections/living-room-best-sellers",
+        "custom_collection": "living-room"
+      }
+    },
+    "collection_banner_bBhmFC": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_KxQ6U6": {
+          "type": "heading",
+          "settings": {
+            "heading": "More Than Just a Sofa",
+            "heading_size": 58,
+            "mobile_heading_size": 46
+          }
+        },
+        "subtitle_Vcmex4": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "From built-in fridges to wireless charging and immersive sound, everything you need is right at your fingertips.",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 16,
+            "max_width": 1000,
+            "mobile_max_width": 1000,
+            "text_color": "#ffffff"
+          }
+        },
+        "button_GBKHBA": {
+          "type": "button",
+          "settings": {
+            "button_text": "Shop Sofas with Features",
+            "button_link": "shopify://collections/sofas-with-features"
+          }
+        }
+      },
+      "block_order": [
+        "heading_KxQ6U6",
+        "subtitle_Vcmex4",
+        "button_GBKHBA"
+      ],
+      "name": "More Than Just a Sofa",
+      "settings": {
+        "full_width": false,
+        "image": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
+        "image_mobile": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
+        "pc_height": 320,
+        "mobile_height": 540,
+        "show_overlay": false,
+        "background_color": "#35454e"
+      }
+    },
+    "collection_card_cwaPUA": {
+      "type": "collection-card",
+      "blocks": {
+        "card_ecYEax": {
+          "type": "card",
+          "name": "Immersive Sound",
+          "settings": {
+            "image": "shopify://shop_images/immersivesound_livingroom_1.jpg",
+            "title": "Immersive Sound",
+            "description": "Feel the sound all around you with integrated audio that transforms how you relax and listen."
+          }
+        },
+        "card_9KTnD8": {
+          "type": "card",
+          "name": "Cup Holders",
+          "settings": {
+            "image": "shopify://shop_images/additionalfeatures_livingroom_1.jpg",
+            "title": "Cup Holders",
+            "description": "Keep your drinks secure while you relax or entertain"
+          }
+        },
+        "card_dCmMCe": {
+          "type": "card",
+          "name": "Wireless Charging",
+          "settings": {
+            "image": "shopify://shop_images/features_livingroom_1.jpg",
+            "title": "Wireless Charging",
+            "description": "Power up your devices effortlessly, right from your furniture"
+          }
+        }
+      },
+      "block_order": [
+        "card_ecYEax",
+        "card_9KTnD8",
+        "card_dCmMCe"
+      ],
+      "name": "Sofa Features",
+      "settings": {}
+    },
+    "collection_column_MqcnBq": {
+      "type": "collection-column",
+      "blocks": {
+        "column_b9ymbF": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Shop Immersive Sound",
+            "url": ""
+          }
+        },
+        "column_tRxUpW": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Shop Cup Holders",
+            "url": ""
+          }
+        },
+        "column_UrAwXx": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Shop Wireless Charging",
+            "url": ""
+          }
+        },
+        "column_BMaCPd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Shop All Features",
+            "url": ""
+          }
+        },
+        "column_mcarTq": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Shop All Modulars",
+            "url": "shopify://collections/2607-living-room"
+          }
+        }
+      },
+      "block_order": [
+        "column_b9ymbF",
+        "column_tRxUpW",
+        "column_UrAwXx",
+        "column_BMaCPd",
+        "column_mcarTq"
+      ],
+      "disabled": true,
+      "name": "Collection Column",
+      "settings": {
+        "column_per_row": 4
+      }
+    },
+    "collection_image_with_text_RgLyUQ": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_xdKVJe": {
+          "type": "heading",
+          "settings": {
+            "heading": "Luxurious Leather",
+            "heading_size": "h1"
+          }
+        },
+        "text_eJBbUT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Discover the unmistakable stye and superior durability of leather</p>",
+            "text_style": "body"
+          }
+        },
+        "button_K6LFkQ": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Leather",
+            "button_link": "shopify://collections/2607-living-room",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_xdKVJe",
+        "text_eJBbUT",
+        "button_K6LFkQ"
+      ],
+      "disabled": true,
+      "name": "CollectionImageWithText",
+      "settings": {
+        "full_width": false,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Lantana_2pwr_Sofa_Cnsl_Love_Brown_Styled_706ab9bd-2708-4077-a832-0c989dcf4418.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "layout_mobile": "image_bottom",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "collection_limited_sale_B8X3Kk": {
+      "type": "collection-limited-sale",
+      "blocks": {
+        "item_GdN8rV": {
+          "type": "item",
+          "name": "Transitional",
+          "settings": {
+            "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
+            "title": "Transitional",
+            "url": "shopify://collections/transitional-style",
+            "label_text": ""
+          }
+        },
+        "item_HaPmJW": {
+          "type": "item",
+          "name": "Modern Farmhouse",
+          "settings": {
+            "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
+            "title": "Modern Farmhouse",
+            "url": "shopify://collections/modern-farmhouse",
+            "label_text": ""
+          }
+        },
+        "item_WNkf6n": {
+          "type": "item",
+          "name": "Traditional",
+          "settings": {
+            "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
+            "title": "Traditional",
+            "url": "shopify://collections/traditional",
+            "label_text": ""
+          }
+        },
+        "item_bTJLNq": {
+          "type": "item",
+          "name": "Casual",
+          "settings": {
+            "image": "shopify://shop_images/Casual.jpg",
+            "title": "Casual",
+            "url": "shopify://collections/casual",
+            "label_text": ""
+          }
+        },
+        "item_zG8zgU": {
+          "type": "item",
+          "name": "Glam",
+          "settings": {
+            "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
+            "title": "Glam",
+            "url": "shopify://collections/glam",
+            "label_text": ""
+          }
+        },
+        "item_MhRJYQ": {
+          "type": "item",
+          "name": "Contemporary",
+          "settings": {
+            "image": "shopify://shop_images/Comtemp_Homepage_Desktop.jpg",
+            "title": "Contemporary",
+            "url": "shopify://collections/contemporary",
+            "label_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_GdN8rV",
+        "item_HaPmJW",
+        "item_WNkf6n",
+        "item_bTJLNq",
+        "item_zG8zgU",
+        "item_MhRJYQ"
+      ],
+      "name": "More Options By Style",
+      "settings": {
+        "heading": "More Options By Style",
+        "button_text": "",
+        "button_url": "",
+        "color_scheme": ""
+      }
+    },
+    "collection_banner_UbJzyW": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_d9jx3T": {
+          "type": "heading",
+          "settings": {
+            "heading": "Recliners Made for Relaxation",
+            "heading_size": 42,
+            "mobile_heading_size": 28
+          }
+        },
+        "subtitle_xgNaRH": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "Discover the perfect balance of comfort, support, and style for every living space.",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 18,
+            "max_width": 450,
+            "mobile_max_width": 550,
+            "text_color": "#e5e5e5"
+          }
+        },
+        "button_KqgXwB": {
+          "type": "button",
+          "settings": {
+            "button_text": "Shop Recliners",
+            "button_link": "shopify://collections/recliners"
+          }
+        }
+      },
+      "block_order": [
+        "heading_d9jx3T",
+        "subtitle_xgNaRH",
+        "button_KqgXwB"
+      ],
+      "name": "Recliners Made for Relaxation",
+      "settings": {
+        "full_width": false,
+        "image": "shopify://shop_images/Boyington_2_Power_Sofa_in_Black_Styled_Angled_1.jpg",
+        "image_mobile": "shopify://shop_images/Boyington_2_Power_Sofa_in_Black_Styled_Angled_1.jpg",
+        "pc_height": 320,
+        "mobile_height": 540,
+        "show_overlay": true,
+        "background_color": "#35454e"
+      }
+    },
+    "collection_column_CdDNQ3": {
+      "type": "collection-column",
+      "blocks": {
+        "column_w3CWec": {
+          "type": "column",
+          "name": "Manual Reclining",
+          "settings": {
+            "image": "shopify://shop_images/Diamond_Recliner_in_Gray_Angled_LivingRoom.png",
+            "title": "Manual Reclining",
+            "url": "shopify://collections/manual-reclining"
+          }
+        },
+        "column_JTbiGt": {
+          "type": "column",
+          "name": "Power Reclining",
+          "settings": {
+            "image": "shopify://shop_images/Cortez_Power_Recliner_in_Dark_Brown_Angle_LivingRoom.png",
+            "title": "Power Reclining",
+            "url": "shopify://collections/power-reclining"
+          }
+        },
+        "column_F67p7f": {
+          "type": "column",
+          "name": "Lift Reclining",
+          "settings": {
+            "image": "shopify://shop_images/Hermes_Lift_Chair_in_Brown_Lift_LivingRoom.png",
+            "title": "Lift Reclining",
+            "url": "shopify://collections/lift-reclining"
+          }
+        },
+        "column_8BEPKj": {
+          "type": "column",
+          "name": "All Reclining Furniture",
+          "settings": {
+            "image": "shopify://shop_images/Echo_3_Power_Recliner_in_Ocean_Angle_LivingRoom.png",
+            "title": "All Reclining Furniture",
+            "url": "shopify://collections/reclining-furniture"
+          }
+        }
+      },
+      "block_order": [
+        "column_w3CWec",
+        "column_JTbiGt",
+        "column_F67p7f",
+        "column_8BEPKj"
+      ],
+      "name": "Recliners",
+      "settings": {
+        "column_per_row": 4
+      }
+    },
+    "collection_image_with_text_MrpWEz": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_93DmJr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Small Space Solutions",
+            "heading_size": "h1"
+          }
+        },
+        "text_zcCQdA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Elevate the coziness of your sanctuary with piecesthat complement your style and enhance your space.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_T6WyA4": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify://collections/2607-living-room",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_93DmJr",
+        "text_zcCQdA",
+        "button_T6WyA4"
+      ],
+      "disabled": true,
+      "name": "Shop by Catagory",
+      "settings": {
+        "full_width": false,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/0247c84e17fc64e9ccc6e7bdc1cb5999cd3de5a7.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_bottom",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "collection_small_card_AhTPBK": {
+      "type": "collection-small-card",
+      "blocks": {
+        "small_card_hYLHPn": {
+          "type": "small-card",
+          "settings": {
+            "image": "shopify://shop_images/8bed12eb96e3f60bfd6ef7019665c70b8ff77500.png",
+            "title": "TV Stands",
+            "url": ""
+          }
+        },
+        "small_card_BzLXpc": {
+          "type": "small-card",
+          "settings": {
+            "image": "shopify://shop_images/56542435cc6a08acef37cc055db15cf1b4535716.png",
+            "title": "Chairs",
+            "url": ""
+          }
+        },
+        "small_card_UYRVRy": {
+          "type": "small-card",
+          "settings": {
+            "image": "shopify://shop_images/41a0a7bbeb1a24ab85f21556b6c8e48429d498bc.png",
+            "title": "Tables",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "small_card_hYLHPn",
+        "small_card_BzLXpc",
+        "small_card_UYRVRy"
+      ],
+      "disabled": true,
+      "name": "Collection Small Card",
+      "settings": {}
+    },
+    "widget_limited_sale_4qg3Pd": {
+      "type": "widget-limited-sale",
+      "blocks": {
+        "item_FbjBfC": {
+          "type": "item",
+          "name": "Living Room",
+          "settings": {
+            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
+            "title": "Living Room",
+            "url": "shopify://collections/living-room",
+            "label_text": ""
+          }
+        },
+        "item_PWwW4E": {
+          "type": "item",
+          "name": "Bedroom",
+          "settings": {
+            "image": "shopify://shop_images/Bedroom_HomePage_Desktop.jpg",
+            "title": "Bedroom",
+            "url": "shopify://collections/bedroom",
+            "label_text": ""
+          }
+        },
+        "item_7TYedX": {
+          "type": "item",
+          "name": "Dining Room",
+          "settings": {
+            "image": "shopify://shop_images/DiningRoom_HomePage_Desktop.jpg",
+            "title": "Dining Room",
+            "url": "shopify://collections/dining-room",
+            "label_text": ""
+          }
+        },
+        "item_eCwt67": {
+          "type": "item",
+          "name": "Mattresses",
+          "settings": {
+            "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
+            "title": "Mattresses",
+            "url": "shopify://collections/mattresses",
+            "label_text": ""
+          }
+        },
+        "item_ymcUxG": {
+          "type": "item",
+          "name": "Reclining",
+          "settings": {
+            "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
+            "title": "Reclining",
+            "url": "shopify://collections/recliners",
+            "label_text": ""
+          }
+        },
+        "item_iiVAFP": {
+          "type": "item",
+          "name": "Outdoor",
+          "settings": {
+            "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
+            "title": "Outdoor",
+            "url": "shopify://collections/outdoor",
+            "label_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_FbjBfC",
+        "item_PWwW4E",
+        "item_7TYedX",
+        "item_eCwt67",
+        "item_ymcUxG",
+        "item_iiVAFP"
+      ],
+      "name": "More Options By Collection",
+      "settings": {
+        "heading": "More Options By Category",
+        "color_scheme": ""
+      }
+    },
+    "widget_more_links_NpcQxt": {
+      "type": "widget-more-links",
+      "blocks": {
+        "item_BcK8Ja": {
+          "type": "item",
+          "settings": {
+            "text": "Sofas",
+            "url": "shopify://collections/sofas"
+          }
+        },
+        "item_yyzAD8": {
+          "type": "item",
+          "settings": {
+            "text": "Recliners",
+            "url": "shopify://collections/recliners"
+          }
+        },
+        "item_jxkLHE": {
+          "type": "item",
+          "settings": {
+            "text": "Beds",
+            "url": "shopify://collections/beds"
+          }
+        },
+        "item_YbkMU4": {
+          "type": "item",
+          "settings": {
+            "text": "Nightstands",
+            "url": "shopify://collections/nightstands"
+          }
+        },
+        "item_dpTJcR": {
+          "type": "item",
+          "settings": {
+            "text": "Mattresses",
+            "url": "shopify://collections/twin-mattresses"
+          }
+        },
+        "item_Y6rCKY": {
+          "type": "item",
+          "settings": {
+            "text": "Pillows",
+            "url": "shopify://collections/pillows"
+          }
+        },
+        "item_XTQJgF": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Tables",
+            "url": "shopify://collections/dining-tables"
+          }
+        },
+        "item_HU3dzJ": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Chairs",
+            "url": "shopify://collections/dining-chairs"
+          }
+        },
+        "item_HDLDx3": {
+          "type": "item",
+          "settings": {
+            "text": "Consoles",
+            "url": "shopify://collections/media-consoles-hutches"
+          }
+        },
+        "item_xVNN6L": {
+          "type": "item",
+          "settings": {
+            "text": "Desks",
+            "url": "shopify://collections/desks-chairs-file-cabinets"
+          }
+        },
+        "item_fngkQT": {
+          "type": "item",
+          "settings": {
+            "text": "Lamps",
+            "url": "shopify://collections/lamps-lighting"
+          }
+        },
+        "item_mah776": {
+          "type": "item",
+          "settings": {
+            "text": "Rugs",
+            "url": "shopify://collections/rugs"
+          }
+        }
+      },
+      "block_order": [
+        "item_BcK8Ja",
+        "item_yyzAD8",
+        "item_jxkLHE",
+        "item_YbkMU4",
+        "item_dpTJcR",
+        "item_Y6rCKY",
+        "item_XTQJgF",
+        "item_HU3dzJ",
+        "item_HDLDx3",
+        "item_xVNN6L",
+        "item_fngkQT",
+        "item_mah776"
+      ],
+      "name": "More Furniture Links",
+      "settings": {
+        "heading": "More Furniture Links",
+        "button_text": "View More Furniture",
+        "button_url": "shopify://collections",
+        "link_position": "bottom"
+      }
+    },
+    "collection_widget_more_explore_BNKreW": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_W3cpMA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_4.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_rNPNQW": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_mxitLj": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_nCcYkp": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_PUJjMe": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_gt87hB": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_W3cpMA",
+        "item_rNPNQW",
+        "item_mxitLj",
+        "item_nCcYkp",
+        "item_PUJjMe",
+        "item_gt87hB"
+      ],
+      "disabled": true,
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "More Options By Style",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
+      }
+    },
+    "widget_content_7RtdFF": {
+      "type": "widget-content",
+      "blocks": {
+        "content_eNBT3h": {
+          "type": "content",
+          "settings": {
+            "title": "",
+            "body": "<p>Are you on the lookout for \"new and stylish living room furniture near me?\" Mor Furniture for Less, the West Coast's leading living room furniture store, is your destination. We offer a wide range of home decor and accent pieces for T.V. rooms, dens, and formal seating spaces. Our extensive collection of living room furniture is not only stylish but also diverse, with a variety of styles, colors, and fabrics to cater to every taste and preference, making your furniture shopping experience exciting and enjoyable.</p><p>Welcome family and friends with living room furniture that combines comfort and style with practical functionality. Purchasing a living room set makes choosing your living room décor easy. At Mor Furniture for Less, we offer a variety of living room furniture and sets, so you won't have to worry about whether or not your living room furniture pieces go together.</p>"
+          }
+        },
+        "content_ArDgRc": {
+          "type": "content",
+          "name": "Living Room Sets at Mor Furniture for Less",
+          "settings": {
+            "title": "Living Room Sets at Mor Furniture for Less",
+            "body": "<p>Living room sets come with different amounts of pieces, depending on what you choose. You can get just two pieces of <a href=\"/collections\" title=\"All collections\">furniture</a> while some have as many as five or more. When deciding how many pieces you want, take into consideration the size of your living room. Too many pieces will make your space seem smaller.</p><p>Living room sets generally include sofas, loveseats, accent chairs, ottomans, accent tables, and more depending on which you choose. Take into consideration not just your space, but your needs before you decide how many pieces you want.</p><p>Our modern and contemporary furniture sets, many with matching sofas and loveseats, set the stage for relaxation with supportive cushions and plush, family- and pet-friendly upholstery. We offer customization <a href=\"/collections/reclining-sofa\" title=\"Reclining Sofa\">reclining sectionals</a>, many with lumbar support and padded headrests, that invite hours of lounging and are perfect for your home theater, family room, or man cave. Our gray and leather living room sets create a clean, neutral backdrop for you to accessorize and make your own, while our surprisingly comfortable<a href=\"/collections/sectional-sleepers\" title=\"Sectional Sleepers\"> sleeper sofas</a> create instant space for loved ones without sacrificing good looks.</p><p>Purchasing a living room set is an easy way to create a beautiful living room without spending hours searching for individual pieces of living room furniture. Shop Mor Furniture for Less and find quality and style within your reach with everyday low prices.</p>"
+          }
+        },
+        "content_9gLAai": {
+          "type": "content",
+          "name": "Sofas at Mor Furniture for Less",
+          "settings": {
+            "title": "Sofas at Mor Furniture for Less",
+            "body": "<p>In addition to our living room furniture sets, you'll find an assortment of standalone pieces to add the finishing touch to your space. Mixing and matching furniture textures, colors, and styles is very in right now, meaning you can buy just one new piece to add a fresh vibe to your living room.</p><p>Sofas are core pieces of living room furniture that many say they can't live without. At Mor Furniture for Less, you'll find pieces that suit every need. We have sleeper sofas for when you need an extra bed but may not have an entire guest room. We also carry sofas with left and right-facing chaise lounges, which provide additional space to kick your feet up while reading or binging your favorite TV show.</p><p>With colors ranging from gray to brown, blue to tan, and more, we have just the sofa to match the rest of your living room furniture. Find options that include recliners, fabric or leather upholstery, and seating options including down, foam, and gel.</p>"
+          }
+        },
+        "content_MdieGh": {
+          "type": "content",
+          "name": "Chairs at Mor Furniture for Less",
+          "settings": {
+            "title": "Chairs at Mor Furniture for Less",
+            "body": "<p>Another crucial piece of living room furniture is accent chairs. If you have a sofa or loveseat, an accent chair is the perfect complementary piece to maximize both seating and style. We have stationary, swivel, and reclining chairs in upholstered and leather options.</p><p>Additionally, with such a wide range of styles to choose from, your living room furniture can reflect the vibe of your space. You'll find modern and contemporary pieces, sleek chairs with straight lines, seats that have a retro or art-deco look, and more traditional options like classic brown recliners.</p>"
+          }
+        },
+        "content_8gC7ET": {
+          "type": "content",
+          "name": "End Tables and Coffee Tables at Mor Furniture for Less",
+          "settings": {
+            "title": "End Tables and Coffee Tables at Mor Furniture for Less",
+            "body": "<p>Sofa and end tables are an excellent addition to your living room furniture, as are coffee tables if your space allows. While some prefer to keep their living room open, others like these pieces to provide a resting place for table lamps, decor, magazines and reading material, sofa-side beverages, and more.</p><p>Here, you'll find ultra-glam options in colors such as gold, reflective silver, and faux-marble surfaces. We also carry the classics, such as tables that showcase natural wood grain, deep espresso colors, and more.</p><p>If you're looking for extra storage space in your living room, adding end and sofa tables and coffee tables gives you an excellent opportunity to do just that. We have options that include built-in drawers, cabinets, and shelves. Up your organization game when you add these living room furniture pieces to your set-up.</p>"
+          }
+        },
+        "content_xmi9zT": {
+          "type": "content",
+          "name": "Additional Living Room Furniture at Mor Furniture for Less",
+          "settings": {
+            "title": "Additional Living Room Furniture at Mor Furniture for Less",
+            "body": "<p>While sofas, loveseats, sectionals, accent chairs, and tables cover the basics, that's not all you'll find at Mor Furniture for Less. Check out our assortment of ottomans, some of which offer even more storage to help keep electronics, cords, and remotes out of sight yet close at reach.</p><p>And don't forget that an essential part of your living room furniture set-up is the fun and eclectic home accents you can add. Browse our<a href=\"/collections/accents\" title=\"ACCENTS\"> home accent</a> section to find tabletop decor for those end tables, cozy throw blankets for your sofas, wall art to decorate your walls, and more.</p>"
+          }
+        },
+        "content_FxFxfV": {
+          "type": "content",
+          "name": "Popular Living Room Furniture Styles to Look For",
+          "settings": {
+            "title": "Popular Living Room Furniture Styles to Look For",
+            "body": "<p>If you're looking to \"shop living room furniture near me,\" Mor Furniture for Less has an impressive assortment of styles and types. Our collection features traditional, formal sets, pieces, and designs with a more contemporary feel.</p><p><strong>We carry the following styles at our living room furniture store:</strong></p><ul><li>Modern and Contemporary</li><li>Traditional</li><li>Transitional</li><li>Rustic and Modern Farmhouse</li><li>Industrial</li><li>Minimalist</li><li>And More</li></ul><p>With choices that feature high-end leather and beautiful custom upholstery options, if you're looking for \"living room sets near me,\" you'll find it all right here.</p>"
+          }
+        },
+        "content_GVPqQk": {
+          "type": "content",
+          "name": "What to Consider When Choosing a Living Room Furniture Store",
+          "settings": {
+            "title": "What to Consider When Choosing a Living Room Furniture Store",
+            "body": "<p>Mor Furniture for Less is a premier living room furniture store offering countless customer perks. With decades of experience in the home furnishing industry, we've fine-tuned the shopping experience so that you get the very best each time. There are a few things that set us apart.</p><ul><li><strong>Price Guarantee. </strong>Our goal is to help families decorate their homes affordably. Our 30-day price guarantee states that if an item goes on sale for less than what you paid within 30 days of your purchase, we'll issue you a credit.</li><li><em><strong>Double-the-Difference </strong></em><strong>Guarantee. </strong>Additionally, we're committed to offering the lowest prices in town compared to other retailers. If you find an identical item listed for less at a local store, we'll give you back the difference <em>times two.</em></li><li><strong>Satisfaction Guarantee. </strong>Buying new living room furniture is a big deal. That's why we have a total satisfaction guarantee. If, for any reason, you don't love your new living room set, come back to see us, and we'll start an exchange.</li><li><strong>Flexible Financing Options. </strong>Don't drain your bank account buying new living room furniture. At Mor Furniture for Less, we offer flexible financing for those who qualify. Receive an approval in just a matter of minutes.</li><li><strong>White-Glove Delivery Service. </strong>Our delivery technicians are happy to bring your new living room furniture directly to your home, where we'll set everything up just as you wish. Ask about our affordable white-glove delivery options today. Doorstep delivery and free warehouse pickup are also available.</li></ul><p>With so many reasons to shop at Mor Furniture for Less when looking for a living room furniture store near you, it's easy to see why millions of customers are raving about all we offer.</p>"
+          }
+        },
+        "content_4kgTrf": {
+          "type": "content",
+          "name": "Find Living Room Furniture Stores Near You",
+          "settings": {
+            "title": "Find Living Room Furniture Stores Near You",
+            "body": "<p>\"Where is the best living room furniture store near me?\" This is a question we hear West Coast residents ask regularly. Mor Furniture for Less has more than 30 showrooms and warehouses throughout seven states, making it easy to shop living room furniture near you. <a href=\"/pages/store-locator\" target=\"_blank\" title=\"Store Locator\">Find a store </a>today. Visit your local Mor Furniture for Less showroom or shop our collection of living room furniture online to transform the look and feel of your space.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_eNBT3h",
+        "content_ArDgRc",
+        "content_9gLAai",
+        "content_MdieGh",
+        "content_8gC7ET",
+        "content_xmi9zT",
+        "content_FxFxfV",
+        "content_GVPqQk",
+        "content_4kgTrf"
+      ],
+      "name": "SEO Content",
+      "settings": {}
+    }
+  },
+  "order": [
+    "widget_breadcrumb_hLDm3K",
+    "banner",
+    "product-grid",
+    "collection_customized_product_pUC8r6",
+    "main_collection_product_grid_new1_yhAcpX",
+    "newsletter_YY9XPQ",
+    "collection_banner_gTdtHy",
+    "collection_category_4EwbFt",
+    "collection_image_with_text_FzXTbK",
+    "collection_widget_more_explore1_btDyFU",
+    "collection_product_gallery_Ji79GT",
+    "collection_banner_bBhmFC",
+    "collection_card_cwaPUA",
+    "collection_column_MqcnBq",
+    "collection_image_with_text_RgLyUQ",
+    "collection_limited_sale_B8X3Kk",
+    "collection_banner_UbJzyW",
+    "collection_column_CdDNQ3",
+    "collection_image_with_text_MrpWEz",
+    "collection_small_card_AhTPBK",
+    "widget_limited_sale_4qg3Pd",
+    "widget_more_links_NpcQxt",
+    "collection_widget_more_explore_BNKreW",
+    "widget_content_7RtdFF"
+  ]
+}

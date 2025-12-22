@@ -9,170 +9,170 @@
  */
 {
   "sections": {
+    "image_banner_no_sapce_hMwBXa": {
+      "type": "image-banner-no-sapce",
+      "name": "Image banner no space",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://collections/sleepmor-mattresses",
+        "image": "shopify://shop_images/HP_Sleepmor_generic.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "image_banner_easy_XjUYjB": {
+      "type": "image-banner-easy",
+      "disabled": true,
+      "name": "Image banner(easy)",
+      "settings": {
+        "link_to_sub_nav": "https://www.morfurniture.com/collections/mattresses",
+        "image": "shopify://shop_images/HP_Desktop_BF-Active_Sleepmor.jpg",
+        "full_width": true,
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": ""
+      }
+    },
     "main": {
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
     },
-    "brand_page_banner_94iRHK": {
-      "type": "brand-page-banner",
-      "blocks": {
-        "banner_content_9n7HRX": {
-          "type": "banner_content",
-          "settings": {
-            "end_time": "ENDS TOMORROW",
-            "event_name": "April Savings Event",
-            "discount_percentage": "35",
-            "product_name": "Posturepedic® Hybrid mattress",
-            "original_price": 1249,
-            "sale_price": 799,
-            "gift_card_amount": 200,
-            "gift_card_condition": "with any Posturepedic® Plus mattress",
-            "button_link": "shopify://products/dennon-sofa-1",
-            "button_text": "View more"
-          }
-        },
-        "banner_item_7qNgjF": {
-          "type": "banner_item",
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_3.png",
-            "title": "90-Night Trial",
-            "item_subtitle": "<p>Our risk-free<br/>promise</p>"
-          }
-        },
-        "banner_item_PbjMyA": {
-          "type": "banner_item",
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_2.png",
-            "title": "White Glove Delivery",
-            "item_subtitle": "<p>FREE with select</p><p>mattress purchases</p>"
-          }
-        },
-        "banner_item_FA4MhK": {
-          "type": "banner_item",
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
-            "title": "10-Year Warranty",
-            "item_subtitle": "<p>Sleep worry-free</p><p>for a full decade</p>"
-          }
-        },
-        "banner_item_HWQWn7": {
-          "type": "banner_item",
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
-            "title": "0% APR for 36 Months!",
-            "item_subtitle": "<p>Special financing</p><p>offer available</p>"
-          }
-        }
-      },
-      "block_order": [
-        "banner_content_9n7HRX",
-        "banner_item_7qNgjF",
-        "banner_item_PbjMyA",
-        "banner_item_FA4MhK",
-        "banner_item_HWQWn7"
-      ],
+    "brand_sleepmor_banner_3ijt8C": {
+      "type": "brand-sleepmor-banner",
+      "disabled": true,
+      "name": "SleepMor Banner",
       "settings": {
-        "banner_image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less_1.png",
-        "mobile_banner_image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less_1.png",
-        "banner_item-background": "#f7f7f7",
-        "banner_item-text-color": ""
+        "background_image": "shopify://shop_images/43042-01-SEA_MOR_Furniture_BFE_HP_Banners_Sep25_2912x360_A_0101.jpg",
+        "background_image_mobile": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
+        "content": ""
       }
     },
-    "brand_features_YtbpzR": {
-      "type": "brand-features",
-      "blocks": {
-        "feature_yH7ixD": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/Designer_Series_1.png",
-            "title": "Materials Matter",
-            "description": "<p>From organic, sustainable fibers to innovative naturally derived foams, Sherwood searches the globe for sustainable materials that enhance comfort by eliminating waste and inefficiency in our manufacturing process. </p>"
-          }
-        },
-        "feature_yYXjgN": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less.png",
-            "title": "Leading Edge Technology",
-            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
-          }
-        },
-        "feature_8Lw8pB": {
-          "type": "feature",
-          "settings": {
-            "image": "shopify://shop_images/Designer_Series.png",
-            "title": "Start With Great People",
-            "description": "<p>The executive team at Sherwood has been joined by some of the most experienced business leaders, product designers, manufacturing pros and technologists from both inside and outside the mattress industry.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "feature_yH7ixD",
-        "feature_yYXjgN",
-        "feature_8Lw8pB"
-      ],
+    "brand_sleepmor_banner_3pppym": {
+      "type": "brand-sleepmor-banner",
+      "name": "SleepMor Banner",
       "settings": {
-        "heading": "WELCOME TO SHERWOOD",
-        "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
-        "text_color": "#1a1b18",
-        "card_background_color": "#f7f7f7",
-        "columns": 3
+        "background_image": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
+        "background_image_mobile": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
+        "logo": "shopify://shop_images/20250516152108.png",
+        "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
       }
     },
-    "brand_image_with_text_jBxgCN": {
+    "brand_image_with_text_RMUBRJ": {
       "type": "brand-image-with-text",
       "blocks": {
-        "heading_T3iJWB": {
+        "heading_9UXJHK": {
           "type": "heading",
           "settings": {
-            "heading": "STUDIO",
+            "heading": "SleepMor 12 Inch Copper Infused Medium Mattress",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
-        "text_qziRL6": {
+        "text_Gw7zAB": {
           "type": "text",
           "settings": {
-            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
+            "text": "<p>Wake up feeling like a brand new you thanks to the tranquil embrace of the SleepMor 12 Inch Copper Infused Medium Mattress, Queen. This mattress is ideal for anyone who craves a sleep sanctuary that’s as luxurious as it is supportive. Combining the pressure-relieving bliss of memory foam with the restorative power of copper-infused technology, this queen-sized mattress offers a medium-firm comfort level that’s perfect for a wide range of sleepers.</p>",
             "text_style": "body"
           }
         },
-        "button_KYcEBw": {
+        "button_NKFGUn": {
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://products/sleepmor-12-inch-copper-infused-medium-mattress-amcop",
             "button_style_secondary": false
-          }
-        },
-        "title_GEcxbi": {
-          "type": "title",
-          "settings": {
-            "title": "Customize your sleep"
-          }
-        },
-        "sub_title_JxP8pp": {
-          "type": "sub_title",
-          "settings": {
-            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.</p>"
           }
         }
       },
       "block_order": [
-        "heading_T3iJWB",
-        "text_qziRL6",
-        "button_KYcEBw",
-        "title_GEcxbi",
-        "sub_title_JxP8pp"
+        "heading_9UXJHK",
+        "text_Gw7zAB",
+        "button_NKFGUn"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/Purple_Premier_Plus_Smart_Adju_Angled.png",
+        "image": "shopify://shop_images/SleepMor_Copper_Infused_Mattress_Queen_Medium_12_Inch_Angled_Sleepmor.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_6GhTJa": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_y7hGww": {
+          "type": "heading",
+          "settings": {
+            "heading": "SleepMor 2 Inch Lavender Infused Mattress Topper",
+            "heading_family": "Experience a relaxing night’s sleep with the SleepMor 2 Inch Lavender Infused Mattress Topper, Queen. This mattress topper is infused with lavender, known for its calming properties, to help you unwind and enjoy a restful sleep. The two-inch thickness adds plush comfort and the breathable design ensures cool airflow, making this the perfect upgrade for any queen mattress.",
+            "heading_font_size": 50,
+            "heading_size": "h1"
+          }
+        },
+        "text_MEcfCz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Experience a relaxing night’s sleep with the SleepMor 2 Inch Lavender Infused Mattress Topper, Queen. This mattress topper is infused with lavender, known for its calming properties, to help you unwind and enjoy a restful sleep. The two-inch thickness adds plush comfort and the breathable design ensures cool airflow, making this the perfect upgrade for any queen mattress.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_zB4FbR": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "shopify://products/sleepmor-lavender-infused-mattress-cover-mlavn",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_y7hGww",
+        "text_MEcfCz",
+        "button_zB4FbR"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "brand-page-width",
+        "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Mlily_2_Inch_Lavender_Infused_Mattress_Cover_Queen_Angle_sleepmor.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -200,14 +200,16 @@
         "heading_arFmMJ": {
           "type": "heading",
           "settings": {
-            "heading": "RESERVE",
+            "heading": "SleepMor 12 Inch Hybrid Cool Medium Mattress",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_WAg8kT": {
           "type": "text",
           "settings": {
-            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
+            "text": "<p>Escape the nighttime heat and get ready to embrace deep slumber with the SleepMor 12 Inch Hybrid Cool Medium Mattress, Queen. This mattress is ideal for those who toss and turn through the night due to problems with temperature regulation. The innovative hybrid design combines the pressure-relieving comfort of memory foam with the cooling breathability of gel and the supportive bounce of innerspring, creating a medium-firm haven for perfect rest.<br/></p>",
             "text_style": "body"
           }
         },
@@ -215,7 +217,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://products/sleepmor-12-inch-hybrid-cool-medium-mattress-amh12",
             "button_style_secondary": false
           }
         }
@@ -227,9 +229,10 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/Mlily_NE500S_Adjustable_Foundation_Full_Angled_Open.jpg",
+        "image": "shopify://shop_images/SleepMor_Hybrid_Cool_Mattress_Full_Medium_12_Inch_Angled_SleepMor.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -249,128 +252,6 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_RMUBRJ": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_9UXJHK": {
-          "type": "heading",
-          "settings": {
-            "heading": "LUX ESTATE",
-            "heading_size": "h1"
-          }
-        },
-        "text_Gw7zAB": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Every mattress in the Lux Estate Collection provides an elevated level ofsupport by combining our exclusive TEMPUR-indulge\" Memory Foam andIntelliCoile innersprings to provide supportive pressure relief night after night.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_NKFGUn": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_9UXJHK",
-        "text_Gw7zAB",
-        "button_NKFGUn"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/Tempur-Pedic_Ergo_Pro_Smart_Ad.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_6GhTJa": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_y7hGww": {
-          "type": "heading",
-          "settings": {
-            "heading": "ESTATE",
-            "heading_size": "h1"
-          }
-        },
-        "text_MEcfCz": {
-          "type": "text",
-          "settings": {
-            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_zB4FbR": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_y7hGww",
-        "text_MEcfCz",
-        "button_zB4FbR"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/Sealy.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_pay_UPiPbk": {
-      "type": "brand-pay",
-      "settings": {
-        "url": "",
-        "image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png",
-        "mobile_image": "shopify://shop_images/5-_2x_ff41a0e7-371d-4f67-b5dd-c763d3fe2225.png"
       }
     },
     "brand_product_with_button_X4zje3": {
@@ -409,20 +290,179 @@
         "product_card_iMm6Y9",
         "product_card_njh4JT"
       ],
+      "disabled": true,
       "settings": {
         "heading": "Customize your sleep",
         "subheading": "",
         "theme_color": "#000000"
       }
     },
-    "brand_sleepmor_banner_3pppym": {
-      "type": "brand-sleepmor-banner",
-      "name": "SleepMor Banner",
+    "brand_mlily_product_cards_jgeehQ": {
+      "type": "brand-mlily-product-cards",
+      "blocks": {
+        "product_card_tGdy8V": {
+          "type": "product_card",
+          "settings": {
+            "product": "mlily-gel-memory-foam-contour-pillow-mconp",
+            "product_image": "shopify://shop_images/SleepMor_Gel_Mmry_Contour_Pillow_Side.png",
+            "status": "",
+            "product_title": "SleepMor Gel Memory Foam Contour Pillow",
+            "product_subtitle": "<p>Enjoy personalized comfort every night with the SleepMor Gel Memory Foam Contour Pillow!</p>",
+            "button_text": "Shop now"
+          }
+        },
+        "product_card_y8M6H6": {
+          "type": "product_card",
+          "settings": {
+            "product": "sleepmor-8-inch-copper-infused-firm-mattress-amcp8",
+            "product_image": "shopify://shop_images/SleepMor_Copper_Infused_Mattress_Full_Firm_8_Inch_Angled.png",
+            "status": "",
+            "product_title": "SleepMor 8 Inch Copper Infused Firm Mattress",
+            "product_subtitle": "<p>Designed with copper-infused memory foam, this mattress naturally resists odors and promotes a cooler sleep environment. </p>",
+            "button_text": "shop now"
+          }
+        },
+        "product_card_YU4xpT": {
+          "type": "product_card",
+          "settings": {
+            "product": "sleepmor-lavender-infused-mattress-cover-mlavn",
+            "product_image": "shopify://shop_images/Mlily_2_Inch_Lavender_Infused_Mattress_Cover_Queen_Angle_sleepmor.png",
+            "status": "",
+            "product_title": "SleepMor 2 Inch Lavender Infused Mattress Topper",
+            "product_subtitle": "<p>The SleepMor 2 Inch Lavender Infused Mattress Topper is infused with lavender, known for its calming properties, to help you unwind and enjoy a restful sleep.</p>",
+            "button_text": "shop now"
+          }
+        }
+      },
+      "block_order": [
+        "product_card_tGdy8V",
+        "product_card_y8M6H6",
+        "product_card_YU4xpT"
+      ],
+      "name": "Mlily Product Cards",
       "settings": {
-        "background_image": "shopify://shop_images/s-_13.png",
-        "background_image_mobile": "shopify://shop_images/s-_13.png",
-        "logo": "shopify://shop_images/20250516152108.png",
-        "content": "<p>With over 40 years in the sleep industry, we know the power of a good night's rest. We back up our promise of better sleep with long term finance options, the ability to test rest your new mattress, and white glove delivery/removal of your old mattress.</p>"
+        "title": "Shop Sleepmor Favorites",
+        "sub_title": "",
+        "background_image": "shopify://shop_images/Rectangle_12399_46a7e44e-22d8-49da-a4aa-1ab4dd248856.jpg",
+        "button_background": "#5a6e72"
+      }
+    },
+    "brand_review_slider_7gaFGE": {
+      "type": "brand-review-slider",
+      "blocks": {
+        "heading_DW7irX": {
+          "type": "heading",
+          "settings": {
+            "heading": "Why Customers Love SleepMor"
+          }
+        },
+        "sub_heading_iHprnt": {
+          "type": "sub_heading",
+          "settings": {
+            "heading": "Read our five-star reviews and see why customers love SleepMor"
+          }
+        },
+        "review_9hmzCw": {
+          "type": "review",
+          "settings": {
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
+            "title": "Great Mattress",
+            "content": "\"I really like this mattress and have had it for several years and it is still pretty comfy especially since the cost is so budget friendly.\"",
+            "author": "- Robert",
+            "card_background_color": "",
+            "text_color": ""
+          }
+        },
+        "review_3qxqCA": {
+          "type": "review",
+          "settings": {
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
+            "title": "Breath of Fresh Air",
+            "content": "\"I love my new lavender topper. It's very soft and smells good every time I get into bed. I was worried about it shifting because it does not have any straps but I have not had any problems. It comes compressed in a box so it's easy to transport. I let it expand for 2 days and let it sit out an extra two days to let the initial smell dissipate. I couldn't be happier.\"",
+            "author": "-Mshell",
+            "card_background_color": "",
+            "text_color": ""
+          }
+        },
+        "review_nQXqqV": {
+          "type": "review",
+          "settings": {
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
+            "title": "Cool Night",
+            "content": "\"This mattress is awesome, since I'm a hot sleeper, it keeps me cool at night.\"",
+            "author": "-Oscar",
+            "card_background_color": "",
+            "text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_DW7irX",
+        "sub_heading_iHprnt",
+        "review_9hmzCw",
+        "review_3qxqCA",
+        "review_nQXqqV"
+      ],
+      "name": "Review Slider",
+      "settings": {}
+    },
+    "widget_discover_brands_aDJijH": {
+      "type": "widget-discover-brands",
+      "blocks": {
+        "item_HQQFHG": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Sleepmor_Homepage_Desktop_b684fa1c-7109-4145-a766-4357116bd175.jpg",
+            "brand_logo": "shopify://shop_images/9_logoSleepMor_4d707d7e-f570-418e-9f7e-7b0a26390df7.png",
+            "url": "shopify://collections/sleepmor-mattresses"
+          }
+        },
+        "item_4LrhRe": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Tempur_Homepage_Desktop_971d3065-84bc-4c4e-9c7d-52eea695da20.jpg",
+            "brand_logo": "shopify://shop_images/tempur_bw_logo_3b3e0bc0-808c-4993-af25-b30bae408e14.svg",
+            "url": "shopify://collections/tempur-mattresses"
+          }
+        },
+        "item_Nr7bXh": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Mlily_Homepage_Desktop_9adb4aaa-5d5f-4761-9cc9-236e69a19921.jpg",
+            "brand_logo": "shopify://shop_images/9_logoMlily_05b2148a-230a-4c50-8289-54f844b59517.png",
+            "url": "shopify://collections/mlily-mattresses"
+          }
+        },
+        "item_49CEeT": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Sealy_Homepage_Desktop_6844fd96-6015-45eb-9b54-6af8544664b6.jpg",
+            "brand_logo": "shopify://shop_images/9_logoSealy.png",
+            "url": "shopify://collections/sealy-mattresses"
+          }
+        },
+        "item_ypDNyP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop_cc690f65-d8e1-4a1b-aaaf-740c552141b7.jpg",
+            "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
+            "url": "shopify://collections/stearns-foster-mattresses"
+          }
+        }
+      },
+      "block_order": [
+        "item_HQQFHG",
+        "item_4LrhRe",
+        "item_Nr7bXh",
+        "item_49CEeT",
+        "item_ypDNyP"
+      ],
+      "name": "Discover Brand",
+      "settings": {
+        "heading": "Shop All Mattresses by Brand",
+        "slides_per_view_pc": 4,
+        "heading_size": 30,
+        "alignment": "center"
       }
     },
     "brand_image_with_text_ywi6MG": {
@@ -439,13 +479,15 @@
           "type": "heading",
           "settings": {
             "heading": "Industry-Leading Standards",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_n768im": {
           "type": "text",
           "settings": {
-            "text": "<p>When you sleep on a Sealy®, you can be confident that it’s built to last. All our mattresses are engineered to exceed industry testing standards to ensure they’ll stand the test of time. It’s next-level support and all-over comfort, backed by quality you can trust.</p>",
+            "text": "<p>When you sleep on a SleepMor® mattress, you can be confident that it’s built to last. All our mattresses are engineered to exceed industry testing standards to ensure they’ll stand the test of time. It’s next-level support and all-over comfort, backed by quality you can trust.</p>",
             "text_style": "body"
           }
         },
@@ -478,8 +520,10 @@
         "title_EciKmR",
         "sub_title_q9Ky3Q"
       ],
+      "disabled": true,
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/Home_Furniture_Inspiration_Blog_Mor_Furniture_for_Less_2.png",
@@ -503,65 +547,6 @@
         "padding_bottom_m": 20,
         "inline_padding_m": false
       }
-    },
-    "brand_review_slider_7gaFGE": {
-      "type": "brand-review-slider",
-      "blocks": {
-        "review_3qxqCA": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Best mattress ever",
-            "content": "\"I’ve had this couch now for over 2 years and I still love it a lot! Perfect for family and friends, especially with gathering’s. Very comfortable and welcoming.\"",
-            "author": "-Zack A.",
-            "card_background_color": "",
-            "text_color": ""
-          }
-        },
-        "review_nQXqqV": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Amazing Mattress",
-            "content": "\"Had this bed for almost a year now! Love the color and the amount of storage space.\"",
-            "author": "-Michelle B.",
-            "card_background_color": "",
-            "text_color": ""
-          }
-        },
-        "review_9hmzCw": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_5d9bed13-7d51-4af6-a42a-fa4f3cd9e49f.png",
-            "title": "Love my new Purple Hybrid Mattress",
-            "content": "\"Ordered the Oracle collection in a special configuration and it looks great. Super comfortable and supportive right from the get go though I know it’ll soften up a little. Super happy with it.\"",
-            "author": "- Linda A.",
-            "card_background_color": "",
-            "text_color": ""
-          }
-        },
-        "heading_DW7irX": {
-          "type": "heading",
-          "settings": {
-            "heading": "Why Love Us"
-          }
-        },
-        "sub_heading_iHprnt": {
-          "type": "sub_heading",
-          "settings": {
-            "heading": "Read our five-star reviews and see why customers love us!"
-          }
-        }
-      },
-      "block_order": [
-        "review_3qxqCA",
-        "review_nQXqqV",
-        "review_9hmzCw",
-        "heading_DW7irX",
-        "sub_heading_iHprnt"
-      ],
-      "name": "Review Slider",
-      "settings": {}
     },
     "brand_sleepmor_features_FphYmb": {
       "type": "brand-sleepmor-features",
@@ -605,6 +590,7 @@
         "feature_Gxaptg",
         "feature_GVCJxg"
       ],
+      "disabled": true,
       "name": "Sleep Mor Features",
       "settings": {
         "background_image": "shopify://shop_images/581.png",
@@ -616,21 +602,24 @@
       "blocks": {
         "full_width_button_Rh7ABV": {
           "type": "full_width_button",
+          "disabled": true,
           "settings": {
-            "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
-            "button_link": "",
-            "background_color": "#2b2b2b",
+            "content": "SHOP ALL Sleepmor MATTRESSES >>",
+            "button_link": "shopify://collections/sleepmor-mattresses",
+            "background_color": "#537075",
             "text_color": "#ffffff"
           }
         },
         "description_qG6RGN": {
           "type": "description",
+          "disabled": true,
           "settings": {
             "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.</p>"
           }
         },
         "sleep_solution_nQBnA3": {
           "type": "sleep_solution",
+          "disabled": true,
           "settings": {
             "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, Tempur-Pedic® has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.<br/><br/><strong>Show More</strong></p>"
           }
@@ -643,87 +632,48 @@
       ],
       "settings": {}
     },
-    "brand_service_cards_JVDtck": {
-      "type": "brand-service-cards",
+    "widget_content_YzzNGY": {
+      "type": "widget-content",
       "blocks": {
-        "service_NNeAc9": {
-          "type": "service",
+        "content_7BmGVN": {
+          "type": "content",
           "settings": {
-            "icon": "shopify://shop_images/Track_My_Delivery_Icon_2x_59bd3e53-e5b5-43be-a1a8-9c89bae82280.png",
-            "title": "Track My Delivery",
-            "link": ""
+            "title": "",
+            "body": "<p>Finding the right \"mattress store near me\" can seem like an endless and overwhelming search–but it doesn't have to be when you shop with the SleepMor experts at Mor Furniture for Less. We carry the top brands of all firmness levels and everything you need to complete your sleep space.</p><p>Let our expert sleep specialists help you find the very best mattress.</p>"
           }
         },
-        "service_HMTTp4": {
-          "type": "service",
+        "content_Kbwrdx": {
+          "type": "content",
           "settings": {
-            "icon": "shopify://shop_images/Find_a_Store_Icon_2x_252daf27-3515-4d61-8775-0e241f0b1523.png",
-            "title": "Find a Store",
-            "link": ""
-          }
-        },
-        "service_BiiBHC": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Help_Center_Icon_2x_73e42325-7884-4df6-8739-954055ec7268.png",
-            "title": "Help Center",
-            "link": ""
-          }
-        },
-        "service_8bDrjQ": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Financing_Options_Icon_2x_84862c39-6cbf-4b6a-9f2d-afba6df04809.png",
-            "title": "Financing Options",
-            "link": ""
-          }
-        },
-        "service_qYPxJK": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Manage_My_Order_Icon_2x_0e6c67b8-00e7-40bb-bd46-9a6e732d3b5b.png",
-            "title": "Manage My Order",
-            "link": ""
-          }
-        },
-        "service_JyMNkc": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Chat_With_a_Designer_Icon_2x_1acb653e-845e-45e4-bcdd-fbcca92a70ec.png",
-            "title": "Chat With a Designer",
-            "link": ""
+            "title": "The Best Mattress Brands Around",
+            "body": "<p>At Mor Furniture for Less, we carry the leading mattress brands at the lowest prices. You'll find reputable, popular brands, including:</p><ul><li>Sealy</li><li>Tempur-Pedic</li><li>Sherwood Sleep Products</li><li>MLILY</li><li>Purple</li><li>Malouf</li><li>SleepMor Exclusive Brand</li></ul><p>Here, we carry options for everyone with all sleep needs and preferences. We stock mattresses in twin, full, queen, kind, and California king sizes. Additionally, pick from soft, medium-soft, medium, medium-fire, and firm. Whether you're looking for more back support, a mattress that removes pressure from your joints, or something to sink into for sweet dreams, at the Mor Furniture for Less \"furniture store near me,\" we have it all.</p><h2>Complete Your Bedroom Set</h2><p>You can find the comfiest mattress at the lowest price, and Mor Furniture for Less has endless products that can complete your bedroom set. We carry full bedroom sets that provide you with matching bed frames, dressers, mirrors, nightstands, ad more.</p><p>You'll also find home accents like bedside lamps and decorative items to place around your room, such as tabletop decor, wall art, organization products, and more.</p><p>And don't forget the bedroom essentials. A new mattress calls for a total refresh of your bedding to bring a crisp and clean feel to your bedroom. Shop our selection of pillows (soft and firm alike), sheets and pillowcases, coverlets, duvets, and throw blankets. With just a few upgrades, you can transform your relaxing oasis and bring a whole new feel to the room.</p><h2>Mattress Foundations</h2><p>The mattress foundation you choose can make or break your sleep experience. We know this and carry options for everyone. Find bunkie boards, laminated flat foundations, flat and low-profile foundations, ergo-smart adjustable locations, and powder-covered steel foundations in various sizes to match your mattress.</p><h2>Mattress Protectors</h2><p>We also offer water-resistant covers to protect your mattress against spills, mattress pads for an additional plush feel, and pillow protectors. Ensure that your new mattress stays in excellent condition for years to come. Big-name brands, including purple, Malouf Sleeptite, and more, have you covered.</p><p>And who doesn't love a nice cool pillow that retains its temperature overnight? With our ice pillow protectors and ice mattress covers, there's no more tossing and turning to find the coolest spot. Stay comfortable all night long and experience the best sleep of your life with relaxing, high-tech products that complete your shot snoozes and overnight slumbers alike.</p><h2>How to Find the Best Mattress for You</h2><p>Buying a mattress is a big deal. The average mattress lasts 5 to 10 years, making it a significant investment. That means you want the <em><strong>perfect </strong></em>mattress for your sleep type, position, and physical needs. One of the best ways to find the best mattress is to visit our showroom and try them out. It's recommended that you lay on the bed for 10 to 15 minutes so that your body can fully settle.</p><h3>Best Mattresses by Sleep Position</h3><p>Back sleepers tend to find memory foam to suit them best, as they sleep with their head, neck, and spine in perfect alignment. For side sleepers, the most popular sleep position, you need a mattress to relieve pressure from your shoulders and hips to align your body. For this sleep style, softer mattresses are often best.</p><p>If you're a stomach sleeper, you may often wake with back or neck pain. For the proper body alignment, we recommend softer mattresses.</p><h3>Best Mattresses for Arthritis and Osteoporosis</h3><p>If you have chronic health conditions like arthritis or osteoporosis, choosing a mattress that will help mitigate the aggravating issues you may experience from poor sleep is essential. Medium or firm mattresses, as well as hybrid mattresses, offer the best support for these conditions. This helps relieve joint pressure, enabling you to wake with fewer aches and pains.</p><p>Of course, every person is different, so trying a mattress out before buying is the best way to go.</p><h3>Best Mattresses for Couples and Flexibility</h3><p>Additionally, lots of people sleep with a partner. Since different people have different preferences, especially regarding sleep, trying various products together is always best. For those who prefer certain positions, choosing the right mattress base can help greatly. We have adjustable side-by-side bases so that each partner can choose their most comfortable head and foot elevation. Then, you can add a different mattress to each side to complete the sleep space with the right firmness and positioning for both people.</p><p>These adjustable mattress bases are also available in twin and full sizes. You can raise your body as you watch television or read before bed without wedging pillows behind your back. When you're done unwinding and ready to enter your bedtime slumber, return the base to the flat position easily.</p><h2>Speak with a SleepMor Expert Today</h2><p>If you're ready to begin shopping at a \"mattress store near me,\" Mor Furniture for Less is the place to go. We have knowledgeable and friendly associates to help you find just the right product. You'll experience the most comfortable sleep experience for many years to come.</p><p>Browse our mattresses yourself, or speak with a SleepMor expert who can recommend options and guide you in the right direction. Shop today and get the Zzzs you need to rise and shine happy and comfy.</p>"
           }
         }
       },
       "block_order": [
-        "service_NNeAc9",
-        "service_HMTTp4",
-        "service_BiiBHC",
-        "service_8bDrjQ",
-        "service_qYPxJK",
-        "service_JyMNkc"
+        "content_7BmGVN",
+        "content_Kbwrdx"
       ],
-      "name": "Service Cards",
-      "settings": {
-        "background_color": "#fafafa"
-      }
+      "name": "Content",
+      "settings": {}
     }
   },
   "order": [
+    "image_banner_no_sapce_hMwBXa",
+    "image_banner_easy_XjUYjB",
     "main",
-    "brand_page_banner_94iRHK",
-    "brand_features_YtbpzR",
-    "brand_image_with_text_jBxgCN",
-    "brand_image_with_text_xGhdUq",
+    "brand_sleepmor_banner_3ijt8C",
+    "brand_sleepmor_banner_3pppym",
     "brand_image_with_text_RMUBRJ",
     "brand_image_with_text_6GhTJa",
-    "brand_pay_UPiPbk",
+    "brand_image_with_text_xGhdUq",
     "brand_product_with_button_X4zje3",
-    "brand_sleepmor_banner_3pppym",
-    "brand_image_with_text_ywi6MG",
+    "brand_mlily_product_cards_jgeehQ",
     "brand_review_slider_7gaFGE",
+    "widget_discover_brands_aDJijH",
+    "brand_image_with_text_ywi6MG",
     "brand_sleepmor_features_FphYmb",
     "brand_description_TPQ3Hr",
-    "brand_service_cards_JVDtck"
+    "widget_content_YzzNGY"
   ]
 }

@@ -1,0 +1,34 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "like_list_VKYW69": {
+      "type": "like-list",
+      "name": "Like List",
+      "settings": {
+        "title": "",
+        "empty_link": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "like_list_VKYW69"
+  ]
+}

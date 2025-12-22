@@ -1,0 +1,15 @@
+{% comment %}
+    {% render 'custom-variant-value', option: option %}
+{% endcomment %}
+{% assign matched_label = nil %}
+{% for custom_label in shop.metafields.custom.variant_label_mappings.value %}
+    {% if custom_label.database_label == option.name %}
+        {% assign matched_label = custom_label.front_end_lable %}
+    {% endif %}
+{% endfor %}
+
+{% if matched_label %}
+    {{ matched_label }}
+{% else %}
+    {{ option.name }}
+{% endif %}

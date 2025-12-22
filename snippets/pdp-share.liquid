@@ -2,19 +2,9 @@
 <script src="{{ 'share.js' | asset_url }}" defer="defer"></script>
 <share-button id="Share-template--18751727796414__main" class="share-button quick-add-hidden">
   <button class="share-button__button">
-    {% comment %} <span class="svg-wrapper">
-      <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="icon icon-share" viewBox="0 0 13 12">
-        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M1.625 8.125v2.167a1.083 1.083 0 0 0 1.083 1.083h7.584a1.083 1.083 0 0 0 1.083-1.083V8.125"></path><path fill="currentColor" fill-rule="evenodd" d="M6.148 1.271a.5.5 0 0 1 .707 0L9.563 3.98a.5.5 0 0 1-.707.707L6.501 2.332 4.147 4.687a.5.5 0 1 1-.708-.707z" clip-rule="evenodd"></path><path fill="currentColor" fill-rule="evenodd" d="M6.5 1.125a.5.5 0 0 1 .5.5v6.5a.5.5 0 0 1-1 0v-6.5a.5.5 0 0 1 .5-.5" clip-rule="evenodd"></path>
-      </svg>
+    <span class="svg-wrapper">
+      {{ 'icon-share2.svg' | inline_asset_content }}
     </span>
-    Share {% endcomment %}
-
-    <img
-        src="{{ 'icon-share.png' | asset_url}}"
-        alt="click to share"
-        width="34"
-        height="auto"
-    >
   </button>
   <details id="Details-share-template--18751727796414__main" hidden="">
     <summary class="share-button__button" role="button" aria-expanded="false">

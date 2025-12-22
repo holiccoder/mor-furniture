@@ -1,0 +1,293 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_LCcDca": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_Hmg8UC": {
+          "type": "heading",
+          "settings": {
+            "heading": "Transformer Tables",
+            "heading_size": "h1"
+          }
+        },
+        "text_DbHwcN": {
+          "type": "text",
+          "settings": {
+            "text": "Transform your table in seconds, effortlessly, with no tools needed.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Hmg8UC",
+        "text_DbHwcN"
+      ],
+      "disabled": true,
+      "name": "Banner",
+      "settings": {
+        "image": "shopify://shop_images/Transformer_Desktop_Banner.jpg",
+        "image_mobile": "shopify://shop_images/Mobile_Transformer_Banner.jpg",
+        "image_overlay_opacity": 50,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "background_opacity": 0,
+        "color_scheme": "scheme-7ab25dfc-6b08-4b4f-bb56-69496909b16d",
+        "mobile_text_color": "#35454e",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "brand_video_with_text_6xQywK": {
+      "type": "brand-video-with-text",
+      "blocks": {
+        "heading_Hb48Va": {
+          "type": "heading",
+          "settings": {
+            "heading": "Discover Transformer Dining Sets",
+            "heading_size": "h1"
+          }
+        },
+        "text_bJjQnV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The perfect space-saving solution designed to adapt effortlessly to your lifestyle and living space. Each table is expertly crafted from responsibly sourced, solid hardwood, ensuring long-lasting quality and timeless durability.</p>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_MxdfHL": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Hb48Va",
+        "text_bJjQnV",
+        "button_MxdfHL"
+      ],
+      "disabled": true,
+      "name": "Video with text",
+      "settings": {
+        "theme_color": "#35454e",
+        "video": "shopify://files/videos/Transformer-dining-collection-product-details-table-bench-chairs-coffee-table-no-text.mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "cover_image": "shopify://shop_images/Transformer-table-american-walnut-table-bench-4-chairs-coffee-table-panel.jpg",
+        "description": "",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "video_DhtwJ7": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "link_to": "",
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": true,
+        "autoplay": true,
+        "controls": true,
+        "video": "shopify://files/videos/Transformer-dining-collection-product-details-table-bench-chairs-coffee-table-no-text.mp4",
+        "video_mobile": "shopify://files/videos/Transformer-dining-collection-product-details-table-bench-chairs-coffee-table-no-text.mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "description": "",
+        "full_width": true,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_ACz3pA": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_UgJR8K": {
+          "type": "heading",
+          "settings": {
+            "heading": "Discover Transformer Dining Sets & Storage",
+            "heading_size": "h1"
+          }
+        },
+        "text_emF9td": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The perfect space-saving solution designed to adapt effortlessly to your lifestyle and living space. Each table is expertly crafted from responsibly sourced, solid hardwood, ensuring long-lasting quality and timeless durability.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_jGwXN6": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop All Transformer Dining",
+            "button_link": "shopify://collections/transformer-dining-sets",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_UgJR8K",
+        "text_emF9td",
+        "button_jGwXN6"
+      ],
+      "name": "Discover Transformer Dining",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Transformer-table-scandinavian-oak-table-bench-4-chairs-panels.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "middle",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 11,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "multicolumn_pbbczi": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_xGd7p7": {
+          "type": "column",
+          "settings": {
+            "title": "How It Works",
+            "text": "<p>Extend your dining set in seconds, no tools, no heavy lifting. Just slide, add the lightweight panels, and lock into place.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_QHAyEL": {
+          "type": "column",
+          "settings": {
+            "title": "Quality Materails",
+            "text": "<p>Transformer Table is made with solid wood, engineered hardwood and steel mechanisms.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_XLNaDa": {
+          "type": "column",
+          "settings": {
+            "title": "Easy to Clean",
+            "text": "<p>It’s crucial that dining furniture be easy to clean - all you need is a damp cloth and gentle cleaner.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_xGd7p7",
+        "column_QHAyEL",
+        "column_XLNaDa"
+      ],
+      "name": "How It Works",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_wkfg4W": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "transformer-dining-sets",
+        "products_to_show": 12,
+        "title": "Shop the Collection",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_LCcDca",
+    "brand_video_with_text_6xQywK",
+    "video_DhtwJ7",
+    "image_with_text_ACz3pA",
+    "multicolumn_pbbczi",
+    "featured_collection_wkfg4W"
+  ]
+}

@@ -1,0 +1,401 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_HzLde7": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_Wh6tt6": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/FD_Desktop_Active_BF25.jpg",
+            "image_mobile": "shopify://shop_images/FD_Mobile_Active_BF25.jpg",
+            "text_box_blur": false,
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "right",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        },
+        "slide_GxzjYq": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/FD_Desktop_Financing.jpg",
+            "image_mobile": "shopify://shop_images/FD_Mobile_Financing.jpg",
+            "text_box_blur": false,
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify://pages/finance",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "top-left",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        }
+      },
+      "block_order": [
+        "slide_Wh6tt6",
+        "slide_GxzjYq"
+      ],
+      "disabled": true,
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "rich_text_khJVd9": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Ae77MF": {
+          "type": "heading",
+          "settings": {
+            "heading": "Luxury Meets Value",
+            "heading_size": "h1"
+          }
+        },
+        "text_4kgmdH": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Exclusive Furniture Deals for a Limited Time.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Ae77MF",
+        "text_4kgmdH"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_no_sapce_6ajCpw": {
+      "type": "image-banner-no-sapce",
+      "disabled": true,
+      "name": "BFCM Banner",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://pages/finance",
+        "image": "shopify://shop_images/Promotions_Desktop_BF_LastChance_12.1.jpg",
+        "image_mobile": "shopify://shop_images/Promotions_Mobile_BF_LastChance_12.1.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "image_banner_no_sapce_e4jB3P": {
+      "type": "image-banner-no-sapce",
+      "name": "New Years Banner",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://pages/finance",
+        "image": "shopify://shop_images/PromoPage_Desktop_NYS-pt2.jpg",
+        "image_mobile": "shopify://shop_images/PromoPage_Mobile_NYS-pt2.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "image_banner_easy_3ibfqj": {
+      "type": "image-banner-easy",
+      "disabled": true,
+      "name": "Image banner(easy)",
+      "settings": {
+        "link_to_sub_nav": "https://www.morfurniture.com/pages/finance",
+        "image": "shopify://shop_images/FinanceBanner_61mo_Desktop.jpg",
+        "full_width": true,
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": ""
+      }
+    },
+    "widget_collection_product_ELy8Ga": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "Shop Living Room Deals",
+        "collection": "living-room-promotions",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "shopify://collections/living-room-promotions",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
+    },
+    "widget_collection_product_jwtPDp": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "Shop Bedroom Deals",
+        "collection": "bed-room-promotions",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "shopify://collections/bed-room-promotions",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
+    },
+    "widget_collection_product_8JXV6d": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "Shop Dining Room Deals",
+        "collection": "dining-room-promotions",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "shopify://collections/bed-room-promotions",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
+    },
+    "widget_collection_product_t4bntC": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "Shop Entertainment Deals",
+        "collection": "entertainment-promotions",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "shopify://collections/bed-room-promotions",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
+    },
+    "collection_list_MUdgkh": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_dKi7Wn": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "featured_collection_wxDPUf": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "sofa-under-500"
+          }
+        },
+        "featured_collection_jxRKXp": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "dining-set-under-500"
+          }
+        },
+        "featured_collection_iAJyFK": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "mattresses-under-500"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_dKi7Wn",
+        "featured_collection_wxDPUf",
+        "featured_collection_jxRKXp",
+        "featured_collection_iAJyFK"
+      ],
+      "disabled": true,
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "Mor Savings",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection_widget_more_explore_qHYUTq": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_LCwDx7": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Lucy_Reversible_Sofa_Chs_Splash_Linen_Styledv2_65d2667d-7eab-44e3-bc5e-fc8a2aee8eac.jpg",
+            "title": "Sofas Under $500",
+            "url": "shopify://collections/sofa-under-500",
+            "title_font_weight": 600
+          }
+        },
+        "item_DQhkFY": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Naialyn_Bookcase_Bed_e83f617b-a80b-459f-a2fb-06afe7c4c8fe.jpg",
+            "title": "Beds Under $500",
+            "url": "shopify://collections/beds-under-500",
+            "title_font_weight": 600
+          }
+        },
+        "item_ttE4mq": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Mattresses_Category_Desktop_7b955a4c-d928-41f5-8d42-e54ef8d70f26.jpg",
+            "title": "Mattresses Under $500",
+            "url": "shopify://collections/mattresses-under-500",
+            "title_font_weight": 600
+          }
+        },
+        "item_kn9KRD": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Gia_Round_Counter_Height_Dining_Table__4_Stools_in_Gray_Styled_Front.jpg",
+            "title": "Dining Sets Under $500",
+            "url": "shopify://collections/dining-set-under-500",
+            "title_font_weight": 600
+          }
+        },
+        "item_BwJdX6": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/decor_lightingbanner.jpg",
+            "title": "Accents Under $50",
+            "url": "shopify://collections/accents-under-50",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_LCwDx7",
+        "item_DQhkFY",
+        "item_ttE4mq",
+        "item_kn9KRD",
+        "item_BwJdX6"
+      ],
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "Mor Savings",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "slideshow_HzLde7",
+    "rich_text_khJVd9",
+    "image_banner_no_sapce_6ajCpw",
+    "image_banner_no_sapce_e4jB3P",
+    "image_banner_easy_3ibfqj",
+    "widget_collection_product_ELy8Ga",
+    "widget_collection_product_jwtPDp",
+    "widget_collection_product_8JXV6d",
+    "widget_collection_product_t4bntC",
+    "collection_list_MUdgkh",
+    "collection_widget_more_explore_qHYUTq",
+    "main"
+  ]
+}

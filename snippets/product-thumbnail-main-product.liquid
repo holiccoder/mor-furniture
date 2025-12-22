@@ -49,35 +49,472 @@
   (min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | times: media_width | divided_by: desktop_columns | round }}px, (min-width: 990px) calc({{ media_width | times: 100 | divided_by: desktop_columns }}vw - 10rem), (min-width: 769px) calc((100vw - 11.5rem) / 2), calc(100vw / {{ mobile_columns }} - 4rem)
 {%- endcapture -%}
 
+
 <div
   class="product-media-container media-type-{{ media.media_type }} media-fit-{{ media_fit }} global-media-settings gradient{% if constrain_to_viewport %} constrain-height{% endif %}"
   style="--ratio: {{ media.aspect_ratio | default: 1.0 }}; --preview-ratio: {{ media.preview_image.aspect_ratio | default: 1.0 }};"
 >
+  {%- assign metafields = product.selected_or_first_available_variant.metafields.custom -%}
+
+{%- if metafields and metafields.extra_data_image360 == "Y" -%}
+
+{%- capture cylindo_config -%}
+    {%- if metafields.extra_data_color -%}color:{{ metafields.extra_data_cylindo_material_cd }}{%- endif -%}
+  {%- endcapture -%}
+  {%- assign cylindo_config = cylindo_config | strip | replace: ' ,', ',' | replace: ', ', ',' -%}
+
+  <!-- Cylindo Viewer -->
+  <cylindo-viewer 
+    id="cylindo-viewer"
+    customer-id="5057"
+    code="{% if metafields.extra_data_custom_sku == 'Y' %}{{ metafields.extra_data_web_product_group_stacked | remove: ' CUSTOM' }}{% else %}{{ metafields.extra_data_web_product_group_stacked }}{% endif %}"
+    configuration="{{ cylindo_config }}"
+  >
+
+    
+    <cylindo-360></cylindo-360>
+    <cylindo-360-frame frame="5"></cylindo-360-frame>
+    <cylindo-360-frame frame="29"></cylindo-360-frame>
+    <cylindo-360-frame frame="1"></cylindo-360-frame>
+    <cylindo-360-frame frame="9"></cylindo-360-frame>
+    <cylindo-360-frame frame="25"></cylindo-360-frame>
+    <cylindo-360-frame frame="17"></cylindo-360-frame>
+    {%- liquid
+      assign selected_variant = product.selected_or_first_available_variant
+      assign selected_variant_sku = selected_variant.sku
+      assign custom_content_index = 0
+    -%}
+
+    {%- for media_item in product.media -%}
+      {%- liquid
+        assign media_alt = media_item.alt | default: '' 
+        assign media_sku = media_alt | split: ':' | first
+        assign show_media = false
+        if media_sku == selected_variant_sku or media_sku == blank
+          assign show_media = true
+        endif
+      -%}
+
+      {%- if show_media -%}
+        {%- case media_item.media_type -%}
+          
+          {%- when 'image' -%}
+            {%- unless media_item.id == selected_variant.featured_media.id -%}
+              {%- assign custom_content_index = custom_content_index | plus: 1 -%}
+              <cylindo-custom-content slot="Image({{ custom_content_index | prepend: '00' | slice: -2, 2 }})" thumbnail-src="{{ media_item | image_url: width: 1946 }}">
+                {{
+                  media_item
+                  | image_url: width: 1946
+                  | image_tag:
+                    loading: 'lazy',
+                    sizes: sizes,
+                    widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946',
+                    style: 'width: 100%; height: 100%; object-fit: contain;',
+                    alt: media_item.alt
+                }}
+              </cylindo-custom-content>
+            {%- endunless -%}
+
+            {%- when 'video' -%}
+            {%- assign custom_content_index = custom_content_index | plus: 1 -%}
+            <cylindo-custom-content slot="Video({{ custom_content_index | prepend: '00' | slice: -2, 2 }})" thumbnail-src="{{ media_item.preview_image | image_url: width: 1946 }}">
+              {{ media_item | media_tag: image_size: '2048x', autoplay: false, loop: loop, controls: true, preload: 'metadata', style: 'width: 100%; height: 100%;' }}
+            </cylindo-custom-content>
+
+          {%- when 'external_video' -%}
+            {%- assign custom_content_index = custom_content_index | plus: 1 -%}
+            <cylindo-custom-content slot="Video({{ custom_content_index | prepend: '00' | slice: -2, 2 }})" thumbnail-src="{{ media_item.preview_image | image_url: width: 1946 }}">
+              {%- if media_item.host == 'youtube' -%}
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/{{ media_item.external_id }}?controls=1&rel=0"
+                  style="width: 100%; height: 100%; border: none;"
+                  allow="autoplay; encrypted-media"
+                  allowfullscreen
+                  loading="lazy"
+                ></iframe>
+              {%- elsif media_item.host == 'vimeo' -%}
+                <iframe
+                  src="https://player.vimeo.com/video/{{ media_item.external_id }}"
+                  style="width: 100%; height: 100%; border: none;"
+                  allow="autoplay; fullscreen; picture-in-picture"
+                  allowfullscreen
+                  loading="lazy"
+                ></iframe>
+              {%- endif -%}
+            </cylindo-custom-content>
+
+        {%- endcase -%}
+      {%- endif -%}
+    {%- endfor -%}
+
+    <cylindo-thumbnail-bar/>
+  </cylindo-viewer>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // Store variant extra data globally
+      window.variantExtraData = {
+        {% for v in product.variants %}
+          "{{ v.id }}": {{ v.metafields.custom | json }}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      };
+
+      // Store all product media with their SKUs for dynamic updates
+      window.productMediaData = [
+        {%- for media_item in product.media -%}
+          {
+            id: {{ media_item.id | json }},
+            type: {{ media_item.media_type | json }},
+            sku: {{ media_item.alt | default: '' | split: ':' | first | json }},
+            {% if media_item.media_type == 'image' %}
+              src: {{ media_item.src | json }},
+              featured_image: {{ media_item | image_url: width: 1946 | json }},
+            {% elsif media_item.media_type == 'video' %}
+              sources: [
+                {%- for source in media_item.sources -%}
+                  {
+                    format: {{ source.format | json }},
+                    height: {{ source.height | json }},
+                    width: {{ source.width | json }},
+                    mime_type: {{ source.mime_type | json }},
+                    url: {{ source.url | json }}
+                  }{% unless forloop.last %},{% endunless %}
+                {%- endfor -%}
+              ],
+            {% elsif media_item.media_type == 'external_video' %}
+              host: {{ media_item.host | json }},
+              external_id: {{ media_item.external_id | json }},
+            {% endif %}
+            alt: {{ media_item.alt | json }},
+            preview_image: {{ media_item.preview_image.src | json }}
+          }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ];
+
+      // Store variant data for SKU lookup
+      window.productVariantsData = {{ product.variants | json }};
+
+      // State management
+      let customConfigString = null;
+      let customFacingValue = null;
+      let isInitialized = false;
+
+      // ===== CYLINDO UPDATE FUNCTIONS =====
+      
+      function updateCylindoFrames(facingValue) {
+        const viewer = document.getElementById("cylindo-viewer");
+        if (!viewer) return;
+
+        const cylindo360 = viewer.querySelector('cylindo-360');
+        if (!cylindo360) return;
+
+        // Remove existing frames
+        const existingFrames = cylindo360.querySelectorAll('cylindo-360-frame');
+        existingFrames.forEach(frame => frame.remove());
+
+        // Define frames based on FACING
+        let frames = [5, 29, 1, 9, 25, 17]; // Default (Left)
+        
+        if (facingValue && facingValue.toUpperCase().includes('RIGHT')) {
+          frames = [29, 5, 1, 9, 25, 17];
+        }
+
+        // Add new frames
+        frames.forEach(frameNumber => {
+          const frameElement = document.createElement('cylindo-360-frame');
+          frameElement.setAttribute('frame', frameNumber.toString());
+          cylindo360.appendChild(frameElement);
+        });
+
+        console.log('🔄 Updated Cylindo frames for facing:', facingValue, 'Frames:', frames);
+      }
+
+      function applyCylindoConfiguration(configString) {
+        const viewer = document.getElementById("cylindo-viewer");
+        if (!viewer) {
+          console.warn('Cylindo viewer not found');
+          return;
+        }
+
+        console.log('🎨 Applying Cylindo configuration:', configString);
+        viewer.setAttribute("configuration", configString);
+
+        // Force refresh if method exists (some Cylindo versions need this)
+        if (viewer.refresh && typeof viewer.refresh === 'function') {
+          setTimeout(() => viewer.refresh(), 100);
+        }
+      }
+
+      function updateCustomContent(variantId) {
+        const viewer = document.getElementById("cylindo-viewer");
+        if (!viewer) {
+          console.warn('Cylindo viewer not found');
+          return;
+        }
+
+        const variantData = window.productVariantsData.find(v => v.id == variantId);
+        if (!variantData) {
+          console.warn('Variant data not found for ID:', variantId);
+          return;
+        }
+
+        const variantSku = variantData.sku;
+        const featuredMediaId = variantData.featured_media?.id;
+        
+        console.log('🖼️ Updating custom content for variant SKU:', variantSku);
+
+        // Remove existing custom content
+        const existingContent = viewer.querySelectorAll('cylindo-custom-content');
+        existingContent.forEach(content => content.remove());
+
+        // Find cylindo-360 to insert content before it
+        const cylindo360 = viewer.querySelector('cylindo-360');
+        if (!cylindo360) {
+          console.warn('cylindo-360 element not found');
+          return;
+        }
+
+        // Filter and add custom content for this variant
+        let imageIndex = 0;
+        let videoIndex = 0;
+
+        window.productMediaData.forEach(media => {
+          // Skip if media has a SKU and it doesn't match the variant SKU
+          if (media.sku && media.sku !== '' && media.sku !== variantSku) {
+            return;
+          }
+
+          // Skip featured media for images
+          if (media.type === 'image' && media.id === featuredMediaId) {
+            return;
+          }
+
+          const customContent = document.createElement('cylindo-custom-content');
+
+          switch (media.type) {
+            case 'image':
+              imageIndex++;
+              const imgIndexStr = String(imageIndex).padStart(2, '0');
+              customContent.setAttribute('slot', `Image(${imgIndexStr})`);
+              customContent.setAttribute('thumbnail-src', media.featured_image);
+              customContent.innerHTML = `<img src="${media.featured_image}" style="width: 100%; height: 100%; object-fit: contain;" alt="${media.alt || ''}" loading="lazy">`;
+              break;
+
+            case 'video':
+              videoIndex++;
+              const vidIndexStr = String(videoIndex).padStart(2, '0');
+              customContent.setAttribute('slot', `Video(${vidIndexStr})`);
+              customContent.setAttribute('thumbnail-src', media.preview_image);
+              
+              // Get the best quality video source (prefer HD 720p, fall back to SD)
+              let videoUrl = '';
+              if (media.sources && media.sources.length > 0) {
+                // Find HD 720p MP4
+                const hdSource = media.sources.find(s => s.format === 'mp4' && s.height === 720);
+                // Fall back to SD 480p MP4
+                const sdSource = media.sources.find(s => s.format === 'mp4' && s.height === 480);
+                // Use any MP4 source as last resort
+                const anyMp4 = media.sources.find(s => s.format === 'mp4');
+                
+                const selectedSource = hdSource || sdSource || anyMp4;
+                if (selectedSource) {
+                  videoUrl = selectedSource.url;
+                  // Add https: if missing
+                  if (videoUrl.startsWith('//')) {
+                    videoUrl = 'https:' + videoUrl;
+                  }
+                }
+              }
+              
+              if (videoUrl) {
+                customContent.innerHTML = `<video controls preload="metadata" style="width: 100%; height: 100%;"><source src="${videoUrl}" type="video/mp4"></video>`;
+              } else {
+                console.warn('No valid video source found for media:', media);
+              }
+              break;
+
+            case 'external_video':
+              videoIndex++;
+              const extVidIndexStr = String(videoIndex).padStart(2, '0');
+              customContent.setAttribute('slot', `Video(${extVidIndexStr})`);
+              customContent.setAttribute('thumbnail-src', media.preview_image);
+              
+              let embedUrl = '';
+              if (media.host === 'youtube') {
+                embedUrl = `https://www.youtube-nocookie.com/embed/${media.external_id}?controls=1&rel=0`;
+              } else if (media.host === 'vimeo') {
+                embedUrl = `https://player.vimeo.com/video/${media.external_id}`;
+              }
+              
+              if (embedUrl) {
+                customContent.innerHTML = `<iframe src="${embedUrl}" style="width: 100%; height: 100%; border: none;" allow="autoplay; encrypted-media; fullscreen" allowfullscreen loading="lazy"></iframe>`;
+              }
+              break;
+          }
+
+          // Insert before cylindo-360
+          viewer.appendChild(customContent);
+        });
+
+        console.log(`✅ Added ${imageIndex} images and ${videoIndex} videos for variant`);
+      }
+
+      // ===== CUSTOM SWATCH EVENT LISTENER =====
+      
+      document.addEventListener('customSwatchesChanged', function(event) {
+        console.log('📢 Received customSwatchesChanged event:', event.detail);
+        
+        const { configString, facingValue } = event.detail;
+        
+        // Store custom configuration
+        if (configString) {
+          customConfigString = configString;
+          applyCylindoConfiguration(configString);
+        }
+        
+        // Store and apply facing value
+        if (facingValue) {
+          customFacingValue = facingValue;
+          updateCylindoFrames(facingValue);
+        }
+      });
+
+      // ===== VARIANT CHANGE LOGIC =====
+      
+      function buildConfigFromVariant(variantId) {
+        const variantData = window.productVariantsData.find(v => v.id == variantId);
+        const metafields = window.variantExtraData?.[variantId];
+
+        if (!variantData || !metafields) {
+          console.warn('Variant data not found for ID:', variantId);
+          return null;
+        }
+
+        console.log('🔍 Building Cylindo config from variant:', variantData);
+        
+        const cylindoKeyMap = {
+          extra_data_color: "COLOR",
+          extra_data_facing: "FACING",
+          extra_data_arm_style: "ARM_STYLE",
+          extra_data_leg_style: "LEG_STYLE",
+          extra_data_seat_comp: "SEAT_COMP",
+          extra_data_seat_back_comp: "SEAT_COMP",
+        };
+
+        const configParts = [];
+
+        for (let i = 1; i <= 3; i++) {
+          const optionValue = variantData[`option${i}`];
+          if (!optionValue) continue;
+
+          const matchedKey = Object.keys(metafields).find(
+            key => typeof metafields[key] === "string" && 
+                   metafields[key].toUpperCase() === optionValue.toUpperCase()
+          );
+
+          if (matchedKey) {
+            let cylindoKey = cylindoKeyMap[matchedKey];
+            let value;
+
+            if (matchedKey === "extra_data_color" && metafields.extra_data_cylindo_material_cd) {
+              value = metafields.extra_data_cylindo_material_cd;
+            } else {
+              value = metafields[matchedKey];
+            }
+
+            configParts.push(`${cylindoKey}:${value}`);
+          }
+        }
+
+        return configParts.join(",");
+      }
+
+      function updateCylindo() {
+        const variantInput = document.querySelector('.product-variant-id');
+        if (!variantInput) return;
+
+        const variantId = variantInput.value;
+        let configString;
+
+        // Priority 1: Use custom swatch configuration if available
+        if (customConfigString) {
+          configString = customConfigString;
+          
+          // Update frames if custom facing is set
+          if (customFacingValue) {
+            updateCylindoFrames(customFacingValue);
+          }
+        } 
+        // Priority 2: Build from variant data
+        else {
+          configString = buildConfigFromVariant(variantId);
+        }
+
+        // Apply configuration
+        if (configString) {
+          applyCylindoConfiguration(configString);
+        }
+
+        // Update custom content (images and videos) for the new variant
+        updateCustomContent(variantId);
+      }
+
+      function initVariantObserver() {
+        const variantInput = document.querySelector('.product-variant-id');
+        if (!variantInput) {
+          console.warn('Variant input not found');
+          return;
+        }
+
+        if (isInitialized) return;
+        isInitialized = true;
+
+        // Initial update
+        updateCylindo();
+
+        // Watch for variant changes
+        const observer = new MutationObserver(updateCylindo);
+        observer.observe(variantInput, { 
+          attributes: true, 
+          attributeFilter: ['value'] 
+        });
+
+        console.log('✅ Cylindo variant observer initialized');
+      }
+
+      // ===== INITIALIZATION =====
+      
+      // Try to initialize immediately
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initVariantObserver);
+      } else {
+        initVariantObserver();
+      }
+
+      // Re-attach if DOM is replaced (for themes with AJAX cart, etc)
+      const bodyObserver = new MutationObserver(() => {
+        if (document.querySelector('.product-variant-id') && !isInitialized) {
+          initVariantObserver();
+        }
+      });
+      
+      bodyObserver.observe(document.body, { 
+        childList: true, 
+        subtree: true 
+      });
+
+    })();
+  </script>
+{%- else -%}
+  <!-- Default Shopify product media -->
   <product-modal-opener
     class="product__modal-opener product__modal-opener--{{ media.media_type }}"
     data-modal="#ProductMediasModal-{{ modal_id }}"
     onclick="document.querySelector('#ProductMediasModal-{{ modal_id }}').open()"
   >
-    <span
-      class="product__media-icon motion-reduce quick-add-hidden{% if media.media_type == 'image' %} product__media-icon--{{ section.settings.image_zoom }}{% endif %}"
-      aria-hidden="true"
-    >
-      {% case media.media_type %}
-        {% when 'video', 'external_video' %}
-          <span class="svg-wrapper">
-            {{- 'icon-play.svg' | inline_asset_content -}}
-          </span>
-        {% when 'model' %}
-          <span class="svg-wrapper">
-            {{- 'icon-3d-model.svg' | inline_asset_content -}}
-          </span>
-        {% else %}
-          <span class="svg-wrapper">
-            {{- 'icon-zoom.svg' | inline_asset_content -}}
-          </span>
-      {% endcase %}
-    </span>
-    {%- render 'loading-spinner' -%}
+    <!-- existing image rendering -->
     <div class="product__media media media--transparent">
       {{
         media.preview_image
@@ -89,18 +526,7 @@
           widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946'
       }}
     </div>
-    <button
-      class="product__media-toggle quick-add-hidden product__media-zoom-{{ section.settings.image_zoom }}"
-      type="button"
-      aria-haspopup="dialog"
-      data-media-id="{{ media.id }}"
-    >
-      <span class="visually-hidden">
-        {{ 'products.product.media.open_media' | t: index: position }}
-      </span>
-    </button>
   </product-modal-opener>
-
   {%- if media.media_type != 'image' -%}
     {%- if media.media_type == 'model' -%}
       <product-model class="deferred-media media media--transparent" data-media-id="{{ media.id }}">
@@ -147,7 +573,7 @@
         endcase
       -%}
     </template>
-
+  
     {%- if media.media_type == 'model' -%}
       </product-model>
       {%- if xr_button -%}
@@ -170,4 +596,5 @@
       </deferred-media>
     {%- endif -%}
   {%- endif -%}
+{%- endif -%}
 </div>

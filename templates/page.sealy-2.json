@@ -1,0 +1,642 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1761244668e32203ad": {
+      "type": "_blocks",
+      "settings": {}
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_no_sapce_qfTath": {
+      "type": "image-banner-no-sapce",
+      "name": "Image banner no space",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://collections/sealy-mattresses",
+        "image": "shopify://shop_images/43374-01-SEA_MOR_Furniture_NYE_Banners_Homepage_1800x750_A_01Artboard_1.jpg",
+        "image_mobile": "shopify://shop_images/43374-01-SEA_MOR_Furniture_NYE_Banners_Homepage_1800x750_A_01Artboard_1.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "brand_features_YtbpzR": {
+      "type": "brand-features",
+      "blocks": {
+        "feature_yH7ixD": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/1_2x_1_8288e123-d339-4243-93a7-c22ad0047841.png",
+            "title": "Comfort you can count on",
+            "description": "<p>Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work - testing above and beyond industry standards to give you the quality you need for the sleep you deserve.</p>"
+          }
+        },
+        "feature_yYXjgN": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/1_2x_2.png",
+            "title": "Proud Supporter of You",
+            "description": "<p>indulge in personlized comfort with Copper Gel Aero Fusion foam and bamboo charcoal layers. These premium materials regulate temperature, absorb odors, and cushion your body for enhanced support and durability</p>"
+          }
+        },
+        "feature_8Lw8pB": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/1_2x_3.png",
+            "title": "Industry-Leading Standards",
+            "description": "<p>When you sleep on a Sealy®, you can be confident that it’s built to last. All our mattresses are engineered to exceed industry testing standards to ensure they’ll stand the test of time. It’s next-level support and all-over comfort, backed by quality you can trust.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "feature_yH7ixD",
+        "feature_yYXjgN",
+        "feature_8Lw8pB"
+      ],
+      "disabled": true,
+      "settings": {
+        "card_text_align": "center",
+        "heading": "Reliable Support for Restful Sleep",
+        "title_font_size": 30,
+        "description": "<p>Inspired by Sealy's pioneering work with orthopedic specialists, this is a collection 140 years in the making. Each Posturepedic® mattress features Sealy's legendary targeted support for your core and responsive coils for a satisfying night's sleep.</p>",
+        "text_color": "#1a1b18",
+        "card_background_color": "#f7f7f7",
+        "columns": 3,
+        "card_padding": 20
+      }
+    },
+    "brand_voted_product_XtFnwT": {
+      "type": "brand-voted-product",
+      "blocks": {
+        "product_XVVCp4": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "label_text": "Classic Comfort",
+            "image": "shopify://shop_images/Posturepedic_Spring_mattress_with_a_red_Save_25_badge_2x_ffc35857-3edc-4053-9ab0-f6b5a38d3ae1.png",
+            "product_title": "Sealy Posturepedic® Spring",
+            "product_description": "<p>Provides responside comfort & support at an affordable price.</p>"
+          }
+        },
+        "product_6aXCKk": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "sealy-albany-ii-hybrid-medium-mattress-salbm",
+            "label_text": "Most Popular",
+            "image": "shopify://shop_images/ALBANY.png",
+            "product_title": "Sealy Posturepedic® Hybrid",
+            "product_description": "<p>Best-selling mattress inspired by our work with orthopedic specialists</p>"
+          }
+        },
+        "product_xM7y69": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
+            "label_text": "Most Advanced",
+            "image": "shopify://shop_images/Sealy_Posturepedic_Hybrid_mattress_with_a_red_badge_advertising_2x_a8315aba-1d14-4577-8fdb-04799fb8834c.png",
+            "product_title": "Sealy Posturepedic® Elite",
+            "product_description": "<p>A superior collection that takes cooling, comfort & support to the next level</p>"
+          }
+        }
+      },
+      "block_order": [
+        "product_XVVCp4",
+        "product_6aXCKk",
+        "product_xM7y69"
+      ],
+      "disabled": true,
+      "settings": {
+        "voted_banner_icon": "shopify://shop_images/Americas_1_Mattress_Brand_2x_3979d2f3-79bd-4e0c-bbcf-b6c2e152ec0e.png",
+        "voted_banner_heading": "Voted #1 Most Trusted Mattress Brand in America",
+        "voted_banner_subtext": "2024 BrandSpark® American Trust Study",
+        "voted_heading": "Featuring our latest cool",
+        "voted_subtext": "Your best rest comes from Sealy®",
+        "section_background_color": "#1e4f91",
+        "button_background_color": "#1e4f92",
+        "subtext_color": "#dc0069"
+      }
+    },
+    "17612447505b72ee66": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_b20847c_kRrAiy": {
+          "type": "ai_gen_block_b20847c",
+          "settings": {
+            "layout": "video_left",
+            "max_width": 1600,
+            "gap": 40,
+            "gap_mobile": 20,
+            "background_color": "#ffffff",
+            "video_url": "https://morfurniture.canto.com/direct/video/ttojbv16nt11909aaoh3kgu56s/fDPQ4_D00NIcyH8u3AYpXSlvQG4/play",
+            "video_border_radius": 0,
+            "heading": "Comfort you can count on",
+            "text": "Sealy® is ranked America's #1 Mattress Brand.* Even after 140 years, we still check our work – testing above and beyond industry standards to give you the quality you need for the sleep you deserve.",
+            "text_padding": 20,
+            "heading_size": 40,
+            "heading_size_mobile": 28,
+            "heading_color": "#2b2b2b",
+            "heading_spacing": 20,
+            "text_size": 16,
+            "text_size_mobile": 14,
+            "text_color": "#434341",
+            "text_spacing": 25,
+            "button_text": "Learn more",
+            "button_link": "",
+            "button_text_size": 16,
+            "button_bg_color": "#35454e",
+            "button_hover_bg_color": "#2b2b2b",
+            "button_text_color": "#ffffff",
+            "button_border_radius": 4,
+            "padding_top": 50,
+            "padding_bottom": 50,
+            "padding_horizontal": 20,
+            "padding_top_mobile": 30,
+            "padding_bottom_mobile": 30,
+            "padding_horizontal_mobile": 15
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_b20847c_kRrAiy"
+      ],
+      "settings": {}
+    },
+    "brand_image_with_text_j4ipyx": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_6D7EWD": {
+          "type": "heading",
+          "settings": {
+            "heading": "ALBANY II",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
+            "heading_size": "h1"
+          }
+        },
+        "text_t9BPtr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Sealy Albany II Hybrid Medium Mattress offers a balanced sleep experience that’s perfect for growing teens, guest rooms, or solo sleepers who want supportive comfort without sacrificing softness. Its hybrid design combines the contouring benefits of memory foam with the responsive support of coils, helping to relieve pressure while keeping your spine aligned.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_C6h8hj": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "shopify://products/sealy-albany-ii-hybrid-medium-mattress-salbm",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_6D7EWD",
+        "text_t9BPtr",
+        "button_C6h8hj"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "brand-page-width",
+        "theme_color": "#1d4f91",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Albany_Hybrid_II_Styled.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_MG3TwF": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_7NdY3q": {
+          "type": "heading",
+          "settings": {
+            "heading": "BRENHAM II",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
+            "heading_size": "h1"
+          }
+        },
+        "text_AAYCmV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>When you’re strong but like things soft, the Sealy 13.5” Soft Hybrid Brenham Mattress, is for you. Made with the support of high-density coils and the softness of memory foam, it has the comfort level you are looking for. </p>",
+            "text_style": "body"
+          }
+        },
+        "button_8VG8FN": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "shopify://products/sealy-brenham-ii-hybrid-firm-mattress-sbrem",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_7NdY3q",
+        "text_AAYCmV",
+        "button_8VG8FN"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "brand-page-width",
+        "theme_color": "#1d4f91",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Brenham_Hybrid_II_Split_Styled.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_bjJHrY": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_NKXjc3": {
+          "type": "heading",
+          "settings": {
+            "heading": "HIGH POINT II",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
+            "heading_size": "h1"
+          }
+        },
+        "text_xfdG6P": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Enjoy a relaxed and supportive sleep on the Sealy Hybrid High Point Mattress. The modern hybrid structure of high-density coils and the softness of memory foam combine to create a comfortable mattress with firm support. This is the firm mattress of your dreams. Make your nights better and your dreams sweeter, so your days will be better. Wake up feeling your best and prepared to take on whatever the day can throw at you!</p>",
+            "text_style": "body"
+          }
+        },
+        "button_3Q34n3": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "shopify://products/sealy-high-point-ii-hybrid-firm-mattress-ship2",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_NKXjc3",
+        "text_xfdG6P",
+        "button_3Q34n3"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "brand-page-width",
+        "theme_color": "#1d4f91",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Sealy_Hybrid_PosturepedicPlus_21SE-PLH5_SplitKing_Ease_Styled_6adbc059-2dc0-4e17-bfb9-57404f1d461a.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_pay_UPiPbk": {
+      "type": "brand-pay",
+      "disabled": true,
+      "settings": {
+        "url": "",
+        "image": "shopify://shop_images/pay-ways.png",
+        "mobile_image": "shopify://shop_images/pay-ways.png"
+      }
+    },
+    "image_banner_B9kVD7": {
+      "type": "image-banner",
+      "blocks": {
+        "buttons_wYPCAi": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "buttons_wYPCAi"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/42727-01-SEA25_PP_Campaign2_EVG_Jul25_TV_Tag_A_02_THUMB_10_15_2025_7_03_58_PM.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "brand_image_with_text_MzFBaP": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_z6gHwf": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sealy  Adjustable Foundations",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
+            "heading_size": "h1"
+          }
+        },
+        "text_gKQbKe": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Get the kind of sleep you’ve always dreamed of on top of the Sealy Ease 4.0 Adjustable Foundation, Queen. Good sleep begins at the foundation, and this foundation has got your back. With head and foot lift, you can create the kind of bed you’ve always wanted, and get the sleep you need. Operated by wireless remote, the power of better, perfectly supported sleep is in your hands. Say `no’ to counting sheep, and get the restorative sleep you deserve.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_nFf3G3": {
+          "type": "button",
+          "settings": {
+            "button_label": "shop now",
+            "button_link": "shopify://products/sealy-ease-4-adjustable-foundation-sfour",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_z6gHwf",
+        "text_gKQbKe",
+        "button_nFf3G3"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "brand-page-width",
+        "theme_color": "#1d4f91",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Sealy_Hybrid_PosturepedicPlus_21SE-PLH3_SplitKing_EASE_Angled.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_why_sealye_AWNtxA": {
+      "type": "brand-why-sealye",
+      "blocks": {
+        "column_rJtBCw": {
+          "type": "column",
+          "settings": {
+            "title": "Support",
+            "subtitle": "Perfect Sleep",
+            "desc": "The newest Sealy collections feature the best materials — and the latest innovation in coil design — for the deep, relaxing sleep you need to take on tomorrow."
+          }
+        },
+        "column_KVzV4Q": {
+          "type": "column",
+          "settings": {
+            "title": "Quality",
+            "subtitle": "Life Balance",
+            "desc": "All of our Sealy mattresses are rigorously tested to exceed industry testing standards, ensuring they’ll stand the test of time."
+          }
+        },
+        "column_47pkzT": {
+          "type": "column",
+          "settings": {
+            "title": "Value",
+            "subtitle": "Best Savings",
+            "desc": "Sealy is committed to delivering a restful night to every sleeper — regardless of shape, size, sleep style, or budget."
+          }
+        }
+      },
+      "block_order": [
+        "column_rJtBCw",
+        "column_KVzV4Q",
+        "column_47pkzT"
+      ],
+      "name": "Why Sealy",
+      "settings": {
+        "background_image": "shopify://shop_images/s-_13.png",
+        "heading": "Why Sealy?",
+        "subheading": "Tested beyond industry standards, Sealy® has provided quality,comfort, and trusted support, giving millions of people agreat night’s sleep."
+      }
+    },
+    "brand_review_slider_7gaFGE": {
+      "type": "brand-review-slider",
+      "blocks": {
+        "review_3qxqCA": {
+          "type": "review",
+          "settings": {
+            "stars": "shopify://shop_images/stars.png",
+            "title": "\"Sleeping like a baby!\"",
+            "content": "This bed has been amazing!!! I have been getting the best sleep of my life.",
+            "author": "- SleepingSam Columbus, OH",
+            "card_background_color": "#dce9fa",
+            "text_color": "#1d4f91"
+          }
+        },
+        "review_nQXqqV": {
+          "type": "review",
+          "disabled": true,
+          "settings": {
+            "stars": "shopify://shop_images/stars.png",
+            "title": "\"Sleeping like a baby!\"",
+            "content": "This bed has been amazing!!! I have been getting the best sleep of my life.",
+            "author": "- SleepingSam Columbus, OH",
+            "card_background_color": "#dce9fa",
+            "text_color": "#1d4f91"
+          }
+        },
+        "review_9hmzCw": {
+          "type": "review",
+          "disabled": true,
+          "settings": {
+            "stars": "shopify://shop_images/stars.png",
+            "title": "\"Sleeping like a baby!\"",
+            "content": "This bed has been amazing!!! I have been getting the best sleep of my life.",
+            "author": "- SleepingSam Columbus, OH",
+            "card_background_color": "#dce9fa",
+            "text_color": "#1d4f91"
+          }
+        },
+        "sub_heading_Axqmik": {
+          "type": "sub_heading",
+          "settings": {
+            "heading": "Sleepers Love Sealy®"
+          }
+        },
+        "heading_nQUd3h": {
+          "type": "heading",
+          "settings": {
+            "heading": "We Have 23,000+ 5-Star Reviews to Prove It"
+          }
+        }
+      },
+      "block_order": [
+        "review_3qxqCA",
+        "review_nQXqqV",
+        "review_9hmzCw",
+        "sub_heading_Axqmik",
+        "heading_nQUd3h"
+      ],
+      "name": "Review Slider",
+      "settings": {}
+    },
+    "brand_description_TPQ3Hr": {
+      "type": "brand-description",
+      "blocks": {
+        "full_width_button_Rh7ABV": {
+          "type": "full_width_button",
+          "settings": {
+            "content": "SHOP ALL SEALY MATTRESSES >>",
+            "button_link": "shopify://collections/sealy-mattresses",
+            "background_color": "#1e4f91",
+            "text_color": "#ffffff"
+          }
+        },
+        "banner_4JeFz6": {
+          "type": "banner",
+          "settings": {
+            "banner": "shopify://shop_images/40.png",
+            "mobile_banner": "shopify://shop_images/40.png",
+            "content_position": "left",
+            "banner_title": "Try it out!",
+            "banner_subtitle": "<h2><strong>Enjoy a 90 day sleep trial on select Sealy Mattresses**</strong></h2>",
+            "text_color": "#000000",
+            "banner_button_link": "",
+            "banner_button_text": "Learn More!",
+            "button_text_color": "#334fb4",
+            "button_background_color": "#ffffff",
+            "is_text_button": false,
+            "show_button": false
+          }
+        },
+        "description_qG6RGN": {
+          "type": "description",
+          "settings": {
+            "description": "<p>*Based on OpenBrand survey for 12 months ending 12/31/2024.</p><p>**Sleep on your new mattress and protective cover for at least 30 nights to get used to the<br/>amazing comfort and support it offers. If you're not happy with your new sleep system,<br/>prior to the 75th night contact Mor Furniture to begin the process of exchanging your<br/>mattress top(s) for a different TempurPedic / Sealy system more suitable for your<br/>sleeping needs. Exchanges must be completed prior to the 90th day. Mor will work with<br/>you to answer your questions and resolve your concerns.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_button_Rh7ABV",
+        "banner_4JeFz6",
+        "description_qG6RGN"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "1761244668e32203ad",
+    "main",
+    "image_banner_no_sapce_qfTath",
+    "brand_features_YtbpzR",
+    "brand_voted_product_XtFnwT",
+    "17612447505b72ee66",
+    "brand_image_with_text_j4ipyx",
+    "brand_image_with_text_MG3TwF",
+    "brand_image_with_text_bjJHrY",
+    "brand_pay_UPiPbk",
+    "image_banner_B9kVD7",
+    "brand_image_with_text_MzFBaP",
+    "brand_why_sealye_AWNtxA",
+    "brand_review_slider_7gaFGE",
+    "brand_description_TPQ3Hr"
+  ]
+}

@@ -12,13 +12,15 @@
 
 .picture-wall__grid {
   display: grid;
-  gap: 3.2rem;
+  gap: 16px;
   grid-template-columns: repeat(2, 1fr);
 }
 
 .picture-wall__item {
   position: relative;
   height: 33rem;
+  border-radius: 4px;
+  overflow: hidden;
 }
 
 .picture-wall__image {
@@ -50,7 +52,6 @@
 @media screen and (min-width: 750px) {
   .picture-wall__grid {
     display: grid;
-    gap: 3.2rem;
     grid-template-columns: repeat(7, 1fr);
     grid-template-rows: repeat(2, 33rem);
   }
@@ -99,10 +100,6 @@
 }
 
 @media screen and (max-width: 749px) {
-  .picture-wall__grid {
-    gap: 2rem;
-  }
-  
   .picture-wall__item {
     height: 25rem;
   }
@@ -145,12 +142,14 @@
 {% endstyle %}
 
 <div 
-  class="picture-wall color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}" 
+  class="picture-wall mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}" 
   style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;"
 > 
-  <div class="delivery-page-width">
+  <div class="page-width">
     {%- if section.settings.title != blank -%}
-      <h2 class="picture-wall__title fs-34">{{ section.settings.title | escape }}</h2>
+      <div class="section-heading">
+        <h2>{{ section.settings.title | escape }}</h2>
+      </div>
     {%- endif -%}
     {% assign desktopImages = section.blocks | where: "type", "desktop_image" %}
     {% assign mobileImages = section.blocks | where: "type", "mobile_image" %}

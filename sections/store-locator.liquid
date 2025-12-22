@@ -1,0 +1,50 @@
+{{ 'store-locator.css' | asset_url | stylesheet_tag }}
+{% liquid
+    assign store_locators = shop.metafields.custom.stores_data.value
+%}
+
+<script type="application/json" data-stores>
+    {{ store_locators | json }}
+</script>
+<div class="section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    <div class="page-width">
+        <div class="store-locator-description small:hide">{{ section.settings.store_locator_description }}</div>
+        <div class="store-locator-title__wrapper flex justify-between">
+            <div class="store-locator-title ">
+                <h1>Store Locations</h1>
+            </div>
+            <div class="store-locator__my-store-info flex items-end flex-1 justify-between">
+                <div class="selected-zipcode">ZIP Code: <span></span></div>
+                <div class="selected-store">
+                    My store: <span></span>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="store-locator__content">
+            {%- render 'loading-spinner' -%}
+            {% render 'store-locator__side' %}
+            {% render 'store-locator__main', store_locators: store_locators %}
+        </div>
+
+    </div>
+</div>
+
+<script src="{{ 'store-locator.js' | asset_url }}" async></script>
+
+{% schema %}
+ {
+  "name": "Store Locator",
+  "class": "store-locater-section",
+  "settings": [{
+    "type": "text",
+    "id": "store_locator_description",
+    "label": "Store Locator Description",
+    "default": "Grand Opening Alert! Join our Friends and Family Event at our new store in Lone Tree, CO. RSVP Now )"
+  }],
+  "presets": [
+      {"name": "Store Locator"}
+   ],
+ }
+{% endschema %}

@@ -106,7 +106,10 @@ details[open].menu-opening > .menu-drawer__submenu {
 .menu-drawer summary.menu-drawer__menu-item {
   padding-right: 5.2rem;
 }
-
+.menu-drawer summary.menu-drawer__menu-item > a {
+  color: #434341;
+  text-decoration: none;
+}
 .menu-drawer__menu-item--active,
 .menu-drawer__menu-item:focus,
 .menu-drawer__close-button:focus,

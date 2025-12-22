@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
@@ -23,32 +24,32 @@
         "banner_item_7qNgjF": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/nighttime_2x_938f348b-421e-41a9-b330-89e8806e4b9a.png",
-            "title": "90-Night Trial",
+            "item_icon": "shopify://shop_images/Enhance_Value_Props.original.avif",
+            "title": "In-Home Delivery",
             "item_subtitle": ""
           }
         },
         "banner_item_PbjMyA": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/daytime_icon_2x_cc6f6577-ff17-4334-9bfc-b782d102d4ce.png",
-            "title": "White Glove Delivery",
+            "item_icon": "shopify://shop_images/Enhance-Value-Props_0006_Vector-Smart-Object.original.avif",
+            "title": "90-Night Sleep Trial",
             "item_subtitle": ""
           }
         },
         "banner_item_FA4MhK": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/1_year_warranty_2x_a7609b9d-09d7-4eec-b531-3e5932c9e15e.png",
-            "title": "10-Year Warranty",
+            "item_icon": "shopify://shop_images/Enhance-Value-Props_0002_Vector-Smart-Object.avif",
+            "title": "0%APR for 60 Months",
             "item_subtitle": ""
           }
         },
         "banner_item_HWQWn7": {
           "type": "banner_item",
           "settings": {
-            "item_icon": "shopify://shop_images/star_icon_2x_2bb6fbcc-c916-465b-a67f-9108349074db.png",
-            "title": "0% APR for 36 Months!",
+            "item_icon": "shopify://shop_images/Enhance-Value-Props_0001_Vector-Smart-Object.original.avif",
+            "title": "10-Year Warranty",
             "item_subtitle": ""
           }
         }
@@ -62,8 +63,8 @@
       "settings": {
         "banner_image": "shopify://shop_images/22.png",
         "mobile_banner_image": "shopify://shop_images/22.png",
-        "banner_item-background": "#efe8f5",
-        "banner_item-text-color": "#1f1a5e"
+        "banner_item-background": "#ffffff",
+        "banner_item-text-color": "#00103b"
       }
     },
     "brand_features_YtbpzR": {
@@ -72,33 +73,33 @@
         "feature_yH7ixD": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/34.png",
-            "title": "Moves as You Move",
-            "description": "<p>The GelFlex® Grid is designed to offer auniversally life-changing sleep for all bodies and positions.</p>"
+            "image": "shopify://shop_images/OrderPlaced.width-250.avif",
+            "title": "Order Placed",
+            "description": "<p>Within 48 hours of receiving your online mattress order, we’ll send it to one of our US-based manufacturing facilities.</p>"
           }
         },
         "feature_Kz6KJk": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/35.png",
-            "title": "Balances Temperature",
-            "description": "<p>Fall asleep and stay asleep - Grid design features up to 1,400 air channels that naturally draw away excess heat ensuringan optimal sleep temperature and cooler sleep.</p>"
+            "image": "shopify://shop_images/HandcraftV2.width-250.avif",
+            "title": "Handcrafting Begins",
+            "description": "<p>Our Master Craftsmen will carefully hand-build your mattress using the highest-quality materials available.</p>"
           }
         },
         "feature_DX6gDP": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/Clipboard_-_2025-04-28_19.50.52.png",
-            "title": "Instant Pressure Relief",
-            "description": "<p>Proprietary design conforms around the body and cradles pressure points for comfortable alignment that may reduce common aches and pains.</p>"
+            "image": "shopify://shop_images/ShippingSchedV2.width-250.avif",
+            "title": "Shipping Details",
+            "description": "<p>Once complete, we’ll package your order and ship it to a local delivery partner who will reach out to schedule delivery.</p>"
           }
         },
         "feature_f8wrwe": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/36.png",
-            "title": "Always Supportive",
-            "description": "<p>No sinking, no sagging, no problem. Airy,durable, bounce-back Grid keeps backand limbs supported.</p>"
+            "image": "shopify://shop_images/InHomeHepburnV2.width-250.avif",
+            "title": "In-Home Delivery",
+            "description": "<p>Our local team will place your new mattress in the room of your choice and even remove your old one (if requested).</p>"
           }
         }
       },
@@ -110,13 +111,13 @@
       ],
       "settings": {
         "card_text_align": "left",
-        "heading": "SOLUTIONS FOR YOUR SLEEP PROBLEMS",
+        "heading": "Made to Order Just for You",
         "title_font_size": 28,
         "description": "",
         "text_color": "#1a1b18",
-        "card_background_color": "#efe9f5",
+        "card_background_color": "#f8f5f3",
         "columns": 4,
-        "card_padding": 20
+        "card_padding": 30
       }
     },
     "brand_image_with_text_jBxgCN": {
@@ -125,14 +126,16 @@
         "heading_T3iJWB": {
           "type": "heading",
           "settings": {
-            "heading": "Essentials Collection",
+            "heading": "Estate  Collection",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_qziRL6": {
           "type": "text",
           "settings": {
-            "text": "<p>Experience the instantly adaptive GelFlex® Grid - at Purple's best price.</p><ul><li><strong>Patented GelFlex® Grid relieves pressure + supports</strong></li><li><strong>Naturally balances temperature for cooler sleep</strong></li></ul>",
+            "text": "<p>Upgraded beds that take pressure relief and support to the next level.</p><ul><li><strong>Features an enhanced cool-to-the-touch cover.</strong></li><li><strong>TEMPUR-Indulge™ Memory Foam – a premium foam engineered by the sleep scientists at Tempur-Pedic®.</strong></li></ul>",
             "text_style": "subtitle"
           }
         },
@@ -148,7 +151,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://collections/vendor-stearns-foster",
             "button_style_secondary": false
           }
         }
@@ -161,7 +164,8 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "theme_color": "#2b2b2b",
+        "custom_class": "brand-page-width",
+        "theme_color": "#00103b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/RestorePlus_mattress_in_bedroom_setting.png",
         "height": "adapt",
@@ -192,6 +196,8 @@
           "type": "heading",
           "settings": {
             "heading": "Premium Collection",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -216,9 +222,11 @@
         "text_WAg8kT",
         "button_zemgcY"
       ],
+      "disabled": true,
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "theme_color": "#2b2b2b",
+        "custom_class": "brand-page-width",
+        "theme_color": "#00103b",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/Restore_mattress_in_bedroom_setting.png",
         "height": "adapt",
@@ -248,14 +256,16 @@
         "heading_9UXJHK": {
           "type": "heading",
           "settings": {
-            "heading": "Luxe Collection",
+            "heading": "E<strong>xceptional Support</strong>",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_Gw7zAB": {
           "type": "text",
           "settings": {
-            "text": "<p>Indulge in luxurious comfort with a Quilted Euro Top - Purple's Rejuvenate mattressesare supported by a zoned coil system and GelFlex Grid Plus\" for maximum bodysupport and pressure relief.</p><ul><li><strong>GelFlex Grid Plus\" offers maximum support + stability</strong></li><li><strong>Quilted Euro Top delivers decadent, pillowy comfort </strong></li><li><strong>Multiple top-tier comfort layers provide unmatched pressure relief</strong></li><li><strong>Zoned coils deliver targeted support promoting body alignment</strong></li></ul>",
+            "text": "<p></p><p>The Lux Estate Collection features our upgraded<strong>IntelliCoil®HD</strong>innersprings — a one-of-a-kind design allowing sleepers of all body types to enjoy a perfect level of all-night support.<br/><br/></p>",
             "text_style": "body"
           }
         },
@@ -275,9 +285,10 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "theme_color": "#2b2b2b",
+        "custom_class": "brand-page-width",
+        "theme_color": "#00103b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/RestorePremier_mattress_in_bedroom_setting.png",
+        "image": "shopify://shop_images/SF175YearsBV1.original_1.width-1000.avif",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -301,6 +312,7 @@
     },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
+      "disabled": true,
       "settings": {
         "url": "",
         "image": "shopify://shop_images/25_5babe965-35c8-4573-a401-efbf76701150.png",
@@ -313,14 +325,16 @@
         "heading_aX9eL4": {
           "type": "heading",
           "settings": {
-            "heading": "Purple Harmony\" Pillow",
+            "heading": "<strong>Timeless Design</strong>",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_M799LC": {
           "type": "text",
           "settings": {
-            "text": "<p>The Greatest Pillow Ever Invented\". Unmatched cooling comfort with a luxurious,weightless feel and responsive support.</p><ul><li><strong>Honeycomb GelFlex® Grid boosts cooling + pressure relief</strong></li><li><strong>Talalay Latex promotes an airy, bouncy feel</strong></li><li><strong>Moisture-Wicking, Stretch Knit Cover adds breathability</strong></li><li><strong>3 height options for all sleep positions</strong></li><li><strong>Safe,Certified Clean Air Gold materials</strong></li></ul>",
+            "text": "<p></p><p>We know how much time and care you put into designing your bedroom, so we put the same time and care into designing our mattresses. Ensuring the timeless design of your bed will last for years to come.<br/></p><p></p>",
             "text_style": "subtitle"
           }
         },
@@ -340,9 +354,10 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "theme_color": "#2b2b2b",
+        "custom_class": "brand-page-width",
+        "theme_color": "#00103b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/31.png",
+        "image": "shopify://shop_images/SF175YearsAV2.original_1.width-1000.avif",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -370,14 +385,16 @@
         "heading_UDpn3w": {
           "type": "heading",
           "settings": {
-            "heading": "SoftStretch® Sheet Set",
+            "heading": "<strong>Hand-Layered Luxury</strong>",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_Ei9yBq": {
           "type": "text",
           "settings": {
-            "text": "<p>Indulge in luxurious comfort with a Quilted Euro Top - Purple's Rejuvenate mattressesare supported by a zoned coil system and GelFlex Grid Plus\" for maximum bodysupport and pressure relief.</p><ul><li><strong>Silky-soft, stretchy sheets</strong></li><li><strong>Designed to enhance the true comfort of your Purple mattress</strong></li><li><strong>One-of-a-kind moisture-wicking, breathable, Bamboo Viscose sheets</strong></li><li><strong>Temperature regulating so you don't sleep too hot or too cold</strong></li><li><strong>Superior durability with noticeably high-quality fabric that feels like a million bucks</strong></li><li><strong>True fit, stay-put band, and satisfyingly flowy fabric look picture perfect</strong></li></ul>",
+            "text": "<p></p><p>Our most-talented Master Craftsmen spend more than 6 months refining and perfecting their skills. They hand-stitch every inch of the mattress and hand-sign the label once it’s complete.</p><p></p><p></p>",
             "text_style": "subtitle"
           }
         },
@@ -397,9 +414,10 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "theme_color": "#2b2b2b",
+        "custom_class": "brand-page-width",
+        "theme_color": "#00103b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
+        "image": "shopify://shop_images/SF175YearsCV1.original_1.width-1000.avif",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -435,6 +453,8 @@
           "type": "heading",
           "settings": {
             "heading": "Purple sleep is life-changing sleep",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -462,6 +482,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "#efe8f5",
         "image": "shopify://shop_images/26.png",
@@ -494,7 +515,7 @@
           "settings": {
             "banner": "shopify://shop_images/33.png",
             "content_position": "left",
-            "banner_title": "You Dream. Together We Give.",
+            "banner_title": "175 Years of Comfort, Perfected.",
             "banner_subtitle": "<p>Test a mattress. Get a qift. We'll make a donation. In 2023 alone,<br/>we raised over $1,500,000 for our partner charities.</p>",
             "text_color": "#000000",
             "banner_button_link": "",
@@ -550,7 +571,7 @@
         "heading_t73DwW": {
           "type": "heading",
           "settings": {
-            "heading": "Purple Reviews"
+            "heading": "175 Years of Comfort, Perfected."
           }
         },
         "sub_heading_eeU89R": {
@@ -572,6 +593,7 @@
     },
     "video_9XKdEt": {
       "type": "video",
+      "disabled": true,
       "name": "t:sections.video.presets.name",
       "settings": {
         "heading": "",
@@ -593,28 +615,25 @@
         "stat_BLM383": {
           "type": "stat",
           "settings": {
-            "icon": "shopify://shop_images/pain_icon_2x_96d78ae1-9c70-4494-8eb4-d38adf616746.png",
-            "value": "40%",
-            "label": "Reduction in pain",
-            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+            "value": "\"Quality & Comfort\"",
+            "label": "",
+            "description": "The comfort of Stearns & Foster is simply unmatched. The Reserve gives me enough support while being solid, yet soft on the top. I felt in love it from the start.\n\n- Agnes Alexandria, VA"
           }
         },
         "stat_LBND8J": {
           "type": "stat",
           "settings": {
-            "icon": "shopify://shop_images/cooling_icon_2x_7f0e416b-662b-47ae-b791-52d5c5f79cf6.png",
-            "value": "UP TO 4X",
-            "label": "Reduction in pain",
-            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+            "value": "\"Best Sleep Ever!\"",
+            "label": "",
+            "description": "Fell into the most luxurious sleep experience of my life! Once my body succumbed to this mattress I did not want to move! 10/10 I would recommend to my friends and family.\n\n-Sandman Morgan City, LA"
           }
         },
         "stat_R4mD3k": {
           "type": "stat",
           "settings": {
-            "icon": "shopify://shop_images/night_icon_2x_a0760a88-6fd1-4aeb-8bd5-1607635037b0.png",
-            "value": "21%",
-            "label": "Reduction in pain",
-            "description": "Experience ache-free alignment. The GelFlexGrid cradles hips + shoulders, maintaining proper support everywhere else."
+            "value": "\"Simply The Best\"",
+            "label": "",
+            "description": "Simply the best sleep I've ever experienced. I sleep comfortably and wake up refreshed. No more tossing and turning because of neck and back discomfort. Thank you!\n\n-Don San Jose, CA"
           }
         }
       },
@@ -625,16 +644,16 @@
       ],
       "name": "Trusted Stats",
       "settings": {
-        "title": "Trusted by 12.6 million sleepers",
-        "background_color": "#f8f3ff",
+        "title": "Sleepers Love Stearns & Foster®",
+        "background_color": "#ffffff",
         "title_color": "#2d1657",
-        "card_background_color": "#f3e9ff",
+        "card_background_color": "#d4e1eb",
         "icon_color": "#6b4199",
-        "value_color": "#6b4199",
+        "value_color": "#00103b",
         "label_color": "#6b4199",
-        "description_color": "#1f1a5d",
+        "description_color": "#00103b",
         "footnote_color": "#1f1a5d",
-        "footnote": "<p>*Based on independent studies conducted with Purple's Restore Collection mattresses and competitors.</p>"
+        "footnote": ""
       }
     },
     "brand_description_JRtJUk": {
@@ -643,11 +662,12 @@
         "description_jR3mYK": {
           "type": "description",
           "settings": {
-            "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.</p>"
+            "description": "<p>Consumer Reviews and Testimonials: The comments expressed by consumers on this website are not intended as advertisements. To the extent certain comments include endorsements by a consumer about the performance of an advertised product, those comments should not be interpreted as meaning that every person will have the same experience or achieve the same or similar results. A consumer testimonial is a representation of one person's subjective experience.</p>"
           }
         },
         "sleep_solution_tWzQ4d": {
           "type": "sleep_solution",
+          "disabled": true,
           "settings": {
             "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, Tempur-Pedic® has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.<br/><br/><strong>Show More</strong></p>"
           }
@@ -719,6 +739,7 @@
         "service_qYPxJK",
         "service_JyMNkc"
       ],
+      "disabled": true,
       "name": "Service Cards",
       "settings": {
         "background_color": "#fafafa"

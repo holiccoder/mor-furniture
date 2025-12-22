@@ -9,18 +9,19 @@
  */
 {
   "current": {
-    "logo": "shopify://shop_images/1746588902543.jpg",
+    "logo": "shopify://shop_images/mor_logo_22e27168-b8e3-4841-a53f-e059f52d334c.svg",
     "logo_width": 170,
+    "favicon": "shopify://shop_images/favicon.svg",
     "main_color": "#5a6e72",
     "type_header_font": "avenir_next_n7",
     "heading_scale": 100,
     "type_body_font": "avenir_next_n4",
     "body_scale": 100,
     "page_width": 1600,
-    "spacing_sections": 80,
+    "spacing_sections": 64,
     "spacing_grid_horizontal": 8,
     "spacing_grid_vertical": 8,
-    "animations_reveal_on_scroll": true,
+    "animations_reveal_on_scroll": false,
     "animations_hover_elements": "none",
     "buttons_border_thickness": 1,
     "buttons_border_opacity": 100,
@@ -83,7 +84,7 @@
     "text_boxes_shadow_horizontal_offset": 0,
     "text_boxes_shadow_vertical_offset": 4,
     "text_boxes_shadow_blur": 5,
-    "media_border_thickness": 1,
+    "media_border_thickness": 0,
     "media_border_opacity": 5,
     "media_radius": 0,
     "media_shadow_opacity": 0,
@@ -110,13 +111,13 @@
     "brand_headline": "",
     "brand_description": "<p></p>",
     "brand_image_width": 100,
-    "social_facebook_link": "1",
-    "social_instagram_link": "5",
+    "social_facebook_link": "https://www.facebook.com/MorFurniture",
+    "social_instagram_link": "https://www.instagram.com/morfurniture",
     "social_youtube_link": "",
-    "social_tiktok_link": "3",
-    "social_twitter_link": "2",
-    "social_snapchat_link": "4",
-    "social_pinterest_link": "6",
+    "social_tiktok_link": "https://www.tiktok.com/@morfurniture",
+    "social_twitter_link": "https://x.com/morfurniture",
+    "social_snapchat_link": "",
+    "social_pinterest_link": "https://www.pinterest.com/morfurniture",
     "social_tumblr_link": "",
     "social_vimeo_link": "",
     "predictive_search_enabled": true,
@@ -148,15 +149,72 @@
     },
     "content_for_index": [],
     "blocks": {
+      "13642770171112532620": {
+        "type": "shopify://apps/ab-tasty/blocks/abtasty-tag/50439cd8-89e0-4240-838a-2948c07c763d",
+        "disabled": false,
+        "settings": {
+          "abtasty_identifier": "92770cd2313eaabb8a5c4a7fc936903b",
+          "abtasty_flagship_enabled": false,
+          "abtasty_flagship_environment_id": "",
+          "abtasty_flagship_visitor_id_storage_method": "localStorage",
+          "abtasty_sync_tag": true,
+          "abtasty_should_handle_subdomain": true
+        }
+      },
+      "855628211100114053": {
+        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
+      },
+      "5017882195547572635": {
+        "type": "shopify://apps/sc-easy-redirects/blocks/app/be3f8dbd-5d43-46b4-ba43-2d65046054c2",
+        "disabled": false,
+        "settings": {}
+      },
+      "12622292715052272319": {
+        "type": "shopify://apps/magical-product-fees/blocks/magical-mandatory-fees/8c765569-e503-4260-ade8-582a0959d5a2",
+        "disabled": false,
+        "settings": {
+          "fees_required_message": "",
+          "fees_consent_description": ""
+        }
+      },
+      "16256948136948485038": {
+        "type": "shopify://apps/upcharge-surcharges/blocks/app-embed-block/3660e544-1847-4d53-9b3b-f0cb50c2d9f7",
+        "disabled": false,
+        "settings": {}
+      },
+      "15621005432394230896": {
+        "type": "shopify://apps/onetrust-consent-management/blocks/consent_management/a0f47f36-e440-438e-946e-6f1b3963b606",
+        "disabled": false,
+        "settings": {}
+      },
+      "17676059084223943535": {
+        "type": "shopify://apps/triplewhale/blocks/triple_pixel_snippet/483d496b-3f1a-4609-aea7-8eee3b6b7a2a",
+        "disabled": false,
+        "settings": {}
+      },
+      "7924418359578431505": {
+        "type": "shopify://apps/seoant-ai-seo/blocks/seoant-core/8e57283b-dcb0-4f7b-a947-fb5c57a0d59d",
+        "disabled": false,
+        "settings": {}
+      },
       "14060646107696862457": {
         "type": "shopify://apps/judge-me-reviews/blocks/judgeme_core/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
         "disabled": false,
         "settings": {}
       },
-      "5784066569132941777": {
-        "type": "shopify://apps/s-store-locator/blocks/embed-app/e7003487-cc51-4321-9488-2c47c07a5b17",
-        "disabled": false,
+      "15181020662106344915": {
+        "type": "shopify://apps/judge-me-reviews/blocks/popup_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "disabled": true,
         "settings": {}
+      },
+      "12120936241911852800": {
+        "type": "shopify://apps/judge-me-reviews/blocks/reviews_tab/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "disabled": true,
+        "settings": {
+          "position": "right"
+        }
       }
     },
     "color_schemes": {
@@ -279,6 +337,28 @@
           "button_label": "#ffffff",
           "secondary_button_label": "#806f5f",
           "shadow": "#806f5f"
+        }
+      },
+      "scheme-1d2cb2bf-c2d5-4b2c-9c0d-ecb9ecb5830a": {
+        "settings": {
+          "background": "#ffffff",
+          "background_gradient": "",
+          "text": "#2b2b2b",
+          "button": "#35454e",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#35454e",
+          "shadow": "#35454e"
+        }
+      },
+      "scheme-1549178c-1f6e-4345-9a04-8d5ea89275e0": {
+        "settings": {
+          "background": "#537075",
+          "background_gradient": "",
+          "text": "#ffffff",
+          "button": "#35454e",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#35454e",
+          "shadow": "#434341"
         }
       }
     }
@@ -474,5 +554,10 @@
         }
       }
     }
+  },
+  "platform_customizations": {
+    "custom_css": [
+      "/* OneTrust overlay fix */.onetrust-pc-dark-filter {background: transparent !important; pointer-events: none !important; position: static !important; width: auto !important; height: auto !important;}"
+    ]
   }
 }

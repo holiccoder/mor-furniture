@@ -1,0 +1,740 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "widget_breadcrumb_hLDm3K": {
+      "type": "widget-breadcrumb",
+      "disabled": true,
+      "name": "Breadcrumbs",
+      "settings": {
+        "text": "Breadcrumbs",
+        "background_color": "rgba(0,0,0,0)",
+        "margin_inline": 70
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection_customized_product_pUC8r6": {
+      "type": "collection-customized-product",
+      "blocks": {
+        "text_wqTCFA": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_6pUMcT": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_ygqzYy": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_E4yMmN": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_CJ9rDW": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_GCY9Lg": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_CUwcKd": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "text_wqTCFA",
+        "title_6pUMcT",
+        "price_ygqzYy",
+        "variant_picker_E4yMmN",
+        "quantity_selector_CJ9rDW",
+        "buy_buttons_GCY9Lg",
+        "share_CUwcKd"
+      ],
+      "disabled": true,
+      "name": "Customized product",
+      "settings": {
+        "product": "",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "main_collection_product_grid_new1_yhAcpX": {
+      "type": "main-collection-product-grid_new1",
+      "disabled": true,
+      "name": "Intermediate Collection",
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "newsletter_YY9XPQ": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_nXhjqY": {
+          "type": "heading",
+          "settings": {
+            "heading": "Subscribe to our emails",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_FVb3GX": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+          }
+        },
+        "email_form_cCQQUC": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_nXhjqY",
+        "paragraph_FVb3GX",
+        "email_form_cCQQUC"
+      ],
+      "disabled": true,
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "collection_banner_niwVWf": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_i6NT4V": {
+          "type": "heading",
+          "settings": {
+            "heading": "Custom Furniture",
+            "heading_size": 58,
+            "mobile_heading_size": 46
+          }
+        },
+        "subtitle_4LNKT9": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "The ball is in your court! These collections are completely customizable with your choice of fabrics, seat composition, and orientation so that you can get furniture that works perfectly for your home. Choose a style and make it your own with a wide variety of looks and layouts.",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 16,
+            "max_width": 1000,
+            "mobile_max_width": 1000,
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "heading_i6NT4V",
+        "subtitle_4LNKT9"
+      ],
+      "name": "New Collection Banner",
+      "settings": {
+        "full_width": true,
+        "image": "shopify://shop_images/CUSTOM_desktopbanner_3.jpg",
+        "image_mobile": "shopify://shop_images/CUSTOM_banner_mobile.jpg",
+        "pc_height": 565,
+        "mobile_height": 540,
+        "show_overlay": true,
+        "background_color": ""
+      }
+    },
+    "collection_category_4EwbFt": {
+      "type": "collection-category",
+      "blocks": {
+        "category_9HzhPT": {
+          "type": "category",
+          "settings": {
+            "title": "Bermuda",
+            "image": "shopify://shop_images/BERMUDA_QUEEN_SLEEPER_SOFA.jpg",
+            "url": "shopify://collections/bermuda"
+          }
+        },
+        "category_GrFyKx": {
+          "type": "category",
+          "settings": {
+            "title": "Brazil",
+            "image": "shopify://shop_images/BRAZIL_SOFA.jpg",
+            "url": "shopify://collections/brazil"
+          }
+        },
+        "category_FQVLab": {
+          "type": "category",
+          "settings": {
+            "title": "Casper",
+            "image": "shopify://shop_images/CASPER_SOFA_CHAISE.jpg",
+            "url": "shopify://collections/casper"
+          }
+        },
+        "category_9L3YDY": {
+          "type": "category",
+          "settings": {
+            "title": "Catamaran",
+            "image": "shopify://shop_images/CATAMARAN_REVERSIBLE_SOFA_CHAISE.jpg",
+            "url": "shopify://collections/catamaran"
+          }
+        },
+        "category_XhMLUJ": {
+          "type": "category",
+          "settings": {
+            "title": "Oracle",
+            "image": "shopify://shop_images/Oracle.png",
+            "url": "shopify://collections/oracle"
+          }
+        }
+      },
+      "block_order": [
+        "category_9HzhPT",
+        "category_GrFyKx",
+        "category_FQVLab",
+        "category_9L3YDY",
+        "category_XhMLUJ"
+      ],
+      "name": "Collection Category",
+      "settings": {
+        "title": "Shop by Collection",
+        "content_align": "center",
+        "mobile_per_slide": 5
+      }
+    },
+    "rich_text_UWRdfC": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_FfBLQ6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Custom Order",
+            "heading_size": "h1"
+          }
+        },
+        "text_HaRWyX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Choose your frame & fabric</p><p>The ball is in your court! These collections are completely customizable with your choice of fabrics, seat composition, and orientation so that you can get furniture that works perfectly for your home. Choose a style and make it your own with a wide variety of looks and layouts.<br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_FfBLQ6",
+        "text_HaRWyX"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-bd458ddc-4759-47ab-b501-01411c4233d0",
+        "full_width": true,
+        "padding_top": 24,
+        "padding_bottom": 0
+      }
+    },
+    "collection_image_with_text_wP6hJg": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_w7kmmd": {
+          "type": "heading",
+          "settings": {
+            "heading": "Bermuda",
+            "heading_size": "h1"
+          }
+        },
+        "text_Fn4RFy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Overstuffed and full of comfort, the Bermuda collection is where you'll want to rest your head.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_Tt9WBU": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Bermuda",
+            "button_link": "shopify://collections/bermuda",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_w7kmmd",
+        "text_Fn4RFy",
+        "button_Tt9WBU"
+      ],
+      "name": "Bermuda",
+      "settings": {
+        "full_width": true,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Mobile_LP_Bermuda_58b9d987-0709-4150-82ca-a9a29e805ba1.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_top",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "widget_collection_product_bDJYYX": {
+      "type": "widget-collection-product",
+      "name": "Bermuda Products",
+      "settings": {
+        "heading": "",
+        "collection": "bermuda",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 16,
+        "medium_slides": 4,
+        "medium_slide_gap": 16,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 16,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 16,
+        "mobile_slides": 2,
+        "mobile_slide_gap": 16
+      }
+    },
+    "collection_image_with_text_Cc9i8Q": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_deqkHU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Brazil",
+            "heading_size": "h1"
+          }
+        },
+        "text_rtnHyP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A contemporary design and detailed piping enhance the natural beauty of the Brazil collection. </p>",
+            "text_style": "body"
+          }
+        },
+        "button_MLRmNA": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Brazil",
+            "button_link": "shopify://collections/brazil",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_deqkHU",
+        "text_rtnHyP",
+        "button_MLRmNA"
+      ],
+      "name": "Brazil",
+      "settings": {
+        "full_width": true,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Mobile_LP_Brazil_9de1ce1d-5204-4557-a6fb-39e857e436e3.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "layout_mobile": "image_top",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "widget_collection_product_mhnVaa": {
+      "type": "widget-collection-product",
+      "name": "Brazil Products",
+      "settings": {
+        "heading": "",
+        "collection": "brazil",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 16,
+        "medium_slides": 4,
+        "medium_slide_gap": 16,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 16,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 16,
+        "mobile_slides": 2,
+        "mobile_slide_gap": 16
+      }
+    },
+    "collection_image_with_text_QMrEKe": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_pFEqqr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Casper",
+            "heading_size": "h1"
+          }
+        },
+        "text_C4KgM9": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Casper collection is perfect for your modern living space.</p><p>Stylish designs with luxurious pieces that offer ample seating.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_fxAbcT": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Casper",
+            "button_link": "shopify://collections/casper",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_pFEqqr",
+        "text_C4KgM9",
+        "button_fxAbcT"
+      ],
+      "name": "Casper",
+      "settings": {
+        "full_width": true,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Mobile_HP_Casper.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_top",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "widget_collection_product_3kh4Kn": {
+      "type": "widget-collection-product",
+      "name": "Casper Collection",
+      "settings": {
+        "heading": "",
+        "collection": "casper",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 16,
+        "medium_slides": 4,
+        "medium_slide_gap": 16,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 16,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 16,
+        "mobile_slides": 2,
+        "mobile_slide_gap": 16
+      }
+    },
+    "collection_image_with_text_ct9g4J": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_njj8Nc": {
+          "type": "heading",
+          "settings": {
+            "heading": "Catamaran",
+            "heading_size": "h1"
+          }
+        },
+        "text_pdVXVL": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Form and funcation define the Catamaran collection, but it's nothing short of beautiful.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_fgfQL7": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Catamaran",
+            "button_link": "shopify://collections/catamaran",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_njj8Nc",
+        "text_pdVXVL",
+        "button_fgfQL7"
+      ],
+      "name": "Catamaran",
+      "settings": {
+        "full_width": true,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Mobile_LP_Catamaran_8cd3298f-26eb-4c46-841f-c0860993b02a.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "layout_mobile": "image_top",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "widget_collection_product_m8HyKk": {
+      "type": "widget-collection-product",
+      "name": "Catamaran Collection",
+      "settings": {
+        "heading": "",
+        "collection": "catamaran",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 16,
+        "medium_slides": 4,
+        "medium_slide_gap": 16,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 16,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 16,
+        "mobile_slides": 2,
+        "mobile_slide_gap": 16
+      }
+    },
+    "collection_image_with_text_mpLLD8": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_CGHrpB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Oracle",
+            "heading_size": "h1"
+          }
+        },
+        "text_q4GK9b": {
+          "type": "text",
+          "settings": {
+            "text": "<p>With sleek and modern styling, this collectionis perfect for contemporary homes.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_DUGjic": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Oracle",
+            "button_link": "shopify://collections/oracle",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_CGHrpB",
+        "text_q4GK9b",
+        "button_DUGjic"
+      ],
+      "name": "Oracle",
+      "settings": {
+        "full_width": true,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Mobile_LP_Oracle_753b6548-eff1-412e-b9b5-c25ab67a2a47.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_top",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "widget_collection_product_nfKqye": {
+      "type": "widget-collection-product",
+      "name": "Oracle Collection",
+      "settings": {
+        "heading": "",
+        "collection": "oracle",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 16,
+        "medium_slides": 4,
+        "medium_slide_gap": 16,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 16,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 16,
+        "mobile_slides": 2,
+        "mobile_slide_gap": 16
+      }
+    }
+  },
+  "order": [
+    "widget_breadcrumb_hLDm3K",
+    "banner",
+    "product-grid",
+    "collection_customized_product_pUC8r6",
+    "main_collection_product_grid_new1_yhAcpX",
+    "newsletter_YY9XPQ",
+    "collection_banner_niwVWf",
+    "collection_category_4EwbFt",
+    "rich_text_UWRdfC",
+    "collection_image_with_text_wP6hJg",
+    "widget_collection_product_bDJYYX",
+    "collection_image_with_text_Cc9i8Q",
+    "widget_collection_product_mhnVaa",
+    "collection_image_with_text_QMrEKe",
+    "widget_collection_product_3kh4Kn",
+    "collection_image_with_text_ct9g4J",
+    "widget_collection_product_m8HyKk",
+    "collection_image_with_text_mpLLD8",
+    "widget_collection_product_nfKqye"
+  ]
+}

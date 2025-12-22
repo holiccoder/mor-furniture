@@ -26,8 +26,9 @@
             <a class="button button--primary guide-item" href="{{ section.settings.guide_store_link }}">
               <span class="svg-wrapper">{{ 'icon-location.svg' | inline_asset_content }}</span><span>Stores</span>
             </a>
-            <a class="button button--primary guide-item" href="{{ section.settings.guide_store_link }}">
-              <span class="svg-wrapper">{{ 'icon-like-heart.svg' | inline_asset_content }}</span><span>0</span>
+            <a class="button button--primary guide-item" href="{{ section.settings.guide_like_link }}">
+              <span class="svg-wrapper">{{ 'icon-like-heart.svg' | inline_asset_content }}</span>
+              <wishlist-count-bubble>0</wishlist-count-bubble>
             </a>
           </div>
           
@@ -41,7 +42,7 @@
                         id="HeaderDrawer-{{ link.handle }}"
                         class="menu-drawer__menu-item list-menu__item link link--text focus-inset{% if link.child_active %} menu-drawer__menu-item--active{% endif %}"
                       >
-                        {{ link.title | escape }}
+                        <a href="{{ link.url }}">{{ link.title | escape }}</a>
                         {% comment %} <span class="svg-wrapper">
                           {{- 'icon-arrow.svg' | inline_asset_content -}}
                         </span> {% endcomment %}

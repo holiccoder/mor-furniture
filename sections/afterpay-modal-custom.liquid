@@ -1,0 +1,299 @@
+{% comment %}
+  Shopify Section: Afterpay Info Modal Content
+
+  This section provides the modal window for Afterpay information.
+  It is hidden by default. To show it, get the element and call its .open() method.
+  
+  Example JS to open:
+  document.querySelector('custom-afterpay-modal').open();
+{% endcomment %}
+
+<custom-afterpay-modal id="afterpayModal-{{ section.id }}">
+    
+    <div class="modal-overlay">
+    </div>
+    <div class="modal-card">
+        
+        <div id="custom-afterpay-modal-{{ section.id }}" role="dialog" tabindex="-1" aria-modal="true" aria-label="Afterpay" class="cashappafterpay">
+            
+            <button class="afterpay-close-button" type="button" id="custom-afterpay-modal-close-button-{{ section.id }}" tabindex="1" autofocus="false" aria-label="Afterpay modal close">
+                <svg width="24" height="24" focusable="false" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                    <title>Afterpay modal close</title>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M2.93934 2.93934C3.52513 2.35355 4.47487 2.35355 5.06066 2.93934L12 9.87868L18.9393 2.93934C19.5251 2.35355 20.4749 2.35355 21.0607 2.93934C21.6464 3.52513 21.6464 4.47487 21.0607 5.06066L14.1213 12L21.0607 18.9393C21.6464 19.5251 21.6464 20.4749 21.0607 21.0607C20.4749 21.6464 19.5251 21.6464 18.9393 21.0607L12 14.1213L5.06066 21.0607C4.47487 21.6464 3.52513 21.6464 2.93934 21.0607C2.35355 20.4749 2.35355 19.5251 2.93934 18.9393L9.87868 12L2.93934 5.06066C2.35355 4.47487 2.35355 3.52513 2.93934 2.93934Z" fill="#101010"></path>
+                </svg>
+            </button>
+
+            <div class="modal-content">
+                <div id="custom-afterpay-modal-container-{{ section.id }}" class="custom-afterpay-modal-wrapper">
+                    <div class="grid-container">
+                        
+                        <svg width="130" height="32" viewBox="0 0 130 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="brand-logo">
+                            <g clip-path="url(#clip0_3979_1576-{{ section.id }})">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M11.1464 0.0012311C7.93782 0.0012311 6.33228 0.00123113 4.61716 0.534298C2.72474 1.22002 1.23247 2.71212 0.546672 4.60678C0 6.33895 0 7.94184 0 11.1513V20.8351C0 24.0619 0 25.6512 0.533129 27.3797C1.21893 29.2731 2.71119 30.7652 4.60361 31.4509C6.33474 32 7.93782 32 11.1464 32H20.8412C24.0536 32 25.6554 32 27.3828 31.4509C29.2765 30.7652 30.7675 29.2731 31.4533 27.3797C32 25.6475 32 24.0446 32 20.8351V11.1649C32 7.95169 32 6.34879 31.4533 4.62033C30.7675 2.72689 29.2753 1.2348 27.3828 0.54907C25.6394 0 24.0536 0 20.8252 0H11.1452C11.1452 0 11.1464 0.0012311 11.1464 0.0012311Z" fill="#00D633"></path>
+                                <path d="M17.3158 14.7666C20.6912 15.4892 22.2342 16.886 22.2342 19.2463C22.2342 22.2052 19.8223 24.3893 16.057 24.6205L15.6897 26.3706C15.6537 26.5417 15.5027 26.6642 15.3278 26.6642H12.4311C12.1923 26.6642 12.0162 26.4416 12.0713 26.2096L12.5362 24.2523C10.6698 23.7219 9.16801 22.69 8.2925 21.4163C8.18227 21.256 8.21884 21.0369 8.37256 20.9175L10.3972 19.3444C10.5641 19.2148 10.8033 19.2528 10.9266 19.4243C11.9994 20.9158 13.6453 21.7992 15.628 21.7992C17.4122 21.7992 18.7624 20.9322 18.7624 19.6798C18.7624 18.7164 18.0873 18.2829 15.8209 17.8012C11.915 16.9824 10.372 15.5373 10.372 13.1771C10.372 10.4386 12.676 8.36988 16.1514 8.1012L16.5308 6.29357C16.5667 6.12251 16.7178 6 16.8927 6H19.7505C19.9863 6 20.1618 6.21743 20.1119 6.44759L19.6726 8.47296C21.1681 8.9328 22.3858 9.75501 23.1438 10.7696C23.2613 10.9269 23.2311 11.1496 23.0792 11.274L21.232 12.7871C21.0715 12.9186 20.8371 12.8898 20.7066 12.7286C19.7678 11.5687 18.2899 10.9132 16.6889 10.9132C14.9047 10.9132 13.7957 11.6839 13.7957 12.7917C13.7957 13.7069 14.6636 14.1886 17.3158 14.7666Z" fill="white"></path>
+                                <path d="M49.5586 8.22462C49.5043 8.08073 49.3664 7.98547 49.2125 7.98547H46.2058C46.0518 7.98547 45.914 8.08083 45.8597 8.22483L40.0675 23.6112C39.9765 23.8527 40.1552 24.1105 40.4136 24.1105H42.6912C42.8458 24.1105 42.9841 24.0145 43.0379 23.8697L44.2749 20.5397H51.0871L52.3349 23.8706C52.389 24.0149 52.527 24.1105 52.6812 24.1105H55.0155C55.2739 24.1105 55.4526 23.8525 55.3615 23.6109L49.5586 8.22462ZM45.2641 17.8784L47.6585 11.4103L50.0866 17.8784H45.2641Z" fill="black"></path>
+                                <path d="M70.0095 21.681C69.8008 21.6987 69.6026 21.7075 69.3201 21.7075C68.3759 21.7075 67.7912 21.584 67.7912 20.5509V14.7678H69.8609C70.0651 14.7678 70.2306 14.6025 70.2306 14.3985V12.6781C70.2306 12.4741 70.0651 12.3087 69.8609 12.3087H67.7912V9.2644C67.7912 9.0604 67.6257 8.89503 67.4215 8.89503H65.2832C65.079 8.89503 64.9135 9.0604 64.9135 9.2644V12.3087H60.2486V11.7922C60.2486 10.5345 60.7994 10.2314 61.8224 10.2314C61.9965 10.2314 62.1257 10.2314 62.2517 10.2344C62.4599 10.2395 62.6317 10.0733 62.6317 9.86525V8.13184C62.6317 7.93474 62.4765 7.77194 62.2793 7.76283C61.9953 7.74969 61.783 7.74969 61.4626 7.74969C58.686 7.74969 57.3258 9.13088 57.3258 11.6012V12.3087H56.0768C55.8726 12.3087 55.707 12.4741 55.707 12.6781V14.3985C55.707 14.6025 55.8726 14.7678 56.0768 14.7678H57.3258V23.7412C57.3258 23.9452 57.4913 24.1106 57.6955 24.1106H59.8788C60.083 24.1106 60.2486 23.9452 60.2486 23.7412V14.7678H64.9135V21.0899C64.9135 23.5043 66.15 24.2453 68.4658 24.2453C69.0688 24.2453 69.6273 24.2008 70.0991 24.1298C70.2789 24.1028 70.4106 23.9466 70.4106 23.7649V22.0489C70.4106 21.8326 70.2253 21.6626 70.0095 21.681Z" fill="black"></path>
+                                <path d="M77.3461 12.0841C74.0299 12.0841 71.658 14.7455 71.658 18.2152C71.658 21.8647 74.0299 24.3576 77.4585 24.3576C79.6787 24.3576 81.5211 23.2749 82.4339 21.3898C82.5282 21.1952 82.4289 20.9614 82.2256 20.887L80.4552 20.2388C80.2744 20.1725 80.0712 20.2556 79.9928 20.4314C79.5589 21.4049 78.6204 21.9209 77.4698 21.9209C75.8286 21.9209 74.6707 20.7642 74.4571 18.8553H82.2935C82.4977 18.8553 82.6632 18.6899 82.6632 18.4859V17.9457C82.6632 14.6781 80.8084 12.0841 77.3461 12.0841ZM74.5808 16.7779C74.9742 15.262 75.9971 14.476 77.3237 14.476C78.9424 14.476 79.718 15.5427 79.7406 16.7779H74.5808Z" fill="black"></path>
+                                <path d="M91.2577 12.2555C91.1321 12.247 90.9938 12.2413 90.8355 12.2413C89.3516 12.2413 88.1601 12.9488 87.643 14.0156V12.6781C87.643 12.4741 87.4774 12.3087 87.2732 12.3087H85.09C84.8858 12.3087 84.7202 12.4741 84.7202 12.6781V23.7412C84.7202 23.9452 84.8858 24.1106 85.09 24.1106H87.2732C87.4774 24.1106 87.643 23.9452 87.643 23.7412V18.0132C87.643 16.1603 88.9245 15.1048 90.5995 15.1048C90.8251 15.1048 91.0115 15.1126 91.1982 15.1283C91.4143 15.1464 91.6 14.9771 91.6 14.7605V12.6239C91.6 12.4305 91.4508 12.2686 91.2577 12.2555Z" fill="black"></path>
+                                <path d="M99.7835 12.0841C98.2772 12.0841 97.153 12.6793 96.4335 13.5439V12.6781C96.4335 12.4741 96.268 12.3087 96.0638 12.3087H93.8805C93.6763 12.3087 93.5107 12.4741 93.5107 12.6781V27.7612C93.5107 27.9652 93.6763 28.1306 93.8805 28.1306H96.0638C96.268 28.1306 96.4335 27.9652 96.4335 27.7612V22.8866C97.153 23.7624 98.2772 24.3576 99.7835 24.3576C103.066 24.3576 104.954 21.5727 104.954 18.2152C104.954 14.869 103.066 12.0841 99.7835 12.0841ZM99.1428 21.8311C97.5577 21.8311 96.3661 20.6519 96.3661 18.5633V17.8896C96.3661 15.7673 97.5577 14.6107 99.1428 14.6107C101.009 14.6107 102.009 16.0817 102.009 18.2152C102.009 20.36 101.009 21.8311 99.1428 21.8311Z" fill="black"></path>
+                                <path d="M116.938 21.9059C116.482 21.8855 116.297 21.6529 116.297 21.1236V16.1715C116.297 13.4429 114.543 12.0841 111.632 12.0841C109.114 12.0841 107.412 13.4419 106.733 15.22C106.651 15.4338 106.778 15.6703 107.003 15.7168L109.034 16.1374C109.212 16.1744 109.393 16.0754 109.455 15.904C109.781 15.0043 110.411 14.5545 111.519 14.5545C112.891 14.5545 113.441 15.217 113.441 16.2839V16.4747L110.339 17.0923C108.012 17.5415 106.225 18.5297 106.225 20.8316C106.225 22.9314 107.945 24.3127 110.227 24.3127C111.767 24.3127 112.981 23.8298 113.734 22.9989C114.168 23.9195 115.191 24.3216 116.964 24.1487C117.153 24.1303 117.297 23.9704 117.297 23.7806V22.2746C117.297 22.075 117.138 21.9148 116.938 21.9059ZM113.441 19.9333C113.441 21.3145 112.126 22.0444 110.744 22.0444C109.754 22.0444 109.114 21.5503 109.114 20.6857C109.114 19.6862 109.923 19.3382 111.013 19.1136L113.441 18.6083V19.9333Z" fill="black"></path>
+                                <path d="M128.646 12.3087H126.465C126.307 12.3087 126.166 12.4096 126.115 12.5595L123.48 20.3263L120.778 12.5569C120.727 12.4083 120.587 12.3087 120.429 12.3087H118.18C117.921 12.3087 117.743 12.5665 117.834 12.808L121.917 23.6614L121.501 24.6832C121.142 25.5815 120.703 25.8174 119.838 25.8174C119.642 25.8174 119.492 25.8103 119.337 25.7981C119.122 25.7813 118.938 25.9511 118.938 26.1663V27.8327C118.938 28.0228 119.083 28.1825 119.272 28.2004C119.494 28.2212 119.709 28.2317 120.107 28.2317C122.637 28.2317 123.693 26.9403 124.413 24.9977L128.992 12.8079C129.083 12.5664 128.904 12.3087 128.646 12.3087Z" fill="black"></path>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_3979_1576-{{ section.id }}"><rect width="130" height="32" fill="white"></rect></clipPath>
+                            </defs>
+                        </svg>
+                        
+                        <div class="row-0">
+                            {{ 'icon-after-pay-large.svg' | inline_asset_content }}
+                        </div>
+
+                        <h3 class="row-1">Shop now. Pay monthly.</h3>
+
+                        <div class="process-step-1 process-icon-container">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M12.727 6.26446C14.4369 6.26446 16.0759 6.95686 17.1468 7.90731C17.4176 8.14774 17.823 8.14627 18.0771 7.8887L19.3513 6.59646C19.6201 6.32371 19.6103 5.87713 19.3199 5.62789C18.465 4.89289 17.3172 4.17014 15.9045 3.7074L16.304 1.80453C16.3907 1.38978 16.0749 1 15.6508 1H13.1887C12.8739 1 12.6016 1.22035 12.536 1.52836L12.1761 3.22066C8.90314 3.38421 6.12915 5.01727 6.12915 8.36809C6.12915 11.2689 8.42424 12.5122 10.8466 13.3725C13.1417 14.2329 14.3527 14.5522 14.3527 15.7631C14.3527 17.0064 13.1417 17.7394 11.3564 17.7394C9.72873 17.7394 8.02369 17.2023 6.7006 15.8978C6.44107 15.6417 6.02583 15.6397 5.7663 15.8958L4.39718 17.2463C4.12933 17.5103 4.13178 17.9441 4.40159 18.2056C5.46907 19.2417 6.82057 19.9919 8.36303 20.4121L7.98746 22.1749C7.8998 22.5882 8.2127 22.9779 8.63578 22.9814L11.1018 23C11.4191 23.0024 11.6948 22.7806 11.7594 22.4697L12.1154 20.7749C16.0342 20.533 18.4326 18.4029 18.4326 15.2852C18.4326 12.4167 16.0426 11.2053 13.1417 10.2171C11.4842 9.61088 10.0495 9.19711 10.0495 7.95432C10.0495 6.74336 11.3887 6.26446 12.727 6.26446Z" fill="#1E1E1E"></path>
+                            </svg>
+                        </div>
+                        <div class="process-step-1 process-subheading">Add items to your cart and select Afterpay at checkout</div>
+                        
+                        <div class="process-step-2 process-icon-container">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M19.669 6.25671C20.0795 6.62617 20.1128 7.25846 19.7433 7.66897L10.7433 17.669C10.5469 17.8872 10.2645 18.0081 9.97099 17.9996C9.67749 17.9911 9.40258 17.854 9.21915 17.6247L5.21917 12.6247C4.87416 12.1934 4.94408 11.5641 5.37534 11.2191C5.80661 10.8741 6.4359 10.9441 6.78091 11.3753L10.0449 15.4553L18.2567 6.33104C18.6262 5.92053 19.2585 5.88726 19.669 6.25671Z" fill="#1E1E1E"></path>
+                            </svg>
+                        </div>
+                        <div class="process-step-2 process-subheading">Log in with your Afterpay account</div>
+                        
+                        <div class="process-step-3 process-icon-container">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M3 5C3 3.89543 3.89543 3 5 3H19C20.1046 3 21 3.89543 21 5V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5ZM5 19V9L19 9V11.5858L11.5858 19H5ZM14.4142 19H19V14.4142L14.4142 19Z" fill="#1E1E1E"></path>
+                            </svg>
+                        </div>
+                        <div class="process-step-3 process-subheading">Choose your payment plan and see the interest up-front</div>
+                        
+                        <div class="process-step-4 process-icon-container">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M4.06189 15H2.04938C2.23986 13.0815 2.97255 11.3225 4.09205 9.87842L5.62977 11.1598C4.79751 12.2535 4.24046 13.568 4.06189 15ZM7.03455 9.72709C8.15251 8.84095 9.51288 8.24734 11 8.06189V6.04938C8.89748 6.25813 6.98653 7.11809 5.47171 8.42472L7.03455 9.72709ZM13 8.06189V6.04938C15.1025 6.25813 17.0135 7.11809 18.5283 8.42472L16.9654 9.72709C15.8475 8.84095 14.4871 8.24734 13 8.06189ZM18.3702 11.1598L19.908 9.87842C21.0275 11.3225 21.7601 13.0815 21.9506 15H19.9381C19.7595 13.568 19.2025 12.2535 18.3702 11.1598ZM12 4C5.37258 4 0 9.37258 0 16C0 16.5523 0.447715 17 1 17H5C5.55228 17 6 16.5523 6 16C6 12.6863 8.68629 10 12 10C15.3137 10 18 12.6863 18 16C18 16.5523 18.4477 17 19 17H23C23.5523 17 24 16.5523 24 16C24 9.37258 18.6274 4 12 4ZM10.7071 14.2929C10.3166 13.9024 9.68342 13.9024 9.29289 14.2929C8.90237 14.6834 8.90237 15.3166 9.29289 15.7071L10.5858 17L9.29289 18.2929C8.90237 18.6834 8.90237 19.3166 9.29289 19.7071C9.68342 20.0976 10.3166 20.0976 10.7071 19.7071L12 18.4142L13.2929 19.7071C13.6834 20.0976 14.3166 20.0976 14.7071 19.7071C15.0976 19.3166 15.0976 18.6834 14.7071 18.2929L13.4142 17L14.7071 15.7071C15.0976 15.3166 15.0976 14.6834 14.7071 14.2929C14.3166 13.9024 13.6834 13.9024 13.29289 14.2929L12 15.5858L10.7071 14.2929Z" fill="#1E1E1E"></path>
+                            </svg>
+                        </div>
+                        <div class="process-step-4 process-subheading">Check your eligibility, this won’t affect your credit score</div>
+                        
+                        <div class="cashapp-custom-afterpay-modal-footer">
+                            <span>
+                                You must be 18 or older, a resident of the U.S. and meet additional eligibility criteria to qualify. Loans through the Afterpay Pay Monthly program are underwritten and issued by the First Electronic Bank. A down payment may be required. APRs range from 0.00% to 35.99%, depending on eligibility. As an example, a 12 month $1,000 loan with 21% APR would have 11 monthly payments of $93.11 and 1 payment of $93.19 for a total payment of $1,117.40. Loans are subject to credit check and approval and are not available in all states. Valid debit card and acceptance of final terms required to apply. Estimated payment amounts shown on product pages exclude taxes and shipping charges, which are added at checkout. For complete terms see 
+                                <a href="https://www.afterpay.com/en-US/loan-agreement" aria-label="Loan Agreement (New Window)" target="_blank" rel="noopener" class="disclaimer-link" tabindex="1">Loan Agreement</a>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</custom-afterpay-modal>
+
+{% stylesheet %}
+
+    custom-afterpay-modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: none;
+      z-index: 99999999999999997;
+      justify-content: center;
+      align-items: center;
+    }
+
+  custom-afterpay-modal .modal-overlay{
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+      opacity: 0.5;
+      transition: opacity 0.3s ease;
+      z-index: 99999999999999998;
+  }
+
+  custom-afterpay-modal.active {
+      opacity: 1;
+      display: flex;
+      transition-delay: 0s;
+  }
+
+  custom-afterpay-modal .modal-card {
+      background: #fff;
+      width: 774px;
+      max-width: 100%;
+      max-height: 100%;
+      overflow-y: auto;
+      border-radius: 12px;
+      position: absolute;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      z-index: 99999999999999999;
+      left:50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      line-height: 1.1;
+  }
+
+  custom-afterpay-modal .afterpay-close-button {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      z-index: 10;
+  }
+
+  custom-afterpay-modal .custom-afterpay-modal-wrapper {
+      min-height: 100%;
+  }
+  custom-afterpay-modal .custom-afterpay-modal-wrapper * {
+      box-sizing: border-box;
+      text-decoration: none;
+      font-family: 'CashSans', sans-serif;
+  }
+  custom-afterpay-modal .brand-logo {
+      grid-area: logo;
+      justify-self: center;
+      margin: 48px 0 40px 0;
+  }
+  custom-afterpay-modal .row-0 {
+      grid-area: illustration;
+      margin-bottom: 32px;
+      text-align: center;
+  }
+  custom-afterpay-modal .row-1 {
+      font-weight: 700;
+      line-height: 1.3;
+      font-size: 40px;
+      margin: 0 25px 40px;
+      grid-area: headline;
+      text-align: center;
+  }
+  custom-afterpay-modal .cashapp-custom-afterpay-modal-footer {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-size: 14px;
+      color: #666;
+      text-align: center;
+      font-weight: 400;
+      grid-area: footer;
+  }
+  custom-afterpay-modal .cashapp-custom-afterpay-modal-footer span {
+      margin-bottom: 40px;
+  }
+  custom-afterpay-modal .cashapp-custom-afterpay-modal-footer .disclaimer-link {
+      font-weight: 700;
+      color: inherit;
+      text-decoration: underline;
+  }
+
+  custom-afterpay-modal .grid-container {
+      display: grid;
+      margin: 0 auto;
+      max-width: 744px;
+      text-align: center;
+      font-size: 16px;
+      grid-template-columns: repeat(4, 25%);
+      grid-template-areas: 
+          "logo logo logo logo" 
+          "illustration illustration illustration illustration" 
+          "headline headline headline headline" 
+          "body-a body-b body-c body-d" 
+          "body-e body-f body-g body-h" 
+          "footer footer footer footer";
+  }
+  
+  custom-afterpay-modal .grid-container > div {
+      align-content: stretch;
+  }
+
+  custom-afterpay-modal .process-step-1.process-icon-container { grid-area: body-a; margin-bottom: 10px; }
+  custom-afterpay-modal .process-step-2.process-icon-container { grid-area: body-b; margin-bottom: 10px; }
+  custom-afterpay-modal .process-step-3.process-icon-container { grid-area: body-c; margin-bottom: 10px; }
+  custom-afterpay-modal .process-step-4.process-icon-container { grid-area: body-d; margin-bottom: 10px; }
+
+  custom-afterpay-modal .process-step-1.process-subheading { grid-area: body-e; padding: 0 8px; }
+  custom-afterpay-modal .process-step-2.process-subheading { grid-area: body-f; padding: 0 8px; }
+  custom-afterpay-modal .process-step-3.process-subheading { grid-area: body-g; padding: 0 8px; }
+  custom-afterpay-modal .process-step-4.process-subheading { grid-area: body-h; padding: 0 20px 0 8px; }
+  
+  custom-afterpay-modal .process-subheading {
+      font-weight: 700;
+      font-size: 15px;
+      margin-bottom: 40px;
+  }
+
+  @media (max-width: 768px) {
+      custom-afterpay-modal .grid-container {
+          max-width: 768px;
+          grid-template-columns: auto;
+          grid-template-areas: 
+              "logo logo logo logo" 
+              "illustration illustration illustration illustration" 
+              "headline headline headline headline" 
+              "body-a body-b body-c body-d" 
+              "body-e body-f body-g body-h" 
+              "footer footer footer footer";
+          margin: 0 22px;
+      }
+      custom-afterpay-modal .process-icon-container { padding: 0; }
+      custom-afterpay-modal .process-subheading { padding-left: 0; text-align: center;}
+  }
+
+  @media (max-width: 600px) {
+      custom-afterpay-modal .custom-afterpay-modal-wrapper { padding: 0; }
+      custom-afterpay-modal .grid-container {
+          padding: 10px;
+          text-align: left;
+          grid-template-columns: auto;
+          grid-template-areas: 
+              "logo logo logo logo" 
+              "illustration illustration illustration illustration" 
+              "headline headline headline headline" 
+              "body-a body-e  body-e body-e" 
+              "body-b body-f body-f body-f" 
+              "body-c body-g body-g body-g" 
+              "body-d body-h body-h body-h" 
+              "footer footer footer footer";
+          align-items: center;
+          margin: 0 20px;
+      }
+      custom-afterpay-modal .row-0 { text-align: center; }
+      custom-afterpay-modal .row-1 {
+          text-align: center;
+          font-weight: 600;
+          line-height: 1;
+          padding: 0 28px;
+          font-size: 30px;
+      }
+      custom-afterpay-modal .process-icon-container {
+          text-align: right;
+          padding: 12px 0 12px 0;
+      }
+      custom-afterpay-modal .process-subheading {
+          padding-left: 0;
+          text-align: left;
+      }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Afterpay Modal",
+  "tag": "section",
+  "class": "custom-afterpay-modal-section",
+  "settings": [
+  ],
+  "presets": [
+    {
+      "name": "AfterPay Modal"
+    }
+  ]
+}
+{% endschema %}

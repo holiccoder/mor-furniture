@@ -1,0 +1,161 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "blog_banner_k79aUM": {
+      "type": "blog-banner",
+      "name": "Blog Banner",
+      "settings": {
+        "blog_banner_image": "shopify://shop_images/Boyington_Sofa_Loveseat_in_Gray_Styled_1.jpg",
+        "blog_banner_title": "Decorating & Design",
+        "blog_banner_subtitle": "Designing Homes That Feel as Good as They Look"
+      }
+    },
+    "lasted_blogs_NtM4dn": {
+      "type": "lasted-blogs",
+      "blocks": {
+        "blog_WHwbpY": {
+          "type": "blog",
+          "settings": {
+            "article": "designer-series/saylor-styles-mor",
+            "article_image": "shopify://shop_images/Blog_Banner.jpg",
+            "subtitle": "",
+            "tag": ""
+          }
+        },
+        "blog_c6byq3": {
+          "type": "blog",
+          "settings": {
+            "article": "buying-guides/counter-height-vs-bar-height-explained",
+            "article_image": "shopify://shop_images/Stone_Stools_in_Light_Gray_Slat_Angled.jpg",
+            "subtitle": "",
+            "tag": ""
+          }
+        },
+        "blog_UWNKJU": {
+          "type": "blog",
+          "settings": {
+            "article": "decorating-design/placing-mirrors-over-beds-pros-cons",
+            "article_image": "shopify://shop_images/mirror-over-bed.jpg",
+            "subtitle": "Progressively incentivize cooperative systems through technically sound functionalities. The credibly productivate seamless data.",
+            "tag": ""
+          }
+        }
+      },
+      "block_order": [
+        "blog_WHwbpY",
+        "blog_c6byq3",
+        "blog_UWNKJU"
+      ],
+      "disabled": true,
+      "name": "Latest Blogs",
+      "settings": {
+        "title": "Our Lasted Blogs"
+      }
+    },
+    "featured_blog_hNchg4": {
+      "type": "featured-blog",
+      "disabled": true,
+      "name": "Buying Guides",
+      "settings": {
+        "blog": "buying-guides",
+        "post_limit": 4,
+        "heading": "Buying Guides",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_blog_dKfHzm": {
+      "type": "featured-blog",
+      "name": "Decorating & Design",
+      "settings": {
+        "blog": "decorating-design",
+        "post_limit": 4,
+        "heading": "Decorating & Design",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "show_view_all": false,
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_blog_9F48Ph": {
+      "type": "featured-blog",
+      "disabled": true,
+      "name": "Designer Series",
+      "settings": {
+        "blog": "designer-series",
+        "post_limit": 4,
+        "heading": "Designer Series",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "show_view_all": false,
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_blog_yabdLy": {
+      "type": "featured-blog",
+      "disabled": true,
+      "name": "Furniture Care & Maintenance",
+      "settings": {
+        "blog": "furniture-care-maintenance",
+        "post_limit": 4,
+        "heading": "Furniture Care & Maintenance",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "main": {
+      "type": "main-blog",
+      "disabled": true,
+      "settings": {
+        "layout": "grid",
+        "show_image": true,
+        "image_height": "medium",
+        "show_date": false,
+        "show_author": false,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "blog_banner_k79aUM",
+    "lasted_blogs_NtM4dn",
+    "featured_blog_hNchg4",
+    "featured_blog_dKfHzm",
+    "featured_blog_9F48Ph",
+    "featured_blog_yabdLy",
+    "main"
+  ]
+}

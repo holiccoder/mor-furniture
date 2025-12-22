@@ -3,25 +3,24 @@
     <common-swiper class="shop-best-wrapper swiper-father">
       <script type="application/json" data-swiper-config>
         {
-          "slidesPerView": 2,
+          "slidesPerView": 1,
           "spaceBetween": 8,
           "ResizeObserverSize": true,
           "breakpoints": {
+            "540": {
+              "slidesPerView": 2
+            },
             "768": {
               "slidesPerView": 2,
-              "spaceBetween": 18
+              "spaceBetween": 12
             },
             "1080": {
               "slidesPerView": 3,
               "spaceBetween": 22
             },
-            "1200": {
-              "slidesPerView": 3,
-              "spaceBetween": 26
-            },
             "1440": {
               "slidesPerView": 4,
-              "spaceBetween": 26
+              "spaceBetween": 16
             }
           },
           "navigation": {
@@ -48,20 +47,98 @@
                       {% assign aspect_ratio = image.aspect_ratio %}
                     {% endif %}
                     <div class="skeleton-image" style="--ratio: 76%;">
-                      <img src="{{ image | image_url: width: 460 }}" alt="{{ card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
+                      {% if image %}
+                        <img src="{{ image | image_url: width: 460 }}" alt="{{ card_product.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
+                        {% comment %} second image {% endcomment %}
+                        {% if card_product.images[1] != blank %}
+                          <img src="{{ card_product.images[1] | image_url: width: 460 }}" 
+                            sizes="
+                              (min-width: 1200px) 19vw,
+                              (min-width: 750px) 33vw,
+                              77vw
+                            "
+                            alt="{{ card_product.images[1].alt | escape }}"
+                            class="image-hover"
+                            width="230" 
+                            height="{{ 230 | divided_by: image.aspect_ratio }}"
+                            loading="lazy"
+                          >
+                        {% endif %}
+                      {% endif %}
+                      <a href="{{ card_product.url }}" class="shop_best-product_link"></a>
                     </div>
-                    <h3 class="ellipsis3">{{ card_product.title }}</h3>
+                    <h3 class="ellipsis2"><a href="{{ card_product.url }}">{{ card_product.title }}</a></h3>
                     <div class="shop_best-product_footer">
-                      <div class='jdgm-widget jdgm-preview-badge' data-id="{{ card_product.id }}">
-                        {{ card_product.metafields.judgeme.badge }}
-                      </div>
                       <div class="flex justify-between">
                         <div class="shop_best-product_price">
-                          <span class="currency">$</span>{{ card_product.price | money | replace: '$', '' }}
+                          <store-price data-money-format="{{ shop.money_format }}"
+                            data-default-price="{{ card_product.custom.product_extra_data_web_prc | default: card_product.price | money_without_currency }}"
+                          >
+                            {% assign selected_product = card_product.selected_or_first_available_variant %}
+                            <script type="application/json" data-store-price>{{ selected_product.metafields.custom.location_info | default: '' }}</script>
+                            <div data-store-price-value></div>
+                            <div data-store-original-price-value></div>
+                          </store-price>
                         </div>
-                        <a class="shop_best-product_button" href="{{ card_product.url }}" title="shop now">
-                          {{ 'icon-plus.svg' | inline_asset_content }}
-                        </a>
+                        <product-form data-section-id="{{ section.id }}">
+                          {%- form 'product',
+                            card_product,
+                            id: product_form_id,
+                            class: 'form',
+                            novalidate: 'novalidate',
+                            data-type: 'add-to-cart-form'
+                          -%}
+                            <script type="application/json" product-added-cart-data>
+                              {
+                                "id": "{{ card_product.id }}",
+                                "handle": "{{ card_product.handle }}",
+                                "price": "{{ card_product.price | money }}",
+                                "compare_at_price": "{{ card_product.compare_at_price | money }}",
+                                "title": "{{ card_product.title | escape }}",
+                                "image": "{{ card_product.featured_image | img_url: 'master' }}"
+                              }
+                            </script>
+                            <input
+                              type="hidden"
+                              name="id"
+                              value="{{ card_product.selected_or_first_available_variant.id }}"
+                              class="product-variant-id"
+                              {% if card_product.selected_or_first_available_variant.available == false %}
+                                disabled
+                              {% endif %}
+                            >
+                            <button
+                              id="{{ product_form_id }}-submit"
+                              type="submit"
+                              name="add"
+                              class="quick-add__submit button button--full-width button--secondary{% if horizontal_quick_add %} card--horizontal__quick-add{% endif %}"
+                              aria-haspopup="dialog"
+                              aria-labelledby="{{ product_form_id }}-submit title-{{ section_id }}-{{ card_product.id }}"
+                              aria-live="polite"
+                              data-sold-out-message="true"
+                              {% if card_product.selected_or_first_available_variant.available == false %}
+                                disabled
+                              {% endif %}
+                            >
+                              <span>
+                                {%- if card_product.selected_or_first_available_variant.available -%}
+                                  {{ 'products.product.add_to_cart' | t }}
+                                {%- else -%}
+                                  {{ 'products.product.sold_out' | t }}
+                                {%- endif -%}
+                              </span>
+                              <span class="sold-out-message hidden">
+                                {{ 'products.product.sold_out' | t }}
+                              </span>
+                              {%- if horizontal_quick_add -%}
+                                <span class="icon-wrap">
+                                  {{- 'icon-plus.svg' | inline_asset_content -}}
+                                </span>
+                              {%- endif -%}
+                    {%- render 'loading-spinner' -%}
+                  </button>
+                {%- endform -%}
+              </product-form>
                       </div>
                       
                     </div>

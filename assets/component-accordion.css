@@ -1,8 +1,13 @@
-.collapsible-section {
-  margin-top: 10px !important;
-}
 .accordion {
   --icon-size: 10px;
+}
+.accordion details {
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.accordion details p {
+  margin: 24px 0;
 }
 .accordion summary {
   display: flex;
@@ -42,8 +47,6 @@
 .accordion {
   margin-top: 2.5rem;
   margin-bottom: 0;
-  /* border-top: 0.1rem solid #707070; */
-  border-bottom: 0.1rem solid #707070;
 }
 .accordion__title {
   display: inline-block;
@@ -51,6 +54,7 @@
   min-height: 1.6rem;
   margin: 0;
   word-break: break-word;
+  font-weight: 500;
 }
 
 .accordion .svg-wrapper {
@@ -69,8 +73,8 @@
   margin-bottom: 1.5rem;
   word-break: break-word;
   overflow-x: auto;
-  padding: 0 0.6rem;
-  color: #2B2B2B;
+  padding: 18px 38px;
+  font-size: 14px;
 }
 
 .accordion__content img {

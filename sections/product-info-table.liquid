@@ -16,62 +16,98 @@
       color: #686868;
   }
   .section--product-info-table .info-bottom {
+    --border-color: rgba(228, 228, 228, 1);
       display: flex;
       flex-wrap: wrap;
       font-size: 14px;
-      border-top: 1px solid #EFEBE180;
-      border-left: 1px solid #EFEBE180;
-      border-right: 1px solid #EFEBE180;
+      border-top: 1px solid var(--border-color);
+      border-left: 1px solid var(--border-color);
+      border-right: 1px solid var(--border-color);
   }
 
   .section--product-info-table .info-bottom__title {
-      background: #EFEBE180;
+      background: rgba(83, 112, 117, 1);
       padding: 12px 26px;
-      font-size: 20px;
       font-weight: 700;
       line-height: 1em;
-      border: .5px solid #E4E4E4;
+      font-style: Bold;
+      font-size: 20px;
+      vertical-align: middle;
+      color: #fff;
   }
 
   .section--product-info-table .info-bottom__item {
       display: flex;
       width: 50%;
       justify-content: space-between;
-      border-bottom: 1px solid #EFEBE180;
+      border-bottom: 1px solid var(--border-color);
+      color: var(--Color, rgba(67, 67, 65, 1));
+      font-size: 14px;
   }
   .section--product-info-table .info-bottom__item > * {
       padding: 10px 26px;
   }
   .section--product-info-table .info-bottom__item-title {
-      font-weight: 700;
+      font-weight: 600;
   }
   .section--product-info-table .info-bottom__item-value{
-      font-weight: 500;
       width: 50%;
+  }
+  @media screen and (max-width: 768px) {
+    .section--product-info-table .info-bottom__title {
+      background: transparent;
+      color: #434341;
+      padding-left: 11px;
+      font-size: 14px;
+    }
+    .section--product-info-table .info-bottom,
+    .section--product-info-table .info-bottom__item {
+      border: none;
+      font-size: 12px;
+    }
+    .section--product-info-table .info-bottom__item > * {
+      padding: 6px 11px;
+    }
+    .section--product-info-table .info-bottom__item:nth-child(2n+1) {
+      background: #F7F5F0;
+    }
   }
 {%- endstyle -%}
 
 {% liquid
-  assign attrs = 'ADJ_FOUNDATION,ADJ_FOUND_FOOT_LIFT,ADJ_FOUND_HEAD_LIFT,ARM_TYPE,ARM_WIDTH,BASE,BED_TYPE,BLUETOOTH,COMP_ADJ_FOUND,CONSOLE,CORD_MGMT_HOLES,COUNTRY,CUP,DESIGN1,DRAWERS,DRAWER_COMP,DRAWER_GLIDE,DRAWER_GLIDE2,DRAWER_JOINT,FABRIC_TYPE,FLR_CLEARANCE_HT,FOAM_DENSITY,FRAME,FRAME2,JOINT,LADDER_INCL,LEAF,LEAF_SIZE,LEAF_TYPE,LEG_COLOR,LEG_HEIGHT,LEG_MATERIAL,LEG_TYPE,LIGHTING,MATERIAL,MATTRESS_INCL,MATTRESS_TYPE,MOTION_MECH_TYPE,MOTION_MECH_TYPE2,MOTION_TYPE2,PRODUCT_CARE,PRODUCT_FEATURES,PRODUCT_FINISH,RECLINERS,REVERSIBLE_CHAISE,SEAT_BACK_COMP,SEAT_SUPPORT,SEAT_TYPE,SLEEPER_SOFA,SMART,SPECIAL_NOTES,SUSPENSION_SYS,TABLE_BASE,TABLE_TOP_MTRL,THROW_PILLOWS,TOP_TYPE,USB_PORTS,WALL_HUG,WARRANTY,WIRELESS_CHARGING,WIRELESS_REMOTE,ZIPPER'
+  # assign attrs = 'ADJ_FOUNDATION,ADJ_FOUND_FOOT_LIFT,ADJ_FOUND_HEAD_LIFT,ARM_TYPE,ARM_WIDTH,BASE,BED_TYPE,BLUETOOTH,COMP_ADJ_FOUND,CONSOLE,CORD_MGMT_HOLES,COUNTRY,CUP,DESIGN1,DRAWERS,DRAWER_COMP,DRAWER_GLIDE,DRAWER_GLIDE2,DRAWER_JOINT,FABRIC_TYPE,FLR_CLEARANCE_HT,FOAM_DENSITY,FRAME,FRAME2,JOINT,LADDER_INCL,LEAF,LEAF_SIZE,LEAF_TYPE,LEG_COLOR,LEG_HEIGHT,LEG_MATERIAL,LEG_TYPE,LIGHTING,MATERIAL,MATTRESS_INCL,MATTRESS_TYPE,MOTION_MECH_TYPE,MOTION_MECH_TYPE2,MOTION_TYPE2,PRODUCT_CARE,PRODUCT_FEATURES,PRODUCT_FINISH,RECLINERS,REVERSIBLE_CHAISE,SEAT_BACK_COMP,SEAT_SUPPORT,SEAT_TYPE,SLEEPER_SOFA,SMART,SPECIAL_NOTES,SUSPENSION_SYS,TABLE_BASE,TABLE_TOP_MTRL,THROW_PILLOWS,TOP_TYPE,USB_PORTS,WALL_HUG,WARRANTY,WIRELESS_CHARGING,WIRELESS_REMOTE,ZIPPER'
+  assign attrs = 'material,color,facing,fabric_type,seat_back_comp,seat_back_type,seat_comp,seat_support,seat_type,leg_color,leg_material,leg_type,arm_type,foam_density,comp_adj_found,suspension_sys,drawers,drawer_comp,drawer_glide,drawer_joint,throw_pillows,leaf,leaf_type,lighting,mattress_comfort_lvl,mattress_incl,mattress_type,frame,frame2,product_finish,bed_type,bed_size,base,bed_found_need,ladder_incl,adj_foundation,adj_found_foot_lift,adj_found_head_lift,table_base,table_height_class,table_shape,table_top_mtrl,top_type,console,recliners,cup,cord_mgmt_holes,size_class,storage_compartment,storage_type,location,product_care'
   assign attrs_array = attrs | split: ','
   assign actual_attr_number = 0
+
+  assign design_attrs_string = 'product_features,zipper,theater_seating,power_type,wall_hug,data_bluetooth,usb_ports,smart,wireless_charging,wireless_remote,motion_mech_type,motion_type,reversible_chaise,sleeper_sofa'
+  assign design_attrs_array = design_attrs_string | split: ','
+  assign design_attrs_number = 0
 %}
-<div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
-  <div class="delivery-page-width">
-    <h2 class="section-title2">Product Details</h2>
+<div class="section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+  <div class="page-width">
+    <div class="section-heading">
+        <h2>Product Details</h2>
+    </div>
+    {% liquid
+      assign product_first_variant = product
+    %}
     <div class="section-content">
-      <div class="info-bottom__title">Other Info</div>
+      <div class="info-bottom__title">Materials & Construction</div>
       <div class="info-bottom">
         {% for attr in attrs_array %}
           {% liquid
             assign attr_handle = attr | handleize
+            assign real_attr_handle = attr_handle | prepend: 'product_extra_data_'
             assign attr_title = attr | replace: '_', ' ' | capitalize
-            assign attr_value = product.metafields.custom[attr_handle]
+            assign attr_value = product_first_variant.metafields.custom[real_attr_handle]
           %}
           {% if attr_value != blank %}
             {% assign actual_attr_number = actual_attr_number | plus: 1 %}
             <div class="info-bottom__item">
-              <div class="info-bottom__item-title">{{ attr_title }}</div>
+              <div class="info-bottom__item-title">
+                {% render 'product-info-table-item-title', attr: attr, attr_title: attr_title %} 
+              </div>
               <div class="info-bottom__item-value">{{ attr_value }}</div>
             </div>
           {% endif %}
@@ -84,13 +120,59 @@
           </div>
         {% endif %}
       </div>
+
+      {% capture design_dom %}
+        {% for attr in design_attrs_array %}
+          {% liquid
+            assign attr_handle = attr | handleize
+            assign real_attr_handle = attr_handle | prepend: 'product_extra_data_'
+            assign attr_title = attr | replace: '_', ' ' | capitalize
+            assign attr_value = product_first_variant.metafields.custom[real_attr_handle]
+          %}
+          {% if attr_value != blank %}
+            {% assign design_attrs_number = design_attrs_number | plus: 1 %}
+            <div class="info-bottom__item">
+              <div class="info-bottom__item-title">
+                {% render 'product-info-table-item-title', attr: attr, attr_title: attr_title %} 
+              </div>
+              <div class="info-bottom__item-value">
+                {% liquid
+                  if attr == 'motion_type'
+                    assign motion_type2 = product_first_variant.metafields.custom['product_extra_data_motion_type2']
+                    if motion_type2 != blank
+                      echo attr_value | append: ', ' | append: motion_type2
+                    else
+                      echo attr_value
+                    endif
+                  else
+                      echo attr_value
+                  endif
+                 %}</div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      {% endcapture %}
+      
+      {% if design_attrs_number > 0 %}
+        <div class="info-bottom__title">Design & Functionality</div>
+        <div class="info-bottom">
+          {{ design_dom }}
+          {% assign design_attrs_number_modulo = design_attrs_number | modulo: 2 %}
+          {% if design_attrs_number > 0 and design_attrs_number_modulo > 0 %}
+            <div class="info-bottom__item small:hide">
+              <div class="info-bottom__item-title">&nbsp;</div>
+              <div class="info-bottom__item-value">&nbsp;</div>
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
     </div>
   </div>
 </div>
 {% schema %}
 {
   "name": "Product Info Table",
-  "class": "section--product-info-table",
+  "class": "section--product-info-table section",
   "settings": [
     {
       "type": "color_scheme",

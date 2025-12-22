@@ -1,5 +1,4 @@
-{% assign section_id = 'delivery-confirm-' | append: section.id %}
-
+{{ 'manage-order-section.css' | asset_url | stylesheet_tag }}
 <div
   class="delivery-confirm {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
   id="delivery-confirm-{{ section.id }}"
@@ -8,21 +7,36 @@
     {% for block in section.blocks %}
       {% case block.type %}
         {% when 'heading' %}
-          <h2 class="delivery-confirm__heading fs-{{ block.settings.font_size }}" {{ block.shopify_attributes }}>
+          <h2 class="delivery-confirm__heading" {{ block.shopify_attributes }}>
             {{ block.settings.heading }}
           </h2>
         {% when 'subheading' %}
-          <p class="delivery-confirm__subheading fs-{{ block.settings.font_size }}" {{ block.shopify_attributes }}>
+          <p class="delivery-confirm__subheading" {{ block.shopify_attributes }}>
             {{ block.settings.subheading }}
           </p>
+        {% when 'track_iframe' %}
+          <iframe id='track_widget_frame' style="
+              margin: 0 auto;
+              display: flex;
+          " src='https://mor.dispatchtrack.com/track/widget/1b4db13' height='97' width='252' frameborder='0'></iframe>
+        
+        {% when 'schedule_time_iframe' %}
+            <iframe height="97" 
+              src="https://myportal.morfurniture.com" 
+              style="border: 0px; display: block; margin-left: auto; margin-right: auto;" 
+              width="252"
+            ></iframe>
         {% when 'input' %}
           <div class="delivery-confirm__input-wrapper" {{ block.shopify_attributes }}>
             <input
+              id="customer-code"
               type="text"
               class="delivery-confirm__input fs-{{ block.settings.font_size }}"
-              placeholder="{{ block.settings.placeholder }}"
               aria-label="{{ block.settings.placeholder }}"
             >
+            <label for="customer-code">
+              {{ block.settings.placeholder }}
+            </label>
           </div>
           <div class="delivery-confirm__button-wrapper">
             {% assign buttons = section.blocks | where: 'type', 'button' %}
@@ -30,7 +44,7 @@
               {% if button.settings.url != blank %}
                 <a
                   href="{{ button.settings.url }}"
-                  class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %} fs-{{ button.settings.font_size }}"
+                  class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %}"
                   {{ button.shopify_attributes }}
                 >
                   {{ button.settings.text }}
@@ -38,7 +52,7 @@
               {% else %}
                 <button
                   type="button"
-                  class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %} fs-{{ button.settings.font_size }}"
+                  class="delivery-confirm__button button{% if button.settings.style == 'secondary' %} button--secondary{% endif %}"
                   {{ button.shopify_attributes }}
                 >
                   {{ button.settings.text }}
@@ -48,14 +62,42 @@
           </div>
         {% when 'text' %}
           <div class="delivery-confirm__text-wrapper" {{ block.shopify_attributes }}>
-            <span class="delivery-confirm__text fs-{{ block.settings.font_size }}">{{ block.settings.text }}</span>
+            <span class="delivery-confirm__text">{{ block.settings.text }}</span>
             {% if block.settings.text1 != blank %}
-              <span class="delivery-confirm__text fs-{{ block.settings.font_size }}">{{ block.settings.text1 }}</span>
+              <span class="delivery-confirm__text">{{ block.settings.text1 }}</span>
             {% endif %}
             {% if block.settings.link_text != blank %}
-              <a href="{{ block.settings.link }}" class="delivery-confirm__link fs-{{ block.settings.font_size }}">
-                {{ block.settings.link_text }}
-              </a>
+              <style>
+                #delivery-confirm-{{ section.id }}  {
+                  position: relative;
+                  z-index: 2;
+                }
+              </style>
+              <wyw-modal-opener>
+                <div class="delivery-confirm__link" data-modal-open data-modal="#popup-{{ section.id }}" >
+                  {{ block.settings.link_text }}
+                </div>
+                <div class="wyw-modal-content">
+                    {% if block.settings.popup_image_desktop != blank %}
+                      <img
+                        src="{{ block.settings.popup_image_desktop | image_url: original }}"
+                        alt="Popup Image Desktop"
+                        class="wyw-popup__image--desktop small:hide"
+                        width="100%"
+                        height="auto"
+                      >
+                    {% endif %}
+                    {% if block.settings.popup_image_mobile != blank %}
+                      <img
+                        src="{{ block.settings.popup_image_mobile | image_url: original }}"
+                        alt="Popup Image Mobile"
+                        class="wyw-popup__image--mobile medium:hide"
+                        width="100%"
+                        height="auto"
+                      >
+                    {% endif %}
+                </div>
+              </wyw-modal-opener>
             {% endif %}
           </div>
       {% endcase %}
@@ -67,7 +109,6 @@
 {
   "name": "Delivery Confirm",
   "tag": "section",
-  "class": "section",
   "settings": [
     {
       "type": "color",
@@ -132,19 +173,19 @@
           "type": "text",
           "id": "heading",
           "label": "Heading",
-          "default": "Confirm/Adjust Your Delivery Time"
+          "default": "Manage Pickup/Delivery"
         },
-        {
-          "type": "range",
-          "id": "font_size",
-          "min": 12,
-          "max": 60,
-          "step": 1,
-          "unit": "px",
-          "label": "Font Size",
-          "default": 32
-        }
       ]
+    },
+    {
+      "type": "track_iframe",
+      "name": "Track Iframe",
+      "limit": 1
+    },
+    {
+      "type": "schedule_time_iframe",
+      "name": "Schedule Time Iframe",
+      "limit": 1
     },
     {
       "type": "subheading",
@@ -156,16 +197,6 @@
           "id": "subheading",
           "label": "Subheading",
           "default": "24 hours after your order is placed, enter your customer code below to confirm or reschedule your delivery or pickup."
-        },
-        {
-          "type": "range",
-          "id": "font_size",
-          "min": 12,
-          "max": 40,
-          "step": 1,
-          "unit": "px",
-          "label": "Font Size",
-          "default": 16
         }
       ]
     },
@@ -257,9 +288,14 @@
           "default": "View Example"
         },
         {
-          "type": "url",
-          "id": "link",
-          "label": "Link URL"
+          "type": "image_picker",
+          "id": "popup_image_desktop",
+          "label": "Popup Image Desktop"
+        },
+        {
+          "type": "image_picker",
+          "id": "popup_image_mobile",
+          "label": "Popup Image Mobile"
         },
         {
           "type": "range",
@@ -310,149 +346,19 @@
 }
 {% endschema %}
 
-{% style %}
+
+<style>
   #delivery-confirm-{{ section.id }} .delivery-confirm__container{
     padding-top: {{ section.settings.padding_top}}px;
     padding-bottom: {{ section.settings.padding_bottom}}px;
     background: {{ section.settings.background_color }};
   }
-  .delivery-confirm {
-    padding: 4rem 0;
-  }
-
-  .delivery-confirm__container {
-    max-width: 1456px;
-    margin: 0 auto;
-    padding: 4rem;
-    text-align: center;
-    width: 75%;
-  }
-
-  .delivery-confirm__heading {
-    margin-bottom: 2rem;
-    color: #333;
-    font-family: var(--font-heading-family);
-    font-weight: 500;
-    line-height: 1.2;
-  }
-
-  .delivery-confirm__subheading {
-    margin-bottom: 3rem;
-    color: #333;
-    line-height: 1.5;
-    max-width: 972px;
-    margin-left: auto;
-    margin-right: auto;
-    font-family: 'Avenir Next LT Pro Medium';
-  }
-
-  .delivery-confirm__input-wrapper {
-    margin-bottom: 2rem;
-  }
-
-  .delivery-confirm__input {
-    width: 100%;
-    max-width: 58rem;
-    padding: 1.2rem;
-    border: 1px solid #707070;
-    text-align: center;
-    border-radius: 0;
-  }
-  .delivery-confirm__button-wrapper {
-    max-width: 58rem;
-    display: flex;
-    justify-content: center;
-    gap: 2rem;
-    margin: 0 auto;
-    width: 100%;
-  }
-
-  .delivery-confirm__button {
-    padding: 1rem 2rem;
-    border: none;
-    background: #2b2b2b;
-    color: #fff;
-    cursor: pointer;
-    transition: background 0.3s ease;
-    border-radius: 0;
-    text-decoration: none;
-    display: inline-block;
-    flex: 1;
-  }
-
-  .delivery-confirm__button:hover {
-    background: #444;
-  }
-
-  .delivery-confirm__button.button--secondary {
-    background: #666;
-  }
-
-  .delivery-confirm__button.button--secondary:hover {
-    background: #888;
-  }
-
-  .delivery-confirm__text-wrapper {
-    margin-top: 2rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    font-family: 'Avenir Next LT Pro Medium';
-  }
-
-  .delivery-confirm__text {
-    margin-right: 3rem;
-  }
-
-  .delivery-confirm__link {
-    color: #2b2b2b;
-    text-decoration: underline;
-  }
-
-  .delivery-confirm__link:hover {
-    color: #444;
-  }
 
   @media screen and (max-width: 749px) {
-    .delivery-confirm {
-      padding: 0;
-    }
-    .delivery-confirm__heading {
-      font-size: 20px !important;
-      font-family: Aleo;
-      font-weight: 600;
-    }
-    .delivery-confirm__subheading {
-      font-family: Figtree;
-      font-weight: 500;
-      font-size: 15px !important;
-    }
-    .delivery-confirm__button {
-      background: #35454E;
-      font-weight: 500;
-      font-family: Figtree;
-      font-size: 13px !important;
-    }
-    .delivery-confirm__text-wrapper {
-      justify-content: space-between;
-      font-weight: 500;
-      font-family: Figtree;
-      font-size: 12px !important;
-    }
     #delivery-confirm-{{ section.id }} .delivery-confirm__container{
       padding-top: {{ section.settings.mobile_padding_top}}px;
       padding-bottom: {{ section.settings.mobile_padding_bottom}}px;
       background: {{ section.settings.mobile_background_color }};
     }
-    .delivery-confirm__container {
-      padding: 2rem;
-      width: 100%;
-    }
-
-    .delivery-confirm__button {
-      width: 100%;
-      margin: 0.5rem 0;
-    }
   }
-{% endstyle %}
+</style>

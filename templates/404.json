@@ -1,11 +1,202 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
       "type": "main-404",
+      "disabled": true,
       "settings": {}
+    },
+    "rich_text_DYkC8H": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_z7UFix": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Talk about your brand",
+            "heading_size": "h1"
+          }
+        },
+        "text_JjXTix": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>Sorry, the page you are looking for can't be found.</h1>"
+          }
+        },
+        "button_gjLGw3": {
+          "type": "button",
+          "settings": {
+            "button_label": "Continue Shopping",
+            "button_link": "shopify://collections/all",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_z7UFix",
+        "text_JjXTix",
+        "button_gjLGw3"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1d2cb2bf-c2d5-4b2c-9c0d-ecb9ecb5830a",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "collection_widget_more_explore_FfVrQe": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_XjM7PK": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
+            "title": "Living Room",
+            "url": "shopify://collections/living-room",
+            "title_font_weight": 600
+          }
+        },
+        "item_nyDcKk": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Bedroom_Category_Desktop.jpg",
+            "title": "Bedroom",
+            "url": "shopify://collections/bedroom",
+            "title_font_weight": 600
+          }
+        },
+        "item_P7GwUq": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Mattresses_Category_Desktop_7b955a4c-d928-41f5-8d42-e54ef8d70f26.jpg",
+            "title": "Mattresses",
+            "url": "shopify://collections/twin-mattresses",
+            "title_font_weight": 600
+          }
+        },
+        "item_jGjMxc": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/DiningRoom_Category_Desktop_c50a95b3-8594-4450-bed3-56b606e605f0.jpg",
+            "title": "Dining Room",
+            "url": "shopify://collections/dining-room",
+            "title_font_weight": 600
+          }
+        },
+        "item_pjjrAy": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/OfficeandEntertainment_Category_Desktop.jpg",
+            "title": "Office & Entertainment",
+            "url": "shopify://collections/office-entertainment",
+            "title_font_weight": 600
+          }
+        },
+        "item_WpaQCE": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Accents_Category_Desktop.jpg",
+            "title": "Accents",
+            "url": "shopify://collections/accents",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_XjM7PK",
+        "item_nyDcKk",
+        "item_P7GwUq",
+        "item_jGjMxc",
+        "item_pjjrAy",
+        "item_WpaQCE"
+      ],
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "More to Explore",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
+      }
+    },
+    "widget_recommended_product_zRdkVd": {
+      "type": "widget-recommended-product",
+      "blocks": {
+        "item_Nwmxym": {
+          "type": "item",
+          "settings": {
+            "product": "bloom-reversible-sofa-chaise-zblos",
+            "badge_text": "",
+            "title": ""
+          }
+        },
+        "item_3raXxR": {
+          "type": "item",
+          "settings": {
+            "product": "stonemeade-reversible-sofa-chaise-astos",
+            "badge_text": "",
+            "title": ""
+          }
+        },
+        "item_4xM69i": {
+          "type": "item",
+          "settings": {
+            "product": "stonemeade-reversible-sofa-chaise-astos",
+            "badge_text": "",
+            "title": ""
+          }
+        },
+        "item_VxTK9h": {
+          "type": "item",
+          "settings": {
+            "product": "stonemeade-reversible-sofa-chaise-astos",
+            "badge_text": "",
+            "title": ""
+          }
+        },
+        "item_V6GQe3": {
+          "type": "item",
+          "settings": {
+            "product": "stonemeade-reversible-sofa-chaise-astos",
+            "badge_text": "",
+            "title": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_Nwmxym",
+        "item_3raXxR",
+        "item_4xM69i",
+        "item_VxTK9h",
+        "item_V6GQe3"
+      ],
+      "disabled": true,
+      "name": "Recommendation products",
+      "settings": {
+        "heading": "You May Also Like",
+        "button_text": "View All",
+        "button_url": ""
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "rich_text_DYkC8H",
+    "collection_widget_more_explore_FfVrQe",
+    "widget_recommended_product_zRdkVd"
   ]
 }

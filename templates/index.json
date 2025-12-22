@@ -9,6 +9,7 @@
  */
 {
   "sections": {
+<<<<<<< HEAD
     "widget_header_collection_yh7jkE": {
       "type": "widget-header-collection",
       "blocks": {
@@ -93,24 +94,131 @@
         "slide_cGnrJh"
       ],
       "name": "Hero Image",
+=======
+    "video_VDR3c4": {
+      "type": "video",
+      "disabled": true,
+      "name": "Hero Video",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
       "settings": {
-        "layout": "full_bleed",
-        "slide_height": "medium",
-        "slider_visual": "counter",
-        "auto_rotate": false,
-        "change_slides_speed": 5,
+        "link_to": "shopify://pages/promotions",
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": true,
+        "autoplay": true,
+        "controls": false,
+        "video": "shopify://files/videos/HP_Desktop_BF-EXTENDED.mp4",
+        "video_mobile": "shopify://files/videos/HP_Mobile_BF_Extended.mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "description": "",
+        "full_width": true,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_no_sapce_6hnn3p": {
+      "type": "image-banner-no-sapce",
+      "disabled": true,
+      "name": "New Years Hero",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://pages/promotions",
+        "image": "shopify://shop_images/HP_Desktop_NewYear2025_instock.jpg",
+        "image_mobile": "shopify://shop_images/HP_Mobile_NewYear2025_instock.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
         "image_behavior": "none",
-        "show_text_below": false,
-        "accessibility_info": "Slideshow about our brand"
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "image_banner_no_sapce_GcpqHB": {
+      "type": "image-banner-no-sapce",
+      "name": "Updated New Years Hero",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://pages/promotions",
+        "image": "shopify://shop_images/HP_Desktop_NewYear-pt2.jpg",
+        "image_mobile": "shopify://shop_images/HP_Mobile_NewYear-pt2.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
       }
     },
     "upto_kr79wP": {
       "type": "upto",
+      "disabled": true,
       "name": "Up to",
       "settings": {
-        "title": "70% OFF CLOSEOUTS DEALS",
-        "link": "shopify://products/105024-london-rug-in-ivory-blue-gray-5x7",
-        "link_text": "Shop Now"
+        "title": "Up to 50% OFF Black Friday Deals",
+        "link": "shopify://pages/promotions",
+        "link_text": "Shop Before it's Over"
+      }
+    },
+    "image_banner_no_sapce_9yE7f7": {
+      "type": "image-banner-no-sapce",
+      "name": "Finance Banner",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://pages/finance",
+        "image": "shopify://shop_images/Desktop_FinanceOnly.jpg",
+        "image_mobile": "shopify://shop_images/256470d9-3dee-4d34-9987-7b0c79383728.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "biggest_discount_PLHPVC": {
+      "type": "biggest-discount",
+      "name": "Shop Biggest Discount",
+      "settings": {
+        "heading": "Shop Our Biggest Discounts",
+        "collection": "shop-biggest-discounts",
+        "is_mobile_swipe": "true",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
       }
     },
     "widget_limited_sale_mGt7j4": {
@@ -123,7 +231,7 @@
             "image": "shopify://shop_images/LivingRoom_HomePage_Desktop.jpg",
             "title": "Living Room",
             "url": "shopify://collections/living-room",
-            "label_text": "UP TO 30% OFF**"
+            "label_text": ""
           }
         },
         "item_GaJKUw": {
@@ -150,7 +258,11 @@
           "type": "item",
           "name": "Mattresses",
           "settings": {
+<<<<<<< HEAD
             "image": "shopify://shop_images/Mattresses_HomePage_Desktop.jpg",
+=======
+            "image": "shopify://shop_images/Mattresses_HomePage_Desktop_f6d1efbe-3ae0-447e-a9ac-b7e7d5057b1c.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title": "Mattresses",
             "url": "shopify://collections/mattresses",
             "label_text": ""
@@ -162,7 +274,7 @@
           "settings": {
             "image": "shopify://shop_images/Reclining_HomePage_Desktop.jpg",
             "title": "Reclining",
-            "url": "shopify://collections/living-room-recliners",
+            "url": "shopify://collections/reclining-furniture",
             "label_text": ""
           }
         },
@@ -172,7 +284,7 @@
           "settings": {
             "image": "shopify://shop_images/Outdoor_HomePage_Desktop.jpg",
             "title": "Outdoor",
-            "url": "shopify://collections/outdoor-furniture",
+            "url": "shopify://collections/outdoor",
             "label_text": ""
           }
         }
@@ -185,10 +297,11 @@
         "item_QDGGBK",
         "item_EWhXbF"
       ],
-      "name": "Limited Time Sales",
+      "name": "Shop by Room",
       "settings": {
-        "heading": "Limited Time Sales",
-        "color_scheme": ""
+        "heading": "Shop by Room",
+        "color_scheme": "",
+        "label_bg_color": "#434341"
       }
     },
     "widget_shop_best_w3KDym": {
@@ -197,20 +310,21 @@
         "collection_VMkgRj": {
           "type": "collection",
           "settings": {
-            "title": "Sofa",
-            "collection": "sectional-couches-and-sofas"
+            "title": "Sofas",
+            "collection": "sofa-best-sellers"
           }
         },
         "collection_CtpeJM": {
           "type": "collection",
           "settings": {
-            "title": "Chair",
-            "collection": "living-room-recliners"
+            "title": "Recliner",
+            "collection": "reclining-sofa-best-sellers"
           }
         },
         "collection_88fXrp": {
           "type": "collection",
           "settings": {
+<<<<<<< HEAD
             "title": "Mattress",
             "collection": "mattresses-mattresses"
           }
@@ -262,26 +376,24 @@
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen-copy",
             "title": "Mlily 12 Inch Matrix Dream Mattress, Queen"
+=======
+            "title": "Sectionals",
+            "collection": "sectionals-best-sellers"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
           }
         }
       },
       "block_order": [
         "collection_VMkgRj",
         "collection_CtpeJM",
-        "collection_88fXrp",
-        "product_cXrbF9",
-        "product_KQYxni",
-        "product_HCFaKk",
-        "product_6cmAap",
-        "product_hJdXWx",
-        "product_FKK4Wr",
-        "product_xYnBKj"
+        "collection_88fXrp"
       ],
       "settings": {
         "heading": "Shop Bestsellers",
+        "price_color": "#c32f2e",
         "heading_size": 34,
         "button_label": "View All",
-        "button_url": ""
+        "button_url": "shopify://collections/bestselling-sofas"
       }
     },
     "widget_arrivals_zKXiGb": {
@@ -291,19 +403,29 @@
           "type": "product_grid",
           "name": "Sofas Starting at $399",
           "settings": {
+<<<<<<< HEAD
             "title": "Sofas Starting at $399",
+=======
+            "image": "shopify://shop_images/Group_96.svg",
+            "title": "Sofas Starting at $439.99",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "description": "Freshen Up Your Living Room With Our Stand-out Sofas.",
-            "button_link": "",
+            "button_link": "shopify://collections/sofas-couches",
             "button_text": "Shop Sofas"
           }
         },
         "product_grid_erDYdc": {
           "type": "product_grid",
-          "name": "Bedroom Starting at $175",
+          "name": "Bedroom Starting at $229.99",
           "settings": {
+<<<<<<< HEAD
             "title": "Bedrooms Starting at $195",
+=======
+            "image": "shopify://shop_images/Bedstarting_at175.svg",
+            "title": "Beds Starting at $229.99",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "description": "Our Latest Trends In Stylish Bedrooms.",
-            "button_link": "shopify://collections/bedroom",
+            "button_link": "shopify://collections/beds",
             "button_text": "Shop Beds"
           }
         },
@@ -311,11 +433,17 @@
           "type": "product_grid",
           "name": "Dining Starting at $99",
           "settings": {
+<<<<<<< HEAD
             "title": "Dining Tables Starting at $99",
+=======
+            "image": "shopify://shop_images/diningstartingat99_f4b525ed-6f70-4e32-a88d-2bf8a878fcbe.svg",
+            "title": "Dining Tables Starting at $99.99",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "description": "Fresh Looks for Modern Dining Spaces.",
-            "button_link": "shopify://collections/accents",
+            "button_link": "shopify://collections/dining-tables",
             "button_text": "Shop Dining"
           }
+<<<<<<< HEAD
         },
         "product_grid_TrBeNa": {
           "type": "product_grid",
@@ -346,22 +474,48 @@
             "button_link": "shopify://collections/accents",
             "button_text": "Shop Accents"
           }
+=======
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
         }
       },
       "block_order": [
         "product_grid_79mRiW",
         "product_grid_erDYdc",
-        "product_grid_PwjThG",
-        "product_grid_TrBeNa",
-        "product_grid_TWPAwP",
-        "product_grid_TMk4gJ"
+        "product_grid_PwjThG"
       ],
+      "name": "Shop by Price",
       "settings": {
-        "heading": "New Arrivals"
+        "heading": "",
+        "button_bg_color": "#c32f2e"
+      }
+    },
+    "image_banner_no_sapce_b7adfX": {
+      "type": "image-banner-no-sapce",
+      "name": "Image banner no space",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://pages/finance",
+        "image": "shopify://shop_images/mor-credit-image_7551c705-ed3b-484a-b203-65a6708cfda4.png",
+        "image_mobile": "shopify://shop_images/mobile_morcredit.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
       }
     },
     "widget_credit_wix33V": {
       "type": "widget-credit",
+      "disabled": true,
       "settings": {
         "title": "MOR CREDIT",
         "description": "Shop Mor furniture at unbeatable prices, with flexible financing options available.",
@@ -376,22 +530,22 @@
         "heading_dfRdJF": {
           "type": "heading",
           "settings": {
-            "heading": "Furniture Custom Order",
+            "heading": "Custom Order Furniture",
             "heading_size": "h1"
           }
         },
         "text_dTbbXU": {
           "type": "text",
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text": "<p>Select your frame, fabric, seating configuration, and layout to create pieces that perfectly fit your home and style.</p>",
             "text_style": "body"
           }
         },
         "button_aekqPd": {
           "type": "button",
           "settings": {
-            "button_label": "Shop Now",
-            "button_link": "shopify://collections/1058",
+            "button_label": "Shop Custom",
+            "button_link": "shopify://collections/custom-furniture",
             "button_style_secondary": false
           }
         }
@@ -401,9 +555,13 @@
         "text_dTbbXU",
         "button_aekqPd"
       ],
-      "name": "t:sections.image-with-text.presets.name",
+      "name": "Custom Order Furniture",
       "settings": {
         "link_to_sub_nav": "",
+<<<<<<< HEAD
+=======
+        "image": "shopify://shop_images/Custom_Order_HomePage_Desktop.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
         "height": "medium",
         "desktop_image_width": "large",
         "layout": "image_first",
@@ -431,14 +589,14 @@
         "heading_WrMDbK": {
           "type": "heading",
           "settings": {
-            "heading": "Furniture Custom Order",
+            "heading": "Gather Around the Table That Transforms",
             "heading_size": "h1"
           }
         },
         "text_bnhCf6": {
           "type": "text",
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "text": "<p>Designed for growing guest lists and modern living, our transformer tables save space day-to-day and expand effortlessly when you need more room.</p>",
             "text_style": "body"
           }
         },
@@ -446,7 +604,7 @@
           "type": "button",
           "settings": {
             "button_label": "Shop Now",
-            "button_link": "shopify://collections",
+            "button_link": "shopify://collections/transformer-dining-sets",
             "button_style_secondary": false
           }
         }
@@ -456,10 +614,15 @@
         "text_bnhCf6",
         "button_cLejAz"
       ],
-      "name": "t:sections.image-with-text.presets.name",
+      "name": "Seasonal Section",
       "settings": {
         "link_to_sub_nav": "",
+<<<<<<< HEAD
         "height": "medium",
+=======
+        "image": "shopify://shop_images/Pause_GIF_Scandinavian_Oak_Gallery_TRANSFM05.gif",
+        "height": "adapt",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
         "desktop_image_width": "large",
         "layout": "text_first",
         "image_behavior": "none",
@@ -470,7 +633,7 @@
         "page_width": 1440,
         "desktop_content_alignment": "left",
         "mobile_content_alignment": "center",
-        "section_color_scheme": "",
+        "section_color_scheme": "scheme-1",
         "color_scheme": "",
         "padding_top": 36,
         "padding_bottom": 36,
@@ -487,6 +650,10 @@
           "type": "item",
           "name": "Living Room",
           "settings": {
+<<<<<<< HEAD
+=======
+            "image": "shopify://shop_images/LivingRoom_Category_Desktop.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title": "Living Room",
             "url": "shopify://collections/living-room"
           }
@@ -494,6 +661,10 @@
         "item_NDUUw3": {
           "type": "item",
           "settings": {
+<<<<<<< HEAD
+=======
+            "image": "shopify://shop_images/Bedroom_Category_Desktop.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title": "Bedroom",
             "url": "shopify://collections/bedroom"
           }
@@ -501,13 +672,37 @@
         "item_R4MgGn": {
           "type": "item",
           "settings": {
+<<<<<<< HEAD
+=======
+            "image": "shopify://shop_images/DiningRoom_Category_Desktop.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title": "Dining Room",
             "url": "shopify://collections/dining-room"
+          }
+        },
+        "item_3zgC8R": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Mattresses_Category_Desktop_7b955a4c-d928-41f5-8d42-e54ef8d70f26.jpg",
+            "title": "Mattresses",
+            "url": "shopify://collections/mattresses"
+          }
+        },
+        "item_6yjQUt": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Youth_Category_Desktop.jpg",
+            "title": "Kids Bedroom",
+            "url": "shopify://collections/kids-bedroom-sets-bunk-beds"
           }
         },
         "item_X9jLnh": {
           "type": "item",
           "settings": {
+<<<<<<< HEAD
+=======
+            "image": "shopify://shop_images/OfficeandEntertainment_Category_Desktop.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title": "Office & Entertainment",
             "url": "shopify://collections/office-entertainment"
           }
@@ -515,13 +710,18 @@
         "item_VH8Nae": {
           "type": "item",
           "settings": {
+<<<<<<< HEAD
+=======
+            "image": "shopify://shop_images/Accents_Category_Desktop.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title": "Accents",
             "url": "shopify://collections/accents"
           }
         },
-        "item_6yjQUt": {
+        "item_QtwUTT": {
           "type": "item",
           "settings": {
+<<<<<<< HEAD
             "title": "Youth Room",
             "url": "shopify://collections/youth-bedroom"
           }
@@ -546,6 +746,11 @@
           "settings": {
             "title": "Living Room",
             "url": "shopify://collections/living-room"
+=======
+            "image": "shopify://shop_images/Outdoor_Desktop.jpg",
+            "title": "Outdoor",
+            "url": "shopify://collections/outdoor"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
           }
         }
       },
@@ -553,14 +758,14 @@
         "item_qGne7M",
         "item_NDUUw3",
         "item_R4MgGn",
+        "item_3zgC8R",
+        "item_6yjQUt",
         "item_X9jLnh",
         "item_VH8Nae",
-        "item_6yjQUt",
-        "item_3zgC8R",
-        "item_zNMwBH",
-        "item_EfhHAg"
+        "item_QtwUTT"
       ],
       "settings": {
+<<<<<<< HEAD
         "heading": "More Expolore by Category"
       }
     },
@@ -616,6 +821,9 @@
         "heading_size": 30,
         "button_label": "View All",
         "button_url": ""
+=======
+        "heading": "More to Explore"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
       }
     },
     "widget_about_mor_GaqGpB": {
@@ -623,16 +831,18 @@
       "blocks": {
         "text_AMcA8Y": {
           "type": "text",
+          "disabled": true,
           "settings": {
-            "heading": "Who We Are",
-            "text": "Furnitre power is a software as services for multiperpose business management system, suitable for all kinds of business."
+            "heading": "",
+            "text": ""
           }
         },
         "text_4yhAjb": {
           "type": "text",
+          "disabled": true,
           "settings": {
-            "heading": "Who We Are",
-            "text": "Furnitre power is a software as services for multiperpose business management system, suitable for all kinds of business."
+            "heading": "",
+            "text": ""
           }
         }
       },
@@ -642,10 +852,21 @@
       ],
       "name": "About Mor Widget",
       "settings": {
+<<<<<<< HEAD
         "title": "About SleepMor",
         "subtitle": "Furnitre power is a software as services for multiperpose business management system,",
         "button_text": "About Us",
         "button_link": ""
+=======
+        "background_color": "#f1decd",
+        "icon_bg_color": "",
+        "button_bg_color": "#c32f2e",
+        "image": "shopify://shop_images/Rectangle_13.png",
+        "title": "Shop SleepMor",
+        "subtitle": "Unlock better sleep with unbeatable prices on top mattresses. Shop online or visit our showrooms today!",
+        "button_text": "Shop Mattresses",
+        "button_link": "shopify://collections/mattresses"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
       }
     },
     "widget_discover_brands_fUiMXk": {
@@ -653,32 +874,76 @@
       "blocks": {
         "item_CwBXPQ": {
           "type": "item",
+          "name": "Sleep Mor",
           "settings": {
+<<<<<<< HEAD
             "url": ""
+=======
+            "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/9_logoSleepMor.png",
+            "url": "shopify://collections/sleepmor-mattresses"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
           }
         },
         "item_zBjKcX": {
           "type": "item",
+          "name": "Mlily",
           "settings": {
+<<<<<<< HEAD
             "url": ""
+=======
+            "image": "shopify://shop_images/Mlily_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/9_logoMlily_05b2148a-230a-4c50-8289-54f844b59517.png",
+            "url": "shopify://collections/mlily-mattresses"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
           }
         },
         "item_8KxtDA": {
           "type": "item",
+          "name": "Tempur",
           "settings": {
+<<<<<<< HEAD
             "url": ""
+=======
+            "image": "shopify://shop_images/Tempur_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/9_logoTempur_a89eab8e-fb9e-4134-a8c5-5c1a42fbfb05.png",
+            "url": "shopify://collections/tempur-mattresses"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
           }
         },
         "item_w3nNmC": {
           "type": "item",
+          "name": "Sealy",
           "settings": {
+<<<<<<< HEAD
             "url": ""
+=======
+            "image": "shopify://shop_images/Sealy_Homepage_Desktop_d6efdf55-c494-4800-981d-ff4c2c9c1aed.jpg",
+            "brand_logo": "shopify://shop_images/9_logoSealy.png",
+            "url": "shopify://collections/sealy-mattresses"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
           }
         },
         "item_fm6RXh": {
           "type": "item",
+          "name": "Stearns&Foster",
           "settings": {
+<<<<<<< HEAD
             "url": ""
+=======
+            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
+            "url": "shopify://collections/stearns-foster-mattresses"
+          }
+        },
+        "item_8tikqM": {
+          "type": "item",
+          "name": "Sherwood",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_27_1.jpg",
+            "brand_logo": "shopify://shop_images/d12b1c_ea5ba1bf51bf42229d3889c024f91d04_mv2.png",
+            "url": "shopify://collections/sherwood-mattresses"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
           }
         }
       },
@@ -687,7 +952,8 @@
         "item_zBjKcX",
         "item_8KxtDA",
         "item_w3nNmC",
-        "item_fm6RXh"
+        "item_fm6RXh",
+        "item_8tikqM"
       ],
       "name": "Discover Brand",
       "settings": {
@@ -703,36 +969,62 @@
         "column_6Jihej": {
           "type": "column",
           "settings": {
+<<<<<<< HEAD
             "title": "MOR CREDIT",
             "text": "<p>Get a decision in seconds with no impact </p><p>to your credit score.<br/></p>",
             "link_label": "Check All",
+=======
+            "image": "shopify://shop_images/Vector_Stroke.svg",
+            "title": "Mor Credit",
+            "text": "<p>Get a decision in seconds with no impact to your credit score<br/></p>",
+            "link_label": "Learn More",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "link": "shopify://pages/finance"
           }
         },
         "column_XxPHpB": {
           "type": "column",
           "settings": {
+<<<<<<< HEAD
             "title": "PRICE GUARANTEE",
+=======
+            "image": "shopify://shop_images/Vector_Stroke_1.svg",
+            "title": "30 Day Price Guarantee",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "text": "<p>Get a 30-Day Price Guarantee & our<br/>Double the Difference Guarantee<br/></p>",
-            "link_label": "Check All",
+            "link_label": "Learn More",
             "link": "shopify://pages/double-the-difference"
           }
         },
         "column_P8LQKX": {
           "type": "column",
           "settings": {
+<<<<<<< HEAD
             "title": "FURNITURE PROTECTION",
             "text": "<p>Life happens. Protect your investment<br/>with SafeGuard<br/></p>",
             "link_label": "Check All",
+=======
+            "image": "shopify://shop_images/Vector_Stroke_3.svg",
+            "title": "Furniture Protection",
+            "text": "<p>Life happens. Protect your investment with SafeGuard<br/></p>",
+            "link_label": "See What's Covered",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "link": "shopify://pages/safeguard"
           }
         },
         "column_QM3AdM": {
           "type": "column",
           "settings": {
+<<<<<<< HEAD
             "title": "CUSTOMER SERVICE",
             "text": "<p>In-house design professionals turn your<br/>house into your dream home</p>",
             "link_label": "Check All",
+=======
+            "image": "shopify://shop_images/Vector_Stroke_2.svg",
+            "title": "Customer Service",
+            "text": "<p>In-house design professionals turn your house into your dream home</p>",
+            "link_label": "Contact Us",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "link": "shopify://pages/connect"
           }
         }
@@ -758,13 +1050,14 @@
         "color_scheme": "",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "widget_more_options_Uww98C": {
       "type": "widget-more-options",
       "blocks": {
+<<<<<<< HEAD
         "item_RbxTb6": {
           "type": "item",
           "settings": {
@@ -775,13 +1068,31 @@
         "item_ME4GMz": {
           "type": "item",
           "settings": {
+=======
+        "item_ME4GMz": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Transitional_homepage_Desktop.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title": "Transitional",
-            "url": "shopify://collections/transitional"
+            "url": "shopify://collections/transitional-style"
+          }
+        },
+        "item_RbxTb6": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Farmhouse_Homepage_Desktop.jpg",
+            "title": "Modern Farmhouse",
+            "url": "shopify://collections/modern-farmhouse"
           }
         },
         "item_k8fKxm": {
           "type": "item",
           "settings": {
+<<<<<<< HEAD
+=======
+            "image": "shopify://shop_images/Trad_Homepage_Desktop.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title": "Traditional",
             "url": "shopify://collections/traditional"
           }
@@ -789,6 +1100,10 @@
         "item_hKbzXp": {
           "type": "item",
           "settings": {
+<<<<<<< HEAD
+=======
+            "image": "shopify://shop_images/Comtemp_Homepage_Desktop.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title": "Contemporary",
             "url": "shopify://collections/contemporary"
           }
@@ -796,17 +1111,30 @@
         "item_VyQY7H": {
           "type": "item",
           "settings": {
+<<<<<<< HEAD
+=======
+            "image": "shopify://shop_images/Casual.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title": "Casual",
             "url": "shopify://collections/casual"
+          }
+        },
+        "item_wH9nL8": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Glam_Homepage_Desktop.jpg",
+            "title": "Glam",
+            "url": "shopify://collections/glam"
           }
         }
       },
       "block_order": [
-        "item_RbxTb6",
         "item_ME4GMz",
+        "item_RbxTb6",
         "item_k8fKxm",
         "item_hKbzXp",
-        "item_VyQY7H"
+        "item_VyQY7H",
+        "item_wH9nL8"
       ],
       "settings": {
         "heading": "More Options By Style",
@@ -815,6 +1143,7 @@
         "alignment": "center"
       }
     },
+<<<<<<< HEAD
     "image_banner_CxHXe8": {
       "type": "image-banner",
       "blocks": {
@@ -867,28 +1196,54 @@
         "mobile_container": true
       }
     },
+=======
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
     "widget_blog_R7rLQY": {
       "type": "widget-blog",
       "blocks": {
+        "item_WKTPVH": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Blog_Banner.jpg",
+            "title": "Designer Series: Lauren Saylor’s Journey to Curated Comfort",
+            "description": "From fashion design to interiors, Lauren Saylor’s creative evolution is a testament to the power of following your passion.",
+            "url": "shopify://blogs/designer-series"
+          }
+        },
         "item_kTH39R": {
           "type": "item",
           "settings": {
+<<<<<<< HEAD
             "title": "Living Room",
             "description": "14 0utdoor Living Trends to Try in 2025",
             "url": ""
+=======
+            "image": "shopify://shop_images/oscar_designerseries_banner.jpg",
+            "title": "Designer Series: Oscar Bravo Brings Modern Traditional Flair",
+            "description": "With a background in fashion design, retail visual merchandising, and a passion for all things visual, Oscar’s journey into interior design was a natural evolution.",
+            "url": "shopify://blogs/designer-series/modern-traditional-flair"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
           }
         },
         "item_UrAXDL": {
           "type": "item",
           "settings": {
+<<<<<<< HEAD
             "title": "Living Room",
             "description": "14 0utdoor Living Trends to Try in 2025",
             "url": ""
+=======
+            "image": "shopify://shop_images/Lisu_Hu_edited_c0ac4720-b855-4bed-86b1-682614dc9a1b.jpg",
+            "title": "Designer Series: Functional, Modern, and Organic with Lisa Hu",
+            "description": "Interior design was an unexpected career for Lisa Hu. With a background in technical recruiting, Lisa ventured into interior design after buying her first house with her husband.",
+            "url": "shopify://blogs/designer-series/functional-modern-and-organic"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
           }
         },
         "item_PRBQFL": {
           "type": "item",
           "settings": {
+<<<<<<< HEAD
             "title": "Living Room",
             "description": "14 0utdoor Living Trends to Try in 2025",
             "url": ""
@@ -900,21 +1255,35 @@
             "title": "Living Room",
             "description": "14 0utdoor Living Trends to Try in 2025",
             "url": ""
+=======
+            "image": "shopify://shop_images/a-fusion-of-modern-mexi-cali-charm_desingerseries_banner.jpg",
+            "title": "Designer Series: A Fusion of Modern Mexi-Cali Charm",
+            "description": "Known for her unique \"Modern Mexi-Cali\" style, Celeste brings a fresh, vibrant blend of her Mexican heritage and California upbringing into every space she touches.",
+            "url": "shopify://blogs/designer-series/a-fusion-of-modern-mexi-cali-charm"
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
           }
         }
       },
       "block_order": [
+        "item_WKTPVH",
         "item_kTH39R",
         "item_UrAXDL",
-        "item_PRBQFL",
-        "item_pRmDUD"
+        "item_PRBQFL"
       ],
       "name": "Recent Blog",
       "settings": {
-        "heading": "Recent Blog",
+        "heading": "Inspiration for Your Home",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
         "slides_per_view_pc": 3,
         "heading_size": 30,
-        "alignment": "center"
+        "alignment": "center",
+        "view_all_url": "",
+        "is_mobile_swipe": "true",
+        "image_ratio_mobile": "original",
+        "custom_ratio": 1.5,
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "image_banner_FGgaNt": {
@@ -930,15 +1299,15 @@
         "text_z7CVnB": {
           "type": "text",
           "settings": {
-            "text": "Mor Gives Back to the Community. Giving the opportunityto rise in our local communities through better sleep andcomfort for all.",
+            "text": "Mor Gives Back to the Community. Giving the opportunity to rise in our local communities through better sleep and comfort for all.",
             "text_style": "body"
           }
         },
         "buttons_PVQEAE": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Read The Blog",
-            "button_link_1": "shopify://pages/store-locator",
+            "button_label_1": "Learn More",
+            "button_link_1": "shopify://pages/mattress-contribution",
             "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
@@ -952,6 +1321,11 @@
         "buttons_PVQEAE"
       ],
       "settings": {
+<<<<<<< HEAD
+=======
+        "image": "shopify://shop_images/DesingerSeries.svg",
+        "image_mobile": "shopify://shop_images/P3820177.jpg",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
         "image_overlay_opacity": 60,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -968,6 +1342,7 @@
         "mobile_container": true
       }
     },
+<<<<<<< HEAD
     "image_banner_gr6KN7": {
       "type": "image-banner",
       "blocks": {
@@ -1222,6 +1597,8 @@
         "inline_padding_m": true
       }
     },
+=======
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
     "widget_content_N8zNCV": {
       "type": "widget-content",
       "blocks": {
@@ -1271,14 +1648,14 @@
           "type": "content",
           "settings": {
             "title": "Find a \"Mor Furniture Store Near Me\"",
-            "body": "<p>With nearly 40 locations throughout seven states, it's easy to find West Coast furniture at Mor Furniture for Less using our convenient store locator. Shop warehouses and showrooms in the following states:</p><ul><li>California</li><li>Washington</li><li>Oregon</li><li>Idaho</li><li>Arizona</li><li>Nevada</li><li>New Mexico</li></ul><p>You can also browse our online furniture store and order items for delivery to our covered regions. Pick from the same convenient options, including doorstep or white-glove delivery, to get your new furniture in the way that works for you.</p>"
+            "body": "<p>With nearly 40 locations throughout seven states, it's easy to find West Coast furniture at Mor Furniture for Less using our convenient <a href=\"/pages/store-locator\" title=\"Store Locator\">store locator</a>. Shop warehouses and showrooms in the following states:</p><ul><li>California</li><li>Washington</li><li>Oregon</li><li>Idaho</li><li>Arizona</li><li>Nevada</li><li>New Mexico</li></ul><p>You can also browse our online furniture store and order items for delivery to our covered regions. Pick from the same convenient options, including doorstep or white-glove delivery, to get your new furniture in the way that works for you.</p>"
           }
         },
         "content_z9wzEz": {
           "type": "content",
           "settings": {
-            "title": "Washington",
-            "body": "<p>Mor Furniture for Less is proud to offer rock-bottom prices year-round with our double-the-difference guarantee*. However, that doesn't stop us from regularly running show-stopping doorbuster deals! Find special discounts on holiday weekends, seasonal steals and deals, and a large selection of furniture on sale every day of the week. Beautifying your home shouldn't break the bank; we're here to help you make it happen–without the hassle!</p>"
+            "title": "Seasonal Sales and More",
+            "body": "<p>Mor Furniture for Less is proud to offer rock-bottom prices year-round with our <a href=\"/pages/double-the-difference\" title=\"Double the Difference\">double-the-difference</a> guarantee*. However, that doesn't stop us from regularly running show-stopping doorbuster deals! Find special discounts on holiday weekends, seasonal steals and deals, and a large selection of furniture on sale every day of the week. Beautifying your home shouldn't break the bank; we're here to help you make it happen–without the hassle!</p>"
           }
         },
         "content_Xw9Trq": {
@@ -1301,67 +1678,29 @@
         "content_Xw9Trq"
       ],
       "settings": {}
-    },
-    "newsletter_xQJdqf": {
-      "type": "newsletter",
-      "blocks": {
-        "heading_Knj693": {
-          "type": "heading",
-          "settings": {
-            "heading": "SAVE $20",
-            "heading_size": "h1"
-          }
-        },
-        "paragraph_bp9hD9": {
-          "type": "paragraph",
-          "settings": {
-            "text": "<p>Subscribe to our newsletter and get $20 off your first purchase</p>"
-          }
-        },
-        "email_form_feM4TB": {
-          "type": "email_form",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "heading_Knj693",
-        "paragraph_bp9hD9",
-        "email_form_feM4TB"
-      ],
-      "disabled": true,
-      "settings": {
-        "color_scheme": "scheme-2",
-        "full_width": true,
-        "padding_top": 72,
-        "padding_bottom": 68
-      }
     }
   },
   "order": [
-    "widget_header_collection_yh7jkE",
-    "slideshow_y9E48k",
+    "video_VDR3c4",
+    "image_banner_no_sapce_6hnn3p",
+    "image_banner_no_sapce_GcpqHB",
     "upto_kr79wP",
+    "image_banner_no_sapce_9yE7f7",
+    "biggest_discount_PLHPVC",
     "widget_limited_sale_mGt7j4",
     "widget_shop_best_w3KDym",
     "widget_arrivals_zKXiGb",
+    "image_banner_no_sapce_b7adfX",
     "widget_credit_wix33V",
     "image_with_text_eQ4Lix",
     "image_with_text_rkBQX8",
     "widget_more_explore_LMP7qJ",
-    "widget_home_with_mor_image_VBiBMj",
     "widget_about_mor_GaqGpB",
     "widget_discover_brands_fUiMXk",
     "widget_multicolumn_8MxtgN",
     "widget_more_options_Uww98C",
-    "image_banner_CxHXe8",
     "widget_blog_R7rLQY",
     "image_banner_FGgaNt",
-    "image_banner_gr6KN7",
-    "widget_discover_top_7iJxp4",
-    "widget_why_love_cgxjQM",
-    "widget_cards_k8PUcH",
-    "image_with_text_HadY3A",
-    "widget_content_N8zNCV",
-    "newsletter_xQJdqf"
+    "widget_content_N8zNCV"
   ]
 }

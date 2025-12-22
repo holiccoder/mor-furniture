@@ -1,7 +1,8 @@
 {% comment %}theme-check-disable UndefinedObject{% endcomment %}
 {{ 'section-footer.css' | asset_url | stylesheet_tag }}
 {{ 'component-newsletter.css' | asset_url | stylesheet_tag }}
-{{ 'component-list-menu.css' | asset_url | stylesheet_tag }}
+{% comment %} header has added this css {% endcomment %}
+{% comment %} {{ 'component-list-menu.css' | asset_url | stylesheet_tag }} {% endcomment %}
 {{ 'component-list-payment.css' | asset_url | stylesheet_tag }}
 {{ 'component-list-social.css' | asset_url | stylesheet_tag }}
 
@@ -27,6 +28,14 @@
   }
 {%- endstyle -%}
 
+<scroll-to-top class="footer-scroll-top-top">
+  <div aria-label="back to top">
+    <img src="{{ 'icon-back-to-top.svg' | asset_url }}" alt="" aria-hidden="true" loading="lazy"
+      width="60"
+      height="60"
+    />
+  </div>
+</scroll-to-top>
 <footer class="footer color-{{ section.settings.color_scheme }} gradient section-{{ section.id }}-padding">
   {%- liquid
     assign has_social_icons = true
@@ -95,7 +104,10 @@
                               <a href="{{ link.url }}" class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}">
                                 {{ link.title | escape }}
                               </a>
-                              <span class="svg-icon medium:hide">{{- "icon-plus.svg" | inline_asset_content -}}</span>
+                              <span class="svg-icon medium:hide">
+                                {{- "icon-plus.svg" | inline_asset_content -}}
+                                {{- "icon-minus.svg" | inline_asset_content -}}
+                              </span>
                             </div>
                             {%- if link.links != blank -%}
                               <div class="footer-block__details-submenu">
@@ -116,6 +128,31 @@
                           </li>
                         {%- endfor -%}
                       </ul>
+                      
+                      {%- render 'social-icons', class: 'footer__list-social medium:hide large:hide' -%}
+                      <div class="mobile-link medium:hide large:hide">
+                        <a href="/pages/store-locator" class="locator-link">
+                          {{ 'icon-location.svg' | inline_asset_content }}
+                          <span>Find a Store</span>
+                        </a>
+
+                        <div class="phone-link">
+                          <img src="{{ 'icon-phone-footer.svg' | asset_url }}"
+                            width="17px"
+                            height="auto"
+                            alt="phone icon"
+                          >
+                          <span>Call Us at 
+                            <a href="sms:+18777025250">{{ shop.phone }}</a>
+                          </span>
+                        </div>
+                        <div class="phone-link">
+                          <span class="accessibilityWidget" tabindex="0">
+                            {{ 'icon-userway.svg' | inline_asset_content }}
+                            Click for Accessibility
+                          </span>
+                        </div>
+                      </div>
                     {%- endif -%}
                   {%- when 'brand_information' -%}
                     <div class="footer-block__brand-info">
@@ -149,22 +186,7 @@
                       {%- endif -%}
                     </div>
                   {%- when 'contact' -%}
-                    <div class="footer-block__contact-info">
-                      <h2>Contact Us</h2>
-                      <div class="footer-block__contact-content">
-                        <div class="contact-item">
-                          <span class="svg-wrapper">{{ 'icon-phone.svg' | inline_asset_content }}</span>
-                          <a href="tel: block.settings.phone">{{ block.settings.phone_text | replace: "[phone]", block.settings.phone }}</a>
-                        </div>
-                        <div class="contact-item">
-                          <span class="svg-wrapper">{{ 'icon-location.svg' | inline_asset_content }}</span>
-                          <div>{{ block.settings.store }}</div>
-                        </div>
-                      </div>
-                      {%- if block.settings.show_social and has_social_icons -%}
-                        {%- render 'social-icons', class: 'footer__list-social' -%}
-                      {%- endif -%}
-                    </div>
+                    {% render 'footer-contact', block: block %}
                   {%- when 'image' -%}
                     <div class="footer-block__details-content footer-block-image {{ block.settings.alignment }}">
                       {%- if block.settings.image != blank -%}
@@ -349,6 +371,7 @@
         {%- endif -%}
       </div>
     </div>
+
   </div>
 </footer>
 
@@ -398,6 +421,12 @@
       "type": "contact",
       "name": "Contact Us",
       "settings": [
+        {
+          "type": "text",
+          "id": "subscription_text",
+          "label": "Subscription text",
+          "default": "Sign up and get $50 off Af your first purchase!"
+        },
         {
           "type": "checkbox",
           "id": "show_social",

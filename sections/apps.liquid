@@ -2,14 +2,14 @@
   {% if section.settings.link_to_sub_nav != blank %}
     pdp-subnavigation-item 
   {% endif %}
-  {% if section.settings.link_to_tab %}
+  {% if section.settings.link_to_tab != blank %}
    tab-section-target
   {% endif %}
   "
   {% if section.settings.link_to_sub_nav != blank %}
     data-subnavigation-target="{{ section.settings.link_to_sub_nav | handle }}"
   {% endif %}
-  {% if section.settings.link_to_tab %}
+  {% if section.settings.link_to_tab != blank %}
     data-tab-target="{{ section.settings.link_to_tab | handle }}"
   {% endif %}
 >

@@ -22,10 +22,17 @@
   </div>
 </div>
 
+<style>
+
+  .widget-explore .explore-item{
+    position: relative;
+    flex: 1 1 calc(25% - 12px);
+    text-align: center;
+  }
+</style>
 {% stylesheet 'scss' %}
   .widget-explore {
     background: #FAF9F5;
-    padding: 60px 0;
 
     & + .image-with-text-wyw {
       padding-top: 0;
@@ -33,6 +40,7 @@
 
     .explore-inner {
       background-color: #fff;
+      height: 100%;;
     }
 
     .widget-explore__link--wrapper {
@@ -43,20 +51,13 @@
     .explore-wrapper{
       display: flex;
       flex-wrap: wrap;
-      gap: 4rem 0;
-      margin: 0 -2rem;
+      gap: 16px;
     }
 
-    .explore-item{
-      position: relative;
-      padding: 0 8px;
-      flex: 1 1 25%;
-      text-align: center;
-    }
 
     .title{
       display: inline-block;
-      font-size: 15px;
+      font-size: 18px;
       font-weight: 600;
       margin: 0;
       line-height: 1.4;
@@ -87,12 +88,11 @@
         gap: 0;
       }
       .explore-item{
-        flex: 1 1 50%;
+        flex: 1 1 50% !important;
         padding: 5px;
         max-width: 50%;
       }
       .title{
-        font-size: 1.4rem;
         margin: 1rem 0 0;
         border: none;
       }
@@ -101,7 +101,6 @@
 
   @media screen and (min-width: 1920px) {
     .widget-explore {
-      padding: 100px 0;
 
       .widget-explore__link--wrapper {
         padding: 22px 18px;
@@ -117,7 +116,7 @@
 {% schema %}
   {
     "name": "More Explore",
-    "class": "widget-explore",
+    "class": "widget-explore section",
     "settings": [
       { 
         "type": "text", 

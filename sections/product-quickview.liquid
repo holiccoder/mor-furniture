@@ -6,7 +6,7 @@
   width: 100%;
   height: 100%;
   display: none !important;
-  z-index: 998;
+  z-index: 9999;
 }
 [data-drawer="quick-view-drawer"].show {
   display: block !important;
@@ -29,8 +29,12 @@
   left: 50%;
   transform: translate(-50%, -50%);
   background: #fff;
-  padding: 20px;
+  padding: 40px;
   min-height: 600px;
+}
+.quickview-modal__content {
+  max-height: 80vh;
+  overflow-y: auto;
 }
 
 .quickview-modal[open] {
@@ -39,8 +43,8 @@
 
 .quickview-modal__close {
   position: absolute;
-  right: 20px;
-  top: 20px;
+  right: 9px;
+  top: 9px;
   font-size: 24px;
   border: none;
   background: none;
@@ -48,6 +52,20 @@
 }
 .quickview-modal .page-width {
   background: white;
+  padding: 0;
+}
+[data-drawer="quick-view-drawer"]  .wyw-breadcrumbs {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  [data-drawer="quick-view-drawer"] .product__info-container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  [data-drawer="quick-view-drawer"] .product-form .product-form__buttons {
+    flex-wrap: wrap;
+  }
 }
 {% endstyle %}
 
@@ -64,3 +82,9 @@
     <div class="quickview-modal__content"></div>
   </div>
 </quickview-modal>
+
+{% unless template.name == 'product' %}
+  <script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+{% endunless %}
+  

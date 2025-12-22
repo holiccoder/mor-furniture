@@ -1,5 +1,6 @@
 .search__input.field__input {
   padding-right: 9.8rem;
+  font-size: 16px;
 }
 .header__search-wrapper.small\:hide .search__input.field__input {
   height: 58px;
@@ -9,6 +10,7 @@
   top: 15px;
   color:  #434341;
 }
+.header__search-wrapper.small\:hide .field__input:not(:placeholder-shown)~.field__label,
 .header__search-wrapper.small\:hide .field__input:focus~.field__label {
   font-size: 1rem;
   top: 2px;
@@ -17,6 +19,22 @@
 .search__button {
   right: 10px;
   top: 11px;
+}
+
+@media screen and (max-width: 1440px) and (min-width: 769px) {
+  .header__search-wrapper.small\:hide .search__input.field__input {
+    height: 45px;
+  }
+  .header__search-wrapper.small\:hide .field__label {
+    font-size: 15px;
+    top: 12px;
+  }
+  .search__button {
+    top: 6px;
+  }
+  .search__button .svg-wrapper, .search__button .icon {
+    --icon-size: 21px !important;
+  }
 }
 
 @media screen and (max-width: 767px) {

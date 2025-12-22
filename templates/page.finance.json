@@ -20,10 +20,30 @@
     },
     "delivery_banner_b3YTbq": {
       "type": "delivery-banner",
+      "blocks": {
+        "heading_Pxe6g9": {
+          "type": "heading",
+          "settings": {
+            "title": "Financing"
+          }
+        },
+        "subtitle_AyyeY8": {
+          "type": "subtitle",
+          "settings": {
+            "title": "Easy, transparent options designed to make your purchase stress-free."
+          }
+        }
+      },
+      "block_order": [
+        "heading_Pxe6g9",
+        "subtitle_AyyeY8"
+      ],
       "name": "Delivery Banner",
       "settings": {
-        "desktop_image": "shopify://shop_images/mor-furniture-financing-on-credit_2x_9fb5b22c-a1c7-4b17-ae8c-c9f6d773ea72.png",
-        "mobile_image": "shopify://shop_images/finance_mobile.jpg"
+        "desktop_image": "shopify://shop_images/FinanceBanner_Desktop.png",
+        "mobile_image": "shopify://shop_images/FinanceBanner_Mobile_3.jpg",
+        "show_overlay": false,
+        "show_mobile_overlay": false
       }
     },
     "delivery_description_VtnpR3": {
@@ -32,9 +52,7 @@
         "description_T99RCr": {
           "type": "description",
           "settings": {
-            "title": "<p>Apply for one of our special furniture financing options and take home your purchases today. At Mor Furniture for Less, our mission is to deliver high-quality furniture at affordable prices. This is our commitment to our community, and we offer exceptional promotional financing options to suit any family’s budget.<br/><br/>Great furniture, the best prices, and special financing near you – what more can you ask for? Before you know it, you’ll be home relaxing and enjoying your new furniture.</p>",
-            "size": 30,
-            "mobile_text_color": "#ffffff"
+            "title": "<p>Apply for one of our special furniture financing options and take home your purchases today. At Mor Furniture for Less, our mission is to deliver high-quality furniture at affordable prices. This is our commitment to our community, and we offer exceptional promotional financing options to suit any family’s budget.<br/><br/>Great furniture, the best prices, and special financing near you – what more can you ask for? Before you know it, you’ll be home relaxing and enjoying your new furniture.</p>"
           }
         }
       },
@@ -42,13 +60,7 @@
         "description_T99RCr"
       ],
       "name": "Delivery Description",
-      "settings": {
-        "mobile_background_color": "#35454e",
-        "padding_top": 40,
-        "padding_bottom": 0,
-        "mobile_padding_top": 18,
-        "mobile_padding_bottom": 18
-      }
+      "settings": {}
     },
     "finance_credit_cards_section_QWfLqk": {
       "type": "finance-credit-cards-section",
@@ -56,10 +68,10 @@
         "card_VBhqLM": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/Special_furniture_financing_offers_with_Mor_Furniture_Credit_Card_by_S_2x_364a0e4d-ce65-4336-be2f-14f8ab0d2391.png",
-            "title": "Mor Furniture Synchrony Credit Card",
-            "subtitle": "Appropriate for a wider range of credit scores",
-            "features": "<ul><li>Special financing offers</li><li>Early invitations to special events & sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
+            "card_image": "shopify://shop_images/assets_035a3d41874344d79b6c7499e2e7a5bc_af40ca16b39442a4b0e15b6d9266a97d.webp",
+            "title": "Now Offering Buy Now Pay Later",
+            "subtitle": "Afterpay is now offered online for easy payment options",
+            "features": "<ul><li>Get everything you need now</li><li>Make the first payment upfront and the rest over time</li></ul><p></p>",
             "footer_text": "",
             "button_label": "",
             "button_url": ""
@@ -72,15 +84,70 @@
       "name": "Credit Cards Section",
       "settings": {
         "is_main_page_width": false,
-        "main_title": "",
-        "main_title_size": 40,
-        "content_title_size": 28,
-        "content_title_color": "#35454e",
-        "content_subtitle_size": 18,
-        "content_text_size": 17,
-        "button_font_size": 18,
-        "button_bg_color": "#5a6e72",
-        "button_text_color": "#ffffff"
+        "main_title": ""
+      }
+    },
+    "delivery_faq_aDRgVa": {
+      "type": "delivery-faq",
+      "blocks": {
+        "faq_item_qVPtkx": {
+          "type": "faq_item",
+          "settings": {
+            "question": "What is After Pay?",
+            "answer": "<p>Afterpay is a service that allows us to offer our customers the ability to make purchases now and pay for them over time. Customers using the pay-in-4 option pay for their purchase total in four interest-free installments over six weeks. Customers get additional time to pay for high value orders when they use the monthly payments option, an installment-based lending product available at select merchants. To learn more, visit <a href=\"https://www.afterpay.com/en-US\" target=\"_blank\" title=\"https://www.afterpay.com/en-US\">www.afterpay.com</a>.</p>",
+            "open_by_default": true
+          }
+        },
+        "faq_item_kYMF9Y": {
+          "type": "faq_item",
+          "settings": {
+            "question": "How do I use Afterpay online?",
+            "answer": "<p>Just shop on MorFurniture.com and checkout as usual. At checkout, choose Afterpay as your payment method. Log in or create an account and complete your order—it’s that easy!</p>",
+            "open_by_default": false
+          }
+        },
+        "faq_item_VdMx7G": {
+          "type": "faq_item",
+          "settings": {
+            "question": "Where can I find out more about Afterpay?",
+            "answer": "<p> For more information, visit Afterpay’s FAQ page <a href=\"https://help.afterpay.com/hc/en-us/categories/360001002192-I-m-a-Customer\" target=\"_blank\" title=\"https://help.afterpay.com/hc/en-us/categories/360001002192-I-m-a-Customer\">here</a>. If you have a question about your Afterpay account, please contact their team via chat in the Afterpay app or submit a question <a href=\"https://help.afterpay.com/hc/en-us/requests/new\" target=\"_blank\" title=\"https://help.afterpay.com/hc/en-us/requests/new\">here</a>.</p>",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "faq_item_qVPtkx",
+        "faq_item_kYMF9Y",
+        "faq_item_VdMx7G"
+      ],
+      "name": "AfterPay FAQ",
+      "settings": {
+        "title": ""
+      }
+    },
+    "finance_credit_cards_section_dgPHiV": {
+      "type": "finance-credit-cards-section",
+      "blocks": {
+        "card_ddNTUJ": {
+          "type": "card",
+          "settings": {
+            "card_image": "shopify://shop_images/1_12a1b1b5-6a07-42a8-95e8-57d071e6f773.png",
+            "title": "Mor Furniture Synchrony Credit Card",
+            "subtitle": "For use in-store only. Appropriate for a wider range of credit scores",
+            "features": "<ul><li>Special financing offers</li><li>Early invitations to special events & sales</li><li>Exclusive cardholder promotions</li><li>Online account management</li></ul>",
+            "footer_text": "",
+            "button_label": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "card_ddNTUJ"
+      ],
+      "name": "Credit Cards Section",
+      "settings": {
+        "is_main_page_width": false,
+        "main_title": ""
       }
     },
     "finance_widget_multicolumn_MAnrmY": {
@@ -92,7 +159,7 @@
             "title": "See If You Prequalify",
             "text": "<p>Get a decision in seconds with no impact to your credit score.</p>",
             "link_label": "Pre-qualify",
-            "link": ""
+            "link": "https://etail.mysynchrony.com/eapply/eapply.action?uniqueId=95581C3A0067916B2EBB4CCD03C8E9D964DFBFA9D48729A5&preQual=Y"
           }
         },
         "column_8Y9fH3": {
@@ -101,7 +168,7 @@
             "title": "Ready to Apply",
             "text": "<p>We will help find the financing options that work for you.</p>",
             "link_label": "Apply",
-            "link": ""
+            "link": "https://etail.mysynchrony.com/eapply/eapply.action?uniqueId=95581C3A0067916B2EBB4CCD03C8E9D964DFBFA9D48729A5&client=Mor%20Furniture"
           }
         },
         "column_FQbNnx": {
@@ -110,7 +177,7 @@
             "title": "Manage Your Account",
             "text": "<p>Already financed with Synchrony and need to make your payment?</p>",
             "link_label": "Manage",
-            "link": ""
+            "link": "https://www.synchrony.com/marketplace/partner?market=homefurnishings&store=morfurniture"
           }
         }
       },
@@ -134,11 +201,125 @@
         "background_style": "primary",
         "color_scheme": "",
         "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36,
-        "mobile_padding_top": 36,
-        "mobile_padding_bottom": 36
+        "swipe_on_mobile": false
+      }
+    },
+    "finance_table_PbHXGg": {
+      "type": "finance-table",
+      "blocks": {
+        "table_row_gEt3DQ": {
+          "type": "table_row",
+          "settings": {
+            "row_content": "No Interest if Paid in Full Within 6 Months*|$300+|6 months|0%|On purchases of $300 or more made with your Mor Furniture Credit Card. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 6 Months. Minimum monthly payments required.",
+            "show_details_button": true,
+            "details_title": "*Qualifying purchase amount must be on one receipt. No interest will be charged on the promo balance if you pay it off, in full, within the promo period. If you do not, interest will be charged on the promo balance from the purchase date. The required minimum monthly payments may or may not pay off the promo balance before the end of the promo period, depending on purchase amount, promo length and payment allocation. Regular account terms apply to non- promo purchases and, after promo period ends, to the promo balance. New Accounts as of 7/31/25: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
+        },
+        "table_row_aRwTWY": {
+          "type": "table_row",
+          "settings": {
+            "row_content": "No Interest if Paid in Full Within 12 Months**|$999.99+|12 months|0%|On purchases of $999.99 or more made with your Mor Furniture Credit Card. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 12 Months. Minimum monthly payments required.",
+            "show_details_button": true,
+            "details_title": "**Qualifying purchase amount must be on one receipt. No interest will be charged on the promo balance if you pay it off, in full, within the promo period. If you do not, interest will be charged on the promo balance from the purchase date. The required minimum monthly payments may or may not pay off the promo balance before the end of the promo period, depending on purchase amount, promo length and payment allocation. Regular account terms apply to non- promo purchases and, after promo period ends, to the promo balance. New Accounts as of 7/31/25: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
+        },
+        "table_row_ML46dg": {
+          "type": "table_row",
+          "settings": {
+            "row_content": "No Interest if paid in full within 18 months***|$2000+|18 months|0%|On purchases of $2000 or more made with your Mor Furniture Credit Card. Interest will be charged to your account from the purchase date if the promotional balance is not paid in full within 18 Months. Minimum monthly payments required.",
+            "show_details_button": true,
+            "details_title": "**Qualifying purchase amount must be on one receipt. No interest will be charged on the promo balance if you pay it off, in full, within the promo period. If you do not, interest will be charged on the promo balance from the purchase date. The required minimum monthly payments may or may not pay off the promo balance before the end of the promo period, depending on purchase amount, promo length and payment allocation. Regular account terms apply to non- promo purchases and, after promo period ends, to the promo balance. New Accounts as of 7/31/25: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
+        },
+        "table_row_pgPmTY": {
+          "type": "table_row",
+          "settings": {
+            "row_content": "9.99% APR With Fixed Monthly Payments For 60 Months****|$499+|60 Months| 9.99%| On purchases of $499 or more made with your Mor Furniture Credit Card. Fixed monthly payments required for 60 months.",
+            "show_details_button": true,
+            "details_title": "****Qualifying purchase amount must be on one receipt. Interest will be charged on the promo purchase from the purchase date at a reduced 9.99% APR, and fixed monthly payments are required until paid in full. These payments are equal to 2.1242% of initial total promo purchase amount, rounded up to the next whole dollar. These payments may be higher than the payments that would be required if this purchase was a non-promo purchase. During the last month(s) of the promo period the required monthly payment may be reduced due to the prior months’ rounding. Regular account terms apply to non-promo purchases. New Accounts as of 7/31/25: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
+        },
+        "table_row_DfDhx4": {
+          "type": "table_row",
+          "disabled": true,
+          "settings": {
+            "row_content": "No Interest with Equal Monthly Payments for 21|$2000 - $2999.99|21 Months| 0%| On purchases of  $2000 - $2999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 21 Months",
+            "show_details_button": true,
+            "details_title": "Qualifying purchase amount must be on one receipt. Discounts may result in the qualifying purchase amount not being satisfied. No interest and equal monthly payments are required on promo purchase until it is paid in full. The payments equal the amount financed divided by the number of months in the promo period, rounded up to the next whole dollar. These payments may be higher than the payments that would be required if this purchase was a non-promo purchase. During the last month(s) of the promo period the required monthly payment may be reduced due to the prior months’ rounding. Regular account terms apply to non-promo purchases. New Accounts as of 7/31/2025: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge is $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
+        },
+        "table_row_GBheVc": {
+          "type": "table_row",
+          "disabled": true,
+          "settings": {
+            "row_content": "No Interest with Equal Monthly Payments for 31|$3000 - $3999.99|31 Months| 0%|  On purchases of  $3000 - $3999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 31 Months.",
+            "show_details_button": true,
+            "details_title": "Qualifying purchase amount must be on one receipt. Discounts may result in the qualifying purchase amount not being satisfied. No interest and equal monthly payments are required on promo purchase until it is paid in full. The payments equal the amount financed divided by the number of months in the promo period, rounded up to the next whole dollar. These payments may be higher than the payments that would be required if this purchase was a non-promo purchase. During the last month(s) of the promo period the required monthly payment may be reduced due to the prior months’ rounding. Regular account terms apply to non-promo purchases. New Accounts as of 7/31/2025: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge is $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
+        },
+        "table_row_9wbH6t": {
+          "type": "table_row",
+          "disabled": true,
+          "settings": {
+            "row_content": "No Interest with Equal Monthly Payments for 41|$4000 - $4999.99|41 Months| 0%|   On purchases of  $4000 - $4999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 41 Months.",
+            "show_details_button": true,
+            "details_title": "Qualifying purchase amount must be on one receipt. Discounts may result in the qualifying purchase amount not being satisfied. No interest and equal monthly payments are required on promo purchase until it is paid in full. The payments equal the amount financed divided by the number of months in the promo period, rounded up to the next whole dollar. These payments may be higher than the payments that would be required if this purchase was a non-promo purchase. During the last month(s) of the promo period the required monthly payment may be reduced due to the prior months’ rounding. Regular account terms apply to non-promo purchases. New Accounts as of 7/31/2025: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge is $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
+        },
+        "table_row_dxzy3M": {
+          "type": "table_row",
+          "disabled": true,
+          "settings": {
+            "row_content": "No Interest with Equal Monthly Payments for 51|$5000 - $5999.99|51 Months| 0%|    On purchases of  $5000 - $5999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 51 Months.",
+            "show_details_button": true,
+            "details_title": "Qualifying purchase amount must be on one receipt. Discounts may result in the qualifying purchase amount not being satisfied. No interest and equal monthly payments are required on promo purchase until it is paid in full. The payments equal the amount financed divided by the number of months in the promo period, rounded up to the next whole dollar. These payments may be higher than the payments that would be required if this purchase was a non-promo purchase. During the last month(s) of the promo period the required monthly payment may be reduced due to the prior months’ rounding. Regular account terms apply to non-promo purchases. New Accounts as of 7/31/2025: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge is $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
+        },
+        "table_row_nTmix3": {
+          "type": "table_row",
+          "disabled": true,
+          "settings": {
+            "row_content": "No Interest with Equal Monthly Payments for 61|$6000 - $6999.99|61 Months| 0%|    On purchases of  $6000 - $6999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 61 Months.",
+            "show_details_button": true,
+            "details_title": "Qualifying purchase amount must be on one receipt. Discounts may result in the qualifying purchase amount not being satisfied. No interest and equal monthly payments are required on promo purchase until it is paid in full. The payments equal the amount financed divided by the number of months in the promo period, rounded up to the next whole dollar. These payments may be higher than the payments that would be required if this purchase was a non-promo purchase. During the last month(s) of the promo period the required monthly payment may be reduced due to the prior months’ rounding. Regular account terms apply to non-promo purchases. New Accounts as of 7/31/2025: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge is $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
+        },
+        "table_row_RP9dqD": {
+          "type": "table_row",
+          "settings": {
+            "row_content": "No Interest with Equal Monthly Payments for 21, 31, 41, 51 or 61 Months++\n|21 MONTHS - On purchases of  $2000 - $2999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 21 Months.[br]\n\n31 MONTHS - On purchases of  $3000 - $3999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 31 Months.  [br]\n\n41 MONTHS - On purchases of $4000 - $4999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 41 Months.  [br]\n\n51 MONTHS - On purchases of  $5000 - $5999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 51 Months.  [br]\n\n61 MONTHS - On purchases of  $6000 or more made with your Mor Furniture Credit Card. Equal Monthly payments required for 61 Months.",
+            "show_details_button": true,
+            "details_title": "++Qualifying purchase amount must be on one receipt. Discounts may result in the qualifying purchase amount not being satisfied. No interest and equal monthly payments are required on promo purchase until it is paid in full. The payments equal the amount financed divided by the number of months in the promo period, rounded up to the next whole dollar. These payments may be higher than the payments that would be required if this purchase was a non-promo purchase. During the last month(s) of the promo period the required monthly payment may be reduced due to the prior months’ rounding. Regular account terms apply to non-promo purchases. New Accounts as of 7/31/2025: Purchase APR is 34.99%. Penalty APR is 39.99%. Min Interest Charge is $2. Existing cardholders: See your credit card agreement terms. Subject to credit approval. We reserve the right to discontinue or alter the terms of this offer at any time.",
+            "details_content": ""
+          }
+        }
+      },
+      "block_order": [
+        "table_row_gEt3DQ",
+        "table_row_aRwTWY",
+        "table_row_ML46dg",
+        "table_row_pgPmTY",
+        "table_row_DfDhx4",
+        "table_row_GBheVc",
+        "table_row_9wbH6t",
+        "table_row_dxzy3M",
+        "table_row_nTmix3",
+        "table_row_RP9dqD"
+      ],
+      "name": "Finance Table",
+      "settings": {
+        "title": "Mor Furniture Credit Card Special Financing Offers",
+        "subtitle": "Offered by Synchrony Bank in Stores",
+        "table_head": "Plan|Minimum\nPurchase|Term|Interest|Additional Details"
       }
     },
     "finance_credit_cards_with_button_section_AGfNVN": {
@@ -147,25 +328,41 @@
         "card_LWeY8t": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/morfurniture_creditcard.jpg",
+            "card_image": "shopify://shop_images/2_708070ed-d23d-4b49-82b2-d8d9987a1e94.png",
             "title": "Mor Furniture Silver Card",
             "subtitle": "Appropriate for a wider range of credit scores",
             "features": "<ul><li>Alternate providers options explored</li><li>We will help find the perfect options</li><li>Not affiliated with Synchrony or the Mor Furniture for Less Credit Card</li></ul>",
             "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/about-us\" title=\"About Us\">Here</a>.</p>",
-            "button_label": "",
-            "button_url": ""
+            "button_label1": "Manage Account",
+            "button_url1": "https://www.myfortiva.com/my-account/login",
+            "button_bg_color1": "#537075",
+            "button_text_color1": "#ffffff",
+            "button_border_color1": "#4e4e4ed6",
+            "button_label2": "",
+            "button_url2": "",
+            "button_bg_color2": "#35454e",
+            "button_text_color2": "#ffffff",
+            "button_border_color2": ""
           }
         },
         "card_jeQXYQ": {
           "type": "card",
           "settings": {
-            "card_image": "shopify://shop_images/morfurniture_creditcard.jpg",
+            "card_image": "shopify://shop_images/2_708070ed-d23d-4b49-82b2-d8d9987a1e94.png",
             "title": "American First Finance Card",
             "subtitle": "Financing options regardless of credit",
             "features": "<ul><li>No upfront fee to start</li><li>Approvals up to $5,000</li><li>101 day payment options</li></ul>",
             "footer_text": "<p>*Already financed and need to make your payment? Please Click <a href=\"/pages/contact\" title=\"Contact\">Here</a>.</p>",
-            "button_label": "Apply Now",
-            "button_url": ""
+            "button_label1": "Manage Account",
+            "button_url1": "https://americanfirstfinance.com/customer/",
+            "button_bg_color1": "rgba(0,0,0,0)",
+            "button_text_color1": "#434341",
+            "button_border_color1": "#4e4e4ed6",
+            "button_label2": "Apply",
+            "button_url2": "https://americanfirstfinance.com/locations/d/2415/utm_campaign%3Dreaw8affr_j25e2&utm_content%3Dmor&utm_medium%3Dre&utm_source%3Daw&utm_term%3Dapply/",
+            "button_bg_color2": "#537075",
+            "button_text_color2": "#ffffff",
+            "button_border_color2": ""
           }
         }
       },
@@ -177,14 +374,7 @@
       "settings": {
         "is_main_page_width": true,
         "main_title": "Less than perfect credit? No worries.",
-        "main_title_size": 40,
-        "content_title_size": 28,
-        "content_title_color": "#35454e",
-        "content_subtitle_size": 18,
-        "content_text_size": 16,
-        "button_font_size": 18,
-        "button_bg_color": "#222222",
-        "button_text_color": "#ffffff"
+        "content_title_size": 28
       }
     },
     "finance_tab_JdqdH6": {
@@ -333,6 +523,7 @@
         "tab_item_KrqRMy",
         "tab_item_x4zGGP"
       ],
+      "disabled": true,
       "name": "Finance Tab Section",
       "settings": {
         "header_title": "Mor Furniture Credit Card Special Financing Offers",
@@ -377,6 +568,7 @@
         "tab_item_3CXnL4",
         "tab_item_xt4p8M"
       ],
+      "disabled": true,
       "name": "Finance Tab Section",
       "settings": {
         "header_title": "",
@@ -411,6 +603,7 @@
         "paragraph_gjme3c",
         "email_form_XReKqx"
       ],
+      "disabled": true,
       "name": "t:sections.newsletter.presets.name",
       "settings": {
         "color_scheme": "scheme-2",
@@ -425,7 +618,10 @@
     "delivery_banner_b3YTbq",
     "delivery_description_VtnpR3",
     "finance_credit_cards_section_QWfLqk",
+    "delivery_faq_aDRgVa",
+    "finance_credit_cards_section_dgPHiV",
     "finance_widget_multicolumn_MAnrmY",
+    "finance_table_PbHXGg",
     "finance_credit_cards_with_button_section_AGfNVN",
     "finance_tab_JdqdH6",
     "finance_tab_DL6XP6",

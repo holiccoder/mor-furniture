@@ -1,3 +1,8 @@
+{% liquid
+    assign selected_variant = product.selected_or_first_available_variant 
+    assign selected_variant_description = selected_variant.metafields.custom.extra_data_romance_description | default: product.description
+%}
+
 <div class="product-below-media-info">
     <details>
         <summary>
@@ -6,8 +11,9 @@
                 {{ 'icon-caret.svg' | inline_asset_content }}
             </span>
         </summary>
-        <div class="product-below-media-info__content rte">
-          {{ product.description }}
+        <div class="product-below-media-info__content variant-description rte">
+          {{ selected_variant_description }}
+          <p style="margin-top: 20px; font-weight: 500; font-weight: 700;">SKU: {{ selected_variant.sku }}</p>
         </div>
       </details>
 </div>

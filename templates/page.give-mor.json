@@ -1,0 +1,667 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "give_mor_banner_mJhMEd": {
+      "type": "give-mor-banner",
+      "blocks": {
+        "heading_UPbLxG": {
+          "type": "heading",
+          "settings": {
+            "title": "Mor Gives Back to the Community"
+          }
+        },
+        "subtitle_pgfAi4": {
+          "type": "subtitle",
+          "settings": {
+            "title": "Relax, get comfortable and let yourself go. Once you try one of these sofas and armchairs you won't want any others. May the style be with you!"
+          }
+        }
+      },
+      "block_order": [
+        "heading_UPbLxG",
+        "subtitle_pgfAi4"
+      ],
+      "name": "Give Mor Banner",
+      "settings": {
+        "desktop_image": "shopify://shop_images/Mattress_Contribution_Mor_Furniture_for_Less_9_1612059c-3dfc-42cc-af6d-d2df5afe6e8d.png",
+        "mobile_image": "shopify://shop_images/Mask_group_3.png",
+        "show_overlay": false,
+        "show_mobile_overlay": false
+      }
+    },
+    "delivery_description_kY9J9J": {
+      "type": "delivery-description",
+      "blocks": {
+        "heading_E88rER": {
+          "type": "heading",
+          "settings": {
+            "heading": "Giving the opportunity to rise in our local communities through better sleep and comfort for all."
+          }
+        },
+        "description_7KJpfD": {
+          "type": "description",
+          "settings": {
+            "title": "<p>Mor Furniture for Less knows the power of sleep. That's why we're committed to giving everyone the opportunity to rise together in our local communities. We're donating mattresses each year in an effort to help those in need of comfort and a fresh start. Through community organizations such as shelters, summer camps for under privileged children, women's homes, and beyond, we make a difference in the lives of people as they prepare to take on the challenges of the day ahead.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_E88rER",
+        "description_7KJpfD"
+      ],
+      "name": "Delivery Description",
+      "settings": {}
+    },
+    "page_givemor_p3FF3r": {
+      "type": "page-givemor",
+      "blocks": {
+        "item_UteHrB": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/bd7a8455395980c769da966084ab804157d21af8.png",
+            "main_image_mobile": "shopify://shop_images/1_df3e4c7c-a33d-4db2-959f-32feab1f6e2f.png",
+            "img_background": "#ffffff",
+            "area": "New Mexico",
+            "title": "Afgan Society of New Mexico",
+            "description": "<p>Afghan Society of New Mexico is a non-profit organization serving Afghans who fled Afghanistan from the Taliban extremists leaving behind their homes, belongings and families.</p><p>Thousands of families got settled in New Mexico.</p>",
+            "button_text": "Visit fb.com/ASNM",
+            "button_link": "https://www.facebook.com/ASNM505/",
+            "images": ""
+          }
+        },
+        "item_P4pq9E": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/logo.jpg",
+            "main_image_mobile": "shopify://shop_images/2_eb113d3b-5485-4163-b2cd-ba81da17ea01.png",
+            "img_background": "#ffffff",
+            "area": "New Mexico",
+            "title": "Albuquerque Public Schools (APS) - Title I Homeless Project",
+            "description": "<p>The Albuquerque Public Schools (APS) Title I Homeless Project shall provide the means, motivation, and encouragement needed for homeless students to reach their potentials as productive members of society in an educational environment that treats all students with dignity and respect.</p>",
+            "button_text": "Visit aps.edu",
+            "button_link": "https://www.aps.edu/title-i/mckinney-vento-program",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/FFNqnubWUAEtEh7_430x.jpg?v=1758249559#"
+          }
+        },
+        "item_FiGfTt": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/AlphaProject_Logo.png",
+            "main_image_mobile": "shopify://shop_images/3.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Alpha Project - Where Miracles Happen!",
+            "description": "<p>The mission of the Alpha Project is to empower individuals, families, and communities by providing work, recovery and support services to people who are motivated to change their lives and achieve self-sufficiency. The agency’s many programs are available to all persons in need regardless of race, creed, color, ethnicity, national origin, religion, gender, or sexual orientation.</p>",
+            "button_text": "Visit alphaproject.org",
+            "button_link": "https://alphaproject.org/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Alpha_Project_01_430x.jpg?v=1758249557#,https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Alpha_Project_03_430x.jpg?v=1758249608#,https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Alpha_Project_02_430x.jpg?v=1758249617,https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Alpha_Project_04_430x.jpg?v=1758249601"
+          }
+        },
+        "item_7MbUD7": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/4.png",
+            "main_image_mobile": "shopify://shop_images/4.png",
+            "img_background": "#ffffff",
+            "area": "Nevada",
+            "title": "Awaken Justice",
+            "description": "<p>Awaken Justice is a local faith-based non-profit organization whose mission is to increase awareness and education surrounding the issue of commercial exploitation and provide housing and restoration for its victims. Awaken provides services to Adult survivors through housing, education, therapy, mentoring and employment. Awakens youth services support victimized youth in the form of therapy, case management, education, mentorship and housing.</p>",
+            "button_text": "Visit awakenjustice.org",
+            "button_link": "https://alphaproject.org/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_4501_430x.jpg?v=1758249554#,https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_7478_430x.jpg?v=1758249570#,https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Resized_20231228_093459_1703785006465_430x.jpg?v=1758249572,https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Resized_20231228_090540_1703785000239_430x.jpg?v=1758249574#"
+          }
+        },
+        "item_MhKJ3p": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Logo_1.jpg",
+            "main_image_mobile": "shopify://shop_images/5.png",
+            "img_background": "#ffffff",
+            "area": "New Mexico",
+            "title": "Beds4Kidz",
+            "description": "<p>We give free beds to those who need them.Many in New Mexico sleep on the floor, a couch, or a chair.We've helped nearly 1,000, but our waiting list is long!We can recycle your mattresses & foundations, while you receive a tax deduction for your donation.Before you order new beds, please give us a call.</p>",
+            "button_text": "Visit beds4kidz.org",
+            "button_link": "https://www.beds4kidz.org/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/SM2_11df788b-e9c0-4524-8f7f-8082dfa35fc1.png?v=1760414705,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Sleep_mor_1_640c7275-81bc-42f0-865b-d9a6c82e1f56.png?v=1760414705,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Lee_Sleep_Mor_b1ae468b-058c-40f2-ba63-f527e62584c5.png?v=1760414705,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/SM3_170c1a1a-d315-425b-9fa7-de34fbc29e54.png?v=1760414705"
+          }
+        },
+        "item_9VXVPC": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/logo2.png",
+            "main_image_mobile": "shopify://shop_images/6.png",
+            "img_background": "#ffffff",
+            "area": "Washington",
+            "title": "Bridge Disability Ministries",
+            "description": "<p>We believe that true accessibility is first and foremost an inside job.</p><p>Ramps and lifts are wonderful tools, but they can only allow a person to enter the building. Allowing a person with a disability to enter the community requires the community itself to become accessible, member-by-member. That’s why Bridge works to create communities where every individual has their gifts acknowledged alongside their challenges and provided with, not just the ability to be present, but the opportunity to contribute to community life.</p>",
+            "button_text": "Visit bridgemin.org/",
+            "button_link": "https://bridgemin.org/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image14_90e0d2ed-ad1e-4962-a88a-098e708f87d0.jpg?v=1760414855,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image001_0e1addd9-14bd-41dc-b151-bb2d5b356cd1.jpg?v=1760414855,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image12_987a053c-f268-4d59-b145-1c5a41e1f37d.jpg?v=1760414855"
+          }
+        },
+        "item_iW9gdr": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/DGM_full_yellow_on_blue.png",
+            "main_image_mobile": "shopify://shop_images/7_712151fe-1840-4688-8277-27bc937f26f5.png",
+            "img_background": "#0c2340",
+            "area": "Oregon",
+            "title": "Do Good Multnomah",
+            "description": "<p>Do Good Multnomah is a non-profit organization that partners with the community to provide permanent supportive housing and low-barrier emergency shelter to houseless Veterans in Portland, Oregon. We emphasize relationship-building, one-on-one engagement, supportive services, and direct community participation, changing the way we serve houseless Veterans. While we are committed to providing Veterans with a safe, warm place to stay for the night, we are equally interested in forging meaningful relationships with them. These bonds allow for our staff to serve as mediators and connectors between Veterans and the variety of Veteran service organizations in Portland.</p>",
+            "button_text": "Visit dogoodmultnomah.org",
+            "button_link": "https://dogoodmultnomah.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image003_917f8b67-784d-4db7-beba-888f157391b0.jpg?v=1760414995,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image002_80a0fdaa-b080-4451-b1af-cfb4e2578ec5.jpg?v=1760414996"
+          }
+        },
+        "item_jkfgyn": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Logo_Stacked.png",
+            "main_image_mobile": "shopify://shop_images/36_073436be-404f-4318-b682-2f1c0fe5159b.png",
+            "img_background": "#ffffff",
+            "area": "Arizona",
+            "title": "Furnishing Dignity",
+            "description": "<p>Furnishing Dignity's mission is to transform lives through community, compassion, and essential home furnishings.</p>",
+            "button_text": "Visit furnishingdignity.org",
+            "button_link": "https://furnishingdignity.org",
+            "images": ""
+          }
+        },
+        "item_GrUi8a": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Furnishing_Dignity.jpg",
+            "main_image_mobile": "shopify://shop_images/8_7203c3e9-d118-4aae-9ed4-36eb9228a7e6.png",
+            "img_background": "#ffffff",
+            "area": "New Mexico",
+            "title": "Enlace Comunitario",
+            "description": "<p>The mission of the Alpha Project is to empower individuals, families, and communities by providing work, recovery and support services to people who are motivated to change their lives and achieve self-sufficiency. The agency’s many programs are available to all persons in need regardless of race, creed, color, ethnicity, national origin, religion, gender, or sexual orientation.</p>",
+            "button_text": "Visit enlacenm.org",
+            "button_link": "https://enlacenm.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image003_1.jpg?v=1758249616,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image005.jpg?v=1758249622,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image002_1.jpg?v=1758249608,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image001_1.jpg?v=1758249620"
+          }
+        },
+        "item_Lkr9yA": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Larkspur_Church_logo.jpg",
+            "main_image_mobile": "shopify://shop_images/9.png",
+            "img_background": "#ffffff",
+            "area": "Arizona",
+            "title": "Gilbert Dominguez (via Larkspur Christian Church)",
+            "description": "<p>Through the Larkspur Christian Church ministry, a community member Gilbert Dominguez was seeking help on mattress donations. Currently in the middle of a divorce in which he is leaving the house and furniture to his wife to accommodate her needs and that of his children. As he prepares his new life in getting a home in order for this children and sick mother, he turns to the parish for spiritual guidance and help from the community.</p><p>Dominguez works hard to provide for his children and hopes to provide for them a good life. He wishes to, “Show my kids that sometimes hard work and integrity provides a good return. That being good to those around you helps good things come your way.”</p>",
+            "button_text": "Visit larkspurchristianchurch.com",
+            "button_link": "https://larkspurchristianchurch.com",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/don_0819.jpg?v=1758249559,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/don2_0819.jpg?v=1760415573,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/don_3_0819.jpg?v=1758249562"
+          }
+        },
+        "item_zdgc3w": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/logo.webp",
+            "main_image_mobile": "shopify://shop_images/10.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "The Grandparents Connection",
+            "description": "<p>The Grandparents and Care Givers whom are raising their family members children due to displacements/absent parent or parents for various reasons.</p><p>Some of the biological parents are incarcerated, drug abusers, lost to the system, or have a serious illness. The children are brought to the grandparents homes with little to no warning. They come only with the clothes on their back, no diapers, formula, monetary, or important documents such as birth certificates, immunization, or letters of release to the grandparent or care giver.</p><p>These limited factors from the very beginning puts an undue stress on the receiver.</p><p>THIS IS OUR PETITION FOR THE GRANDCHILDREN: WE ARE ASKING TO HAVE THE SAME RIGHTS GRANTED TO US AS IS GIVEN TO FOSTER PARENTS WHO ARE CARING FOR CHILDREN WITHIN THE SYSTEM JUST LIKE OURS! WE ARE ASKING FOR FAVOR WITH HOUSING AS NEEDED. WE ARE ASKING FOR MONETARY SUPPORT. WE ARE ASKING FOR COMPLETE MEDICAL AND DENTAL CARE WE ARE ASKING FOR TRANSPORTATION ASSISTANCE THROUGH BUS PASSES FOR OUR TEEN YOUTH. WE ARE ASKING FOR IMMEDIATE RESPITE CARE WE ARE ASKING FOR ACTIVITY PASSES FOR OUR CHILDREN SUCH AS PRIORITY YMCA MEMBERSHIP ETC. WE ARE ASKING FOR GOVERNMENT HELP AND SUPPORT. WE WANT TO THANK YOU IN ADVANCE FOR HEARING OUR CRY OF CONCERNS AND NEEDS.</p>",
+            "button_text": "Visit thegrandparentsconnection.org",
+            "button_link": "https://thegrandparentsconnection.org/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Image1.jpg?v=1758249624"
+          }
+        },
+        "item_4NtrTr": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/H3S.jpg",
+            "main_image_mobile": "shopify://shop_images/11.png",
+            "img_background": "#ffffff",
+            "area": "Oregon",
+            "title": "H3S Health, Housing & Human Services - Clackamas County",
+            "description": "<p>Clackamas County employees work to serve the public and enrich our community. In that spirit, we pledge to hold ourselves to these standards at all times in our interactions with customers and with one another.<br/>Our SPIRIT values: Service. Professionalism. Integrity. Respect. Individual Accountability. Trust.</p>",
+            "button_text": "Visit www.clackamas.us/cfcc",
+            "button_link": "https://www.clackamas.us/cfcc",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/H3S_03.jpg?v=1758249579,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/H3S_02.jpg?v=1758249579,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/H3S_01.jpg?v=1758249574,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/H3S_04.jpg?v=1758249577"
+          }
+        },
+        "item_kQF7Fg": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/haven-logo-3.png",
+            "main_image_mobile": "shopify://shop_images/12.png",
+            "img_background": "#ffffff",
+            "area": "New Mexico",
+            "title": "Haven House",
+            "description": "<p>Help domestic violence victims gain immediate safety plus the knowledge, skills and resources to succeed in lives free of violence.</p>",
+            "button_text": "Visit havenhouseinc.org",
+            "button_link": "https://www.havenhouseinc.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/one.jpg?v=1758249552,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/two.jpg?v=1758249556,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/four.jpg?v=1758249565,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/three.jpg?v=1758249556"
+          }
+        },
+        "item_TWeynC": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/HFSD_Logo_Digital_600_600.png",
+            "main_image_mobile": "shopify://shop_images/13.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Hope for San Diego",
+            "description": "<p>We know that you care about the poor and marginalized in our community – those who are in most need of help. Children abandoned to foster care, women trafficked ruthlessly for sex, families living on the streets, refugees suffering from post-traumatic stress. But sometimes it’s hard to know how to help. That’s where Hope for San Diego comes in. Our vision is for all people to thrive in beautiful San Diego – even the most vulnerable and hurting.<br/>Hope for San Diego engages our community to care for and invest in our under-served neighbors. We work with trusted affiliates throughout the city, providing funding and volunteers to programs offering holistic and sustainable assistance to those most in need.</p>",
+            "button_text": "Visit hopeforsd.org",
+            "button_link": "https://hopeforsd.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image002_1_e8656ff4-3a13-4cc1-8421-89eebfb1287d.jpg?v=1760416230"
+          }
+        },
+        "item_izi8QY": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Logo_National_Tag_Vertical_FullColor.png",
+            "main_image_mobile": "shopify://shop_images/14.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Humble Design",
+            "description": "<p>Humble Design is a nonprofit interior design company serving families, veterans, and individuals leaving homelessness. Using donated furniture and home goods, our professional designers take our clients’ empty houses and transform them into beautiful, personalized homes. This act of service restores dignity, security, and hope to our clients – and it breaks the cycle of homelessness. Nationwide, nearly 50% of people exiting homelessness return to shelters or the streets within a year. But 97% of Humble San Diego clients remain in their homes.</p><p>Simply put, Humble Design changes lives for good.</p>",
+            "button_text": "Visit humbledesign.org",
+            "button_link": "https://www.humbledesign.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/humbledesignsandiego-image-1634588610790.jpg?v=1758249554,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/humbledesignsandiego-image-1634588580533.jpg?v=1758249556"
+          }
+        },
+        "item_hUyG4m": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Interfaith_Logo_2.png",
+            "main_image_mobile": "shopify://shop_images/15.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Interfaith Community Services",
+            "description": "<p>Interfaith Community Services empowers people in need to stabilize and improve their lives through comprehensive programs, in partnership with diverse faith communities and people of compassion. As the largest social services agency in North County San Diego, with over 40 years of experience, Interfaith stands as something completely unique. With our broad continuum of programs and wide array of services, the resources we provide stabilize and rebuild the lives of people in crisis. Our methods continuously evolve to meet the needs of our community, but our motto stays the same. We are Helping People Help Themselves.  </p>",
+            "button_text": "Visit interfaithservices.org",
+            "button_link": "https://www.interfaithservices.org",
+            "images": ""
+          }
+        },
+        "item_BtptMh": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Kamalii_logo_2.jpg",
+            "main_image_mobile": "shopify://shop_images/16.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Kamali'i Foster Family Agency",
+            "description": "<p>Kamali’i Foster Family Agency is a 501(c)(3) non-profit organization providing therapeutic services to children and young adults ages 0-25 years who have been or are currently in the foster care system.  Kamali'i FFA currently provides services to foster youth in Riverside, San Diego, and San Bernardino counties with over 120 long term placements in either resource family homes or off site apartment units.  Kamali’i FFA envisions a future where families are supported in keeping children safe and healthy while empowering youth for future success.</p>",
+            "button_text": "Visit kamalii.org",
+            "button_link": "https://www.kamalii.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Kamalii_03.jpg?v=1758249563,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Kamalii_01.jpg?v=1758249551,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Kamalii_02.jpg?v=1758249552,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/087.jpg?v=1758249614"
+          }
+        },
+        "item_bEG3qz": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/KTGrace-logo.png",
+            "main_image_mobile": "shopify://shop_images/17.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "KTGrace Foundation",
+            "description": "<p>Katie Grace Foundation embraces the unconditional love for others that Katie taught us. We use the foundation to continue acts of kindness and charity in our community. We sponsor the needs of children to become involved in sports and extracurricular activities. With the help of our local schools and teachers, each year we provide scholarships to children that represent the acts of love and kindness that Katie valued. If you didn't know Katie, you will get to know her through The Katie Grace Foundation and we are so excited to share her with you. Katie wanted to become an Olympic Volleyball player, and it is our mission to make Katie's love felt ALL around the world.</p>",
+            "button_text": "Visit ktgracefoundation.org",
+            "button_link": "https://www.ktgracefoundation.org/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Nina_Salazar_Upload_2022-12-19_16-26-19_mis_720c01b6-ab2e-4271-94a4-8b8630ce19d2.jpg?v=1758249553,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Nina_Salazar_Upload_2022-12-19_16-26-19_mis_a5a108c8-b265-4336-b76e-3ac8189eac7f.jpg?v=1758249554,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_8177.jpg?v=1758249559,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_7293.jpg?v=1758249560"
+          }
+        },
+        "item_Q466Px": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Main_Logo_Orange_Rocky_Mountains_Horizontal.jpg",
+            "main_image_mobile": "shopify://shop_images/18.png",
+            "img_background": "#ffffff",
+            "area": "New Mexico",
+            "title": "Lutheran Family Services Rocky Mountains",
+            "description": "<p>Rooted in the values of kindness, dignity and social justice, LFSRM strengthens communities by providing support, guidance and resources to individuals and families throughout the Rocky Mountain region.</p>",
+            "button_text": "Visit lfsrm.org",
+            "button_link": "https://www.lfsrm.org",
+            "images": ""
+          }
+        },
+        "item_bYhUB3": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Mercy_Housing_logo.png",
+            "main_image_mobile": "shopify://shop_images/19.png",
+            "img_background": "#ffffff",
+            "area": "Washington",
+            "title": "Mercy Housing",
+            "description": "<p>To create stable, vibrant, and healthy communities by developing, financing, and operating affordable, program-enriched housing for families, seniors, and people with special needs who lack the economic resources to access quality, safe housing opportunities.</p>",
+            "button_text": "Visit mercyhousing.org",
+            "button_link": "https://www.mercyhousing.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image001_b21c96e7-dc53-47e0-83bd-5b852839cf93.jpg?v=1760416951,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image002_2.jpg?v=1760416984"
+          }
+        },
+        "item_BnVF9B": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/NU-WAY_LOGO-snd.png",
+            "main_image_mobile": "shopify://shop_images/20.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Nu-Way Ministry",
+            "description": "<p>Taking the church to the city, and the city back to the church. By being wise fishermen, through random acts of kindness, discipleship, and stewardship. By using new and innovative ways, to reach and minister to the whole man, through the Word of God personified.</p>",
+            "button_text": "Visit nu-wayicm.org",
+            "button_link": "https://www.nu-wayicm.org/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image_666787327.jpg?v=1758249553,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image_67188481.jpg?v=1758249593,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/image_6489327.jpg?v=1758249555,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2634.jpg?v=1758249604"
+          }
+        },
+        "item_YVnE46": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Olive-Crest_FullColorLogo_Tagline-HiRes.jpg",
+            "main_image_mobile": "shopify://shop_images/21.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Olive Crest Foundation",
+            "description": "<p>VISION<br/>A strong family for every child.</p><p>MISSION<br/>Olive Crest is dedicated to preventing child abuse by strengthening, equipping, and restoring children and families in crisis…“One Life at a Time.”®</p><p>OUR MODEL | CONTINUUM OF CARE<br/>Olive Crest transforms the lives of children and families in crisis through the healing power of God, family, and community.</p>",
+            "button_text": "Visit olivecrest.org",
+            "button_link": "https://www.olivecrest.org/",
+            "images": ""
+          }
+        },
+        "item_8Dp98A": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Key_Logo_-_Official_New_with_Seal.png",
+            "main_image_mobile": "shopify://shop_images/22_bf35761a-2854-422c-b8e4-5531a8355514.png",
+            "img_background": "#ffffff",
+            "area": "Nevada",
+            "title": "Our Place",
+            "description": "<p>In Washoe County, all sheltered homeless residents are housed in one location. These mixed populations create issues in an already-challenged environment for those facing homelessness. Our Place will separate populations with the goal of reducing assault, human trafficking, and property theft while providing a tailored approach for each population.<br/>In an effort to identify barriers and address root causes of homelessness for women and families, the Washoe County Human Services Agency (HSA) partnered with the State of Nevada’s Department of Health and Human Services to renovate existing buildings on the State Campus to accommodate and serve individuals experiencing homelessness using a different model.<br/>Our Place is an outcome-based campus designed to create a safe and stable environment where women and  families who are experiencing homelessness are treated with dignity and respect while being connected to services. </p>",
+            "button_text": "Visit washoecounty.gov/ourplace",
+            "button_link": "https://www.washoecounty.gov/hsa/adult_services/our_place/index.php",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0503.jpg?v=1758249619,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0504.jpg?v=1758249620,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0502.jpg?v=1758249617,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_0517.jpg?v=1758249608"
+          }
+        },
+        "item_iiFbxX": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Pamoja_logo_2.png",
+            "main_image_mobile": "shopify://shop_images/23_1445ea86-03a8-4868-8669-4eabb03cf6cf.png",
+            "img_background": "#ffffff",
+            "area": "Oregon",
+            "title": "Pamoja House International",
+            "description": "<p>Pamoja House is a multicultural organization serving the diverse immigrant community of Southwest Portland through education, counseling, and vocational services. We specialize in teaching English as a Second Language (ESL), driver’s education, tutoring, and citizenship classes. In addition to meeting these fundamental needs, Pamoja prides itself in community-building and providing personal support to students. We are able to focus on students’ individual needs by maintaining a high level of personal interaction, small class sizes, and a caring volunteer staff.</p>",
+            "button_text": "Visit pamojahouse.org",
+            "button_link": "https://pamojahouse.org/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_07.jpg?v=1758249589,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_02.jpg?v=1758249616,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_05.jpg?v=1758249619,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Pamoja_House_01.jpg?v=1758249615"
+          }
+        },
+        "item_XmCT79": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/thumbnail_Path_of_Life_Logo_Transparent_Blue_Green.png",
+            "main_image_mobile": "shopify://shop_images/24_a462280a-0d38-4bbf-8798-26b0f5d33422.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Path of Life Ministries",
+            "description": "<p>To help people become productive in life by addressing barriers of dysfunction through the process of rescuing, restoring, and rebuilding lives.</p>",
+            "button_text": "Visit thepathoflife.com",
+            "button_link": "https://www.thepathoflife.com/",
+            "images": ""
+          }
+        },
+        "item_xLQQLg": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/SampleLogoREDTEST.png",
+            "main_image_mobile": "shopify://shop_images/25_fd207f89-7542-4527-bbd4-2679d9e41932.png",
+            "img_background": "#ffffff",
+            "area": "New Mexico",
+            "title": "Pine Hill Dormitory",
+            "description": "<p>The Pine Hill Dormitory provides temporary home-like housing for K-12 students attending Pine Hill Schools.</p><p>Warrior Pledge: I believe in myself and my ability to do my best at all times. I believe I should treat others as I want them to treat me. I believe in the strength of my heritage that is the foundation upon which I stand. And so, I dedicate myself to study hard and take pride in myself and my school.</p>",
+            "button_text": "Visit phswarriors.rnsb.k12.nm.us",
+            "button_link": "https://phswarriors.rnsb.k12.nm.us/",
+            "images": ""
+          }
+        },
+        "item_e9KnJB": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/PT-LOGO-hands-091420.png",
+            "main_image_mobile": "shopify://shop_images/26_456d493b-2731-45bf-8762-17647e9cf9a4.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Project T.O.U.C.H.",
+            "description": "<p>Project TOUCH - Together Our Unity Conquers Homelssness Serving over 225 Daily in a shared housing program and Winter Shelter...Single Moms, Families, Disabled, Veterans, Seniors.</p><p>OUR MISSION: HOMELESS PREVENTION<br/>Bridging Individual and Collective Bodies of Faith within our communities together with civil and business organizations to overcome homelessness and establish effective methods of homeless prevention.</p>",
+            "button_text": "Visit projecttouchonline.com",
+            "button_link": "https://projecttouchonline.com/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Project_TOUCH_01.jpg?v=1758249558"
+          }
+        },
+        "item_wcLz9H": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/logo.png",
+            "main_image_mobile": "shopify://shop_images/27.png",
+            "img_background": "#ffffff",
+            "area": "Oregon",
+            "title": "Roosevelt High School - Social Work Team",
+            "description": "<p>Roosevelt High School Social Work Team strives to service students and families by collaborating with organizations and community partners in order to minimize any barriers and hardships they face. Our team works to aid by providing resources and referrals in order to meet families' basic needs. Our social workers believe through a trauma informed lens we are able to create various ways for students to be successful in school.</p>",
+            "button_text": "Visit pps.net/roosevelt-hs",
+            "button_link": "https://www.pps.net/roosevelt-hs",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image14_90e0d2ed-ad1e-4962-a88a-098e708f87d0.jpg?v=1760414855,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Image3.jpg?v=1758249549,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Image2.jpg?v=1758249551"
+          }
+        },
+        "item_3bzBnL": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/CCS_of_SAZ_inc_logo_pms_287_copy_2.jpg",
+            "main_image_mobile": "shopify://shop_images/27_9f5f4e09-a244-4afe-84ed-35fc10740455.png",
+            "img_background": "#ffffff",
+            "area": "Arizona",
+            "title": "Safe House Yuma - Catholic Community Services",
+            "description": "<p>Safe House provides domestic violence intervention programs, using two different models in proving services: mobile and community –based advocacy and emergency shelter services. Safe House is committed to breaking the cycle of domestic violence by providing a safe haven for people and families to access when fleeing for their safety.</p><p>The goal of the program is to provide advocacy in the judicial system, psychoeducational services on domestic violence and safety planning, case management and supportive services to support independence and self-sufficiency. In its emergency shelter, Safe House Shelter provides a welcoming environment, adopting trauma-informed practices to encourage empowerment and healing.</p>",
+            "button_text": "Visit ccs-soaz.org",
+            "button_link": "https://www.ccs-soaz.org/services/detail/safe-house-domestic-violence-shelter",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_6953.jpg?v=1758249549,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_6954.jpg?v=1758249549,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_6959.jpg?v=1758249549"
+          }
+        },
+        "item_kEcWnV": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/SHP-Mission-Color-Black_2x_8575d1bf-c7ee-48f5-a360-8f14fc2b6f65.png",
+            "main_image_mobile": "shopify://shop_images/28.png",
+            "img_background": "#ffffff",
+            "area": "California,Idaho,Nevada",
+            "title": "Sleep in Heavenly Peace",
+            "description": "<p>No Kid Sleeps On The Floor In Our Town. </p><p>We believe that every child deserves to have the safety and comfort of their own bed. And we strongly believe that through the efforts of the community coming together we can end child bedlessness!</p>",
+            "button_text": "Visit shpbeds.org",
+            "button_link": "https://www.shpbeds.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/20230510_153203_resized_94.jpg?v=1758249584,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_6197.jpg?v=1758249601,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_6208.jpg?v=1758249603,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/20230510_150313_resized_91.jpg?v=1758249587"
+          }
+        },
+        "item_34Lrqz": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/State-Heart-Recovery-MasterLogo-Combo.png",
+            "main_image_mobile": "shopify://shop_images/29_c172ce15-5372-489f-94e2-e3cd8841bc99.png",
+            "img_background": "#005982",
+            "area": "New Mexico",
+            "title": "State of the Heart Recovery",
+            "description": "<p>Created to Serve & Heal</p><p>State of the Heart Recovery Center (SHRC) is a non-profit, all-inclusive treatment center for substance abuse (including opioid addiction). We are unique in that our holistic approach addresses all aspects of an individual’s emotional, physical, and spiritual well-being. Our programs incorporate traditional evidence-based treatments (e.g., group therapy and individual counseling), cutting-edge technology (e.g., 24/7 outreach support through mobile apps with integrated biometric feedback), and self-care therapies (e.g., massage and group fitness).</p><p>In addition with helping clients navigate recovery, we also lay the groundwork for successful reintegration into a sober lifestyle. Through our Comprehensive Community Support Services, our certified peer support workers (CPSW’s) work with individual clients to provide guidance and support with employment, education, housing, nutrition, and other necessary life skills. We ensure our clients have the tools to succeed and to become a member of our community.</p>",
+            "button_text": "Visit stateoftheheartrecovery.com",
+            "button_link": "https://stateoftheheartrecovery.com/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2239.jpg?v=1758249551,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2231.jpg?v=1758249552,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2247.jpg?v=1758249551,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_2246.jpg?v=1758249551"
+          }
+        },
+        "item_jBbfMi": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/TJ_Logo.png",
+            "main_image_mobile": "shopify://shop_images/30.png",
+            "img_background": "#ffffff",
+            "area": "Oregon",
+            "title": "Todos Juntos",
+            "description": "<p>Todos Juntos Mission Statement: Creating connections that empower, educate, and inspire children, youth and families. We value and celebrate diversity.</p>",
+            "button_text": "Visit todos-juntos.net",
+            "button_link": "https://www.todos-juntos.net/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_02.jpg?v=1758249578,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_05.jpg?v=1758249575,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_04.jpg?v=1758249590,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/Todos_Juntos_01.jpg?v=1758249618"
+          }
+        },
+        "item_4FN773": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Tommys_Legacy_Logo.jpg",
+            "main_image_mobile": "shopify://shop_images/31_77a575eb-d746-45ba-a743-f2f9d6ebcf36.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Tommy's Legacy Inc.",
+            "description": "<p>Todos Juntos Mission Statement: Creating connections that empower, educate, and inspire children, youth and families. We value and celebrate diversity.</p>",
+            "button_text": "Visit tommyslegacyinc.com",
+            "button_link": "https://tommyslegacyinc.com/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_9316.jpg?v=1758249616,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_9303.jpg?v=1758249612,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_9304.jpg?v=1758249612,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_9311.jpg?v=1758249605"
+          }
+        },
+        "item_6mmV7N": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Logo-Small.png",
+            "main_image_mobile": "shopify://shop_images/32.png",
+            "img_background": "#ffffff",
+            "area": "Oregon",
+            "title": "Touch 1 Life",
+            "description": "<p>Our primary mission is simple: To give refugee kids and their families a little bit of joy and hope in their new lives.</p><p>Touch 1 Life was established in the Spring of 2022, shortly after the war broke out in Ukraine. Our initial effort was working with local organizations to send humanitarian aid to the people fleeing their homes, often with nothing more than a single suitcase. As refugees began arriving in the US however, we shifted our focus more toward helping these families access the essentials they need to restart their lives here in Oregon and SW Washington. Our organization has helped many families, connecting them with generous donors willing to provide things like: beds to sleep on, couches and dining tables on which to gather and much more.</p><p>In particular though, Touch 1 Life is focused on helping refugee children.</p>",
+            "button_text": "Visit tommyslegacyinc.com",
+            "button_link": "https://tommyslegacyinc.com/",
+            "images": ""
+          }
+        },
+        "item_UkriRg": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Vine-Maple-Place-LOGO_transparent_background.png",
+            "main_image_mobile": "shopify://shop_images/33_8ac95566-5c48-4658-9327-7824a7d6ddb3.png",
+            "img_background": "#ffffff",
+            "area": "Washington",
+            "title": "Vine Maple Place",
+            "description": "<p>Vine Maple Place is a Christian organization that breaks the generational cycle of homelessness by working with single parents and their children.</p>",
+            "button_text": "Visit vinemapleplace.org",
+            "button_link": "https://www.vinemapleplace.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/248141587_4962076853805135_6225565084672241423_n.png?v=1758249562"
+          }
+        },
+        "item_Kaw7EB": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/WFFS_Master_Logo_2019.png",
+            "main_image_mobile": "shopify://shop_images/34_4df06fc9-ab91-4b8a-8d5f-a744d7fa0e47.png",
+            "img_background": "#ffffff",
+            "area": "California",
+            "title": "Warrior Foundation Freedom Station",
+            "description": "<p>The Warrior Foundation-Freedom Station aims to be the leading force in assisting, honoring and supporting the military men and women who have so bravely served and sacrificed for our country. We are committed to supporting our warriors in a variety of ways, providing quality-of-life items and numerous support services designed to assist them and their families during recovery.<br/>The Warrior Foundation-Freedom Station assists four main groups of warriors: the seriously injured just returning home from war; those suffering from post-traumatic stress disorder or traumatic brain injury; those undergoing physical or occupational therapy, and warriors who have been medically retired and remain in our community. To serve this last group in particular, Warrior Foundation-Freedom Station pioneered a new approach and opened Freedom Station - a unique recovery transition center and housing facility that provides injured warriors with the acclimation time, guidance and resources to successfully make the transition from military service to civilian life.<br/>We vow to be a hand up and not a hand out.</p>",
+            "button_text": "Visit warriorfoundation.org",
+            "button_link": "https://warriorfoundation.org",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/image001_1_e5f5e519-a819-4527-87dc-54b4375bbaec.jpg?v=1760419738,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_5587.jpg?v=1758249616,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_5574.jpg?v=1758249592,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_5575.jpg?v=1758249598,\nhttps://cdn.shopify.com/s/files/1/0701/9079/2894/files/IMG_5617.jpg?v=1758249602"
+          }
+        },
+        "item_wDH4JM": {
+          "type": "item",
+          "settings": {
+            "main_image": "shopify://shop_images/Youth-Era.png",
+            "main_image_mobile": "shopify://shop_images/35_9be82331-6399-4b47-9a32-4e11677c0b53.png",
+            "img_background": "#ffffff",
+            "area": "Oregon",
+            "title": "Youth Era",
+            "description": "<p>Youth ERA is an Oregon based non-profit that creates lasting positive change in the lives of young people and the systems that serve them. By uniting a diverse collective of young adults and organizations around innovative solutions, Youth Era impacts thousands each year. The work we do is fueled by the unmatched dedication of our staff, the young people we serve, and the system partners we collaborate with who give their time and voices to empower young lives and improve our communities. Every day, our team creates positive change in a multitude of ways. Change happens when we support young people as they work to complete high school, find jobs, when we advocate for systems change, and so much more.</p>",
+            "button_text": "Visit youthera.org",
+            "button_link": "https://www.youthera.org/",
+            "images": "https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Youth_Era_01.jpg?v=1758249612"
+          }
+        }
+      },
+      "block_order": [
+        "item_UteHrB",
+        "item_P4pq9E",
+        "item_FiGfTt",
+        "item_7MbUD7",
+        "item_MhKJ3p",
+        "item_9VXVPC",
+        "item_iW9gdr",
+        "item_jkfgyn",
+        "item_GrUi8a",
+        "item_Lkr9yA",
+        "item_zdgc3w",
+        "item_4NtrTr",
+        "item_kQF7Fg",
+        "item_TWeynC",
+        "item_izi8QY",
+        "item_hUyG4m",
+        "item_BtptMh",
+        "item_bEG3qz",
+        "item_Q466Px",
+        "item_bYhUB3",
+        "item_BnVF9B",
+        "item_YVnE46",
+        "item_8Dp98A",
+        "item_iiFbxX",
+        "item_XmCT79",
+        "item_xLQQLg",
+        "item_e9KnJB",
+        "item_wcLz9H",
+        "item_3bzBnL",
+        "item_kEcWnV",
+        "item_34Lrqz",
+        "item_jBbfMi",
+        "item_4FN773",
+        "item_6mmV7N",
+        "item_UkriRg",
+        "item_Kaw7EB",
+        "item_wDH4JM"
+      ],
+      "name": "Page GiveMor",
+      "settings": {}
+    },
+    "page_givemor_footer_nLxEn8": {
+      "type": "page-givemor-footer",
+      "blocks": {
+        "title_TBN9hz": {
+          "type": "title",
+          "settings": {
+            "title": "Know an organization that could benefit?"
+          }
+        },
+        "description_VLFtpp": {
+          "type": "description",
+          "settings": {
+            "description": "<p>We love to make an impact in the community. If you know of an organization that would benefit from a mattress donation, please visit your <a href=\"#\">local store</a> to speak with a Sales Associate.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "title_TBN9hz",
+        "description_VLFtpp"
+      ],
+      "name": "GiveMor Footer",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "give_mor_banner_mJhMEd",
+    "delivery_description_kY9J9J",
+    "page_givemor_p3FF3r",
+    "page_givemor_footer_nLxEn8"
+  ]
+}

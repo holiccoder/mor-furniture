@@ -1,0 +1,265 @@
+{% style %}
+  .finance-table-title {
+    color: var(--Color, #434341);
+    font-family: Aleo;
+    font-size: 42px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin-bottom: 32px;
+    margin-top: 0;
+  }
+  .finance-table-subtitle {
+    color: var(--Color, #434341);
+    font-family: Figtree;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-bottom: 32px;
+  }
+  .finance-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .finance-table-container {
+    border-radius: 5px;
+  }
+  .finance-table th,
+  .finance-table td {
+    text-align: left;
+    height: 62px;
+    padding-left: 3.02vw;
+    padding-right: 1.04vw;
+  }
+  .finance-table th:first-child {
+    border-radius: 5px 0 0 0;
+  }
+  .finance-table th:last-child {
+    border-radius: 0 5px 0 0;
+  }
+
+  .finance-table td:last-child {
+    border-radius: 0 0 5px 0;
+  }
+  .finance-table th {
+    background: var(--2-2, #537075);
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .finance-table td {
+    background: white;
+    color: var(--Color, #434341);
+    font-size: 15px;
+  }
+  .finance-table td {
+    border-right: 1px solid #D5D5D5;
+  }
+  .finance-table td:first-child {
+    border-left: 1px solid #D5D5D5;
+    border-radius: 0 0 0 5px;
+  }
+  .finance-table tr:last-child td {
+    border-bottom: 1px solid #D5D5D5;
+  }
+  .finance-table tbody tr:not(:last-child) {
+    border-bottom: 1px solid #D5D5D5;
+  }
+  .finance-table .finance-table-details-td {
+    padding: 0;
+    border-left: none !important;
+    border-right: none !important;
+  }
+  .finance-table-more-btn {
+    margin: 0;
+    cursor: pointer;
+    ccolor: var(--Color, #434341);
+    font-weight: 700;
+    text-decoration: underline;
+    font-size: 13px;
+  }
+  .finance-table-more-btn:hover {
+    color: #3a4f52;
+  }
+  .finance-table-hidden {
+    display: none;
+  }
+  .finance-table-more-btn.hidden {
+    display: none;
+  }
+  .finance-table-details {
+    background: #f9f9f9;
+    padding: 15px 3.02vw;
+    border-left: 1px solid #D5D5D5;
+    border-right: 1px solid #D5D5D5;
+    color: var(--Color, #434341);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .finance-table-details a {
+    color: var(--Color, #434341);
+  }
+  .finance-table-details.active {
+    display: block;
+  }
+
+    .finance-table th:not(:first-child):not(:last-child),
+    .finance-table td:not(:first-child):not(:last-child) {
+      display: none;
+    }
+  @media screen and (max-width: 768px) {
+    .finance-table-title {
+        font-size: 22px;
+        margin-bottom: 24px;
+    }
+    .finance-table-subtitle {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+    .finance-table th,
+    .finance-table td {
+        font-size: 14px;
+    }
+  }
+{% endstyle %}
+
+<div class="finance-table-section">
+  <div class="page-width">
+    {% if section.settings.title != blank %}
+      <h2 class="finance-table-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.subtitle != blank %}
+      <h3 class="finance-table-subtitle">{{ section.settings.subtitle }}</h3>
+    {% endif %}
+    <div class="finance-table-container">
+      <table class="left-table-container finance-table">
+        <thead>
+          <tr>
+            {% assign table_head = section.settings.table_head | split: '|' %}
+            {% for head in table_head %}
+              <th>{{ head }}</th>
+            {% endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for block in section.blocks %}
+            {% if block.type == 'table_row' %}
+              <tr>
+                {% assign cols = block.settings.row_content | split: '|' %}
+                {% for col in cols %}
+                  <td>
+                    {% assign split_col = col | split: '[br]' %}
+                    {% for line in split_col %}
+                      <p>{{ line }}</p>
+                    {% endfor %}
+                    {% if forloop.last and block.settings.show_details_button %}
+                      <p class="finance-table-more-btn" onclick="toggleFinanceDetails(this)">
+                        See More Details
+                      </p>
+                    {% endif %}
+                  </td>
+                {% endfor %}
+              </tr>
+              {% if block.settings.show_details_button %}
+                <tr class="finance-table-details-row finance-table-hidden">
+                  <td colspan="{{ table_head.size }}" class="finance-table-details-td">
+                    <div class="finance-table-details">
+                      {% if block.settings.details_title != blank %}
+                        <h4>{{ block.settings.details_title }}</h4>
+                      {% endif %}
+                      {% if block.settings.details_content != blank %}
+                        <div>{{ block.settings.details_content }}</div>
+                      {% endif %}
+                    </div>
+                  </td>
+                </tr>
+              {% endif %}
+            {% endif %}
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleFinanceDetails(button) {
+    const row = button.closest('tr');
+    const detailsRow = row.nextElementSibling;
+
+    if (detailsRow && detailsRow.classList.contains('finance-table-details-row')) {
+      detailsRow.classList.toggle('finance-table-hidden');
+      if (detailsRow.classList.contains('finance-table-hidden')) {
+        button.innerText = 'See More Details';
+      } else {
+        button.innerText = 'See Less Details';
+      }
+    }
+  }
+</script>
+
+{% schema %}
+{
+  "name": "Finance Table",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Finance Table"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Finance Table"
+    },
+    {
+      "type": "textarea",
+      "id": "table_head",
+      "label": "Table Head",
+      "default": "Plan|Minimum Purchase|Term|Interest|Additional Details"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "table_row",
+      "name": "Table Row",
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "row_content",
+          "label": "Row Content",
+          "default": "6 Months Fixed APR|$300+|6 months|0%|See more",
+          "info": "Use '|' to separate columns and '[br]' for line breaks within a column."
+        },
+        {
+          "type": "checkbox",
+          "id": "show_details_button",
+          "label": "Show Details Button",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "details_title",
+          "label": "Details Subtitle",
+          "info": "Displayed when 'Show Details Button' is enabled."
+        },
+        {
+          "type": "richtext",
+          "id": "details_content",
+          "label": "Details Content",
+          "info": "Displayed when 'Show Details Button' is enabled."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Finance Table"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,236 @@
+{% style %}
+  .new-delivery-banner {
+    height: 520px;
+    position: relative;
+  }
+  .new-delivery-banner__image {
+    height: 100%;
+  }
+  .new-delivery-banner__image img {
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+  }
+  .new-delivery-banner__content {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    z-index: 2;
+    width: 49.73vw;
+    max-width: 878px;
+    height: 300px;
+    padding: 51px;
+    border-radius: 4px;
+    background: #faf9f5;
+    min-width: 580px;
+  }
+  .new-delivery-banner__content-inner {
+    display: flex;
+    gap: 45px;
+    justify-content: center;
+    align-items: center;
+  }
+  .new-delivery-banner__title {
+    margin: 0;
+    margin-bottom: 43px;
+    font-family: Aleo;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: normal;
+  }
+  .new-delivery-banner__button {
+    border-radius: 4px;
+    background: var(--2, #35454e);
+    flex: 1;
+    max-width: 350px;
+    height: 65px;
+    line-height: 65px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+  .new-delivery-banner__zip_code {
+    flex: 1;
+    max-width: 212px;
+    height: 65px;
+    line-height: 65px;
+    color: #616161;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    margin: 0;
+    position: relative;
+    border: 1px solid #D9D9D9;
+    border-radius: 4px;
+  }
+  .new-delivery-banner__zip_code svg {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+  }
+  .new-delivery-banner__zip_code input {
+    position: relative;
+    z-index: 2;
+    color: #616161;
+    font-family: Figtree;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    border: none;
+    background: transparent;
+    text-align: center;
+    width: 100%;
+  }
+  .new-delivery-banner__zip_code input:focus-visible {
+    outline: none;
+    box-shadow: none;
+  }
+  .new-delivery-banner__zip_code::before {
+    content: 'Your Zip Code';
+    color: #616161;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    position: absolute;
+    top: -11px;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    background: #faf9f5;
+    padding: 0 8px;
+  }
+  .new-delivery-banner__zip_code-border {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+  }
+  @media screen and (max-width: 768px) {
+    .new-delivery-banner__content {
+      width: 75.067vw;
+      min-width: 340px;
+      height: 223px;
+      padding: 6vw;
+      max-width: 563px;
+    }
+    .new-delivery-banner__title {
+      font-size: 32px;
+    }
+    .new-delivery-banner__content-inner {
+      gap: 16px;
+    }
+    .new-delivery-banner__zip_code::before {
+      font-size: 14px;
+    }
+    .new-delivery-banner__zip_code {
+      flex: 0 0 18.133vw;
+      min-width: 120px;
+    }
+    .new-delivery-banner__zip_code input,
+    .new-delivery-banner__button {
+      font-size: 16px;
+    }
+  }
+{% endstyle %}
+
+<div class="new-delivery-banner">
+  <div class="new-delivery-banner__image">
+    {% if section.settings.image != blank %}
+      {{
+        section.settings.image
+        | image_url: width: 3840
+        | image_tag:
+          class: 'new-delivery-banner__image-image small:hide',
+          sizes: '100vw',
+          widths: '750, 1100, 1500, 1780, 2000, 3000, 3840'
+      }}
+    {% endif %}
+    {% if section.settings.image_mobile != blank %}
+      {{
+        section.settings.image_mobile
+        | image_url: width: 750
+        | image_tag: class: 'new-delivery-banner__image-image medium:hide', sizes: '100vw', widths: '375, 550, 750'
+      }}
+    {% endif %}
+  </div>
+  {% for block in section.blocks %}
+    {% if block.type == 'banner_content' %}
+      <div class="new-delivery-banner__content">
+        <h2 class="new-delivery-banner__title">{{ block.settings.title }}</h2>
+        <div class="new-delivery-banner__content-inner">
+          <div class="new-delivery-banner__zip_code">
+            {% comment %} {{ block.settings.zip_code }} {% endcomment %}
+             <input type="text" class="new-delivery-banner__zip_code-input" value="{{ block.settings.zip_code }}">
+          </div>
+          <a href="{{ block.settings.button_link }}" class="new-delivery-banner__button">
+            {{- block.settings.button_text -}}
+          </a>
+        </div>
+      </div>
+    {% endif %}
+  {% endfor %}
+</div>
+{% schema %}
+{
+  "name": "New Delivery Banner",
+  "class": "section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile",
+      "label": "Mobile Image"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "banner_content",
+      "name": "Banner Content",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Delivery Times & Fees"
+        },
+        {
+          "type": "text",
+          "id": "zip_code",
+          "label": "Zip Code",
+          "default": "90301"
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text",
+          "default": "View Your Options"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button Link"
+        }
+      ]
+    }
+  ],
+  "presets": [{ "name": "New Delivery Banner" }]
+}
+{% endschema %}

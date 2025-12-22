@@ -33,6 +33,8 @@
         "show_text_box": true,
         "background_opacity": 1,
         "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
         "stack_images_on_mobile": true,
         "mobile_content_alignment": "center",
         "show_text_below": true,
@@ -73,7 +75,7 @@
       "type": "main-collection-product-grid_new1",
       "name": "Intermediate Collection",
       "settings": {
-        "products_per_page": 16,
+        "products_per_page": 48,
         "columns_desktop": 4,
         "columns_mobile": "2",
         "color_scheme": "",
@@ -93,86 +95,112 @@
     "widget_more_links_rj69gj": {
       "type": "widget-more-links",
       "blocks": {
-        "item_GfxtEQ": {
-          "type": "item",
-          "settings": {
-            "text": "Beds",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
-          }
-        },
         "item_zaWAaW": {
           "type": "item",
           "settings": {
             "text": "Sofas",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "url": "shopify://collections/sofas"
           }
         },
-        "item_XfRnag": {
+        "item_i3E6tw": {
           "type": "item",
           "settings": {
-            "text": "Mattress",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "text": "Recliners",
+            "url": "shopify://collections/recliners"
           }
         },
-        "item_8qXNK6": {
+        "item_GfxtEQ": {
           "type": "item",
           "settings": {
-            "text": "Chairs",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
-          }
-        },
-        "item_TkRbQx": {
-          "type": "item",
-          "settings": {
-            "text": "Tables",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
-          }
-        },
-        "item_fMpiY6": {
-          "type": "item",
-          "settings": {
-            "text": "Dressers",
-            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "text": "Beds",
+            "url": "shopify://collections/beds"
           }
         },
         "item_iTBBnU": {
           "type": "item",
           "settings": {
             "text": "Nightstands",
+            "url": "shopify://collections/nightstands"
+          }
+        },
+        "item_XfRnag": {
+          "type": "item",
+          "settings": {
+            "text": "Mattresses",
+            "url": "shopify://collections/twin-mattresses"
+          }
+        },
+        "item_8qXNK6": {
+          "type": "item",
+          "settings": {
+            "text": "Pillows",
+            "url": ""
+          }
+        },
+        "item_TkRbQx": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Tables",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_fMpiY6": {
+          "type": "item",
+          "settings": {
+            "text": "Chairs",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_YpA6RD": {
           "type": "item",
           "settings": {
-            "text": "Pillows",
+            "text": "Consoles",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         },
         "item_aD3a7g": {
           "type": "item",
           "settings": {
-            "text": "Desk",
+            "text": "Desks",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_r838WR": {
+          "type": "item",
+          "settings": {
+            "text": "Lighting",
+            "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+          }
+        },
+        "item_UUjaUM": {
+          "type": "item",
+          "settings": {
+            "text": "Rugs",
             "url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
           }
         }
       },
       "block_order": [
-        "item_GfxtEQ",
         "item_zaWAaW",
+        "item_i3E6tw",
+        "item_GfxtEQ",
+        "item_iTBBnU",
         "item_XfRnag",
         "item_8qXNK6",
         "item_TkRbQx",
         "item_fMpiY6",
-        "item_iTBBnU",
         "item_YpA6RD",
-        "item_aD3a7g"
+        "item_aD3a7g",
+        "item_r838WR",
+        "item_UUjaUM"
       ],
+      "disabled": true,
       "name": "More Links",
       "settings": {
         "heading": "More Furniture Links",
         "button_text": "View More Furniture",
-        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+        "button_url": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy",
+        "link_position": "bottom"
       }
     },
     "widget_collection_product_n7eV8L": {
@@ -181,18 +209,22 @@
       "settings": {
         "heading": "Recommended For You",
         "collection": "accents",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
         "button_label": "Shop All",
         "button_url": "",
-        "desktop_slides": 4,
-        "desktop_slide_gap": 24,
-        "medium_slides": 3.2,
-        "medium_slide_gap": 20,
-        "notebook_slides": 2.6,
-        "notebook_slide_gap": 16,
-        "tablet_slides": 2.1,
-        "tablet_slide_gap": 14,
-        "mobile_slides": 1.5,
-        "mobile_slide_gap": 10
+        "desktop_slides": 5.5,
+        "desktop_slide_gap": 5,
+        "medium_slides": 5.5,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4.5,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 3.5,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 2.5,
+        "mobile_slide_gap": 5
       }
     },
     "widget_recommended_product_fBGaJL": {
@@ -201,7 +233,7 @@
         "item_CCkkK7": {
           "type": "item",
           "settings": {
-            "product": "brazil-sofa",
+            "product": "105024-london-rug-in-ivory-blue-gray-8x10",
             "image": "shopify://shop_images/Baronvale_Table_Lamp_in_Black_2x_e5fd09aa-515c-4eb1-9ba0-0324a1df26dd.png",
             "badge_text": "Customized",
             "title": "Stone Coffee Table"
@@ -210,7 +242,7 @@
         "item_knU4Cy": {
           "type": "item",
           "settings": {
-            "product": "cordoba-sofa",
+            "product": "106-033-tweed-rug-in-multicolor-cream-5x7",
             "image": "shopify://shop_images/Baronvale_Table_Lamp_in_Black_2x_1.png",
             "badge_text": "NEW",
             "title": "Oxford Coffee Table"
@@ -219,7 +251,7 @@
         "item_Hbn7GY": {
           "type": "item",
           "settings": {
-            "product": "dennon-sofa",
+            "product": "106030-tweed-rug-in-multicolor-ivory-5x7",
             "image": "shopify://shop_images/Baronvale_Table_Lamp_in_Black_2x_2.png",
             "badge_text": "Best Seller",
             "title": "Ladstow Table Lamp"
@@ -228,13 +260,31 @@
         "item_gLaeiF": {
           "type": "item",
           "settings": {
-            "product": "mia-reclining-sofa",
+            "product": "106-033-tweed-rug-in-multicolor-cream-5x7",
             "image": "shopify://shop_images/Baronvale_Table_Lamp_in_Black_2x_3.png",
             "badge_text": "30% Off",
             "title": "Baronvale Table Lamp"
           }
         },
         "item_na7GRh": {
+          "type": "item",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen",
+            "image": "shopify://shop_images/Baronvale_Table_Lamp_in_Black_2x_2.png",
+            "badge_text": "111",
+            "title": "Barole Rale Kamp"
+          }
+        },
+        "item_finRGP": {
+          "type": "item",
+          "settings": {
+            "product": "bellamy-sleigh-bed-in-light-gray-queen",
+            "image": "shopify://shop_images/Baronvale_Table_Lamp_in_Black_2x_2.png",
+            "badge_text": "111",
+            "title": "Barole Rale Kamp"
+          }
+        },
+        "item_dwKznf": {
           "type": "item",
           "settings": {
             "product": "bellamy-sleigh-bed-in-light-gray-queen",
@@ -249,13 +299,92 @@
         "item_knU4Cy",
         "item_Hbn7GY",
         "item_gLaeiF",
-        "item_na7GRh"
+        "item_na7GRh",
+        "item_finRGP",
+        "item_dwKznf"
       ],
+      "disabled": true,
       "name": "Recommendation products",
       "settings": {
         "heading": "You May Also Like",
         "button_text": "View All",
         "button_url": ""
+      }
+    },
+    "collection_widget_more_explore_PMmB8C": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_PqhHab": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_4.png",
+            "title": "Sofas",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_YhVTTw": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
+            "title": "Table",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_Gcacqn": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
+            "title": "Lamps",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_aDy7rj": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
+            "title": "Sleeper",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_aM4DcW": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
+            "title": "Sofa & Loveseat Sets",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_tmMEgV": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
+            "title": "Sofa and Couches",
+            "url": "",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_PqhHab",
+        "item_YhVTTw",
+        "item_Gcacqn",
+        "item_aDy7rj",
+        "item_aM4DcW",
+        "item_tmMEgV"
+      ],
+      "disabled": true,
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "Discover Your Perfect Living Room",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
       }
     },
     "widget_content_N8zNCV": {
@@ -365,6 +494,7 @@
         "paragraph_9PnDYQ",
         "email_form_rXhGQ7"
       ],
+      "disabled": true,
       "name": "t:sections.newsletter.presets.name",
       "settings": {
         "color_scheme": "scheme-2",
@@ -383,6 +513,7 @@
     "widget_more_links_rj69gj",
     "widget_collection_product_n7eV8L",
     "widget_recommended_product_fBGaJL",
+    "collection_widget_more_explore_PMmB8C",
     "widget_content_N8zNCV",
     "newsletter_kmjmYY"
   ]

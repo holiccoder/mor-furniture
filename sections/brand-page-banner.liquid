@@ -160,6 +160,18 @@
     z-index: 3;
     position: absolute;
   }
+  .brand-banner {
+    position: relative;
+  }
+  .brand-banner__link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    display: block !important;
+  }
   @media screen and (max-width: 1200px) {
     .brand-banner__content {
       width: 80%;
@@ -320,6 +332,10 @@
       {% endif %}
     {% endfor %}
   </div>
+
+  {% if section.settings.banner_link %}
+  <a href="{{ section.settings.banner_link }}" class="brand-banner__link"></a>
+  {% endif %}
 </div>
 {% schema %}
 {
@@ -339,6 +355,11 @@
       "type": "image_picker",
       "id": "mobile_banner_image",
       "label": "Mobile Banner Image"
+    },
+    {
+      "type": "url",
+      "id": "banner_link",
+      "label": "Banner Link"
     },
     {
       "type": "color",

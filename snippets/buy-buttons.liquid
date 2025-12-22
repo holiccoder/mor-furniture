@@ -23,7 +23,6 @@
         assign show_dynamic_checkout = true
       endif
     -%}
-
     <product-form
       class="product-form"
       data-hide-errors="{{ gift_card_recipient_feature_active }}"
@@ -56,10 +55,23 @@
           class="product-variant-id"
         >
 
+        {%- comment -%}Custom swatch properties container{%- endcomment -%}
+        <div class="custom-swatch-properties" style="display: none;"></div>
+
         {%- if gift_card_recipient_feature_active -%}
           {%- render 'gift-card-recipient-form', product: product, form: form, section: section -%}
         {%- endif -%}
 
+        <product-stock data-stock="N">
+          <script type="application/json">
+            {{ product.selected_or_first_available_variant.metafields.custom.location_info.value | json | default: '' }}
+          </script>
+          <div class="in-stock in_stock"></div>
+          <div class="out-of-stock" style="color: rgb(200, 200, 200); display: none;">
+            {{- 'products.product.inventory_out_of_stock' | t -}}
+          </div>
+        </product-stock>
+        
         <div class="product-form__buttons">
           {% render 'qty' %}
           {%- liquid
@@ -144,13 +156,31 @@
             {{ form | payment_button }}
           {%- endif -%}
           <div class="product__wishlist-wrapper">
-            <product-collect class="wishlist-wrapper" product-id="{{ product.id }}">
+            <product-collect class="wishlist-wrapper" 
+              product-handle="{{ product.handle }}"
+              product-img="{{ product.featured_image | img_url: 'small' }}"
+              product-title="{{ product.title }}"
+              product-sku="{{ product.selected_or_first_available_variant.sku }}"
+              product-variant-id="{{ product.selected_or_first_available_variant.id }}"
+              product-url="{{ product.url }}"
+            >
               <span>{{ 'icon-heart.svg' | inline_asset_content }}</span>
               <span>{{ 'icon-wishlist-active.svg' | inline_asset_content }}</span>
             </product-collect>
           </div>
         </div>
       {%- endform -%}
+      
+      <script type="application/json" product-added-cart-data>
+        {
+          "id": "{{ product.id }}",
+          "handle": "{{ product.handle }}",
+          "price": "{{ product.price | money }}",
+          "compare_at_price": "{{ product.compare_at_price | money }}",
+          "title": "{{ product.title | escape }}",
+          "image": "{{ product.featured_image | img_url: 'master' }}"
+        }
+      </script>
     </product-form>
   {%- else -%}
     <div class="product-form">

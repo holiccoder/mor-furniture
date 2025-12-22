@@ -1,0 +1,39 @@
+<div class="blog-sidebar">
+    <div class="sidebar-item blog-sidebar__search">
+        <div class="sidebar-title">Search</div>
+        <blog-search-input>&nbsp;</blog-search-input>
+    </div>
+
+    <div class="sidebar-item blog-sidebar__recommend-products">
+        <div class="sidebar-title">Recommended Products</div>
+        <ul class="popular-posts-list">
+            {%- assign recommended_collection = article.metafields.custom.collection.value -%}
+            {%- assign recommended_products = recommended_collection.products -%}
+
+            {%- for recommended_product in recommended_products limit: 5 -%}
+                {%- if recommended_product -%}
+                    <li class="popular-posts-list__item">
+                        <a href="{{ recommended_product.url }}" class="popular-posts-list__item-link">
+                            <span class="sidebar-image-wrapper">
+                                <img src="{{ recommended_product.featured_image | image_url: width: 500 }}" 
+                                    alt="{{ recommended_product.title | escape }}" 
+                                    class="popular-posts-list__image" 
+                                    loading="lazy" 
+                                    width="100%" 
+                                    height="auto"
+                                />
+                            </span>
+                            <span class="popular-posts-list__content">
+                                <span class="popular-posts-list__title">{{ recommended_product.title | truncate: 50 | escape }}</span>
+                                <span class="product-price">
+                                    {{ 'icon-cart-small.svg' | inline_asset_content }}
+                                    <span>{{ recommended_product.price | money }}</span>
+                                </span>
+                            </span>
+                        </a>
+                    </li>
+                {%- endif -%}
+            {%- endfor -%}
+        </ul>
+    </div>
+</div>

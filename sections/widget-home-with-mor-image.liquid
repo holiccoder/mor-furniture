@@ -52,7 +52,7 @@
                       {% if aspect_ratio == 0 %}
                         {% assign aspect_ratio = image.aspect_ratio %}
                       {% endif %}
-                      <div class="skeleton-image" style="--ratio: 76%;">
+                      <div class="skeleton-image" style="--ratio: 100%">
                         <img src="{{ image | image_url: width: 460 }}" alt="{{ block.settings.title }}" width="230" height="{{ 230 | divided_by: image.aspect_ratio }}">
                       </div>
                       <div class="home-width-mor-product_footer">
@@ -156,7 +156,7 @@
   .widget-home-with-mor-image h3 {
     margin: 0;
     font-family: var(--font-body-family);
-    color: var(--1, #5B6E72);
+    color: #5B6E72;
     font-size: 16px;
     font-style: normal;
     font-weight: 600;
@@ -211,24 +211,6 @@
     width: var(--svg-size);
     height: var(--svg-size);
   }
-  .widget-home-with-mor-image .jdgm-prev-badge .jdgm-star{
-    color: #2B2B2B;
-  }
-  .widget-home-with-mor-image .jdgm-widget.jdgm-preview-badge {
-    font-size: 1.2rem;
-  }
-  .widget-home-with-mor-image .jdgm-prev-badge__stars {
-    display: block;
-  }
-  .widget-home-with-mor-image .jdgm-prev-badge {
-    display: flex !important;
-  }
-  .widget-home-with-mor-image .jdgm-star {
-    padding-right: 3px !important;
-  }
-  .widget-home-with-mor-image .jdgm-prev-badge__text {
-    margin-left: 10px;
-  }
 
   .widget-home-with-mor-image .swiper-scrollbar.swiper-scrollbar-horizontal {
     width: 80%;
@@ -242,9 +224,14 @@
   .widget-home-with-mor-image .swiper-scrollbar{
     background: rgba(255, 255, 255, 0.40);
   }
+  @media screen and (min-width: 1920) {
+    .widget-home-with-mor-image .page-width {
+      padding: 0 20px;
+    }
+  }
   @media screen and (min-width: 768px) {
     .widget-home-with-mor-image .page-width {
-      max-width: 90%;
+      padding: 0 12rem;
     }
   }
 
@@ -313,6 +300,7 @@
 {% schema %}
   {
     "name": "Home with Mor Image",
+    "class": "section",
     "settings": [
       { 
         "type": "text", 

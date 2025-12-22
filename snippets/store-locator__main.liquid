@@ -1,0 +1,8 @@
+<div class="store-locator-main">
+    <template id="store-locator-item-template">
+        {% render 'store-locator__main__item' %}
+    </template>
+    {% for store in store_locators %}
+        {% render 'store-locator__main__item', store: store %}
+    {% endfor %}
+</div>

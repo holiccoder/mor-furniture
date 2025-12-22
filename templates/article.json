@@ -1,5 +1,23 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
+    "widget_breadcrumb_rXrTQW": {
+      "type": "widget-breadcrumb",
+      "name": "Breadcrumbs",
+      "settings": {
+        "text": "Breadcrumbs",
+        "background_color": "#f5f5f5",
+        "margin_inline": 70
+      }
+    },
     "main": {
       "type": "main-article",
       "blocks": {
@@ -11,6 +29,7 @@
         },
         "title": {
           "type": "title",
+          "disabled": true,
           "settings": {
             "blog_show_date": true,
             "blog_show_author": false
@@ -34,9 +53,60 @@
         "content"
       ],
       "settings": {}
+    },
+    "widget_collection_product_3TegpT": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "Product Recommendation",
+        "collection": "{{ article.metafields.custom.collection.value }}",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style2",
+        "hide_on_desktop": true,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
+    },
+    "widget_collection_product_jxK8U4": {
+      "type": "widget-collection-product",
+      "name": "Collection Products",
+      "settings": {
+        "heading": "Shop our Hot Buys",
+        "collection": "on-sale",
+        "is_mobile_swipe": "false",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "#f1ece2",
+        "button_label": "",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
     }
   },
   "order": [
-    "main"
+    "widget_breadcrumb_rXrTQW",
+    "main",
+    "widget_collection_product_3TegpT",
+    "widget_collection_product_jxK8U4"
   ]
 }

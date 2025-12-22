@@ -1,0 +1,66 @@
+<div class="article-template__social-sharing">
+    <div class="article-author-and-photo">
+        {% render 'fake-author-photo', author: article.author %}
+        <div class="article-author-name">{{ article.author }}</div>
+    </div>
+    <div class="article-template__social-sharing-icons">
+        {% comment %} whats up {% endcomment %}
+        <a class="item whatsup" href="https://api.whatsapp.com/send?text={{ request.origin | append: article.url }}" target="_blank" rel="noopener noreferrer">
+            {{ 'icon-whatsup.svg' | inline_asset_content }}
+        </a>
+        <a class="item" href="https://www.facebook.com/sharer/sharer.php?u={{ request.origin | append: article.url }}" target="_blank" rel="noopener noreferrer">
+            {{ 'icon-facebook.svg' | inline_asset_content }}
+        </a>
+        <a class="item" href="https://twitter.com/intent/tweet?url={{ request.origin | append: article.url }}&text={{ article.title | url_encode }}" target="_blank" rel="noopener noreferrer">
+            {{ 'icon-twitter.svg' | inline_asset_content }}
+        </a>
+        <a class="item" href="https://pinterest.com/pin/create/button/?url={{ request.origin | append: article.url }}&media={{ article.image | img_url: 'master' }}&description={{ article.title | url_encode }}" target="_blank" rel="noopener noreferrer">
+            {{ 'icon-pinterest.svg' | inline_asset_content }}
+        </a>
+        <a class="item" href="https://www.instagram.com/?url={{ request.origin | append: article.url }}" target="_blank" rel="noopener noreferrer">
+            {{ 'icon-instagram.svg' | inline_asset_content }}
+        </a>
+        <copy-btn class="item copy-link" data-clipboard-text="{{ request.origin | append: article.url }}">
+            {{ 'icon-link.svg' | inline_asset_content }}
+        </copy-btn>
+    </div>
+</div>
+
+<script>
+    class CopyBtn extends HTMLElement {
+        constructor() {
+            super();
+            this.addEventListener('click', () => {
+                const text = this.dataset.clipboardText;
+                if (navigator.clipboard) {
+                    navigator.clipboard.writeText(text).then(() => {
+                        const originalContent = this.innerHTML;
+                        this.innerHTML = 'Copied!';
+                        setTimeout(() => {
+                            this.innerHTML = originalContent;
+                        }, 2000);
+                    }).catch((e) => {
+                        console.error('Failed to copy text: ', e);
+                    });
+                } else {
+                    const textarea = document.createElement('textarea');
+                    textarea.value = text;
+                    document.body.appendChild(textarea);
+                    textarea.select();
+                    try {
+                        document.execCommand('copy');
+                        const originalContent = this.innerHTML;
+                        this.innerHTML = 'Copied!';
+                        setTimeout(() => {
+                            this.innerHTML = originalContent;
+                        }, 2000);
+                    } catch (e) {
+                        console.error('Failed to copy text: ', e);
+                    }
+                    document.body.removeChild(textarea);
+                }
+            });
+        }
+    }
+    customElements.define('copy-btn', CopyBtn);
+</script>

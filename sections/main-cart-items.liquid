@@ -78,7 +78,11 @@
               </thead>
 
               <tbody>
+                {% assign mor_store_code = cart.attributes['mor_store_code'] %}
+
                 {%- for item in cart.items -%}
+                  {% assign is_kitchen_cabinet = item.product.metafields.custom.kitchen_cabinet %}
+
                   <tr class="cart-item" id="CartItem-{{ item.index | plus: 1 }}">
                     <td class="cart-item__media">
                       {% if item.image %}
@@ -102,26 +106,54 @@
                         <p class="caption-with-letter-spacing">{{ item.product.vendor }}</p>
                       {%- endif -%}
 
-                      <a href="{{ item.url }}" class="cart-item__name h4 break">{{ item.product.title | escape }}</a>
+                      {% liquid
+                        assign tag = 'a'
+                        assign product_handle = item.product.handle
+                        #safeguard-protection-plan
+                        if product_handle == 'safeguard-protection-plan'
+                          assign tag = 'span'
+                        endif
+                      %}
+                      <{{ tag }} href="{{ item.url }}" class="cart-item__name h4 break">{{ item.product.title | escape }}</{{ tag }}>
 
-                      {%- if item.original_price != item.final_price -%}
+                      {% liquid
+                        assign store_price_info = item.variant.metafields.custom.location_info.value[mor_store_code]
+                        
+                        assign original_price = item.original_price
+                        assign final_price = item.final_price
+
+                        if store_price_info != blank
+                          if store_price_info.onSale == 'N'
+                            assign original_price = store_price_info.webPrice | times: 100
+                            assign final_price = store_price_info.webPrice | times: 100
+                          else
+                            assign original_price = store_price_info.regionPrice | times: 100
+                            assign final_price = store_price_info.webPrice | times: 100
+                          endif
+                        endif
+
+                        assign original_line_price = original_price | times: item.quantity
+                        assign final_line_price = final_price | times: item.quantity
+                      %}
+
+                      {%- if original_price != final_price -%}
                         <div class="cart-item__discounted-prices">
                           <span class="visually-hidden">
                             {{ 'products.product.price.regular_price' | t }}
                           </span>
                           <s class="cart-item__old-price product-option">
-                            {{- item.original_price | money -}}
+                            {{- original_price | money -}}
                           </s>
                           <span class="visually-hidden">
                             {{ 'products.product.price.sale_price' | t }}
                           </span>
                           <strong class="cart-item__final-price product-option">
-                            {{ item.final_price | money }}
+                            {{ final_price | money }}
                           </strong>
                         </div>
                       {%- else -%}
                         <div class="product-option">
-                          {{ item.original_price | money }}
+                          {{ original_price | money }}
                         </div>
                       {%- endif -%}
 
@@ -130,32 +162,38 @@
                         or item.selling_plan_allocation != null
                       -%}
                         <dl>
-                          {%- if item.product.has_only_default_variant == false -%}
-                            {%- for option in item.options_with_values -%}
-                              <div class="product-option">
-                                <dt>{{ option.name }}:</dt>
-                                <dd>{{ option.value }}</dd>
-                              </div>
-                            {%- endfor -%}
-                          {%- endif -%}
-
-                          {%- for property in item.properties -%}
-                            {%- assign property_first_char = property.first | slice: 0 -%}
-                            {%- if property.last != blank and property_first_char != '_' -%}
-                              <div class="product-option">
-                                <dt>{{ property.first }}:</dt>
-                                <dd>
-                                  {%- if property.last contains '/uploads/' -%}
-                                    <a href="{{ property.last }}" class="link" target="_blank">
-                                      {{ property.last | split: '/' | last }}
-                                    </a>
-                                  {%- else -%}
-                                    {{ property.last }}
-                                  {%- endif -%}
-                                </dd>
-                              </div>
+                          {% if is_kitchen_cabinet %}
+                            <div class="product-option">
+                              <dt>Size:</dt>
+                              <dd>{{ item.variant.metafields.custom.extra_data_size_class }}</dd>
+                            </div>
+                          {% else %}
+                            {%- if item.product.has_only_default_variant == false -%}
+                              {%- for option in item.options_with_values -%}
+                                <div class="product-option">
+                                  <dt>{% render 'custom-variant-value', option: option %}:</dt>
+                                  <dd>{{ option.value }}</dd>
+                                </div>
+                              {%- endfor -%}
                             {%- endif -%}
-                          {%- endfor -%}
+                            {%- for property in item.properties -%}
+                              {%- assign property_first_char = property.first | slice: 0 -%}
+                              {%- if property.last != blank and property_first_char != '_' -%}
+                                <div class="product-option">
+                                  <dt>{% render 'custom-property-label', property: property %}:</dt>
+                                  <dd>
+                                    {%- if property.last contains '/uploads/' -%}
+                                      <a href="{{ property.last }}" class="link" target="_blank">
+                                        {{ property.last | split: '/' | last }}
+                                      </a>
+                                    {%- else -%}
+                                      {{ property.last }}
+                                    {%- endif -%}
+                                  </dd>
+                                </div>
+                              {%- endif -%}
+                            {%- endfor -%}
+                          {% endif %}
                         </dl>
 
                         <p class="product-option">{{ item.selling_plan_allocation.selling_plan.name }}</p>
@@ -174,26 +212,26 @@
                     <td class="cart-item__totals right medium-hide large-up-hide">
                       {%- render 'loading-spinner' -%}
                       <div class="cart-item__price-wrapper">
-                        {%- if item.original_line_price != item.final_line_price -%}
+                        {%- if original_line_price != final_line_price -%}
                           <dl class="cart-item__discounted-prices">
                             <dt class="visually-hidden">
                               {{ 'products.product.price.regular_price' | t }}
                             </dt>
                             <dd>
                               <s class="cart-item__old-price price price--end">
-                                {{ item.original_line_price | money }}
+                                {{ original_line_price | money }}
                               </s>
                             </dd>
                             <dt class="visually-hidden">
                               {{ 'products.product.price.sale_price' | t }}
                             </dt>
                             <dd class="price price--end">
-                              {{ item.final_line_price | money }}
+                              {{ final_line_price | money }}
                             </dd>
                           </dl>
                         {%- else -%}
                           <span class="price price--end">
-                            {{ item.original_line_price | money }}
+                            {{ original_line_price | money }}
                           </span>
                         {%- endif -%}
 
@@ -390,26 +428,26 @@
                     <td class="cart-item__totals right small-hide">
                       {%- render 'loading-spinner' -%}
                       <div class="cart-item__price-wrapper">
-                        {%- if item.original_line_price != item.final_line_price -%}
+                        {%- if original_line_price != final_line_price -%}
                           <dl class="cart-item__discounted-prices">
                             <dt class="visually-hidden">
                               {{ 'products.product.price.regular_price' | t }}
                             </dt>
                             <dd>
                               <s class="cart-item__old-price price price--end">
-                                {{ item.original_line_price | money }}
+                                {{ original_line_price | money }}
                               </s>
                             </dd>
                             <dt class="visually-hidden">
                               {{ 'products.product.price.sale_price' | t }}
                             </dt>
                             <dd class="price price--end">
-                              {{ item.final_line_price | money }}
+                              {{ final_line_price | money }}
                             </dd>
                           </dl>
                         {%- else -%}
                           <span class="price price--end">
-                            {{ item.original_line_price | money }}
+                            {{ original_line_price | money }}
                           </span>
                         {%- endif -%}
 

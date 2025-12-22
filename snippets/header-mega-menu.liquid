@@ -17,14 +17,16 @@
               <summary id="HeaderMenu-{{ link.handle }}" class="header__menu-item list-menu__item link focus-inset" 
                 data-href="{{ link.url }}"
               >
-                <span {% if link.child_active %}class="header__active-menu-item"{% endif %}>
+                <span 
+                  {% comment %} {% if link.child_active %}class="header__active-menu-item"{% endif %} {% endcomment %}
+                >
                   {{- link.title | escape -}}
                 </span>
                 {% comment %} {{- 'icon-caret.svg' | inline_asset_content -}} {% endcomment %}
               </summary>
               <div
                 id="MegaMenu-Content-{{ forloop.index }}"
-                class="mega-menu__content motion-reduce global-settings-popup"
+                class="mega-menu__content motion-reduce global-settings-popup page-width"
                 tabindex="-1"
               >
                 <div class="mega-menu__wrapper color-{{ section.settings.menu_color_scheme }} gradient">
@@ -72,7 +74,7 @@
                           {% for slide_index in (1..3) %}
                             {% liquid
                               assign slide_image_key = 'image'
-                              assign slide_url_key = 'url'
+                              assign slide_url_key = 'link'
                               assign slide_title_key = 'title'
                               if slide_index > 1
                                 assign slide_image_key = slide_image_key | append: slide_index
@@ -103,30 +105,36 @@
                       {%- endif -%}
                     {% endfor %}
                     {%- if slides != blank -%}
-                      <div class="mega-menu__media">
-                        <common-swiper class="swiper-father">
-                          <script type="application/json" data-swiper-config>
-                            {
-                              "slidesPerView": 1,
-                              "spaceBetween": 10,
-                              "navigation": {
-                                "nextEl": ".swiper-button-next",
-                                "prevEl": ".swiper-button-prev"
-                              },
-                              "pagination": {
-                                "el": ".swiper-pagination",
-                                "clickable": true
+                      {% if section.settings.mega_media_type == 'swiper' %}
+                        <div class="mega-menu__media">
+                          <common-swiper class="swiper-father">
+                            <script type="application/json" data-swiper-config>
+                              {
+                                "slidesPerView": 1,
+                                "spaceBetween": 10,
+                                "navigation": {
+                                  "nextEl": ".swiper-button-next",
+                                  "prevEl": ".swiper-button-prev"
+                                },
+                                "pagination": {
+                                  "el": ".swiper-pagination",
+                                  "clickable": true
+                                }
                               }
-                            }
-                          </script>
-                          <div class="swiper">
-                            <div class="swiper-wrapper">{{ slides }}</div>
-                          </div>
-                          <div class="swiper-button-prev"></div>
-                          <div class="swiper-button-next"></div>
-                          <div class="swiper-pagination"></div>
-                        </common-swiper>
-                      </div>
+                            </script>
+                            <div class="swiper">
+                              <div class="swiper-wrapper">{{ slides }}</div>
+                            </div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
+                            <div class="swiper-pagination"></div>
+                          </common-swiper>
+                        </div>
+                      {% else %}
+                        <div class="mega-menu__media--list">
+                          {{ slides }}
+                        </div>
+                      {% endif %}
                     {%- endif -%}
                   {%- endif -%}
                 </div>
@@ -143,9 +151,9 @@
             {% endif %}
           >
             <span
-              {%- if link.current %}
+              {% comment %} {%- if link.current %}
                 class="header__active-menu-item"
-              {% endif %}
+              {% endif %} {% endcomment %}
             >
               {{- link.title | escape -}}
             </span>

@@ -62,6 +62,7 @@
 
 .main-collection-product-grid-new1>.facets .facet-filters__label {
     margin-right: 0;
+    padding-bottom: 0;
 }
 
 .main-collection-product-grid-new1>.facets .facet-filters select {
@@ -93,6 +94,13 @@
     min-width: 258px;
 }
 
+@media screen and (min-width: 769px) {
+    .main-collection-product-grid-new1 .filter-aside {
+        position: sticky;
+        top: 0;
+    }
+}
+
 .main-collection-product-grid-new1 .filter-aside::-webkit-scrollbar-button {
     background: red;
     display: none;
@@ -112,8 +120,7 @@
 }
 
 .main-collection-product-grid-new1 .filter-aside .facets-wrapper {
-    overflow-y: auto;
-    overflow-x: visible;
+    overflow: hidden;
     padding-right: 0;
 }
 
@@ -135,6 +142,9 @@
     text-decoration: none !important;
     color: #434341;
     font-size: 18px;
+    font-weight: 400;
+}
+.main-collection-product-grid-new1 .filter-aside .facets__disclosure-vertical[open] .facets__summary-label {
     font-weight: 700;
 }
 
@@ -322,10 +332,10 @@
     justify-content: center;
 }
 
-@media screen and (max-width: 751px) {
+@media screen and (max-width: 769px) {
     .main-collection-product-grid-new1 .product-grid {
-        grid-template-columns: repeat(2, 50%);
-        gap: 18px;
+        grid-template-columns: repeat(2, calc(50% - 4.5px));
+        gap: 9px;
     }
 
     .main-collection-product-grid-new1 .product-grid-container {
@@ -366,6 +376,7 @@
         font-size: 12px !important;
         color: var(--Color, #434341) !important;
         white-space: nowrap;
+        height: unset;
     }
 
     .main-collection-product-grid-new1 .mobile-facets__wrapper .show-filter {
@@ -387,8 +398,11 @@
     .main-collection-product-grid-new1 .filter-aside {
         width: 100%;
         max-width: 100%;
+        overflow: visible;
     }
-
+    .main-collection-product-grid-new1 .filter-aside .facets-wrapper {
+        overflow: visible;
+    }
     .main-collection-product-grid-new1 .facets-container .facets {
         margin-bottom: 18px;
     }
@@ -408,7 +422,9 @@
     }
 
     .main-collection-product-grid-new1 .facets__form {
-        display: block;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
     }
 
     .main-collection-product-grid-new1 .product-card-wrapper .card {

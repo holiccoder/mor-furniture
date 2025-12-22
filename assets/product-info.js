@@ -27,6 +27,32 @@ if (!customElements.get('product-info')) {
 
         this.initQuantityHandlers();
         this.dispatchEvent(new CustomEvent('product-info:loaded', { bubbles: true }));
+        this.setRecentlyViewedProduct();
+      }
+
+      setRecentlyViewedProduct() {
+        const key = '__recently_viewed_products__';
+        const recentlyViewed = JSON.parse(localStorage.getItem(key)) || [];
+        const currentProduct = this.querySelector('script#product-recently-viewed-data');
+        if (!currentProduct) return;
+
+        const productData = JSON.parse(currentProduct.innerHTML) || {};
+        if (!productData.id) return;
+
+        const index = recentlyViewed.findIndex(r_p => r_p.id === productData.id);
+
+        // move to front if already in list
+        if (index !== -1 && index !== 0) {
+          recentlyViewed.splice(index, 1);
+        }
+        if (index !== 0) {
+          recentlyViewed.unshift(productData);
+        }
+
+        if (recentlyViewed.length > 20) {
+          recentlyViewed.pop();
+        }
+        localStorage.setItem(key, JSON.stringify(recentlyViewed));
       }
 
       addPreProcessCallback(callback) {
@@ -81,7 +107,7 @@ if (!customElements.get('product-info')) {
 
       resetProductFormState() {
         const productForm = this.productForm;
-        productForm?.toggleSubmitButton(true);
+        // productForm?.toggleSubmitButton(true);
         productForm?.handleErrorMessage();
       }
 
@@ -161,11 +187,71 @@ if (!customElements.get('product-info')) {
         }
       }
 
+      updateMediaViaSkuFromAlt(html) {
+        const media360 = document.querySelector('cylindo-viewer')
+        if (!media360) {
+          const mediaWrapper = html.querySelector('.product__media-wrapper')
+          console.log('mediaWrapper', mediaWrapper);
+          if (mediaWrapper) {
+            HTMLUpdateUtility.viewTransition(this.querySelector('.product__media-wrapper'), mediaWrapper, this.preProcessHtmlCallbacks);
+          }
+        }
+      }
+
+      updateDescription(html) {
+        const descriptionSource = html.querySelector('.variant-description');
+        const descriptionDestinations = this.querySelectorAll('.variant-description');
+
+        descriptionDestinations.forEach((descriptionDestination) => {
+          if (descriptionSource && descriptionDestination) {
+            descriptionDestination.innerHTML = descriptionSource.innerHTML;
+          }
+        });
+      }
+
+      updateStockMessage(html) {
+        const stockMessageSource = html.querySelector('product-stock');
+        const stockMessageDestination = this.querySelector('product-stock');
+
+        if (stockMessageSource && stockMessageDestination) {
+          stockMessageDestination.outerHTML = stockMessageSource.outerHTML;
+        }
+      }
+
+      updataOutsideSection() {
+        const url = window.location.href
+
+        fetch(url)
+          .then((response) => response.text())
+          .then((responseText) => {
+            const html = new DOMParser().parseFromString(responseText, 'text/html');
+
+            // update 'product-addtional-info' section
+            const additionalInfoSource = html.querySelector(`section.section--pdp-additional-info`);
+            const additionalInfoSection = document.querySelector(`section.section--pdp-additional-info`);
+
+            if (additionalInfoSource && additionalInfoSection) {
+              additionalInfoSection.innerHTML = additionalInfoSource.innerHTML;
+            }
+          });
+      }
+
+      updateTitle(html) {
+        const titleSource = html.querySelector('.product__title');
+        const titleDestinations = this.querySelectorAll('.product__title');
+
+        titleDestinations.forEach((titleDestination) => {
+          if (titleSource && titleDestination) {
+            titleDestination.innerHTML = titleSource.innerHTML;
+          }
+        });
+      }
+
       handleUpdateProductInfo(productUrl) {
         return (html) => {
           const variant = this.getSelectedVariant(html);
 
-          this.pickupAvailability?.update(variant);
+          this.pickupAvailability.update ? this.pickupAvailability.update(variant) : null;
           this.updateOptionValues(html);
           this.updateURL(productUrl, variant?.id);
           this.updateVariantInputs(variant?.id);
@@ -175,7 +261,13 @@ if (!customElements.get('product-info')) {
             return;
           }
 
-          this.updateMedia(html, variant?.featured_media?.id);
+          // replace this function
+          // this.updateMedia(html, variant?.featured_media?.id);
+          // filter product media alt via variant sku
+          this.updateMediaViaSkuFromAlt(html)
+          this.updateDescription(html);
+          this.updateTitle(html);
+          this.updataOutsideSection()
 
           const updateSourceFromDestination = (id, shouldHide = (source) => false) => {
             const source = html.getElementById(`${id}-${this.sectionId}`);
@@ -196,11 +288,20 @@ if (!customElements.get('product-info')) {
           this.querySelector(`#Quantity-Rules-${this.dataset.section}`)?.classList.remove('hidden');
           this.querySelector(`#Volume-Note-${this.dataset.section}`)?.classList.remove('hidden');
 
-          this.productForm?.toggleSubmitButton(
-            html.getElementById(`ProductSubmitButton-${this.sectionId}`)?.hasAttribute('disabled') ?? true,
-            window.variantStrings.soldOut
-          );
-
+          // this.productForm?.toggleSubmitButton(
+          //   html.getElementById(`ProductSubmitButton-${this.sectionId}`)?.hasAttribute('disabled') ?? true,
+          //   window.variantStrings.soldOut
+          // );
+          
+          // update variant stock status by variant metafield location info
+          // It's done by stock component in product-form.js
+          // let stockStatus = false
+          // if (html.querySelector('product-stock')) {
+          //   stockStatus = html.querySelector('product-stock')?.getAttribute('data-stock') === 'Y';
+          // }
+          // this.productForm?.toggleSubmitButton(!stockStatus, window.variantStrings.soldOut);
+          this.updateStockMessage(html)
+          
           publish(PUB_SUB_EVENTS.variantChange, {
             data: {
               sectionId: this.sectionId,
@@ -222,9 +323,11 @@ if (!customElements.get('product-info')) {
       }
 
       updateURL(url, variantId) {
-        this.querySelector('share-button')?.updateUrl(
-          `${window.shopUrl}${url}${variantId ? `?variant=${variantId}` : ''}`
-        );
+        if (this.querySelector('share-button') && this.querySelector('share-button').updateUrl) {
+          this.querySelector('share-button')?.updateUrl(
+            `${window.shopUrl}${url}${variantId ? `?variant=${variantId}` : ''}`
+          );
+        }
 
         if (this.dataset.updateUrl === 'false') return;
         window.history.replaceState({}, '', `${url}${variantId ? `?variant=${variantId}` : ''}`);

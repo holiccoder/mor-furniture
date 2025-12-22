@@ -6,7 +6,7 @@
       </div>
     </div>
     <div class="limited-container">
-      <common-swiper class="limited-wrapper">
+      <common-swiper class="limited-wrapper" mobile-free-mode>
         <script type="application/json" data-swiper-config>
           {
             "slidesPerView": 2.3,
@@ -47,7 +47,7 @@
                     <div class="item-title">{{ block.settings.title }}</div>
                   {%- endif -%}
                   {%- if block.settings.label_text -%}
-                    <div class="widget-limited__label-text">{{ block.settings.label_text }}</div>
+                    <div class="widget-limited__label-text" style="background: {{ section.settings.label_bg_color }};">{{ block.settings.label_text }}</div>
                   {%endif %}
                 </div>
               </div>
@@ -64,11 +64,6 @@
 </div>
 
 <style>
-  .widget-limited {
-    padding-top: 100px;
-    padding-bottom: 100px;
-    background: #FAF9F5;
-  }
   .widget-limited .item-title {
     color: var(--3, #444340);
     font-family: Figtree;
@@ -76,7 +71,7 @@
     font-style: normal;
     font-weight: 600;
     line-height: 140%;
-    padding: 22px;
+    padding: 22px 5px;
     text-decoration-line: underline;
   }
   .widget-limited__label-text {
@@ -101,10 +96,17 @@
     width: calc(25% - 16px);
     margin-right: 16px;
   }
-  @media screen and (max-width: 767px) {
-    .widget-limited {
-      padding-top: 50px;
-      padding-bottom: 50px;
+
+  @media screen and (max-width: 768px) {
+    .widget-limited [mobile-free-mode] .swiper:not(.swiper-initialized) .swiper-slide {
+      width: 43%;
+      margin-right: 8px;
+    }
+  }
+
+  @media screen and (max-width: 424px) {
+    .widget-limited .item-title {
+      font-size: 16px;
     }
   }
 </style>
@@ -166,6 +168,12 @@
         "id": "color_scheme",
         "label": "Color Schema",
         "default": "scheme-1"
+      },
+      {
+        "type": "color",
+        "id": "label_bg_color",
+        "label": "Label background color",
+        "default": "#434341"
       }
     ],
     "blocks": [

@@ -1,0 +1,1103 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "widget_breadcrumb_hLDm3K": {
+      "type": "widget-breadcrumb",
+      "name": "Breadcrumbs",
+      "settings": {
+        "text": "Breadcrumbs",
+        "background_color": "#f5f5f5",
+        "margin_inline": 70
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "disabled": true,
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection_banner_gTdtHy": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_CdHcjk": {
+          "type": "heading",
+          "settings": {
+            "heading": "Mattresses",
+            "heading_size": 58,
+            "mobile_heading_size": 46
+          }
+        },
+        "subtitle_QezajN": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "Discover your ideal comfort level and enjoy perfect sleep every night.",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 16,
+            "max_width": 1000,
+            "mobile_max_width": 1000,
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "heading_CdHcjk",
+        "subtitle_QezajN"
+      ],
+      "disabled": true,
+      "name": "New Collection Banner",
+      "settings": {
+        "full_width": true,
+        "image": "shopify://shop_images/bedroom_desktopbanner_2.jpg",
+        "image_mobile": "shopify://shop_images/mattresses_banner_mobile.jpg",
+        "banner_link": "",
+        "pc_height": 465,
+        "mobile_height": 300,
+        "show_overlay": true,
+        "background_color": ""
+      }
+    },
+    "image_banner_no_sapce_rrkT7g": {
+      "type": "image-banner-no-sapce",
+      "name": "Image banner no space",
+      "settings": {
+        "section_width": "w-full",
+        "link": "shopify://collections/tempur-mattresses",
+        "image": "shopify://shop_images/43373-01-TEM_MOR_Furniture_NYE_HP_Banners_2910x750_A_0101.jpg",
+        "image_mobile": "shopify://shop_images/GetAttachmentThumbnail.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "widget_discover_brands_xzQzxy": {
+      "type": "widget-discover-brands",
+      "blocks": {
+        "item_9w6HFN": {
+          "type": "item",
+          "name": "Sleep Mor",
+          "settings": {
+            "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/9_logoSleepMor.png",
+            "url": "shopify://pages/sleepmor"
+          }
+        },
+        "item_HaQqQG": {
+          "type": "item",
+          "name": "Mlily",
+          "settings": {
+            "image": "shopify://shop_images/Mlily_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/9_logoMlily_05b2148a-230a-4c50-8289-54f844b59517.png",
+            "url": "shopify://pages/mlily-mattresses"
+          }
+        },
+        "item_gYUmMD": {
+          "type": "item",
+          "name": "Tempur-Pedic",
+          "settings": {
+            "image": "shopify://shop_images/Tempur_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/9_logoTempur_a89eab8e-fb9e-4134-a8c5-5c1a42fbfb05.png",
+            "url": "shopify://pages/tempur-pedic-mattresses"
+          }
+        },
+        "item_fNtzGg": {
+          "type": "item",
+          "name": "Sealy",
+          "settings": {
+            "image": "shopify://shop_images/Sealy_Homepage_Desktop_d6efdf55-c494-4800-981d-ff4c2c9c1aed.jpg",
+            "brand_logo": "shopify://shop_images/9_logoSealy.png",
+            "url": "shopify://pages/sealy-mattresses"
+          }
+        },
+        "item_H9Rgnh": {
+          "type": "item",
+          "name": "StearnsFoster",
+          "settings": {
+            "image": "shopify://shop_images/StearnsFoster_Homepage_Desktop.jpg",
+            "brand_logo": "shopify://shop_images/stearns_bw_logo.svg",
+            "url": "shopify://pages/stearns-and-foster-mattresses"
+          }
+        },
+        "item_WWgKVm": {
+          "type": "item",
+          "name": "Sherwood",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_27_1.jpg",
+            "brand_logo": "shopify://shop_images/d12b1c_ea5ba1bf51bf42229d3889c024f91d04_mv2.png",
+            "url": "shopify://collections/sherwood-mattresses"
+          }
+        }
+      },
+      "block_order": [
+        "item_9w6HFN",
+        "item_HaQqQG",
+        "item_gYUmMD",
+        "item_fNtzGg",
+        "item_H9Rgnh",
+        "item_WWgKVm"
+      ],
+      "custom_css": [],
+      "name": "Discover Brand",
+      "settings": {
+        "heading": "Shop Mattresses by Brand",
+        "slides_per_view_pc": 4,
+        "heading_size": 30,
+        "alignment": "center"
+      }
+    },
+    "collection_widget_more_explore1_btDyFU": {
+      "type": "collection-widget-more-explore1",
+      "blocks": {
+        "item_4ezdWn": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/beds_c57b210a-9511-4212-9992-3c27380713f2.jpg",
+            "title": "Beds",
+            "url": "shopify://collections/living-room-sofas",
+            "title_font_weight": 600
+          }
+        },
+        "item_VfHKGX": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/nightstands.jpg",
+            "title": "Nightstands & Bedside Tables",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_aiBD3Y": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/dress_mirrors.jpg",
+            "title": "Dressers & Mirrors",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_azganb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/chests.jpg",
+            "title": "Armoires & Chests",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_ExCkiU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/bedsets.jpg",
+            "title": "Beds Sets",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_LkcwMb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/kidsbedroom.jpg",
+            "title": "Kids Bedroom",
+            "url": "",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_4ezdWn",
+        "item_VfHKGX",
+        "item_aiBD3Y",
+        "item_azganb",
+        "item_ExCkiU",
+        "item_LkcwMb"
+      ],
+      "disabled": true,
+      "name": "Shop Your Perfect Bedroom",
+      "settings": {
+        "heading": "Shop Your Perfect Mattress"
+      }
+    },
+    "collection_image_with_text_FzXTbK": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_3qPpYK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shop Our Best Selling Sofas",
+            "heading_size": "h1"
+          }
+        },
+        "text_reJA3m": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The easy-to-clean, ultra-durable fabric designed for long-lasting use. Perfect for family gatherings and effortless clean-up.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_nJGNiK": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop the Best",
+            "button_link": "shopify://collections/2607-living-room",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_3qPpYK",
+        "text_reJA3m",
+        "button_nJGNiK"
+      ],
+      "disabled": true,
+      "name": "CollectionImageWithText",
+      "settings": {
+        "full_width": false,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/Bloom_Rev_Sofa_Chaise_in_Gray_Styled_597975e1-8525-428f-be8b-c92128fcb903.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_bottom",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "collection_category_4EwbFt": {
+      "type": "collection-category",
+      "blocks": {
+        "category_9HzhPT": {
+          "type": "category",
+          "settings": {
+            "title": "Mattresses",
+            "image": "shopify://shop_images/Mlily_12_Inch_Ego_Black_Medium_Mattress_Queen_Angle_mattress.png",
+            "url": "shopify://collections/mattresses"
+          }
+        },
+        "category_GrFyKx": {
+          "type": "category",
+          "settings": {
+            "title": "Adjustable Bases & Foundations",
+            "image": "shopify://shop_images/Vista_Foundation_Bed_in_Charcoal_California_King_Angle_Detail_foundation.png",
+            "url": "shopify://collections/foundations-and-bunkie-boards"
+          }
+        },
+        "category_FQVLab": {
+          "type": "category",
+          "settings": {
+            "title": "Pillows",
+            "image": "shopify://shop_images/Mlily_Gel_Infused_Mmry_Pillow_Angle_pillow.png",
+            "url": "shopify://collections/pillows"
+          }
+        },
+        "category_9L3YDY": {
+          "type": "category",
+          "settings": {
+            "title": "Mattress & Pillow Protectors",
+            "image": "shopify://shop_images/Tempur_Protect_Brz_Protctr_mattress.png",
+            "url": "shopify://collections/mattress-pillow-protectors"
+          }
+        },
+        "category_XhMLUJ": {
+          "type": "category",
+          "settings": {
+            "title": "Duvets & Throws",
+            "image": "shopify://shop_images/catMattresses_Coverlets_mattress.png",
+            "url": "shopify://collections/mattresses-coverlets-duvets-throws"
+          }
+        },
+        "category_xdPzpG": {
+          "type": "category",
+          "settings": {
+            "title": "Sheets & Pillowcases",
+            "image": "shopify://shop_images/SleepMor_Sheets_mattress.png",
+            "url": "shopify://collections/sheets-pillowcases"
+          }
+        }
+      },
+      "block_order": [
+        "category_9HzhPT",
+        "category_GrFyKx",
+        "category_FQVLab",
+        "category_9L3YDY",
+        "category_XhMLUJ",
+        "category_xdPzpG"
+      ],
+      "name": "Collection Category",
+      "settings": {
+        "title": "Shop Your Perfect Bed",
+        "content_align": "left",
+        "mobile_per_slide": 2
+      }
+    },
+    "collection_product_gallery_Ji79GT": {
+      "type": "collection-product-gallery",
+      "name": "Shop Best Sellers",
+      "settings": {
+        "title": "Shop Best Sellers",
+        "show_shop_all": true,
+        "shop_all_url": "shopify://collections/mattresses",
+        "custom_collection": "mattresses-best-sellers"
+      }
+    },
+    "collection_banner_bBhmFC": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_KxQ6U6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Find Your Perfect Comfort",
+            "heading_size": 58,
+            "mobile_heading_size": 46
+          }
+        },
+        "subtitle_Vcmex4": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "Whether you love sinking into softness or need extra support, we have mattresses in every comfort level.",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 16,
+            "max_width": 1000,
+            "mobile_max_width": 1000,
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "heading_KxQ6U6",
+        "subtitle_Vcmex4"
+      ],
+      "name": "New Collection Banner",
+      "settings": {
+        "full_width": false,
+        "image": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
+        "image_mobile": "shopify://shop_images/Asset_2_4x_1_1_ef3240d8-9a48-4179-b53b-d7c7ea712863.png",
+        "banner_link": "",
+        "pc_height": 320,
+        "mobile_height": 540,
+        "show_overlay": false,
+        "background_color": "#35454e"
+      }
+    },
+    "collection_card_cwaPUA": {
+      "type": "collection-card",
+      "blocks": {
+        "card_ecYEax": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/mattress_soft_6.jpg",
+            "title": "SOFT",
+            "description": "Indulge in layers of softness and premium materials for a truly restorative rest."
+          }
+        },
+        "card_9KTnD8": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/matresses_medium_49b0cf96-7338-4beb-88c8-4641da176d0b.jpg",
+            "title": "MEDIUM",
+            "description": "A just-right feel that makes every side of the bed the best side."
+          }
+        },
+        "card_dCmMCe": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/mattresses_firm_1.jpg",
+            "title": "FIRM",
+            "description": "Enjoy the stability and structure of a firm mattress designed to keep you comfortably aligned all night."
+          }
+        }
+      },
+      "block_order": [
+        "card_ecYEax",
+        "card_9KTnD8",
+        "card_dCmMCe"
+      ],
+      "name": "Collection Card",
+      "settings": {}
+    },
+    "collection_column_MqcnBq": {
+      "type": "collection-column",
+      "blocks": {
+        "column_b9ymbF": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Sofas",
+            "url": ""
+          }
+        },
+        "column_tRxUpW": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Recliners",
+            "url": ""
+          }
+        },
+        "column_UrAwXx": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Sectionals",
+            "url": ""
+          }
+        },
+        "column_BMaCPd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Loveseats",
+            "url": ""
+          }
+        },
+        "column_mcarTq": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/2894eb1feefd5fe49acfc01cd8712be383b1d741.png",
+            "title": "Shop All Modulars",
+            "url": "shopify://collections/2607-living-room"
+          }
+        }
+      },
+      "block_order": [
+        "column_b9ymbF",
+        "column_tRxUpW",
+        "column_UrAwXx",
+        "column_BMaCPd",
+        "column_mcarTq"
+      ],
+      "disabled": true,
+      "name": "Collection Column",
+      "settings": {
+        "column_per_row": 4
+      }
+    },
+    "collection_image_with_text_RgLyUQ": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_xdKVJe": {
+          "type": "heading",
+          "settings": {
+            "heading": "Luxurious Leather",
+            "heading_size": "h1"
+          }
+        },
+        "text_eJBbUT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Discover the unmistakable styeand superior durability of leather</p>",
+            "text_style": "body"
+          }
+        },
+        "button_K6LFkQ": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify://collections/2607-living-room",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_xdKVJe",
+        "text_eJBbUT",
+        "button_K6LFkQ"
+      ],
+      "disabled": true,
+      "name": "CollectionImageWithText",
+      "settings": {
+        "full_width": false,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/85e6a97752ec3939c81ba06587a186cf261611e8.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "layout_mobile": "image_bottom",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "collection_banner_UbJzyW": {
+      "type": "collection-banner",
+      "blocks": {
+        "heading_d9jx3T": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Shop by Mattress Size",
+            "heading_size": 42,
+            "mobile_heading_size": 28
+          }
+        },
+        "subtitle_xgNaRH": {
+          "type": "subtitle",
+          "settings": {
+            "subtitle": "Discover the perfect balance of comfort, support, and style for every living space.",
+            "subtitle_size": 20,
+            "mobile_subtitle_size": 18,
+            "max_width": 450,
+            "mobile_max_width": 550,
+            "text_color": "#e5e5e5"
+          }
+        },
+        "button_KqgXwB": {
+          "type": "button",
+          "settings": {
+            "button_text": "",
+            "button_link": "shopify://collections/living-room-recliners"
+          }
+        }
+      },
+      "block_order": [
+        "heading_d9jx3T",
+        "subtitle_xgNaRH",
+        "button_KqgXwB"
+      ],
+      "disabled": true,
+      "name": "New Collection Banner",
+      "settings": {
+        "full_width": false,
+        "image": "shopify://shop_images/MattressBanner_Desktop.jpg",
+        "image_mobile": "shopify://shop_images/Boyington_2_Power_Sofa_in_Black_Styled_Angled_1.jpg",
+        "banner_link": "",
+        "pc_height": 320,
+        "mobile_height": 540,
+        "show_overlay": true,
+        "background_color": "#35454e"
+      }
+    },
+    "collection_column_CdDNQ3": {
+      "type": "collection-column",
+      "blocks": {
+        "column_w3CWec": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/SleepMor_Aura_Hybrid_Firm_Mattress_Twin_mattress.png",
+            "title": "Twin",
+            "url": "shopify://collections"
+          }
+        },
+        "column_JTbiGt": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Sherwood_Arcadia_Jumbo_Pillow_Top_Mattress_Full_Pillow_Top_Angled_mattress.png",
+            "title": "Full",
+            "url": ""
+          }
+        },
+        "column_F67p7f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Mlily_12_Inch_Ego_Black_Medium_Mattress_Queen_Angle_mattress_765f0919-5f73-499c-a62d-9316fcd58928.png",
+            "title": "Queen",
+            "url": ""
+          }
+        },
+        "column_8BEPKj": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/SleepMor_Copper_Infused_Mattress_CA_King_Medium_12_Inch_Angled_mattress.png",
+            "title": "King",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_w3CWec",
+        "column_JTbiGt",
+        "column_F67p7f",
+        "column_8BEPKj"
+      ],
+      "disabled": true,
+      "name": "Bed Size",
+      "settings": {
+        "column_per_row": 4
+      }
+    },
+    "collection_image_with_text_MrpWEz": {
+      "type": "collection-image-with-text",
+      "blocks": {
+        "heading_93DmJr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shop Best Selling Mattresses",
+            "heading_size": "h1"
+          }
+        },
+        "text_zcCQdA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Elevate the coziness of your sanctuary with piecesthat complement your style and enhance your space.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_T6WyA4": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Now",
+            "button_link": "shopify://collections/2607-living-room",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_93DmJr",
+        "text_zcCQdA",
+        "button_T6WyA4"
+      ],
+      "disabled": true,
+      "name": "CollectionImageWithText",
+      "settings": {
+        "full_width": false,
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/MattressBanner_Desktop.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "layout_mobile": "image_bottom",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "collection_small_card_AhTPBK": {
+      "type": "collection-small-card",
+      "blocks": {
+        "small_card_hYLHPn": {
+          "type": "small-card",
+          "settings": {
+            "image": "shopify://shop_images/8bed12eb96e3f60bfd6ef7019665c70b8ff77500.png",
+            "title": "Mattresses Under $300",
+            "url": ""
+          }
+        },
+        "small_card_BzLXpc": {
+          "type": "small-card",
+          "settings": {
+            "image": "shopify://shop_images/56542435cc6a08acef37cc055db15cf1b4535716.png",
+            "title": "Mattresses Under $500",
+            "url": ""
+          }
+        },
+        "small_card_UYRVRy": {
+          "type": "small-card",
+          "settings": {
+            "image": "shopify://shop_images/41a0a7bbeb1a24ab85f21556b6c8e48429d498bc.png",
+            "title": "Mattresses Under $100",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "small_card_hYLHPn",
+        "small_card_BzLXpc",
+        "small_card_UYRVRy"
+      ],
+      "disabled": true,
+      "name": "Collection Small Card",
+      "settings": {}
+    },
+    "image_banner_fJVHKn": {
+      "type": "image-banner",
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Screenshot_2025-10-09_090639.png",
+        "image_overlay_opacity": 0,
+        "image_height": "small",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
+      }
+    },
+    "featured_blog_YjN6eg": {
+      "type": "featured-blog",
+      "disabled": true,
+      "name": "t:sections.featured-blog.presets.name",
+      "settings": {
+        "blog": "better-sleep",
+        "post_limit": 3,
+        "heading": "Read More About Better Sleep",
+        "heading_size": "h1",
+        "columns_desktop": 3,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": true,
+        "show_author": false,
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "widget_limited_sale_4qg3Pd": {
+      "type": "widget-limited-sale",
+      "blocks": {
+        "item_FbjBfC": {
+          "type": "item",
+          "name": "Mattress",
+          "settings": {
+            "image": "shopify://shop_images/Mlily_12_Inch_Ego_Black_Medium_Mattress_Queen_Angle.jpg",
+            "title": "Mlily Ego Black Medium",
+            "url": "shopify://collections/mlily-ego-black-medium-mattresses",
+            "label_text": ""
+          }
+        },
+        "item_PWwW4E": {
+          "type": "item",
+          "name": "Mattress",
+          "settings": {
+            "image": "shopify://shop_images/Mlily_6_inch_Ego_Green_Firm_Mattress_Queen_Angle.jpg",
+            "title": "Mlily Ego Green Firm",
+            "url": "shopify://collections/mlily-ego-green-firm-mattresses",
+            "label_text": ""
+          }
+        },
+        "item_7TYedX": {
+          "type": "item",
+          "name": "Mattress",
+          "settings": {
+            "image": "shopify://shop_images/Mlily_11.5_Inch_Powercool_Medium_Hybrid_Mattress_Queen_Angle.jpg",
+            "title": "Mlily Power Cool Medium Hybrid",
+            "url": "shopify://collections/mlily-powercool-medium-mattresses",
+            "label_text": ""
+          }
+        },
+        "item_eCwt67": {
+          "type": "item",
+          "name": "Mattresses",
+          "settings": {
+            "image": "shopify://shop_images/Mlily_11.5_Inch_Powercool_Firm_Hybrid_Mattress_Queen_Angle.jpg",
+            "title": "Mlily Power Cool Firm Hybrid",
+            "url": "shopify://collections/mlily-powercool-firm-hybrid-mattresses",
+            "label_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_FbjBfC",
+        "item_PWwW4E",
+        "item_7TYedX",
+        "item_eCwt67"
+      ],
+      "disabled": true,
+      "name": "More Options By Room",
+      "settings": {
+        "heading": "Shop By Collection",
+        "color_scheme": "",
+        "label_bg_color": "#434341"
+      }
+    },
+    "widget_more_links_NpcQxt": {
+      "type": "widget-more-links",
+      "blocks": {
+        "item_Wfeith": {
+          "type": "item",
+          "settings": {
+            "text": "Sofas",
+            "url": "shopify://collections/sofas-couches"
+          }
+        },
+        "item_VLjyKi": {
+          "type": "item",
+          "settings": {
+            "text": "Recliners",
+            "url": "shopify://collections/recliners"
+          }
+        },
+        "item_jxkLHE": {
+          "type": "item",
+          "settings": {
+            "text": "Beds",
+            "url": "shopify://collections/beds"
+          }
+        },
+        "item_YbkMU4": {
+          "type": "item",
+          "settings": {
+            "text": "Nightstands",
+            "url": "shopify://collections/nightstands-bedside-tables"
+          }
+        },
+        "item_yyzAD8": {
+          "type": "item",
+          "settings": {
+            "text": "Mattress",
+            "url": "shopify://collections/twin-mattresses"
+          }
+        },
+        "item_gBEATj": {
+          "type": "item",
+          "settings": {
+            "text": "Pillows",
+            "url": "shopify://collections/pillows"
+          }
+        },
+        "item_dpTJcR": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Tables",
+            "url": "shopify://collections/dining-tables"
+          }
+        },
+        "item_Y6rCKY": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Chairs",
+            "url": "shopify://collections/dining-chairs"
+          }
+        },
+        "item_XTQJgF": {
+          "type": "item",
+          "settings": {
+            "text": "Consoles",
+            "url": "shopify://collections/media-consoles-hutches"
+          }
+        },
+        "item_zJxAKB": {
+          "type": "item",
+          "settings": {
+            "text": "Desks",
+            "url": "shopify://collections/desks-chairs-file-cabinets"
+          }
+        },
+        "item_HU3dzJ": {
+          "type": "item",
+          "settings": {
+            "text": "Lamps",
+            "url": "shopify://collections/lamps-lighting"
+          }
+        },
+        "item_x8UnDf": {
+          "type": "item",
+          "settings": {
+            "text": "Rugs",
+            "url": "shopify://collections/accents-rugs"
+          }
+        }
+      },
+      "block_order": [
+        "item_Wfeith",
+        "item_VLjyKi",
+        "item_jxkLHE",
+        "item_YbkMU4",
+        "item_yyzAD8",
+        "item_gBEATj",
+        "item_dpTJcR",
+        "item_Y6rCKY",
+        "item_XTQJgF",
+        "item_zJxAKB",
+        "item_HU3dzJ",
+        "item_x8UnDf"
+      ],
+      "name": "More Links",
+      "settings": {
+        "heading": "More Furniture Links",
+        "button_text": "View More Furniture",
+        "button_url": "shopify://collections/mattresses",
+        "link_position": "bottom"
+      }
+    },
+    "collection_widget_more_explore_BNKreW": {
+      "type": "collection-widget-more-explore",
+      "blocks": {
+        "item_W3cpMA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_4.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_rNPNQW": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a33fe6c6086f31985f5b7075c5d533bdea285ac7.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_mxitLj": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/a8512e129907b296734a1f61c0cdc0b5e6b09389.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_nCcYkp": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/6ce845f734a18803a187f1fb7a681efd101e6787.jpg",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_PUJjMe": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/88d24dabb750af3a0bdd056d5eda31ac9ae87860.png",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        },
+        "item_gt87hB": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.jpg",
+            "title": "",
+            "url": "",
+            "title_font_weight": 600
+          }
+        }
+      },
+      "block_order": [
+        "item_W3cpMA",
+        "item_rNPNQW",
+        "item_mxitLj",
+        "item_nCcYkp",
+        "item_PUJjMe",
+        "item_gt87hB"
+      ],
+      "disabled": true,
+      "name": "CollectionMore Explore",
+      "settings": {
+        "heading": "More Options By Style",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_top_m": 0,
+        "padding_bottom_m": 0
+      }
+    },
+    "widget_content_1_NAMcdk": {
+      "type": "widget-content-1",
+      "name": "Text Collapsible",
+      "settings": {
+        "title": "",
+        "body": "{{ page.content }}"
+      }
+    }
+  },
+  "order": [
+    "widget_breadcrumb_hLDm3K",
+    "banner",
+    "product-grid",
+    "collection_banner_gTdtHy",
+    "image_banner_no_sapce_rrkT7g",
+    "widget_discover_brands_xzQzxy",
+    "collection_widget_more_explore1_btDyFU",
+    "collection_image_with_text_FzXTbK",
+    "collection_category_4EwbFt",
+    "collection_product_gallery_Ji79GT",
+    "collection_banner_bBhmFC",
+    "collection_card_cwaPUA",
+    "collection_column_MqcnBq",
+    "collection_image_with_text_RgLyUQ",
+    "collection_banner_UbJzyW",
+    "collection_column_CdDNQ3",
+    "collection_image_with_text_MrpWEz",
+    "collection_small_card_AhTPBK",
+    "image_banner_fJVHKn",
+    "featured_blog_YjN6eg",
+    "widget_limited_sale_4qg3Pd",
+    "widget_more_links_NpcQxt",
+    "collection_widget_more_explore_BNKreW",
+    "widget_content_1_NAMcdk"
+  ]
+}

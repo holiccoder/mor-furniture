@@ -13,57 +13,77 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
     },
-    "brand_page_banner_94iRHK": {
+    "brand_page_banner_zCQDmi": {
       "type": "brand-page-banner",
+      "disabled": true,
+      "name": "Brand Page Banner",
+      "settings": {
+        "banner_image": "shopify://shop_images/Tempur-Pedic_Banner.png",
+        "banner_link": "shopify://collections/tempur-mattresses",
+        "banner_item-background": "",
+        "banner_item-text-color": ""
+      }
+    },
+    "image_banner_easy_JULjkx": {
+      "type": "image-banner-easy",
+      "disabled": true,
+      "name": "Image banner(easy)",
+      "settings": {
+        "link_to_sub_nav": "TEMPUR Adapt® Collection",
+        "image": "shopify://shop_images/43041-01-TEM_MOR_Furniture_BFE_HP_Banners_1800x750_A_02.jpg",
+        "full_width": false,
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "176074030085cc9721": {
+      "type": "_blocks",
       "blocks": {
-        "banner_item_7qNgjF": {
-          "type": "banner_item",
+        "ai_gen_block_8bf0eee_4t93TV": {
+          "type": "ai_gen_block_8bf0eee",
           "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_3.png",
-            "title": "90-Night Trial",
-            "item_subtitle": "<p>Our risk-free<br/>promise</p>"
-          }
-        },
-        "banner_item_PbjMyA": {
-          "type": "banner_item",
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_2.png",
-            "title": "White Glove Delivery",
-            "item_subtitle": "<p>FREE with select</p><p>mattress purchases</p>"
-          }
-        },
-        "banner_item_FA4MhK": {
-          "type": "banner_item",
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
-            "title": "10-Year Warranty",
-            "item_subtitle": "<p>Sleep worry-free</p><p>for a full decade</p>"
-          }
-        },
-        "banner_item_HWQWn7": {
-          "type": "banner_item",
-          "settings": {
-            "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
-            "title": "0% APR for 36 Months!",
-            "item_subtitle": "<p>Special financing</p><p>offer available</p>"
-          }
+            "banner_image": "shopify://shop_images/Tempur-Pedic_Banner.png",
+            "image_alt_text": "Don't Let Aches and pains ruin a good night.",
+            "image_height": "large",
+            "collection": "tempur-mattresses"
+          },
+          "blocks": {}
         }
       },
       "block_order": [
-        "banner_item_7qNgjF",
-        "banner_item_PbjMyA",
-        "banner_item_FA4MhK",
-        "banner_item_HWQWn7"
+        "ai_gen_block_8bf0eee_4t93TV"
       ],
+      "disabled": true,
+      "settings": {}
+    },
+    "image_banner_no_sapce_cWiApP": {
+      "type": "image-banner-no-sapce",
+      "name": "Image banner no space",
       "settings": {
-        "banner_image": "shopify://shop_images/7.png",
-        "mobile_banner_image": "shopify://shop_images/7.png",
-        "banner_item-background": "#f7f7f7",
-        "banner_item-text-color": ""
+        "section_width": "w-full",
+        "link": "shopify://collections/tempur-mattresses",
+        "image": "shopify://shop_images/43373-01-TEM_MOR_Furniture_NYE_HP_Banners_1800x750_A_01_01.jpg",
+        "image_mobile": "shopify://shop_images/43373-01-TEM_MOR_Furniture_NYE_HP_Banners_1800x750_A_01_01.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "background_opacity": 1,
+        "color_scheme": "",
+        "mobile_text_color": "",
+        "mobile_text_container_color": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true,
+        "mobile_container": true
       }
     },
     "brand_features_YtbpzR": {
@@ -74,31 +94,31 @@
           "settings": {
             "image": "shopify://shop_images/22_2x_57ada19c-2549-4a0d-a7c4-c53a1203ad84.png",
             "title": "DO you experience ACHES & PAINS?",
-            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
+            "description": "<p>Pressure-relieving TEMPUR-Material™ found in every Tempur-Pedic® mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
           }
         },
         "feature_Kz6KJk": {
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/23.png",
-            "title": "DO you experience ACHES & PAINS?",
-            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
+            "title": "Do you or your partner sleep to hot?",
+            "description": "<p>The exclusive cooling technology in TEMPUR-Breeze® mattresses quickly absorbs and dissipates excess body heat to deliver a cool and comfortable sleep experience all night long. </p>"
           }
         },
         "feature_DX6gDP": {
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/24.png",
-            "title": "DO you experience ACHES & PAINS?",
-            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
+            "title": "Does snoring wake you up?",
+            "description": "<p>The TEMPUR-Ergo® Smart adjustable base uses Snore Response™ technology to sense snoring and raise your head to a position that may reduce it** for more restful sleep.</p>"
           }
         },
         "feature_f8wrwe": {
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/25.png",
-            "title": "DO you experience ACHES & PAINS?",
-            "description": "<p>Pressure-relieving TEMPUR-Material found in every Tempur Pedic mattress supports the unique characteristics of your body to help reduce aches and pains for deeply comfortable rest.</p>"
+            "title": "Do you feel too restless to fall asleep?",
+            "description": "<p>The TEMPUR-Ergo ProSmart® adjustable base features the exclusive SoundScape® Mode that helps calm your mind and body so you can drift off to sleep with soothing meditations.</p>"
           }
         }
       },
@@ -109,77 +129,14 @@
         "feature_f8wrwe"
       ],
       "settings": {
-        "heading": "SOLUTIONS FOR YOUR SLEEP PROBLEMS",
+        "card_text_align": "center",
+        "heading": "",
+        "title_font_size": 30,
         "description": "",
-        "text_color": "#1a1b18",
-        "card_background_color": "#f7f7f7",
-        "columns": 4
-      }
-    },
-    "brand_image_with_text_jBxgCN": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_T3iJWB": {
-          "type": "heading",
-          "settings": {
-            "heading": "TEMPUR - ActiveBreeze",
-            "heading_size": "h1"
-          }
-        },
-        "text_qziRL6": {
-          "type": "text",
-          "settings": {
-            "text": "<h2>Delivers a sleep temperature range of </h2><h2>up to 30 degrees.</h2><p><br/>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/><br/></li></ul>",
-            "text_style": "subtitle"
-          }
-        },
-        "button_KYcEBw": {
-          "type": "button",
-          "settings": {
-            "button_label": "Learn more",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        },
-        "button_CwkHX9": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_T3iJWB",
-        "text_qziRL6",
-        "button_KYcEBw",
-        "button_CwkHX9"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/1_2x_1_54dc3fc8-6f13-4960-a570-f704e1738fc5.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
+        "text_color": "#ffffff",
+        "card_background_color": "#f3f3f3",
+        "columns": 4,
+        "card_padding": 20
       }
     },
     "brand_image_with_text_xGhdUq": {
@@ -189,21 +146,23 @@
           "type": "heading",
           "settings": {
             "heading": "Breeze®Collection",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_WAg8kT": {
           "type": "text",
           "settings": {
-            "text": "<h2>Feels up to 10° cooler* all night long.</h2><p></p><p>eaturing our latest cooling technologies, the TEMPUR-Breeze\" collection delivers trulycooler sleep* with our exclusive Pure Cool\" material lthat can help pull heat away fromyour body so you sleep cool all night long.<br/></p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>eMotion Cancellation</strong></li><li><strong>Cooling Technology</strong></li></ul>",
+            "text": "<h2>Discover measurably cooler sleep.*</h2><p>The TEMPUR-Breeze® collection features exclusive cooling technology that quickly absorbs and dissipates excess body heat so you can enjoy cool, comfortable sleep every night.</p><ul><li>All-Night Cooling Technology</li><li>Made with TEMPUR Material™</li><li>Pressure Relief</li><li>Motion Cancellation</li></ul>",
             "text_style": "body"
           }
         },
         "button_zemgcY": {
           "type": "button",
           "settings": {
-            "button_label": "shop now",
-            "button_link": "",
+            "button_label": "Shop Collection",
+            "button_link": "shopify://collections/tempur-breeze®-collection",
             "button_style_secondary": false
           }
         }
@@ -215,9 +174,10 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/3_2x_8e3214bd-ddbb-4ffc-ad6d-8396e10e7b2a.png",
+        "image": "shopify://shop_images/Tempur-Pedic_Mattress_Breeze.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -239,42 +199,165 @@
         "inline_padding_m": false
       }
     },
-    "brand_image_with_text_RMUBRJ": {
+    "brand_image_with_text_k6F8rt": {
       "type": "brand-image-with-text",
       "blocks": {
-        "heading_9UXJHK": {
+        "heading_ABRehJ": {
           "type": "heading",
           "settings": {
             "heading": "Adapt® Collection",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
-        "text_Gw7zAB": {
+        "text_nd7LfC": {
           "type": "text",
           "settings": {
-            "text": "<h2>Tempur-Pedic's most pressure-relieving collection ever.<br/></h2><p>The TEMPUR-Adapt collection features the latest advancements in one-of-a-kind,infinitely adaptable,and body-conforming TEMPUR-Material\"_for exceptional pressure relief to reduce aches and pains and help you get your best night's sleep<br/></p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Motion Cancellation</strong><br/><br/></li></ul>",
+            "text": "<h2>Designed for aches and pain relief.</h2><p>The TEMPUR-Adapt collection features the latest advancements in one-of-a-kind, infinitely adaptable, and body-conforming TEMPUR-Material™- for exceptional pressure relief to reduce aches and pains and get your best night's sleep.<br/></p><ul><li>Made with TEMPUR-Material™</li><li>Pressure Relief</li><li>Motion Cancellation</li></ul>",
             "text_style": "body"
           }
         },
-        "button_NKFGUn": {
+        "button_wBaxfi": {
           "type": "button",
           "settings": {
-            "button_label": "shop now",
-            "button_link": "",
+            "button_label": "Shop Collection",
+            "button_link": "shopify://collections/tempur-adapt®-collection",
             "button_style_secondary": false
           }
         }
       },
       "block_order": [
-        "heading_9UXJHK",
-        "text_Gw7zAB",
-        "button_NKFGUn"
+        "heading_ABRehJ",
+        "text_nd7LfC",
+        "button_wBaxfi"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/2_2x_22648e9c-eb81-4313-b47c-32295765781d.png",
+        "image": "shopify://shop_images/Tempur-Pedic_MattressAdapt.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_WGnXH4": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_AtRNdB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Tempur-Pedic® Power Bases",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
+            "heading_size": "h1"
+          }
+        },
+        "text_CQM8d4": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>A personalized sleep experience. </h2><p>Tempur-Pedic® power bases offer customizable sleep positions with head and foot elevation. Adjust your bed with ease for ultimate comfort.</p><p></p><p></p>",
+            "text_style": "body"
+          }
+        },
+        "button_3KmMiw": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Power Bases",
+            "button_link": "shopify://collections/tempur-breeze®-collection",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_AtRNdB",
+        "text_CQM8d4",
+        "button_3KmMiw"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "brand-page-width",
+        "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Tempur-Pedic_AdjustableFoundation.jpg",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
+    "brand_image_with_text_wHjCMb": {
+      "type": "brand-image-with-text",
+      "blocks": {
+        "heading_gbtWX8": {
+          "type": "heading",
+          "settings": {
+            "heading": "Tempur-Pedic® Pillows",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
+            "heading_size": "h1"
+          }
+        },
+        "text_Rz7C86": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Complete your premium sleep system with new pillows.</h2><p>Premium TEMPUR-Pedic® pillows are made with the same pressure-relieving and cooling materials featured in Tempur-Pedic® mattresses. They are designed to reduce aches and pains and keep you cool for your best night's sleep night after night.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_WQPBKn": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Collection",
+            "button_link": "shopify://collections/tempur-breeze®-collection",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_gbtWX8",
+        "text_Rz7C86",
+        "button_WQPBKn"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom_class": "brand-page-width",
+        "theme_color": "#2b2b2b",
+        "background_color": "rgba(0,0,0,0)",
+        "image": "shopify://shop_images/Tempur-Pedic_Pillows.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -362,6 +445,7 @@
         "product_card_LnALea",
         "product_card_6HjGU7"
       ],
+      "disabled": true,
       "name": "Tempur Product Cards",
       "settings": {
         "title": "Featuring our latest cool",
@@ -373,6 +457,7 @@
     },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
+      "disabled": true,
       "settings": {
         "url": "",
         "image": "shopify://shop_images/5-_2x_3a21ecf1-da9b-4813-81f2-119783ea9e77.png",
@@ -455,58 +540,11 @@
         "card_yXhMrA",
         "button_jcDKP8"
       ],
+      "disabled": true,
       "name": "Tempur-Pedic Difference",
       "settings": {
         "accent_color": "#2f5d8a",
         "button_color": "#0086b2"
-      }
-    },
-    "brand_image_with_text_ywi6MG": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_D9cwCe": {
-          "type": "heading",
-          "settings": {
-            "heading": "WHY TEMPUR-PEDIC®?",
-            "heading_size": "h1"
-          }
-        },
-        "text_n768im": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Crafted to help you achieve the deeply comfortable. Customizable<br/>rest you deserve. Tempur-Pedic is sleep, perfected.</p>",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "heading_D9cwCe",
-        "text_n768im"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/A_woman_in_bed_stretching._2x_8d16eb7f-112b-465f-a199-4b483f6779f6.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 40,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
       }
     },
     "brand_review_slider_7gaFGE": {
@@ -516,20 +554,9 @@
           "type": "review",
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
-            "title": "Amazing",
-            "content": "Our new Temper-Pedic Breeze is hands down, the best mattress l have ever slept in. l have insomnia but have slept every night since the bedarrived!!",
-            "author": "-linsomnia girl",
-            "card_background_color": "#f9f9fa",
-            "text_color": ""
-          }
-        },
-        "review_AyzybC": {
-          "type": "review",
-          "settings": {
-            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
-            "title": "Best mattress i've owned!",
-            "content": "We are so incredibly happy with our purchase! l no longer wake up withneck or back pain anymore.l absolutely love how cool the mattress istoo since l am a hot sleeper.",
-            "author": "-Janccn",
+            "title": "Amazing!",
+            "content": "Our new TemperPedic Breeze is hands down, the best mattress l have ever slept in. l have insomnia but have slept every night since the bed arrived!!!",
+            "author": "-Insomnia girl",
             "card_background_color": "#f9f9fa",
             "text_color": ""
           }
@@ -539,24 +566,28 @@
           "settings": {
             "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
             "title": "Why did l wait so long?",
-            "content": "BEST mattress l ever bouaht! Sleep better than l have in years! Add thiswith the power base's massage feature and I sleep so sound it'sAMAZING! lf it holds up as well as they say it does, this is probably theLAST mattress l will ever buy! THANKS GUYS.",
-            "author": "- Finaly Happy",
+            "content": "BEST mattress l ever bought! Sleep better than l have in years! Add this with the power base's massage feature and I sleep so sound it's AMAZING! If it holds up as well as they say it does, this is probably the LAST mattress l will ever buy! THANKS GUYS.",
+            "author": "- Finally Happy",
             "card_background_color": "#f9f9fa",
             "text_color": ""
           }
         },
-        "heading_t73DwW": {
-          "type": "heading",
+        "review_AyzybC": {
+          "type": "review",
           "settings": {
-            "heading": "95% OF TEMPUR-PEDIC® OWNERS WOULDRECOMMEND THEIR MATTRESS*"
+            "stars": "shopify://shop_images/insMind_Marketing_Elements_2x_b84a1843-a9ad-404f-a507-bbab054cfd51.png",
+            "title": "Best mattress ever",
+            "content": "This mattress changed my life! I'm so thankful! No more back pain or waking up in the middle of the night. Would recommend to everyone!",
+            "author": "-Finally Happy",
+            "card_background_color": "#f9f9fa",
+            "text_color": ""
           }
         }
       },
       "block_order": [
         "review_3qxqCA",
-        "review_AyzybC",
         "review_gtHLac",
-        "heading_t73DwW"
+        "review_AyzybC"
       ],
       "name": "Review Slider",
       "settings": {}
@@ -591,6 +622,7 @@
         "column_pfaCzF",
         "column_NPedXR"
       ],
+      "disabled": true,
       "name": "Tempur Mattress Awards",
       "settings": {
         "heading": "America's #1 Mattress Brand",
@@ -606,11 +638,11 @@
           "settings": {
             "banner": "shopify://shop_images/2x_1fa05566-01de-4a25-a52f-792808a61f52.png",
             "content_position": "left",
-            "banner_title": "You Dream. Together We Give.",
-            "banner_subtitle": "<p>Test a mattress. Get a qift. We'll make a donation. In 2023 alone,<br/>we raised over $1,500,000 for our partner charities.</p>",
+            "banner_title": "Why Tempur-Pedic®?",
+            "banner_subtitle": "<p>Crafted to help you achieve the deeply comfortable. Customizable<br/>rest you deserve. Tempur-Pedic®<br/> is sleep, perfected.</p>",
             "text_color": "#ffffff",
             "banner_button_link": "",
-            "banner_button_text": "FIND A STORE>",
+            "banner_button_text": "",
             "button_text_color": "#ffffff",
             "button_background_color": "#ffffff",
             "is_text_button": true,
@@ -620,104 +652,47 @@
         "description_qG6RGN": {
           "type": "description",
           "settings": {
-            "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.</p>"
-          }
-        },
-        "sleep_solution_nQBnA3": {
-          "type": "sleep_solution",
-          "settings": {
-            "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, Tempur-Pedic® has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.<br/><br/><strong>Show More</strong></p>"
+            "description": "<p>*Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-ProAdapt  models measured over an 8-hour period.**Bed raises once approximately 12 degrees in response to snoring. This may reducesnoring in otherwise healthy individuals who snore due to body positioning.<br/>Copyright 2025 Tempur-Pedic North America LLC. All rights reserved.</p>"
           }
         }
       },
       "block_order": [
         "banner_ceQpca",
-        "description_qG6RGN",
-        "sleep_solution_nQBnA3"
+        "description_qG6RGN"
       ],
       "settings": {}
     },
-    "brand_service_cards_JVDtck": {
-      "type": "brand-service-cards",
-      "blocks": {
-        "service_NNeAc9": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Track_My_Delivery_Icon_2x_59bd3e53-e5b5-43be-a1a8-9c89bae82280.png",
-            "title": "Track My Delivery",
-            "link": ""
-          }
-        },
-        "service_HMTTp4": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Find_a_Store_Icon_2x_252daf27-3515-4d61-8775-0e241f0b1523.png",
-            "title": "Find a Store",
-            "link": ""
-          }
-        },
-        "service_BiiBHC": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Help_Center_Icon_2x_73e42325-7884-4df6-8739-954055ec7268.png",
-            "title": "Help Center",
-            "link": ""
-          }
-        },
-        "service_8bDrjQ": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Financing_Options_Icon_2x_84862c39-6cbf-4b6a-9f2d-afba6df04809.png",
-            "title": "Financing Options",
-            "link": ""
-          }
-        },
-        "service_qYPxJK": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Manage_My_Order_Icon_2x_0e6c67b8-00e7-40bb-bd46-9a6e732d3b5b.png",
-            "title": "Manage My Order",
-            "link": ""
-          }
-        },
-        "service_JyMNkc": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Chat_With_a_Designer_Icon_2x_1acb653e-845e-45e4-bcdd-fbcca92a70ec.png",
-            "title": "Chat With a Designer",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "service_NNeAc9",
-        "service_HMTTp4",
-        "service_BiiBHC",
-        "service_8bDrjQ",
-        "service_qYPxJK",
-        "service_JyMNkc"
-      ],
-      "name": "Service Cards",
+    "widget_collection_banner_Et39DF": {
+      "type": "widget-collection-banner",
+      "name": "Collection Banner",
       "settings": {
-        "background_color": "#fafafa"
+        "title": "",
+        "title_font_size": 40,
+        "description": "",
+        "content_position": "middle",
+        "text_color": "#fffffc",
+        "show_title_wrapper": false
       }
     }
   },
   "order": [
     "main",
-    "brand_page_banner_94iRHK",
+    "brand_page_banner_zCQDmi",
+    "image_banner_easy_JULjkx",
+    "176074030085cc9721",
+    "image_banner_no_sapce_cWiApP",
     "brand_features_YtbpzR",
-    "brand_image_with_text_jBxgCN",
     "brand_image_with_text_xGhdUq",
-    "brand_image_with_text_RMUBRJ",
+    "brand_image_with_text_k6F8rt",
+    "brand_image_with_text_WGnXH4",
+    "brand_image_with_text_wHjCMb",
     "brand_tempur_product_cards_pEr34H",
     "brand_pay_UPiPbk",
     "brand_tempur_mattress_hero_bdekib",
     "brand_tempur_pedic_difference_dLwWTr",
-    "brand_image_with_text_ywi6MG",
     "brand_review_slider_7gaFGE",
     "brand_tempur_mattress_awards_wHNDTW",
     "brand_description_TPQ3Hr",
-    "brand_service_cards_JVDtck"
+    "widget_collection_banner_Et39DF"
   ]
 }

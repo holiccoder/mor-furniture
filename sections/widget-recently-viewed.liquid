@@ -1,0 +1,256 @@
+{% if template.name != 'product' and template.name != 'collection' %}
+  {{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+{% endif %}
+
+<div class="section-{{ section.id }} widget-collection-product recently-viewed-products 
+  {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}
+  {% if section.settings.hide_on_desktop %}hide_on_desktop{% endif %}
+  "
+  style="background-color: {{ section.settings.background_color }}"
+>
+  <div class="page-width">
+    {% if section.settings.heading != blank %}
+      <div class="section-heading">
+        <h2>{{ section.settings.heading }}</h2>
+      </div>
+    {% endif %}
+
+    <recently-viewed-products>
+      <common-swiper class="swiper-father">
+        <script type="application/json" data-swiper-config>
+          {
+            "ResizeObserverSize": true,
+            "breakpoints": {
+              "375": {
+                "slidesPerView": {{ section.settings.mobile_slides }},
+                "spaceBetween": {{ section.settings.mobile_slide_gap }}
+              },
+              "768": {
+                "slidesPerView": {{ section.settings.tablet_slides }},
+                "spaceBetween": {{ section.settings.tablet_slide_gap }}
+              },
+              "1080": {
+                "slidesPerView": {{ section.settings.notebook_slides }},
+                "spaceBetween": {{ section.settings.notebook_slide_gap }}
+              },
+              "1440": {
+                "slidesPerView": {{ section.settings.medium_slides }},
+                "spaceBetween": {{ section.settings.medium_slide_gap }}
+              },
+              "1680": {
+                "slidesPerView": {{ section.settings.desktop_slides }},
+                "spaceBetween": {{ section.settings.desktop_slide_gap }}
+              }
+            },
+            "scrollbar": {
+              "el": ".swiper-scrollbar",
+              "draggable": true
+            }
+          }
+        </script>
+        <template class="recently-viewed--item-template">
+          <div class="swiper-slide">
+            {% assign card_product = collections.all.products.first %}
+            
+            {% if section.settings.product_card_style == 'style1' %}
+              {% render 'more-in-collection-card', product: card_product, open_modal: section.settings.show_quick_view, show_quick_add: section.settings.show_add_to_cart %}
+            {% else %}
+              {% render 'product-card-style2', product: card_product, open_modal: false %}
+            {% endif %}
+          </div>
+        </template>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+              <div class="swiper-slide"></div>
+            {% comment %} copy product item here by js {% endcomment %}
+          </div>
+        </div>
+        <div class="swiper-scrollbar"></div>
+      </common-swiper>
+    </recently-viewed-products>
+
+  </div>
+</div>
+
+<style>
+  @media screen and (min-width: 991px) {
+    .section-{{ section.id }}.hide_on_desktop {
+      display: none;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Recently Viewed",
+  "class": "section collection-product",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "is_mobile_swipe",
+      "label": "Enable Mobile Swipe",
+      "options": [
+        { "value": "true", "label": "Yes" },
+        { "value": "false", "label": "No" }
+      ],
+      "default": "true"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_add_to_cart",
+      "label": "Show add to cart button",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_quick_view",
+      "label": "Show quick view",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "product_card_style",
+      "label": "Product Card Style",
+      "options": [
+        { "value": "style1", "label": "Style 1" },
+        { "value": "style2", "label": "Style 2" }
+      ],
+      "default": "style1"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_on_desktop",
+      "label": "Hide on Desktop",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "transparent"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button Label",
+      "default": "View All"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button URL"
+    },
+    {
+      "type": "range",
+      "id": "desktop_slides",
+      "label": "Desktop Slides",
+      "min": 1,
+      "max": 10,
+      "step": 0.1,
+      "default": 4,
+      "info": "When the screen width is greater than 1680px"
+    },
+    {
+      "type": "range",
+      "id": "desktop_slide_gap",
+      "label": "Desktop Slide Gap",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 5,
+      "unit": "PX",
+      "info": "When the screen width is greater than 1680px"
+    },
+    {
+      "type": "range",
+      "id": "medium_slides",
+      "label": "Medium Slides",
+      "min": 1,
+      "max": 10,
+      "step": 0.1,
+      "default": 4,
+      "info": "When the screen width is greater than 1440px"
+    },
+    {
+      "type": "range",
+      "id": "medium_slide_gap",
+      "label": "Medium Slide Gap",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 5,
+      "unit": "PX",
+      "info": "When the screen width is greater than 1440px"
+    },
+    {
+      "type": "range",
+      "id": "notebook_slides",
+      "label": "Notebook Slides",
+      "min": 1,
+      "max": 10,
+      "step": 0.1,
+      "default": 4,
+      "info": "When the screen width is greater than 1080px"
+    },
+    {
+      "type": "range",
+      "id": "notebook_slide_gap",
+      "label": "Notebook Slide Gap",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 5,
+      "unit": "PX",
+      "info": "When the screen width is greater than 1080px"
+    },
+    {
+      "type": "range",
+      "id": "tablet_slides",
+      "label": "Tablet Slides",
+      "min": 1,
+      "max": 10,
+      "step": 0.1,
+      "default": 4,
+      "info": "When the screen width is greater than 768px"
+    },
+    {
+      "type": "range",
+      "id": "tablet_slide_gap",
+      "label": "Tablet Slide Gap",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 5,
+      "unit": "PX",
+      "info": "When the screen width is greater than 768px"
+    },
+    {
+      "type": "range",
+      "id": "mobile_slides",
+      "label": "Mobile Slides",
+      "min": 1,
+      "max": 3,
+      "step": 0.1,
+      "default": 1.5,
+      "info": "When the screen is below 768px"
+    },
+    {
+      "type": "range",
+      "id": "mobile_slide_gap",
+      "label": "Mobile Slide Gap",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 5,
+      "unit": "PX",
+      "info": "When the screen is below 768px"
+    }
+  ],
+  "presets": [{ "name": "Recently Viewed" }]
+}
+{% endschema %}

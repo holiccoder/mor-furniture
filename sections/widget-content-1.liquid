@@ -1,0 +1,110 @@
+<div class="widget-content">
+  <div class="page-width">
+    <div class="content-wrapper">
+      {% liquid
+        assign split_body = section.settings.body | split: '</p>'
+        if split_body.size > 1
+          assign first_block = split_body[0] | append: '</p>'
+          assign last_content = split_body | slice: 1, split_body.size | join: '</p>' | append: '</p>'
+        else
+          assign first_block = section.settings.body
+          assign last_content = ''
+        endif
+        
+      %}
+      <div class="content-item">
+        <h2 class="content-title">{{ section.settings.title }}</h2>
+        <div class="content-body">{{ first_block }}</div>
+      </div>
+
+      {% if last_content != '' %}
+      <details>
+        <summary>
+          <span class="more-text">Show More</span>
+          <span class="less-text">Show Less</span>
+        </summary>
+          
+        <div class="content-item">
+          <div class="content-body">{{ last_content }}</div>
+        </div>
+      </details>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% stylesheet 'scss' %}
+  .widget-content {
+    margin-bottom: 141px;
+
+    .less-text {
+      display: none;
+    }
+    details[open] .more-text {
+      display: none;
+    }
+    details[open] .less-text {
+      display: inline;
+    }
+    summary {
+      color: #537075;
+      text-decoration: underline;
+      font-size: 16px;
+    }
+    ul {
+      line-height: 1.5em;
+    }
+    .content-item {
+      margin-bottom: 32px;
+    }
+    .content-title {
+      margin-bottom: 16px;
+      color: #434341;
+    }
+    h2 {
+      font-size: 20px;
+      line-height: 1.3;
+      margin: 1rem 0;
+    }
+
+    .content-body {
+      font-size: 14px;
+      line-height: 1.3;
+      color: #434341;
+    }
+    .content-body p {
+      margin: 0;
+      line-height: 1.4em;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .widget-content {
+      .content-wrapper {
+        padding: 0;
+      }
+
+      h2 {
+        font-size: 16px;
+      }
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Text Collapsible",
+  "class": "section",
+  "settings": [{
+    "type": "textarea",
+    "id": "title",
+    "label": "Title"
+  },
+  {
+    "type": "richtext",
+    "id": "body",
+    "label": "Body"
+  }],
+  "presets": [{ "name": "Text Collapsible" }]
+}
+{% endschema %}

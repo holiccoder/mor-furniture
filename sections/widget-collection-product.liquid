@@ -1,22 +1,75 @@
-<div class="widget-collection-product">
-  <div class="collection-page-width">
-    <div class="section-heading">
-      <h2>{{ section.settings.heading | default: section.settings.collection.title }}</h2>
-      {% if section.settings.collection %}
-        <a href="{{ section.settings.collection.url }}" class="view-all">{{ section.settings.button_label }}</a>
-      {% endif %}
-    </div>
-    {% if section.settings.collection != blank and section.settings.collection.products.size > 0 %}
-      <div class="slider">
-        {% for card_product in section.settings.collection.products %}
-          {% render 'more-in-collection-card', product: card_product, open_modal: false %}
-        {% endfor %}
+{{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+<div class="section-{{ section.id }} widget-collection-product 
+  {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}
+  {% if section.settings.hide_on_desktop %}hide_on_desktop{% endif %}
+  "
+  style="background-color: {{ section.settings.background_color }}"
+>
+  <div class="page-width">
+    {% if section.settings.heading != blank %}
+      <div class="section-heading">
+        <h2>{{ section.settings.heading }}</h2>
+        {% if section.settings.collection %}
+          {% comment %} <a href="{{ section.settings.collection.url }}" class="view-all">{{ section.settings.button_label }}</a> {% endcomment %}
+        {% endif %}
       </div>
+    {% endif %}
+    {% if section.settings.collection != blank and section.settings.collection.products.size > 0 %}
+      <common-swiper class="swiper-father">
+        <script type="application/json" data-swiper-config>
+          {
+            "ResizeObserverSize": true,
+            "breakpoints": {
+              "375": {
+                "slidesPerView": {{ section.settings.mobile_slides }},
+                "spaceBetween": {{ section.settings.mobile_slide_gap }}
+              },
+              "768": {
+                "slidesPerView": {{ section.settings.tablet_slides }},
+                "spaceBetween": {{ section.settings.tablet_slide_gap }}
+              },
+              "1080": {
+                "slidesPerView": {{ section.settings.notebook_slides }},
+                "spaceBetween": {{ section.settings.notebook_slide_gap }}
+              },
+              "1440": {
+                "slidesPerView": {{ section.settings.medium_slides }},
+                "spaceBetween": {{ section.settings.medium_slide_gap }}
+              },
+              "1680": {
+                "slidesPerView": {{ section.settings.desktop_slides }},
+                "spaceBetween": {{ section.settings.desktop_slide_gap }}
+              }
+            },
+            "scrollbar": {
+              "el": ".swiper-scrollbar",
+              "draggable": true
+            }
+          }
+        </script>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            {% for card_product in section.settings.collection.products %}
+              <div class="swiper-slide">
+                {% if section.settings.product_card_style == 'style1' %}
+                  {% render 'more-in-collection-card', product: card_product, open_modal: false %}
+                {% else %}
+                  {% render 'product-card-style2', product: card_product, open_modal: false %}
+                {% endif %}
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+        <div class="swiper-scrollbar"></div>
+      </common-swiper>
     {% endif %}
   </div>
 </div>
 
 {% stylesheet %}
+  .collection-product:last-child {
+    margin-bottom: 140px;
+  }
   .widget-collection-product .slider {
     position: relative;
     display: grid;
@@ -29,16 +82,21 @@
     padding-bottom: 3rem;
     overflow-x: auto;
     overflow-y: visible;
-    scrollbar-color: #35454E rgba(var(--color-foreground), 0);
+    scrollbar-color: #35454e #d9d9d9;
     -ms-overflow-style: none;
     scrollbar-width: thin;
   }
-  .widget-collection-product {
-    margin-top: 100px;
-  }
+  
   .widget-collection-product .wishlist-badge {
     top: 6px;
     right: 6px;
+  }
+  .widget-collection-product .swiper:not(.swiper-initialized) .swiper-wrapper {
+    display: flex;
+  }
+  .widget-collection-product .swiper:not(.swiper-initialized) .swiper-slide {
+    width: calc(25% - 16px);
+    margin-right: 16px;
   }
 
   .widget-collection-product .card__badge {
@@ -70,11 +128,8 @@
     border-bottom-color: var(--main-color);
   }
   .widget-collection-product .swiper-slide {
-    padding: 20px;
     box-sizing: border-box;
-  }
-  .widget-collection-product .swiper-slide:hover {
-    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.1);
+    height: auto;
   }
 
   .widget-collection-product .swiper-button-next {
@@ -118,17 +173,29 @@
   }
   .widget-collection-product .swiper-horizontal > .swiper-scrollbar,
   .widget-collection-product .swiper-scrollbar.swiper-scrollbar-horizontal {
-    margin-top: 43px;
+    margin-top: 36px;
   }
   .widget-collection-product .swiper {
     overflow-y: visible;
   }
-  @media screen  and (max-width: 751px) {
+  @media screen and (max-width: 751px) {
     .widget-collection-product quick-view {
       display: none;
     }
     .widget-collection-product .slider {
       grid-auto-columns: calc((100% - 15px) / 4);
+    }
+    .widget-collection-product.mobile-no-swipe .swiper .swiper-wrapper {
+      flex-wrap: wrap !important;
+      justify-content: space-between;
+    }
+    .widget-collection-product.mobile-no-swipe .swiper .swiper-slide {
+      width: calc(50% - 8px) !important;
+      margin-bottom: 16px !important;
+      margin-right: 0 !important;
+    }
+    .widget-collection-product .swiper:not(.swiper-initialized) .swiper-slide {
+      width: 66.66%;
     }
   }
   @media screen and (max-width: 375px) {
@@ -138,10 +205,18 @@
   }
 {% endstylesheet %}
 
+<style>
+  @media screen and (min-width: 991px) {
+    .section-{{ section.id }}.hide_on_desktop {
+      display: none;
+    }
+  }
+</style>
+
 {% schema %}
 {
   "name": "Collection Products",
-  "class": "section",
+  "class": "section collection-product",
   "settings": [
     {
       "type": "text",
@@ -152,6 +227,38 @@
       "type": "collection",
       "id": "collection",
       "label": "Collection"
+    },
+    {
+      "type": "select",
+      "id": "is_mobile_swipe",
+      "label": "Enable Mobile Swipe",
+      "options": [
+        { "value": "true", "label": "Yes" },
+        { "value": "false", "label": "No" }
+      ],
+      "default": "true"
+    },
+    {
+      "type": "select",
+      "id": "product_card_style",
+      "label": "Product Card Style",
+      "options": [
+        { "value": "style1", "label": "Style 1" },
+        { "value": "style2", "label": "Style 2" }
+      ],
+      "default": "style1"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_on_desktop",
+      "label": "Hide on Desktop",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "transparent"
     },
     {
       "type": "text",
@@ -180,8 +287,8 @@
       "label": "Desktop Slide Gap",
       "min": 0,
       "max": 50,
-      "step": 2,
-      "default": 24,
+      "step": 1,
+      "default": 5,
       "unit": "PX",
       "info": "When the screen width is greater than 1680px"
     },
@@ -201,8 +308,8 @@
       "label": "Medium Slide Gap",
       "min": 0,
       "max": 50,
-      "step": 2,
-      "default": 24,
+      "step": 1,
+      "default": 5,
       "unit": "PX",
       "info": "When the screen width is greater than 1440px"
     },
@@ -222,8 +329,8 @@
       "label": "Notebook Slide Gap",
       "min": 0,
       "max": 50,
-      "step": 2,
-      "default": 24,
+      "step": 1,
+      "default": 5,
       "unit": "PX",
       "info": "When the screen width is greater than 1080px"
     },
@@ -243,8 +350,8 @@
       "label": "Tablet Slide Gap",
       "min": 0,
       "max": 50,
-      "step": 2,
-      "default": 24,
+      "step": 1,
+      "default": 5,
       "unit": "PX",
       "info": "When the screen width is greater than 768px"
     },
@@ -264,8 +371,8 @@
       "label": "Mobile Slide Gap",
       "min": 0,
       "max": 50,
-      "step": 2,
-      "default": 24,
+      "step": 1,
+      "default": 5,
       "unit": "PX",
       "info": "When the screen is below 768px"
     }

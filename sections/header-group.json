@@ -14,19 +14,28 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
-        "announcement-bar-0": {
+        "announcement_Y7JWVH": {
           "type": "announcement",
           "settings": {
-            "text": "Shop Black Friday Sales | Up To 50% Off",
-            "link": "shopify://products/bellamy-sleigh-bed-in-light-gray-queen-copy"
+            "text": "Free White Glove Delivery on Orders $999+",
+            "link": "shopify://pages/promotions"
+          }
+        },
+        "announcement-bar-0": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "text": "Order In-Stock Items Before Dec. 18 - Get It Before the Holidays",
+            "link": "shopify://collections/ready-in-stock"
           }
         }
       },
       "block_order": [
+        "announcement_Y7JWVH",
         "announcement-bar-0"
       ],
       "settings": {
-        "auto_rotate": false,
+        "auto_rotate": true,
         "change_slides_speed": 5,
         "color_scheme": "scheme-4",
         "guide_help_link": "shopify://pages/faq",
@@ -48,8 +57,14 @@
           "type": "menu_image",
           "settings": {
             "menu_name": "Living Room",
+<<<<<<< HEAD
             "title": "Hawk Accent Chair Starting At $150",
             "link": "",
+=======
+            "image": "shopify://shop_images/Nav_Images_1_-01.png",
+            "title": "",
+            "link": "shopify://products/carlsbad-sofa-mcarl",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title2": "",
             "link2": "",
             "title3": "",
@@ -59,9 +74,16 @@
         "menu_image_ayDCRm": {
           "type": "menu_image",
           "settings": {
+<<<<<<< HEAD
             "menu_name": "Mattresses",
             "title": "Hawk Accent Chair Starting At $150",
             "link": "",
+=======
+            "menu_name": "Living Room",
+            "image": "shopify://shop_images/Nav_Images_1__Artboard_2_5ef1e325-1f03-41e5-b654-3a0c10692732.png",
+            "title": "",
+            "link": "shopify://products/paige-dual-chaise-sectional-mpagl",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title2": "",
             "link2": "",
             "title3": "",
@@ -71,9 +93,16 @@
         "menu_image_tk9bHV": {
           "type": "menu_image",
           "settings": {
+<<<<<<< HEAD
             "menu_name": "Bedoom",
             "title": "Hawk Accent Chair Starting At $150",
             "link": "",
+=======
+            "menu_name": "Living Room",
+            "image": "shopify://shop_images/d89a6b56-ed2d-4ef3-bc1f-2041d904ff4a.jpg",
+            "title": "",
+            "link": "shopify://products/stratus-5-piece-sectional-kstrs",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title2": "",
             "link2": "",
             "title3": "",
@@ -87,9 +116,18 @@
         "menu_image_tk9bHV"
       ],
       "settings": {
+        "guide_help_link": "shopify://pages/faq",
+        "guide_store_link": "shopify://pages/store-locator",
+        "guide_like_link": "shopify://pages/wishlist",
         "mobile_logo_position": "center",
+<<<<<<< HEAD
         "menu": "main-menu-1",
         "menu_type_desktop": "dropdown",
+=======
+        "menu": "main-menu",
+        "mega_media_type": "list",
+        "menu_type_desktop": "mega",
+>>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
         "sticky_header_type": "none",
         "show_line_separator": true,
         "color_scheme": "scheme-1",
@@ -101,10 +139,93 @@
         "padding_top": 12,
         "padding_bottom": 12
       }
+    },
+    "widget_header_collection_mn9a3R": {
+      "type": "widget-header-collection",
+      "blocks": {
+        "collection_zdcWby": {
+          "type": "collection",
+          "settings": {
+            "collection": "new",
+            "collection_name": "New Arrivals"
+          }
+        },
+        "collection_AxqTQ7": {
+          "type": "collection",
+          "settings": {
+            "collection": "living-room",
+            "collection_name": "Living Room"
+          }
+        },
+        "collection_GC9HKb": {
+          "type": "collection",
+          "settings": {
+            "collection": "bedroom",
+            "collection_name": "Bedroom"
+          }
+        },
+        "collection_g6YCWP": {
+          "type": "collection",
+          "settings": {
+            "collection": "dining-room",
+            "collection_name": "Dining Room"
+          }
+        },
+        "collection_mBwiWT": {
+          "type": "collection",
+          "settings": {
+            "collection": "mattresses",
+            "collection_name": "Mattresses"
+          }
+        },
+        "collection_ambi7Y": {
+          "type": "collection",
+          "settings": {
+            "collection": "office-entertainment",
+            "collection_name": "Office & Entertainment"
+          }
+        },
+        "collection_QgCpcz": {
+          "type": "collection",
+          "settings": {
+            "collection": "accents",
+            "collection_name": "Accents"
+          }
+        },
+        "collection_AwWKkE": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoor",
+            "collection_name": "Outdoor"
+          }
+        },
+        "collection_dQwHXz": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "cabinets",
+            "collection_name": "Cabinets"
+          }
+        }
+      },
+      "block_order": [
+        "collection_zdcWby",
+        "collection_AxqTQ7",
+        "collection_GC9HKb",
+        "collection_g6YCWP",
+        "collection_mBwiWT",
+        "collection_ambi7Y",
+        "collection_QgCpcz",
+        "collection_AwWKkE",
+        "collection_dQwHXz"
+      ],
+      "name": "Header Collection",
+      "settings": {}
     }
   },
   "order": [
     "announcement-bar",
-    "header"
+    "header",
+    "widget_header_collection_mn9a3R"
   ]
 }

@@ -1,5 +1,5 @@
 <div class="widget-content">
-  <div class="collection-page-width">
+  <div class="page-width">
     <div class="content-wrapper">
       {% assign first_block = section.blocks[0] %}
       <div class="content-item">
@@ -41,7 +41,7 @@
       display: inline;
     }
     summary {
-      color: #35454e;
+      color: #537075;
       text-decoration: underline;
       font-size: 16px;
     }
@@ -89,7 +89,11 @@
 {
   "name": "Content",
   "class": "section",
-  "settings": [],
+  "settings": [{
+    "type": "header",
+    "content": "Tips",
+    "info": "You can add up to 2 content blocks. The first block is always visible, while the second block is revealed when the user clicks 'Show More'."
+  }],
   "blocks": [
     {
       "type": "content",

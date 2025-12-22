@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
@@ -22,6 +23,7 @@
       "blocks": {
         "banner_item_7qNgjF": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_3.png",
             "title": "90-Night Trial",
@@ -30,6 +32,7 @@
         },
         "banner_item_PbjMyA": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_2.png",
             "title": "White Glove Delivery",
@@ -38,6 +41,7 @@
         },
         "banner_item_FA4MhK": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
             "title": "10-Year Warranty",
@@ -46,6 +50,7 @@
         },
         "banner_item_HWQWn7": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
             "title": "0% APR for 36 Months!",
@@ -67,31 +72,78 @@
         "banner_item-text-color": ""
       }
     },
+    "image_with_text_9AJEPf": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_gYacFg": {
+          "type": "heading",
+          "settings": {
+            "heading": "Proudly Made in the USA",
+            "heading_size": "h1"
+          }
+        },
+        "text_ehKK93": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We take pride in being a global company, but we’ve invested time and resources to establish a well-rested community in the United States. While our roots are in Asia, our parent company has expanded to develop an extensive manufacturing footprint, including two factories and five warehouses throughout the country.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gYacFg",
+        "text_ehKK93"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "image": "shopify://shop_images/MLILY_Super_Cool_Protector_Crnr1.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_image_position": "stretch",
+        "custom_width": false,
+        "page_width": 1440,
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "inline_padding": false,
+        "padding_top_m": 20,
+        "padding_bottom_m": 20,
+        "inline_padding_m": false
+      }
+    },
     "brand_features_YtbpzR": {
       "type": "brand-features",
       "blocks": {
         "feature_yH7ixD": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/2.png",
-            "title": "SUPPORT",
-            "description": "<p>Crafted with high-guality materials, includingexclusive hybrid and innerspring technologies thatprovide long-lasting stability night after night.</p>"
+            "image": "shopify://shop_images/Mlily_3_Inch_Gel_Infused_5_Zone_Mattress_Cover_Queen_Detail.jpg",
+            "title": "Proprietary Foams & Machinery",
+            "description": "<p>Our team of product designers and engineers use a science-based approach to dream up and build our growing collection of specialized patented foams all produced on our very own machines</p>"
           }
         },
         "feature_yYXjgN": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/1_8c3212ae-7248-413e-a682-87b8fd70583b.png",
-            "title": "PRESSURE RELIEF",
-            "description": "<p>Indulgent memory foam layers adapt to your uniquebody shape for pressure relief where you need it.</p>"
+            "image": "shopify://shop_images/image-4_3.avif",
+            "title": "Quality Control",
+            "description": "<p>Our products, materials and processes are all designed and manufactured solely by MLILY for unparalleled quality control you can trust. Our foams, springs and mattresses undergo thousands of cycles of testing.</p>"
           }
         },
         "feature_8Lw8pB": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/MLily_Global_Partner_of_Manchester_United.png",
-            "title": "COOLING",
-            "description": "<p>Sleep comfortably in any season thanks to additionalcooling technology like improved airflow and cool-to-the-touch covers.</p>"
+            "image": "shopify://shop_images/Mlily_3_Inch_Gel_Infused_Ventilated_Mattress_Topper_Hand_3.jpg",
+            "title": "Certifications",
+            "description": "<p>Our foams are made without ozone depleters and maintain CertiPUR-US Safety Standards of textile articles at all stages of production.</p>"
           }
         }
       },
@@ -101,11 +153,14 @@
         "feature_8Lw8pB"
       ],
       "settings": {
-        "heading": "WELCOME TO SHERWOOD",
-        "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
+        "card_text_align": "center",
+        "heading": "Experience better sleep with MLILY",
+        "title_font_size": 30,
+        "description": "<p>We’re dedicated to providing you with long-lasting, quality products that will give you the best sleep every night of your life.</p>",
         "text_color": "#1a1b18",
         "card_background_color": "#e8eaef",
-        "columns": 3
+        "columns": 3,
+        "card_padding": 20
       }
     },
     "brand_image_with_text_jBxgCN": {
@@ -114,30 +169,24 @@
         "heading_T3iJWB": {
           "type": "heading",
           "settings": {
-            "heading": "Mlily-Fusion Luxe",
+            "heading": "Midnight Ice",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_qziRL6": {
           "type": "text",
           "settings": {
-            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.</h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/></li></ul>",
+            "text": "<p>The Midnight ICE line is an improved version of the Midnight mattress. It keeps all the benefits of the original while adding new features for a luxurious sleeping experience. This model has a cooling fabric and a top layer of Copper Gel AeroFusion® Memory Foam coated with ActiveTemp™ PCM. This upgrade provides a refreshing coolness upon contact, helping to maintain an ideal sleep temperature throughout the night and to avoid overheating.</p>",
             "text_style": "body"
-          }
-        },
-        "button_KYcEBw": {
-          "type": "button",
-          "settings": {
-            "button_label": "learn more",
-            "button_link": "",
-            "button_style_secondary": false
           }
         },
         "button_DAMgPm": {
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://collections/midnight-ice-mattresses",
             "button_style_secondary": false
           }
         }
@@ -145,14 +194,14 @@
       "block_order": [
         "heading_T3iJWB",
         "text_qziRL6",
-        "button_KYcEBw",
         "button_DAMgPm"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/45.png",
+        "image": "shopify://shop_images/Midnght_Ice_3_Plush_Angle.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -180,14 +229,16 @@
         "heading_arFmMJ": {
           "type": "heading",
           "settings": {
-            "heading": "Fusion Supreme",
+            "heading": "Wellflex Ice",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_WAg8kT": {
           "type": "text",
           "settings": {
-            "text": "<h2>Feels up to 10° cooler* all night long.<br/></h2><p>eaturing our latest cooling technologies, the TEMPUR-Breeze\" collection delivers trulycooler sleep* with our exclusive Pure Cool\" material lthat can help pull heat away fromyour body so you sleep cool all night long.<br/></p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>eMotion Cancellation</strong></li><li><strong>Cooling Technology<br/></strong><br/></li></ul>",
+            "text": "<p>The WellFlex ICE combines the gel-infused memory foam layers from the traditional WellFlex, but adds an additional 2” of foam including our Gel AeroFusion® Memory Foam with ActiveTemp™ PCM for even more enhanced cooling. Combined with our cooling fabric cover made from organic and recycled materials, the WellFlex ICE keeps you cool and comfortable while focusing on sustainability.</p>",
             "text_style": "body"
           }
         },
@@ -195,7 +246,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://collections/mlily-wellflex-mattresses",
             "button_style_secondary": false
           }
         }
@@ -207,9 +258,10 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/595.png",
+        "image": "shopify://shop_images/Wellflex_Ice_Plush_Angle.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -237,14 +289,16 @@
         "heading_9UXJHK": {
           "type": "heading",
           "settings": {
-            "heading": "Mlily onyx-firm",
+            "heading": "Powercool Sleep Systtem",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_Gw7zAB": {
           "type": "text",
           "settings": {
-            "text": "<h2>Tempur-Pedic's most pressure-relieving collection ever.<br/></h2><p>The TEMPUR-Adapt collection features the latest advancements in one-of-a-kind,infinitely adaptable,and body-conforming TEMPUR-Material\"_for exceptional pressure relief to reduce aches and pains and help you get your best night's sleep<br/></p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Motion Cancellation</strong><br/><br/><br/></li></ul>",
+            "text": "<p>We’ve renovated the traditional sleep system so that you can enjoy a cool, luxurious sleep all night long. Our hybrid sleep system combines the best of today’s newest foam innovations with the strength of MLILY’s exclusive mattress coils.</p>",
             "text_style": "body"
           }
         },
@@ -252,7 +306,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://collections/mlily-powercool-mattresses",
             "button_style_secondary": false
           }
         }
@@ -264,9 +318,10 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/596.png",
+        "image": "shopify://shop_images/PowerCool_Medium_Mattress_Angle3.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -290,10 +345,61 @@
     },
     "brand_pay_UPiPbk": {
       "type": "brand-pay",
+      "disabled": true,
       "settings": {
         "url": "",
         "image": "shopify://shop_images/4-_2x_3b914504-3af1-4c37-a569-41ee7aaa98fb.png",
         "mobile_image": "shopify://shop_images/4-_2x_3b914504-3af1-4c37-a569-41ee7aaa98fb.png"
+      }
+    },
+    "brand_mlily_product_cards_8pWNEf": {
+      "type": "brand-mlily-product-cards",
+      "blocks": {
+        "product_card_kVpzew": {
+          "type": "product_card",
+          "settings": {
+            "product": "mlily-11-5-inch-powercool-firm-hybrid-adjustable-foundation-mpowa",
+            "product_image": "shopify://shop_images/MLILY_Adj_Base.png",
+            "status": "MLILY",
+            "product_title": "Adjustable Foundations",
+            "product_subtitle": "<p>Position yourself for optimal sleep at the touch of a button.</p>",
+            "button_text": "shop now"
+          }
+        },
+        "product_card_xX3dpq": {
+          "type": "product_card",
+          "settings": {
+            "product": "mlily-super-cooling-mattress-protector-mscpb",
+            "product_image": "shopify://shop_images/Sheets_Bundle_2x_24aba5c2-e26e-48d5-be65-0548d102b74c.png",
+            "status": "MLILY",
+            "product_title": "Mattress Protectors",
+            "product_subtitle": "<p>Protect your mattress from all of life's messes</p>",
+            "button_text": "shop now"
+          }
+        },
+        "product_card_nncVWW": {
+          "type": "product_card",
+          "settings": {
+            "product": "mlily-gel-memory-foam-contour-pillow-mconp",
+            "product_image": "shopify://shop_images/5c1c18adb65c7850c0e95c123d529df6.png",
+            "status": "MLILY",
+            "product_title": "Pillows",
+            "product_subtitle": "<p>Sweet Dreams in the making</p>",
+            "button_text": "shop now"
+          }
+        }
+      },
+      "block_order": [
+        "product_card_kVpzew",
+        "product_card_xX3dpq",
+        "product_card_nncVWW"
+      ],
+      "name": "Mlily Product Cards",
+      "settings": {
+        "title": "Discover our Sleep Products",
+        "sub_title": "Experience better sleep with MLILY",
+        "background_image": "shopify://shop_images/4_2x_a2fc5ed2-88ff-48bc-877f-a4f20099fa88.png",
+        "button_background": "#0066cc"
       }
     },
     "brand_image_with_text_tHja7e": {
@@ -302,30 +408,24 @@
         "heading_MPe6Eh": {
           "type": "heading",
           "settings": {
-            "heading": "TEMPUR - ActiveBreeze",
+            "heading": "MLILY Adjustable Foundation",
+            "heading_family": "",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_XMgmz3": {
           "type": "text",
           "settings": {
-            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.</h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.<br/></p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/></li></ul>",
+            "text": "<p>Set yourself up for sleep success when you start with a great foundation for your mattress. The Mlily Adjustable Foundation is operated by wireless remote. The power to adjust your bed is at your fingertips. Elevate your head or feet at the touch of a button and create the sleep position that works for you. Good sleep is important.<br/><br/>With four settings pre-programmed and space to save two more, you can be sure to find the most comfortable setting for you in a flash. Say goodbye to discomfort and trouble sleeping when you have the right foundation. It’s better to seize the day when you wake up already rested and feeling restored. Rise and shine!<br/><br/>Product Details:<br/>• Stay at the right height with 4 in 1 adjustable legs<br/>• Single-touch reset button gets you back to where you want to be<br/>• Remote lock feature keeps accidental adjustments away<br/>• Head and foot adjust simultaneously</p>",
             "text_style": "body"
-          }
-        },
-        "button_w3h8mH": {
-          "type": "button",
-          "settings": {
-            "button_label": "learn more",
-            "button_link": "",
-            "button_style_secondary": false
           }
         },
         "button_MnX8iP": {
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://collections/mlily-adjustable-foundations",
             "button_style_secondary": false
           }
         }
@@ -333,19 +433,19 @@
       "block_order": [
         "heading_MPe6Eh",
         "text_XMgmz3",
-        "button_w3h8mH",
         "button_MnX8iP"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/MS300_Adjustable_Mattress_Base_Customizable_MassageSleep_Modes.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
+        "image": "shopify://shop_images/Mlily_NL400F_Adjustable_Foundation_Full_Angled_Open.jpg",
+        "height": "medium",
+        "desktop_image_width": "large",
         "layout": "image_first",
         "image_behavior": "none",
-        "content_layout": "no-overlap",
+        "content_layout": "overlap",
         "desktop_content_position": "middle",
         "desktop_image_position": "stretch",
         "custom_width": false,
@@ -360,198 +460,6 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_rRDrTh": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_GTxLaf": {
-          "type": "heading",
-          "settings": {
-            "heading": "Breeze®Collection",
-            "heading_size": "h1"
-          }
-        },
-        "text_ihM4e4": {
-          "type": "text",
-          "settings": {
-            "text": "<h2>Feels up to 10° cooler* all night long.</h2><p>eaturing our latest cooling technologies, the TEMPUR-Breeze\" collection delivers trulycooler sleep* with our exclusive Pure Cool\" material lthat can help pull heat away fromyour body so you sleep cool all night long.</p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>eMotion Cancellation</strong></li><li><strong>Cooling Technology</strong></li></ul>",
-            "text_style": "body"
-          }
-        },
-        "button_wKkKyc": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_GTxLaf",
-        "text_ihM4e4",
-        "button_wKkKyc"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "theme_color": "#004194",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/MS200_Adjustable_Mattress_Base_by_MLILIYWireless_Remote_Mlilyus.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_fUR67W": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_nqQkCE": {
-          "type": "heading",
-          "settings": {
-            "heading": "Adapt® Collection",
-            "heading_size": "h1"
-          }
-        },
-        "text_n3Py6q": {
-          "type": "text",
-          "settings": {
-            "text": "<h2>Tempur-Pedic's most pressure-relieving collection ever.</h2><p>The TEMPUR-Adapt collection features the latest advancements in one-of-a-kind,infinitely adaptable,and body-conforming TEMPUR-Material\"_for exceptional pressure relief to reduce aches and pains and help you get your best night's sleep</p><ul><li><strong>Made with TEMPUR-Materia!\"</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Motion Cancellation</strong></li></ul>",
-            "text_style": "body"
-          }
-        },
-        "button_PYiPGF": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_nqQkCE",
-        "text_n3Py6q",
-        "button_PYiPGF"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "theme_color": "#004194",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/MS300_Adjustable_Mattress_Base_Customizable_MassageSleep_Modes.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_mlily_product_cards_8pWNEf": {
-      "type": "brand-mlily-product-cards",
-      "blocks": {
-        "product_card_xX3dpq": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "product_image": "shopify://shop_images/Sheets_Bundle_2x_24aba5c2-e26e-48d5-be65-0548d102b74c.png",
-            "status": "Ends Tomorrow",
-            "product_title": "Sheet Sets",
-            "product_subtitle": "<p>Previous Generation TEMPUR-Adapt\" Closeouts</p>",
-            "button_text": "shop now"
-          }
-        },
-        "product_card_kVpzew": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "product_image": "shopify://shop_images/Bundle_And_Save_300_accessories_sheets_and_pillows_2x_d45ecbb6-a8dc-488f-9d36-38387db0b6c4.png",
-            "status": "Ends Tomorrow",
-            "product_title": "Adjustable Mattress Base",
-            "product_subtitle": "<p>Previous Generation TEMPUR-Adapt® Closeouts</p>",
-            "button_text": "shop now"
-          }
-        },
-        "product_card_nncVWW": {
-          "type": "product_card",
-          "settings": {
-            "product": "",
-            "product_image": "shopify://shop_images/5c1c18adb65c7850c0e95c123d529df6.png",
-            "status": "Ends Tomorrow",
-            "product_title": "Pillows",
-            "product_subtitle": "<p>Previous Generation TEMPUR-Adapt\" Closeouts</p>",
-            "button_text": "shop now"
-          }
-        }
-      },
-      "block_order": [
-        "product_card_xX3dpq",
-        "product_card_kVpzew",
-        "product_card_nncVWW"
-      ],
-      "name": "Mlily Product Cards",
-      "settings": {
-        "title": "Featuring our latest cool",
-        "sub_title": "Featuring our latest cool",
-        "background_image": "shopify://shop_images/4_2x_a2fc5ed2-88ff-48bc-877f-a4f20099fa88.png",
-        "button_background": "#0066cc"
-      }
-    },
-    "brand_mlily_video_kHgpcj": {
-      "type": "brand-mlily-video",
-      "blocks": {
-        "video_93w96c": {
-          "type": "video",
-          "settings": {
-            "cover_image": "shopify://shop_images/540_7df5ea1d-bc97-464b-95e5-0379cecf45eb.png",
-            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
-          }
-        },
-        "video_QTUjKH": {
-          "type": "video",
-          "settings": {
-            "cover_image": "shopify://shop_images/540.png",
-            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
-          }
-        }
-      },
-      "block_order": [
-        "video_93w96c",
-        "video_QTUjKH"
-      ],
-      "name": "Brand Mlily Video",
-      "settings": {
-        "title": "WHAT OUR CUSTOMMERS FROM AROUND THE WORLD SAYABOUT SLEEPING ON PREASSURE RELIEVING MATTRESS",
-        "subtitle": "We are a best-selling sleep brand in 73 countries, including the USA, Great Britain and Japan"
       }
     },
     "brand_mlily_question_fpaNJP": {
@@ -561,40 +469,40 @@
           "type": "question",
           "settings": {
             "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
-            "title": "Power Base- Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+            "title": "Pain Relief",
+            "answer": "<p>Customized positions can reduce pressure on the spine, hips, and joints, which helps alleviate back pain, arthritis pain, and other chronic aches.</p>"
           }
         },
         "question_ALfHPY": {
           "type": "question",
           "settings": {
             "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
-            "title": "Flat Foundation-Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+            "title": "Improved Breathing",
+            "answer": "<p>Elevating the head can open airways, which may help reduce snoring, alleviate symptoms of sleep apnea, and relieve pressure from allergies and asthma.</p>"
           }
         },
         "question_wE4djt": {
           "type": "question",
           "settings": {
             "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
-            "title": "Platform Bed- Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+            "title": "Bettter Circulation",
+            "answer": "<p>Lifting the legs can improve blood flow and reduce swelling in the legs and feet.</p>"
           }
         },
         "question_aAn8cd": {
           "type": "question",
           "settings": {
-            "question_icon": "shopify://shop_images/2x_c63abb4d-663d-4aa5-bb84-bcd2b2952630.png",
-            "title": "Platform Bed- Compatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+            "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
+            "title": "Digestive Health",
+            "answer": "<p>Keeping the upper body elevated can help with digestion and reduce symptoms of acid reflux and heartburn.</p>"
           }
         },
         "question_3Dhixq": {
           "type": "question",
           "settings": {
-            "question_icon": "shopify://shop_images/2x_c63abb4d-663d-4aa5-bb84-bcd2b2952630.png",
-            "title": "The Floor - incompatible",
-            "answer": "<p>An adjustable power base allows you to personalize your experience with nearly unlimited head and foot positions.<br/><br/>Shop Power Bases</p>"
+            "question_icon": "shopify://shop_images/2x_927e446c-03c3-4de8-a363-11e64f8dcd1a.png",
+            "title": "Reduced Insomnia",
+            "answer": "<p>Finding a more comfortable position can lead to a more restful night's sleep and help combat insomnia.</p>"
           }
         }
       },
@@ -607,20 +515,20 @@
       ],
       "name": "Brand Mlily Question",
       "settings": {
-        "title": "What's Compatible?",
-        "subtitle": "<p>Tempur-Pedic mattresses need a solid, elevated surface to deliver<br/>your best sleep ever.</p>",
-        "description": "<p>Additional Questions? <a href=\"/pages/find-store\" title=\"Furniture & Mattress Store Near Me\">Please Visit Our Help Center</a></p>",
-        "image": "shopify://shop_images/MS200_Adjustable_Mattress_Base_by_MLILIYWireless_Remote_Mlilyus.png"
+        "title": "You deserve the best!!!",
+        "subtitle": "<p>Adjustable bed frames offer health and lifestyle benefits by allowing you to customize your sleep position to get the BEST sleep ever!</p>",
+        "description": "",
+        "image": "shopify://shop_images/MS200-Adjustable-Base1029x690-5-1-2048x1373.webp"
       }
     },
     "brand_mlily_reviews_WFtWrh": {
       "type": "brand-mlily-reviews",
       "name": "MLily Reviews",
       "settings": {
-        "brand_name": "TEMPUR-LUXEADAPT",
-        "title": "All-Night Comfort. All-Night Relief",
-        "quote": "After sleeping on my mattress for a few months, I can confidently say that it has made a significant difference in my comfort and quality of sleep. I no longer wake up with pain, which has been a substantial improvement in my overall quality of life.",
-        "author": "The Dane, Alabama",
+        "brand_name": "MLILY USA",
+        "title": "I love my MLILY adjustable frame and mattress",
+        "quote": "I love my MLILY adjustable frame and mattress. I used to wake up with back pain, and with the adjustable base, I am able to relieve the pressure on my back and I no longer wake up with those back pains. The app is very easy to uses as well, which is a plus. I would highly recommend MLILY is you are looking for something new.",
+        "author": "Joel",
         "stars_image": "shopify://shop_images/Sealy_Review_Stars_Light_Blue_2x_1.png"
       }
     },
@@ -638,6 +546,8 @@
           "type": "heading",
           "settings": {
             "heading": "Why MLlLY Delivers Superior Sleep",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
@@ -652,7 +562,7 @@
           "type": "button",
           "settings": {
             "button_label": "learn more",
-            "button_link": "",
+            "button_link": "https://mlilyusa.com/pages/about-us",
             "button_style_secondary": false
           }
         }
@@ -665,6 +575,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#004194",
         "background_color": "rgba(0,0,0,0)",
         "image": "shopify://shop_images/20241218173747_2x_1.png",
@@ -695,8 +606,8 @@
         "full_width_button_Rh7ABV": {
           "type": "full_width_button",
           "settings": {
-            "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
-            "button_link": "",
+            "content": "SHOP ALL MLILY MATTRESSES >>",
+            "button_link": "shopify://collections/mlily-mattresses",
             "background_color": "#004194",
             "text_color": "#ffffff"
           }
@@ -704,106 +615,31 @@
         "description_qG6RGN": {
           "type": "description",
           "settings": {
-            "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.</p>"
-          }
-        },
-        "sleep_solution_nQBnA3": {
-          "type": "sleep_solution",
-          "settings": {
-            "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, Tempur-Pedic® has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.<br/><br/><strong>Show More</strong></p>"
+            "description": ""
           }
         }
       },
       "block_order": [
         "full_width_button_Rh7ABV",
-        "description_qG6RGN",
-        "sleep_solution_nQBnA3"
+        "description_qG6RGN"
       ],
       "settings": {}
-    },
-    "brand_service_cards_JVDtck": {
-      "type": "brand-service-cards",
-      "blocks": {
-        "service_NNeAc9": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Track_My_Delivery_Icon_2x_59bd3e53-e5b5-43be-a1a8-9c89bae82280.png",
-            "title": "Track My Delivery",
-            "link": ""
-          }
-        },
-        "service_HMTTp4": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Find_a_Store_Icon_2x_252daf27-3515-4d61-8775-0e241f0b1523.png",
-            "title": "Find a Store",
-            "link": ""
-          }
-        },
-        "service_BiiBHC": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Help_Center_Icon_2x_73e42325-7884-4df6-8739-954055ec7268.png",
-            "title": "Help Center",
-            "link": ""
-          }
-        },
-        "service_8bDrjQ": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Financing_Options_Icon_2x_84862c39-6cbf-4b6a-9f2d-afba6df04809.png",
-            "title": "Financing Options",
-            "link": ""
-          }
-        },
-        "service_qYPxJK": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Manage_My_Order_Icon_2x_0e6c67b8-00e7-40bb-bd46-9a6e732d3b5b.png",
-            "title": "Manage My Order",
-            "link": ""
-          }
-        },
-        "service_JyMNkc": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Chat_With_a_Designer_Icon_2x_1acb653e-845e-45e4-bcdd-fbcca92a70ec.png",
-            "title": "Chat With a Designer",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "service_NNeAc9",
-        "service_HMTTp4",
-        "service_BiiBHC",
-        "service_8bDrjQ",
-        "service_qYPxJK",
-        "service_JyMNkc"
-      ],
-      "name": "Service Cards",
-      "settings": {
-        "background_color": "#fafafa"
-      }
     }
   },
   "order": [
     "main",
     "brand_page_banner_94iRHK",
+    "image_with_text_9AJEPf",
     "brand_features_YtbpzR",
     "brand_image_with_text_jBxgCN",
     "brand_image_with_text_xGhdUq",
     "brand_image_with_text_RMUBRJ",
     "brand_pay_UPiPbk",
-    "brand_image_with_text_tHja7e",
-    "brand_image_with_text_rRDrTh",
-    "brand_image_with_text_fUR67W",
     "brand_mlily_product_cards_8pWNEf",
-    "brand_mlily_video_kHgpcj",
+    "brand_image_with_text_tHja7e",
     "brand_mlily_question_fpaNJP",
     "brand_mlily_reviews_WFtWrh",
     "brand_image_with_text_ywi6MG",
-    "brand_description_TPQ3Hr",
-    "brand_service_cards_JVDtck"
+    "brand_description_TPQ3Hr"
   ]
 }

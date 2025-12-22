@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
@@ -22,6 +23,7 @@
       "blocks": {
         "banner_item_7qNgjF": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_3.png",
             "title": "90-Night Trial",
@@ -30,6 +32,7 @@
         },
         "banner_item_PbjMyA": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_2.png",
             "title": "Free Delivery",
@@ -38,6 +41,7 @@
         },
         "banner_item_FA4MhK": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_1.png",
             "title": "10-Year Warranty",
@@ -46,6 +50,7 @@
         },
         "banner_item_HWQWn7": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "item_icon": "shopify://shop_images/Tempur-Pedic_Official_Website_Shop_Tempur-Pedic_Mattresses_Beds_2x_82c92f17-781a-4b06-abdf-5ac17d01e6a1.png",
             "title": "America's #1 Mattress Brand*",
@@ -60,8 +65,10 @@
         "banner_item_HWQWn7"
       ],
       "settings": {
-        "banner_image": "shopify://shop_images/SHERWOOD_HERO_2_2x_6bea3c32-078d-401c-84cf-fb7a996f62ef.png",
-        "mobile_banner_image": "shopify://shop_images/Decorilla_online_interior_design_services_2x_cd45660e-259f-4144-a50a-ed000cd11f3f.png",
+        "brand_logo_image": "shopify://shop_images/d12b1c_ea5ba1bf51bf42229d3889c024f91d04_mv2.png",
+        "banner_image": "shopify://shop_images/Sherwood_Bedding.png",
+        "mobile_banner_image": "shopify://shop_images/Sherwood_Bedding.png",
+        "banner_link": "shopify://collections/sherwood-mattresses",
         "banner_item-background": "",
         "banner_item-text-color": ""
       }
@@ -100,11 +107,14 @@
         "feature_8Lw8pB"
       ],
       "settings": {
-        "heading": "Welcome to Sherwoodbedding",
+        "card_text_align": "center",
+        "heading": "Welcome to Sherwood Bedding",
+        "title_font_size": 30,
         "description": "<p>One of the fastest growing bedding manufacturers in the United States</p>",
         "text_color": "#1a1b18",
         "card_background_color": "#f7f7f7",
-        "columns": 3
+        "columns": 3,
+        "card_padding": 20
       }
     },
     "brand_image_with_text_qjikeL": {
@@ -113,14 +123,16 @@
         "heading_xhVAWN": {
           "type": "heading",
           "settings": {
-            "heading": "STUDIO",
+            "heading": "Quantum Edge",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_b9qVFV": {
           "type": "text",
           "settings": {
-            "text": "<p>A perfect introduction into comfort, the Studio Collection features quality youcan see and feel with high-quality materials like supportive innersprings, silkysoft covers, and comfortable, plush memory foam.</p>",
+            "text": "<p>The Sherwood Quantum Edge Lux Firm Mattress, Queen is the pinnacle of sophistication and support, crafted to provide a luxurious and revitalizing night’s sleep. This mattress blends opulence with cutting-edge technology to offer an optimal mix of firm support and comfort. Designed to be compatible with adjustable foundations, it allows you to personalize your sleep position for ultimate relaxation. Measuring 80 inches in length and standing at a height of 11.5 inches, it provides ample space for an uninterrupted, rejuvenating rest.</p>",
             "text_style": "body"
           }
         },
@@ -128,7 +140,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://collections/sherwood-quantum",
             "button_style_secondary": false
           }
         },
@@ -141,7 +153,7 @@
         "sub_title_cXRCkh": {
           "type": "sub_title",
           "settings": {
-            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.</p>"
+            "sub_title": "<p>Enhance your indulgent Sherwood Bedding mattress with a base best crafted to fit the way you want to sleep.</p>"
           }
         }
       },
@@ -154,9 +166,10 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/d12b1c_5628d0a854cb4fe19b36050e57648625_mv2_2x_1870deec-d1ce-4ee4-98c5-65edf779ad2b.png",
+        "image": "shopify://shop_images/SHERWOOD_QUANTUM_EDGE_PLUSH_MATTRESS_Styled.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -184,14 +197,16 @@
         "heading_C4zjMw": {
           "type": "heading",
           "settings": {
-            "heading": "RESERVE",
+            "heading": "Natural Brilliance",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_VwGgN3": {
           "type": "text",
           "settings": {
-            "text": "<p>The Reserve Collection is our highest expression of quality with the mostcomfortable mattresses we've ever made. Each Reserve mattress ismeticulously designed with our finest materials to deliver one-of-a-kindcomfort.</p>",
+            "text": "<p>Crafted with premium latex and a soft pillow top, the Sherwood Natural Brilliance Soft Pillow Top Mattress, Queen offers a balanced feel that’s both gently supportive and comfortably plush. Whether you're winding down after a busy day or enjoying a lazy weekend morning, its medium-firm to medium-soft comfort level cradles your body while maintaining proper alignment. Ideal for couples or solo sleepers who love a spacious bed, this Queen mattress is built to last and promote deep, uninterrupted sleep.</p>",
             "text_style": "body"
           }
         },
@@ -199,7 +214,7 @@
           "type": "button",
           "settings": {
             "button_label": "shop now",
-            "button_link": "",
+            "button_link": "shopify://collections/sherwood-natural-brilliance",
             "button_style_secondary": false
           }
         }
@@ -211,9 +226,10 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/d12b1c_0816deeb33194bfa9d9868a3cf00ed7c_mv2_2x_064d9c98-8f45-449d-b012-5803b66f3e3d.png",
+        "image": "shopify://shop_images/Natural_Brillance_Medium_Q_Styled.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -233,128 +249,6 @@
         "padding_top_m": 20,
         "padding_bottom_m": 20,
         "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_JRdYwY": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_J4NgCH": {
-          "type": "heading",
-          "settings": {
-            "heading": "LUX ESTATE",
-            "heading_size": "h1"
-          }
-        },
-        "text_GE4XmL": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Every mattress in the Lux Estate Collection provides an elevated level ofsupport by combining our exclusive TEMPUR-indulge\" Memory Foam andIntelliCoile innersprings to provide supportive pressure relief night after night.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_zUJnTH": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_J4NgCH",
-        "text_GE4XmL",
-        "button_zUJnTH"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/21_2x_10c4cbf5-43b2-4dbd-be89-a4496d8f78fb.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_image_with_text_hC9UNj": {
-      "type": "brand-image-with-text",
-      "blocks": {
-        "heading_t6twJD": {
-          "type": "heading",
-          "settings": {
-            "heading": "ESTATE",
-            "heading_size": "h1"
-          }
-        },
-        "text_JBjrJA": {
-          "type": "text",
-          "settings": {
-            "text": "<p>The Estate Collection takes comfort to the next level. Each Estate mattressfeatures TEMPUR-Indulge\" Memory Foam for enhanced pressure relief andour exclusive intelliCoil® innersprings for added support.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_43hFUW": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_t6twJD",
-        "text_JBjrJA",
-        "button_43hFUW"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "theme_color": "#2b2b2b",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/22_2x_1.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "brand_pay_UPiPbk": {
-      "type": "brand-pay",
-      "settings": {
-        "url": "",
-        "image": "shopify://shop_images/5-_2x_1.png",
-        "mobile_image": "shopify://shop_images/5-_2x_1.png"
       }
     },
     "brand_voted_product_XtFnwT": {
@@ -396,6 +290,7 @@
         "product_6aXCKk",
         "product_xM7y69"
       ],
+      "disabled": true,
       "settings": {
         "voted_banner_heading": "",
         "voted_banner_subtext": "",
@@ -408,81 +303,36 @@
         "subtext_color": "#0086b3"
       }
     },
-    "video_fEtVmD": {
-      "type": "video",
-      "name": "t:sections.video.presets.name",
-      "settings": {
-        "heading": "",
-        "heading_size": "h1",
-        "enable_video_looping": false,
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "cover_image": "shopify://shop_images/580_2x_f7f42f51-5200-435c-93a2-d10fafbe3b7f.png",
-        "description": "",
-        "full_width": true,
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "brand_image_with_text_rUJdBT": {
       "type": "brand-image-with-text",
       "blocks": {
         "heading_96pPwc": {
           "type": "heading",
           "settings": {
-            "heading": "TEMPUR - ActiveBreeze",
+            "heading": "Quality Products Reduce Waste",
+            "heading_family": "Avenir Next LT Pro Demi, 'Avenir Next', sans-serif",
+            "heading_font_size": 50,
             "heading_size": "h1"
           }
         },
         "text_4e98c7": {
           "type": "text",
           "settings": {
-            "text": "<h2>Delivers a sleep temperature range of up to 30 degrees.</h2><p>The TEMPUR-ActiveBreeze® adjustable smart bed featuresdual zone climate controlt hat delivers cooling or cozy comfort on each side of the bed.This mattress is designed for couples with different sleep climate needs and features the same legendary pressure-relieving support needed for all-night comfort.</p><ul><li><strong>Innovative ActiveAir Technology</strong></li><li><strong>Made with TEMPUR-Material</strong></li><li><strong>Pressure Relief</strong></li><li><strong>Personalized Climate Control</strong></li><li><strong>Cooling Technology</strong><br/><br/></li></ul>",
+            "text": "<p>In an era of fringe manufacturing and disposable-quality mattresses, we are proud that every one of our hand-made mattresses are built to last, which translates into less disposing of mattresses. Not only are we building green-friendly products, these products are making an impact by being some of the most durable on the market!<br/></p>",
             "text_style": "body"
-          }
-        },
-        "button_prtbKH": {
-          "type": "button",
-          "settings": {
-            "button_label": "learn more",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        },
-        "button_dQKgtc": {
-          "type": "button",
-          "settings": {
-            "button_label": "shop now",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        },
-        "title_c33nne": {
-          "type": "title",
-          "settings": {
-            "title": "Customize your sleep"
-          }
-        },
-        "sub_title_CwNaGE": {
-          "type": "sub_title",
-          "settings": {
-            "sub_title": "<p>Enhance your indulgent Stearns & Fostere mattress with a base best crafted to fit the way you want to sleep.</p>"
           }
         }
       },
       "block_order": [
         "heading_96pPwc",
-        "text_4e98c7",
-        "button_prtbKH",
-        "button_dQKgtc",
-        "title_c33nne",
-        "sub_title_CwNaGE"
+        "text_4e98c7"
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "custom_class": "brand-page-width",
         "theme_color": "#2b2b2b",
         "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/Barcelona_Firm_ET_2x_37f06d6c-ea85-4809-aa3c-3924ada5f5cd.png",
+        "image": "shopify://shop_images/Effortless_PT_Cutaway_300dpi_10_15_2025_8_38_17_PM.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -543,13 +393,13 @@
         "heading_WykPft": {
           "type": "heading",
           "settings": {
-            "heading": "Purple Reviews"
+            "heading": "Sherwood Bedding Reviews"
           }
         },
         "sub_heading_xFe3Xz": {
           "type": "sub_heading",
           "settings": {
-            "heading": "Don't take our word for it, read what real people like you are saying about Purple\" products!"
+            "heading": "Don't take our word for it, read what real people like you are saying about Sherwood Bedding products!"
           }
         }
       },
@@ -560,6 +410,7 @@
         "heading_WykPft",
         "sub_heading_xFe3Xz"
       ],
+      "disabled": true,
       "name": "Review Slider",
       "settings": {}
     },
@@ -569,8 +420,8 @@
         "full_width_button_Rh7ABV": {
           "type": "full_width_button",
           "settings": {
-            "content": "SHOP ALL STEARNS & FOSTER MATTRESSES >>",
-            "button_link": "",
+            "content": "SHOP ALL SHERWOOD BEDDING MATTRESSES >>",
+            "button_link": "shopify://collections/sherwood-mattresses",
             "background_color": "#1a293a",
             "text_color": "#ffffff"
           }
@@ -592,92 +443,13 @@
             "is_text_button": false,
             "show_button": false
           }
-        },
-        "description_qG6RGN": {
-          "type": "description",
-          "settings": {
-            "description": "<p>*Based on percentage of recent owners who report very/extremely likely to recommend,<br/>April-November 2020.<br/>**Bed raises once approximately 12 degrees in response to snoring. This may reduce<br/>snoring in otherwise healthy individuals who snore due to body positioning.<br/>+Based on average heat index increase of TEMPUR-LuxeBreeze® compared to TEMPUR-<br/>ProAdapto models measured over an 8-hour period.<br/>++Source: 2019 Brand Tracker Study data collected Q1 2018-Q1 2019.</p>"
-          }
-        },
-        "sleep_solution_nQBnA3": {
-          "type": "sleep_solution",
-          "settings": {
-            "sleep_solution": "<p><strong>Tempur-Pedic</strong></p><p><strong>Sleep Problems? Meet Tempur-Pedic® Sleep Solutions</strong></p><p>No matter your sleep problem, Tempur-Pedic® has unique solutions designed to help you achieve deep,comfortable, undisturbed rest every night.<br/><br/><strong>Show More</strong></p>"
-          }
         }
       },
       "block_order": [
         "full_width_button_Rh7ABV",
-        "banner_4JeFz6",
-        "description_qG6RGN",
-        "sleep_solution_nQBnA3"
+        "banner_4JeFz6"
       ],
       "settings": {}
-    },
-    "brand_service_cards_JVDtck": {
-      "type": "brand-service-cards",
-      "blocks": {
-        "service_NNeAc9": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Track_My_Delivery_Icon_2x_59bd3e53-e5b5-43be-a1a8-9c89bae82280.png",
-            "title": "Track My Delivery",
-            "link": ""
-          }
-        },
-        "service_HMTTp4": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Find_a_Store_Icon_2x_252daf27-3515-4d61-8775-0e241f0b1523.png",
-            "title": "Find a Store",
-            "link": ""
-          }
-        },
-        "service_BiiBHC": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Help_Center_Icon_2x_73e42325-7884-4df6-8739-954055ec7268.png",
-            "title": "Help Center",
-            "link": ""
-          }
-        },
-        "service_8bDrjQ": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Financing_Options_Icon_2x_84862c39-6cbf-4b6a-9f2d-afba6df04809.png",
-            "title": "Financing Options",
-            "link": ""
-          }
-        },
-        "service_qYPxJK": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Manage_My_Order_Icon_2x_0e6c67b8-00e7-40bb-bd46-9a6e732d3b5b.png",
-            "title": "Manage My Order",
-            "link": ""
-          }
-        },
-        "service_JyMNkc": {
-          "type": "service",
-          "settings": {
-            "icon": "shopify://shop_images/Chat_With_a_Designer_Icon_2x_1acb653e-845e-45e4-bcdd-fbcca92a70ec.png",
-            "title": "Chat With a Designer",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "service_NNeAc9",
-        "service_HMTTp4",
-        "service_BiiBHC",
-        "service_8bDrjQ",
-        "service_qYPxJK",
-        "service_JyMNkc"
-      ],
-      "name": "Service Cards",
-      "settings": {
-        "background_color": "#fafafa"
-      }
     }
   },
   "order": [
@@ -686,14 +458,9 @@
     "brand_features_YtbpzR",
     "brand_image_with_text_qjikeL",
     "brand_image_with_text_Bmkaar",
-    "brand_image_with_text_JRdYwY",
-    "brand_image_with_text_hC9UNj",
-    "brand_pay_UPiPbk",
     "brand_voted_product_XtFnwT",
-    "video_fEtVmD",
     "brand_image_with_text_rUJdBT",
     "brand_review_slider_7gaFGE",
-    "brand_description_TPQ3Hr",
-    "brand_service_cards_JVDtck"
+    "brand_description_TPQ3Hr"
   ]
 }

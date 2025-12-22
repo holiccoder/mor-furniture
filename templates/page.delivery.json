@@ -18,560 +18,482 @@
         "padding_bottom": 28
       }
     },
-    "delivery_banner_zaEnVd": {
+    "new_delivery_banner_ptUQch": {
+      "type": "new-delivery-banner",
+      "blocks": {
+        "banner_content_MeWG83": {
+          "type": "banner_content",
+          "disabled": true,
+          "settings": {
+            "title": "Delivery Times & Fees",
+            "zip_code": "90301",
+            "button_text": "View Your Options",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "banner_content_MeWG83"
+      ],
+      "disabled": true,
+      "name": "New Delivery Banner",
+      "settings": {
+        "image": "shopify://shop_images/Delivery_Banner.png",
+        "image_mobile": "shopify://shop_images/Delivery_whiteglove_desktop.jpg"
+      }
+    },
+    "delivery_banner_zegahJ": {
       "type": "delivery-banner",
+      "blocks": {
+        "heading_Xck8Fc": {
+          "type": "heading",
+          "settings": {
+            "title": "Delivery"
+          }
+        },
+        "subtitle_xJwNJk": {
+          "type": "subtitle",
+          "settings": {
+            "title": "At Mor Furniture, we know you want stylish furniture with convenient, timely, and well-priced delivery options."
+          }
+        }
+      },
+      "block_order": [
+        "heading_Xck8Fc",
+        "subtitle_xJwNJk"
+      ],
       "name": "Delivery Banner",
       "settings": {
-        "desktop_image": "shopify://shop_images/Delivery_Hero_Desktop.jpg",
-        "mobile_image": "shopify://shop_images/furniture-delivery-service_2x_d5f2a844-0525-4657-a3ad-6b97fa7cae42.png"
+        "desktop_image": "shopify://shop_images/Delivery_Banner.png",
+        "mobile_image": "shopify://shop_images/deliverypage2_desktop2.jpg",
+        "show_overlay": true,
+        "show_mobile_overlay": true
       }
     },
-    "delivery_description_hqPQ7w": {
-      "type": "delivery-description",
+    "delivery_image_with_text_caFUkj": {
+      "type": "delivery-image-with-text",
       "blocks": {
-        "title_mNVqJM": {
-          "type": "title",
+        "heading_rppGnG": {
+          "type": "heading",
           "settings": {
-            "title": "<p>White Glove Furniture Delivery Service</p>",
-            "title_color": "",
-            "mobile_title_color": ""
+            "title": "What Does White Glove Delivery Include?"
           }
         },
-        "description_dgJaCz": {
+        "subtitle_6wQb8T": {
+          "type": "subtitle",
+          "settings": {
+            "title": "ASSEMBLY INCLUDED"
+          }
+        },
+        "description_PrP8fH": {
           "type": "description",
           "settings": {
-            "title": "<p>Your search for \"furniture stores near me that deliver\" ends here. Finding the right piece of furniture at the right price is challenging enough. Still, if you cannot find an affordable furniture delivery service for the item, it can be a dealbreaker. At Mor Furniture, we know you want stylish furniture with convenient, timely, and well-priced delivery options. When you shop with us, you know that all our pieces of furniture can be delivered to you at affordable prices. We even have free delivery for many items in our stores. We are committed to offering our customers the lowest possible price on every item. We are also committed to providing furniture transport that is good value. <br/><br/></p>",
-            "size": 30,
-            "mobile_text_color": "#2b2b2b"
+            "text": "<p>Our expert team delivers your item(s) right to your room of choice and handles all the assembly for you.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317347.png"
+          }
+        },
+        "description_DFxjqM": {
+          "type": "description",
+          "settings": {
+            "text": "<p>A signature is required on the day of delivery.</p>",
+            "discription_icon": "shopify://shop_images/Group.png"
+          }
+        },
+        "description_F8VJFr": {
+          "type": "description",
+          "settings": {
+            "text": "<p>We’ll remove all packaging after assembly, and if you order a mattress, we’ll take away your old one at no extra charge. <em>Please note, for health and safety reasons, drivers are prohibited from collecting mattresses that are wet and/or heavily soiled from any residence. Mattress removal will be conducted on a one-for-one basis, meaning one mattress may be collected for each new mattress delivered.</em></p>",
+            "discription_icon": "shopify://shop_images/Group_1321317349.png"
           }
         }
       },
       "block_order": [
-        "title_mNVqJM",
-        "description_dgJaCz"
+        "heading_rppGnG",
+        "subtitle_6wQb8T",
+        "description_PrP8fH",
+        "description_DFxjqM",
+        "description_F8VJFr"
       ],
-      "disabled": true,
-      "name": "Delivery Description",
+      "name": "White Glove Delivery",
       "settings": {
-        "mobile_background_color": "",
-        "padding_top": 30,
-        "padding_bottom": 0,
-        "mobile_padding_top": 0,
-        "mobile_padding_bottom": 0
+        "image": "shopify://shop_images/Delivery_whiteglove_desktop.jpg",
+        "image_position": "left",
+        "margin_top": 100,
+        "margin_bottom": 79,
+        "margin_top_m": 100,
+        "margin_bottom_m": 60
       }
     },
-    "delivery_image_width_text_wny3Ay": {
-      "type": "delivery-image-width-text",
+    "delivery_image_with_text_PLXpGE": {
+      "type": "delivery-image-with-text",
       "blocks": {
-        "heading_V9PiPw": {
+        "heading_44GHym": {
           "type": "heading",
           "settings": {
-            "heading": "White Glove Delivery Includes",
-            "heading_size": 30,
-            "margin_heading_top": 0,
-            "margin_heading_bottom": 16,
-            "heading_color": "#0086b2"
+            "title": "What does Drop off Delivery Include?"
           }
         },
-        "text_UGdyJw": {
-          "type": "text",
+        "subtitle_WjD9N7": {
+          "type": "subtitle",
           "settings": {
-            "text": "<ul><li>Delivery, assembly, and setup of furniture.</li><li>Removal of all packaging materials.</li><li>Free removal of old mattresses with new orders.</li><li>Confirm or reschedule your delivery or pickup.</li><li>Real-time delivery tracking.</li></ul>",
-            "text_style": "body",
-            "text_size": 20,
-            "strong_text_color": "",
-            "text_margin_top": 0
+            "title": "ASSEMBLY NOT INCLUDED"
           }
         },
-        "heading_GTcQ4B": {
-          "type": "heading",
+        "description_NiY3EC": {
+          "type": "description",
           "settings": {
-            "heading": "Free Shipping Includes",
-            "heading_size": 30,
-            "margin_heading_top": 59,
-            "margin_heading_bottom": 16,
-            "heading_color": "#0086b2"
+            "text": "<p>Your item(s) will be delivered to your curbside, in your driveway, garage, carport or parking space.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317347.png"
           }
         },
-        "text_Hc4VQG": {
-          "type": "text",
+        "description_qa6cHQ": {
+          "type": "description",
           "settings": {
-            "text": "<ul><li> Free delivery to your driveway or front door ready for you to unwrap and install. </li><li>Free shipping is included on all accents (pillows, bedding, boxes, candleholders, clocks, decorative accents, lighting, mirrors, rugs, trays, vases, and wall art).</li><li>Free shipping is included on all mattresses priced at $1499+, based on our local delivery area.</li></ul>",
-            "text_style": "body",
-            "text_size": 20,
-            "strong_text_color": "",
-            "text_margin_top": 0
+            "text": "<p>Your furniture will arrive in its original packaging and may require assembly. Please be aware some manufacturers do not provide assembly instructions.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317347.png"
           }
         },
-        "heading_DqRirc": {
-          "type": "heading",
+        "description_JfGVYw": {
+          "type": "description",
           "settings": {
-            "heading": "Free Warehouse Pickup",
-            "heading_size": 30,
-            "margin_heading_top": 59,
-            "margin_heading_bottom": 16,
-            "heading_color": "#0086b2"
+            "text": "<p>No signature is required.</p>",
+            "discription_icon": "shopify://shop_images/Group.png"
           }
         },
-        "text_9D8BPe": {
-          "type": "text",
+        "description_YyHE3b": {
+          "type": "description",
+          "disabled": true,
           "settings": {
-            "text": "<ul><li>Customers can pick up orders at our warehouse free of charge.<br/><br/></li></ul>",
-            "text_style": "body",
-            "text_size": 20,
-            "strong_text_color": "",
-            "text_margin_top": 0
+            "text": "<p>We will not remove any packaging or deris</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317349.png"
+          }
+        },
+        "description_hm4RAT": {
+          "type": "description",
+          "disabled": true,
+          "settings": {
+            "text": "<p>ltems will be delivered into yourhome on the scheduled day andtime. A signature is required.</p>",
+            "discription_icon": "shopify://shop_images/Group_1321317349.png"
           }
         }
       },
       "block_order": [
-        "heading_V9PiPw",
-        "text_UGdyJw",
-        "heading_GTcQ4B",
-        "text_Hc4VQG",
-        "heading_DqRirc",
-        "text_9D8BPe"
+        "heading_44GHym",
+        "subtitle_WjD9N7",
+        "description_NiY3EC",
+        "description_qa6cHQ",
+        "description_JfGVYw",
+        "description_YyHE3b",
+        "description_hm4RAT"
       ],
-      "disabled": true,
-      "custom_css": [],
-      "name": "t:sections.image-with-text.presets.name",
+      "name": "Dropoff Delivery",
       "settings": {
-        "show_device": "all",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/457503976_1186800505873746_1668334439523144976_n_2x_33517a83-08f6-46eb-8c27-cce544869473.png",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "inline_padding": false,
+        "image": "shopify://shop_images/delivery_dropoff_desktop.jpg",
+        "image_position": "right",
+        "margin_top": 0,
+        "margin_bottom": 79,
+        "margin_top_m": 0,
+        "margin_bottom_m": 60
+      }
+    },
+    "delivery_image_with_text_YLHHHM": {
+      "type": "delivery-image-with-text",
+      "blocks": {
+        "heading_C9m9BD": {
+          "type": "heading",
+          "settings": {
+            "title": "Free Customer Pickup"
+          }
+        },
+        "subtitle_8Y9nEx": {
+          "type": "subtitle",
+          "settings": {
+            "title": ""
+          }
+        },
+        "description_TK8CR8": {
+          "type": "description",
+          "settings": {
+            "text": "<ul><li>Call customer service to confirm your furniture is ready for pickup.</li><li> Bring a copy of your invoice and a photo ID. Ensure the pickup person is listed on the invoice.</li><li>Bring a vehicle with enough space to safely transport your furniture. Don't forget the rope, tiedowns, and blankets to properly secure and protect your furniture.</li><li>Upon arrival, inspect the furniture for any damage that may have occurred during the shipping process. If you find anything that doesn't meet your approval, simply inform the Mor employee assisting you. </li><li>Due to regulations, our staff is unable to assist you in securing your furniture.</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_C9m9BD",
+        "subtitle_8Y9nEx",
+        "description_TK8CR8"
+      ],
+      "name": "Customer Pickup",
+      "settings": {
+        "image": "shopify://shop_images/delivery_customerpickup_desktop.jpg",
+        "image_position": "left",
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "margin_top_m": 0,
+        "margin_bottom_m": 100
+      }
+    },
+    "delivery_small_banner_MQjFYT": {
+      "type": "delivery-small-banner",
+      "disabled": true,
+      "name": "Delivery Small Banner",
+      "settings": {
+        "title": "CHECK TO SEE IF WE DELIVER TO YOUR LOCATION",
+        "subtitle": "Enter your City, State, or Zip Code to find out if we deliver to you."
+      }
+    },
+    "delivery_description_RnhtNH": {
+      "type": "delivery-description",
+      "blocks": {
+        "heading_hhPjet": {
+          "type": "heading",
+          "settings": {
+            "heading": "Delivery Fees"
+          }
+        },
+        "description_PfQ33T": {
+          "type": "description",
+          "settings": {
+            "title": "<p>Product purchases in the local area are subject to standard delivery rates. <br/> For extended delivery areas, there is a distance-based surcharge in addition to the standard fees. The delivery fees are determined by the order subtotal. </p>"
+          }
+        },
+        "message_CiXfY8": {
+          "type": "message",
+          "settings": {
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_hhPjet",
+        "description_PfQ33T",
+        "message_CiXfY8"
+      ],
+      "name": "Delivery Description",
+      "settings": {}
+    },
+    "delivery_table_kJfFke": {
+      "type": "delivery-table",
+      "blocks": {
+        "table_x9c3W6": {
+          "type": "table",
+          "settings": {
+            "table_head": "Order Subtotal|Delivery Fee",
+            "table_content": "Mattresses $1499+|FREE,\nUnder $399.99|$59.99,\n$400.00 - $699.99|$79.99,\n$700.00 - $999.99|$99.99,\n$1000.00 - $1299.99|$129.99,\n$1300.00 - $1499.99 |$149.99,\n$1500.00 - $1799.99 |$179.99,\n$1800.00 - $1999.99 |$199.99,\n$2000.00 - $2499.99 |$249.99,\n$2500.00 - $2999.99 |$299.99,\n$3000.00+ |$349.99,"
+          }
+        }
+      },
+      "block_order": [
+        "table_x9c3W6"
+      ],
+      "name": "Delivery Table",
+      "settings": {
+        "title": "White Glove Delivery Fees",
+        "subtitle": "Fees and chargers are determined by subtotal. Prices reflect local deliveries only. SafeGuard and other furniture protection products do not affect the order total used to calculate your delivery fee. For questions or to schedule a long distance furniture delivery, call or text 866-466-7435."
+      }
+    },
+    "delivery_table_ERPLzf": {
+      "type": "delivery-table",
+      "blocks": {
+        "table_xcchMi": {
+          "type": "table",
+          "settings": {
+            "table_head": "Distance from Warehouse|Surcharges",
+            "table_content": "61 – 75 miles|$50.00,\n76 – 100 miles|$75.00,\n101– 125 miles|$100.00,\n126 – 150 miles|$150.00,\n151 – 175 miles|$200.00,\n176 – 200 miles|$250.00,\n201 – 250 miles|$300.00,\n251 – 300 miles|$350.00,\n301 - 350 miles|$425.00,\n351 - 400  miles|$500.00,\n401 - 500 miles|$600.00,\n501 – 650 miles|$700.00,"
+          }
+        }
+      },
+      "block_order": [
+        "table_xcchMi"
+      ],
+      "name": "Delivery Table",
+      "settings": {
+        "title": "Extended Delivery Area Surcharges",
+        "subtitle": "Added to the standard fees"
+      }
+    },
+    "delivery_table_C8dPDT": {
+      "type": "delivery-table",
+      "blocks": {
+        "table_JPidEY": {
+          "type": "table",
+          "settings": {
+            "table_head": "Distance from Showroom|Surcharge",
+            "table_content": "26 – 50 miles|$25.00,\n51 – 75 miles|$50.00,\n76 – 100 miles|$75.00,\n101+ miles| See Warehouse Fees"
+          }
+        }
+      },
+      "block_order": [
+        "table_JPidEY"
+      ],
+      "name": "Delivery Table",
+      "settings": {
+        "title": "",
+        "subtitle": ""
+      }
+    },
+    "delivery_image_with_text_QFejjD": {
+      "type": "delivery-image-with-text",
+      "blocks": {
+        "description_Xy8tTi": {
+          "type": "description",
+          "settings": {
+            "text": "<p>We want to make scheduling your furniture delivery as convenient and easy as possible. We do not want you to have to rearrange your schedule to accommodate your furniture delivery. That is why we make it easy for you to confirm, track, or reschedule your white glove furniture delivery service. You can manage your delivery window <a href=\"https://mor-furniture.myshopify.com/pages/manager-order\" title=\"https://mor-furniture.myshopify.com/pages/manager-order\">HERE</a> or via calling or texting us at <strong>866-466-7435</strong>. Our friendly customer service representatives are always available to speak on the phone to help coordinate your furniture delivery. Still, we know that many customers prefer the convenience of handling this online or via text.<br/><br/>Be sure to schedule your delivery at a time when someone 18 or older is available to receive the delivery. Keep in mind that you must confirm your delivery via phone, email, or text.<br/><br/>We make every effort to get your furniture to you by the scheduled delivery date. Suppose the table you ordered is not already in stock. In that case, we give you a tentative delivery date based on the manufacturer's lead time. We make every effort to deliver the furniture to you by this date. Still, delivery times may need to be adjusted if the manufacturer does not get the table to us in time.<br/><br/>Two days prior to your scheduled delivery, we will reach out to you to confirm your 4-hour delivery window. If the window does not work for you, we will be happy to change your delivery date and answer any questions you may have. Please let customer service know at least 24 hours before the scheduled delivery date if you need to reschedule your delivery.<br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "description_Xy8tTi"
+      ],
+      "name": "Delivery Image With Text",
+      "settings": {
+        "image": "shopify://shop_images/Screenshot_2025-10-09_103839.png",
+        "image_position": "left",
+        "margin_top": 0,
+        "margin_bottom": 100,
+        "margin_top_m": 50,
+        "margin_bottom_m": 100
+      }
+    },
+    "delivery_prepare_step_dEeifb": {
+      "type": "delivery-prepare-step",
+      "blocks": {
+        "step_wRCwKH": {
+          "type": "step",
+          "settings": {
+            "icon": "shopify://shop_images/Frame.png",
+            "title": "Confirm Delivery",
+            "description": "Schedule your delivery and provide access info (HOA rules, gate codes, parking)."
+          }
+        },
+        "step_ae9zjk": {
+          "type": "step",
+          "settings": {
+            "icon": "shopify://shop_images/Frame_1.png",
+            "title": "Clear Space",
+            "description": "Remove furniture/electronics from delivery area. Measure to ensure a perfect fit."
+          }
+        },
+        "step_dKaEFV": {
+          "type": "step",
+          "settings": {
+            "title": "Inspect Furniture",
+            "description": "Check for defects or damage before the team leaves. Report any issues within 48 hours."
+          }
+        }
+      },
+      "block_order": [
+        "step_wRCwKH",
+        "step_ae9zjk",
+        "step_dKaEFV"
+      ],
+      "name": "Delivery Prepare Step",
+      "settings": {
+        "title": "How to Prepare for White Glove Delivery",
+        "padding_top": 50,
+        "padding_bottom": 20,
         "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
+        "padding_bottom_m": 0
       }
     },
     "delivery_divider_YcNCCw": {
       "type": "delivery-divider",
       "name": "Delivery Divider",
       "settings": {
-        "show_device": "desktop",
+        "show_device": "all",
         "color": "",
-        "margin-top": 80,
-        "margin-bottom": 0
+        "margin-top": 100,
+        "margin-bottom": 100
       }
     },
-    "delivery_description_RnhtNH": {
-      "type": "delivery-description",
+    "delivery_card_4UEfiB": {
+      "type": "delivery-card",
       "blocks": {
-        "title_fdM63F": {
-          "type": "title",
+        "card_8Ycqh3": {
+          "type": "card",
           "settings": {
-            "title": "<p>White Glove Delivery Fees</p>",
-            "title_color": "",
-            "mobile_title_color": ""
+            "icon": "shopify://shop_images/Vector_Stroke_1.png",
+            "icon_svg": "",
+            "title": "Do you have open orders you want to update?",
+            "subtitle": "Schedule/Change Delivery Window",
+            "link_text": "Update",
+            "link_url": "/pages/manager-order"
           }
         },
-        "description_PfQ33T": {
-          "type": "description",
+        "card_6UDAbx": {
+          "type": "card",
           "settings": {
-            "title": "<p>Product purchases in the local area are subject to standard delivery rates. <br/> For extended delivery areas, there is a distance-based surcharge in addition to the standard fees. The delivery fees are determined by the order subtotal. </p>",
-            "size": 30,
-            "mobile_text_color": "#2b2b2b"
-          }
-        },
-        "message_CiXfY8": {
-          "type": "message",
-          "settings": {
-            "text": "<p>* If your order qualifies for free shipping, your items will be delivered to your driveway or the threshold of your front door, ready for you to unwrap and install.</p>",
-            "message_font_size": 20
+            "icon": "shopify://shop_images/Frame_1321317237.png",
+            "icon_svg": "",
+            "title": "Want to shop in-person first?",
+            "subtitle": "Find A Store Near You",
+            "link_text": "Store Locations",
+            "link_url": "/pages/stores"
           }
         }
       },
       "block_order": [
-        "title_fdM63F",
-        "description_PfQ33T",
-        "message_CiXfY8"
+        "card_8Ycqh3",
+        "card_6UDAbx"
       ],
-      "name": "Delivery Description",
-      "settings": {
-        "mobile_background_color": "",
-        "padding_top": 30,
-        "padding_bottom": 0,
-        "mobile_padding_top": 30,
-        "mobile_padding_bottom": 20
-      }
+      "name": "Delivery Card",
+      "settings": {}
     },
-    "delivery_rate_table_wFdw8V": {
-      "type": "delivery-rate-table",
-      "name": "Delivery Rate Table",
-      "settings": {
-        "first_table_title": "Standard White Glove Delivery Rates",
-        "first_table_content": "Mattress $1499|Free,\nUnder $399.99|$59.99,\n$400.00 - $699.99|$59.99,\n$700.00 - $999.99|$59.99,\n$1000.00 - $1299.9|$59.99,\n$1300.00 - $1499.9|$59.99,\n$1500.00 - $1799.9|$59.99,\n$2000.00 - $2499.9|$59.99,\n$2500.00 - $2999.9|$59.99,\n$3000.00 +|$59.99",
-        "second_table_title": "Distance from Warehouse",
-        "third_table_title": "Distance from Showroom",
-        "second_table_content": "61 - 75 miles|$50.00,\n76 - 100 miles|$75.00,\n101 - 125 miles|$100.00,\n126 - 150 miles|$150.00,\n151 - 175 miles|$200.00,\n176 - 200 miles|$250.00,\n201 - 250 miles|$300.00,\n251 - 300 miles|$350.00,\n301 - 350 miles|$425.00,\n351 - 400 miles|$500.00,\n401 - 500 miles|$600.00,\n501 - 600 miles|$700.00",
-        "third_table_content": "26 - 50 miles|$25.00,\n51 - 75 miles|$50.00,\n76 - 100 miles|$75.00,\n101+ miles|See Warehouse Fees,||,||,||,||,||,||,||,||"
-      }
-    },
-    "delivery_divider_Xiq4ei": {
-      "type": "delivery-divider",
-      "name": "Delivery Divider",
-      "settings": {
-        "show_device": "desktop",
-        "color": "",
-        "margin-top": 0,
-        "margin-bottom": 0
-      }
-    },
-    "delivery_description_FcqQ8U": {
-      "type": "delivery-description",
+    "delivery_faq_p8gcCd": {
+      "type": "delivery-faq",
       "blocks": {
-        "heading_cafJza": {
-          "type": "heading",
+        "faq_item_cJrLBN": {
+          "type": "faq_item",
           "settings": {
-            "heading": "Please Note",
-            "heading_font_size": 50
+            "question": "1. What Is Your Return Policy?",
+            "answer": "<p>If the item(s) you chose from Mor do not meet your needs or you simply change your mind, Mor has you covered! Reselecting, returning, or refunding your items is as easy as 1-2-3:</p><p>1. Notify Mor within 48 hours of receiving your item(s) to begin the process. Beyond the initial 48 hours Mor will not be able to accommodate a reselection, return and refund.</p><p>2. A Mor associate will help you with your reselection or return request. The product being returned must be returned to Mor within a brief and reasonable time frame (7 days or as) and be in comparable condition as you received it; in the event the items you reselect are not readily available you may end up with an \"empty room\" until the new items arrive.</p><p>3. After we review the products' condition (if no items appear to be used or damaged) Mor will be unable to provide a credit or refund and receiving the item(s) back into our inventory. Mor will process any refunds due back to your original form of payment less any delivery fees paid to the contract delivery service.)</p><p><strong>Now there are a few rules we need to follow:</strong></p><p>1. Items must be returned to the location from which they were picked up or delivered out of.</p><p>2. If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p><p>3. The item(s) being exchanged must be returned to Mor in the same condition in which they were picked up or delivered. No exchanges or refunds can be given for items that have been damaged or soiled while in your possession.</p><p>4. This offer does not apply to floor samples, custom order items, mattresses or bases.</p><p>Refunds or exchanges are only allowed during the initial 48 hours after delivery. For longer term manufacture warranties, Mor will continue to assist you for the duration of the warranty.</p>",
+            "open_by_default": true
           }
         },
-        "title_xVXFGT": {
-          "type": "title",
+        "faq_item_LrTh6N": {
+          "type": "faq_item",
           "settings": {
-            "title": "<p>Delivery Confirmation</p>",
-            "title_color": "#0086b2",
-            "mobile_title_color": "#5b6e72"
+            "question": "2. When Can I Expect A Refund For A Cancelled Item?",
+            "answer": "<p>Deposits being returned can take approximately 10 working days to process to the original form of payment. </p>",
+            "open_by_default": false
           }
         },
-        "description_tJMUjL": {
-          "type": "description",
+        "faq_item_n9Twjn": {
+          "type": "faq_item",
           "settings": {
-            "title": "<p>Confirm or reschedule delivery within 24 hours of ordering using your customer code.<br/>A 4-hour delivery window will be confirmed 2 days prior to your scheduled date. Contact us at least 24 hours in advance to reschedule.</p>",
-            "size": 30,
-            "mobile_text_color": "#2b2b2b"
-          }
-        },
-        "title_jjck9V": {
-          "type": "title",
-          "settings": {
-            "title": "<p>Delivery Day</p>",
-            "title_color": "#0086b2",
-            "mobile_title_color": "#5b6e72"
-          }
-        },
-        "description_4F9ABW": {
-          "type": "description",
-          "settings": {
-            "title": "<p>An adult (18+) must be present to accept delivery.<br/>Inspect furniture before the team leaves. Report defects/damage within 48 hours.</p>",
-            "size": 30,
-            "mobile_text_color": "#2b2b2b"
-          }
-        },
-        "title_CAeKp9": {
-          "type": "title",
-          "settings": {
-            "title": "<p>About Delays</p>",
-            "title_color": "#0086b2",
-            "mobile_title_color": "#5b6e72"
-          }
-        },
-        "description_KiLUGz": {
-          "type": "description",
-          "settings": {
-            "title": "<p>Non-stock items may have tentative delivery dates based on manufacturer lead times. Adjustments will be communicated proactively.</p>",
-            "size": 30,
-            "mobile_text_color": "#2b2b2b"
+            "question": "3. Does My Furniture Come With A Warranty?",
+            "answer": "<p>Yes, for more information on Mor Furniture Warranty <a href=\"/pages/warranty\" title=\"Warranty\">click here.</a></p>",
+            "open_by_default": false
           }
         }
       },
       "block_order": [
-        "heading_cafJza",
-        "title_xVXFGT",
-        "description_tJMUjL",
-        "title_jjck9V",
-        "description_4F9ABW",
-        "title_CAeKp9",
-        "description_KiLUGz"
+        "faq_item_cJrLBN",
+        "faq_item_LrTh6N",
+        "faq_item_n9Twjn"
       ],
-      "name": "Delivery Description",
+      "name": "Delivery FAQ",
       "settings": {
-        "mobile_background_color": "",
-        "padding_top": 40,
-        "padding_bottom": 20,
-        "mobile_padding_top": 30,
-        "mobile_padding_bottom": 30
-      }
-    },
-    "delivery_banner_BLgDqT": {
-      "type": "delivery-banner",
-      "name": "Delivery Banner",
-      "settings": {
-        "desktop_image": "shopify://shop_images/deliverypage_desktop_a98d82fd-18ea-42b7-9db0-825aef14b790.jpg",
-        "mobile_image": "shopify://shop_images/deliverypage_desktop_2x_07633656-3813-4411-ad7b-9303810027a8.jpg"
-      }
-    },
-    "delivery_image_width_text_RxFH6g": {
-      "type": "delivery-image-width-text",
-      "blocks": {
-        "heading_DGBmna": {
-          "type": "heading",
-          "settings": {
-            "heading": "How to Prepare for Delivery",
-            "heading_size": 40,
-            "margin_heading_top": 0,
-            "margin_heading_bottom": 42,
-            "heading_color": "#0086b2"
-          }
-        },
-        "text_LDpjiR": {
-          "type": "text",
-          "settings": {
-            "text": "<p><strong>There are 4 Simple Steps you need to work with us！</strong></p>",
-            "text_style": "body",
-            "text_size": 25,
-            "strong_text_color": "",
-            "text_margin_top": 0
-          }
-        },
-        "text_XVGrh9": {
-          "type": "text",
-          "settings": {
-            "text": "<p><strong>Step 1  </strong>Check our furniture delivery policies above.</p>",
-            "text_style": "body",
-            "text_size": 20,
-            "strong_text_color": "#0086b2",
-            "text_margin_top": 16
-          }
-        },
-        "text_BMJHnz": {
-          "type": "text",
-          "settings": {
-            "text": "<p><strong>Step 2  </strong>Confirm your delivery time and provide any necessary details<br/>(such as HOA rules, gate codes, and parking info).</p>",
-            "text_style": "body",
-            "text_size": 20,
-            "strong_text_color": "#0086b2",
-            "text_margin_top": 16
-          }
-        },
-        "text_VKBKai": {
-          "type": "text",
-          "settings": {
-            "text": "<p><strong>Step 3  </strong>Our insurance prevents us from moving around any of the existing furniture and electronics in your home, so please clear the area before delivery.</p>",
-            "text_style": "body",
-            "text_size": 20,
-            "strong_text_color": "#0086b2",
-            "text_margin_top": 16
-          }
-        },
-        "text_zhBAVp": {
-          "type": "text",
-          "settings": {
-            "text": "<p><strong>Step 4  </strong>Ensure your furniture fits by measuring the space in advance.</p>",
-            "text_style": "body",
-            "text_size": 20,
-            "strong_text_color": "#0086b2",
-            "text_margin_top": 16
-          }
-        },
-        "text_nnNqfJ": {
-          "type": "text",
-          "settings": {
-            "text": "<p>We want you to love your new furniture. Please check it for any defects or damage.  If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home.</p>",
-            "text_style": "body",
-            "text_size": 20,
-            "strong_text_color": "",
-            "text_margin_top": 69
-          }
-        }
-      },
-      "block_order": [
-        "heading_DGBmna",
-        "text_LDpjiR",
-        "text_XVGrh9",
-        "text_BMJHnz",
-        "text_VKBKai",
-        "text_zhBAVp",
-        "text_nnNqfJ"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "show_device": "desktop",
-        "background_color": "rgba(0,0,0,0)",
-        "image": "shopify://shop_images/deliverypage2_desktop2.jpg",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_image_position": "stretch",
-        "custom_width": false,
-        "page_width": 1440,
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 20,
-        "padding_bottom": 56,
-        "inline_padding": false,
-        "padding_top_m": 20,
-        "padding_bottom_m": 20,
-        "inline_padding_m": false
-      }
-    },
-    "delivery_prepare_YC4Pih": {
-      "type": "delivery-prepare",
-      "blocks": {
-        "step_ybqdVf": {
-          "type": "step",
-          "settings": {
-            "step_title": "Step 1",
-            "step_content": "Check our furniture delivery policies above."
-          }
-        },
-        "step_zcTNV9": {
-          "type": "step",
-          "settings": {
-            "step_title": "Step 2",
-            "step_content": "Confirm your delivery time and provide any necessary details (such as HOA rules, gate codes, and parking info)."
-          }
-        },
-        "step_8VpB4m": {
-          "type": "step",
-          "settings": {
-            "step_title": "Step 3",
-            "step_content": "Our insurance prevents us from moving around any of the existing furniture and electronics in your home, so please clear the area before delivery."
-          }
-        },
-        "step_ABUmyQ": {
-          "type": "step",
-          "settings": {
-            "step_title": "Step 4",
-            "step_content": "Ensure your furniture fits by measuring the space in advance."
-          }
-        }
-      },
-      "block_order": [
-        "step_ybqdVf",
-        "step_zcTNV9",
-        "step_8VpB4m",
-        "step_ABUmyQ"
-      ],
-      "name": "Delivery Prepare",
-      "settings": {
-        "title": "How to Prepare for Delivery",
-        "subtitle": "There are 4 Simple Steps you need to work with us",
-        "footer_text": "We want you to love your new furniture. Please check it for any defects or damage. If you have concerns about its condition, let us know within 48 hours of delivery. We suggest inspecting the furniture before the delivery team leaves your home."
-      }
-    },
-    "delivery_description_w8kTYT": {
-      "type": "delivery-description",
-      "blocks": {
-        "title_jWaRPq": {
-          "type": "title",
-          "settings": {
-            "title": "<p>Free Furniture Warehouse Pickup</p>",
-            "title_color": "#0086b2",
-            "mobile_title_color": ""
-          }
-        },
-        "description_XLEEHH": {
-          "type": "description",
-          "settings": {
-            "title": "<p><strong>Customers can pick up orders at our warehouse free of charge.</strong></p>",
-            "size": 30,
-            "mobile_text_color": "#2b2b2b"
-          }
-        },
-        "description_nd9jEg": {
-          "type": "description",
-          "settings": {
-            "title": "<p>When the time comes, call or text Customer Service to confirm that your furniture is ready for pickup. This will save you energy and ensure our team is able to assist you more readily. Before you leave, make sure you have the necessary documents – you'll need a copy of your invoice and a photo ID. Make sure you or your designated pickup person is listed on the invoice. If you need to update it, don't worry! Just call ahead with the corrected pickup information. You'll also want to make sure you bring a vehicle with enough space to safely transport your furniture. Don't forget the rope, tiedowns, and blankets to properly secure and protect your furniture. Once your furniture has been picked up, it cannot be returned. Upon arrival, inspect the furniture for any damage that may have occurred during the shipping process. If you find anything that doesn't meet your approval, simply inform the Mor employee assisting you. Due to regulations, our staff is unable to assist you in securing your furniture.</p>",
-            "size": 20,
-            "mobile_text_color": "#2b2b2b"
-          }
-        },
-        "description_3FXJbn": {
-          "type": "description",
-          "settings": {
-            "title": "<p><strong>Questions? We're here to help.☺<br/>Contact customer service: TEXT 866-466-7435.</strong></p>",
-            "size": 30,
-            "mobile_text_color": "#2b2b2b"
-          }
-        }
-      },
-      "block_order": [
-        "title_jWaRPq",
-        "description_XLEEHH",
-        "description_nd9jEg",
-        "description_3FXJbn"
-      ],
-      "name": "Delivery Description",
-      "settings": {
-        "mobile_background_color": "",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "mobile_padding_top": 30,
-        "mobile_padding_bottom": 30
-      }
-    },
-    "newsletter_EyKmR8": {
-      "type": "newsletter",
-      "blocks": {
-        "heading_wgGM6t": {
-          "type": "heading",
-          "settings": {
-            "heading": "SAVE $20",
-            "heading_size": "h1"
-          }
-        },
-        "paragraph_7cmdQ4": {
-          "type": "paragraph",
-          "settings": {
-            "text": "<p>Subscribe to our newsletter and get $20 off your first purchase</p>"
-          }
-        },
-        "email_form_tjC7Lf": {
-          "type": "email_form",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "heading_wgGM6t",
-        "paragraph_7cmdQ4",
-        "email_form_tjC7Lf"
-      ],
-      "name": "t:sections.newsletter.presets.name",
-      "settings": {
-        "color_scheme": "scheme-2",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
+        "title": "Policies And Services"
       }
     }
   },
   "order": [
     "main",
-    "delivery_banner_zaEnVd",
-    "delivery_description_hqPQ7w",
-    "delivery_image_width_text_wny3Ay",
-    "delivery_divider_YcNCCw",
+    "new_delivery_banner_ptUQch",
+    "delivery_banner_zegahJ",
+    "delivery_image_with_text_caFUkj",
+    "delivery_image_with_text_PLXpGE",
+    "delivery_image_with_text_YLHHHM",
+    "delivery_small_banner_MQjFYT",
     "delivery_description_RnhtNH",
-    "delivery_rate_table_wFdw8V",
-    "delivery_divider_Xiq4ei",
-    "delivery_description_FcqQ8U",
-    "delivery_banner_BLgDqT",
-    "delivery_image_width_text_RxFH6g",
-    "delivery_prepare_YC4Pih",
-    "delivery_description_w8kTYT",
-    "newsletter_EyKmR8"
+    "delivery_table_kJfFke",
+    "delivery_table_ERPLzf",
+    "delivery_table_C8dPDT",
+    "delivery_image_with_text_QFejjD",
+    "delivery_prepare_step_dEeifb",
+    "delivery_divider_YcNCCw",
+    "delivery_card_4UEfiB",
+    "delivery_faq_p8gcCd"
   ]
 }

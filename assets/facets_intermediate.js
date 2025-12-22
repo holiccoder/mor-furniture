@@ -79,12 +79,16 @@ class FacetFiltersFormIntermediate extends HTMLElement {
       }
     });
   }
-
   initShowControlEvent(){
-    this.querySelectorAll("[id^='Details-filter'],[id^='Details-Mobile-filter']").forEach((filter) => {
-      console.log(filter.querySelector(".filter-size-control"));
+    document.querySelector(".filter-aside").querySelectorAll("[id^='Details-filter'],[id^='Details-Mobile-filter']").forEach((filter) => {
       if(filter.querySelector(".filter-size-control")){
         filter.querySelector(".filter-size-control").addEventListener("click", () => {
+          filter.querySelectorAll("li").forEach(li => {
+            if (li.classList.contains("show-more-item")) {
+              li.classList.toggle("hidden");
+            }
+          });
+          
           if(filter.hasAttribute("show")){
             filter.removeAttribute("show");
           } else {
@@ -173,9 +177,21 @@ class FacetFiltersFormIntermediate extends HTMLElement {
   }
 
   static renderProductGridContainer(html) {
-    document.getElementById("ProductGridContainer").innerHTML = new DOMParser()
-      .parseFromString(html, "text/html")
-      .getElementById("ProductGridContainer").innerHTML;
+    const newHtml = new DOMParser().parseFromString(html, "text/html");
+    const container = document.querySelector("facet-filters-form-intermediate");
+    container.innerHTML = newHtml.querySelector("facet-filters-form-intermediate").innerHTML;
+  
+    document.querySelector("product-list").innerHTML = newHtml.querySelector("product-list").innerHTML;
+
+    const facetForm = container.querySelector("form");
+    if (facetForm) {
+      const instance = container;
+      facetForm.addEventListener("input", instance.debouncedOnSubmit.bind(instance));
+    }
+
+    // document.getElementById("ProductGridContainer").innerHTML = new DOMParser()
+    //   .parseFromString(html, "text/html")
+    //   .getElementById("ProductGridContainer").innerHTML;
 
     document
       .getElementById("ProductGridContainer")
@@ -183,9 +199,23 @@ class FacetFiltersFormIntermediate extends HTMLElement {
       .forEach((element) => {
         element.classList.add("scroll-trigger--cancel");
       });
+    
+    document
+      ?.getElementById("ProductGridContainer")
+      ?.querySelector(".collection")
+      ?.classList.remove("loading");
   }
 
   static renderProductCount(html) {
+    if (!new DOMParser()
+      .parseFromString(html, "text/html")
+      .getElementById("ProductCount")) {
+        const loadingSpinners = document.querySelectorAll(
+          ".facets-container .loading__spinner, facet-filters-form-intermediate .loading__spinner"
+        );
+        loadingSpinners.forEach((spinner) => spinner.classList.add("hidden"));
+        return
+      } 
     const count = new DOMParser()
       .parseFromString(html, "text/html")
       .getElementById("ProductCount").innerHTML;
@@ -415,12 +445,12 @@ class FacetFiltersFormIntermediate extends HTMLElement {
         if (!isMobile) {
           if (
             form.id === "FacetSortForm" ||
-            form.id === "FacetFiltersForm" ||
-            form.id === "FacetSortDrawerForm"
+            form.id === "FacetFiltersForm"
           ) {
             forms.push(this.createSearchParams(form));
           }
-        } else if (form.id === "FacetFiltersFormMobile") {
+        } else if (form.id === "FacetFiltersFormMobile" ||
+          form.id === "FacetSortDrawerForm") {
           forms.push(this.createSearchParams(form));
         }
       });

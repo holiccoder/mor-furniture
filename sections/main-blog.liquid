@@ -1,6 +1,7 @@
 {{ 'component-article-card.css' | asset_url | stylesheet_tag }}
 {{ 'component-card.css' | asset_url | stylesheet_tag }}
 {{ 'section-main-blog.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'blog-search.js' | asset_url }}" defer></script>
 
 {%- style -%}
   .section-{{ section.id }}-padding {
@@ -17,36 +18,81 @@
 {%- endstyle -%}
 
 {%- paginate blog.articles by 6 -%}
-  <div class="main-blog page-width section-{{ section.id }}-padding">
-    <h1 class="title--primary{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
-      {{ blog.title | escape }}
-    </h1>
-
-    <div class="blog-articles {% if section.settings.layout == 'collage' %}blog-articles--collage{% endif %}">
-      {%- for article in blog.articles -%}
-        <div
-          class="blog-articles__article article{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
-          {% if settings.animations_reveal_on_scroll %}
-            data-cascade
-            style="--animation-order: {{ forloop.index }};"
-          {% endif %}
-        >
-          {%- render 'article-card',
-            article: article,
-            media_height: section.settings.image_height,
-            media_aspect_ratio: article.image.aspect_ratio,
-            show_image: section.settings.show_image,
-            show_date: section.settings.show_date,
-            show_author: section.settings.show_author,
-            show_excerpt: true
-          -%}
-        </div>
-      {%- endfor -%}
+  <div class="blog-2-column page-width">
+    <div class="blog-sidebar">
+      <div class="sidebar-item blog-sidebar__search">
+        <div class="sidebar-title">Search</div>
+        <blog-search-input>&nbsp;</blog-search-input>
+      </div>
+      <div class="sidebar-item blog-sidebar__popular-posts">
+        <div class="sidebar-title">Popular Posts</div>
+        <ul class="popular-posts-list">
+          {%- assign popular_posts = blog.articles | sort: 'comments_count' | reverse -%}
+          {%- assign popular_posts = popular_posts | slice: 0,5 -%}
+          {%- assign popular_posts = popular_posts | where: "id", "!=" , article.id -%}
+          {%- if popular_posts.size < 5 -%}
+            {%- assign needed_posts = 5 | minus: popular_posts.size -%}
+            {%- assign additional_posts = blog.articles | where: "id", "!=" , article.id | where: "id", "not_in", popular_posts | slice: 0, needed_posts -%}
+            {%- assign popular_posts = popular_posts | concat: additional_posts -%}
+          {%- endif -%}
+          {%- comment -%} Limit to 5 articles excluding the current article {%- endcomment -%}
+          {%- comment -%} Sort by comments_count in descending order {%- endcomment -%}
+          {%- comment -%} Fallback to most recent articles if fewer than 5 popular posts {%- endcomment -%}
+          {%- for article in popular_posts -%}
+            <li class="popular-posts-list__item">
+              <a href="{{ article.url }}" class="popular-posts-list__item-link">
+                <span class="sidebar-image-wrapper">
+                  <img src="{{ article.image | image_url: width: 500 }}" 
+                    alt="{{ article.title | escape }}" 
+                    class="popular-posts-list__image" 
+                    loading="lazy" 
+                    width="100%" 
+                    height="auto"
+                  />
+                </span>
+                <span class="popular-posts-list__content">
+                  <span class="popular-posts-list__title">{{ article.title | truncate: 50 | escape }}</span>
+                  <span class="article-date medium:hide">{{ article.published_at | date: "%B %d, %Y" }}</span>
+                </span>
+              </a>
+            </li>
+          {%- endfor -%}
+        </ul>
+      </div>
     </div>
+    <div class="main-blog section-{{ section.id }}-padding">
+      <div class="section-heading">
+        <h2 class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+          {{ blog.title | escape }}
+        </h2>
+      </div>
 
-    {%- if paginate.pages > 1 -%}
-      {%- render 'pagination', paginate: paginate -%}
-    {%- endif -%}
+      <div class="blog-articles {% if section.settings.layout == 'collage' %}blog-articles--collage{% endif %}">
+        {%- for article in blog.articles -%}
+          <div
+            class="blog-articles__article article{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+            {% if settings.animations_reveal_on_scroll %}
+              data-cascade
+              style="--animation-order: {{ forloop.index }};"
+            {% endif %}
+          >
+            {%- render 'article-card-new',
+              article: article,
+              media_height: section.settings.image_height,
+              media_aspect_ratio: '1.3',
+              show_image: section.settings.show_image,
+              show_date: section.settings.show_date,
+              show_author: section.settings.show_author,
+              show_excerpt: true
+            -%}
+          </div>
+        {%- endfor -%}
+      </div>
+
+      {%- if paginate.pages > 1 -%}
+        {%- render 'pagination', paginate: paginate -%}
+      {%- endif -%}
+    </div>
   </div>
 {%- endpaginate -%}
 

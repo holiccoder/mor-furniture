@@ -1,0 +1,275 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "store_locator_ERAe6B": {
+      "type": "store-locator",
+      "name": "Store Locator",
+      "settings": {
+        "store_locator_description": "Mor Furniture Store Hours and Locations"
+      }
+    },
+    "widget_blog_x4KwLc": {
+      "type": "widget-blog",
+      "blocks": {
+        "item_dxaYiV": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/post-1_1.png",
+            "title": "Getting Social",
+            "description": "l11 Things to Do in Lenexa, KS",
+            "url": ""
+          }
+        },
+        "item_GRmhEB": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/post-1_1.png",
+            "title": "Getting Social",
+            "description": "l11 Things to Do in Lenexa, KS",
+            "url": ""
+          }
+        },
+        "item_9T49Dz": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/post-1_1.png",
+            "title": "Getting Social",
+            "description": "l11 Things to Do in Lenexa, KS",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_dxaYiV",
+        "item_GRmhEB",
+        "item_9T49Dz"
+      ],
+      "disabled": true,
+      "name": "Recent Blog",
+      "settings": {
+        "heading": "Get Shopping Help",
+        "hide_on_desktop": false,
+        "background_color": "#ffffff",
+        "slides_per_view_pc": 3,
+        "heading_size": 30,
+        "alignment": "center",
+        "view_all_url": "shopify://blogs/home",
+        "is_mobile_swipe": "false",
+        "image_ratio_mobile": "customize",
+        "custom_ratio": 2.3,
+        "padding_top": 56,
+        "padding_bottom": 0
+      }
+    },
+    "widget_more_links_MpR3dn": {
+      "type": "widget-more-links",
+      "blocks": {
+        "item_GCYwhA": {
+          "type": "item",
+          "settings": {
+            "text": "Sofas",
+            "url": "shopify://collections/sofas-couches"
+          }
+        },
+        "item_xGatVY": {
+          "type": "item",
+          "settings": {
+            "text": "Recliners",
+            "url": "shopify://collections/recliners"
+          }
+        },
+        "item_ppBLQ3": {
+          "type": "item",
+          "settings": {
+            "text": "Beds",
+            "url": "shopify://collections/beds"
+          }
+        },
+        "item_tHL39P": {
+          "type": "item",
+          "settings": {
+            "text": "Nightstands",
+            "url": "shopify://collections/nightstands-bedside-tables"
+          }
+        },
+        "item_fPEgzq": {
+          "type": "item",
+          "settings": {
+            "text": "Mattresses",
+            "url": "shopify://collections/twin-mattresses"
+          }
+        },
+        "item_jRFCkf": {
+          "type": "item",
+          "settings": {
+            "text": "Pillows",
+            "url": "shopify://collections/pillows"
+          }
+        },
+        "item_tgxLTi": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Tables",
+            "url": "shopify://collections/dining-tables"
+          }
+        },
+        "item_kAwE8g": {
+          "type": "item",
+          "settings": {
+            "text": "Dining Chairs",
+            "url": "shopify://collections/dining-chairs"
+          }
+        },
+        "item_qA6qfK": {
+          "type": "item",
+          "settings": {
+            "text": "Consoles",
+            "url": "shopify://collections/media-consoles-hutches"
+          }
+        },
+        "item_NpB9kM": {
+          "type": "item",
+          "settings": {
+            "text": "Desks",
+            "url": "shopify://collections/desks-chairs-file-cabinets"
+          }
+        },
+        "item_MCCbUc": {
+          "type": "item",
+          "settings": {
+            "text": "Lamps",
+            "url": "shopify://collections/accents-lamps-lighting"
+          }
+        },
+        "item_9NCFTY": {
+          "type": "item",
+          "settings": {
+            "text": "Rugs",
+            "url": "shopify://collections/accents-rugs"
+          }
+        }
+      },
+      "block_order": [
+        "item_GCYwhA",
+        "item_xGatVY",
+        "item_ppBLQ3",
+        "item_tHL39P",
+        "item_fPEgzq",
+        "item_jRFCkf",
+        "item_tgxLTi",
+        "item_kAwE8g",
+        "item_qA6qfK",
+        "item_NpB9kM",
+        "item_MCCbUc",
+        "item_9NCFTY"
+      ],
+      "name": "More Links",
+      "settings": {
+        "heading": "More Furniture Links",
+        "button_text": "View More Furniture",
+        "button_url": "shopify://collections/all",
+        "link_position": "top"
+      }
+    },
+    "widget_recently_added_to_cart_product_KBVacC": {
+      "type": "widget-recently-added-to-cart-product",
+      "disabled": true,
+      "name": "Recently Added Products",
+      "settings": {
+        "heading": "Your Shopping Cart History",
+        "collection": "accent-cabinets",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
+    },
+    "widget_recently_viewed_GBwep7": {
+      "type": "widget-recently-viewed",
+      "name": "Recently Viewed",
+      "settings": {
+        "heading": "Recently Viewed",
+        "collection": "sofas-with-features",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
+    },
+    "widget_content_G4Vcwr": {
+      "type": "widget-content",
+      "blocks": {
+        "content_hPhYkR": {
+          "type": "content",
+          "settings": {
+            "title": "Mor Furniture Store Hours and Locations",
+            "body": "<p>If you find yourself asking, \"where's the closest furniture store near me?\" it's time to take a trip to your closest Mor Furniture for Less outlet or showroom. We have multiple furniture store locations on the West Coast, and even better, our furniture store hours have extended weeknight closing times as well as Saturday and Sunday shopping hours. We know that you're busy and seek to make the furniture buying experience as easy and enjoyable as possible for you and your entire family.</p><p></p>"
+          }
+        },
+        "content_P9LBLp": {
+          "type": "content",
+          "settings": {
+            "title": "",
+            "body": "<p>You can also browse our website any time, day or night, to find the furniture pieces and home accents online. On our website you can place orders for doorstep delivery, white glove delivery service at real people prices, or in-store pick up. It's easy to decorate your home when you shop with Mor Furniture for Less.</p><h2>Why Shop Mor Furniture for Less</h2><p>There are countless benefits to shopping at Mor Furniture for Less, whether you are redesigning an entire room in your home or are searching for the final finishing details to create your dream space. Along with our convenient furniture store locations and hours, we provide customers with plenty of perks. When searching for \"the best furniture stores near me,\" Mor Furniture for Less is the place to go.</p><p>First, when you shop Mor you'll receive our <em>Double the Difference Guarantee, </em>which ensures you will never find another store with better pricing. In fact, should you find an identical piece of furniture at a local competitor, we'll refund you the difference <em><strong>times two. </strong></em>We also make sure to follow a price matching policy with our own items, so if something goes on sale after you make a purchase, you won't feel any buyer's remorse. Simply come back to the store and receive a refund on the difference in price!</p><p>There's no better way to shop with total peace of mind knowing that you'll get the best deals all the time. Don't wait for other retailers to run holiday says or door busters–while we certainly do run special sales, we still accommodate the lowest pricing in the area.</p><p>Another major perk when choosing Mor Furniture for Less as you search selection of \"furniture stores near me,\" is that we offer amazing protection plans that keep your furniture looking new, no matter what life has to throw at it. When you opt in to our SafeGuard Mor protection plans, you'll receive years of accidental protection; way beyond what the manufacturer offers. Our plans protect your furniture against daily wear and tear, spills, tears, and other damage that can inadvertently happen over time. Your furniture will stay in great shape for years to come.</p><h2>Shop Mor Furniture for Less Today</h2><p>Still searching terms like \"where's the nearest furniture store?\" Stop now and head on into Mor Furniture for Less! With so many furniture store locations on the West Coast, there's bound to be a showroom or outlet near you. Or, you can shop online and order your new furniture pieces for delivery–accents always ship free! Shop Mor Furniture for Less and make your house feel like home.</p><p>Here, you'll find everything you need to turn your house into a home. With complete sets of matching furniture for the bedroom, kitchen, living room, and so much more, you can re-vamp your space in no time. Additionally, we offer single products to help tie your room together according to your needs and the best home accents, like wall art, throw pillows, and more. Stop searching for \"furniture stores near me,\" and visit Mor Furniture for Less today.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_hPhYkR",
+        "content_P9LBLp"
+      ],
+      "name": "Content",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "store_locator_ERAe6B",
+    "widget_blog_x4KwLc",
+    "widget_more_links_MpR3dn",
+    "widget_recently_added_to_cart_product_KBVacC",
+    "widget_recently_viewed_GBwep7",
+    "widget_content_G4Vcwr"
+  ]
+}

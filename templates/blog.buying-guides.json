@@ -1,0 +1,118 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "blog_banner_k79aUM": {
+      "type": "blog-banner",
+      "name": "Blog Banner",
+      "settings": {
+        "blog_banner_image": "shopify://shop_images/Bliss_Tux_Loveseat_Chaise_Sectional_in_Mist_Gray_Styled_1_1.jpg",
+        "blog_banner_title": "Buying Guides",
+        "blog_banner_subtitle": "Your Guide to Choosing Furniture That Fits Your Style & Space"
+      }
+    },
+    "featured_blog_hNchg4": {
+      "type": "featured-blog",
+      "name": "Buying Guides",
+      "settings": {
+        "blog": "buying-guides",
+        "post_limit": 4,
+        "heading": "Buying Guides",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "show_view_all": false,
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_blog_dKfHzm": {
+      "type": "featured-blog",
+      "disabled": true,
+      "name": "Decorating & Design",
+      "settings": {
+        "blog": "decorating-design",
+        "post_limit": 4,
+        "heading": "Decorating & Design",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "show_view_all": false,
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_blog_9F48Ph": {
+      "type": "featured-blog",
+      "disabled": true,
+      "name": "Designer Series",
+      "settings": {
+        "blog": "designer-series",
+        "post_limit": 4,
+        "heading": "Designer Series",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "show_view_all": false,
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_blog_yabdLy": {
+      "type": "featured-blog",
+      "disabled": true,
+      "name": "Furniture Care & Maintenance",
+      "settings": {
+        "blog": "furniture-care-maintenance",
+        "post_limit": 4,
+        "heading": "Furniture Care & Maintenance",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": false,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "main": {
+      "type": "main-blog",
+      "disabled": true,
+      "settings": {
+        "layout": "grid",
+        "show_image": true,
+        "image_height": "medium",
+        "show_date": false,
+        "show_author": false,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "blog_banner_k79aUM",
+    "featured_blog_hNchg4",
+    "featured_blog_dKfHzm",
+    "featured_blog_9F48Ph",
+    "featured_blog_yabdLy",
+    "main"
+  ]
+}

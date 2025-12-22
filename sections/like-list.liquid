@@ -1,0 +1,187 @@
+{{ 'like-list-page.css' | asset_url | stylesheet_tag }}
+
+<div class="like-list page-width">
+  <h1>Wishlist</h1>
+  <like-list>
+    <div class="no-data" style="display: none">
+        <div class="no-data__subtitle">
+            You have no items in your wish list
+        </div>
+        <div class="no-data__text"><a href="{{ section.settings.empty_link | default: '/' }}">Click here to add items to your wishlist</a></div>
+    </div>
+    <div class="like-list__items" style="display: none">
+        <template data-like-item>
+            <div class="like-list__item--wrapper">
+                <div class="like-list__item">
+                    <div class="item-info">
+                        <img
+                            src=""
+                            sizes="
+                            (min-width: 1200px) 19vw,
+                            (min-width: 750px) 33vw,
+                            77vw
+                            "
+                            class="like-list__item-image"
+                            width="100"
+                            height="auto"
+                            loading="lazy"
+                        >
+                        <div class="like-list__item-details">
+                            <div class="like-list__item-title">
+                                <a href=""></a>
+                            </div>
+                            <div class="like-list__item-sku">
+                                SKU: <span></span>
+                            </div>
+                        </div>
+                    </div>
+                    {% comment %} 
+                        <like-qty-select class="item-qty">
+                        <details class="item-qty__details">
+                            <summary class="item-qty__summary">
+                                <span class="qty-count">1</span>
+                                {{ 'icon-arrow-down.svg' | inline_asset_content }}
+                            </summary>
+                            <div class="qty-options">
+                                {% for i in (1..10) %}
+                                    <div class="qty-options__button {% if forloop.first %}selected{% endif %}" data-qty="{{ i }}">{{ i }}</div>
+                                {% endfor %}
+                            </div>
+                        </details>
+                    </like-qty-select> 
+                    {% endcomment %}
+                    <like-qty-input class="quantity" data-product-handle="{{ product.handle }}">
+                        <button class="quantity__button" name="minus" type="button">
+                        <span class="visually-hidden">
+                            {{- 'products.product.quantity.decrease' | t: product: product.title | escape -}}
+                        </span>
+                        <span class="svg-wrapper">
+                            {{- 'icon-minus.svg' | inline_asset_content -}}
+                        </span>
+                        </button>
+                        <input
+                            class="quantity__input"
+                            type="number"
+                            name="quantity"
+                            id="Quantity-{{ section.id }}"
+                            data-min="1"
+                            min="1"
+                            step="1"
+                            value=""
+                        >
+                        <button class="quantity__button" name="plus" type="button">
+                        <span class="visually-hidden">
+                            {{- 'products.product.quantity.increase' | t: product: product.title | escape -}}
+                        </span>
+                        <span class="svg-wrapper">
+                            {{- 'icon-plus.svg' | inline_asset_content -}}
+                        </span>
+                        </button>
+                    </like-qty-input>
+                </div>
+                <div class="like-list__item-actions">
+                    <like-remove data-product-handle="{{ product.handle }}">
+                        <button class="like-list__item-remove button button--secondary" >
+                            <span class="icon-wishlist-remove">&nbsp;</span>Remove Item
+                        </button>
+                    </like-remove>
+                    <product-form data-section-id="{{ section.id }}">
+                        {% assign product = all_products['gia-round-counter-height-dining-table-4-stools-ngird'] %}
+                        {%- form 'product',
+                            product,
+                            id: product_form_id,
+                            class: 'form',
+                            novalidate: 'novalidate',
+                            data-type: 'add-to-cart-form'
+                        -%}
+                            <script type="application/json" product-added-cart-data>
+                            {
+                                "id": "{{ product.id }}",
+                                "handle": "{{ product.handle }}",
+                                "price": "{{ product.price | money }}",
+                                "compare_at_price": "{{ product.compare_at_price | money }}",
+                                "title": "{{ product.title | escape }}",
+                                "image": "{{ product.featured_image | img_url: 'master' }}"
+                            }
+                            </script>
+                            <input
+                                type="hidden"
+                                name="id"
+                                value="{{ product.selected_or_first_available_variant.id }}"
+                                class="product-variant-id"
+                            >
+                            <input type="hidden" name="quantity" value="1">
+                            <button
+                                id="{{ product_form_id }}-submit"
+                                type="submit"
+                                name="add"
+                                class="quick-add__submit button button--full-width button--secondary{% if horizontal_quick_add %} card--horizontal__quick-add{% endif %}"
+                                aria-haspopup="dialog"
+                                aria-labelledby="{{ product_form_id }}-submit title-{{ section_id }}-{{ card_product.id }}"
+                                aria-live="polite"
+                                data-sold-out-message="true"
+                                {% if product.selected_or_first_available_variant.available == false %}
+                                    disabled
+                                {% endif %}
+                            >
+                                <span class="add-to-cart-message">
+                                    {%- if product.selected_or_first_available_variant.available -%}
+                                        {{ 'icon-cart-new.svg' | inline_asset_content }}
+                                        {{ 'products.product.add_to_cart' | t }}
+                                    {%- else -%}
+                                        {{ 'products.product.sold_out' | t }}
+                                    {%- endif -%}
+                                </span>
+                                <span class="sold-out-message hidden">
+                                    {{ 'products.product.sold_out' | t }}
+                                </span>
+                                {%- if horizontal_quick_add -%}
+                                    <span class="icon-wrap">
+                                    {{- 'icon-plus.svg' | inline_asset_content -}}
+                                    </span>
+                                {%- endif -%}
+                                {%- render 'loading-spinner' -%}
+                            </button>
+                        {%- endform -%}
+                    </product-form>
+                </div>
+            </div>
+        </template>
+
+        <div class="product-list__container"></div>
+
+        <div class="like-list__wrapper--actions">
+            <like-add-all-to-cart>
+                <button class="like-list__add-all-to-cart button">
+                    Add All to Cart
+                </button>
+            </like-add-all-to-cart>
+        </div>
+    </div>
+    
+  </like-list>
+  {%- render 'loading-spinner' -%}
+</div>
+
+<script src="{{ 'like-list-page.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Like List",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "url",
+      "id": "empty_link",
+      "label": "Link to products page when wishlist is empty",
+    }
+  ],
+  "presets": [{
+    "name": "Like List"
+  }]
+}
+{% endschema %}

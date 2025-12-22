@@ -1,6 +1,8 @@
 {{ 'template-collection.css' | asset_url | stylesheet_tag }}
-{{ 'component-card.css' | asset_url | stylesheet_tag }}
+{% comment %} {{ 'component-card.css' | asset_url | stylesheet_tag }} {% endcomment %}
 {{ 'component-price.css' | asset_url | stylesheet_tag }}
+{{ 'promotional-product-card.css' | asset_url | stylesheet_tag }}
+{{ 'custom-pagination.css' | asset_url | stylesheet_tag }}
 
 {% if section.settings.image_shape == 'blob' %}
   {{ 'mask-blobs.css' | asset_url | stylesheet_tag }}
@@ -44,7 +46,7 @@
     .main-collection-product-grid-new1 .product-grid-container .grid__item {
       max-width: 100%;
       width: 100%;
-      background: white;
+      padding-bottom: 0;
     }
     .main-collection-product-grid-new1 .product-grid {
       margin-top: 18px;
@@ -110,37 +112,6 @@
       stroke: none;
       fill: var(--2-2, #537075);
     }
-    .main-collection-product-grid-new1 .pagination__item {
-      display: flex;
-      width: 32px;
-      height: 32px;
-      justify-content: center;
-      align-items: center;
-      border-radius: 4px;
-      border: 1px solid #D5D5D5;
-      background: #FFF;
-    }
-    .main-collection-product-grid-new1 .pagination__item--current {
-      border-color: var(--2-2, #537075);
-      color: var(--2-2, #537075);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
-    }
-    .main-collection-product-grid-new1 .pagination__item::after {
-      display: none !important;
-    }
-    .main-collection-product-grid-new1 .pagination__list>li {
-      flex: 0 0 32px;
-      max-width: 32px;
-    }
-    .main-collection-product-grid-new1 .pagination__list>li:not(:last-child) {
-      margin-right: 8px;
-    }
-    .main-collection-product-grid-new1 .pagination__item:hover {
-      background: var(--2-2, #537075);
-      color: white;
-    }
     @media screen and (min-width: 769px) {
       .section-{{ section.id }}-padding {
         padding-top: {{ section.settings.padding_top }}px;
@@ -154,21 +125,30 @@
         max-height: 100%;
       }
     }
+    @media screen and (max-width: 999px) {
+      .main-collection-product-grid-new1 .product-grid {
+        grid-template-columns: repeat(2, calc((100% - 10px) / 2));
+      }
+    }
 {%- endstyle -%}
 {{ 'custom-facets.css' | asset_url | stylesheet_tag }}
 
-<div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }} main-collection-product-grid-new1">
-  <div class="collection-page-width collection-name">{{ collection.title }}</div>
+<div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }} main-collection-product-grid-new1
+   product-style__{{ section.settings.product_card_style }}
+   promotional-product-card-mobile-column-{{ section.settings.promotional_style_column_mobile }}
+  "
+>
+  <div class="page-width collection-name">{{ section.settings.page_title }}</div>
   {% assign customized_product = collection.metafields.custom.customized_product %}
   {% if customized_product != blank %}
-    <div class="collection-page-width customized-product">
+    <div class="page-width customized-product">
       {{ customized_product }}
     </div>
   {% endif %}
   {%- paginate collection.products by section.settings.products_per_page -%}
     {% comment %} Sort is the first tabbable element when filter type is vertical {% endcomment %}
     {%- if section.settings.enable_sorting and section.settings.filter_type == 'vertical' -%}
-      <facet-filters-form-intermediate class="facets facets-vertical-sort collection-page-width small-hide">
+      <facet-filters-form-intermediate class="facets facets-vertical-sort page-width small-hide">
         {%- if section.settings.filter_type == 'vertical' -%}
           <div class="filter-header">
             <h2 class="facets__heading caption-large text-body" id="verticalTitle" tabindex="-1" visible>
@@ -214,40 +194,57 @@
               <h2 class="facet-filters__label caption-large text-body">
                 <label for="SortBy">Sort by</label>
               </h2>
-              <div class="select">
-                {%- assign sort_by = collection.sort_by | default: collection.default_sort_by -%}
-                <select
-                  name="sort_by"
-                  class=""
-                  id="SortBy"
-                  aria-describedby="a11y-refresh-page-message"
-                >
-                  {%- for option in collection.sort_options -%}
-                    <option
-                      value="{{ option.value | escape }}"
-                      {% if option.value == sort_by %}
-                        selected="selected"
-                      {% endif %}
-                    >
-                      {{ option.name | escape }}
-                    </option>
-                  {%- endfor -%}
-                </select>
-              </div>
+              <custom-select
+                name="sort_by"
+                id="SortBy"
+                value="{{ collection.sort_by | default: collection.default_sort_by }}"
+                options='[
+                  {"value": "manual", "text": "Featured"},
+                  {"value": "best-selling", "text": "Best selling"},
+                  {"value": "title-ascending", "text": "Alphabetically, A-Z"},
+                  {"value": "title-descending", "text": "Alphabetically, Z-A"},
+                  {"value": "price-ascending", "text": "Price, low to high"},
+                  {"value": "price-descending", "text": "Price, high to low"},
+                  {"value": "created-ascending", "text": "Date, old to new"},
+                  {"value": "created-descending", "text": "Date, new to old"}
+                ]'
+                aria-describedby="a11y-refresh-page-message"
+              >
+              </custom-select>
+            </div>
+            <div class="product-count-vertical light" role="status">
+              <h2 class="product-count__text text-body">
+                <span id="ProductCountDesktop">
+                  {%- if collection.results_count -%}
+                    {{
+                      'templates.search.results_with_count'
+                      | t: terms: collection.terms, count: collection.results_count
+                    }}
+                  {%- elsif collection.products_count == collection.all_products_count -%}
+                    {{ 'products.facets.product_count_simple' | t: count: collection.products_count }}
+                  {%- else -%}
+                    {{
+                      'products.facets.product_count'
+                      | t: product_count: collection.products_count, count: collection.all_products_count
+                    }}
+                  {%- endif -%}
+                </span>
+              </h2>
+              {%- render 'loading-spinner' -%}
             </div>
           </div>
         </form>
       </facet-filters-form-intermediate>
     {%- endif -%}
     {% assign active_filter_count = 0 %}
-    <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical collection-page-width{% endif %}">
+    <div class="{% if section.settings.filter_type == 'vertical' %} facets-vertical page-width{% endif %}">
       {{ 'component-facets.css' | asset_url | stylesheet_tag }}
       <script src="{{ 'facets_intermediate.js' | asset_url }}" defer="defer"></script>
       {%- if section.settings.enable_filtering or section.settings.enable_sorting -%}
         <div class="filter-aside">
           <aside
             aria-labelledby="verticalTitle"
-            class="facets-wrapper{% unless section.settings.enable_filtering %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} collection-page-width{% endif %}"
+            class="facets-wrapper{% unless section.settings.enable_filtering %} facets-wrapper--no-filters{% endunless %}{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
             id="main-collection-filters"
             data-id="{{ section.id }}"
           >
@@ -269,6 +266,80 @@
           data-cascade
         {% endif %}
       >
+        {% assign collection_filter_links = section.blocks | where: "type", "item" %}
+        {% assign collection_promotion_banner = section.blocks | where: "type", "promotion_banner" %}
+        {% if collection_filter_links.size > 0 %}
+          {{ 'collection-custom-filter-link.css' | asset_url | stylesheet_tag }}
+          <collection-custom-filter>
+            <div class="collection-custom-filter-link-items">
+              {% for block in collection_filter_links %}
+                <div class="custom-filter-link-item">
+                  {% if block.settings.filter_item_image != blank %}
+                    <img
+                      src="{{ block.settings.filter_item_image | img_url: 'origin' }}"
+                      alt="{{ block.settings.filter_item_text }}"
+                      class="custom-filter-link-item__image"
+                      width="50"
+                      height="auto"
+                    >
+                  {% endif %}
+                  <span class="custom-filter-link-item__text">{{ block.settings.filter_item_text }}</span>
+                  {% if block.settings.filter_item_link != blank %}
+                    <a href="{{ block.settings.filter_item_link }}" class="custom-filter-link-item__link"></a>
+                  {% endif %}
+                </div>
+              {% endfor %}
+            </div>
+          </collection-custom-filter>
+
+          <script src="{{ 'collection-custom-filter.js' | asset_url }}" defer></script>
+        {% endif %}
+
+        {% if collection_promotion_banner.size > 0 %}
+          {{ 'collection-custom-filter-link.css' | asset_url | stylesheet_tag }}
+          <div class="collection-promotion-banners">
+            {% for block in collection_promotion_banner %}
+              {% if block.settings.banner_small_text != blank or block.settings.banner_text != blank  %}
+                <div class="promotion-banner-item">
+                  {% if block.settings.banner_small_text != blank %}
+                    <div class="promotion-banner-item__small-text">{{ block.settings.banner_small_text }}</div>
+                  {% endif %}
+                  {% if block.settings.banner_text != blank %}
+                    <div class="promotion-banner-item__text">{{ block.settings.banner_text }}</div>
+                  {% endif %}
+                  {% if block.settings.banner_link != blank %}
+                    <a href="{{ block.settings.banner_link }}" class="promotion-banner-item__link"></a>
+                  {% endif %}
+                </div>
+              {% else %}
+                <div class="promotion-banner-item--image">
+                  {% if block.settings.banner_image_pc != blank %}
+                    <img
+                      src="{{ block.settings.banner_image_pc | img_url: 'master' }}"
+                      alt="Promotion Banner"
+                      class="promotion-banner-item__image small:hide"
+                      width="100%"
+                      height="auto"
+                    >
+                  {% endif %}
+                  {% if block.settings.banner_image_mobile != blank %}
+                    <img
+                      src="{{ block.settings.banner_image_mobile | img_url: 'master' }}"
+                      alt="Promotion Banner"
+                      class="promotion-banner-item__image medium:hide large:hide"
+                      width="100%"
+                      height="auto"
+                    >
+                  {% endif %}
+                  {% if block.settings.banner_link != blank %}
+                    <a href="{{ block.settings.banner_link }}" class="promotion-banner-item__link"></a>
+                  {% endif %}
+                </div>
+              {% endif %}
+            {% endfor %}
+          </div>
+        {% endif %}
+
         <facet-filters-form-intermediate class="facets">
           {%- if section.settings.filter_type == 'vertical' -%}
             <div class="active-facets active-facets-desktop">
@@ -320,7 +391,7 @@
           {%- endif -%}
         </facet-filters-form-intermediate>
         {%- if collection.products.size == 0 -%}
-          <div class="collection collection--empty collection-page-width" id="product-grid" data-id="{{ section.id }}">
+          <div class="collection collection--empty page-width" id="product-grid" data-id="{{ section.id }}">
             <div class="loading-overlay gradient"></div>
             <div class="title-wrapper center">
               <h2 class="title title--primary">
@@ -335,7 +406,7 @@
           </div>
         {%- else -%}
           <product-list
-            class="collection{% if section.settings.filter_type != 'vertical' %} collection-page-width{% endif %}"
+            class="collection{% if section.settings.filter_type != 'vertical' %} page-width{% endif %}"
           >
             <div class="loading-overlay gradient"></div>
             <ul
@@ -361,14 +432,19 @@
                     style="--animation-order: {{ forloop.index }};"
                   {% endif %}
                 >
-                  {% render 'more-in-collection-card', product: product %}
+                  {% assign product_card_style = section.settings.product_card_style %}
+                  {% if product_card_style == 'normal' %}
+                    {% render 'more-in-collection-card', product: product, open_modal: true, show_second_image: true %}
+                  {% elsif product_card_style == 'promotional' %}
+                    {% render 'promotional-product-card', product: product, open_modal: true %}
+                  {% endif %}
                 </li>
                 {%- assign skip_card_product_styles = true -%}
               {%- endfor -%}
             </ul>
 
             {%- if paginate.pages > 1 -%}
-              {% render 'pagination', paginate: paginate, anchor: '' %}
+              {% render 'pagination-collection-ajax', paginate: paginate, anchor: '', class: 'custom-pagination' %}
               {% comment %}
                 <div class="product-list-footer">
                   <div
@@ -391,17 +467,56 @@
   {%- endif -%}
 </div>
 
+
 {% schema %}
 {
   "name": "Intermediate Collection",
   "class": "section",
   "settings": [
     {
+      "type": "text",
+      "id": "page_title",
+      "label": "Page Title",
+      "default": "{{ collection.title }}"
+    },
+    {
+      "type": "select",
+      "id": "product_card_style",
+      "options": [
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "promotional",
+          "label": "Promotional"
+        }
+      ],
+      "default": "normal",
+      "label": "Product Card Style"
+    },
+    {
+      "type": "select",
+      "id": "promotional_style_column_mobile",
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        }
+      ],
+      "default": "1",
+      "label": "Promotional style column on mobile"
+    },
+    {
       "type": "range",
       "id": "products_per_page",
       "min": 8,
-      "max": 36,
-      "step": 4,
+      "max": 48,
+      "step": 1,
       "default": 16,
       "label": "t:sections.main-collection-product-grid.settings.products_per_page.label"
     },
@@ -414,22 +529,7 @@
       "default": 4,
       "label": "t:sections.main-collection-product-grid.settings.columns_desktop.label"
     },
-    {
-      "type": "select",
-      "id": "columns_mobile",
-      "default": "2",
-      "label": "t:sections.main-collection-product-grid.settings.columns_mobile.label",
-      "options": [
-        {
-          "value": "1",
-          "label": "t:sections.main-collection-product-grid.settings.columns_mobile.options__1.label"
-        },
-        {
-          "value": "2",
-          "label": "t:sections.main-collection-product-grid.settings.columns_mobile.options__2.label"
-        }
-      ]
-    },
+    
     {
       "type": "color_scheme",
       "id": "color_scheme",
@@ -586,7 +686,7 @@
       "id": "padding_top",
       "min": 0,
       "max": 100,
-      "step": 4,
+      "step": 1,
       "unit": "px",
       "label": "t:sections.all.padding.padding_top",
       "default": 36
@@ -602,6 +702,62 @@
       "default": 36
     }
   ],
+  "blocks": [
+    {
+      "type": "promotion_banner",
+      "name": "Promotion Banner",
+      "settings": [{
+        "type": "text",
+        "id": "banner_text",
+        "label": "Banner Text",
+        "default": "Up to 50% off"
+      },
+      {
+        "type": "text",
+        "id": "banner_small_text",
+        "label": "Banner Small Text",
+        "default": "BLACK FRIDAY SALE"
+      },
+      {
+        "type": "header",
+        "content": "Banner Image",
+        "info": "If no text is added, you can upload banner images instead."
+      },
+      {
+        "type": "image_picker",
+        "id": "banner_image_pc",
+        "label": "Banner Image PC",
+        "info": "Recommend size: 1208px * 130px"
+      },
+      {
+        "type": "image_picker",
+        "id": "banner_image_mobile",
+        "label": "Banner Image Mobile",
+        "info": "Recommend size: 750px * 130px"
+      },
+      {
+        "type": "url",
+        "id": "banner_link",
+        "label": "Banner Link"
+      }]
+    },
+    {
+    "type": "item",
+    "name": "Filter Item",
+    "settings": [{
+      "type": "text",
+      "id": "filter_item_text",
+      "label": "Filter Item Text"
+    }, {
+      "type": "url",
+      "id": "filter_item_link",
+      "label": "Filter Item Link"
+    }, {
+      "type": "image_picker",
+      "id": "filter_item_image",
+      "label": "Filter Item Image"
+    }]
+  }],
   "presets": [
     {
       "name": "Intermediate Collection"

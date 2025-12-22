@@ -14,7 +14,7 @@
   .product-image-with-text .image-with-text__grid {
     align-items: center;
     display: flex;
-    margin-bottom: 3rem;
+    margin-bottom: 30px;
     background: white;
     color: #5A6E72;
   }
@@ -51,17 +51,18 @@
   }
   .product-image-with-text .image-with-text__heading {
     margin: 0;
-    color: #434341;
-    font-family: Figtree;
-    margin-bottom: 2.5rem;
+    color: var(--2-2, #537075);
     font-weight: 700;
+    font-size: 34px;
+    margin-bottom: 25px;
   }
 
   .product-image-with-text .image-with-text__text {
     margin: 0;
-    color: #5A6E72;
-    font-family: Figtree;
+    color: var(--Color, #434341);
     font-weight: 400;
+    line-height: 150%;
+    font-size: 16px;
   }
   @media screen and (max-width: 990px) {
     .product-image-with-text {
@@ -86,36 +87,46 @@
       padding-bottom: {{ section.settings.mobile_padding_bottom }}px !important;
     }
   }
+  @media screen and (max-width: 768px) {
+    .product-image-with-text .image-with-text__heading {
+      font-size: 23px;
+    }
+    .product-image-with-text .image-with-text__content-inner {
+      width: 100%;
+      padding: 0 23px;
+    }
+  }
 </style>
-{% assign pics = product.metafields.custom.pic1
-  | append: ','
-  | append: product.metafields.custom.pic2
-  | append: ','
-  | append: product.metafields.custom.pic3
+
+{% liquid
+  assign image1 = product.metafields.custom.custom_product_extra_data_web_feature_1_image
+  assign image2 = product.metafields.custom.custom_product_extra_data_web_feature_2_image
+  assign image3 = product.metafields.custom.custom_product_extra_data_web_feature_3_image
+  assign block_output_count = 0
 %}
-{% assign _pics = pics | split: ',' %}
-{% if _pics.size > 0 %}
+
+{% if image1 or image2 or image3 %}
   <div
-    class="product-image-with-text color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
-    style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;"
+    class="product-image-with-text mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
   >
-    <div class="delivery-page-width">
+    <div class="page-width">
       {% if section.settings.title != blank %}
-        <h2 class="section-title fs-34">
-          {{ section.settings.title | escape }}
-        </h2>
+        <div class="section-heading">
+          <h2>{{ section.settings.title | escape }}</h2>
+        </div>
       {% endif %}
 
       <div class=" image-with-text">
         {% for block in section.blocks %}
-          {% assign feature = 'feature' | append: forloop.index %}
-          {% assign description = 'description' | append: forloop.index %}
-          {% assign image = 'pic' | append: forloop.index %}
+          {% assign feature = 'product_extra_data_web_feature_' | append: forloop.index | append: '_name' %}
+          {% assign description = 'product_extra_data_web_feature_' | append: forloop.index | append: '_des' %}
+          {% assign image = 'custom_product_extra_data_web_feature_' | append: forloop.index | append: '_image' %}
 
           {% if product.metafields.custom[image] != blank
-            or product.metafields.custom[feature] != blank
-            or product.metafields.custom[description] != blank
+            and product.metafields.custom[feature] != blank
+            and product.metafields.custom[description] != blank
           %}
+            {% assign block_output_count = block_output_count | plus: 1 %}
             <div class="image-with-text__grid {% if block.settings.image_position == "right" %}image-with-text__grid--reverse{% endif %}">
               {%- if product.metafields.custom[image] != blank -%}
                 <div class="image-with-text__media">
@@ -135,8 +146,8 @@
               {% if feature != blank and description != blank %}
                 <div class="image-with-text__content">
                   <div class="image-with-text__content-inner">
-                    <h2 class="image-with-text__heading fs-34">{{ product.metafields.custom[feature] }}</h2>
-                    <div class="image-with-text__text fs-16">{{ product.metafields.custom[description] }}</div>
+                    <h2 class="image-with-text__heading">{{ product.metafields.custom[feature] }}</h2>
+                    <div class="image-with-text__text">{{ product.metafields.custom[description] }}</div>
                   </div>
                 </div>
               {% endif %}
@@ -146,11 +157,28 @@
       </div>
     </div>
   </div>
+
+  {% if block_output_count == 0 %}
+    <style>
+      .product-image-with-text-section {
+        display: none;
+      }
+    </style>
+  {% endif %}
+{% else %}
+  <style>
+    .product-image-with-text-section {
+      display: none;
+    }
+  </style>
 {% endif %}
 {% schema %}
 {
   "name": "Product Image With Text",
-  "class": "section",
+  "class": "section product-image-with-text-section",
+  "enabled_on": {
+    "templates": ["product"]
+  },
   "settings": [
     {
       "type": "color_scheme",

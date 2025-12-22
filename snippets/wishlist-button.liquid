@@ -1,4 +1,11 @@
-<product-collect class="wishlist-wrapper" product-id="{{ id }}">
+<product-collect class="wishlist-wrapper" 
+  product-handle="{{ product.handle }}"
+  product-img="{{ product.featured_image | img_url: 'small' }}"
+  product-title="{{ product.title }}"
+  product-sku="{{ product.selected_or_first_available_variant.sku }}"
+  product-variant-id="{{ product.selected_or_first_available_variant.id }}"
+  product-url="{{ product.url }}"
+>
   <span>{{ 'icon-wishlist.svg' | inline_asset_content }}</span>
   <span>{{ 'icon-wishlist-active.svg' | inline_asset_content }}</span>
 </product-collect>

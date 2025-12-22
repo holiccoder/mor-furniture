@@ -1,131 +1,75 @@
 {% style %}
-  .delivery-description-section {
-    background: #fff;
-    color: #2b2b2b;
-    position: relative;
-  }
-  #delivery-description-section-{{ section.id }}.delivery-description-section.padding-top-{{ section.settings.padding_top }} {
-    padding-top: {{ section.settings.padding_top }}px;
-  }
-  #delivery-description-section-{{ section.id }}.delivery-description-section.padding-bottom-{{ section.settings.padding_bottom }} {
-    padding-bottom: {{ section.settings.padding_bottom }}px;
-  }
-  .delivery-description-heading {
-    margin-bottom: 3.6rem;
-    line-height: 7rem;
-    color: #222;
-    font-family: var(--font-heading-family);
-    margin-top: 0;
-  }
-  .delivery-description-text {
-    color: #2b2b2b;
-    line-height: 4.5rem;
-  }
-  .delivery-description-title {
-    font-family: var(--font-heading-family);
-  }
-  .delivery-description-text p {
-    font-size: 30px;
-    margin: 2.2rem 0 4.4rem 0;
-  }
-  .delivery-message {
-    margin-top: 4.9rem;
-  }
-  .delivery-description-description p {
-    margin-top: 0;
-    margin-bottom: 4rem;
-    font-family: 'Avenir Next LT Pro Medium';
-  }
-  .delivery-description-description:last-child p {
-    margin-bottom: 0;
-  }
-  .delivery-description-container {
-    position: relative;
-    z-index: 2;
-  }
-  @media (max-width: 768px) {
-    #delivery-description-section-{{ section.id }}.delivery-description-section.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
-      padding-top: {{ section.settings.mobile_padding_top }}px;
-    }
-    #delivery-description-section-{{ section.id }}.delivery-description-section.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
-      padding-bottom: {{ section.settings.mobile_padding_bottom }}px;
-    }
-    div.mobile-background-color {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 1;
-      display: block;
-    }
-    .delivery-description-heading {
-      font-family: Aleo;
-      font-weight: 600;
-      font-size: 28px !important;
-      margin-bottom: 0;
-    }
-    .delivery-description-section {
-      padding-bottom: 0;
-      padding-top: 0;
-    }
-    .delivery-description-title {
-      font-family: Aleo;
-      font-weight: 600;
-      font-size: 20px !important;
-    }
-    .delivery-description-title p {
-      margin-bottom: 8px;
-      margin-top: 10px;
-    }
-    .delivery-description-description p {
-      margin-bottom: 3rem;
-    }
-    .delivery-description-description p,
-    .delivery-description-description strong {
-      font-size: 12px !important;
-      font-family: Figtree;
-      font-weight: 400;
-    }
-  }
+        .delivery-description-section {
+          position: relative;
+        }
+        .delivery-description-section p {
+          margin: 0;
+        }
+        .delivery-description-heading {
+          color: var(--Color, #434341);
+          font-family: Aleo;
+          font-size: 42px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          margin-bottom: 32px;
+        }
+        .delivery-description-text p {
+          font-size: 30px;
+        }
+        .delivery-description-description {
+          color: var(--Color, #434341);
+          font-family: Figtree;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 140%; /* 22.4px */
+          margin-bottom: 16px;
+        }
+        .delivery-description-container {
+          position: relative;
+          z-index: 2;
+        }
+        .delivery-message {
+          color: #616161;
+          font-size: 14px;
+        }
+        @media (max-width: 768px) {
+          .delivery-description-heading {
+            font-size: 24px;
+            margin-bottom: 24px;
+          }
+          .delivery-description-description {
+            font-size: 14px;
+            margin-bottom: 16px;
+          }
+          .delivery-message {
+            font-size: 12px;
+          }
+        }
 {% endstyle %}
 <section
   id="delivery-description-section-{{ section.id }}"
   class="delivery-description-section  {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} padding-top-{{ section.settings.padding_top }} padding-bottom-{{ section.settings.padding_bottom }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
   style="--theme-color: {{ section.settings.theme_color }};"
 >
-  {% if section.settings.mobile_background_color %}
-    <div class="mobile-background-color" style="background-color: {{ section.settings.mobile_background_color }}"></div>
-  {% endif %}
-  <div class="delivery-description-container delivery-page-width">
+  <div class="delivery-description-container page-width">
     {% for block in section.blocks %}
       {% case block.type %}
         {% when 'heading' %}
-          <h2 class="delivery-description-heading fs-{{ block.settings.heading_font_size }}">
+          <h2 class="delivery-description-heading">
             {{ block.settings.heading }}
           </h2>
         {% when 'title' %}
-          <div class="delivery-description-title fs-40 small:hide" style="color: {{ block.settings.title_color }}">
-            {{ block.settings.title | newline_to_br }}
-          </div>
-          <div
-            class="delivery-description-title fs-40 medium:hide"
-            style="color: {{ block.settings.mobile_title_color }}"
-          >
+          <div class="delivery-description-title">
             {{ block.settings.title | newline_to_br }}
           </div>
         {% when 'description' %}
-          <div class="delivery-description-description fs-{{ block.settings.size }} small:hide">
-            {{ block.settings.title | newline_to_br }}
-          </div>
-          <div
-            class="delivery-description-description fs-{{ block.settings.size }} medium:hide"
-            style="color: {{ block.settings.mobile_text_color }}"
-          >
+          <div class="delivery-description-description">
             {{ block.settings.title | newline_to_br }}
           </div>
         {% when 'message' %}
-          <div class="delivery-message fs-{{ block.settings.message_font_size }}">{{ block.settings.text }}</div>
+          <div class="delivery-message">{{ block.settings.text }}</div>
       {% endcase %}
     {% endfor %}
   </div>
@@ -133,45 +77,8 @@
 {% schema %}
 {
   "name": "Delivery Description",
-  "settings": [
-    {
-      "type": "color",
-      "id": "mobile_background_color",
-      "label": "Mobile Background Color"
-    },
-    {
-      "type": "range",
-      "id": "padding_top",
-      "label": "Padding Top",
-      "min": 0,
-      "max": 100,
-      "default": 0
-    },
-    {
-      "type": "range",
-      "id": "padding_bottom",
-      "label": "Padding Bottom",
-      "min": 0,
-      "max": 100,
-      "default": 0
-    },
-    {
-      "type": "range",
-      "id": "mobile_padding_top",
-      "label": "Mobile Padding Top",
-      "min": 0,
-      "max": 100,
-      "default": 0
-    },
-    {
-      "type": "range",
-      "id": "mobile_padding_bottom",
-      "label": "Mobile Padding Bottom",
-      "min": 0,
-      "max": 100,
-      "default": 0
-    }
-  ],
+  "class": "section",
+  "settings": [],
   "blocks": [
     {
       "type": "heading",
@@ -182,35 +89,6 @@
           "id": "heading",
           "label": "Heading",
           "default": "White Glove Furniture Delivery Service"
-        },
-        {
-          "type": "range",
-          "id": "heading_font_size",
-          "label": "Heading Font Size",
-          "min": 0,
-          "max": 100,
-          "default": 20
-        }
-      ]
-    },
-    {
-      "type": "title",
-      "name": "Title",
-      "settings": [
-        {
-          "type": "richtext",
-          "id": "title",
-          "label": "Title"
-        },
-        {
-          "type": "color",
-          "id": "title_color",
-          "label": "Title Color"
-        },
-        {
-          "type": "color",
-          "id": "mobile_title_color",
-          "label": "Mobile Title Color"
         }
       ]
     },
@@ -222,20 +100,6 @@
           "type": "richtext",
           "id": "title",
           "label": "Title"
-        },
-        {
-          "type": "range",
-          "id": "size",
-          "label": "Font Size",
-          "default": 30,
-          "min": 0,
-          "max": 50
-        },
-        {
-          "type": "color",
-          "id": "mobile_text_color",
-          "label": "Mobile Text Color",
-          "default": "#2b2b2b"
         }
       ]
     },
@@ -247,14 +111,6 @@
           "type": "richtext",
           "id": "text",
           "label": "Text"
-        },
-        {
-          "type": "range",
-          "id": "message_font_size",
-          "label": "Message Font Size",
-          "min": 0,
-          "max": 100,
-          "default": 20
         }
       ]
     }

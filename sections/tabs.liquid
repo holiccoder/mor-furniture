@@ -10,8 +10,6 @@
   }
 }
 .section--tabs {
-    font-weight: 700;
-    font-size: 34px;
     line-height: 1.6em;
     text-align: center;
 }
@@ -21,11 +19,12 @@
     flex-wrap: wrap;
     justify-content: center;
 }
-
+.section--tabs .section-heading h2 {
+  color: #434341;
+}
 .section--tabs .tab-item {
     position: relative;
     width: 50%;
-    color: #344054;
     cursor: pointer;
     padding-bottom: 18px;
 }
@@ -34,9 +33,9 @@
     position: absolute;
     content: '';
     width: 100%;
-    height: 8px;
+    height: 4px;
     border-radius: 30px;
-    background: #c1c1c1;
+    background: var(--2, #35454E);;
     bottom: 0;
     left: 0;
 }
@@ -50,16 +49,18 @@
     }
 } 
 {%- endstyle -%}
-<div class="color-{{ section.settings.color_schema }} gradient section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+<div class="section-{{ section.id }}-padding {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
     <div class="delivery-page-width">
         <custom-tab class="section--tabs__content">
             {% for block in section.blocks %}
                 {% if block.settings.tab_title %}
                     <div 
-                        class="tab-item {% if forloop.index == 1 %}active{% endif %}"
+                        class="tab-item section-heading {% if forloop.index == 1 %}active{% endif %}"
                         data-tab-id="{{ block.settings.tab_id | handle }}"
                     >
+                      <h2>
                         {{ block.settings.tab_title }}
+                      </h2>
                     </div>
                 {% endif %}
             {% endfor %}
@@ -85,9 +86,11 @@ customElements.define("custom-tab", class extends HTMLElement {
       this.tabs.forEach(tab => tab.classList.remove('active'));
       tab.classList.add('active');
       const tabId = tab.getAttribute('data-tab-id');
+
+      if (!tabId) return;
       
       const content = document.querySelector(`[data-tab-target=${tabId}].tab-section-target`);
-      console.log('content', content,`.tab-section-target[data-tab-target=${tabId}]`)
+      // console.log('content', content,`.tab-section-target[data-tab-target=${tabId}]`)
       if (content) {
         this.hideAllTargets()
         const targetSection = content.closest(".shopify-section");
@@ -112,7 +115,7 @@ customElements.define("custom-tab", class extends HTMLElement {
 {% schema %}
  {
   "name": "tabs",
-  "class": "section--tabs",
+  "class": "section--tabs section",
   "settings": [
       {
         "type": "color_scheme",

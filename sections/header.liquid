@@ -5,9 +5,12 @@
 {%- if settings.predictive_search_enabled -%}
   <link rel="stylesheet" href="{{ 'component-price.css' | asset_url }}" media='print' onload="this.media='all'">
 {%- endif -%}
-{%- if section.settings.menu_type_desktop == 'mega' -%}
-  <link rel="stylesheet" href="{{ 'component-mega-menu.css' | asset_url }}" media="print" onload="this.media='all'">
-{% endif %}
+{% comment %} 
+  Moved this code to base.css
+  {%- if section.settings.menu_type_desktop == 'mega' -%}
+    <link rel="stylesheet" href="{{ 'component-mega-menu.css' | asset_url }}" media="print" onload="this.media='all'">
+  {% endif %} 
+{% endcomment %}
 
 {%- assign input_id = "search-input" -%}
 
@@ -46,7 +49,6 @@
   .list-menu > li {
     padding: 0 17px;
   }
-
   .list-menu--inline {
     display: inline-flex;
     flex-wrap: wrap;
@@ -90,7 +92,7 @@
 
   @media screen and (min-width: 990px) {
     .header {
-      padding-top: {{ section.settings.padding_top }}px;
+      padding-top: {{ section.settings.padding_top }}px !important;
       padding-bottom: {{ section.settings.padding_bottom }}px;
     }
   }
@@ -208,7 +210,7 @@
         <form action="{{ routes.search_url }}" method="get" role="search" class="search search-modal__form">
           <div class="field">
             <input
-              class="search__input field__input"
+              class="search__input field__input unx-desktop"
               id="{{ input_id }}"
               type="search"
               name="q"
@@ -329,7 +331,7 @@
           if section.settings.menu_type_desktop == 'dropdown'
             render 'header-dropdown-menu'
           elsif section.settings.menu_type_desktop != 'drawer'
-            render 'header-mega-menu'
+            render 'header-mega-menu', section: section
           endif
         endif
       %}
@@ -345,7 +347,7 @@
           <form action="{{ routes.search_url }}" method="get" role="search" class="search search-modal__form">
             <div class="field">
               <input
-                class="search__input field__input"
+                class="search__input field__input unx-mobile"
                 id="{{ input_id }}"
                 type="search"
                 name="q"
@@ -396,7 +398,7 @@
             </search-form>
           {%- endif -%}
         </div>
-        <span class="svg-icon">{{ "icon-location-2.svg" | inline_asset_content }}</span>
+        <a href="/pages/store-locator" class="svg-icon">{{ "icon-location-2.svg" | inline_asset_content }}</a>
       </div>
     </div>
   </header>
@@ -601,6 +603,21 @@
   "max_blocks": 3,
   "settings": [
     {
+      "type": "url",
+      "id": "guide_help_link",
+      "label": "Help link",
+    },
+    {
+      "type": "url",
+      "id": "guide_store_link",
+      "label": "Stores link",
+    },
+    {
+      "type": "url",
+      "id": "guide_like_link",
+      "label": "Favorite link",
+    },
+    {
       "type": "select",
       "id": "mobile_logo_position",
       "options": [
@@ -621,6 +638,22 @@
       "id": "menu",
       "default": "main-menu",
       "label": "t:sections.header.settings.menu.label"
+    },
+    {
+      "type": "select",
+      "id": "mega_media_type",
+      "label": "Mega media type",
+      "default": "list",
+      "options": [
+        {
+          "value": "list",
+          "label": "List"
+        },
+        {
+          "value": "swiper",
+          "label": "Swiper"
+        }
+      ]
     },
     {
       "type": "select",
@@ -764,7 +797,7 @@
           "type": "text",
           "id": "menu_name",
           "label": "Menu name",
-          "info": "分配到指定菜单下, 例:Living Room"
+          "info": "Assign this to a specific menu, e.g., Living Room"
         },
         {
           "type": "image_picker",

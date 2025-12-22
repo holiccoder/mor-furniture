@@ -10,49 +10,12 @@
   endfor
 %}
 
-<div class="widget-shop-best {{ section.id }}">
-  <div class="page-width">
-    <div class="section-heading">
-      <h2>{{ section.settings.heading }}</h2>
-    </div>
 
-    {% if collection_num > 1 %}
-      <div class="widget-shop-best__tab">
-        <div class="widget-shop-best__tab--wrapper">
-          {% for block in section.blocks %}
-            {% if block.type == 'collection' %}
-              <div class="widget-shop-best__tab--item{% if forloop.first %} active{% endif %}"
-                data-tab-target="{{ block.id }}"
-              >
-                {{ block.settings.title }}
-              </div>
-            {% endif %}
-          {% endfor %}
-        </div>
-      </div>
-    {% endif %}
-
-    {% if has_collection %}
-      {% assign collection_forloop = 0 %}
-      {% for block in section.blocks %}
-        {% if block.type == 'collection' %}
-          {% assign collection_forloop = collection_forloop | plus: 1 %}
-          <div class="widget-shop-best__collection{% if collection_forloop == 1 %} widget-shop-best__collection--active{% endif %}" data-tab-target="{{ block.id }}">
-            {% render 'widget-shop-best__collection', collection: block.settings.collection %}
-          </div>
-        {% endif %}
-      {% endfor %}
-    {% else %}
-      {% render 'widget-shop-best__product', section: section %}
-    {% endif %}
-
-  </div>
-</div>
 
 <style>
   .widget-shop-best {
     background: #F1ECE2;
-    padding: 35px 0 45px;
+    padding: calc({{ settings.spacing_sections }}px - 10px) 0 {{ settings.spacing_sections }}px;
   }
   .widget-shop-best h2 {
     text-align: center;
@@ -96,6 +59,21 @@
     overflow: hidden;
     padding: 20px;
     gap: 38px;
+    width: 100%;
+  }
+
+  .widget-shop-best .shop_best-product .skeleton-image {
+    position: relative;
+  }
+
+  .widget-shop-best .shop_best-product .skeleton-image .shop_best-product_link {
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
   }
   .widget-shop-best__tab--item {
     cursor: pointer;
@@ -128,7 +106,7 @@
   
   .widget-shop-best h3 {
     margin: 41px 0 15px;
-    height: 61px;
+    height: 44px;
     font-family: var(--font-body-family);
     color: var(--3, #444340);
     font-size: 18px;
@@ -136,38 +114,58 @@
     line-height: normal;
     text-transform: capitalize;
   }
+
+  .widget-shop-best h3 a {
+     color: var(--3, #444340);
+     text-decoration: none;
+  }
   .widget-shop-best .shop_best-product_footer {
     display: flex;
     gap: 1rem;
-    padding-right: 1.4rem;
     flex-direction: column;
+  }
+  .widget-shop-best .swiper-slide {
+    display: flex;
+    height: unset;
   }
   .widget-shop-best .shop_best-product_price {
     display: flex;
     align-content: center;
     flex-wrap: wrap;
-    color: var(--2-2, #537075);
+    color: {{ section.settings.price_color }};
     font-size: 22px;
-    font-weight: 600;
+    font-weight: 700;
     line-height: normal;
   }
   .widget-shop-best .shop_best-product_price .currency {
     display: inline-block;
-    font-size: 16px;
-    vertical-align: super;
+    {% comment %} font-size: 16px; {% endcomment %}
+    {% comment %} vertical-align: super; {% endcomment %}
     margin-right: 3px;
   }
   .widget-shop-best .shop_best-product_button {
     --icon-size: 48px;
-    width: var(--icon-size);
+    {% comment %} width: var(--icon-size); {% endcomment %}
     height: var(--icon-size);
-    border-radius: 31px;
+    border-radius: 4px;
+    padding: 0 10px;
     background: var(--2-2, #537075);
     color: #fff;
     box-sizing: border-box;
     display: flex;
     justify-content: center;
     align-items: center;
+    cursor: pointer;
+  }
+  .widget-shop-best product-form button[type="submit"] {
+    margin: 0;
+    width: auto;
+    height: 34px;
+    background: #35454e;
+    color: #fff;
+    font-weight: 400;
+    padding: 0 10px;
+    border-radius: 4px;
   }
 
   .widget-shop-best .shop_best-product_button svg {
@@ -175,35 +173,25 @@
     width: var(--svg-size);
     height: var(--svg-size);
   }
-  .widget-shop-best .jdgm-prev-badge .jdgm-star{
-    color: #2B2B2B;
-  }
-  .widget-shop-best .jdgm-widget.jdgm-preview-badge {
-    font-size: 1.2rem;
-  }
-  .widget-shop-best .jdgm-prev-badge__stars {
-    display: block;
-  }
-  .widget-shop-best .jdgm-prev-badge {
-    display: flex !important;
-  }
-  .widget-shop-best .jdgm-star {
-    padding-right: 3px !important;
-  }
-  .widget-shop-best .jdgm-prev-badge__text {
-    margin-left: 10px;
-  }
-
   .widget-shop-best .swiper-scrollbar.swiper-scrollbar-horizontal {
     width: 80%;
     margin-left: auto;
     margin-right: auto;  
   }
 
+  .widget-shop-best .skeleton-image .image-hover {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    z-index: 1;
+  }
+
+  .widget-shop-best .skeleton-image:hover .image-hover {
+    opacity: 1;
+  }
 
   @media screen and (min-width: 768px) {
     .widget-shop-best .page-width {
-      max-width: 75%;
+      max-width: 1440px;
     }
   }
 
@@ -217,11 +205,22 @@
   }
   
   @media screen and (max-width: 767px) {
+    .widget-shop-best .skeleton-image .image-hover {
+      display: none;
+    }
+    .widget-shop-best {
+      padding: calc(({{ settings.spacing_sections }}px - 10px)/2) 0 calc({{ settings.spacing_sections }}px / 2);
+    }
+
+    .widget-shop-best h3 {
+      margin-top: 20px;
+    }
+
     .widget-shop-best .swiper-father {
       padding: 0;
     }
     .widget-shop-best__tab {
-      margin-bottom: 49px;
+      margin-bottom: 25px;
       font-size: 15px;
     }
     .widget-shop-best__collection {
@@ -240,7 +239,57 @@
       height: 13px;
     }
   }
+
+  @media screen and (max-width: 950px) {
+    .widget-shop-best product-form button[type="submit"] {
+      font-size: 14px;
+      min-width: auto;
+    }
+
+    .widget-shop-best .shop_best-product_price {
+      font-size: 20px;
+    }
+  }
 </style>
+
+<div class="widget-shop-best {{ section.id }}">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.heading }}</h2>
+    </div>
+
+    {% if collection_num > 1 %}
+      <div class="widget-shop-best__tab">
+        <div class="widget-shop-best__tab--wrapper">
+          {% for block in section.blocks %}
+            {% if block.type == 'collection' %}
+              <div class="widget-shop-best__tab--item{% if forloop.first %} active{% endif %}"
+                data-tab-target="{{ block.id }}"
+              >
+                {{ block.settings.title }}
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+
+    {% if has_collection %}
+      {% assign collection_forloop = 0 %}
+      {% for block in section.blocks %}
+        {% if block.type == 'collection' %}
+          {% assign collection_forloop = collection_forloop | plus: 1 %}
+          <div class="widget-shop-best__collection{% if collection_forloop == 1 %} widget-shop-best__collection--active{% endif %}" data-tab-target="{{ block.id }}">
+            {% render 'widget-shop-best__collection', collection: block.settings.collection %}
+          </div>
+        {% endif %}
+      {% endfor %}
+    {% else %}
+      {% render 'widget-shop-best__product', section: section %}
+    {% endif %}
+
+  </div>
+</div>
 
 <script>
   document.addEventListener('DOMContentLoaded', function() {
@@ -269,14 +318,23 @@
   });
 </script>
 
+<script src="{{ 'quick-add-bulk.js' | asset_url }}" defer="defer"></script>
+
 {% schema %}
   {
     "name": "Shop the Best",
+    "class": "section",
     "settings": [
       { 
         "type": "text", 
         "id": "heading", 
         "label": "Heading" 
+      },
+      {
+        "type": "color",
+        "id": "price_color",
+        "label": "Price Color",
+        "default": "#537075"
       },
       {
         "type": "range",

@@ -13,6 +13,7 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
@@ -26,178 +27,20 @@
         "margin_inline": 70
       }
     },
-    "manager_order_section_LyCNtG": {
-      "type": "manager-order-section",
-      "blocks": {
-        "heading_wzFq4U": {
-          "type": "heading",
-          "settings": {
-            "heading": "Confirm or Reschedule Your Delivery or Pickup",
-            "font_size": 32
-          }
-        },
-        "subheading_QWVgWe": {
-          "type": "subheading",
-          "settings": {
-            "subheading": "24 hours after your order is placed, enter your customer code below to confirm or reschedule your delivery or pickup.",
-            "font_size": 16
-          }
-        },
-        "input_xtCkQc": {
-          "type": "input",
-          "settings": {
-            "placeholder": "Enter Customer Code/Phone",
-            "font_size": 16
-          }
-        },
-        "button_gL8fMW": {
-          "type": "button",
-          "settings": {
-            "text": "Confirm Now",
-            "url": "",
-            "style": "primary",
-            "font_size": 16
-          }
-        },
-        "button_AaHjEa": {
-          "type": "button",
-          "settings": {
-            "text": "Adjust Time",
-            "url": "",
-            "style": "primary",
-            "font_size": 16
-          }
-        },
-        "text_M4Vdz8": {
-          "type": "text",
-          "settings": {
-            "text": "Can't find your customer code?",
-            "text1": "",
-            "link_text": "View Example",
-            "link": "",
-            "font_size": 14
-          }
-        }
-      },
-      "block_order": [
-        "heading_wzFq4U",
-        "subheading_QWVgWe",
-        "input_xtCkQc",
-        "button_gL8fMW",
-        "button_AaHjEa",
-        "text_M4Vdz8"
-      ],
-      "name": "Delivery Confirm",
+    "manager_order_section_without_settings_MgtF4G": {
+      "type": "manager-order-section-without-settings",
+      "name": "Manager Order",
       "settings": {
-        "background_color": "#f4f4f4",
-        "mobile_background_color": "#efebe1",
-        "padding_top": 80,
-        "padding_bottom": 80,
-        "mobile_padding_top": 68,
-        "mobile_padding_bottom": 57
-      }
-    },
-    "manager_order_section_hXjwYN": {
-      "type": "manager-order-section",
-      "blocks": {
-        "heading_b97YVF": {
-          "type": "heading",
-          "settings": {
-            "heading": "Track Your Delivery",
-            "font_size": 32
-          }
-        },
-        "subheading_qncypC": {
-          "type": "subheading",
-          "settings": {
-            "subheading": "On the day of your furniture delivery, enter your information below to track the location of your delivery truck and estimated time of arrival.",
-            "font_size": 16
-          }
-        },
-        "input_MR4dy6": {
-          "type": "input",
-          "settings": {
-            "placeholder": "Enter Customer Code/Phone",
-            "font_size": 16
-          }
-        },
-        "button_grYiBU": {
-          "type": "button",
-          "settings": {
-            "text": "Track Now",
-            "url": "",
-            "style": "primary",
-            "font_size": 16
-          }
-        },
-        "text_tLrrgQ": {
-          "type": "text",
-          "settings": {
-            "text": "",
-            "text1": "For more information, TEXT customer service at 866-466-7435.",
-            "link_text": "",
-            "link": "",
-            "font_size": 14
-          }
-        }
-      },
-      "block_order": [
-        "heading_b97YVF",
-        "subheading_qncypC",
-        "input_MR4dy6",
-        "button_grYiBU",
-        "text_tLrrgQ"
-      ],
-      "name": "Delivery Confirm",
-      "settings": {
-        "background_color": "#ffffff",
-        "mobile_background_color": "#ffffff",
-        "padding_top": 80,
-        "padding_bottom": 80,
-        "mobile_padding_top": 0,
-        "mobile_padding_bottom": 51
-      }
-    },
-    "newsletter_gkDrfn": {
-      "type": "newsletter",
-      "blocks": {
-        "heading_4pdqCy": {
-          "type": "heading",
-          "settings": {
-            "heading": "SAVE $20",
-            "heading_size": "h1"
-          }
-        },
-        "paragraph_BGP6c9": {
-          "type": "paragraph",
-          "settings": {
-            "text": "<p>Subscribe to our newsletter and get $20 off your first purchase</p>"
-          }
-        },
-        "email_form_gaAnLa": {
-          "type": "email_form",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "heading_4pdqCy",
-        "paragraph_BGP6c9",
-        "email_form_gaAnLa"
-      ],
-      "name": "t:sections.newsletter.presets.name",
-      "settings": {
-        "color_scheme": "scheme-2",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
+        "background_color": "#f1ece2",
+        "mobile_background_color": "#f1ece2",
+        "mobile_padding_top": 80,
+        "mobile_padding_bottom": 80
       }
     }
   },
   "order": [
     "main",
     "widget_breadcrumb_Q3kHjx",
-    "manager_order_section_LyCNtG",
-    "manager_order_section_hXjwYN",
-    "newsletter_gkDrfn"
+    "manager_order_section_without_settings_MgtF4G"
   ]
 }

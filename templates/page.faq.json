@@ -13,32 +13,89 @@
       "type": "main-page",
       "disabled": true,
       "settings": {
+        "show_title": true,
         "padding_top": 28,
         "padding_bottom": 28
       }
     },
-    "rich_text_TEzBQ3": {
-      "type": "rich-text",
+    "faq_banner_3FrRJK": {
+      "type": "faq-banner",
+      "name": "FAQ Banner",
+      "settings": {
+        "faq_banner_image": "shopify://shop_images/category_top_banner.jpg",
+        "faq_banner_title": "Frequently asked questions",
+        "faq_banner_subtitle": "Let us help! Choose a topic below to get started."
+      }
+    },
+    "faq_nav_kPf8LL": {
+      "type": "faq-nav",
       "blocks": {
-        "heading_FdtQdE": {
-          "type": "heading",
+        "nav_tVVMft": {
+          "type": "nav",
           "settings": {
-            "heading": "FAQ",
-            "heading_size": "h0"
+            "nav_id": "customer-service",
+            "nav_title": "Customer service",
+            "nav_link": "",
+            "nav_icon": "shopify://shop_images/Frame_1321317237.png"
+          }
+        },
+        "nav_kMMddP": {
+          "type": "nav",
+          "settings": {
+            "nav_id": "track-order",
+            "nav_title": "Track Order",
+            "nav_link": "",
+            "nav_icon": "shopify://shop_images/Frame_1321317240.png"
+          }
+        },
+        "nav_tww4ti": {
+          "type": "nav",
+          "settings": {
+            "nav_id": "payment-options",
+            "nav_title": "Payment Options",
+            "nav_link": "",
+            "nav_icon": "shopify://shop_images/Frame_1321317241.png"
+          }
+        },
+        "nav_DFdJ8n": {
+          "type": "nav",
+          "settings": {
+            "nav_id": "shipping-delivery",
+            "nav_title": "Shipping& Delivery",
+            "nav_link": "",
+            "nav_icon": "shopify://shop_images/Vector_Stroke_a23fee48-0176-4782-b0a9-a5c1e66bc62b.png"
+          }
+        },
+        "nav_JgJizA": {
+          "type": "nav",
+          "settings": {
+            "nav_id": "",
+            "nav_title": "Return Policy",
+            "nav_link": "https://www.morfurniture.com/pages/returns",
+            "nav_icon": "shopify://shop_images/Vector_Stroke_1.png"
+          }
+        },
+        "nav_fATEL8": {
+          "type": "nav",
+          "settings": {
+            "nav_id": "",
+            "nav_title": "Find a Store",
+            "nav_link": "https://www.morfurniture.com/pages/store-locator",
+            "nav_icon": "shopify://shop_images/Vector_Stroke_2.png"
           }
         }
       },
       "block_order": [
-        "heading_FdtQdE"
+        "nav_tVVMft",
+        "nav_kMMddP",
+        "nav_tww4ti",
+        "nav_DFdJ8n",
+        "nav_JgJizA",
+        "nav_fATEL8"
       ],
-      "name": "t:sections.rich-text.presets.name",
+      "name": "Faq Nav",
       "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 24,
-        "padding_bottom": 24
+        "title": "Mor Furniture Help Center"
       }
     },
     "collapsible_content_QemyFj": {
@@ -121,6 +178,7 @@
       "settings": {
         "link_to_sub_nav": "",
         "link_to_tab": "",
+        "faq_nav_id": "customer-service",
         "caption": "",
         "heading": "Policies and Services",
         "heading_size": "h1",
@@ -236,6 +294,15 @@
             "row_content": "<p>· Yes you can! You must notify Mor Furniture within 48 hours of receiving your item(s) to begin the exchange process.  Beyond the initial 48 hours Mor will not accommodate an exchange. </p><p>· If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p><p>· If you need professional assistance to physically return the item(s) to Mor, we can help facilitate this with a fee comparable to that of our standard delivery rates.</p>",
             "page": ""
           }
+        },
+        "collapsible_row_8mRahC": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
         }
       },
       "block_order": [
@@ -249,12 +316,14 @@
         "collapsible_row_cDF6eH",
         "collapsible_row_Bm63Rr",
         "collapsible_row_VdHagM",
-        "collapsible_row_FYtaTH"
+        "collapsible_row_FYtaTH",
+        "collapsible_row_8mRahC"
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
         "link_to_sub_nav": "",
         "link_to_tab": "",
+        "faq_nav_id": "track-order",
         "caption": "",
         "heading": "Order Help",
         "heading_size": "h1",
@@ -299,6 +368,15 @@
             "page": ""
           }
         },
+        "collapsible_row_H3WCW7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is AfterPay?",
+            "icon": "check_mark",
+            "row_content": "<p>Afterpay is a service that allows us to offer our customers the ability to make purchases now and pay for them over time. Customers using the pay-in-4 option pay for their purchase total in four interest-free installments over six weeks. Customers get additional time to pay for high value orders when they use the monthly payments option, an installment-based lending product available at select merchants. To learn more, <a href=\"https://www.afterpay.com\" target=\"_blank\" title=\"https://www.afterpay.com\">visit www.afterpay.com</a>.</p>",
+            "page": ""
+          }
+        },
         "collapsible_row_FjQRE3": {
           "type": "collapsible_row",
           "settings": {
@@ -334,21 +412,33 @@
             "row_content": "<p>We are only able to accept US credit cards.</p>",
             "page": ""
           }
+        },
+        "collapsible_row_VYd47X": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Are there mattress recycling fees?",
+            "icon": "check_mark",
+            "row_content": "<p>Yes, for orders shipping to California or Oregon, a mattress recycling fee is required: <br/>California: $16 per mattress<br/>Oregon: $22.50 per mattress</p><p>This fee is automatically added at checkout based on your shipping ZIP code.</p>",
+            "page": ""
+          }
         }
       },
       "block_order": [
         "collapsible_row_ECLfxE",
         "collapsible_row_pA7cVh",
         "collapsible_row_hAjmnJ",
+        "collapsible_row_H3WCW7",
         "collapsible_row_FjQRE3",
         "collapsible_row_HrdWAh",
         "collapsible_row_9mAG3t",
-        "collapsible_row_3JqQbf"
+        "collapsible_row_3JqQbf",
+        "collapsible_row_VYd47X"
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
         "link_to_sub_nav": "",
         "link_to_tab": "",
+        "faq_nav_id": "payment-options",
         "caption": "",
         "heading": "Payment and Billing",
         "heading_size": "h1",
@@ -453,6 +543,7 @@
       "settings": {
         "link_to_sub_nav": "",
         "link_to_tab": "",
+        "faq_nav_id": "shipping-delivery",
         "caption": "",
         "heading": "Delivery and Pick-up",
         "heading_size": "h1",
@@ -470,7 +561,8 @@
   },
   "order": [
     "main",
-    "rich_text_TEzBQ3",
+    "faq_banner_3FrRJK",
+    "faq_nav_kPf8LL",
     "collapsible_content_QemyFj",
     "collapsible_content_7HXiaQ",
     "collapsible_content_AepY6z",

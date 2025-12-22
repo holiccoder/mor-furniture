@@ -5,7 +5,7 @@
     </div>
   </div>
   <div class="page-width options-container">
-    <common-swiper class="options-wrapper swiper-father">
+    <common-swiper class="options-wrapper swiper-father" mobile-free-mode>
       <script type="application/json" data-swiper-config>
         {
           "slidesPerView": 1.6,
@@ -21,15 +21,15 @@
           "breakpoints": {
             "768": {
               "slidesPerView": 3,
-              "spaceBetween": 16
+              "spaceBetween": 12
             },
             "990": {
               "slidesPerView": 4,
-              "spaceBetween": 22
+              "spaceBetween": 12
             },
             "1440": {
               "slidesPerView": {{ section.settings.slides_per_view_pc }},
-              "spaceBetween": 28
+              "spaceBetween": 16
             }
           }
         }
@@ -60,17 +60,6 @@
     </common-swiper>
   </div>
 </div>
-
-<style>
-  {% if page.template_suffix == 'home' %}
-    .widget-options .section-heading h2{
-      font-family: Bebas Neue, sans-serif;
-    }
-  {% endif %}
-  .widget-options .section-heading h2 {
-    font-size: {{ section.settings.heading_size }}px;
-  }
-</style>
 {% stylesheet 'scss' %}
   .widget-options {
 
@@ -79,8 +68,8 @@
     }
 
     .item-title {
-      font-size: 15px;
-      font-weight: 500;
+      font-size: 18px;
+      font-weight: 600;
       margin: 1.2rem 0 0;
       display: inline-block;
       padding-bottom: 2px;
@@ -106,6 +95,33 @@
   }
 {% endstylesheet %}
 
+<style>
+
+  .widget-options .swiper:not(.swiper-initialized) .swiper-slide {
+    width: calc(25% - 12px);
+  }
+  .widget-options .swiper:not(.swiper-initialized) .swiper-wrapper {
+    gap: 16px;
+  }
+  @media screen and (max-width: 767px) {
+    .widget-options .swiper:not(.swiper-initialized) .swiper-slide {
+      width: calc(50% - 8px);
+    }
+  }
+  @media screen and (min-width: 1920px) {
+    .widget-options .item-title {
+      font-size: 20px;
+    }
+
+  }
+
+  @media screen and (max-width: 768px) {
+    .widget-options [mobile-free-mode] .swiper:not(.swiper-initialized) .swiper-slide {
+      width: 60%;
+      margin-right: 8px;
+    }
+  }
+</style>
 {% schema %}
   {
     "name": "More Options",

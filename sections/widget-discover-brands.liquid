@@ -5,7 +5,7 @@
     </div>
   </div>
   <div class="page-width options-container">
-    <common-swiper class="options-wrapper swiper-father">
+    <common-swiper class="options-wrapper swiper-father" mobile-free-mode>
       <script type="application/json" data-swiper-config>
         {
           "slidesPerView": 1.6,
@@ -22,15 +22,15 @@
           "breakpoints": {
             "768": {
               "slidesPerView": 3,
-              "spaceBetween": 16
+              "spaceBetween": 12
             },
             "990": {
               "slidesPerView": 4,
-              "spaceBetween": 22
+              "spaceBetween": 12
             },
             "1440": {
               "slidesPerView": {{ section.settings.slides_per_view_pc }},
-              "spaceBetween": 28
+              "spaceBetween": 16
             }
           }
         }
@@ -69,24 +69,25 @@
 </div>
 
 <style>
-  {% if page.template_suffix == 'home' %}
-    .widget-discover-brand .section-heading h2{
-      font-family: Bebas Neue, sans-serif;
-    }
-  {% endif %}
-  .widget-discover-brand .section-heading h2 {
-    font-size: {{ section.settings.heading_size }}px;
-  }
   .widget-discover-brand .item-logo {
-    padding: 26px;
+    padding: 20px;
     background: #fff;
   }
   .widget-discover-brand .item-logo img {
-    height: 24px;
+    height: 20px;
     width: auto;
-    vertical-align: top;
+    vertical-align: middle;
+  }
+  .widget-discover-brand .swiper:not(.swiper-initialized) .swiper-slide {
+    width: calc(25% - 12px);
+  }
+  .widget-discover-brand .swiper:not(.swiper-initialized) .swiper-wrapper {
+    gap: 16px;
   }
   @media screen and (max-width: 767px) {
+    .widget-discover-brand .swiper:not(.swiper-initialized) .swiper-slide {
+      width: calc(50% - 8px);
+    }
     .widget-discover-brand .item-logo img {
       height: 17px;
     }
@@ -94,6 +95,13 @@
       padding: 16px 0;
     }
     
+  }
+
+  @media screen and (max-width: 768px) {
+    .widget-discover-brand [mobile-free-mode] .swiper:not(.swiper-initialized) .swiper-slide {
+      width: 60%;
+      margin-right: 8px;
+    }
   }
 </style>
 

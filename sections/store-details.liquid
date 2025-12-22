@@ -1,0 +1,269 @@
+{%- liquid
+    # theme-check-disable
+    capture content_for_query_string
+        echo content_for_header
+    endcapture
+  
+    assign page_url = content_for_query_string | split: '"pageurl":"' | last | split: '"' | first | split: '.myshopify.com' | last | replace: '\/', '/' | replace: '%20', ' ' | replace: '\u0026', '&'
+
+    assign page_query_string = page_url | split: '/' | last
+    assign split_string = page_query_string | split: '?'
+    assign parameters = split_string[1] | downcase | split: '&'
+    assign key = 'store_code'
+    assign store_code = ''
+
+    if key
+        assign parameter_found = false
+
+        assign key_downcase = key | downcase
+
+        for parameter in parameters
+            assign parameter_arr = parameter | split: '='
+            assign parameter_property = parameter_arr[0] | downcase
+            if parameter_property == key_downcase and parameter_found == false
+                assign parameter_found = parameter_arr[1]
+            endif
+        endfor
+
+        if parameter_found
+            assign store_code = parameter_found
+        endif
+    
+    endif
+
+    assign store_locators = shop.metafields.custom.stores_data.value
+    assign store = nil
+    
+    for store_item in store_locators
+        assign store_code_downcase = store_item['store-cd'] | downcase
+        if store_code_downcase == store_code
+            assign store = store_item
+        endif
+    endfor
+%}
+<script>
+    const store = {{ store | json }};
+    console.log('Store Details:', store);
+</script>
+{{ 'store-details.css' | asset_url | stylesheet_tag }}
+
+<div class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    {% if store != blank %}
+        <div class="page-width store-details">
+            <h1 class="store-details__name">{{ store['meta-title'] }}</h1>
+            <h2 class="store-details__ecomm-name">
+                {{ store['ecomm-name'] }}
+            </h2>
+            
+            <div class="store-details__main">
+                <div class="store-details__sidebar">
+                    <div class="store-locator-side__item store-locator-side__search">
+                        <div class="store-locator-side__item--title">Search By Location</div>
+                        <div class="flex relative">
+                            <input type="text" placeholder="Enter ZIP Code" />
+                            <button class="btn store-locator-side__search--button store-locator-side__search--button-zipcode" type="button">
+                                {{ 'icon-search.svg' | inline_asset_content }}
+                            </button>
+                        </div>
+                    </div>
+
+                    <a href="/pages/store-locator" class="button change-my-store">Change My Store</a>
+                    
+                    <div class="address-info">
+                        <div class="ecomm-name">{{ store['ecomm-name'] }}</div>
+                        <div class="address-details">
+                            <div class="address-line">{{ store['addr1'] }}</div>
+                            <div class="city-state-zip">
+                                {{ store['city'] }}, {{ store['state'] }}  {{ store['zip-cd'] }}
+                            </div>
+                            <div>{{ store['phone']}}</div>
+                        </div>
+                        <button type="button" class="button sidebar-button store-details__make-my-store-button" 
+                            data-store-code="{{ store['store-cd'] }}"
+                            data-store-name="{{ store['store-name'] }}"
+                            data-warehouse-code="{{ store['warehouse-code'] }}"
+                            data-zip-code="{{ store['zip-cd'] }}"
+                        >
+                            Make My Store
+                        </button>
+                    </div>
+                    <div class="store-details__map">
+                        <h3>Location Map</h3>
+                        <div class="store-details__map">
+                            {% if store.latitude and store.longitude %}
+                                <iframe
+                                    width="100%"
+                                    height="300"
+                                    frameborder="0"
+                                    style="border:0"
+                                    src="https://www.google.com/maps?q={{ store.latitude }},{{ store.longitude }}&hl=en&z=16&output=embed"
+                                    allowfullscreen>
+                                </iframe>
+                            {% else %}
+                                <div class="map-placeholder">Location not available</div>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <div class="store-details__hours">
+                        <div id="store-hours-json" data-json="{{ store['hours'] | escape }}">
+                            <div class="store-hours-container">
+                                <h3>Store Hours</h3>
+                                <div class="store-hours"></div>
+                            </div>
+                            <div class="holiday-hours-container">
+                                <h3>Holiday Hours</h3>
+                                <div class="holiday-hours"></div>
+                            </div>
+                            <div class="pickup-hours-container">
+                                <h3>Pickup hours</h3>
+                                <div class="pickup-hours"></div>
+                            </div>
+                        </div>
+                        <script>
+                        const el = document.getElementById('store-hours-json');
+                        const hoursContainer = el.querySelector('.store-hours');
+                        const holidayContainer = el.querySelector('.holiday-hours');
+                        const pickupContainer = el.querySelector('.pickup-hours');
+                        try {
+                            const hours = JSON.parse(el.dataset.json.replaceAll(/&quot;/g,'"'));
+
+                            if (!hours.StoreHours || Object.keys(hours.StoreHours).length === 0) {
+                                hoursContainer.parentElement.style.display = 'none';
+                            } else {
+                                for(const day in hours.StoreHours) {
+                                    hoursContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.StoreHours[day]}</div>`);
+                                }
+                            }
+
+                            if (!hours.HolidayHours || hours.HolidayHours.length === 0) {
+                                holidayContainer.parentElement.style.display = 'none';
+                            } else {
+                                for(const day in hours.HolidayHours) {
+                                    holidayContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.HolidayHours[day]}</div>`);
+                                }
+                            }
+
+                            if (!hours.PickupHours || Object.keys(hours.PickupHours).length === 0) {
+                                pickupContainer.parentElement.style.display = 'none';
+                            } else {
+                                for(const day in hours.PickupHours) {
+                                    pickupContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.PickupHours[day]}</div>`);
+                                }
+                            }
+
+                        } catch(e) {
+                            console.error('Error parsing store hours JSON:', e);
+                        }
+                        </script>
+                    </div>
+                </div>
+
+                <div class="store-details__content">
+                    <div class="store-details__header">
+                        <div class="store-details__media">
+                            <div class="store-details__media-slider">
+                                <div class="swiper">
+                                    <div class="swiper-wrapper">
+                                        {% for image in store['images'] %}
+                                        <div class="swiper-slide">
+                                            <img src="{{ image }}" alt="Store Image" />
+                                        </div>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+
+                                <div class="swiper-button-prev"></div>
+                                <div class="swiper-button-next"></div>
+                            </div>
+
+                            <div class="store-details__media-image">
+                                {% if store['images'] and store['images'].size > 0 %}
+                                    <img src="{{ store['images'][0] }}" alt="Store Main Image" />
+                                {% else %}
+                                    <div class="image-placeholder">No Image Available</div>
+                                {% endif %}
+                            </div>
+                            
+                        </div>
+
+                        <div class="store-details-menu">
+                            {% for link in section.settings.menu.links %}
+                                <a href="{{ link.url }}" class="store-details-menu__item">{{ link.title }}</a>
+                            {% endfor %}
+                        </div>
+                    </div>
+
+                    <common-swiper class="store-details__additional-images">
+                        <script type="application/json" data-swiper-config>
+                            {
+                                "slidesPerView": 2,
+                                "spaceBetween": 16,
+                                "ResizeObserverSize": true,
+                                "breakpoints": {
+                                    "768": {
+                                        "slidesPerView": 1
+                                    },
+                                    "769": {
+                                        "slidesPerView": 2
+                                    }
+                                },
+                                "navigation": {
+                                    "nextEl": ".store-details__additional-images .swiper-button-next",
+                                    "prevEl": ".store-details__additional-images .swiper-button-prev"
+                                }
+                            }
+                        </script>
+                        <div class="swiper">
+                            {% assign img_url = 'https://cdn.shopify.com/s/files/1/0701/9079/2894/files/store' %}
+                            <div class="swiper-wrapper">
+                                {% for index in (1..3) %}
+                                <div class="swiper-slide">
+                                    <img src="{{ img_url }}{{ index }}.jpg" alt="Store Image" />
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </common-swiper>
+
+                </div>
+            </div>
+            
+            <div class="store-details-menu">
+                {% for link in section.settings.menu.links %}
+                    <a href="{{ link.url }}" class="store-details-menu__item">{{ link.title }}</a>
+                {% endfor %}
+            </div>
+            <div class="store-description">
+                {{ store['des1'] }}
+            </div>
+        </div>
+    {% else %}
+        <div class="page-width store-details">
+            <h1 class="store-details__name">Store Not Found</h1>
+            <p>The store you are looking for does not exist.</p>
+        </div>
+    {% endif %}
+</div>
+
+<script src="{{'store-details.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+ {
+    "name": "Store Details",
+    "class": "section",
+    "settings": [
+        {
+            "type": "link_list",
+            "id": "menu",
+            "label": "Menu"
+        }
+    ],
+    "presets": [
+        {"name": "Store Details"}
+    ],
+ }
+{% endschema %}

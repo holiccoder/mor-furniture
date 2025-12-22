@@ -2,7 +2,7 @@
   class="widget-breadcrumbs"
   style="--margin-inline: {{ section.settings.margin_inline }}px;--background-color: {{ section.settings.background_color }};"
 >
-  <div class="collection-page-width">
+  <div class="page-width">
     {% unless template.name == 'index' or template.name == 'cart' %}
       <nav class="breadcrumbs capitalize" role="navigation" aria-label="breadcrumbs">
         <a href="{{ routes.root_url }}" title="Home">
@@ -24,7 +24,7 @@
           {% endif %}
 
           <span class="breadcrumb__divider" aria-hidden="true">></span>
-          <span>{{ product.title }}</span>
+          <span class="breadcrumb__title">{{ product.title }}</span>
 
           {% if product.tags.first != null %}
             <span>/ {{ product.tags.first }}</span>
@@ -53,6 +53,12 @@
               <path d="M1.5 1.25L5.25 5L1.5 8.75" stroke="#434341" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </span>
+          Blog
+          <span class="breadcrumb__divider" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="6" height="10" viewBox="0 0 6 10" fill="none">
+              <path d="M1.5 1.25L5.25 5L1.5 8.75" stroke="#434341" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
           {{ blog.title | link_to: blog.url }}
 
         {% elsif template.name == 'page' %}
@@ -61,7 +67,7 @@
               <path d="M1.5 1.25L5.25 5L1.5 8.75" stroke="#434341" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </span>
-          <span>{{ page.title }}</span>
+          <span class="breadcrumb__title">{{ page.title }}</span>
 
         {% elsif template.name == 'search' %}
           <span class="breadcrumb__divider" aria-hidden="true">
@@ -77,7 +83,7 @@
               <path d="M1.5 1.25L5.25 5L1.5 8.75" stroke="#434341" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </span>
-          <span>{{ section.settings.text }}</span>
+          <span class="breadcrumb__title">{{ section.settings.text }}</span>
         {% endif %}
       </nav>
     {% endunless %}
@@ -109,7 +115,8 @@
         display: flex;
         align-items: center;
       }
-      a:last-child {
+      a:last-child,
+      .breadcrumb__title{
         color: #537075;
         font-weight: 600;
       }

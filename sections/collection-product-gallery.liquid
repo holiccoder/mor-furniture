@@ -1,0 +1,106 @@
+{{ 'more-in-collection-card.css' | asset_url | stylesheet_tag }}
+{{ 'custom-pagination.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+  .collection-product-gallery {
+    margin-top: var(--spacing-sections-desktop);
+  }
+  .collection-product-gallery__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.6rem;
+  }
+  .collection-product-gallery .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .collection-product-gallery .section-heading a {
+    text-decoration: underline;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--2-2, #537075);
+  }
+  @media screen and (max-width: 1280px) {
+    .collection-product-gallery__grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  @media screen and (max-width: 768px) {
+    .collection-product-gallery {
+      margin-top: var(--spacing-sections-mobile);
+    }
+    .collection-product-gallery__grid {
+      grid-template-columns: repeat(2, calc((100% - 16px) / 2));
+    }
+  }
+{% endstyle %}
+<div class="collection-product-gallery">
+  <div class="page-width">
+    <div class="section-heading">
+      <h2>{{ section.settings.title }}</h2>
+      {% if section.settings.show_shop_all %}
+        <a href="{{ section.settings.shop_all_url }}" class="collection-product-gallery__shop-all small:hide">Shop All</a>
+      {% endif %}
+    </div>
+    {% if template.name == 'collection' %}
+      {% paginate collection.products by 12 %}
+        <div class="collection-product-gallery__grid">
+          {% for product in collection.products %}
+            {% render 'more-in-collection-card', product: product, open_modal: true %}
+          {% endfor %}
+        </div>
+        {% render 'pagination', paginate: paginate, anchor: '', class: 'custom-pagination' %}
+      {% endpaginate %}
+
+    {% elsif section.settings.custom_collection %}
+      <div class="collection-product-gallery__grid">
+        {% for product in section.settings.custom_collection.products limit: 12 %}
+          {% render 'more-in-collection-card', product: product, open_modal: true %}
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.show_shop_all %}
+    <div class="text-center medium:hide">
+      <a class="collection-product-gallery__shop-all button" href="{{ section.settings.shop_all_url }}">
+        View More
+      </a>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Product Gallery",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_shop_all",
+      "label": "Show Shop All",
+      "default": false
+    },
+    {
+      "type": "url",
+      "id": "shop_all_url",
+      "label": "Shop All URL"
+    },
+    {
+      "type": "collection",
+      "id": "custom_collection",
+      "label": "Custom Collection"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Gallery"
+    }
+  ]
+}
+{% endschema %}

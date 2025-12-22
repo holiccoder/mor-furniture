@@ -1,0 +1,11 @@
+{% comment %}
+  This snippet customizes the display labels for specific product options.
+  {% render 'custom-property-label', property: property %}
+{% endcomment %}
+{% if property.first == 'BODY_COLOR' %}
+    {{ 'Body Color' }}
+{% elsif property.first == 'ACCENT_COLOR' %}
+    {{ 'Accent Color' }}
+{% else %}
+    {{ property.first }}
+{% endif %}

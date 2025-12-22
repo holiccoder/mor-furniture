@@ -24,6 +24,7 @@
         "contact_wPEhxm": {
           "type": "contact",
           "settings": {
+            "subscription_text": "Sign up to win a $500 Mor Furniture gift card!",
             "show_social": true,
             "phone_text": "Call or text us at [phone]",
             "phone": "866-466-7435",
@@ -43,15 +44,21 @@
         "show_social": false,
         "enable_country_selector": false,
         "enable_language_selector": false,
-        "payment_enable": false,
+        "payment_enable": true,
         "show_policy": true,
         "margin_top": 0,
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "afterpay_modal_custom_aHkaKM": {
+      "type": "afterpay-modal-custom",
+      "name": "AfterPay Modal",
+      "settings": {}
     }
   },
   "order": [
-    "footer"
+    "footer",
+    "afterpay_modal_custom_aHkaKM"
   ]
 }

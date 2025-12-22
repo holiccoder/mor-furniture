@@ -100,4 +100,14 @@
       </a>
     </li>
   {%- endif -%}
+  {%- if settings.social_linked_in != blank -%}
+    <li class="list-social__item">
+      <a href="{{ settings.social_linked_in }}" class="link list-social__link">
+        <span class="svg-wrapper">
+          {{- 'icon-linked-in.svg' | inline_asset_content -}}
+        </span>
+        <span class="visually-hidden">LinkedIn</span>
+      </a>
+    </li>
+  {%- endif -%}
 </ul>

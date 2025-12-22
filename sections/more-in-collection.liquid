@@ -1,87 +1,12 @@
-{% style %}
-    .more-in-collection__title {
-      margin-bottom: 2rem;
-      font-family: Figtree;
-      color: #35454e;
-      margin-top: 0;
-      font-weight: 700;
-    }
-
-    .more-in-collection__grid {
-      position: relative;
-      display: grid;
-      grid-auto-flow: column;
-      grid-auto-columns: calc((100% - 20px) / 5);
-      gap: 0.5rem;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      -webkit-overflow-scrolling: touch;
-      padding-bottom: 3rem;
-    }
-
-    .more-in-collection__grid:after {
-      position: absolute;
-      right: 0;
-      top: 0;
-      bottom: 25px;
-      height: calc(100% - 25px);
-      content: "";
-      width: 16.4rem;
-      z-index: 2;
-      opacity: 1;
-      pointer-events: none;
-      transition: .3s;
-      background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, #fff 100%);
-    }
-    .more-in-collection__grid:hover:after{
-      opacity: 0;
-    }
-    @media screen and (min-width: 1400px) {
-      .more-in-collection__grid {
-        grid-auto-columns: calc((100% - 10px) / 5);
-      }
-    }
-    @media screen and (min-width: 990px) and (max-width: 1399px) {
-      .more-in-collection__grid {
-        grid-auto-columns: calc((100% - 10px) / 4);
-      }
-    }
-    @media screen and (max-width: 989px) {
-      .more-in-collection__grid {
-        grid-auto-columns: calc((100% - 10px) / 3);
-      }
-      .more-in-collection {
-        padding-bottom: 4rem ;
-      }
-      .more-in-collection.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
-        padding-top: {{ section.settings.mobile_padding_top }}px !important;
-      }
-      .more-in-collection.mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }} {
-        padding-bottom: {{ section.settings.mobile_padding_bottom }}px !important;
-      }
-    }
-    @media screen and (max-width: 768px) {
-      .more-in-collection__grid {
-        grid-auto-flow: row;
-        grid-template-columns: repeat(2, auto);
-      }
-    }
-    @media screen and (max-width: 376px) {
-      .more-in-collection__grid {
-        grid-auto-flow: row;
-        grid-template-columns: repeat(1, auto);
-      }
-    }
-{% endstyle %}
-{{ 'component-rating.css' | asset_url | stylesheet_tag }}
 {% assign currentCollection = product.metafields.custom.collections.value %}
 {% if currentCollection != blank %}
   <div
-    class="more-in-collection color-{{ section.settings.color_scheme }} mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
-    style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;"
+    class="more-in-collection mobile-padding-top-{{ section.settings.mobile_padding_top }} mobile-padding-bottom-{{ section.settings.mobile_padding_bottom }}"
   >
-    <div class="more-in-collection__inner delivery-page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
-      <h2 class="more-in-collection__title fs-34">{{ section.settings.title }}</h2>
+    <div class="more-in-collection__inner page-width {% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+      <div class="section-heading">
+        <h2>{{ section.settings.title | escape }}</h2>
+      </div>
       <div class="more-in-collection__grid slider">
         {% assign collection_handle = currentCollection | handleize %}
         {% assign products = collections[collection_handle].products %}
@@ -152,6 +77,10 @@
 {% schema %}
 {
   "name": "More in Collection",
+  "class": "section",
+  "enabled_on": {
+    "templates": ["product"]
+  },
   "settings": [
     {
       "type": "color_scheme",

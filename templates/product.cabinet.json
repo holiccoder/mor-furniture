@@ -1,0 +1,458 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product-cabinet",
+      "blocks": {
+        "shipping_and_returns_nWF8Fk": {
+          "type": "shipping_and_returns",
+          "name": "Delivery & Returns",
+          "settings": {
+            "image1": "shopify://shop_images/Shopify_Icons_60x60-01.svg",
+            "title1": "White Glove Delivery",
+            "link1": "",
+            "content1": "Our white glove delivery service includes in-home setup, packaging removal, and complimentary mattress haul-away.",
+            "image2": "shopify://shop_images/Shopify_Icons_60x60-02.svg",
+            "title2": "Drop Off Delivery",
+            "link2": "",
+            "content2": "Our outdoor delivery service includes dropping off your items outside your front door only, no assembly provided.",
+            "image3": "shopify://shop_images/Shopify_Icons_60x60-03.svg",
+            "title3": "Free Warehouse Pickup",
+            "link3": "",
+            "content3": "Customers can pick up orders at our warehouse free of charge.",
+            "image4": "shopify://shop_images/Shopify_Icons_60x60-04.svg",
+            "title4": "Returns",
+            "link4": "",
+            "content4": "Notify us within 48 hours to begin a one-time exchange, reselection, return, or refund."
+          }
+        },
+        "stock_z3GCfD": {
+          "type": "stock",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "bazaarvoice_reviews_photos_rating_summary_block_z8WGek": {
+          "type": "shopify://apps/bazaarvoice-reviews-photos/blocks/rating-summary-block/766ed9d3-b120-48f3-8444-448f45152f47",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "custom_variant_qg9biM": {
+          "type": "custom_variant",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true,
+            "show_quantity": false,
+            "quantity_options": "1,2,4,6,9",
+            "show_wishlist": false
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "shipping_and_returns_nWF8Fk",
+        "stock_z3GCfD",
+        "title",
+        "bazaarvoice_reviews_photos_rating_summary_block_z8WGek",
+        "price",
+        "variant_picker",
+        "custom_variant_qg9biM",
+        "buy_buttons",
+        "description",
+        "share"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-2",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "thumbnail_layout": "left",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "collection_product_gallery_kUqWxN": {
+      "type": "collection-product-gallery",
+      "name": "Product Gallery",
+      "settings": {
+        "title": "View More Cabinets",
+        "show_shop_all": false,
+        "shop_all_url": "",
+        "custom_collection": "cabinets"
+      }
+    },
+    "product_image_with_text_QLiM63": {
+      "type": "product-image-with-text",
+      "blocks": {
+        "feature_PF3BL3": {
+          "type": "feature",
+          "settings": {
+            "image_position": "left"
+          }
+        },
+        "feature_MdTjmr": {
+          "type": "feature",
+          "settings": {
+            "image_position": "right"
+          }
+        },
+        "feature_LzfrVC": {
+          "type": "feature",
+          "settings": {
+            "image_position": "left"
+          }
+        }
+      },
+      "block_order": [
+        "feature_PF3BL3",
+        "feature_MdTjmr",
+        "feature_LzfrVC"
+      ],
+      "name": "Product Image With Text",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "title": "Why You'll Love It",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
+      }
+    },
+    "more_in_collection_mcjTRy": {
+      "type": "more-in-collection",
+      "name": "More in Collection",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "title": "You May Also Like",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
+      }
+    },
+    "widget_recently_viewed_9XAwMq": {
+      "type": "widget-recently-viewed",
+      "name": "Recently Viewed",
+      "settings": {
+        "heading": "Recently Viewed",
+        "collection": "living-room",
+        "is_mobile_swipe": "true",
+        "product_card_style": "style1",
+        "hide_on_desktop": false,
+        "background_color": "rgba(0,0,0,0)",
+        "button_label": "View All",
+        "button_url": "",
+        "desktop_slides": 4,
+        "desktop_slide_gap": 5,
+        "medium_slides": 4,
+        "medium_slide_gap": 5,
+        "notebook_slides": 4,
+        "notebook_slide_gap": 5,
+        "tablet_slides": 4,
+        "tablet_slide_gap": 5,
+        "mobile_slides": 1.5,
+        "mobile_slide_gap": 5
+      }
+    },
+    "product_picture_wall_m9tCAE": {
+      "type": "product-picture-wall",
+      "blocks": {
+        "desktop_image_UgejFg": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/dining_mobilebanner.jpg",
+            "link": "shopify://products/barry-dining-table-4-chairs-bench-hdred"
+          }
+        },
+        "desktop_image_wKkqUK": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/LivingRoom_Category_Desktop.jpg",
+            "link": "shopify://products/dennon-sofa-chaise-sectional-gdens"
+          }
+        },
+        "desktop_image_UicmWB": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/LivingRoom_CollectionBanner_Mobile.jpg",
+            "link": "shopify://products/stratus-5-piece-sectional-kstrs"
+          }
+        },
+        "desktop_image_DCBy8N": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/product_page_banner1200x800.jpg",
+            "link": "shopify://products/flax-swivel-chair-kflxs"
+          }
+        },
+        "desktop_image_QBBYAh": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/features_livingroom.jpg",
+            "link": "shopify://products/bowden-2-power-console-loveseat-kjets"
+          }
+        },
+        "desktop_image_x97CHR": {
+          "type": "desktop_image",
+          "settings": {
+            "image": "shopify://shop_images/Naialyn_Bookcase_Bed.jpg",
+            "link": "shopify://products/naialyn-bookcase-bed-lnaib"
+          }
+        },
+        "mobile_image_7JHAxc": {
+          "type": "mobile_image",
+          "settings": {
+            "image": "shopify://shop_images/LimitedTime_LivingRoom.jpg",
+            "link": "shopify://products/barry-dining-table-4-chairs-bench-hdred"
+          }
+        },
+        "mobile_image_ehKQV7": {
+          "type": "mobile_image",
+          "settings": {
+            "image": "shopify://shop_images/product_page_banner1200x800_33d33116-d80a-4d3b-8805-aaa98ce8f4ad.jpg",
+            "link": "shopify://products/flax-swivel-chair-kflxs"
+          }
+        },
+        "mobile_image_EnR3iM": {
+          "type": "mobile_image",
+          "settings": {
+            "image": "shopify://shop_images/features_livingroom_f1207159-613b-4bc9-9c2a-adc734cc5bd7.jpg",
+            "link": "shopify://products/bowden-2-power-console-loveseat-kjets"
+          }
+        },
+        "mobile_image_DCtMDG": {
+          "type": "mobile_image",
+          "settings": {
+            "image": "shopify://shop_images/Stratus_5PC_Sect_Aline_Saddle_Styled_Angle.jpg",
+            "link": "shopify://products/stratus-5-piece-sectional-kstrs"
+          }
+        }
+      },
+      "block_order": [
+        "desktop_image_UgejFg",
+        "desktop_image_wKkqUK",
+        "desktop_image_UicmWB",
+        "desktop_image_DCBy8N",
+        "desktop_image_QBBYAh",
+        "desktop_image_x97CHR",
+        "mobile_image_7JHAxc",
+        "mobile_image_ehKQV7",
+        "mobile_image_EnR3iM",
+        "mobile_image_DCtMDG"
+      ],
+      "name": "Picture Wall",
+      "settings": {
+        "color_scheme": "scheme-2",
+        "title": "Furniture that Fits your Lifestyle",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
+      }
+    },
+    "tabs_VmegzB": {
+      "type": "tabs",
+      "blocks": {
+        "tab_mfzpkh": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "Customer Reviews",
+            "tab_id": "customer_reviews"
+          }
+        }
+      },
+      "block_order": [
+        "tab_mfzpkh"
+      ],
+      "name": "tabs",
+      "settings": {
+        "color_schema": "scheme-2",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "17528194369031857f": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_CF98wa": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_CF98wa"
+      ],
+      "settings": {
+        "link_to_sub_nav": "",
+        "link_to_tab": "",
+        "include_margins": true
+      }
+    },
+    "scroll_to_bar_YGrNpA": {
+      "type": "scroll-to-bar",
+      "blocks": {
+        "item_iawEm8": {
+          "type": "item",
+          "settings": {
+            "title": "Additional Images"
+          }
+        },
+        "item_CeaACt": {
+          "type": "item",
+          "settings": {
+            "title": "Product Details"
+          }
+        },
+        "item_eejcqe": {
+          "type": "item",
+          "settings": {
+            "title": "Reviews"
+          }
+        },
+        "item_cTkgEg": {
+          "type": "item",
+          "settings": {
+            "title": "Q&A"
+          }
+        }
+      },
+      "block_order": [
+        "item_iawEm8",
+        "item_CeaACt",
+        "item_eejcqe",
+        "item_cTkgEg"
+      ],
+      "name": "scroll-to-bar",
+      "settings": {
+        "color_schema": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_xzMPx3": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_gCXUpL": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_yqK4NR": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_xAhT4g": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_C34BBU": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_gCXUpL",
+        "collapsible_row_yqK4NR",
+        "collapsible_row_xAhT4g",
+        "collapsible_row_C34BBU"
+      ],
+      "disabled": true,
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "link_to_sub_nav": "",
+        "link_to_tab": "Q_A",
+        "faq_nav_id": "",
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collection_product_gallery_kUqWxN",
+    "product_image_with_text_QLiM63",
+    "more_in_collection_mcjTRy",
+    "widget_recently_viewed_9XAwMq",
+    "product_picture_wall_m9tCAE",
+    "tabs_VmegzB",
+    "17528194369031857f",
+    "scroll_to_bar_YGrNpA",
+    "collapsible_content_xzMPx3"
+  ]
+}
