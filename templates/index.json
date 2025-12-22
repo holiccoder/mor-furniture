@@ -423,7 +423,7 @@
       ],
       "name": "Seasonal Section",
       "settings": {
-        "link_to_sub_nav": "",
+        "link_to_sub_nav": "https://www.morfurniture.com/collections/transformer-dining-sets",
         "image": "shopify://shop_images/Pause_GIF_Scandinavian_Oak_Gallery_TRANSFM05.gif",
         "height": "adapt",
         "desktop_image_width": "large",
