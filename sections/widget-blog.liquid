@@ -1,3 +1,6 @@
+
+{% assign image_ratio = blank %}
+
 <div class="widget-blog section-{{ section.id }}  {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}">
   <div class="page-width">
     <div class="section-heading">
@@ -48,7 +51,12 @@
                   {% if block.settings.url != blank %}
                   <a href="{{ block.settings.url }}" class="full-link"></a>
                   {% endif %}
-                  <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                  {% liquid
+                    if image_ratio == blank
+                      assign image_ratio =  100 | divided_by: block.settings.image.aspect_ratio
+                    endif
+                  %}
+                  <div class="skeleton-image" style="--ratio: {{ image_ratio }}%;">
                     <img src="{{ block.settings.image | image_url: width: 604 }}" alt="{{ block.settings.title }}" width="302" height="{{ 302 | divided_by: block.settings.image.aspect_ratio }}">
                   </div>
                   <div class="item-title">{{ block.settings.title }}</div>
