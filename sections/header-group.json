@@ -30,10 +30,7 @@
           }
         }
       },
-      "block_order": [
-        "announcement_Y7JWVH",
-        "announcement-bar-0"
-      ],
+      "block_order": ["announcement_Y7JWVH", "announcement-bar-0"],
       "settings": {
         "auto_rotate": true,
         "change_slides_speed": 5,
@@ -57,14 +54,9 @@
           "type": "menu_image",
           "settings": {
             "menu_name": "Living Room",
-<<<<<<< HEAD
-            "title": "Hawk Accent Chair Starting At $150",
-            "link": "",
-=======
             "image": "shopify://shop_images/Nav_Images_1_-01.png",
             "title": "",
             "link": "shopify://products/carlsbad-sofa-mcarl",
->>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title2": "",
             "link2": "",
             "title3": "",
@@ -74,16 +66,10 @@
         "menu_image_ayDCRm": {
           "type": "menu_image",
           "settings": {
-<<<<<<< HEAD
-            "menu_name": "Mattresses",
-            "title": "Hawk Accent Chair Starting At $150",
-            "link": "",
-=======
             "menu_name": "Living Room",
             "image": "shopify://shop_images/Nav_Images_1__Artboard_2_5ef1e325-1f03-41e5-b654-3a0c10692732.png",
             "title": "",
             "link": "shopify://products/paige-dual-chaise-sectional-mpagl",
->>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title2": "",
             "link2": "",
             "title3": "",
@@ -93,16 +79,10 @@
         "menu_image_tk9bHV": {
           "type": "menu_image",
           "settings": {
-<<<<<<< HEAD
-            "menu_name": "Bedoom",
-            "title": "Hawk Accent Chair Starting At $150",
-            "link": "",
-=======
             "menu_name": "Living Room",
             "image": "shopify://shop_images/d89a6b56-ed2d-4ef3-bc1f-2041d904ff4a.jpg",
             "title": "",
             "link": "shopify://products/stratus-5-piece-sectional-kstrs",
->>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
             "title2": "",
             "link2": "",
             "title3": "",
@@ -120,14 +100,9 @@
         "guide_store_link": "shopify://pages/store-locator",
         "guide_like_link": "shopify://pages/wishlist",
         "mobile_logo_position": "center",
-<<<<<<< HEAD
-        "menu": "main-menu-1",
-        "menu_type_desktop": "dropdown",
-=======
         "menu": "main-menu",
         "mega_media_type": "list",
         "menu_type_desktop": "mega",
->>>>>>> 239f7167fae9c54c10a19dfda617e657d5538f2c
         "sticky_header_type": "none",
         "show_line_separator": true,
         "color_scheme": "scheme-1",
@@ -135,9 +110,9 @@
         "enable_country_selector": true,
         "enable_language_selector": true,
         "enable_customer_avatar": true,
-        "margin_bottom": 12,
+        "margin_bottom": 0,
         "padding_top": 12,
-        "padding_bottom": 12
+        "padding_bottom": 0
       }
     },
     "widget_header_collection_mn9a3R": {
@@ -223,9 +198,5 @@
       "settings": {}
     }
   },
-  "order": [
-    "announcement-bar",
-    "header",
-    "widget_header_collection_mn9a3R"
-  ]
+  "order": ["announcement-bar", "header", "widget_header_collection_mn9a3R"]
 }
