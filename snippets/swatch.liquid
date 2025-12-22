@@ -28,7 +28,7 @@
 {% if swatch.image and custom %}
   <div class="swatch{% if shape == 'square' %} swatch--square{% endif %} swatch-item">
     <div class="swatch-option-image">
-      <div class="skeleton-image" style="--ratio: {{ 100 | divided_by: swatch.image.value.aspect_ratio }}%;">
+      <div class="skeleton-image" style="--ratio: 100%;">
         <img src="{{ swatch.image | image_url: width: 120 }}" alt="" width="120" height="{{ 120 | divided_by: swatch.image.value.aspect_ratio }}">
       </div>
     </div>
