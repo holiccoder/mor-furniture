@@ -49,6 +49,8 @@
   if section.settings.color_scheme == section.settings.section_color_scheme and section.settings.content_layout == 'no-overlap'
     assign remove_color_classes = true
   endif
+
+  assign button_block = section.blocks | where: 'type', 'button' | first
 -%}
 
 <div class="section-{{ section.id }}-padding
@@ -92,6 +94,10 @@
             {%- else -%}
               {{ 'detailed-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
             {%- endif -%}
+
+            {% if button_block and button_block.settings.button_link != blank %}
+              <a href="{{ button_block.settings.button_link }}" class="image-with-text__media-link" aria-label="{{ button_block.settings.button_label | escape }}"></a>
+            {% endif %}
           </div>
         </div>
         <div class="image-with-text__text-item grid__item">
