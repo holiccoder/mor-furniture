@@ -178,7 +178,7 @@
         "tablet_slides": 2.5,
         "notebook_slides": 3.5,
         "medium_slides": 4.5,
-        "desktop_slides": 6
+        "desktop_slides": 5
       }
     },
     "bought_together_qd4Lzw": {
@@ -217,7 +217,7 @@
         "tablet_slides": 2.5,
         "notebook_slides": 3.5,
         "medium_slides": 4.5,
-        "desktop_slides": 5.5
+        "desktop_slides": 5
       }
     },
     "widget_recently_viewed_9XAwMq": {
@@ -233,7 +233,7 @@
         "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "",
-        "desktop_slides": 6,
+        "desktop_slides": 5,
         "desktop_slide_gap": 5,
         "medium_slides": 4,
         "medium_slide_gap": 5,
