@@ -210,7 +210,6 @@
     },
     "you_may_also_like_PiyVkB": {
       "type": "you-may-also-like",
-      "disabled": true,
       "name": "You May Also Like",
       "settings": {
         "mobile_list_style": "carousel",
