@@ -214,7 +214,7 @@
       "settings": {
         "mobile_list_style": "carousel",
         "mobile_slides": 2,
-        "tablet_slides": 3,
+        "tablet_slides": 4,
         "notebook_slides": 4,
         "medium_slides": 4,
         "desktop_slides": 5
