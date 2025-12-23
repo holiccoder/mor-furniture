@@ -2,7 +2,15 @@
   class="product-recommendations page-width section-{{ section.id }}"
   data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit=10&intent=related"
 >
-  {%- if recommendations.performed? and recommendations.products_count > 0 -%}
+  {% liquid
+    assign product_list = blank
+    if section.settings.recommendation_type == 'custom' and section.settings.custom_collection != blank
+      assign product_list = section.settings.custom_collection.products
+    elsif section.settings.recommendation_type == 'auto' and recommendations.performed? and recommendations.products_count > 0
+      assign product_list = recommendations.products
+    endif
+  %}
+  {%- if product_list.size > 0 -%}
     <style>
       .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-wrapper {
         gap: 5px;
@@ -35,11 +43,7 @@
       }
     </style>
     <div class="section-heading">
-        {% if recommendations.intent == 'related' %}
-        <h2>Frequently Bought Together</h2>
-        {% elsif recommendations.intent == 'complementary' %}
-        <h2>Pair it with</h2>
-        {% endif %}
+      <h2>Frequently Bought Together</h2>
     </div>
 
     <common-swiper class="swiper-father" mobile-free-mode {% if section.settings.mobile_list_style == 'grid' %}mobile-grid{% endif %}>
@@ -72,7 +76,7 @@
       </script>
       <div class="swiper">
         <div class="swiper-wrapper">
-          {%- for r_product in recommendations.products -%}
+          {%- for r_product in product_list -%}
             {% if r_product.id != '8619064066238' or r_product.id != '8618879058110' %}
               {% assign card_product = all_products[r_product.handle] %}
               <div class="swiper-slide">
@@ -92,7 +96,7 @@
     </style>
   {%- endif -%}
 </div>
-
+{% if section.settings.recommendation_type == 'auto' %}
 <script>
   const handleIntersection = (entries, observer) => {
     {% comment %} if (!entries[0].isIntersecting) return; {% endcomment %}
@@ -122,6 +126,8 @@
 
   observer.observe(productRecommendationsSection);
 </script>
+{% endif %}
+
 {% schema %}
   {
     "name": "Bought Together",
@@ -130,6 +136,29 @@
       "templates": ["product"]
     },
     "settings": [
+      {
+        "type": "select",
+        "id": "recommendation_type",
+        "label": "Recommendation type",
+        "options": [
+          {
+            "value": "auto",
+            "label": "Automatic"
+          },
+          {
+            "value": "custom",
+            "label": "Customized"
+          }
+        ],
+        "default": "auto",
+        "info": "Choose how product recommendations are generated."
+      },
+      {
+        "type": "collection",
+        "id": "custom_collection",
+        "label": "Custom Collection",
+        "info": "Select a collection to pull products from when 'Customized' recommendation type is selected.",
+      },
       {
         "type": "select",
         "id": "mobile_list_style",
