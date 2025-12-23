@@ -213,9 +213,9 @@
       "name": "You May Also Like",
       "settings": {
         "mobile_list_style": "carousel",
-        "mobile_slides": 1.5,
-        "tablet_slides": 2.5,
-        "notebook_slides": 3.5,
+        "mobile_slides": 2,
+        "tablet_slides": 3,
+        "notebook_slides": 4,
         "medium_slides": 4,
         "desktop_slides": 5
       }
