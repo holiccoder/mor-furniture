@@ -1,0 +1,23 @@
+{%- comment -%}
+Snippet: Sigle highlight item rendering
+Receives variable: `block` (from section.block)
+Settings: image, title, text, link
+{%- endcomment -%}
+
+<div class="store-highlight-item">
+	<div class="store-highlight-media">
+		{% if block.settings.image %}
+			<img src="{{ block.settings.image | img_url: '600x' }}" alt="{{ block.settings.title | escape }}" loading="lazy">
+		{% endif %}
+	</div>
+
+	<div class="store-highlight-body">
+		{% if block.settings.title %}
+			<h3 class="store-highlight-title">{{ block.settings.title }}</h3>
+		{% endif %}
+		{% if block.settings.text %}
+			<p class="store-highlight-text">{{ block.settings.text }}</p>
+		{% endif %}
+	</div>
+</div>
+
