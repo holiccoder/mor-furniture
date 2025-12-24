@@ -196,18 +196,6 @@
         "desktop_slides": 5.5
       }
     },
-    "more_in_collection_mcjTRy": {
-      "type": "more-in-collection",
-      "name": "More in Collection",
-      "settings": {
-        "color_scheme": "scheme-2",
-        "title": "You May Also Like",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "mobile_padding_top": 0,
-        "mobile_padding_bottom": 0
-      }
-    },
     "you_may_also_like_PiyVkB": {
       "type": "you-may-also-like",
       "name": "You May Also Like",
@@ -514,7 +502,6 @@
     "product_image_with_text_QLiM63",
     "recommend_products_by_name_HYfKJJ",
     "bought_together_qd4Lzw",
-    "more_in_collection_mcjTRy",
     "you_may_also_like_PiyVkB",
     "widget_recently_viewed_9XAwMq",
     "product_info_table_Ber7je",
