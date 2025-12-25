@@ -117,7 +117,7 @@
       "type": "biggest-discount",
       "name": "Shop Biggest Discount",
       "settings": {
-        "heading": "Shop Our Biggest Discounts",
+        "heading": "Featured Products",
         "collection": "shop-biggest-discounts",
         "is_mobile_swipe": "true",
         "button_label": "View All",
