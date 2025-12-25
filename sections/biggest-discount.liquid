@@ -19,6 +19,18 @@
     color: var(--2-2, #537075);
     font-size: 16px;
   }
+  @media screen and (max-width: 768px) {
+    .widget-black-friday-product-list [mobile-free-mode] .swiper:not(.swiper-initialized) .swiper-slide {
+      width: calc(100% / {{ section.settings.tablet_slides }});
+      margin-right: 8px;
+    }
+  }
+  @media screen and (max-width: 500px) {
+    .widget-black-friday-product-list [mobile-free-mode] .swiper:not(.swiper-initialized) .swiper-slide {
+      width: calc(100% / {{ section.settings.mobile_slides }});
+      margin-right: 8px;
+    }
+  }
 </style>
 <div class="section-{{ section.id }} widget-black-friday-product-list recently-viewed-products 
   {% if section.settings.is_mobile_swipe == 'false' %}mobile-no-swipe{% endif %}
@@ -36,7 +48,7 @@
       </div>
     {% endif %}
     {% if section.settings.collection != blank and section.settings.collection.products.size > 0 %}
-      <common-swiper class="swiper-father">
+      <common-swiper class="swiper-father" mobile-free-mode>
         <script type="application/json" data-swiper-config>
           {
             "ResizeObserverSize": true,
