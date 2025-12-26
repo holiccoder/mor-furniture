@@ -186,8 +186,8 @@
       "disabled": true,
       "name": "Bought Together",
       "settings": {
-        "recommendation_type": "auto",
-        "custom_collection": "",
+        "recommendation_type": "custom",
+        "custom_collection": "{{ product.metafields.custom.frequently_bought_together.value }}",
         "mobile_list_style": "carousel",
         "mobile_slides": 2,
         "tablet_slides": 2.5,
