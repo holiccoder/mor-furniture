@@ -29,9 +29,9 @@
             "link3": "",
             "content3": "Customers can pick up orders at our warehouse free of charge.",
             "image4": "shopify://shop_images/Shopify_Icons_60x60-04.svg",
-            "title4": "7-Days Return",
+            "title4": "7-Day Returns",
             "link4": "",
-            "content4": "You have 7 days to return your item — just notify us within 48 hours to begin a one-time exchange, reselection, return, or refund."
+            "content4": "You have 7 days to return your item. Just notify us within 48 hours to begin a one-time exchange, reselection, return, or refund."
           }
         },
         "stock_z3GCfD": {
@@ -175,10 +175,10 @@
         "show_quick_add": true,
         "mobile_list_style": "carousel",
         "mobile_slides": 2,
-        "tablet_slides": 2.5,
-        "notebook_slides": 3.5,
+        "tablet_slides": 4,
+        "notebook_slides": 4,
         "medium_slides": 4.5,
-        "desktop_slides": 5.5
+        "desktop_slides": 5
       }
     },
     "bought_together_qd4Lzw": {
@@ -186,6 +186,8 @@
       "disabled": true,
       "name": "Bought Together",
       "settings": {
+        "recommendation_type": "custom",
+        "custom_collection": "{{ product.metafields.custom.frequently_bought_together.value }}",
         "mobile_list_style": "carousel",
         "mobile_slides": 2,
         "tablet_slides": 2.5,
@@ -194,29 +196,16 @@
         "desktop_slides": 5.5
       }
     },
-    "more_in_collection_mcjTRy": {
-      "type": "more-in-collection",
-      "name": "More in Collection",
-      "settings": {
-        "color_scheme": "scheme-2",
-        "title": "You May Also Like",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "mobile_padding_top": 0,
-        "mobile_padding_bottom": 0
-      }
-    },
     "you_may_also_like_PiyVkB": {
       "type": "you-may-also-like",
-      "disabled": true,
       "name": "You May Also Like",
       "settings": {
         "mobile_list_style": "carousel",
-        "mobile_slides": 1.5,
-        "tablet_slides": 2.5,
-        "notebook_slides": 3.5,
-        "medium_slides": 4.5,
-        "desktop_slides": 5.5
+        "mobile_slides": 2,
+        "tablet_slides": 4,
+        "notebook_slides": 4,
+        "medium_slides": 4,
+        "desktop_slides": 5
       }
     },
     "widget_recently_viewed_9XAwMq": {
@@ -224,14 +213,15 @@
       "name": "Recently Viewed",
       "settings": {
         "heading": "Recently Viewed",
-        "collection": "living-room",
         "is_mobile_swipe": "true",
+        "show_add_to_cart": true,
+        "show_quick_view": true,
         "product_card_style": "style1",
         "hide_on_desktop": false,
         "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "",
-        "desktop_slides": 4,
+        "desktop_slides": 5,
         "desktop_slide_gap": 5,
         "medium_slides": 4,
         "medium_slide_gap": 5,
@@ -512,7 +502,6 @@
     "product_image_with_text_QLiM63",
     "recommend_products_by_name_HYfKJJ",
     "bought_together_qd4Lzw",
-    "more_in_collection_mcjTRy",
     "you_may_also_like_PiyVkB",
     "widget_recently_viewed_9XAwMq",
     "product_info_table_Ber7je",

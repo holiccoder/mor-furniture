@@ -95,7 +95,7 @@
         "section_width": "w-full",
         "link": "shopify://collections/tempur-mattresses",
         "image": "shopify://shop_images/43373-01-TEM_MOR_Furniture_NYE_HP_Banners_2910x750_A_0101.jpg",
-        "image_mobile": "shopify://shop_images/GetAttachmentThumbnail.png",
+        "image_mobile": "shopify://shop_images/Tempur_NewYear_Mobile.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -119,7 +119,7 @@
           "type": "item",
           "name": "Sleep Mor",
           "settings": {
-            "image": "shopify://shop_images/Sleepmor_Homepage_Desktop.jpg",
+            "image": "shopify://shop_images/3_26ab00b9-e997-4571-8868-dbc2a897548c.jpg",
             "brand_logo": "shopify://shop_images/9_logoSleepMor.png",
             "url": "shopify://pages/sleepmor"
           }

@@ -537,8 +537,9 @@ product-info shopify-payment-terms {
   color: #35454E;
 }
 .product-breadcrmb {
-  padding: 15px var(--page-gap);
+  padding: 7px var(--page-gap);
   color: var(--Color, #434341);
+  background: #fff;
 }
 .product-breadcrmb a {
   color: var(--Color, #434341);

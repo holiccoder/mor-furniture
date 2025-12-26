@@ -24,9 +24,6 @@
       .more-in-collection__grid {
         grid-auto-columns: calc((100% - 10px) / 3);
       }
-      .more-in-collection {
-        padding-bottom: 4rem ;
-      }
       .more-in-collection.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
         padding-top: {{ section.settings.mobile_padding_top }}px !important;
       }
@@ -71,9 +68,6 @@
     @media screen and (max-width: 989px) {
       .more-in-collection__grid {
         grid-auto-columns: calc((100% - 10px) / 3);
-      }
-      .more-in-collection {
-        padding-bottom: 4rem ;
       }
       .more-in-collection.mobile-padding-top-{{ section.settings.mobile_padding_top }} {
         padding-top: {{ section.settings.mobile_padding_top }}px !important;
