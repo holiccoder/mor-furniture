@@ -38,7 +38,7 @@ class LikeList extends HTMLElement {
                     
                     if (storeCode) {
                         item.attributes = {
-                            'store-code': storeCode
+                            'mor_store_code': storeCode
                         };
                     }
                     
