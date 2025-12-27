@@ -18,6 +18,35 @@
       </details>
 </div>
 
+<div class="product-below-media-info">
+    <details>
+        <summary>
+            Dimensions
+            <span>
+                {{ 'icon-caret.svg' | inline_asset_content }}
+            </span>
+        </summary>
+        <div class="product-below-media-info__content variant-dimensions rte">
+            {% render 'pdp-dimension' %}
+        </div>
+    </details>
+</div>
+
+<div class="product-below-media-info">
+    <details>
+        <summary>
+            Product Details
+            <span>
+                {{ 'icon-caret.svg' | inline_asset_content }}
+            </span>
+        </summary>
+        <div class="product-below-media-info__content variant-details-table rte">
+            {% render 'pdp-product-details-table' %}
+        </div>
+    </details>
+</div>
+
+
 {% for block in section.blocks %}
     {% if block.type == 'shipping_and_returns' %}
     <div class="product-below-media-info">
