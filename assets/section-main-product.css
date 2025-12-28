@@ -125,6 +125,10 @@ product-info {
     font-size: 14px;
     color: #686868;
   }
+  .product__media-wrapper.thumbnail_layout_left .slide-count.next-button-hide {
+    right: -24px;
+  }
+
   .product--large:not(.product--no-media) .product__media-wrapper {
     max-width: 57.8%;
     width: calc(57.8% - var(--grid-desktop-horizontal-spacing) / 2);

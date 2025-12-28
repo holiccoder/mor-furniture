@@ -365,7 +365,7 @@
           {% endif %}
         {%- endfor -%}
       </ul>
-      <div class="slide-count"><span class="slide-count__current">1</span>of {{ media_index }} items</div>
+      <div class="slide-count {% if media_count <= 4 %}next-button-hide{% endif %}"><span class="slide-count__current">1</span>of {{ media_index }} items</div>
       <button
         type="button"
         class="slider-button slider-button--next{% if media_count <= 3 %} small-hide{% endif %}{% if media_count <= 4 %} medium-hide large-up-hide{% endif %}"
