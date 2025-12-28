@@ -18,16 +18,16 @@
         "padding_bottom": 28
       }
     },
-    "store_details_FARhgK": {
-      "type": "store-details",
-      "name": "Store Details",
+    "store_details_v2_LwywLY": {
+      "type": "store-details-v2",
+      "name": "Store Details V2",
       "settings": {
-        "menu": "store-detail-menu"
+        "menu": ""
       }
     }
   },
   "order": [
     "main",
-    "store_details_FARhgK"
+    "store_details_v2_LwywLY"
   ]
 }
