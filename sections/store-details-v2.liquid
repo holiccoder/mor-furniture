@@ -1,0 +1,176 @@
+{%- liquid
+    # theme-check-disable
+    capture content_for_query_string
+        echo content_for_header
+    endcapture
+  
+    assign page_url = content_for_query_string | split: '"pageurl":"' | last | split: '"' | first | split: '.myshopify.com' | last | replace: '\/', '/' | replace: '%20', ' ' | replace: '\u0026', '&'
+
+    assign page_query_string = page_url | split: '/' | last
+    assign split_string = page_query_string | split: '?'
+    assign parameters = split_string[1] | downcase | split: '&'
+    assign key = 'store_code'
+    assign store_code = ''
+
+    if key
+        assign parameter_found = false
+
+        assign key_downcase = key | downcase
+
+        for parameter in parameters
+            assign parameter_arr = parameter | split: '='
+            assign parameter_property = parameter_arr[0] | downcase
+            if parameter_property == key_downcase and parameter_found == false
+                assign parameter_found = parameter_arr[1]
+            endif
+        endfor
+
+        if parameter_found
+            assign store_code = parameter_found
+        endif
+    
+    endif
+
+    assign store_locators = shop.metafields.custom.stores_data.value
+    assign store = nil
+    
+    for store_item in store_locators
+        assign store_code_downcase = store_item['store-cd'] | downcase
+        if store_code_downcase == store_code
+            assign store = store_item
+        endif
+    endfor
+%}
+<script>
+    const store = {{ store | json }};
+    console.log('Store Details:', store);
+</script>
+{{ 'store-details-v2.css' | asset_url | stylesheet_tag }}
+
+<div class="{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} ">
+    {% if store != blank %}
+        <div class="page-width store-details">
+            <div>
+                <h1 class="store-details__name">{{ store['store-name'] }}</h1>
+            </div>
+            <div class="store-details__content">
+                <common-swiper>
+                    <script type="application/json" data-swiper-config>
+                        {
+                            "slidesPerView": 1,
+                            "ResizeObserverSize": true,
+                            "pagination": {
+                                "el": ".swiper-pagination",
+                                "clickable": true
+                            }
+                        }
+                    </script>
+                    <div class="swiper">
+                        <div class="swiper-wrapper">
+                            {% assign store_images = store['images'] %}
+                            {% for store_images in store_images %}
+                                <div class="swiper-slide"><img src="{{ store_images }}" alt="Store Main Image" /></div>
+                            {% endfor %}
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </common-swiper>
+
+                <div class="store-details__info">
+                    <div class="store-details__info--item">
+                        <div class="store-name">{{ store['store-name'] }}</div>
+                        <store-distance class="store-distance" data-store-latitude="{{ store['latitude'] }}" data-store-longitude="{{ store['longitude'] }}"></store-distance>
+                    </div>
+                    <div class="store-details__info--item">
+                        <details class="store-open-time">
+                            <summary>
+                                <div class="store-open-status">
+                                    {{ 'icon-clock.svg' | inline_asset_content }}
+                                    <div class="store-open-status__text">
+                                        <div class="status-text"></div>
+                                        <div class="time"></div>
+                                    </div>
+                                </div>
+                                <div class="summary-see-more flex align-center">See hours {{ 'icon-arrow-down.svg' | inline_asset_content }}</div>
+                            </summary>
+                            <div class="store-open-time__content">
+                                <store-time id="store-hours-json" data-json="{{ store['hours'] | escape }}">
+                                    <div class="store-hours-container">
+                                        <h3>Store Hours</h3>
+                                        <div class="store-hours"></div>
+                                    </div>
+                                    <div class="holiday-hours-container">
+                                        <h3>Holiday Hours</h3>
+                                        <div class="holiday-hours"></div>
+                                    </div>
+                                    <div class="pickup-hours-container">
+                                        <h3>Pickup hours</h3>
+                                        <div class="pickup-hours"></div>
+                                    </div>
+                                </store-time>
+                                <script>
+                                
+                                </script>
+                            </div>
+                        </details>
+                    </div>
+                    <div class="store-details__info--item">
+                        <div class="store-address-item">
+                            <span class="svg-wrapper">{{ 'icon-location.svg' | inline_asset_content }}</span>
+                            <div class="store-address">
+                                <div class="address-line">{{ store['addr1'] }}</div>
+                                <div class="city-state-zip">
+                                    {{ store['city'] }}, {{ store['state'] }}  {{ store['zip-cd'] }}
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://www.google.com/maps?saddr=95348&amp;daddr={{ store.addr1 }}, {{ store.city }}, {{ store.st }}, {{ store['zip-cd'] }}" class="store-directions button" target="_blank">Get Directions</a>
+                    </div>
+                    <div class="store-details__info--item store-contact-items">
+                        <a href="tel:{{ store.phone }}" class="store-phone-item button button--secondary">
+                            <span class="svg-wrapper" style="width: 26px;height: 26px;margin-right: -5px;margin-top: 1px;">{{ 'icon-phone-footer.svg' | inline_asset_content }}</span>
+                            Call
+                        </a>
+                        <a href="mailto:{{ store.email }}" class="store-email-item button button--secondary">
+                            <span class="svg-wrapper" style="width: 25px;height: 24px;margin-right: -2px;">{{ 'icon-edit.svg' | inline_asset_content }}</span>
+                            Text
+                        </a>
+                        <button type="button" class="store-chat-item button button--secondary">
+                            <span class="svg-wrapper" style="width: 22px;height: 22px;">{{ 'icon-chart.svg' | inline_asset_content }}</span>
+                            Chat
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    {% else %}
+        <div class="page-width store-details">
+            <h1 class="store-details__name">Store Not Found</h1>
+            <p>The store you are looking for does not exist.</p>
+        </div>
+    {% endif %}
+</div>
+
+<script src="{{'store-details-v2.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+ {
+    "name": "Store Details V2",
+    "class": "section",
+    "enabled_on": {
+        "templates": [
+            "page"
+        ]
+    },
+    "settings": [
+        {
+            "type": "link_list",
+            "id": "menu",
+            "label": "Menu"
+        }
+    ],
+    "presets": [
+        {"name": "Store Details V2"}
+    ],
+ }
+{% endschema %}

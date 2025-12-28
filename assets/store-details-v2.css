@@ -1,0 +1,149 @@
+#MainContent {
+    background: #FAF9F5
+}
+.store-details common-swiper {
+    width: 60%;
+}
+.store-details .swiper-slide img {
+    width: 100%;
+    height: 294px;
+    object-fit: cover;
+    vertical-align: top;
+}
+.store-details .swiper-wrapper {
+    padding-bottom: 40px;
+}
+.store-details .swiper-pagination-bullet {
+    --swiper-pagination-bullet-size: 15px;
+    border: 1px solid #537075;
+    --swiper-pagination-color: #537075;
+    --swiper-pagination-bullet-inactive-color: transparent;
+    opacity: 1;
+}
+.store-details h1 {
+    font-family: Aleo;
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 100%;
+    color: #434341;
+    margin-bottom: 34px;
+    margin-top: 38px;
+}
+.store-details__content {
+    display: flex;
+    gap: 22px;
+}
+.store-details__info {
+    border: 1px solid #35454E;
+    padding: 10px 22px;
+    flex: 1;
+    border-radius: 4px;
+    margin-bottom: 30px;
+}
+.store-details__info .store-name {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 100%;
+}
+
+.store-details__info--item {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #5D5D5D;
+}
+
+.store-open-time {
+    display: flex;
+    flex-direction: column;
+}
+.store-open-time summary {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+.summary-see-more {
+    font-size: 12px;
+    color: #537075;
+}
+
+.summary-see-more svg path {
+    fill: #537075;
+}
+.summary-see-more svg {
+    width: 19px;
+    height: 19px;
+}
+.store-open-time__content {
+    font-size: 13px;
+    padding-left: 23px;
+}
+.store-open-time__content h3{
+    font-size: 14px;
+    margin: 10px 0 0 0;
+}
+.store-open-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.store-open-status__text {
+    display: flex;
+    font-size: 12px;
+    gap: 6px;
+}
+.store-open-status .status-text {
+    color: #537075
+}
+.store-address-item {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+.store-address-item .svg-wrapper {
+    width: 24px;
+    height: 24px;
+}
+.store-address-item svg {
+    position: relative;
+    left: -2px;
+}
+.store-address-item svg path {
+    fill: #537075;
+}
+
+.store-address-item .store-address {
+    font-size: 12px;
+    line-height: 18px;
+}
+.store-directions {
+    margin-top: 12px;
+    display: flex;
+    height: 30px;
+}
+.store-contact-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+.store-contact-items > * {
+    flex: 1;
+    height: 30px;
+    gap: 5px;
+}
+.store-contact-items path {
+    fill: #35454E;
+}
+
+@media screen and (max-width: 769px) {
+    .store-details__content {
+        flex-direction: column;
+    }
+    .store-details common-swiper {
+        width: 100%;
+        order: 5;
+    }
+    .store-details__info {
+        margin-bottom: 18px;
+    }
+}
