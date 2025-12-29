@@ -13,7 +13,7 @@
 }
 
 .store-comment .store-comment-section .comment-card {
-  background: #ffffff;
+  background: transparent;
   border: 1px solid #5D5D5D;
   border-radius: 16px;
   padding: 25px;
@@ -135,7 +135,7 @@
   font-weight: 400;
   font-family: 'Figtree';
   text-decoration: none;
-  background: #ffffff;
+  background: #FAF9F5;
   border: none;
   padding-left: 4px;
   cursor: pointer;
@@ -160,6 +160,7 @@
   transition: opacity 0.3s ease;
   border: 1px solid #5D5D5D;
   box-shadow: unset;
+  background-color: #FAF9F5;
 }
 
 .store-comment .store-comment-section .store-comment-swiper .swiper-button-prev svg,
