@@ -62,11 +62,61 @@
       "settings": {
         "heading": "What's in-store"
       }
+    },
+    "store_comment_PA6j7K": {
+      "type": "store-comment",
+      "blocks": {
+        "comment_7mbgPL": {
+          "type": "comment",
+          "settings": {
+            "user_name": "Dolores Alonzo",
+            "time_ago": "a year ago",
+            "rating": 5,
+            "comment_text": "Vinnie, was great we were there to order an early Christmas gift dining room set for our dghtr he explained everyth..."
+          }
+        },
+        "comment_xRmcQP": {
+          "type": "comment",
+          "settings": {
+            "user_name": "Dolores Alonzo",
+            "time_ago": "a year ago",
+            "rating": 5,
+            "comment_text": "Vinnie, was great we were there to order an early Christmas gift dining room set for our dghtr he explained everyth..."
+          }
+        },
+        "comment_byqCE4": {
+          "type": "comment",
+          "settings": {
+            "user_name": "Dolores Alonzo",
+            "time_ago": "a year ago",
+            "rating": 5,
+            "comment_text": "Vinnie, was great we were there to order an early Christmas gift dining room set for our dghtr he explained everyth..."
+          }
+        },
+        "comment_khifcV": {
+          "type": "comment",
+          "settings": {
+            "user_name": "Dolores Alonzo",
+            "time_ago": "a year ago",
+            "rating": 5,
+            "comment_text": "Vinnie, was great we were there to order an early Christmas gift dining room set for our dghtr he explained everyth..."
+          }
+        }
+      },
+      "block_order": [
+        "comment_7mbgPL",
+        "comment_xRmcQP",
+        "comment_byqCE4",
+        "comment_khifcV"
+      ],
+      "name": "Store Comments",
+      "settings": {}
     }
   },
   "order": [
     "main",
     "store_details_v2_LwywLY",
-    "store_highlights_fwy93N"
+    "store_highlights_fwy93N",
+    "store_comment_PA6j7K"
   ]
 }
