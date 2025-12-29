@@ -176,9 +176,15 @@
 }
 
 /* Responsive styles */
+@media screen and (min-width:1920px) {
+  .store-comment.page-width {
+    max-width: 1640px;
+  }
+}
+
 @media screen and (max-width: 767px) {
-  .store-comment .store-comment-section .store-comment.page-width {
-  padding: 0 36px;
+  .store-comment.page-width {
+    padding: 0 16px;
   }
 
   .store-comment .store-comment-section .store-comment-swiper .swiper-button-prev {
