@@ -41,6 +41,7 @@ class StoreTime extends HTMLElement {
     constructor() {
         super();
         this.storeHours = JSON.parse(this.getAttribute('data-json'));
+        // this.currentDate = new Date('12/24/2025 11:00:00');
         this.currentDate = new Date();
         this.currentDay = this.currentDate.getDay(); // 0 (Sun) to 6 (Sat)
         this.openStatusTextDom = this.closest('details').querySelector('.store-open-status .status-text');
@@ -65,10 +66,36 @@ class StoreTime extends HTMLElement {
                 for(const day in hours.HolidayHours) {
                     holidayContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.HolidayHours[day]}</div>`);
 
-                    if (this.openStatus.status) continue
-                    if (this.currentDate.toLocaleDateString('en-US') === day) {
-                        this.openStatus = {
-                            status: 'Closed'
+                    if (this.openStatus.status) continue;
+                    
+                    const holidayDate = new Date(day);
+                    if (this.currentDate.toDateString() === holidayDate.toDateString()) {
+                        const timeRange = hours.HolidayHours[day].split(' - ');
+                        if (timeRange[0] === 'CLOSED') {
+                            this.openStatus = {
+                                status: 'Closed',
+                                hours: hours.HolidayHours[day]
+                            }
+                        } else {
+                            const openTime = new Date(holidayDate.toDateString());
+                            const closeTime = new Date(holidayDate.toDateString());
+
+                            const [openHour, openMinute, openPeriod] = timeRange[0].match(/(\d+):(\d+)\s(AM|PM)/).slice(1);
+                            const [closeHour, closeMinute, closePeriod] = timeRange[1].match(/(\d+):(\d+)\s(AM|PM)/).slice(1);
+
+                            openTime.setHours(openPeriod === 'AM' ? parseInt(openHour) % 12 : (parseInt(openHour) % 12) + 12, parseInt(openMinute), 0);
+                            closeTime.setHours(closePeriod === 'AM' ? parseInt(closeHour) % 12 : (parseInt(closeHour) % 12) + 12, parseInt(closeMinute), 0);
+
+                            if (this.currentDate.getTime() >= openTime.getTime() && this.currentDate.getTime() <= closeTime.getTime()) {
+                                this.openStatus = {
+                                    status: 'Open',
+                                    hours: hours.HolidayHours[day]
+                                }
+                            } else {
+                                this.openStatus = {
+                                    status: 'Closed'
+                                }
+                            }
                         }
                     }
                 }
