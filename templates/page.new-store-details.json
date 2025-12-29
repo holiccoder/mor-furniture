@@ -24,10 +24,49 @@
       "settings": {
         "menu": ""
       }
+    },
+    "store_highlights_fwy93N": {
+      "type": "store-highlights",
+      "blocks": {
+        "highlight_PDfyDn": {
+          "type": "highlight",
+          "settings": {
+            "image": "shopify://shop_images/store-detail-highlight5.png",
+            "title": "aaa",
+            "text": "bbb"
+          }
+        },
+        "highlight_UUNYQX": {
+          "type": "highlight",
+          "settings": {
+            "image": "shopify://shop_images/store-detail-highlight5.png",
+            "title": "aaa",
+            "text": "bbb"
+          }
+        },
+        "highlight_XTmEf8": {
+          "type": "highlight",
+          "settings": {
+            "image": "shopify://shop_images/store-detail-highlight5.png",
+            "title": "aaa",
+            "text": "bbb"
+          }
+        }
+      },
+      "block_order": [
+        "highlight_PDfyDn",
+        "highlight_UUNYQX",
+        "highlight_XTmEf8"
+      ],
+      "name": "Store Highlights",
+      "settings": {
+        "heading": "What's in-store"
+      }
     }
   },
   "order": [
     "main",
-    "store_details_v2_LwywLY"
+    "store_details_v2_LwywLY",
+    "store_highlights_fwy93N"
   ]
 }
