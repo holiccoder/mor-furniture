@@ -1,21 +1,36 @@
 class StoreDistance extends HTMLElement {
     constructor() {
         super();
+    }
 
-        if (navigator.geolocation) {
-            navigator.geolocation.getCurrentPosition((position) => {
-                console.log('aaaaa',position);
-                const userLat = position.coords.latitude;
-                const userLng = position.coords.longitude;
-                
-                this.storeLatitude = parseFloat(this.getAttribute('data-store-latitude'));
-                this.storeLongitude = parseFloat(this.getAttribute('data-store-longitude'));
+    getCookie(name) {
+        const nameEQ = name + "=";
+        const ca = document.cookie.split(';');
+        for (let i = 0; i < ca.length; i++) {
+        let c = ca[i];
+        while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+        if (c.indexOf(nameEQ) === 0) return decodeURIComponent(c.substring(nameEQ.length, c.length));
+        }
+        return null;
+    }
+
+    async asynccalcDistanceByCurrentZipcode () {
+        // Use Google Maps Geocoding API to get the latitude and longitude of the zipcode
+        const zipCode = this.getCookie('mor_zipcode');
+        const apiKey = 'AIzaSyB_h9bBOlHQR88ImOmzdZJk3DuD94ngFZY';
+        const response = await fetch(`https://maps.googleapis.com/maps/api/geocode/json?address=${zipCode}&key=${apiKey}`);
+      
+        if (response.ok) {
+            const data = await response.json();
+            
+            if (data.status === 'OK' && data.results.length > 0) {
+                const location = data.results[0].geometry.location;
+                const userLat = location.lat;
+                const userLng = location.lng;
 
                 const distance = this.calcGeoDistance(userLat, userLng, this.storeLatitude, this.storeLongitude);
                 this.innerText = `${distance} miles away`;
-            })
-        } else {
-            this.innerText = '';
+            }
         }
     }
 
@@ -32,6 +47,13 @@ class StoreDistance extends HTMLElement {
                 Math.sin(dLon/2) ** 2;
         const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
         return +(earthRadius * c).toFixed(2);
+    }
+
+    connectedCallback() {
+        this.storeLatitude = parseFloat(this.getAttribute('data-store-latitude'));
+        this.storeLongitude = parseFloat(this.getAttribute('data-store-longitude'));
+
+        this.asynccalcDistanceByCurrentZipcode()
     }
 }
 
