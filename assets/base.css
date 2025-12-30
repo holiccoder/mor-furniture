@@ -4910,12 +4910,12 @@ common-swiper {
   transition: visibility 0s, opacity 0.5s linear;
   position: fixed;
   bottom: 100px;
-  right: 18px;
+  right: 20px;
   cursor: pointer;
   z-index: 100;
 }
 .footer-scroll-top-top img {
-  width: 60px;
+  width: 50px;
   height: auto;
 }
 .footer-scroll-top-top.visible {
@@ -4929,7 +4929,7 @@ common-swiper {
 }
 @media screen and (max-width: 768px) {
   .footer-scroll-top-top img {
-    width: 40px;
+    width: 48px;
   }
 }
 
