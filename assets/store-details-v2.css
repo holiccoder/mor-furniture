@@ -158,7 +158,6 @@
         height: 325.5px;
     }
 }
-
 @media screen and (max-width: 769px) {
     .store-details__content {
         flex-direction: column;
@@ -169,6 +168,10 @@
     }
     .store-details__info {
         margin-bottom: 18px;
+    }
+    .store-contact-items > * {
+        padding: 0;
+        min-width: unset;
     }
 }
 
