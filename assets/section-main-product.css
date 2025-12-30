@@ -206,11 +206,11 @@ product-info {
 .product-below-media-info [open] summary svg {
   transform: rotate(180deg);
 }
-.product-below-media-info + .product-below-media-info {
+/* .product-below-media-info + .product-below-media-info {
   margin-top: 11px;
-}
+} */
 .product-below-media-info + .product-below-media-info details {
-  padding-top: 22px;
+  padding-top: 10px;
 }
 .product-below-media-info__content {
   font-size: 16px;
@@ -259,6 +259,12 @@ product-info {
 }
 .product-below-media-info__content--item-content {
   font-size: 14px;
+}
+
+@media (max-width: 1440px) and (min-width: 991px) {
+  .product-below-media-info summary {
+    font-size: 17px;
+  }
 }
 @media (min-width: 990px) {
   .product-below-media-info.small\:hide {

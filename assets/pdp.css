@@ -126,6 +126,9 @@ common-swiper .swiper-slide {
 }
 
 /* dimension */
+details .section--pdp-additional-info {
+  padding-bottom: 10px;
+}
 .section--pdp-additional-info {
     font-size: 14px;
 }
@@ -205,6 +208,9 @@ common-swiper .swiper-slide {
 /* dimension end */
 
 /* pdp product details table */
+details .section--product-info-table {
+  padding-bottom: 10px;
+}
 .section--product-info-table .section-content {
   background: #fff;
   color: #434341;
