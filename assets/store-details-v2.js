@@ -1,3 +1,8 @@
+document.querySelector('.store-details .store-chat-item').addEventListener('click', function() {
+    if (window.PodiumWebChat) {
+        window.PodiumWebChat.open();
+    }
+})
 class StoreDistance extends HTMLElement {
     constructor() {
         super();
