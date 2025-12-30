@@ -68,7 +68,7 @@
       "name": "Store Detail Financing",
       "settings": {
         "financing_image": "shopify://shop_images/Mask_group_1_a13f5e9b-c6a6-4786-b55f-0b85e3c42785.png",
-        "financing__subtitle": "In-store only offer! Going on now!",
+        "financing__subtitle": "In-store only. Going on now!",
         "financing_title": "Pay no interest for 60 months!*",
         "financing_description": "<p>On qualifying purchases of $5,000 or more made with your Jerome's Synchrony HOME™ Credit Card between 12/08/2025 - 12/28/2025. Equal monthly payments for 60 months. 20% deposit required on a different payment type.</p>",
         "left_financing_link": "shopify://products/105024-london-rug-slond",
