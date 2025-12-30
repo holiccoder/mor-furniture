@@ -68,7 +68,7 @@
       "name": "Store Detail Financing",
       "settings": {
         "financing_image": "shopify://shop_images/Mask_group_1_a13f5e9b-c6a6-4786-b55f-0b85e3c42785.png",
-        "financing__subtitle": "In-store only.",
+        "financing__subtitle": "In-store only",
         "financing_title": "No Interest with Equal Monthly Payments for 31 Months",
         "financing_description": "<p>On purchases of $3000 - $3999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 31 Months.</p>",
         "left_financing_link": "shopify://products/105024-london-rug-slond",
