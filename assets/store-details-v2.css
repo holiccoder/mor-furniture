@@ -1,6 +1,13 @@
 #MainContent {
     background: #FAF9F5
 }
+@media (max-width: 1440px) and (min-width: 1250px) {
+    .page-width {
+        padding: 0 !important;
+        max-width: 1200px !important;
+    }
+}
+
 .store-details common-swiper {
     width: 60%;
 }

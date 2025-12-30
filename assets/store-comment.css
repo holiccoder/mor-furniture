@@ -1,5 +1,5 @@
 .store-comment.page-width {
-  margin-bottom: 20px;
+  margin-bottom: 80px;
   padding: 0 calc(10rem - 20px);
   overflow: hidden;
 }
@@ -64,7 +64,7 @@
   font-size: 14px;
   font-weight: 700;
   font-family: 'Figtree';
-  color: #121212;
+  color: #434341;
   margin: 0;
   line-height: 16px;
 }
@@ -108,7 +108,7 @@
   font-size: 14px;
   font-weight: 400;
   font-family: 'Figtree';
-  color: #333333;
+  color: #434341;
   margin: 0;
   line-height: 22px;
   display: -webkit-box;
