@@ -129,7 +129,9 @@
 .store-contact-items > * {
     flex: 1;
     height: 30px;
+    min-height: unset;
     gap: 5px;
+    background: transparent;
 }
 .store-contact-items path {
     fill: #35454E;
