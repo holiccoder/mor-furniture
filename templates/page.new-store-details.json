@@ -68,9 +68,9 @@
       "name": "Store Detail Financing",
       "settings": {
         "financing_image": "shopify://shop_images/Mask_group_1_a13f5e9b-c6a6-4786-b55f-0b85e3c42785.png",
-        "financing__subtitle": "In-store only. Going on now!",
-        "financing_title": "Pay no interest for 60 months!*",
-        "financing_description": "<p>On qualifying purchases of $5,000 or more made with your Jerome's Synchrony HOME™ Credit Card between 12/08/2025 - 12/28/2025. Equal monthly payments for 60 months. 20% deposit required on a different payment type.</p>",
+        "financing__subtitle": "In-store only.",
+        "financing_title": "No Interest with Equal Monthly Payments for 31 Months",
+        "financing_description": "<p>On purchases of $3000 - $3999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 31 Months.</p>",
         "left_financing_link": "shopify://products/105024-london-rug-slond",
         "right_financing_image": "shopify://shop_images/assets_035a3d41874344d79b6c7499e2e7a5bc_af40ca16b39442a4b0e15b6d9266a97d_a8fe0784-13df-4a74-9a80-be5ac3e1985e.webp",
         "right_financing_title": "Shop now. Pay Monthly.",
