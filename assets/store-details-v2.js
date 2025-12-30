@@ -133,8 +133,8 @@ class StoreTime extends HTMLElement {
                     const dayIndex = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'].indexOf(day);
                     if (this.currentDay === dayIndex) {
                         const timeRange = hours.StoreHours[day].split(' - ');
-                        const openTime = new Date();
-                        const closeTime = new Date();
+                        const openTime = new Date(this.currentDate);
+                        const closeTime = new Date(this.currentDate);
 
                         const [openHour, openMinute, openPeriod] = timeRange[0].match(/(\d+):(\d+)\s(AM|PM)/).slice(1);
                         const [closeHour, closeMinute, closePeriod] = timeRange[1].match(/(\d+):(\d+)\s(AM|PM)/).slice(1);
@@ -142,7 +142,7 @@ class StoreTime extends HTMLElement {
                         openTime.setHours(openPeriod === 'AM' ? parseInt(openHour) % 12 : (parseInt(openHour) % 12) + 12, parseInt(openMinute), 0);
                         closeTime.setHours(closePeriod === 'AM' ? parseInt(closeHour) % 12 : (parseInt(closeHour) % 12) + 12, parseInt(closeMinute), 0);
 
-                        if (this.currentDate >= openTime && this.currentDate <= closeTime) {
+                        if (this.currentDate.getTime() >= openTime.getTime() && this.currentDate.getTime() <= closeTime.getTime()) {
                             this.openStatus = {
                                 status: 'Open',
                                 hours: hours.StoreHours[day]
