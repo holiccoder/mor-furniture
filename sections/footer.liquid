@@ -151,9 +151,16 @@
                             {{ 'icon-userway.svg' | inline_asset_content }}
                             Click for Accessibility
                           </span>
-                           <button id="ot-sdk-btn" class="ot-sdk-show-settings">
-    Your privacy choices
-  </button>
+                           <!-- CookiePro Cookies Settings trigger start -->
+<span
+  id="ot-sdk-btn"
+  class="ot-sdk-show-settings accessibilityWidget"
+  tabindex="0"
+  role="button"
+  aria-label="Your privacy choices"
+  Your privacy choices
+</span>
+<!-- CookiePro Cookies Settings trigger end -->
                         </div>
                       </div>
                     {%- endif -%}
