@@ -105,12 +105,12 @@
     "image_banner_no_sapce_6ajCpw": {
       "type": "image-banner-no-sapce",
       "disabled": true,
-      "name": "BFCM Banner",
+      "name": "New Year | Price Guarantee",
       "settings": {
         "section_width": "w-full",
         "link": "shopify://pages/finance",
-        "image": "shopify://shop_images/Promotions_Desktop_BF_LastChance_12.1.jpg",
-        "image_mobile": "shopify://shop_images/Promotions_Mobile_BF_LastChance_12.1.jpg",
+        "image": "shopify://shop_images/PromoPage_Desktop_PriceGuarantee.jpg",
+        "image_mobile": "shopify://shop_images/PromoPage_Mobile_PriceGuarantee.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
