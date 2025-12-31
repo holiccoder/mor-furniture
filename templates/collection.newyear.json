@@ -38,8 +38,8 @@
       "settings": {
         "section_width": "w-full",
         "link": "",
-        "image": "shopify://shop_images/Desktop_PromoPage_NY24_instock_1.jpg",
-        "image_mobile": "shopify://shop_images/Mobile_PromoPage_NY24_instock_1.jpg",
+        "image": "shopify://shop_images/PromoPage_Desktop_PriceGuarantee.jpg",
+        "image_mobile": "shopify://shop_images/PromoPage_Mobile_PriceGuarantee.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -279,8 +279,9 @@
       "name": "Recently Viewed",
       "settings": {
         "heading": "Recently Viewed",
-        "collection": "living-room",
         "is_mobile_swipe": "true",
+        "show_add_to_cart": true,
+        "show_quick_view": true,
         "product_card_style": "style1",
         "hide_on_desktop": false,
         "background_color": "rgba(0,0,0,0)",
