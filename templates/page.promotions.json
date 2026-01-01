@@ -104,7 +104,6 @@
     },
     "image_banner_no_sapce_6ajCpw": {
       "type": "image-banner-no-sapce",
-      "disabled": true,
       "name": "New Year | Price Guarantee",
       "settings": {
         "section_width": "w-full",
@@ -129,6 +128,7 @@
     },
     "image_banner_no_sapce_e4jB3P": {
       "type": "image-banner-no-sapce",
+      "disabled": true,
       "name": "New Years Banner",
       "settings": {
         "section_width": "w-full",
