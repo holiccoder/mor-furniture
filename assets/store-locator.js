@@ -44,7 +44,7 @@ class StoreLocatorDrawer extends HTMLElement {
       zipcodeInputDom.value = this.filterParams.zipcode;
     }
 
-    console.log('this.allStoresData', this.allStoresData)
+    // console.log('this.allStoresData', this.allStoresData)
     this.renderOptions()
     this.bindZipCodeSearch()
     this.bindDrawerEvent.bind(this)();
@@ -331,6 +331,92 @@ class StoreLocatorDrawer extends HTMLElement {
     }, 500);
   }
 
+  getStoreOpenStatus(store) {
+    
+    const storeHoursString = store.hours
+    try {
+      if (storeHoursString) {
+        const storeHours = JSON.parse(storeHoursString);
+        const currentDay = new Date().getDay(); // 0 (Sunday) to 6 (Saturday)
+        const currentTime = new Date();
+        const dayMap = {
+          0: 'Sunday',
+          1: 'Monday',
+          2: 'Tuesday',
+          3: 'Wednesday',
+          4: 'Thursday',
+          5: 'Friday',
+          6: 'Saturday'
+        };
+        const dayKey = dayMap[currentDay];
+        
+        if (!storeHours) {
+          return {
+            status: 'Opened Today',
+            openTime: '10:00 AM',
+            closeTime: '08:00 PM'
+          };
+        }
+
+        if (storeHours.HolidayHours) {
+          const todayStr = currentTime.toLocaleDateString('en-US');
+          if (storeHours.HolidayHours[todayStr]) {
+            const holidayHoursStr = storeHours.HolidayHours[todayStr];
+            if (holidayHoursStr.toLowerCase() === 'closed') {
+              return {
+                status: 'Closed Today',
+              };
+            }
+            const [openTimeStr, closeTimeStr] = holidayHoursStr.split(' - ').map(s => s.trim());
+            const openTime = new Date(`${currentTime.toDateString()} ${openTimeStr}`);
+            const closeTime = new Date(`${currentTime.toDateString()} ${closeTimeStr}`);
+
+            if (currentTime >= openTime && currentTime <= closeTime) {
+              return {
+                status: 'Opened Today',
+                openTime: openTimeStr,
+                closeTime: closeTimeStr
+              };
+            } else {
+              return {
+                status: 'Closed Today',
+              };
+            }
+          } 
+        }
+
+        if (storeHours.StoreHours) {
+          const storeHoursData = storeHours.StoreHours;
+          if (storeHoursData[dayKey]) {
+            const specialHoursStr = storeHoursData[dayKey];
+            if (specialHoursStr.toLowerCase() === 'closed') {
+              return {
+                status: 'Closed Today',
+              };
+            }
+            const [openTimeStr, closeTimeStr] = specialHoursStr.split(' - ').map(s => s.trim());
+            const openTime = new Date(`${currentTime.toDateString()} ${openTimeStr}`);
+            const closeTime = new Date(`${currentTime.toDateString()} ${closeTimeStr}`);
+
+            if (currentTime >= openTime && currentTime <= closeTime) {
+              return {
+                status: 'Opened Today',
+                openTime: openTimeStr,
+                closeTime: closeTimeStr
+              };
+            } else {
+              return {
+                status: 'Closed Today',
+              };
+            }
+          }
+        }
+      }
+    } catch (e) {
+      console.error('error parsing store hours', e);
+    }
+  }
+
   renderStoreList() {
     let storesDom = '';
     if (this.filteredStores.length === 0) {
@@ -391,6 +477,30 @@ class StoreLocatorDrawer extends HTMLElement {
         const destination = encodeURIComponent(`${store.addr1 || ''}, ${store.city || ''}, ${store.st || ''}, ${store['zip-cd'] || ''}`);
         storeDirectionsLink.href = `https://www.google.com/maps?saddr=${currentStoreZipcode}&daddr=${destination}`;
         storeDirectionsLink.target = '_blank';
+      }
+
+      const storeOpenStatusDom = storeItemDom.querySelector('.store-hours');
+      if (storeOpenStatusDom) {
+        const openStatus = this.getStoreOpenStatus(store);
+        const statusSpan = storeOpenStatusDom.querySelector('.store-status');
+        const openTimeSpan = storeOpenStatusDom.querySelector('.store-open-time');
+        const hoursRangeSpan = storeOpenStatusDom.querySelector('.store-hours-range');
+
+        if (!openStatus) {
+          storeOpenStatusDom.style.display = 'none';
+        } else {
+          if (statusSpan) {
+            statusSpan.textContent = openStatus.status;
+          }
+          if (hoursRangeSpan) {
+            if (openStatus.status === 'Opened Today') {
+              hoursRangeSpan.textContent = `${openStatus.openTime} - ${openStatus.closeTime}`;
+            } else {
+              openTimeSpan.style.display = 'none';
+              hoursRangeSpan.textContent = '';
+            }
+          }
+        }
       }
 
       storesDom += storeItemDom.firstElementChild.outerHTML;
