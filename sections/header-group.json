@@ -179,6 +179,13 @@
             "collection_name": "Outdoor"
           }
         },
+        "collection_ienjBP": {
+          "type": "collection",
+          "settings": {
+            "collection": "clearance",
+            "collection_name": "Clearence"
+          }
+        },
         "collection_dQwHXz": {
           "type": "collection",
           "disabled": true,
@@ -197,6 +204,7 @@
         "collection_ambi7Y",
         "collection_QgCpcz",
         "collection_AwWKkE",
+        "collection_ienjBP",
         "collection_dQwHXz"
       ],
       "name": "Header Collection",
