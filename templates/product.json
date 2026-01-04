@@ -18,19 +18,19 @@
           "settings": {
             "image1": "shopify://shop_images/Shopify_Icons_60x60-01.svg",
             "title1": "White Glove Delivery",
-            "link1": "",
+            "link1": "https://www.morfurniture.com/pages/delivery-information",
             "content1": "Our white glove delivery service includes in-home setup, packaging removal, and complimentary mattress haul-away.",
             "image2": "shopify://shop_images/Shopify_Icons_60x60-02.svg",
             "title2": "Drop Off Delivery",
-            "link2": "",
+            "link2": "https://www.morfurniture.com/pages/delivery-information",
             "content2": "Our outdoor delivery service includes dropping off your items outside your front door only, no assembly provided.",
             "image3": "shopify://shop_images/Shopify_Icons_60x60-03.svg",
             "title3": "Free Warehouse Pickup",
-            "link3": "",
+            "link3": "https://www.morfurniture.com/pages/delivery-information",
             "content3": "Customers can pick up orders at our warehouse free of charge.",
             "image4": "shopify://shop_images/Shopify_Icons_60x60-04.svg",
             "title4": "7-Day Returns",
-            "link4": "",
+            "link4": "https://www.morfurniture.com/pages/delivery-information",
             "content4": "You have 7 days to return your item. Just notify us within 48 hours to begin a one-time exchange, reselection, return, or refund."
           }
         },
@@ -177,7 +177,6 @@
       "name": "Bought Together",
       "settings": {
         "recommendation_type": "custom",
-        "custom_collection": "{{ product.metafields.custom.frequently_bought_together.value }}",
         "mobile_list_style": "carousel",
         "mobile_slides": 2,
         "tablet_slides": 2.5,
