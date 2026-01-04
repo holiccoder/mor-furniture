@@ -133,10 +133,19 @@ class StoreTime extends HTMLElement {
             } else {
                 for(const day in hours.StoreHours) {
                     // Monday: 10:00 AM - 08:00 PM
+                    // CLOSED
                     hoursContainer.insertAdjacentHTML('beforeend', `<div>${day}: ${hours.StoreHours[day]}</div>`);
                     if (this.openStatus.status) continue;
                     const dayIndex = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'].indexOf(day);
                     if (this.currentDay === dayIndex) {
+                        const isClosed = hours.StoreHours[day] === 'CLOSED';
+                        if (isClosed) {
+                            this.openStatus = {
+                                status: 'Closed',
+                                hours: hours.StoreHours[day]
+                            }
+                            continue;
+                        }
                         const timeRange = hours.StoreHours[day].split(' - ');
                         const openTime = new Date(this.currentDate);
                         const closeTime = new Date(this.currentDate);
