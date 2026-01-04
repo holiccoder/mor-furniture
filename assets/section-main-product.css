@@ -290,9 +290,6 @@ product-info {
   .product-below-media-info__content.shipping-and-returns {
     gap: 3px;
   }
-  .section-heading h2 {
-    text-align: center;
-  }
 }
 .mobile-product-below-media-info {
   padding: 0 var(--page-gap);
