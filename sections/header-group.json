@@ -104,8 +104,8 @@
         "guide_like_link": "shopify://pages/wishlist",
         "mobile_logo_position": "center",
         "menu": "main-menu",
-        "colorful_menu_label": "Hot Buys;Clearance;",
-        "menu_color": "#e50000",
+        "colorful_menu_label": "Clearance",
+        "menu_color": "#c32f2e",
         "mega_media_type": "list",
         "menu_type_desktop": "mega",
         "sticky_header_type": "none",
@@ -142,6 +142,13 @@
           "settings": {
             "collection": "bedroom",
             "collection_name": "Bedroom"
+          }
+        },
+        "collection_ienjBP": {
+          "type": "collection",
+          "settings": {
+            "collection": "clearance",
+            "collection_name": "Clearence"
           }
         },
         "collection_g6YCWP": {
@@ -192,6 +199,7 @@
         "collection_zdcWby",
         "collection_AxqTQ7",
         "collection_GC9HKb",
+        "collection_ienjBP",
         "collection_g6YCWP",
         "collection_mBwiWT",
         "collection_ambi7Y",
