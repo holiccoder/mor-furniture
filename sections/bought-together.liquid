@@ -4,13 +4,48 @@
 >
   {% liquid
     assign product_list = blank
-    if section.settings.recommendation_type == 'custom' and section.settings.custom_collection != blank
-      assign product_list = section.settings.custom_collection.products
+    assign product_list_handle = ''
+    assign product_list_handle_array = product_list_handle | split: ','
+    assign custom_collection = product.metafields.custom.frequently_bought_together.value
+
+    if section.settings.recommendation_type == 'custom' and custom_collection != blank
+      if custom_collection.size > 0
+        assign average_count = 10 | divided_by: custom_collection.size
+        for c_collection in custom_collection
+          assign add_product_count = 0
+          assign c_index = forloop.index
+          for p_product in c_collection.products
+            #echo c_index
+            #echo ','
+            #echo custom_collection.size
+            #echo '/'
+            assign product_list_handle_array = product_list_handle | split: ','
+            if c_index == custom_collection.size
+              if product_list_handle_array.size >= 10
+                break
+              endif
+
+              if p_product.id != product.id
+                assign product_list_handle = product_list_handle | append: p_product.handle | append: ','
+              endif
+            else
+              if add_product_count >= average_count
+                break
+              endif
+              unless product_list_handle contains p_product.handle or p_product.id == product.id
+                assign product_list_handle = product_list_handle | append: p_product.handle | append: ','
+                assign add_product_count = add_product_count | plus: 1
+              endunless
+            endif
+
+          endfor
+        endfor
+      endif
     elsif section.settings.recommendation_type == 'auto' and recommendations.performed? and recommendations.products_count > 0
       assign product_list = recommendations.products
     endif
   %}
-  {%- if product_list.size > 0 -%}
+  {%- if product_list.size > 0 or product_list_handle.size > 0 -%}
     <style>
       .section-{{ section.id }} .swiper:not(.swiper-initialized) .swiper-wrapper {
         gap: 5px;
@@ -76,14 +111,33 @@
       </script>
       <div class="swiper">
         <div class="swiper-wrapper">
-          {%- for r_product in product_list -%}
-            {% if r_product.id != '8619064066238' or r_product.id != '8618879058110' %}
-              {% assign card_product = all_products[r_product.handle] %}
-              <div class="swiper-slide">
-                {% render 'more-in-collection-card', product: card_product, show_quick_add: true, show_after_pay: false %}
-              </div>
-            {% endif %}
-          {%- endfor -%}
+          {% assign product_list_handle_array = product_list_handle | split: ',' %}
+          {% if product_list_handle_array.size > 0 %}
+
+            {%- for p_handle in product_list_handle_array -%}
+              {% assign p_handle = p_handle | strip %}
+              {% if p_handle != blank %}
+                {% assign card_product = all_products[p_handle] %}
+                {% if card_product and card_product.id != product.id %}
+                  <div class="swiper-slide">
+                    {% render 'more-in-collection-card', product: card_product, show_quick_add: true, show_after_pay: false %}
+                  </div>
+                {% endif %}
+              {% endif %}
+            {%- endfor -%}
+
+          {% else %}
+
+            {%- for r_product in product_list -%}
+              {% if r_product.id != '8619064066238' or r_product.id != '8618879058110' %}
+                {% assign card_product = all_products[r_product.handle] %}
+                <div class="swiper-slide">
+                  {% render 'more-in-collection-card', product: card_product, show_quick_add: true, show_after_pay: false %}
+                </div>
+              {% endif %}
+            {%- endfor -%}
+
+          {% endif %}
         </div>
       </div>
       <div class="swiper-scrollbar"></div>
@@ -151,13 +205,7 @@
           }
         ],
         "default": "auto",
-        "info": "Choose how product recommendations are generated."
-      },
-      {
-        "type": "collection",
-        "id": "custom_collection",
-        "label": "Custom Collection",
-        "info": "Select a collection to pull products from when 'Customized' recommendation type is selected.",
+        "info": "Choose how product recommendations are generated. If 'Automatic' is selected, metafields.custom.frequently_bought_together will be used."
       },
       {
         "type": "select",
