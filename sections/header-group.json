@@ -104,6 +104,8 @@
         "guide_like_link": "shopify://pages/wishlist",
         "mobile_logo_position": "center",
         "menu": "main-menu",
+        "colorful_menu_label": "Hot Buys;Clearance;",
+        "menu_color": "#e50000",
         "mega_media_type": "list",
         "menu_type_desktop": "mega",
         "sticky_header_type": "none",
