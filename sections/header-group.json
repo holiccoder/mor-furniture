@@ -208,7 +208,10 @@
         "collection_dQwHXz"
       ],
       "name": "Header Collection",
-      "settings": {}
+      "settings": {
+        "colorful_menu_label": "Clearance",
+        "menu_color": "#c33848"
+      }
     }
   },
   "order": [
