@@ -144,6 +144,13 @@
             "collection_name": "Bedroom"
           }
         },
+        "collection_ienjBP": {
+          "type": "collection",
+          "settings": {
+            "collection": "clearance",
+            "collection_name": "Clearence"
+          }
+        },
         "collection_g6YCWP": {
           "type": "collection",
           "settings": {
@@ -179,13 +186,6 @@
             "collection_name": "Outdoor"
           }
         },
-        "collection_ienjBP": {
-          "type": "collection",
-          "settings": {
-            "collection": "clearance",
-            "collection_name": "Clearence"
-          }
-        },
         "collection_dQwHXz": {
           "type": "collection",
           "disabled": true,
@@ -199,12 +199,12 @@
         "collection_zdcWby",
         "collection_AxqTQ7",
         "collection_GC9HKb",
+        "collection_ienjBP",
         "collection_g6YCWP",
         "collection_mBwiWT",
         "collection_ambi7Y",
         "collection_QgCpcz",
         "collection_AwWKkE",
-        "collection_ienjBP",
         "collection_dQwHXz"
       ],
       "name": "Header Collection",
