@@ -587,7 +587,7 @@ product-info shopify-payment-terms {
   flex-direction: column;
 }
 .wyw-product-info_price store-price [data-store-original-price-value] {
-  color: #999;
+  color: #B0B0B0;
   font-size: 18px;
   font-weight: 400;
   line-height: normal;
@@ -940,6 +940,12 @@ modal-opener .product__media-icon {
 @media (max-width: 768px) {
   modal-opener .product__media-toggle::after {
     content: unset;
+  }
+
+  .wyw-product-info_price store-price {
+    flex-direction: row;
+    gap: 8px;
+    align-items: flex-end;
   }
 }
 @media screen and (min-width: 769px) {
