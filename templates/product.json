@@ -216,7 +216,7 @@
         "heading": "Recently Viewed",
         "is_mobile_swipe": "true",
         "show_add_to_cart": true,
-        "show_quick_view": true,
+        "show_quick_view": false,
         "product_card_style": "style1",
         "hide_on_desktop": false,
         "background_color": "rgba(0,0,0,0)",
