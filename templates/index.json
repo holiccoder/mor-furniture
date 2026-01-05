@@ -95,8 +95,8 @@
       "settings": {
         "section_width": "w-full",
         "link": "shopify://pages/finance",
-        "image": "shopify://shop_images/Desktop_FinanceOnly.jpg",
-        "image_mobile": "shopify://shop_images/256470d9-3dee-4d34-9987-7b0c79383728.jpg",
+        "image": "shopify://shop_images/20260105-095607.png",
+        "image_mobile": "shopify://shop_images/20260105-095601.png",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -360,7 +360,11 @@
           }
         }
       },
-      "block_order": ["heading_dfRdJF", "text_dTbbXU", "button_aekqPd"],
+      "block_order": [
+        "heading_dfRdJF",
+        "text_dTbbXU",
+        "button_aekqPd"
+      ],
       "name": "Custom Order Furniture",
       "settings": {
         "link_to_sub_nav": "",
@@ -412,7 +416,11 @@
           }
         }
       },
-      "block_order": ["heading_WrMDbK", "text_bnhCf6", "button_cLejAz"],
+      "block_order": [
+        "heading_WrMDbK",
+        "text_bnhCf6",
+        "button_cLejAz"
+      ],
       "name": "Seasonal Section",
       "settings": {
         "link_to_sub_nav": "https://www.morfurniture.com/collections/transformer-dining-sets",
@@ -541,7 +549,10 @@
           }
         }
       },
-      "block_order": ["text_AMcA8Y", "text_4yhAjb"],
+      "block_order": [
+        "text_AMcA8Y",
+        "text_4yhAjb"
+      ],
       "name": "About Mor Widget",
       "settings": {
         "background_color": "#f1decd",
@@ -855,7 +866,11 @@
           }
         }
       },
-      "block_order": ["heading_6CerDp", "text_z7CVnB", "buttons_PVQEAE"],
+      "block_order": [
+        "heading_6CerDp",
+        "text_z7CVnB",
+        "buttons_PVQEAE"
+      ],
       "settings": {
         "image": "shopify://shop_images/DesingerSeries.svg",
         "image_mobile": "shopify://shop_images/P3820177.jpg",
