@@ -2395,6 +2395,9 @@ product-form .product-form__submit::before {
     height: var(--action-height);
     width: var(--action-height);
   }
+  .product-form__buttons .product-form__quantity--select{
+    padding: 10px 12px;
+  }
   .product-form__buttons .product-form__quantity--select,
   product-form .product-form__buttons .product__action .product-form__submit {
     height: var(--action-height);
