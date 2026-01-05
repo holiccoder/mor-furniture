@@ -18,88 +18,6 @@
   --item-broder-radius: 4px;
 }
 
-@font-face {
-  font-family: Bebas Neue;
-  src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/BebasNeue-1.otf?v=1746503222);
-}
-
-@font-face {
-  font-family: Avenir Next LT Pro Demi;
-  src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/AvenirNextLTPro-Demi.otf?v=1747656759);
-}
-
-@font-face {
-  font-family: Avenir Next LT Pro;
-  src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Avenir_Next_LT_Pro_Regular.otf?v=1747656759);
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: Avenir Next LT Pro Medium;
-  src: url(AvenirNextLTPro-Medium.otf) format("opentype");
-  font-weight: 500;
-  font-style: normal;
-}
-@font-face {
-  font-family: Avenir Next LT Pro Bold;
-  src: url(AvenirNextLTPro-Bold.otf) format("opentype");
-  font-weight: 700;
-  font-style: normal;
-}
-@font-face {
-  font-family: Avenir Next LT Pro It;
-  src: url(AvenirNextLTPro-It.otf) format("opentype");
-  font-weight: 500;
-  font-style: normal;
-}
-@font-face {
-  font-family: Figtree;
-  src: url(Figtree-Bold.ttf) format("opentype");
-  font-weight: 700;
-  font-style: normal;
-}
-@font-face {
-  font-family: Figtree;
-  src: url(Figtree-SemiBold.ttf) format("opentype");
-  font-weight: 600;
-  font-style: normal;
-}
-@font-face {
-  font-family: Figtree;
-  src: url(Figtree-Medium.ttf) format("opentype");
-  font-weight: 500;
-  font-style: normal;
-}
-@font-face {
-  font-family: Figtree;
-  src: url(Figtree-Regular.ttf) format("opentype");
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: Aleo;
-  src: url(Aleo-Bold.ttf) format("opentype");
-  font-weight: 700;
-  font-style: normal;
-}
-@font-face {
-  font-family: Aleo;
-  src: url(Aleo-SemiBold.ttf) format("opentype");
-  font-weight: 600;
-  font-style: normal;
-}
-@font-face {
-  font-family: Aleo;
-  src: url(Aleo-Bold.ttf) format("opentype");
-  font-weight: bold;
-  font-style: normal;
-}
-@font-face {
-  font-family: Aleo;
-  src: url(Aleo-Regular.ttf) format("opentype");
-  font-weight: 400;
-  font-style: normal;
-}
 .layout-index,
 .layout-collection,
 .gradient.finance,
@@ -4275,7 +4193,6 @@ header-menu .mega-menu__link {
   line-height: 140%;
   margin: 0;
   font-weight: 700;
-  font-family: Aleo;
   color: var(--Color, #434341);
 }
 
