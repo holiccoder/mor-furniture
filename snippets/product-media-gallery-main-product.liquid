@@ -41,6 +41,7 @@
     assign media_width = 0.45
   endif
 
+  assign media_total_count = 0
 
   assign selected_variant = product.selected_or_first_available_variant
   assign selected_variant_sku = selected_variant.sku
@@ -313,6 +314,7 @@
                   endif
                 endcapture
                 assign media_index = media_index | plus: 1
+                assign media_total_count = media_total_count | plus: 1
               -%}
               <li
                 id="Slide-Thumbnails-{{ section.id }}-{{ forloop.index }}"
@@ -365,7 +367,7 @@
           {% endif %}
         {%- endfor -%}
       </ul>
-      <div class="slide-count {% if media_count <= 4 %}next-button-hide{% endif %}"><span class="slide-count__current">1</span>of {{ media_index }} items</div>
+      <div class="slide-count {% if media_count <= 4 %}next-button-hide{% endif %}"><span class="slide-count__current">1</span>of {{ media_total_count }} items</div>
       <button
         type="button"
         class="slider-button slider-button--next{% if media_count <= 3 %} small-hide{% endif %}{% if media_count <= 4 %} medium-hide large-up-hide{% endif %}"
