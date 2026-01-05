@@ -1615,13 +1615,7 @@ shopify-accelerated-checkout-cart {
 .share-button {
   display: block;
   position: relative;
-  margin-left: 60px;
-}
-
-@media screen and (max-width: 768px) {
-  .share-button {
-    margin-left: 10px;
-  }
+  margin-left: 10px;
 }
 
 .share-button details {

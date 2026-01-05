@@ -584,7 +584,9 @@ product-info shopify-payment-terms {
 }
 .wyw-product-info_price store-price {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  gap: 8px;
+  align-items: flex-end;
 }
 .wyw-product-info_price store-price [data-store-original-price-value] {
   color: #B0B0B0;
@@ -593,6 +595,15 @@ product-info shopify-payment-terms {
   line-height: normal;
   text-decoration-line: line-through;
   margin-top: 6px;
+}
+
+
+@media screen and (min-width: 769px) and (max-width: 930px) {
+  .wyw-product-info_price store-price {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
 }
 
 .product__info-container .mpg-swatch__label-option {
@@ -898,6 +909,7 @@ pickup-availability {
   .product__media-list .product__media-item {
     width: 100%;
   }
+
 }
 
 .product__media-icon .icon {
@@ -940,12 +952,6 @@ modal-opener .product__media-icon {
 @media (max-width: 768px) {
   modal-opener .product__media-toggle::after {
     content: unset;
-  }
-
-  .wyw-product-info_price store-price {
-    flex-direction: row;
-    gap: 8px;
-    align-items: flex-end;
   }
 }
 @media screen and (min-width: 769px) {
