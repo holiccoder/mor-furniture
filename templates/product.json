@@ -125,18 +125,27 @@
         "feature_PF3BL3": {
           "type": "feature",
           "settings": {
+            "feature_image": "{{ product.metafields.custom.custom_product_extra_data_web_feature_1_image.value }}",
+            "feature_title": "{{ product.metafields.custom.f1.value }}",
+            "feature_description": "<p>{{ product.metafields.custom.d1 | metafield_tag }}</p>",
             "image_position": "left"
           }
         },
         "feature_MdTjmr": {
           "type": "feature",
           "settings": {
+            "feature_image": "{{ product.metafields.custom.custom_product_extra_data_web_feature_2_image.value }}",
+            "feature_title": "{{ product.metafields.custom.f2.value }}",
+            "feature_description": "<p>{{ product.metafields.custom.d2 | metafield_tag }}</p>",
             "image_position": "right"
           }
         },
         "feature_LzfrVC": {
           "type": "feature",
           "settings": {
+            "feature_image": "{{ product.metafields.custom.custom_product_extra_data_web_feature_3_image.value }}",
+            "feature_title": "{{ product.metafields.custom.f3.value }}",
+            "feature_description": "<p>{{ product.metafields.custom.d3 | metafield_tag }}</p>",
             "image_position": "left"
           }
         }
