@@ -38,8 +38,6 @@
       "settings": {
         "section_width": "w-full",
         "link": "",
-        "image": "shopify://shop_images/PromoPage_Desktop_PriceGuarantee.jpg",
-        "image_mobile": "shopify://shop_images/PromoPage_Mobile_PriceGuarantee.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
