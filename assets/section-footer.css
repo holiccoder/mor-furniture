@@ -929,3 +929,8 @@
   font-weight: 400 !important;
   font-size: 12.5px !important;
 }
+
+.footer-block__details-submenu-list #ot-sdk-btn {
+  color: rgba(var(--color-foreground), .75);
+  font-size: 1.5rem !important;
+}
