@@ -301,6 +301,7 @@
     },
     "image_banner_no_sapce_b7adfX": {
       "type": "image-banner-no-sapce",
+      "disabled": true,
       "name": "Image banner no space",
       "settings": {
         "section_width": "w-full",
@@ -325,12 +326,11 @@
     },
     "widget_credit_wix33V": {
       "type": "widget-credit",
-      "disabled": true,
       "settings": {
         "title": "MOR CREDIT",
         "description": "Shop Mor furniture at unbeatable prices, with flexible financing options available.",
-        "button_label": "Apply Now",
-        "button_link": "https://etail.mysynchrony.com/eapply/eapply.action?uniqueId=95581C3A0067916B2EBB4CCD03C8E9D964DFBFA9D48729A5&client=Mor%20Furniture",
+        "button_label": "Learn More",
+        "button_link": "shopify://pages/finance",
         "color_scheme": ""
       }
     },
