@@ -20,6 +20,7 @@
     },
     "image_banner_no_sapce_Rifn6Q": {
       "type": "image-banner-no-sapce",
+      "disabled": true,
       "name": "Image banner no space",
       "settings": {
         "section_width": "w-full",
