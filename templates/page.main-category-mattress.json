@@ -75,7 +75,6 @@
         "heading_CdHcjk",
         "subtitle_QezajN"
       ],
-      "disabled": true,
       "name": "New Collection Banner",
       "settings": {
         "full_width": true,
@@ -90,6 +89,7 @@
     },
     "image_banner_no_sapce_rrkT7g": {
       "type": "image-banner-no-sapce",
+      "disabled": true,
       "name": "Image banner no space",
       "settings": {
         "section_width": "w-full",
