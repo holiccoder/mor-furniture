@@ -155,38 +155,38 @@
         {%- endunless -%}
       {%- endfor -%}
     </ul>
-    {% comment %} <div class="slider-buttons quick-add-hidden{% if hide_mobile_slider %} small-hide{% endif %} small-hide"> {% endcomment %}
-    {% unless is_360 %}
-  <div class="slider-buttons quick-add-hidden small:hide">
-    <button
-      type="button"
-      class="slider-button slider-button--prev"
-      name="previous"
-      aria-label="{{ 'general.slider.previous_slide' | t }}"
-    >
-      <span class="svg-wrapper">
-        {{- 'icon-caret.svg' | inline_asset_content -}}
-      </span>
-    </button>
-    <div class="slider-counter caption">
-      <span class="slider-counter--current">1</span>
-      <span aria-hidden="true"> / </span>
-      <span class="visually-hidden">{{ 'general.slider.of' | t }}</span>
-      <span class="slider-counter--total">{{ media_count }}</span>
+    
+    {%- comment -%} Slider buttons - only show for non-360 products {%- endcomment -%}
+    <div id="slider-buttons-{{ section.id }}" class="slider-buttons quick-add-hidden small:hide" style="display: {% if is_360 %}none{% else %}block{% endif %};">
+      <button
+        type="button"
+        class="slider-button slider-button--prev"
+        name="previous"
+        aria-label="{{ 'general.slider.previous_slide' | t }}"
+      >
+        <span class="svg-wrapper">
+          {{- 'icon-caret.svg' | inline_asset_content -}}
+        </span>
+      </button>
+      <div class="slider-counter caption">
+        <span class="slider-counter--current">1</span>
+        <span aria-hidden="true"> / </span>
+        <span class="visually-hidden">{{ 'general.slider.of' | t }}</span>
+        <span class="slider-counter--total">{{ media_count }}</span>
+      </div>
+      <button
+        type="button"
+        class="slider-button slider-button--next"
+        name="next"
+        aria-label="{{ 'general.slider.next_slide' | t }}"
+      >
+        <span class="svg-wrapper">
+          {{- 'icon-caret.svg' | inline_asset_content -}}
+        </span>
+      </button>
     </div>
-    <button
-      type="button"
-      class="slider-button slider-button--next"
-      name="next"
-      aria-label="{{ 'general.slider.next_slide' | t }}"
-    >
-      <span class="svg-wrapper">
-        {{- 'icon-caret.svg' | inline_asset_content -}}
-      </span>
-    </button>
-  </div>
-{% endunless %}
   </slider-component>
+
   {%- if first_3d_model -%}
     <button
       class="button button--full-width product__xr-button"
@@ -203,21 +203,23 @@
       {{ 'products.product.xr_button' | t }}
     </button>
   {%- endif -%}
+
   {%- liquid
     assign is_not_limited_to_single_item = false
     if limit == null or limit > 1
       assign is_not_limited_to_single_item = true
     endif
   -%}
+
+  {%- comment -%} Thumbnail slider - only render for non-360 products {%- endcomment -%}
   {%- if is_not_limited_to_single_item
     and media_count > 1
     and section.settings.gallery_layout contains 'thumbnail'
     or section.settings.mobile_thumbnails == 'show'
   -%}
-  {% unless is_360 %}
     <slider-component
       id="GalleryThumbnails-{{ section.id }}"
-      class="thumbnail-slider slider-mobile-gutter quick-add-hidden{% unless section.settings.gallery_layout contains 'thumbnail' %} medium-hide large-up-hide{% endunless %}{% if section.settings.mobile_thumbnails != 'show' %} small-hide{% endif %}{% if media_count <= 3 %} thumbnail-slider--no-slide{% endif %}"
+      class="thumbnail-slider slider-mobile-gutter quick-add-hidden{% unless section.settings.gallery_layout contains 'thumbnail' %} medium-hide large-up-hide{% endunless %}{% if section.settings.mobile_thumbnails != 'show' %} small-hide{% endif %}{% if media_count <= 3 %} thumbnail-slider--no-slide{% endif %}{% if is_360 %} variant-360-hidden{% endif %}"
       style="--thumbnail-height: 300px;"
     >
       <button
@@ -292,35 +294,27 @@
           {% liquid
             assign media_alt = media.alt | default: '' 
             assign media_sku = media_alt | split: ':' | first
-
-            if is_360
-              assign show_image = true
-            elsif is_not_360 and media_sku == selected_variant_sku
-              assign show_image = true
-            else 
-              assign show_image = false
-            endif
           %}
-          {% if show_image %}
-            {%- unless media.id == product.selected_or_first_available_variant.featured_media.id -%}
-              {%- liquid
-                capture media_index
-                  if media.media_type == 'model'
-                    increment model_index
-                  elsif media.media_type == 'video' or media.media_type == 'external_video'
-                    increment video_index
-                  elsif media.media_type == 'image'
-                    increment image_index
-                  endif
-                endcapture
-                assign media_index = media_index | plus: 1
-                assign media_total_count = media_total_count | plus: 1
-              -%}
+          {%- unless media.id == product.selected_or_first_available_variant.featured_media.id -%}
+            {%- liquid
+              capture media_index
+                if media.media_type == 'model'
+                  increment model_index
+                elsif media.media_type == 'video' or media.media_type == 'external_video'
+                  increment video_index
+                elsif media.media_type == 'image'
+                  increment image_index
+                endif
+              endcapture
+              assign media_index = media_index | plus: 1
+              assign media_total_count = media_total_count | plus: 1
+            -%}
               <li
                 id="Slide-Thumbnails-{{ section.id }}-{{ forloop.index }}"
                 class="thumbnail-list__item slider__slide{% if section.settings.hide_variants and variant_images contains media.src %} thumbnail-list_item--variant{% endif %}"
                 data-target="{{ section.id }}-{{ media.id }}"
                 data-media-position="{{ media_index }}"
+                data-media-sku="{{ media_sku }}"
               >
                 {%- if media.media_type == 'model' -%}
                   <span class="thumbnail__badge" aria-hidden="true">
@@ -364,8 +358,7 @@
                 </button>
               </li>
             {%- endunless -%}
-          {% endif %}
-        {%- endfor -%}
+          {%- endfor -%}
       </ul>
       <div class="slide-count {% if media_count <= 4 %}next-button-hide{% endif %}"><span class="slide-count__current">1</span>of {{ media_total_count }} items</div>
       <button
@@ -383,7 +376,6 @@
         </span>
       </button>
     </slider-component>
-    {% endunless %}
   {%- endif -%}
 
   {% if guarantee != blank %}
@@ -394,3 +386,202 @@
     {% render 'product-below-media-info' %}
   </div>
 </media-gallery>
+
+<script>
+(function() {
+  'use strict';
+
+  // Function to rebuild slider with correct variant images
+  function rebuildSlider(variantId) {
+    if (!window.variantExtraData || !variantId) return;
+    
+    const metafields = window.variantExtraData[variantId];
+    const is360 = metafields?.extra_data_image360 === 'Y';
+    
+    const variantData = window.productVariantsData.find(v => v.id == variantId);
+    if (!variantData) return;
+    
+    const variantSku = variantData.sku;
+    
+    // Find slider and thumbnail containers
+    const sliderGallery = document.querySelector('#Slider-Gallery-{{ section.id }}');
+    const thumbnailList = document.querySelector('#Slider-Thumbnails-{{ section.id }}');
+    const sliderButtons = document.querySelector('#slider-buttons-{{ section.id }}');
+    const thumbnailSlider = document.querySelector('#GalleryThumbnails-{{ section.id }}');
+    
+    // Toggle visibility
+    if (sliderButtons) {
+      sliderButtons.style.display = is360 ? 'none' : 'block';
+    }
+    
+    if (thumbnailSlider) {
+      if (is360) {
+        thumbnailSlider.classList.add('variant-360-hidden');
+      } else {
+        thumbnailSlider.classList.remove('variant-360-hidden');
+      }
+    }
+    
+    // If 360, show all slides (Cylindo handles filtering internally)
+    if (is360 && sliderGallery) {
+      const allSlides = Array.from(sliderGallery.querySelectorAll('.product__media-item'));
+      allSlides.forEach(slide => {
+        slide.classList.remove('variant-hidden');
+      });
+      return;
+    }
+    
+    // For static variants, filter slides with only matching images
+    if (!sliderGallery) return;
+    
+    // Get all slides
+    const allSlides = Array.from(sliderGallery.querySelectorAll('.product__media-item'));
+    
+    // Filter slides: show featured media + matching SKU images
+    let hasVisibleSlide = false;
+    
+    allSlides.forEach((slide, index) => {
+      const mediaId = slide.getAttribute('data-media-id');
+      if (!mediaId) return;
+      
+      // Extract the actual media ID (remove section prefix)
+      const actualMediaId = mediaId.split('-').pop();
+      
+      // Find corresponding media data
+      const mediaData = window.productMediaData.find(m => m.id == actualMediaId);
+      
+      if (!mediaData) {
+        slide.classList.add('variant-hidden');
+        return;
+      }
+      
+      // Check if this is the featured media or matches the variant SKU
+      const isFeaturedMedia = variantData.featured_media && mediaData.id == variantData.featured_media.id;
+      const matchesSku = mediaData.sku === '' || mediaData.sku === variantSku;
+      // If this is the first slide and no featured media exists and no visible slide yet, show it as fallback
+      const isFirstSlideFallback = index === 0 && !variantData.featured_media && !hasVisibleSlide;
+      
+      if (isFeaturedMedia || matchesSku || isFirstSlideFallback) {
+        slide.classList.remove('variant-hidden');
+        hasVisibleSlide = true;
+      } else {
+        slide.classList.add('variant-hidden');
+      }
+    });
+    
+    // Rebuild thumbnails if they exist
+    if (thumbnailList) {
+      const allThumbnails = Array.from(thumbnailList.querySelectorAll('.thumbnail-list__item'));
+      
+      // First pass: check if ANY thumbnails match the variant SKU or featured media
+      let hasMatchingThumbnail = false;
+      allThumbnails.forEach((thumbnail) => {
+        const target = thumbnail.getAttribute('data-target');
+        if (!target) return;
+        const actualMediaId = target.split('-').pop();
+        const mediaData = window.productMediaData.find(m => m.id == actualMediaId);
+        if (!mediaData) return;
+        
+        const isFeaturedMedia = variantData.featured_media && mediaData.id == variantData.featured_media.id;
+        const matchesSku = mediaData.sku === '' || mediaData.sku === variantSku;
+        
+        if (isFeaturedMedia || matchesSku) {
+          hasMatchingThumbnail = true;
+        }
+      });
+      
+      // Second pass: show/hide thumbnails
+      allThumbnails.forEach((thumbnail, index) => {
+        const target = thumbnail.getAttribute('data-target');
+        if (!target) return;
+        
+        // Extract the actual media ID
+        const actualMediaId = target.split('-').pop();
+        
+        // Find corresponding media data
+        const mediaData = window.productMediaData.find(m => m.id == actualMediaId);
+        
+        if (!mediaData) {
+          thumbnail.classList.add('variant-hidden');
+          return;
+        }
+        
+        // Check if this is the featured media or matches the variant SKU
+        const isFeaturedMedia = variantData.featured_media && mediaData.id == variantData.featured_media.id;
+        const matchesSku = mediaData.sku === '' || mediaData.sku === variantSku;
+        // Only use fallback if NO thumbnails match at all
+        const isFirstThumbnailFallback = index === 0 && !variantData.featured_media && !hasMatchingThumbnail;
+        
+        if (isFeaturedMedia || matchesSku || isFirstThumbnailFallback) {
+          thumbnail.classList.remove('variant-hidden');
+        } else {
+          thumbnail.classList.add('variant-hidden');
+        }
+      });
+    }
+    
+    // Update slider counter
+    const visibleSlides = allSlides.filter(slide => !slide.classList.contains('variant-hidden'));
+    const counterTotal = document.querySelector('.slider-counter--total');
+    if (counterTotal) {
+      counterTotal.textContent = visibleSlides.length;
+    }
+    
+    // Reset to first visible slide
+    const firstVisibleSlide = visibleSlides[0];
+    if (firstVisibleSlide) {
+      allSlides.forEach(slide => slide.classList.remove('is-active'));
+      firstVisibleSlide.classList.add('is-active');
+      
+      const counterCurrent = document.querySelector('.slider-counter--current');
+      if (counterCurrent) {
+        counterCurrent.textContent = '1';
+      }
+    }
+  }
+
+  // Watch for variant changes
+  function initSliderObserver() {
+    const variantInput = document.querySelector('.product-variant-id');
+    if (!variantInput) {
+      return;
+    }
+
+    // Add CSS for hiding variant-specific slides
+    if (!document.getElementById('variant-slider-styles')) {
+      const style = document.createElement('style');
+      style.id = 'variant-slider-styles';
+      style.textContent = `
+        .product__media-item.variant-hidden,
+        .thumbnail-list__item.variant-hidden {
+          display: none !important;
+        }
+        slider-component.variant-360-hidden {
+          display: none !important;
+        }
+      `;
+      document.head.appendChild(style);
+    }
+
+    // Initial rebuild
+    rebuildSlider(variantInput.value);
+
+    // Watch for changes
+    const observer = new MutationObserver(() => {
+      rebuildSlider(variantInput.value);
+    });
+    
+    observer.observe(variantInput, { 
+      attributes: true, 
+      attributeFilter: ['value'] 
+    });
+  }
+
+  // Initialize when ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initSliderObserver);
+  } else {
+    initSliderObserver();
+  }
+})();
+</script>

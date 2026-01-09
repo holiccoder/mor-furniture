@@ -1,30 +1,4 @@
 {% comment %}theme-check-disable ImgLazyLoading{% endcomment %}
-{% comment %}
-  Renders a product thumbnail with a modal-opener
-
-  Accepts:
-  - media: {Object} Product Media object
-  - media_count: {Number} Number of media objects
-  - position: {String} Position of the media. Used for accessible label.
-  - desktop_layout: {String} Layout of the media for desktop.
-  - mobile_layout: {String} Layout of the media for mobile.
-  - loop: {Boolean} Enable video looping (optional)
-  - modal_id: {String} The product modal that will be shown by clicking the thumbnail
-  - xr_button: {Boolean} Renders the "View in your space" button (shopify-xr-button) if the media is a 3D Model
-  - constrain_to_viewport: {Boolean} Force media height to fit within viewport
-  - media_fit: {String} Method ("contain" or "cover") to fit image into container
-  - media_width: {Float} The width percentage that the media column occupies on desktop.
-  - lazy_load: {Boolean} Image should be lazy loaded. Default: true (optional)
-
-  Usage:
-  {% render 'product-thumbnail',
-    media: media,
-    position: forloop.index,
-    loop: section.settings.enable_video_looping,
-    modal_id: section.id
-  %}
-{% endcomment %}
-
 {%- liquid
   unless lazy_load == false
     assign lazy = 'lazy'
@@ -56,99 +30,189 @@
 >
   {%- assign metafields = product.selected_or_first_available_variant.metafields.custom -%}
 
-{%- if metafields and metafields.extra_data_image360 == "Y" -%}
-
-{%- capture cylindo_config -%}
-    {%- if metafields.extra_data_color -%}color:{{ metafields.extra_data_cylindo_material_cd }}{%- endif -%}
-  {%- endcapture -%}
+  {%- assign cylindo_config = '' -%}
+  {%- if metafields.extra_data_color -%}
+    {%- assign cylindo_config = 'color:' | append: metafields.extra_data_cylindo_material_cd -%}
+  {%- endif -%}
   {%- assign cylindo_config = cylindo_config | strip | replace: ' ,', ',' | replace: ', ', ',' -%}
 
-  <!-- Cylindo Viewer -->
-  <cylindo-viewer 
-    id="cylindo-viewer"
-    customer-id="5057"
-    code="{% if metafields.extra_data_custom_sku == 'Y' %}{{ metafields.extra_data_web_product_group_stacked | remove: ' CUSTOM' }}{% else %}{{ metafields.extra_data_web_product_group_stacked }}{% endif %}"
-    configuration="{{ cylindo_config }}"
-  >
+  <!-- Cylindo Viewer Container -->
+  <div id="cylindo-container" style="display: {% if metafields.extra_data_image360 == 'Y' %}block{% else %}none{% endif %};">
+    <cylindo-viewer 
+      id="cylindo-viewer"
+      customer-id="5057"
+      code="{% if metafields.extra_data_custom_sku == 'Y' %}{{ metafields.extra_data_web_product_group_stacked | remove: ' CUSTOM' }}{% else %}{{ metafields.extra_data_web_product_group_stacked }}{% endif %}"
+      configuration="{{ cylindo_config }}"
+    >
+      <cylindo-360></cylindo-360>
+      <cylindo-360-frame frame="5"></cylindo-360-frame>
+      <cylindo-360-frame frame="29"></cylindo-360-frame>
+      <cylindo-360-frame frame="1"></cylindo-360-frame>
+      <cylindo-360-frame frame="9"></cylindo-360-frame>
+      <cylindo-360-frame frame="25"></cylindo-360-frame>
+      <cylindo-360-frame frame="17"></cylindo-360-frame>
 
-    
-    <cylindo-360></cylindo-360>
-    <cylindo-360-frame frame="5"></cylindo-360-frame>
-    <cylindo-360-frame frame="29"></cylindo-360-frame>
-    <cylindo-360-frame frame="1"></cylindo-360-frame>
-    <cylindo-360-frame frame="9"></cylindo-360-frame>
-    <cylindo-360-frame frame="25"></cylindo-360-frame>
-    <cylindo-360-frame frame="17"></cylindo-360-frame>
-    {%- liquid
-      assign selected_variant = product.selected_or_first_available_variant
-      assign selected_variant_sku = selected_variant.sku
-      assign custom_content_index = 0
-    -%}
-
-    {%- for media_item in product.media -%}
       {%- liquid
-        assign media_alt = media_item.alt | default: '' 
-        assign media_sku = media_alt | split: ':' | first
-        assign show_media = false
-        if media_sku == selected_variant_sku or media_sku == blank
-          assign show_media = true
-        endif
+        assign selected_variant = product.selected_or_first_available_variant
+        assign selected_variant_sku = selected_variant.sku
+        assign custom_content_index = 0
       -%}
 
-      {%- if show_media -%}
-        {%- case media_item.media_type -%}
-          
-          {%- when 'image' -%}
-            {%- unless media_item.id == selected_variant.featured_media.id -%}
-              {%- assign custom_content_index = custom_content_index | plus: 1 -%}
-              <cylindo-custom-content slot="Image({{ custom_content_index | prepend: '00' | slice: -2, 2 }})" thumbnail-src="{{ media_item | image_url: width: 1946 }}">
-                {{
-                  media_item
-                  | image_url: width: 1946
-                  | image_tag:
-                    loading: 'lazy',
-                    sizes: sizes,
-                    widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946',
-                    style: 'width: 100%; height: 100%; object-fit: contain;',
-                    alt: media_item.alt
-                }}
-              </cylindo-custom-content>
-            {%- endunless -%}
+      {%- for media_item in product.media -%}
+        {%- liquid
+          assign media_alt = media_item.alt | default: '' 
+          assign media_sku = media_alt | split: ':' | first
+          assign show_media = false
+          if media_sku == selected_variant_sku or media_sku == blank
+            assign show_media = true
+          endif
+        -%}
+
+        {%- if show_media -%}
+          {%- case media_item.media_type -%}
+            
+            {%- when 'image' -%}
+              {%- unless media_item.id == selected_variant.featured_media.id -%}
+                {%- assign custom_content_index = custom_content_index | plus: 1 -%}
+                <cylindo-custom-content slot="Image({{ custom_content_index | prepend: '00' | slice: -2, 2 }})" thumbnail-src="{{ media_item | image_url: width: 1946 }}">
+                  {{
+                    media_item
+                    | image_url: width: 1946
+                    | image_tag:
+                      loading: 'lazy',
+                      sizes: sizes,
+                      widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946',
+                      style: 'width: 100%; height: 100%; object-fit: contain;',
+                      alt: media_item.alt
+                  }}
+                </cylindo-custom-content>
+              {%- endunless -%}
 
             {%- when 'video' -%}
-            {%- assign custom_content_index = custom_content_index | plus: 1 -%}
-            <cylindo-custom-content slot="Video({{ custom_content_index | prepend: '00' | slice: -2, 2 }})" thumbnail-src="{{ media_item.preview_image | image_url: width: 1946 }}">
-              {{ media_item | media_tag: image_size: '2048x', autoplay: false, loop: loop, controls: true, preload: 'metadata', style: 'width: 100%; height: 100%;' }}
-            </cylindo-custom-content>
+              {%- assign custom_content_index = custom_content_index | plus: 1 -%}
+              <cylindo-custom-content slot="Video({{ custom_content_index | prepend: '00' | slice: -2, 2 }})" thumbnail-src="{{ media_item.preview_image | image_url: width: 1946 }}">
+                {{ media_item | media_tag: image_size: '2048x', autoplay: false, loop: loop, controls: true, preload: 'metadata', style: 'width: 100%; height: 100%;' }}
+              </cylindo-custom-content>
 
-          {%- when 'external_video' -%}
-            {%- assign custom_content_index = custom_content_index | plus: 1 -%}
-            <cylindo-custom-content slot="Video({{ custom_content_index | prepend: '00' | slice: -2, 2 }})" thumbnail-src="{{ media_item.preview_image | image_url: width: 1946 }}">
-              {%- if media_item.host == 'youtube' -%}
-                <iframe
-                  src="https://www.youtube-nocookie.com/embed/{{ media_item.external_id }}?controls=1&rel=0"
-                  style="width: 100%; height: 100%; border: none;"
-                  allow="autoplay; encrypted-media"
-                  allowfullscreen
-                  loading="lazy"
-                ></iframe>
-              {%- elsif media_item.host == 'vimeo' -%}
-                <iframe
-                  src="https://player.vimeo.com/video/{{ media_item.external_id }}"
-                  style="width: 100%; height: 100%; border: none;"
-                  allow="autoplay; fullscreen; picture-in-picture"
-                  allowfullscreen
-                  loading="lazy"
-                ></iframe>
-              {%- endif -%}
-            </cylindo-custom-content>
+            {%- when 'external_video' -%}
+              {%- assign custom_content_index = custom_content_index | plus: 1 -%}
+              <cylindo-custom-content slot="Video({{ custom_content_index | prepend: '00' | slice: -2, 2 }})" thumbnail-src="{{ media_item.preview_image | image_url: width: 1946 }}">
+                {%- if media_item.host == 'youtube' -%}
+                  <iframe
+                    src="https://www.youtube-nocookie.com/embed/{{ media_item.external_id }}?controls=1&rel=0"
+                    style="width: 100%; height: 100%; border: none;"
+                    allow="autoplay; encrypted-media"
+                    allowfullscreen
+                    loading="lazy"
+                  ></iframe>
+                {%- elsif media_item.host == 'vimeo' -%}
+                  <iframe
+                    src="https://player.vimeo.com/video/{{ media_item.external_id }}"
+                    style="width: 100%; height: 100%; border: none;"
+                    allow="autoplay; fullscreen; picture-in-picture"
+                    allowfullscreen
+                    loading="lazy"
+                  ></iframe>
+                {%- endif -%}
+              </cylindo-custom-content>
 
-        {%- endcase -%}
+          {%- endcase -%}
+        {%- endif -%}
+      {%- endfor -%}
+
+      <cylindo-thumbnail-bar/>
+    </cylindo-viewer>
+  </div>
+
+  <!-- Static Image Container -->
+  <div id="static-image-container" style="display: {% if metafields.extra_data_image360 == 'Y' %}none{% else %}block{% endif %};">
+    <product-modal-opener
+      class="product__modal-opener product__modal-opener--{{ media.media_type }}"
+      data-modal="#ProductMediasModal-{{ modal_id }}"
+      onclick="document.querySelector('#ProductMediasModal-{{ modal_id }}').open()"
+    >
+      <div class="product__media media media--transparent" id="static-image-content">
+        {{
+          media.preview_image
+          | image_url: width: 1946
+          | image_tag:
+            class: image_class,
+            loading: lazy,
+            sizes: sizes,
+            widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946'
+        }}
+      </div>
+    </product-modal-opener>
+    {%- if media.media_type != 'image' -%}
+      {%- if media.media_type == 'model' -%}
+        <product-model class="deferred-media media media--transparent" data-media-id="{{ media.id }}">
+      {%- else -%}
+        <deferred-media class="deferred-media media media--transparent" data-media-id="{{ media.id }}">
       {%- endif -%}
-    {%- endfor -%}
-
-    <cylindo-thumbnail-bar/>
-  </cylindo-viewer>
+      <button id="Deferred-Poster-Modal-{{ media.id }}" class="deferred-media__poster" type="button">
+        <span class="deferred-media__poster-button motion-reduce">
+          {%- if media.media_type == 'model' -%}
+            <span class="visually-hidden">{{ 'products.product.media.play_model' | t }}</span>
+            <span class="svg-wrapper">
+              {{- 'icon-3d-model.svg' | inline_asset_content -}}
+            </span>
+          {%- else -%}
+            <span class="visually-hidden">{{ 'products.product.media.play_video' | t }}</span>
+            <span class="svg-wrapper">
+              {{- 'icon-play.svg' | inline_asset_content -}}
+            </span>
+          {%- endif -%}
+        </span>
+        {{
+          media.preview_image
+          | image_url: width: 1946
+          | image_tag:
+            loading: lazy,
+            sizes: sizes,
+            widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946'
+        }}
+      </button>
+      <template>
+        {%- liquid
+          case media.media_type
+            when 'external_video'
+              assign video_class = 'js-' | append: media.host
+              if media.host == 'youtube'
+                echo media | external_video_url: autoplay: true, loop: loop, playlist: media.external_id | external_video_tag: class: video_class, loading: 'lazy'
+              else
+                echo media | external_video_url: autoplay: true, loop: loop | external_video_tag: class: video_class, loading: 'lazy'
+              endif
+            when 'video'
+              echo media | media_tag: image_size: '2048x', autoplay: true, loop: loop, controls: true, preload: 'none'
+            when 'model'
+              echo media | media_tag: image_size: '2048x', toggleable: true
+          endcase
+        -%}
+      </template>
+    
+      {%- if media.media_type == 'model' -%}
+        </product-model>
+        {%- if xr_button -%}
+          <button
+            class="button button--full-width product__xr-button"
+            type="button"
+            aria-label="{{ 'products.product.xr_button_label' | t }}"
+            data-shopify-xr
+            data-shopify-model3d-id="{{ media.id }}"
+            data-shopify-title="{{ product.title | escape }}"
+            data-shopify-xr-hidden
+          >
+            <span class="svg-wrapper">
+              {{- 'icon-3d-model.svg' | inline_asset_content -}}
+            </span>
+            {{ 'products.product.xr_button' | t }}
+          </button>
+        {%- endif -%}
+      {%- else -%}
+        </deferred-media>
+      {%- endif -%}
+    {%- endif -%}
+  </div>
 
   <script>
     (function() {
@@ -193,13 +257,145 @@
         {%- endfor -%}
       ];
 
-      // Store variant data for SKU lookup
-      window.productVariantsData = {{ product.variants | json }};
+      // Store variant data for SKU lookup with featured media
+      window.productVariantsData = [
+        {% for variant in product.variants %}
+          {
+            id: {{ variant.id | json }},
+            title: {{ variant.title | json }},
+            sku: {{ variant.sku | json }},
+            option1: {{ variant.option1 | json }},
+            option2: {{ variant.option2 | json }},
+            option3: {{ variant.option3 | json }},
+            featured_media: {% if variant.featured_media %}
+              {
+                id: {{ variant.featured_media.id | json }},
+                src: {{ variant.featured_media | image_url: width: 1946 | json }},
+                alt: {{ variant.featured_media.alt | json }}
+              }
+            {% else %}
+              null
+            {% endif %}
+          }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ];
 
       // State management
       let customConfigString = null;
       let customFacingValue = null;
       let isInitialized = false;
+
+      // ===== TOGGLE VIEWER/STATIC IMAGE =====
+      
+      function toggleMediaDisplay(variantId) {
+        const metafields = window.variantExtraData?.[variantId];
+        const cylindoContainer = document.getElementById('cylindo-container');
+        const staticContainer = document.getElementById('static-image-container');
+        
+        if (!cylindoContainer || !staticContainer) {
+          console.warn('Media containers not found');
+          return;
+        }
+
+        const shouldShowCylindo = metafields?.extra_data_image360 === 'Y';
+        
+        console.log('🔄 Toggling display - Variant ID:', variantId, 'Show Cylindo:', shouldShowCylindo);
+        
+        if (shouldShowCylindo) {
+          cylindoContainer.style.display = 'block';
+          staticContainer.style.display = 'none';
+        } else {
+          cylindoContainer.style.display = 'none';
+          staticContainer.style.display = 'block';
+          // Update static image to show the correct variant's featured media
+          updateStaticImage(variantId);
+        }
+        
+        return shouldShowCylindo;
+      }
+
+      // ===== UPDATE STATIC IMAGE =====
+      
+      function updateStaticImage(variantId) {
+        const variantData = window.productVariantsData.find(v => v.id == variantId);
+        
+        if (!variantData) {
+          console.warn('Variant data not found for ID:', variantId);
+          return;
+        }
+        
+        let imageData = null;
+        
+        // First, try to use variant's featured media
+        if (variantData.featured_media) {
+          imageData = variantData.featured_media;
+        } 
+        // If no featured media, find first image matching the variant SKU
+        else {
+          const matchingMedia = window.productMediaData.find(media => {
+            return media.type === 'image' && 
+                   (media.sku === variantData.sku || media.sku === '');
+          });
+          
+          if (matchingMedia) {
+            imageData = {
+              src: matchingMedia.featured_image,
+              alt: matchingMedia.alt
+            };
+          } else {
+            // Fall back to first product image
+            const firstImage = window.productMediaData.find(media => media.type === 'image');
+            if (firstImage) {
+              imageData = {
+                src: firstImage.featured_image,
+                alt: firstImage.alt
+              };
+            }
+          }
+        }
+
+        if (!imageData) {
+          console.warn('No image data found for variant:', variantId);
+          return;
+        }
+
+        const staticImageContent = document.getElementById('static-image-content');
+        if (!staticImageContent) {
+          console.warn('Static image content container not found');
+          return;
+        }
+
+        // Get the base URL
+        const baseUrl = imageData.src;
+        const widths = [246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946];
+        
+        // Create srcset
+        const srcsetParts = widths.map(width => {
+          // If URL already has width parameter, replace it; otherwise add it
+          let url;
+          if (baseUrl.includes('width=')) {
+            url = baseUrl.replace(/width=\d+/, `width=${width}`);
+          } else if (baseUrl.includes('?')) {
+            url = `${baseUrl}&width=${width}`;
+          } else {
+            url = `${baseUrl}?width=${width}`;
+          }
+          return `${url} ${width}w`;
+        });
+
+        // Create new image element
+        const imgElement = document.createElement('img');
+        imgElement.src = baseUrl;
+        imgElement.alt = imageData.alt || variantData.title || '';
+        imgElement.loading = 'lazy';
+        imgElement.className = '{{ image_class }}';
+        imgElement.srcset = srcsetParts.join(', ');
+        imgElement.sizes = '{{ sizes }}';
+
+        // Replace content
+        staticImageContent.innerHTML = '';
+        staticImageContent.appendChild(imgElement);
+      }
 
       // ===== CYLINDO UPDATE FUNCTIONS =====
       
@@ -436,6 +632,16 @@
         if (!variantInput) return;
 
         const variantId = variantInput.value;
+        
+        // FIRST: Check if we should show Cylindo or static image
+        const shouldShowCylindo = toggleMediaDisplay(variantId);
+        
+        // ONLY update Cylindo if it should be visible
+        if (!shouldShowCylindo) {
+          console.log('⏭️ Skipping Cylindo update - static image mode');
+          return;
+        }
+        
         let configString;
 
         // Priority 1: Use custom swatch configuration if available
@@ -507,94 +713,4 @@
 
     })();
   </script>
-{%- else -%}
-  <!-- Default Shopify product media -->
-  <product-modal-opener
-    class="product__modal-opener product__modal-opener--{{ media.media_type }}"
-    data-modal="#ProductMediasModal-{{ modal_id }}"
-    onclick="document.querySelector('#ProductMediasModal-{{ modal_id }}').open()"
-  >
-    <!-- existing image rendering -->
-    <div class="product__media media media--transparent">
-      {{
-        media.preview_image
-        | image_url: width: 1946
-        | image_tag:
-          class: image_class,
-          loading: lazy,
-          sizes: sizes,
-          widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946'
-      }}
-    </div>
-  </product-modal-opener>
-  {%- if media.media_type != 'image' -%}
-    {%- if media.media_type == 'model' -%}
-      <product-model class="deferred-media media media--transparent" data-media-id="{{ media.id }}">
-    {%- else -%}
-      <deferred-media class="deferred-media media media--transparent" data-media-id="{{ media.id }}">
-    {%- endif -%}
-    <button id="Deferred-Poster-Modal-{{ media.id }}" class="deferred-media__poster" type="button">
-      <span class="deferred-media__poster-button motion-reduce">
-        {%- if media.media_type == 'model' -%}
-          <span class="visually-hidden">{{ 'products.product.media.play_model' | t }}</span>
-          <span class="svg-wrapper">
-            {{- 'icon-3d-model.svg' | inline_asset_content -}}
-          </span>
-        {%- else -%}
-          <span class="visually-hidden">{{ 'products.product.media.play_video' | t }}</span>
-          <span class="svg-wrapper">
-            {{- 'icon-play.svg' | inline_asset_content -}}
-          </span>
-        {%- endif -%}
-      </span>
-      {{
-        media.preview_image
-        | image_url: width: 1946
-        | image_tag:
-          loading: lazy,
-          sizes: sizes,
-          widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946'
-      }}
-    </button>
-    <template>
-      {%- liquid
-        case media.media_type
-          when 'external_video'
-            assign video_class = 'js-' | append: media.host
-            if media.host == 'youtube'
-              echo media | external_video_url: autoplay: true, loop: loop, playlist: media.external_id | external_video_tag: class: video_class, loading: 'lazy'
-            else
-              echo media | external_video_url: autoplay: true, loop: loop | external_video_tag: class: video_class, loading: 'lazy'
-            endif
-          when 'video'
-            echo media | media_tag: image_size: '2048x', autoplay: true, loop: loop, controls: true, preload: 'none'
-          when 'model'
-            echo media | media_tag: image_size: '2048x', toggleable: true
-        endcase
-      -%}
-    </template>
-  
-    {%- if media.media_type == 'model' -%}
-      </product-model>
-      {%- if xr_button -%}
-        <button
-          class="button button--full-width product__xr-button"
-          type="button"
-          aria-label="{{ 'products.product.xr_button_label' | t }}"
-          data-shopify-xr
-          data-shopify-model3d-id="{{ media.id }}"
-          data-shopify-title="{{ product.title | escape }}"
-          data-shopify-xr-hidden
-        >
-          <span class="svg-wrapper">
-            {{- 'icon-3d-model.svg' | inline_asset_content -}}
-          </span>
-          {{ 'products.product.xr_button' | t }}
-        </button>
-      {%- endif -%}
-    {%- else -%}
-      </deferred-media>
-    {%- endif -%}
-  {%- endif -%}
-{%- endif -%}
 </div>

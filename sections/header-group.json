@@ -30,10 +30,7 @@
           }
         }
       },
-      "block_order": [
-        "announcement_Y7JWVH",
-        "announcement-bar-0"
-      ],
+      "block_order": ["announcement_Y7JWVH", "announcement-bar-0"],
       "settings": {
         "auto_rotate": true,
         "change_slides_speed": 5,
@@ -214,9 +211,5 @@
       }
     }
   },
-  "order": [
-    "announcement-bar",
-    "header",
-    "widget_header_collection_mn9a3R"
-  ]
+  "order": ["announcement-bar", "header", "widget_header_collection_mn9a3R"]
 }
