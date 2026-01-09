@@ -375,6 +375,7 @@
         "judge_me_reviews_review_widget_66pmmx"
       ],
       "settings": {
+        "link_to_scroll_to_bar": "reviews",
         "link_to_sub_nav": "",
         "link_to_tab": "",
         "include_margins": true
