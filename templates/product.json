@@ -381,6 +381,11 @@
         "include_margins": true
       }
     },
+    "ask_question_btn_dGA447": {
+      "type": "ask-question-btn",
+      "name": "Ask Question Button",
+      "settings": {}
+    },
     "scroll_to_bar_YGrNpA": {
       "type": "scroll-to-bar",
       "blocks": {
@@ -499,6 +504,7 @@
     "product_picture_wall_m9tCAE",
     "tabs_L4mgwG",
     "17528194369031857f",
+    "ask_question_btn_dGA447",
     "scroll_to_bar_YGrNpA",
     "collapsible_content_xzMPx3"
   ]
