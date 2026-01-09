@@ -1,0 +1,138 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": false,
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "store_details_v2_LwywLY": {
+      "type": "store-details-v2",
+      "name": "Store Details V2",
+      "settings": {
+        "menu": ""
+      }
+    },
+    "store_highlights_fwy93N": {
+      "type": "store-highlights",
+      "blocks": {
+        "highlight_PDfyDn": {
+          "type": "highlight",
+          "settings": {
+            "image": "shopify://shop_images/f7ef1349-4e5c-45b6-9117-0163a729c7b4.jpg",
+            "title": "In-Store Sales Experts",
+            "text": "Get personalized guidance from our knowledgeable furniture specialists, in store and ready to help."
+          }
+        },
+        "highlight_XTmEf8": {
+          "type": "highlight",
+          "settings": {
+            "image": "shopify://shop_images/39ca3a97-27e4-42ba-983b-19f186b6e086.jpg",
+            "title": "Explore Financing Options In-Store",
+            "text": "Stop by one of our stores to learn more about our special offers and financing opportunities."
+          }
+        },
+        "highlight_UUNYQX": {
+          "type": "highlight",
+          "settings": {
+            "image": "shopify://shop_images/Custom_Order_HomePage_Desktop.jpg",
+            "title": "Shop Our Custom Furniture",
+            "text": "Work one-on-one with our in-store sales experts to customize fabrics, finishes, and details."
+          }
+        }
+      },
+      "block_order": [
+        "highlight_PDfyDn",
+        "highlight_XTmEf8",
+        "highlight_UUNYQX"
+      ],
+      "name": "Store Highlights",
+      "settings": {
+        "heading": "Discover What’s Waiting In-Store"
+      }
+    },
+    "store_detail_financing_3YhehN": {
+      "type": "store-detail-financing",
+      "name": "Store Detail Financing",
+      "settings": {
+        "financing_image": "shopify://shop_images/Mask_group_1_a13f5e9b-c6a6-4786-b55f-0b85e3c42785.png",
+        "financing__subtitle": "In-store only",
+        "financing_title": "No Interest with Equal Monthly Payments for 31 Months",
+        "financing_description": "<p>On purchases of $3000 - $3999.99 made with your Mor Furniture Credit Card. Equal Monthly payments required for 31 Months.</p>",
+        "left_financing_link": "shopify://pages/finance",
+        "right_financing_image": "shopify://shop_images/assets_035a3d41874344d79b6c7499e2e7a5bc_af40ca16b39442a4b0e15b6d9266a97d_a8fe0784-13df-4a74-9a80-be5ac3e1985e.webp",
+        "right_financing_title": "Shop now. Pay Monthly.",
+        "right_financing_description": "<p>Afterpay is now offered online for easy payment options</p>",
+        "right_financing_link": "shopify://pages/finance"
+      }
+    },
+    "store_comment_PA6j7K": {
+      "type": "store-comment",
+      "blocks": {
+        "comment_7mbgPL": {
+          "type": "comment",
+          "settings": {
+            "user_name": "Dolores Alonzo",
+            "time_ago": "a year ago",
+            "rating": 5,
+            "comment_text": "Vinnie, was great we were there to order an early Christmas gift dining room set for our dghtr he explained everyth..."
+          }
+        },
+        "comment_xRmcQP": {
+          "type": "comment",
+          "settings": {
+            "user_name": "Dolores Alonzo",
+            "time_ago": "a year ago",
+            "rating": 5,
+            "comment_text": "Vinnie, was great we were there to order an early Christmas gift dining room set for our dghtr he explained everyth..."
+          }
+        },
+        "comment_byqCE4": {
+          "type": "comment",
+          "settings": {
+            "user_name": "Dolores Alonzo",
+            "time_ago": "a year ago",
+            "rating": 5,
+            "comment_text": "Vinnie, was great we were there to order an early Christmas gift dining room set for our dghtr he explained everyth..."
+          }
+        },
+        "comment_khifcV": {
+          "type": "comment",
+          "settings": {
+            "user_name": "Dolores Alonzo",
+            "time_ago": "a year ago",
+            "rating": 5,
+            "comment_text": "Vinnie, was great we were there to order an early Christmas gift dining room set for our dghtr he explained everyth..."
+          }
+        }
+      },
+      "block_order": [
+        "comment_7mbgPL",
+        "comment_xRmcQP",
+        "comment_byqCE4",
+        "comment_khifcV"
+      ],
+      "name": "Store Comments",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "store_details_v2_LwywLY",
+    "store_highlights_fwy93N",
+    "store_detail_financing_3YhehN",
+    "store_comment_PA6j7K"
+  ]
+}

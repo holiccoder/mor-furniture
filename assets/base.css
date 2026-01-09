@@ -18,88 +18,6 @@
   --item-broder-radius: 4px;
 }
 
-@font-face {
-  font-family: Bebas Neue;
-  src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/BebasNeue-1.otf?v=1746503222);
-}
-
-@font-face {
-  font-family: Avenir Next LT Pro Demi;
-  src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/AvenirNextLTPro-Demi.otf?v=1747656759);
-}
-
-@font-face {
-  font-family: Avenir Next LT Pro;
-  src: url(https://cdn.shopify.com/s/files/1/0701/9079/2894/files/Avenir_Next_LT_Pro_Regular.otf?v=1747656759);
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: Avenir Next LT Pro Medium;
-  src: url(AvenirNextLTPro-Medium.otf) format("opentype");
-  font-weight: 500;
-  font-style: normal;
-}
-@font-face {
-  font-family: Avenir Next LT Pro Bold;
-  src: url(AvenirNextLTPro-Bold.otf) format("opentype");
-  font-weight: 700;
-  font-style: normal;
-}
-@font-face {
-  font-family: Avenir Next LT Pro It;
-  src: url(AvenirNextLTPro-It.otf) format("opentype");
-  font-weight: 500;
-  font-style: normal;
-}
-@font-face {
-  font-family: Figtree;
-  src: url(Figtree-Bold.ttf) format("opentype");
-  font-weight: 700;
-  font-style: normal;
-}
-@font-face {
-  font-family: Figtree;
-  src: url(Figtree-SemiBold.ttf) format("opentype");
-  font-weight: 600;
-  font-style: normal;
-}
-@font-face {
-  font-family: Figtree;
-  src: url(Figtree-Medium.ttf) format("opentype");
-  font-weight: 500;
-  font-style: normal;
-}
-@font-face {
-  font-family: Figtree;
-  src: url(Figtree-Regular.ttf) format("opentype");
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: Aleo;
-  src: url(Aleo-Bold.ttf) format("opentype");
-  font-weight: 700;
-  font-style: normal;
-}
-@font-face {
-  font-family: Aleo;
-  src: url(Aleo-SemiBold.ttf) format("opentype");
-  font-weight: 600;
-  font-style: normal;
-}
-@font-face {
-  font-family: Aleo;
-  src: url(Aleo-Bold.ttf) format("opentype");
-  font-weight: bold;
-  font-style: normal;
-}
-@font-face {
-  font-family: Aleo;
-  src: url(Aleo-Regular.ttf) format("opentype");
-  font-weight: 400;
-  font-style: normal;
-}
 .layout-index,
 .layout-collection,
 .gradient.finance,
@@ -1615,7 +1533,7 @@ shopify-accelerated-checkout-cart {
 .share-button {
   display: block;
   position: relative;
-  margin-left: 60px;
+  margin-left: 10px;
 }
 
 .share-button details {
@@ -1973,6 +1891,7 @@ details[open] > .share-button__fallback {
 .customer .field input:focus ~ label,
 .customer .field input:not(:placeholder-shown) ~ label,
 .customer .field input:-webkit-autofill ~ label {
+  opacity: 0;
   font-size: 1rem;
   top: calc(var(--inputs-border-width) + 0.5rem);
   left: calc(var(--inputs-border-width) + 2rem);
@@ -1985,7 +1904,8 @@ details[open] > .share-button__fallback {
 .customer .field input:focus,
 .customer .field input:not(:placeholder-shown),
 .customer .field input:-webkit-autofill {
-  padding: 2.2rem 1.5rem 0.8rem 2rem;
+  /* padding: 2.2rem 1.5rem 0.8rem 2rem; */
+  padding: 0.8rem 1.5rem 0.8rem 2rem;
   margin: var(--inputs-border-width);
 }
 
@@ -4274,7 +4194,6 @@ header-menu .mega-menu__link {
   line-height: 140%;
   margin: 0;
   font-weight: 700;
-  font-family: Aleo;
   color: var(--Color, #434341);
 }
 
@@ -4910,12 +4829,12 @@ common-swiper {
   transition: visibility 0s, opacity 0.5s linear;
   position: fixed;
   bottom: 100px;
-  right: 18px;
+  right: 20px;
   cursor: pointer;
   z-index: 100;
 }
 .footer-scroll-top-top img {
-  width: 60px;
+  width: 50px;
   height: auto;
 }
 .footer-scroll-top-top.visible {
@@ -4929,7 +4848,7 @@ common-swiper {
 }
 @media screen and (max-width: 768px) {
   .footer-scroll-top-top img {
-    width: 40px;
+    width: 48px;
   }
 }
 

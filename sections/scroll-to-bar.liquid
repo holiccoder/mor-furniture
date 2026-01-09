@@ -54,7 +54,7 @@
 }
 .scroll-to-bar .product-form__quantity--select--title {
     font-size: 12px;
-    top: -15px;
+    top: -8px;
 }
 .scroll-to-bar .product-form__quantity--select select {
     font-size: 15px;
@@ -121,7 +121,7 @@
                     behavior: 'smooth'
                 });
             } else if (targetId === 'product-details') {
-                const targetElement = document.querySelector('.section--product-info-table');
+                const targetElement = document.querySelector('.product-below-media-info');
                 if (targetElement) {
                     targetElement.scrollIntoView({
                         behavior: 'smooth',
@@ -130,26 +130,26 @@
                 }
             } else if (targetId === 'reviews') {
                 const targetTab = document.querySelector('.section--tabs [data-tab-id=customer_reviews]');
-
+                const scrollTarget = document.querySelector('.scroll-to-bar-target[data-scroll-to-bar-target="reviews"]');
                 // trigger click
                 if (targetTab) {
                     targetTab.click();
+
+                    targetTab.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
                 }
-                targetTab.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
-                });
+                if (scrollTarget) {
+                    scrollTarget.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
             } else if (targetId === 'q-a') {
-                const targetTab = document.querySelector('.section--tabs [data-tab-id=q_a]');
-
-                // trigger click
-                if (targetTab) {
-                    targetTab.click();
+                if (window.PodiumWebChat) {
+                    window.PodiumWebChat.open();
                 }
-                targetTab.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
-                });
             }
         }
         
@@ -159,6 +159,9 @@
  {
   "name": "Scroll to Bar",
   "class": "scroll-to-bar",
+  "enabled_on": {
+    "templates": ["product"]
+  },
   "settings": [
       {
         "type": "color_scheme",

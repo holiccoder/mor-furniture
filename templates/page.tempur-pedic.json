@@ -20,7 +20,6 @@
     },
     "brand_page_banner_zCQDmi": {
       "type": "brand-page-banner",
-      "disabled": true,
       "name": "Brand Page Banner",
       "settings": {
         "banner_image": "shopify://shop_images/Tempur-Pedic_Banner.png",
@@ -64,6 +63,7 @@
     },
     "image_banner_no_sapce_cWiApP": {
       "type": "image-banner-no-sapce",
+      "disabled": true,
       "name": "Image banner no space",
       "settings": {
         "section_width": "w-full",

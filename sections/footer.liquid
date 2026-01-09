@@ -103,6 +103,7 @@
                             <div class="footer-block__menu-header">
                               <a href="{{ link.url }}" class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}">
                                 {{ link.title | escape }}
+                                {% assign parent_link_title = link.title | escape %}
                               </a>
                               <span class="svg-icon medium:hide">
                                 {{- "icon-plus.svg" | inline_asset_content -}}
@@ -119,9 +120,24 @@
                                         class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}{% if link.title == "New" %} main-color{% endif %}"
                                       >
                                         {{ link.title | escape }}
+                                        {% if link.title == "Your Privacy Choices" %}
+                                          <img src="https://cdn.shopify.com/s/files/1/0701/9079/2894/files/images.png?v=1767581173" width="34" height="auto" style="
+                                              width: 34px;
+                                              border-radius: 103px;
+                                              overflow: hidden;
+                                              vertical-align: middle;
+                                          ">
+                                        {% endif %}
                                       </a>
                                     </li>
                                   {%- endfor -%}
+                                  {% if parent_link_title == 'Our Company' %}
+                                    <li class="small:hide">
+                                      <button id="ot-sdk-btn" class="ot-sdk-show-settings" type="button">
+                                        Privacy Preference Center
+                                      </button>
+                                    </li>
+                                  {% endif %}
                                 </ul>
                               </div>
                             {%- endif -%}
@@ -150,6 +166,14 @@
                           <span class="accessibilityWidget" tabindex="0">
                             {{ 'icon-userway.svg' | inline_asset_content }}
                             Click for Accessibility
+                          </span>
+                        </div>
+                        <div class="phone-link">
+                          <span class="accessibilityWidget" tabindex="0">
+                            {% comment %} <img src="https://cdn.shopify.com/s/files/1/0701/9079/2894/files/icon-cookie.png?v=1767505966" width="24" height="24" class="icon-cookie"> {% endcomment %}
+                            <button id="ot-sdk-btn" class="ot-sdk-show-settings" type="button">
+                              Privacy Preference Center
+                            </button>
                           </span>
                         </div>
                       </div>

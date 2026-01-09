@@ -12,7 +12,11 @@
         {% for block in section.blocks %}
           <div class="swiper-slide">
             <div class="collection__item">
-              <a href="{{ block.settings.collection.url }}">{{ block.settings.collection_name | default: block.settings.collection.title }}</a>
+              <a href="{{ block.settings.collection.url }}"
+                {% if section.settings.colorful_menu_label contains block.settings.collection.title %}
+                  style="color: {{ section.settings.menu_color }};"
+                {% endif %}
+              >{{ block.settings.collection_name | default: block.settings.collection.title }}</a>
             </div>
           </div>
         {% endfor %}
@@ -56,7 +60,19 @@
   {
     "name": "Header Collection",
     "settings": [
-    
+      {
+        "type": "text",
+        "id": "colorful_menu_label",
+        "label": "Colorful menu label",
+        "info": "eg: Hot Buys;Clearance;"
+      },
+      {
+        "type": "color",
+        "id": "menu_color",
+        "label": "Menu Color",
+        "default": "#434341",
+        "info": "Applies to colorful menu only."
+      },
     ],
     "blocks": [
       {

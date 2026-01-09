@@ -13,7 +13,10 @@ class RecommendProductsByName extends HTMLElement {
     productItems.forEach(item => {
         // console.log('item', item);
         const itemTitle = item.title;
-        if (itemTitle && itemTitle.trim && itemTitle.trim() === this.dataset.productTitle) {
+        if ((itemTitle && itemTitle.trim && itemTitle.trim() === this.dataset.productTitle.trim()) 
+            || !itemTitle
+            || (itemTitle.split(' ')[0].toLowerCase() !== this.dataset.productTitle.split(' ')[0].toLowerCase())
+        ) {
             return; // skip the current product
         }
         const productTemplate = this.productCardTemplate.cloneNode(true);

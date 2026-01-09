@@ -5,12 +5,19 @@
   {% if section.settings.link_to_tab != blank %}
    tab-section-target
   {% endif %}
+
+  {% if section.settings.link_to_scroll_to_bar != blank %}
+    scroll-to-bar-target
+  {% endif %}
   "
   {% if section.settings.link_to_sub_nav != blank %}
     data-subnavigation-target="{{ section.settings.link_to_sub_nav | handle }}"
   {% endif %}
   {% if section.settings.link_to_tab != blank %}
     data-tab-target="{{ section.settings.link_to_tab | handle }}"
+  {% endif %}
+  {% if section.settings.link_to_scroll_to_bar != blank %}
+    data-scroll-to-bar-target="{{ section.settings.link_to_scroll_to_bar | handle }}"
   {% endif %}
 >
   {%- for block in section.blocks -%}
@@ -28,6 +35,12 @@
   "tag": "section",
   "class": "section",
   "settings": [
+    {
+      "type": "text",
+      "id": "link_to_scroll_to_bar",
+      "label": "Link to scroll to bar",
+      "info": "For scroll-to-bar section"
+    },
     {
       "type": "text",
       "id": "link_to_sub_nav",

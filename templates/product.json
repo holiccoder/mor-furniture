@@ -18,20 +18,20 @@
           "settings": {
             "image1": "shopify://shop_images/Shopify_Icons_60x60-01.svg",
             "title1": "White Glove Delivery",
-            "link1": "",
+            "link1": "https://www.morfurniture.com/pages/delivery-information",
             "content1": "Our white glove delivery service includes in-home setup, packaging removal, and complimentary mattress haul-away.",
             "image2": "shopify://shop_images/Shopify_Icons_60x60-02.svg",
             "title2": "Drop Off Delivery",
-            "link2": "",
+            "link2": "https://www.morfurniture.com/pages/delivery-information",
             "content2": "Our outdoor delivery service includes dropping off your items outside your front door only, no assembly provided.",
             "image3": "shopify://shop_images/Shopify_Icons_60x60-03.svg",
             "title3": "Free Warehouse Pickup",
-            "link3": "",
+            "link3": "https://www.morfurniture.com/pages/delivery-information",
             "content3": "Customers can pick up orders at our warehouse free of charge.",
             "image4": "shopify://shop_images/Shopify_Icons_60x60-04.svg",
-            "title4": "7-Days Return",
-            "link4": "",
-            "content4": "You have 7 days to return your item — just notify us within 48 hours to begin a one-time exchange, reselection, return, or refund."
+            "title4": "7-Day Returns",
+            "link4": "https://www.morfurniture.com/pages/delivery-information",
+            "content4": "You have 7 days to return your item. Just notify us within 48 hours to begin a one-time exchange, reselection, return, or refund."
           }
         },
         "stock_z3GCfD": {
@@ -116,16 +116,6 @@
         "hide_variants": true,
         "enable_video_looping": false,
         "padding_top": 36,
-        "padding_bottom": 12
-      }
-    },
-    "pdp_addtional_info_Cq9Jjb": {
-      "type": "pdp-addtional-info",
-      "name": "PDP addtional info",
-      "settings": {
-        "link_to_sub_nav": "",
-        "color_schema": "scheme-2",
-        "padding_top": 0,
         "padding_bottom": 0
       }
     },
@@ -134,19 +124,31 @@
       "blocks": {
         "feature_PF3BL3": {
           "type": "feature",
+          "name": "Feature 1",
           "settings": {
+            "feature_image": "{{ product.metafields.custom.custom_product_extra_data_web_feature_1_image.value }}",
+            "feature_title": "{{ product.metafields.custom.f1.value }}",
+            "feature_description": "<p>{{ product.metafields.custom.d1 | metafield_tag }}</p>",
             "image_position": "left"
           }
         },
         "feature_MdTjmr": {
           "type": "feature",
+          "name": "Feature 2",
           "settings": {
+            "feature_image": "{{ product.metafields.custom.custom_product_extra_data_web_feature_2_image.value }}",
+            "feature_title": "{{ product.metafields.custom.f2.value }}",
+            "feature_description": "<p>{{ product.metafields.custom.d2 | metafield_tag }}</p>",
             "image_position": "right"
           }
         },
         "feature_LzfrVC": {
           "type": "feature",
+          "name": "Feature 3",
           "settings": {
+            "feature_image": "{{ product.metafields.custom.custom_product_extra_data_web_feature_3_image.value }}",
+            "feature_title": "{{ product.metafields.custom.f3.value }}",
+            "feature_description": "<p>{{ product.metafields.custom.d3 | metafield_tag }}</p>",
             "image_position": "left"
           }
         }
@@ -156,7 +158,7 @@
         "feature_MdTjmr",
         "feature_LzfrVC"
       ],
-      "name": "Product Image With Text",
+      "name": "Features",
       "settings": {
         "color_scheme": "scheme-2",
         "title": "Why You'll Love It",
@@ -168,17 +170,17 @@
     },
     "recommend_products_by_name_HYfKJJ": {
       "type": "recommend-products-by-name",
-      "name": "Recommend by Name",
+      "name": "Shop the Collection",
       "settings": {
         "title": "More in {{ product.metafields.custom.product_extra_data_collection_name.value }} Collection",
         "show_quick_view": true,
         "show_quick_add": true,
         "mobile_list_style": "carousel",
         "mobile_slides": 2,
-        "tablet_slides": 2.5,
-        "notebook_slides": 3.5,
+        "tablet_slides": 4,
+        "notebook_slides": 4,
         "medium_slides": 4.5,
-        "desktop_slides": 5.5
+        "desktop_slides": 5
       }
     },
     "bought_together_qd4Lzw": {
@@ -186,6 +188,7 @@
       "disabled": true,
       "name": "Bought Together",
       "settings": {
+        "recommendation_type": "custom",
         "mobile_list_style": "carousel",
         "mobile_slides": 2,
         "tablet_slides": 2.5,
@@ -194,29 +197,16 @@
         "desktop_slides": 5.5
       }
     },
-    "more_in_collection_mcjTRy": {
-      "type": "more-in-collection",
-      "name": "More in Collection",
-      "settings": {
-        "color_scheme": "scheme-2",
-        "title": "You May Also Like",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "mobile_padding_top": 0,
-        "mobile_padding_bottom": 0
-      }
-    },
     "you_may_also_like_PiyVkB": {
       "type": "you-may-also-like",
-      "disabled": true,
       "name": "You May Also Like",
       "settings": {
         "mobile_list_style": "carousel",
-        "mobile_slides": 1.5,
-        "tablet_slides": 2.5,
-        "notebook_slides": 3.5,
-        "medium_slides": 4.5,
-        "desktop_slides": 5.5
+        "mobile_slides": 2,
+        "tablet_slides": 4,
+        "notebook_slides": 4,
+        "medium_slides": 4,
+        "desktop_slides": 5
       }
     },
     "widget_recently_viewed_9XAwMq": {
@@ -224,14 +214,15 @@
       "name": "Recently Viewed",
       "settings": {
         "heading": "Recently Viewed",
-        "collection": "living-room",
         "is_mobile_swipe": "true",
+        "show_add_to_cart": true,
+        "show_quick_view": false,
         "product_card_style": "style1",
         "hide_on_desktop": false,
         "background_color": "rgba(0,0,0,0)",
         "button_label": "View All",
         "button_url": "",
-        "desktop_slides": 4,
+        "desktop_slides": 5,
         "desktop_slide_gap": 5,
         "medium_slides": 4,
         "medium_slide_gap": 5,
@@ -241,15 +232,6 @@
         "tablet_slide_gap": 5,
         "mobile_slides": 2,
         "mobile_slide_gap": 5
-      }
-    },
-    "product_info_table_Ber7je": {
-      "type": "product-info-table",
-      "name": "Product Info Table",
-      "settings": {
-        "color_schema": "scheme-2",
-        "padding_top": 0,
-        "padding_bottom": 0
       }
     },
     "product_picture_wall_m9tCAE": {
@@ -393,10 +375,16 @@
         "judge_me_reviews_review_widget_66pmmx"
       ],
       "settings": {
+        "link_to_scroll_to_bar": "reviews",
         "link_to_sub_nav": "",
         "link_to_tab": "",
         "include_margins": true
       }
+    },
+    "ask_question_btn_dGA447": {
+      "type": "ask-question-btn",
+      "name": "Ask Question Button",
+      "settings": {}
     },
     "scroll_to_bar_YGrNpA": {
       "type": "scroll-to-bar",
@@ -508,17 +496,15 @@
   },
   "order": [
     "main",
-    "pdp_addtional_info_Cq9Jjb",
     "product_image_with_text_QLiM63",
     "recommend_products_by_name_HYfKJJ",
     "bought_together_qd4Lzw",
-    "more_in_collection_mcjTRy",
     "you_may_also_like_PiyVkB",
     "widget_recently_viewed_9XAwMq",
-    "product_info_table_Ber7je",
     "product_picture_wall_m9tCAE",
     "tabs_L4mgwG",
     "17528194369031857f",
+    "ask_question_btn_dGA447",
     "scroll_to_bar_YGrNpA",
     "collapsible_content_xzMPx3"
   ]

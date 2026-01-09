@@ -196,6 +196,15 @@
     img {
       vertical-align: bottom;
       width: 20px;
+      height: auto;
+    }
+    .icon-cookie {
+      margin-right: 3px;
+      width: 19px;
+    }
+    .ot-sdk-show-settings {
+      position: relative;
+      top: 1px;
     }
   }
 
@@ -796,6 +805,15 @@
     font-weight: 400;
   }
 }
+
+
+.ot-sdk-show-settings {
+  background: transparent !important;
+  box-shadow: unset !important;
+  padding: 0 !important;
+  border: unset !important;
+  font-size: 1.6rem !important;
+}
 .footer-block__contact-info {
   h2 {
     margin: 10px 0;
@@ -813,6 +831,12 @@
     color: #fff;
     text-decoration: none;
 
+    .icon-cookie {
+      margin-left: -2px;
+    }
+    .ot-sdk-show-settings {
+      margin-left: -2px;
+    }
     .accessibilityWidget {
       cursor: pointer;
       display: flex;
@@ -904,4 +928,9 @@
 [data-testid="form-row"]:nth-child(2) .needsclick.kl-private-reset-css-Xuajs1[data-testid="form-component"] span {
   font-weight: 400 !important;
   font-size: 12.5px !important;
+}
+
+.footer-block__details-submenu-list #ot-sdk-btn {
+  color: rgba(var(--color-foreground), .75);
+  font-size: 1.5rem !important;
 }

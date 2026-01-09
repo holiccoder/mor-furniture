@@ -209,6 +209,24 @@ if (!customElements.get('product-info')) {
         });
       }
 
+      updateVariantDetailsTable(html) {
+        const detailsTableSource = html.querySelector('.section--product-info-table');
+        const detailsTableDestination = this.querySelector('.section--product-info-table');
+
+        if (detailsTableSource && detailsTableDestination) {
+          detailsTableDestination.innerHTML = detailsTableSource.innerHTML;
+        }
+      }
+
+      updateAdditionalInfoSection(html) {
+        const additionalInfoSource = html.querySelector('.section--pdp-additional-info');
+        const additionalInfoDestination = this.querySelector('.section--pdp-additional-info');
+
+        if (additionalInfoSource && additionalInfoDestination) {
+          additionalInfoDestination.outerHTML = additionalInfoSource.outerHTML;
+        }
+      }
+
       updateStockMessage(html) {
         const stockMessageSource = html.querySelector('product-stock');
         const stockMessageDestination = this.querySelector('product-stock');
@@ -267,7 +285,9 @@ if (!customElements.get('product-info')) {
           this.updateMediaViaSkuFromAlt(html)
           this.updateDescription(html);
           this.updateTitle(html);
-          this.updataOutsideSection()
+          this.updateVariantDetailsTable(html);
+          this.updateAdditionalInfoSection(html);
+          // this.updataOutsideSection()
 
           const updateSourceFromDestination = (id, shouldHide = (source) => false) => {
             const source = html.getElementById(`${id}-${this.sectionId}`);

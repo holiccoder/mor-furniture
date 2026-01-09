@@ -95,8 +95,8 @@
       "settings": {
         "section_width": "w-full",
         "link": "shopify://pages/finance",
-        "image": "shopify://shop_images/Desktop_FinanceOnly.jpg",
-        "image_mobile": "shopify://shop_images/256470d9-3dee-4d34-9987-7b0c79383728.jpg",
+        "image": "shopify://shop_images/Desktop_FinanceOnly_1_7a9f321c-6b9e-4f86-b695-4e76e0ee25ba.jpg",
+        "image_mobile": "shopify://shop_images/Mobile_FinanceOnly_918df5ac-e732-4aa2-912e-65c056cac62d.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -117,7 +117,7 @@
       "type": "biggest-discount",
       "name": "Shop Biggest Discount",
       "settings": {
-        "heading": "Shop Our Biggest Discounts",
+        "heading": "Featured Products",
         "collection": "shop-biggest-discounts",
         "is_mobile_swipe": "true",
         "button_label": "View All",
@@ -301,6 +301,7 @@
     },
     "image_banner_no_sapce_b7adfX": {
       "type": "image-banner-no-sapce",
+      "disabled": true,
       "name": "Image banner no space",
       "settings": {
         "section_width": "w-full",
@@ -325,12 +326,11 @@
     },
     "widget_credit_wix33V": {
       "type": "widget-credit",
-      "disabled": true,
       "settings": {
         "title": "MOR CREDIT",
         "description": "Shop Mor furniture at unbeatable prices, with flexible financing options available.",
-        "button_label": "Apply Now",
-        "button_link": "https://etail.mysynchrony.com/eapply/eapply.action?uniqueId=95581C3A0067916B2EBB4CCD03C8E9D964DFBFA9D48729A5&client=Mor%20Furniture",
+        "button_label": "Learn More",
+        "button_link": "shopify://pages/finance",
         "color_scheme": ""
       }
     },
@@ -415,7 +415,7 @@
       "block_order": ["heading_WrMDbK", "text_bnhCf6", "button_cLejAz"],
       "name": "Seasonal Section",
       "settings": {
-        "link_to_sub_nav": "",
+        "link_to_sub_nav": "https://www.morfurniture.com/collections/transformer-dining-sets",
         "image": "shopify://shop_images/Pause_GIF_Scandinavian_Oak_Gallery_TRANSFM05.gif",
         "height": "adapt",
         "desktop_image_width": "large",

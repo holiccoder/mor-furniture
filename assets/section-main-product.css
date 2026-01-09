@@ -125,6 +125,10 @@ product-info {
     font-size: 14px;
     color: #686868;
   }
+  .product__media-wrapper.thumbnail_layout_left .slide-count.next-button-hide {
+    right: -24px;
+  }
+
   .product--large:not(.product--no-media) .product__media-wrapper {
     max-width: 57.8%;
     width: calc(57.8% - var(--grid-desktop-horizontal-spacing) / 2);
@@ -202,11 +206,11 @@ product-info {
 .product-below-media-info [open] summary svg {
   transform: rotate(180deg);
 }
-.product-below-media-info + .product-below-media-info {
+/* .product-below-media-info + .product-below-media-info {
   margin-top: 11px;
-}
+} */
 .product-below-media-info + .product-below-media-info details {
-  padding-top: 22px;
+  padding-top: 10px;
 }
 .product-below-media-info__content {
   font-size: 16px;
@@ -256,6 +260,12 @@ product-info {
 .product-below-media-info__content--item-content {
   font-size: 14px;
 }
+
+@media (max-width: 1440px) and (min-width: 991px) {
+  .product-below-media-info summary {
+    font-size: 17px;
+  }
+}
 @media (min-width: 990px) {
   .product-below-media-info.small\:hide {
     margin-left: 100px;
@@ -280,9 +290,6 @@ product-info {
   .product-below-media-info__content.shipping-and-returns {
     gap: 3px;
   }
-  .section-heading h2 {
-    text-align: center;
-  }
 }
 .mobile-product-below-media-info {
   padding: 0 var(--page-gap);
@@ -295,6 +302,7 @@ product-info {
   font-weight: 400;
   line-height: 140%;
   margin-top: 10px;
+  padding-bottom: 10px;
 }
 
 /* product-below-media-info end */
@@ -537,8 +545,9 @@ product-info shopify-payment-terms {
   color: #35454E;
 }
 .product-breadcrmb {
-  padding: 15px var(--page-gap);
+  padding: 7px var(--page-gap);
   color: var(--Color, #434341);
+  background: #fff;
 }
 .product-breadcrmb a {
   color: var(--Color, #434341);
@@ -575,15 +584,26 @@ product-info shopify-payment-terms {
 }
 .wyw-product-info_price store-price {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  gap: 8px;
+  align-items: flex-end;
 }
 .wyw-product-info_price store-price [data-store-original-price-value] {
-  color: #999;
+  color: #B0B0B0;
   font-size: 18px;
   font-weight: 400;
   line-height: normal;
   text-decoration-line: line-through;
   margin-top: 6px;
+}
+
+
+@media screen and (min-width: 769px) and (max-width: 930px) {
+  .wyw-product-info_price store-price {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
 }
 
 .product__info-container .mpg-swatch__label-option {
@@ -742,12 +762,13 @@ pickup-availability {
 }
 .product-form__quantity--select--title {
   position: absolute;
-  top: -16px;
+  top: -9px;
   z-index: 2;
   font-size: 16px;
   color: rgba(102, 102, 102, 1);
   background: #fff;
-  padding: 2px 5px;
+  padding: 0 5px;
+  line-height: 1;
 }
 .product-form__quantity--select select {
   border: none;
@@ -888,6 +909,7 @@ pickup-availability {
   .product__media-list .product__media-item {
     width: 100%;
   }
+
 }
 
 .product__media-icon .icon {
@@ -2384,6 +2406,9 @@ product-form .product-form__submit::before {
   product-form .product-form__buttons .product__wishlist-wrapper {
     height: var(--action-height);
     width: var(--action-height);
+  }
+  .product-form__buttons .product-form__quantity--select{
+    padding: 10px 12px;
   }
   .product-form__buttons .product-form__quantity--select,
   product-form .product-form__buttons .product__action .product-form__submit {

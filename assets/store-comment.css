@@ -1,0 +1,197 @@
+.store-comment.page-width {
+  margin-bottom: 80px;
+  padding: 0 calc(10rem - 20px);
+  overflow: hidden;
+}
+
+.store-comment .store-comment-section .store-comment-swiper {
+  position: relative;
+}
+
+.store-comment .store-comment-section .store-comment-swiper .swiper {
+  padding: 0 20px;
+}
+
+.store-comment .store-comment-section .comment-card {
+  background: transparent;
+  border: 1px solid #5D5D5D;
+  border-radius: 16px;
+  padding: 25px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: box-shadow 0.3s ease;
+}
+
+.store-comment .store-comment-section .comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.store-comment .store-comment-section .comment-user-info {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.store-comment .store-comment-section .comment-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #4a7c59;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.store-comment .store-comment-section .comment-avatar span {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.store-comment .store-comment-section .comment-user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.store-comment .store-comment-section .comment-user-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #434341;
+  margin: 0;
+  line-height: 16px;
+}
+
+.store-comment .store-comment-section .comment-time {
+  font-size: 13px;
+  font-weight: 400;
+  color: #757575;
+  margin: 0;
+  line-height: 14px;
+}
+
+.store-comment .store-comment-section .comment-google-icon {
+  flex-shrink: 0;
+}
+
+.store-comment .store-comment-section .comment-google-icon svg {
+  display: block;
+}
+
+.store-comment .store-comment-section .comment-rating {
+  display: flex;
+  gap: 4px;
+}
+
+.store-comment .store-comment-section .comment-rating .star-icon {
+  color: #e0e0e0;
+}
+
+.store-comment .store-comment-section .comment-rating .star-icon.filled {
+  color: #35454E;
+}
+
+.store-comment .store-comment-section .comment-content {
+  flex: 1;
+  position: relative;
+}
+
+.store-comment .store-comment-section .comment-content p {
+  font-size: 14px;
+  font-weight: 400;
+  color: #434341;
+  margin: 0;
+  line-height: 22px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+/* Collapsed state (default) and expanded state */
+.store-comment .store-comment-section .comment-content.is-expanded p {
+  display: block;
+  -webkit-line-clamp: unset;
+  -webkit-box-orient: unset;
+  overflow: visible;
+  padding-right: 0;
+}
+
+.store-comment .store-comment-section .comment-see-more {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+  background: #FAF9F5;
+  border: none;
+  padding-left: 4px;
+  cursor: pointer;
+  line-height: 22px;
+}
+
+.store-comment .store-comment-section .comment-see-more:focus {
+  outline: 2px solid rgba(26,115,232,0.25);
+  outline-offset: 2px;
+}
+
+/* Navigation buttons */
+.store-comment .store-comment-section .store-comment-swiper .swiper-button-prev,
+.store-comment .store-comment-section .store-comment-swiper .swiper-button-next {
+  position: absolute;
+  top: 50%;
+  transform: unset;
+  width: 43px;
+  height: 43px;
+  cursor: pointer;
+  z-index: 10;
+  transition: opacity 0.3s ease;
+  border: 1px solid #5D5D5D;
+  box-shadow: unset;
+  background-color: #FAF9F5;
+}
+
+.store-comment .store-comment-section .store-comment-swiper .swiper-button-prev svg,
+.store-comment .store-comment-section .store-comment-swiper .swiper-button-next svg {
+  display: block;
+  color: #333333;
+}
+
+.store-comment .store-comment-section .store-comment-swiper .swiper-button-prev.swiper-button-disabled,
+.store-comment .store-comment-section .store-comment-swiper .swiper-button-next.swiper-button-disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* Responsive styles */
+@media screen and (min-width:1920px) {
+  .store-comment.page-width {
+    max-width: 1640px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .store-comment.page-width {
+    padding: 0 16px;
+  }
+
+  .store-comment .store-comment-section .store-comment-swiper .swiper-button-prev {
+    left: 0 !important;
+  }
+  .store-comment .store-comment-section .store-comment-swiper .swiper-button-next {
+    right: 0 !important;
+  }
+
+  .store-comment .store-comment-section .comment-avatar {
+    width: 40px;
+    height: 40px;
+  }
+}
