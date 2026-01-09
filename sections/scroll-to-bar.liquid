@@ -147,16 +147,9 @@
                     });
                 }
             } else if (targetId === 'q-a') {
-                const targetTab = document.querySelector('.section--tabs [data-tab-id=q_a]');
-
-                // trigger click
-                if (targetTab) {
-                    targetTab.click();
+                if (window.PodiumWebChat) {
+                    window.PodiumWebChat.open();
                 }
-                targetTab.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
-                });
             }
         }
         
