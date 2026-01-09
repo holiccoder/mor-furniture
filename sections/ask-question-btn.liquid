@@ -1,0 +1,58 @@
+<style>
+    @media (min-width: 991px) {
+        .ask-question-container {
+            display: none;
+        }
+    }
+    @media (min-width: 768px) {
+        .ask-question-container button {
+            max-width: 240px;
+        }
+    }
+    @media (max-width: 767px) {
+        .ask-question-container .ask-question__actions {
+            padding: 24px 15px;
+        }
+    }
+    .ask-question-container {
+        text-align: center;
+    }
+    .ask-question-container button {
+        background: transparent;
+        border: 2px solid #33454e;
+        font-size: 16px;
+        font-weight: 700;
+        border-radius: 60px;
+        color: #33454e;
+        width: 100%;
+        padding: 10px 20px;
+        line-height: 1;
+        margin-bottom: 20px;
+        cursor: pointer;
+    }
+</style>
+<div class="ask-question-container page-width">
+    <div class="ask-question__actions">
+        <button type="button">Ask a question</button>
+    </div>
+
+    <script>
+        document.querySelector('.ask-question-container button').addEventListener('click', function() {
+            if (window.PodiumWebChat) {
+                window.PodiumWebChat.open();
+            }
+        })
+    </script>
+</div>
+
+{% schema %}
+{
+  "name": "Ask Question Button",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Ask Question Button"
+    }
+  ]
+}
+{% endschema %}
