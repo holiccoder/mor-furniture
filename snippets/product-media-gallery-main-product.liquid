@@ -295,30 +295,20 @@
             assign media_alt = media.alt | default: '' 
             assign media_sku = media_alt | split: ':' | first
           %}
-          {% liquid
-            if is_360
-              assign show_image = true
-            elsif is_not_360 and media_sku == selected_variant_sku
-              assign show_image = true
-            else 
-              assign show_image = false
-            endif
-          %}
-          {% if show_image %}
-            {%- unless media.id == product.selected_or_first_available_variant.featured_media.id -%}
-              {%- liquid
-                capture media_index
-                  if media.media_type == 'model'
-                    increment model_index
-                  elsif media.media_type == 'video' or media.media_type == 'external_video'
-                    increment video_index
-                  elsif media.media_type == 'image'
-                    increment image_index
-                  endif
-                endcapture
-                assign media_index = media_index | plus: 1
-                assign media_total_count = media_total_count | plus: 1
-              -%}
+          {%- unless media.id == product.selected_or_first_available_variant.featured_media.id -%}
+            {%- liquid
+              capture media_index
+                if media.media_type == 'model'
+                  increment model_index
+                elsif media.media_type == 'video' or media.media_type == 'external_video'
+                  increment video_index
+                elsif media.media_type == 'image'
+                  increment image_index
+                endif
+              endcapture
+              assign media_index = media_index | plus: 1
+              assign media_total_count = media_total_count | plus: 1
+            -%}
               <li
                 id="Slide-Thumbnails-{{ section.id }}-{{ forloop.index }}"
                 class="thumbnail-list__item slider__slide{% if section.settings.hide_variants and variant_images contains media.src %} thumbnail-list_item--variant{% endif %}"
@@ -368,8 +358,7 @@
                 </button>
               </li>
             {%- endunless -%}
-          {% endif %}
-        {%- endfor -%}
+          {%- endfor -%}
       </ul>
       <div class="slide-count {% if media_count <= 4 %}next-button-hide{% endif %}"><span class="slide-count__current">1</span>of {{ media_total_count }} items</div>
       <button
