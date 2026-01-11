@@ -9,27 +9,6 @@
  */
 {
   "sections": {
-    "video_VDR3c4": {
-      "type": "video",
-      "disabled": true,
-      "name": "Hero Video",
-      "settings": {
-        "link_to": "shopify://pages/promotions",
-        "heading": "",
-        "heading_size": "h1",
-        "enable_video_looping": true,
-        "autoplay": true,
-        "controls": false,
-        "video": "shopify://files/videos/HP_Desktop_BF-EXTENDED.mp4",
-        "video_mobile": "shopify://files/videos/HP_Mobile_BF_Extended.mp4",
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "description": "",
-        "full_width": true,
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "image_banner_no_sapce_6hnn3p": {
       "type": "image-banner-no-sapce",
       "disabled": true,
@@ -957,7 +936,6 @@
     }
   },
   "order": [
-    "video_VDR3c4",
     "image_banner_no_sapce_6hnn3p",
     "image_banner_no_sapce_GcpqHB",
     "upto_kr79wP",
