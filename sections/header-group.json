@@ -126,8 +126,8 @@
         "collection_ienjBP": {
           "type": "collection",
           "settings": {
-            "collection": "clearance",
-            "collection_name": "Clearance"
+            "collection": "hot-buy",
+            "collection_name": "Hot Buys"
           }
         },
         "collection_AxqTQ7": {
@@ -179,6 +179,13 @@
             "collection_name": "Outdoor"
           }
         },
+        "collection_YfdCYB": {
+          "type": "collection",
+          "settings": {
+            "collection": "clearance",
+            "collection_name": "Clearance"
+          }
+        },
         "collection_zdcWby": {
           "type": "collection",
           "settings": {
@@ -204,6 +211,7 @@
         "collection_ambi7Y",
         "collection_QgCpcz",
         "collection_AwWKkE",
+        "collection_YfdCYB",
         "collection_zdcWby",
         "collection_dQwHXz"
       ],
