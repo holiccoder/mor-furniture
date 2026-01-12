@@ -339,7 +339,11 @@
           }
         }
       },
-      "block_order": ["heading_dfRdJF", "text_dTbbXU", "button_aekqPd"],
+      "block_order": [
+        "heading_dfRdJF",
+        "text_dTbbXU",
+        "button_aekqPd"
+      ],
       "name": "Custom Order Furniture",
       "settings": {
         "link_to_sub_nav": "",
@@ -391,7 +395,11 @@
           }
         }
       },
-      "block_order": ["heading_WrMDbK", "text_bnhCf6", "button_cLejAz"],
+      "block_order": [
+        "heading_WrMDbK",
+        "text_bnhCf6",
+        "button_cLejAz"
+      ],
       "name": "Seasonal Section",
       "settings": {
         "link_to_sub_nav": "https://www.morfurniture.com/collections/transformer-dining-sets",
@@ -520,7 +528,10 @@
           }
         }
       },
-      "block_order": ["text_AMcA8Y", "text_4yhAjb"],
+      "block_order": [
+        "text_AMcA8Y",
+        "text_4yhAjb"
+      ],
       "name": "About Mor Widget",
       "settings": {
         "background_color": "#f1decd",
@@ -563,6 +574,15 @@
             "url": "shopify://collections/tempur-mattresses"
           }
         },
+        "item_8tikqM": {
+          "type": "item",
+          "name": "Sherwood",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_27_1.jpg",
+            "brand_logo": "shopify://shop_images/d12b1c_ea5ba1bf51bf42229d3889c024f91d04_mv2.png",
+            "url": "shopify://collections/sherwood-mattresses"
+          }
+        },
         "item_w3nNmC": {
           "type": "item",
           "name": "Sealy",
@@ -580,24 +600,15 @@
             "brand_logo": "shopify://shop_images/stearns_bw_logo_dc95a2b6-643f-4c3a-abca-28c4c1aad68e.svg",
             "url": "shopify://collections/stearns-foster-mattresses"
           }
-        },
-        "item_8tikqM": {
-          "type": "item",
-          "name": "Sherwood",
-          "settings": {
-            "image": "shopify://shop_images/Rectangle_27_1.jpg",
-            "brand_logo": "shopify://shop_images/d12b1c_ea5ba1bf51bf42229d3889c024f91d04_mv2.png",
-            "url": "shopify://collections/sherwood-mattresses"
-          }
         }
       },
       "block_order": [
         "item_CwBXPQ",
         "item_zBjKcX",
         "item_8KxtDA",
+        "item_8tikqM",
         "item_w3nNmC",
-        "item_fm6RXh",
-        "item_8tikqM"
+        "item_fm6RXh"
       ],
       "name": "Discover Brand",
       "settings": {
@@ -834,7 +845,11 @@
           }
         }
       },
-      "block_order": ["heading_6CerDp", "text_z7CVnB", "buttons_PVQEAE"],
+      "block_order": [
+        "heading_6CerDp",
+        "text_z7CVnB",
+        "buttons_PVQEAE"
+      ],
       "settings": {
         "image": "shopify://shop_images/DesingerSeries.svg",
         "image_mobile": "shopify://shop_images/P3820177.jpg",
