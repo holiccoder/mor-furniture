@@ -86,6 +86,21 @@
     <a href="{{ product.url }}" class="more-in-collection__title-link ellipsis3">
       {{ title | default: product.title }}
     </a>
+
+    {% assign items = product.metafields.custom.custom_color_swatch.value %}
+
+{% if items %}
+  <div class="card__colors">
+  {% for item in items %}
+      <a href="{{ product.url }}?variant={{ value.variant.id }}" class="swatch-link">
+         {% if item.image %}
+          <span class="swatch" style="background-image: url('{{ item.image | image_url: width: 40 }}'); background-size:cover;"></span> 
+        {% endif %}
+      </a>
+  {% endfor %}
+  </div>
+{% endif %}
+
     <div class="more-in-collection__info-inner">
       <div class="more-in-collection__price-wrapper">
         <div class="more-in-collection__price">
@@ -167,3 +182,36 @@
     </div>
   </div>
 </div>
+
+
+<style>
+  .card__colors {
+  display: flex;
+  gap: 12px; /* Space between swatches */
+  margin: 10px 0;
+  z-index: 2; /* Ensures it stays clickable over the product link */
+  position: relative;
+}
+
+.swatch-link {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.swatch {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+/* The "Ring" effect when hovering or for the first item */
+.swatch-link:hover .swatch {
+  outline: 1px solid #4b3d33; /* The dark outer ring */
+  outline-offset: 2px;
+  transform: scale(1.1);
+}
+</style>
