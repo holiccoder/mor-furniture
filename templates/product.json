@@ -66,6 +66,11 @@
           "type": "custom_variant",
           "settings": {}
         },
+        "selleasy_lb_upsell_widget_pal_CHnkg9": {
+          "type": "shopify://apps/selleasy/blocks/lb-upsell-widget-pal/790c1a03-a71f-4bc1-9869-00dad526d3c2",
+          "disabled": true,
+          "settings": {}
+        },
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
@@ -98,6 +103,7 @@
         "price",
         "variant_picker",
         "custom_variant_qg9biM",
+        "selleasy_lb_upsell_widget_pal_CHnkg9",
         "buy_buttons",
         "description",
         "share"
